@@ -1,9 +1,9 @@
 // Vite replaces these markers with a version and the built site's relative URLs.
 const prefix = 'weekly-shell:' + self.registration.scope + ':';
-const version = prefix + 'fd974cc1faa6d04f';
-const files = ["assets/droid-Dq1ZpBDm.webp","assets/index-D0wybtfg.css","assets/index-w0vj1Toq.js","assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2","favicon-96.png","favicon.ico","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
+const version = prefix + 'a668227b25e2b730';
+const files = ["assets/droid-Dq1ZpBDm.webp","assets/index-3LgdBqdF.css","assets/index-AZXrAA16.js","assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2","favicon-96.png","favicon.ico","icon-180.png","icon-192.png","icon-512.png","manifest.webmanifest","offline.html"];
 const urls = new Set(files.map(file => new URL(file, self.registration.scope).href));
-const index = new URL('index.html', self.registration.scope).href;
+const shell = new URL('offline.html', self.registration.scope).href;
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
@@ -25,21 +25,18 @@ self.addEventListener('activate', event => {
 async function navigate(request) {
   try {
     const response = await fetch(request);
-    if (response.ok) return response;
+    if (response.status < 500) return response;
   } catch {
     // Use the complete HTML/JS/CSS set from the last successful installation.
   }
   const cache = await caches.open(version);
-  return await cache.match(index) || Response.error();
+  return await cache.match(shell) || Response.error();
 }
 
 self.addEventListener('fetch', event => {
   const {request} = event;
   if (request.method !== 'GET') return;
-  const url = new URL(request.url);
-  url.search = '';
-  url.hash = '';
-  if (request.mode === 'navigate' && (url.href === self.registration.scope || url.href === index)) {
+  if (request.mode === 'navigate' && request.url.startsWith(self.registration.scope)) {
     event.respondWith(navigate(request));
   } else if (urls.has(request.url)) {
     // Module requests can include Origin even when the install-time GET did not.
