@@ -1,0 +1,175 @@
+{
+  "number": 616,
+  "date": "2024-03-31",
+  "href": "/issues/issue-616",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "泛型",
+      "summary": "Dave Leeds 在《Kotlin: An Illustrated Guide》的新章節中介紹泛型型別的用法。",
+      "url": "https://typealias.com/start/kotlin-generics/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "近期工作坊：打造更好的 App 體驗",
+      "summary": "4 月 11 日（週四）一起了解如何減少使用阻礙與挫折，改善行動 App 效能。活動將分享如何快速找出效能問題的根源，以及如何將 App 指標連結到使用者與業務成果。立即報名！",
+      "url": "https://get.embrace.io/better-app-experiences-workshop/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-3-24-24&campaign_id=701Ux000007xllHIAQ",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼採用非阻塞式設計？",
+      "summary": "Renato Costa 透過建置並檢視一個簡單的 Spring Boot 應用程式，探討阻塞式系統的現況，再介紹如何用 Kotlin Coroutines 設計非阻塞式服務。",
+      "url": "https://kt.academy/article/nonblocking_spring_mvc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中設定國際化文字樣式",
+      "summary": "Burak Karaduman 聚焦於如何在 Jetpack Compose App 中處理在地化文字的點擊事件。",
+      "url": "https://proandroiddev.com/styling-internationalized-text-in-jetpack-compose-b73cce64ecaf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Serialization 入門",
+      "summary": "ZhangKe 介紹 Kotlin 提供的跨平台序列化與反序列化函式庫 Kotlin Serialization。",
+      "url": "https://proandroiddev.com/introduction-to-using-kotlin-serialization-5bbfcf735aba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何簡化 build.gradle 中的重複程式碼？",
+      "summary": "Sergei Mikhailovskii 說明如何透過 Convention plugins，移除多模組專案中各個 build.gradle 檔案的重複程式碼。",
+      "url": "https://proandroiddev.com/how-to-get-rid-of-boilerplate-code-in-build-gradle-files-7bfac83ca1c8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過設定打造個人化的無障礙體驗",
+      "summary": "Eevis Panula 分享對個人化與無障礙設計的看法，提出加入個人化選項的構想，也探討如何設置專屬的無障礙設定。",
+      "url": "https://eevis.codes/blog/2024-03-29/personalizing-accessibility-with-settings/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 Java：少一點語法糖，多一點樂趣",
+      "summary": "Thomas Künneth 介紹 Android 14 對 Java 17 的部分支援。",
+      "url": "https://dev.to/tkuenneth/java-on-android-less-sugar-more-fun-b57",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Koin Annotations 與 Koin 的編譯期安全性",
+      "summary": "Pedro Francisco de Sousa Neto 介紹在 Koin 中宣告依賴的各種方式，從 Koin DSL、Constructor DSL 到功能強大的 Koin Annotations。",
+      "url": "https://medium.com/koin-developers/getting-to-know-koin-annotations-ae20155d1b59",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose、SwiftUI 與 Flutter 開發同一款 App（第 1 篇）",
+      "summary": "Minas Giannekas 嘗試分別用 Jetpack Compose、SwiftUI 與 Flutter 開發同一款 App。",
+      "url": "https://blog.whidev.com/the-same-app-in-jetpack-compose-swiftui-and-flutter-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Jetpack ViewModel 支援 KMP 了！",
+      "summary": "Kevin Schildhorn 介紹 Android Jetpack 官方函式庫中最新版的 lifecycle-viewmodel 套件，以及它為 KMP 專案新增的支援。",
+      "url": "https://touchlab.co/kmp-viewmodel",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "5 月 14 日收看 Google I/O",
+      "summary": "前往 Google I/O 網站註冊，即可掌握 I/O 與其他近期活動的消息。主題演講將於太平洋時間 5 月 14 日上午 10 點開始直播，記得加入行事曆。",
+      "url": "https://android-developers.googleblog.com/2024/03/google-io-24-save-the-date.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "IntelliJ IDEA 的 K2 Kotlin 模式（Alpha）",
+      "summary": "從 v.2024.1 起，IntelliJ IDEA 提供可選用的 K2 模式。啟用後，IDE 會使用 K2 編譯器，更快速、穩定地分析 Kotlin 程式碼。",
+      "url": "https://blog.jetbrains.com/idea/2024/03/k2-kotlin-mode-alpha-in-intellij-idea/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 14 強化螢幕分享功能",
+      "summary": "Android 14 QPR2 推出單一 App 螢幕分享功能，加強使用者隱私保護，也讓多工操作更順暢。",
+      "url": "https://android-developers.googleblog.com/2024/03/enhanced-screen-sharing-capabilities-in-android-14.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "認識 Google Play Indie Games Accelerator 的 2024 年入選團隊",
+      "summary": "Google 公布 Google Play Indie Games Accelerator 的 2024 年入選名單。",
+      "url": "https://android-developers.googleblog.com/2024/03/meet-class-of-2024-for-google-play-indie-games-accelerator.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play Games on PC 推出 Play Install Referrer 支援",
+      "summary": "Google 宣布 Google Play Games on PC 支援 Play Install Referrer，讓開發者能追蹤轉換來自哪些網路行銷活動。",
+      "url": "https://android-developers.googleblog.com/2024/03/introducing-play-install-referrer-for-google-play-games-on-pc.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "2024 Google for Games Developer Summit 重要產品更新",
+      "summary": "Google 在 Google for Games Developer Summit 分享更多遊戲領域的投資細節。你可以隨選回看主題演講，或閱讀文章了解峰會的重要產品更新。",
+      "url": "https://android-developers.googleblog.com/2024/03/key-product-updates-from-2024-google-for-games-developer-summit.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 15 第 2 版開發者預覽",
+      "summary": "Dave Burke 宣布推出 Android 15 Developer Preview 2，為 Android 15 揭開第 2 篇章。",
+      "url": "https://android-developers.googleblog.com/2024/03/the-second-developer-preview-of-android-15.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Mike Wolfson 回顧 Material You",
+      "summary": "Mike Wolfson 探討如何在各款 App 中一致套用色彩、排版與尺寸規範。",
+      "url": "https://www.youtube.com/watch?v=rR329x_sRug",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "提升 Android 開發效率的 7 個 ADB 指令",
+      "summary": "Charfaoui Younes 分享 7 個常用的 ADB 指令，讓 Android App 的測試與開發更有效率。",
+      "url": "https://www.youtube.com/watch?v=aZD26zhOt48",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何實作可下拉重新整理的 LazyColumn",
+      "summary": "Philipp Lackner 示範如何在 Android Studio 中使用 Material3，實作支援下拉重新整理的 LazyColumn。",
+      "url": "https://www.youtube.com/watch?v=e20DAyE0YsY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "動手打造開啟瀏覽器的 iOS／Android KMP 函式庫（YouTube）",
+      "summary": "使用 Kotlin Multiplatform 打造支援 iOS 與 Android 的跨平台函式庫。",
+      "url": "https://www.youtube.com/watch?v=qhjl47tu_jA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "來聊聊遊戲",
+      "summary": "Tor、Romain 與 Chet 邀請 Google Play Games 團隊的 Aurash Mahbod，一同暢談行動遊戲趨勢、Android 遊戲開發者面臨的挑戰、主機遊戲等話題。",
+      "url": "https://www.youtube.com/watch?v=51Hn1nhcits",
+      "sponsored": false
+    }
+  ]
+}

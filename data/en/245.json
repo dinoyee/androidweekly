@@ -1,0 +1,189 @@
+{
+  "number": 245,
+  "date": "2017-02-19",
+  "href": "/issues/issue-245",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Write awesome unit tests",
+      "summary": "Jeroen Mols aims to provide three very simple rules that will significantly ramp up your testing game. Every rule is followed by pragmatic tips so you can easily start implementing.",
+      "url": "http://jeroenmols.com/blog/2017/02/16/unittests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Helping to Mock Tests in Kotlin",
+      "summary": "Roger Silva shows how to enable mocking in Kotlin objects without the need to change its default immutability property exclusively for unit tests.",
+      "url": "https://medium.com/@orogersilva/helping-androiddev-to-mock-tests-in-kotlin-ab3be5204559#.sxoxg1p6c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How and Why I Kill God Objects",
+      "summary": "In android development specifically, we have a god that we all know and love to hate: Context. The Philosophical Hacker shows why and how to kill off the Context god in apps.",
+      "url": "https://www.philosophicalhacker.com/post/towards-godless-android-development-how-and-why-i-kill-god-objects/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Make Calls and Use SMS in Android Apps",
+      "summary": "In this tutorial, Chike Mgbemena writes about the Android Telephony and SMS API. You'll learn how to make a call from your app and how to monitor phone call events, as well as how to send and receive SMS.",
+      "url": "https://code.tutsplus.com/tutorials/how-to-make-calls-and-use-sms-in-android-apps--cms-28168",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Things - Electricity Monitoring App",
+      "summary": "Rebecca Franks shares an app (and GitHub repo) that uses Android Things, Firebase and a Raspberry Pi to monitor the state of electricity in her home.",
+      "url": "https://riggaroo.co.za/android-things-electricity-monitoring-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Keystore system to store and retrieve sensitive information",
+      "summary": "Josias Sena discusses how to take advantage of the Android Keystore and store passwords, or any other sensitive data in it, encrypt the data, and decrypt that data right back.",
+      "url": "https://medium.com/@josiassena/using-the-android-keystore-system-to-store-sensitive-information-3a56175a454b#.h1sub91oo",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The lost droid and the magic Dagger",
+      "summary": "An introduction to dependency injection for Android, and how to implement it using Dagger 2.",
+      "url": "https://medium.com/rocknnull/the-lost-droid-and-the-magic-dagger-an-intro-to-dependency-injection-for-android-c686f4399117#.c8u7k4fpf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Wear 2.0: Match Timer – Part 1",
+      "summary": "Mark Allison updates his Match Timer app (from earlier posts) to Android Wear 2.0",
+      "url": "https://blog.stylingandroid.com/wear-2-0-match-timer-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewPager without Fragments",
+      "summary": "This blog post explains how a ViewPager can be used without Fragments.",
+      "url": "http://www.ottodroid.net/?p=523",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Stress-testing Android apps",
+      "summary": "Mostafa Gazar shares several tips on how to stress-test your apps.",
+      "url": "https://android.jlelse.eu/stress-testing-android-apps-601311ebf590#.sqeo44rhv",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to leak memory with Subscriptions in RxJava",
+      "summary": "Marcin Robaczyński explores one of the pitfalls in how easy it is to create a memory leak with RxJava’s Subscriptions.",
+      "url": "https://medium.com/@scanarch/how-to-leak-memory-with-subscriptions-in-rxjava-ae0ef01ad361#.20w4lbkxq",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Your Unit tests might not be as reliable as you thought",
+      "summary": "A reminder about how passing unit tests can contain code that fail on devices.",
+      "url": "https://afterecho.uk/blog/your-unit-tests-might-not-be-as-reliable-as-you-thought.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Airplane Mode: Enabling Trello Mobile Offline",
+      "summary": "Dan Lew shares how the Trello team implemented offline capabilities in their Android app.",
+      "url": "http://tech.trello.com/sync-architecture/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Self-guided resources to Android development",
+      "summary": "Want to move into Android? Corey Latislaw shares a complication of self-guided resources.",
+      "url": "https://twitter.com/corey_latislaw/status/831624360175603713?s=03",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Test your Mobile App on Real Devices for Free",
+      "summary": "Join the Kobiton Beta and test your mobile app on the devices you need, when you need them. Automatically generated activity logs help you track your progress and identify issues faster whether you are manually testing or running automated scripts. Sign up now and start testing in minutes.",
+      "url": "http://kobiton.com?utm_source=Android%20Weekly&utm_campaign=android_weekly_2.19&utm_medium=newsletter%20sponsorship&utm_content=beta%20message",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Deliver in-app customer service with Zendesk",
+      "summary": "Special offer for Android Weekly readers: save $177 with coupon \"DEV238\". With Zendesk's Mobile SDK, you can join Rovio Games and Swiftkey in bringing rich, native, in-app support to your app quickly and easily. Try it out today.",
+      "url": "https://www.zendesk.com/in-app-customer-service/?utm_medium=email&utm_source=Android_Weekly_Issue_238&utm_campaign=Android%2BWeekly",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Want to work on the world's leading video platform and community for gamers? Join us at Twitch!",
+      "url": "https://jobs.lever.co/twitch/8957b377-85c7-49a1-9329-282f04aab78b?lever-source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "Agoda is the largest and fastest growing online hotel booking platform in Asia, and as a Priceline Group company, we are part of the largest online travel company in the world. Our Android app is core to our business. You’ll work on a product that’s evolved tremendously and still has room to grow.",
+      "url": "http://grnh.se/gpxu2b1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Alerter",
+      "summary": "This library aims to overcome the limitations of Toasts and Snackbars, while reducing the complexity of your layouts",
+      "url": "https://github.com/Tapadoo/Alerter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sensey",
+      "summary": "Android library which makes detecting gestures a breeze. The library is built for simplicity and ease of use. It eliminates most boilerplate code for dealing with setting up gesture detection on Android.",
+      "url": "https://github.com/nisrulz/sensey",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "mkloader",
+      "summary": "Beautiful and smooth custom loading views.",
+      "url": "https://github.com/nntuyen/mkloader",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.1 Release Candidate is Here",
+      "summary": "Kotlin 1.1 has finally reached the release candidate stage.",
+      "url": "https://blog.jetbrains.com/kotlin/2017/02/kotlin-1-1-release-candidate-is-here/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play Services 10.2 Release Notes",
+      "summary": "Highlights from the Google Play services 10.2 release.",
+      "url": "https://developers.google.com/android/guides/releases#february_2017_-_v102",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "MVVM on Android",
+      "summary": "Petr Nohejl presents about implementing MVVM on Android, and he shows how easy it is to implement on Android with the Data Binding Library.",
+      "url": "https://www.youtube.com/watch?v=vnBmdKkMLZw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Effective Java for Android Developers – Item #14",
+      "summary": "In this mini-Fragment episode, Donn talks about Item #14 of the Effective Java series – In public classes, use accessor methods, not public fields.",
+      "url": "http://fragmentedpodcast.com/episodes/73/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "RxJava for the Rest of Us",
+      "summary": "Hugo Visser goes over what RxJava is and how you can use it to solve problems in your Android apps. He also discusses how you can prevent shooting yourself in the foot by looking at common mistakes.",
+      "url": "https://realm.io/news/mobilization-hugo-visser-rxjava-for-rest-of-us/",
+      "sponsored": false
+    }
+  ]
+}

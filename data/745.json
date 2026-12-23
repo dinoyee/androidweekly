@@ -1,0 +1,133 @@
+{
+  "number": 745,
+  "date": "2026-09-20",
+  "href": "/issues/issue-745",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 AI 代理主動接手行動應用程式問題",
+      "summary": "AI 代理愈來愈擅長修正問題，但仍得先由人員監控、審查與指派。Triage by Runway 將測試結果、Beta 測試意見、使用者評論、當機等問題集中到同一個收件匣。你可以自動指派問題，也能讓代理透過 MCP 連線，主動接手修正。",
+      "url": "https://www.runway.team/features/triage?utm_source=android-weekly&utm_medium=newsletter&utm_campaign=triage-launch&utm_content=2026-09-20",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 AI 代理看得見：ComposeProof 登場",
+      "summary": "Adit Lal 介紹 MCP 伺服器 ComposeProof，讓 AI 程式設計代理能查看並驗證 Compose UI。",
+      "url": "https://aditlal.dev/built-composeproof/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "藏在 Gradle 檔案裡的執行期當機問題",
+      "summary": "Nacho Carrión 說明 Gradle 的依賴解析如何讓 KMP 專案在執行時無預警當機，尤其是在 iOS 上。",
+      "url": "https://touchlab.co/gradle-transitive-dependency-resolution",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式除錯：免取樣，完整掌握問題脈絡",
+      "summary": "行動應用程式除錯常遇到這些狀況：連線時斷時續、使用者在新手引導中途離開，或沒測過的裝置出現罕見問題。bitdrift 免取樣，即時擷取 100% 的資料，工程師和 AI 代理都能立即查詢。試試專為行動應用程式實際運作情境打造的可觀測性工具 bitdrift。",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "裝置端 AI 系列（第 5 篇）：LiteRT-LM",
+      "summary": "Oğuzhan Aslan 解說 LiteRT-LM 用於裝置端聊天的 Engine/Session 模型，涵蓋串流、工具呼叫、多模態輸入與思考模式。",
+      "url": "https://proandroiddev.com/on-device-ai-series-part-5-litert-lm-d6c23b102094",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一個 Android 應用程式，為什麼需要這麼多行程？",
+      "summary": "Rotem Meidan 探討 Chrome、Firefox、WhatsApp 與 Discord 為何將 Android 應用程式拆成多個獨立行程，以便隔離故障與復原。",
+      "url": "https://returnzero.dev/articles/one-android-app-why-so-many-processes",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 RevenueCat 自訂購買流程與付費牆",
+      "summary": "Jaewoong Eum 示範如何使用 RevenueCat 的 Android Purchases SDK 打造自訂購買流程與付費牆。",
+      "url": "https://www.revenuecat.com/blog/engineering/custom-flows-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上打造看得見相機畫面的語音 AI 應用程式",
+      "summary": "Akshay Nandwana 使用 Agora Conversational AI、Gemini Live 與 Jetpack Compose，打造能感知相機畫面的 Android 語音 AI 應用程式。",
+      "url": "https://medium.com/@anandwana/building-a-camera-aware-voice-ai-app-on-android-58cba07629bb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "原生 Android OTA 更新：可行方案與限制",
+      "summary": "RayLabs 探討原生 Android 的更新選項，包括 In-App Updates、遠端設定與伺服器驅動 UI，以及各方案的安全界線。",
+      "url": "https://raylabs.app/articles/native-android-over-the-air-updates/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣 Android 開發相關服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Gradle 轉向支援 AI 代理",
+      "summary": "Gradle 說明為何在 Gradle 10 優先開發供代理使用的技能與效能基準測試，將預設啟用 Configuration Cache 排在其後。",
+      "url": "https://blog.gradle.org/gradle-is-going-agentic",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Bench 2.0：以高難度長程任務挑戰 AI 極限",
+      "summary": "Google 發表 Android Bench 2.0，新增長程任務、代理能力評估與連續評分機制，用來評估 AI 程式設計模型。",
+      "url": "https://android-developers.googleblog.com/2026/09/android-bench-2-long-horizon-tasks.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "AndroidX Security State 函式庫登場：統一檢視裝置安全狀態",
+      "summary": "Google 釋出 AndroidX Security State 函式庫穩定版，讓應用程式可查看裝置各元件的修補狀態與漏洞。",
+      "url": "https://android-developers.googleblog.com/2026/09/introducing-androidx-security-state-libraries.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kermit 2.2.0 新增 WasmWasi 支援與 Coil3 擴充套件",
+      "summary": "Touchlab 釋出 Kermit 2.2.0，新增 WasmWasi 支援，以及可轉送 Coil 3 記錄的 kermit-coil 模組。",
+      "url": "https://touchlab.co/kermit-220",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "2026 年 Kotlin 開發者調查開放填答",
+      "summary": "JetBrains 開放年度 Kotlin Developer Survey，徵集開發者對語言與工具的意見。",
+      "url": "https://surveys.jetbrains.com/s3/kotlin-developer-survey-2026",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 2.4.20 新功能",
+      "summary": "Kotlin by JetBrains 介紹 Kotlin 2.4.20 標準函式庫的新增項目，以及 iOS 與 Wasm/JS 的改進。",
+      "url": "https://www.youtube.com/watch?v=UhRfN7fx5rs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "憑證釘選：保護應用程式網路流量最重要的安全措施",
+      "summary": "Philipp Lackner 示範如何使用憑證釘選，保護 Android 應用程式的網路流量免受中間人攻擊。",
+      "url": "https://www.youtube.com/watch?v=hGdI7aKtVxI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Firebase AI Logic 文字轉語音功能，讓應用程式開口說話",
+      "summary": "Firebase 示範如何透過 Firebase AI Logic，使用 Gemini 產生低延遲的文字轉語音音訊，並控制語音情緒、產生多人對話。",
+      "url": "https://www.youtube.com/watch?v=n3QwWz2Uof4",
+      "sponsored": false
+    }
+  ]
+}

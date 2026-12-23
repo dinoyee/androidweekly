@@ -1,0 +1,175 @@
+{
+  "number": 271,
+  "date": "2017-08-20",
+  "href": "/issues/issue-271",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Espresso 測試寫起來更流暢",
+      "summary": "Bartek Lipinski 介紹 Cortado，它能大幅減少 Espresso 測試中的巢狀方法呼叫，讓程式碼更流暢易讀。",
+      "url": "https://android.jlelse.eu/make-your-espresso-tests-more-fluent-1eae9429c92f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dependency Injection Checks",
+      "summary": "Mihály Nagy 介紹開源註解處理器 Dependency Injection Checks，它能協助解決各種 JSR 330 相依性注入函式庫的共通問題。",
+      "url": "https://medium.com/groupon-eng/dependency-injection-checks-ca90fe80c313",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android Studio 外掛程式提升開發效率",
+      "summary": "這份清單整理了能提升 App 開發效率的 Android Studio 外掛程式。",
+      "url": "https://blog.mindorks.com/how-to-become-more-productive-in-android-with-android-studio-plugins-3beb3861fa7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android Things 機器人執行 IoT 任務",
+      "summary": "Francesco Azzola 示範如何實作能執行任務的 Android Things 機器人。",
+      "url": "https://www.survivingwithandroid.com/2017/07/android-things-bot-execute-iot-task-iot-bot.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Buddybuild：專為行動開發打造、開箱即用的 CI/CD 平台",
+      "summary": "Buddybuild 專為 iOS 與 Android 開發者整合 CI、CD 和使用者回饋。Slack、Meetup、Mozilla 等數千家公司選用 Buddybuild，讓團隊能專心打造使用者喜愛的 App。立即註冊。",
+      "url": "https://www.buddybuild.com/?utm_source=newsletter&utm_medium=email&utm_campaign=android_weekly_0722&utm_term=Android",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "現代 Android 開發入門資源",
+      "summary": "Rebecca Franks 整理了一份連結、程式實作練習與參考資料清單，供想踏入 Android 開發領域的人使用。",
+      "url": "https://riggaroo.co.za/resources-getting-started-android-development/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "寫給非時間領主的時間指南，第 2 篇",
+      "summary": "Mark Allison 延續系列文章，說明如何避免時間相關程式碼出錯。",
+      "url": "https://blog.stylingandroid.com/time-for-non-time-lords-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 從零開始：可空性、迴圈與條件判斷",
+      "summary": "Chike Mgbemena 繼續介紹 Kotlin 基礎，這次探討可空性、迴圈與條件判斷。",
+      "url": "https://code.tutsplus.com/tutorials/kotlin-from-scratch-nullability-loops-and-conditions--cms-29366?_ga=2.6098355.167226460.1502885321-1099501081.1478521852",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "告別模擬器，直接用實機測試",
+      "summary": "Kobiton 是行動裝置雲端平台，讓你在 Android 實機上手動或自動測試行動、Web 與混合式 App。平台會自動產生活動記錄，方便追蹤進度，並支援 Appium 1.6.4。免費試用，無須承諾付費。",
+      "url": "http://www.kobiton.com/freetrial?utm_source=Android%20Weekly%20Newsletter&utm_medium=Newsletter&utm_campaign=Android%20Weekly%208.6%20Newsletter&utm_term=Emulators&utm_content=Stop%20using%20emulators",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android UI 測試探討測試驅動開發：Overflow Buffer",
+      "summary": "Joe Birch 以 Android UI 測試為例，說明採用測試驅動開發（TDD）的理由。",
+      "url": "https://overflow.buffer.com/2017/08/18/exploring-test-driven-development-android-ui-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cicerone + Kotlin = 絕配",
+      "summary": "Konstantin Tskhovrebov 示範如何搭配 Kotlin 使用 Cicero 導覽函式庫。",
+      "url": "https://medium.com/@terrakok/cicerone-kotlin-da5b2f49d759",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 與代數資料型別",
+      "summary": "隨著 Kotlin 日益普及，愈來愈多 Java 開發者開始接觸原本不熟悉的概念，代數資料型別（簡稱 ADT）就是其中之一。",
+      "url": "https://medium.com/car2godevs/kotlin-adt-74472319962a",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "行動平台開源 SDK 開發工程師（Android 與 Swift）",
+      "summary": "我們正在招募工程師，為可彈性擴充的分散式即時資料傳輸平台開發開源用戶端函式庫，主要使用 Android、iOS 與 Javascript 平台。如果你人在歐盟、喜歡解決複雜問題，也喜歡遠端工作，歡迎聯絡！",
+      "url": "http://jobs.ably.io/o/mobile-and-web-client-library-sdk-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程主管",
+      "summary": "MOTIV 正在打造新一代穿戴式裝置，用 Ring 改善人們的生活。我們正在招募 Android 工程主管，帶領行動 App 開發並建立扎實的團隊。具管理經驗或曾推出支援 BLE 的 Android App 者尤佳。",
+      "url": "https://mymotiv.com/careers/lead-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "徵才：Android 搖滾明星",
+      "summary": "你敲鍵盤寫 Android App，是否也像 Keith Richards 彈吉他一樣出神入化？秀給我們看！在 allaboutapps，輕鬆的管理風格、舒適的環境、滿滿的樂趣與令人津津樂道的團隊活動都是日常。我們提供優渥的薪資，以及適合搖滾明星的工時。",
+      "url": "https://www.allaboutapps.at/jobs/android-app-entwickler/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-Week-View",
+      "summary": "Android Week View 是能在 Android App 中顯示行事曆的函式庫，提供週檢視與日檢視，並支援自訂樣式。",
+      "url": "https://github.com/Quivr/Android-Week-View",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Cicerone",
+      "summary": "Cicerone 是一個輕量函式庫，讓 Android App 的導覽更容易實作。它原先為 MVP 模式設計，也適用於各種架構。",
+      "url": "https://github.com/terrakok/Cicerone",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cortado",
+      "summary": "讓 Android Espresso 測試寫起來更流暢。",
+      "url": "https://github.com/blipinsk/cortado",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dependency-injection-checks",
+      "summary": "DI checks 是一個註解處理器，可偵測使用 Toothpick、Dagger 等採用 JSR 330 的相依性注入框架時常見的問題。一旦發現問題，編譯就會失敗。",
+      "url": "https://github.com/groupon/dependency-injection-checks",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.1.4 發布",
+      "summary": "Kotlin 1.1.4 已發布，為 Kotlin 1.1 修正錯誤並更新工具。這次也初步加入實驗性支援，可用 @Parcelize 註解產生 Android Parcelable 的實作。",
+      "url": "https://blog.jetbrains.com/kotlin/2017/08/kotlin-1-1-4-is-out/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "錄製 Espresso 測試",
+      "summary": "Espresso Test Recorder 很適合第一次嘗試 Espresso 的開發者。本課程教你使用這項工具，為 Android App 建立第一個 Espresso UI 測試。",
+      "url": "https://caster.io/lessons/espresso-test-recorder/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "和 Dan Lew 一起為 RxJava 把脈",
+      "summary": "Android 界的 RxJava 高手 Dan Lew 重返 Fragmented，創下第 3 又 1/2 次上節目的紀錄。",
+      "url": "http://fragmentedpodcast.com/episodes/093-rxjava-intervention-with-dan-lew/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：為了 HAL，來聊 Project Treble",
+      "summary": "Chet 和 Romain 與 Treble 專案的 Iliyan Malchev 對談。Treble 於今年 5 月推出，是讓裝置能更快、更頻繁取得版本更新的重要一步。",
+      "url": "http://androidbackstage.blogspot.com/2017/08/episode-75-project-treble-for-hal-of-it.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Constraint Layout",
+      "summary": "ConstraintLayout 1.0 已於今年稍早發表，你是否也在考慮採用扁平的 View 階層？一起加入 Atomic Robot 開發者 Adam Toennis 主持的討論，探討這些問題及更多相關話題。",
+      "url": "https://www.youtube.com/watch?v=DcjFeQWzB9o&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

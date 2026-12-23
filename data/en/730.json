@@ -1,0 +1,182 @@
+{
+  "number": 730,
+  "date": "2026-06-07",
+  "href": "/issues/issue-730",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why do mobile releases land on the EM?",
+      "summary": "\"What's the status of the release?\" takes 30 seconds to ask. But EMs spend 8 minutes checking 4 different places to answer it, 12x a week. 94% lose 3+ hours a cycle this way. 83% say better visibility would speed up their roadmap. We asked 300 EMs what works. Read our new report, for free.",
+      "url": "https://www.runway.team/whitepapers/2026-decision-guide-modern-mrm-for-em?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=june-07-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AdaptiveNavBar: A Compose Multiplatform Library for Platform-Native Navigation",
+      "summary": "A Compose Multiplatform library that renders a platform-native navigation bar — Material 3 on Android, glassy floating bar on iOS — from a single shared API.",
+      "url": "https://medium.com/@narendraanjana09/adaptivenavbar-a-compose-multiplatform-library-for-platform-native-navigation-c7ecef00865f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform in Production: Two Real-World Use Cases",
+      "summary": "Diego Gómez Olvera explores how Booking.com used KMP to unify a shared experimentation library and host their design system in a browser.",
+      "url": "https://medium.com/booking-com-development/kotlin-multiplatform-in-production-two-real-world-use-cases-from-booking-com-46ffe13a773d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Foldable Hinge as a Design Element, Not Just a Layout Trigger",
+      "summary": "Andrew Malitchuk shows how to use the foldable hinge angle as a continuous animation input rather than a binary layout switch.",
+      "url": "https://medium.com/@andrew.malitchuk/foldable-hinge-as-a-design-element-not-just-a-layout-trigger-47d3ac3dcf29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The future of mobile development",
+      "summary": "Marcin Moskała argues Jetpack Compose has revitalized mobile development and may eventually challenge web frameworks.",
+      "url": "https://kt.academy/article/future_of_mobile",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AirDrop for your LLM: building cloudless peer-to-peer sync without Google Play Services",
+      "summary": "Sagar Gupta walks through building local device-to-device sync for a KMP Android app using mDNS and TCP sockets, avoiding Google Play Services entirely.",
+      "url": "https://urjalabs.in/blog/nativelm-p2p-sync/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 2.4 Brings Swift-Style Collection Syntax",
+      "summary": "Nav Singh explores Kotlin 2.4's experimental collection literals, replacing listOf() with concise bracket syntax.",
+      "url": "https://navczydev.medium.com/kotlin-2-4-brings-swift-style-collection-syntax-0ab7097aa166",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AI Is Changing Android Architecture More Than Most Developers Realize",
+      "summary": "Farhad Ranjbar explores how on-device AI is pushing Android toward hybrid execution environments requiring orchestration, fallback strategies, and lifecycle-aware inference.",
+      "url": "https://medium.com/@barbossa.fama.dev/ai-is-changing-android-architecture-more-than-most-developers-realize-605881ab3f40",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why SavedStateHandle Crashes in Jetpack Navigation 3",
+      "summary": "Ahmed Tikiwa explains why SavedStateHandle deserialization fails in Navigation 3 and how Hilt Assisted Injection resolves it.",
+      "url": "https://medium.com/proandroiddev/resolving-savedstatehandle-crashes-with-hilt-assisted-injection-in-jetpack-navigation-3-63ebd50b88af",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Homologated: Publishing Your Kotlin Multiplatform Library to Maven Central",
+      "summary": "KMP Bits walks through the full setup for publishing a Kotlin Multiplatform library to Maven Central, covering signing, POM requirements, and CI automation.",
+      "url": "https://medium.com/@kmpbits/homologated-publishing-your-kotlin-multiplatform-library-to-maven-central-kmp-bits-4930d63e0de1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Prevent Race Conditions in Coroutines",
+      "summary": "Dave Leeds explores several Kotlin tools — atomics, StateFlow, Mutex, and confinement — for safely sharing mutable state across coroutines.",
+      "url": "https://typealias.com/articles/prevent-race-conditions-in-coroutines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hilt in Android Auto: From Manual Factories to a Cleaner Screen Provider",
+      "summary": "FunkyMuse explores how to wire Hilt dependency injection into Android Auto Car App screens using multi-map bindings and a ScreenProvider pattern.",
+      "url": "https://funkymuse.github.io/posts/car-sample-with-hilt/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "play-billing-skills",
+      "summary": "A collection of 45 agent-ready skill recipes for integrating Google Play Billing and the RevenueCat Android SDK.",
+      "url": "https://github.com/RevenueCat/play-billing-skills",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "axiom-sdk",
+      "summary": "An Android library for foldable device hinge angle sensing using Kotlin Flow and Compose primitives.",
+      "url": "https://github.com/andrew-malitchuk/axiom-sdk",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kmpxmpp",
+      "summary": "A Kotlin Multiplatform XMPP SDK for Android, iOS, and JVM with modular RFC/XEP support.",
+      "url": "https://github.com/AndroidPoet/kmpxmpp",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Koin Compiler 1.0: DSL and Annotations, Now Compile-Safe",
+      "summary": "Arnaud Giuliani announces Koin Compiler 1.0, bringing compile-safe dependency injection with both DSL and annotation support.",
+      "url": "https://blog.insert-koin.io/koin-compiler-1-0-dsl-and-annotations-koin-now-compile-safe-06905a2b04ad",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Building Premium Android Experiences at Google I/O '26",
+      "summary": "Google recaps Google I/O '26 highlights for Android developers, covering R8 Configuration Analyzer, unified Jetpack Glance widgets, and media pipeline updates.",
+      "url": "http://android-developers.googleblog.com/2026/06/building-premium-android-experiences-google-io-26.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Prioritizing Memory Efficiency: Steps for Android 17",
+      "summary": "Google outlines Android 17's new app memory limits and recommends optimization strategies to avoid forced terminations.",
+      "url": "http://android-developers.googleblog.com/2026/06/prioritizing-memory-efficiency-steps-for-android-17.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 2.4.0 Released",
+      "summary": "JetBrains releases Kotlin 2.4.0 with stable context parameters, UUID API, Java 26 support, and Gradle 9.5 compatibility.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/06/kotlin-2-4-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's New in Kotlin 2.4.0",
+      "summary": "JetBrains releases Kotlin 2.4.0 with stable context parameters, explicit backing fields, UUID API, and Gradle 9.5 compatibility.",
+      "url": "https://kotlinlang.org/docs/whatsnew24.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Learn Kotlin Hot Flows in Just 15 Minutes",
+      "summary": "Dave Leeds covers the two kinds of hot flows in Kotlin's Flow API, SharedFlow and StateFlow.",
+      "url": "https://www.youtube.com/watch?v=u3bzgvHtgKA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What Nobody Told Us About KMP on iOS | KotlinConfersations'26",
+      "summary": "A KotlinConf'26 conversation uncovering the hidden challenges and lessons learned from shipping KMP code on iOS.",
+      "url": "https://www.youtube.com/watch?v=efT95__W_oU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "We are building androidskills.dev with Claude Design",
+      "summary": "Code with the Italians live-streams building an Android learning platform using Claude Design and Claude Code.",
+      "url": "https://www.youtube.com/watch?v=s6YD8HOBf1U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "When MediaProjection Isn't Enough",
+      "summary": "István Juhos from Spoke presents Android screen capture alternatives for cases when MediaProjection doesn't meet your needs.",
+      "url": "https://youtu.be/kF-ELWJk9uM",
+      "sponsored": false
+    }
+  ]
+}

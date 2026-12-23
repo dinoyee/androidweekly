@@ -1,0 +1,105 @@
+{
+  "number": 54,
+  "date": "2013-02-22",
+  "href": "/issues/issue-54",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用密碼學安全儲存登入憑證",
+      "summary": "如果你使用 SecureRandom 儲存登入憑證，這篇 Android 官方部落格文章能幫你避開常見的錯誤做法。",
+      "url": "http://android-developers.blogspot.co.uk/2013/02/using-cryptography-to-store-credentials.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上使用 WMS",
+      "summary": "Sam Halperin 示範如何在 GoogleMaps v2 for Android API 中使用 Web Map Service，將來自 GeoServer 等來源的 WMS 圖磚顯示在 Android 地圖上。",
+      "url": "http://www.azavea.com/blogs/labs/2013/01/wms-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Android 開發者大會",
+      "summary": "這篇文章介紹 2 月 7 至 8 日在舊金山 Apps World North America 舉辦的免費 Android 開發者活動。多位知名 Android 開發者、作者、技術推廣者與營運商將分享各自的 Android 經驗。",
+      "url": "http://www.apps-world.net/blog/2013/01/north-america/android-developer-conference-highlights-at-appsworld?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "AnDevCon Spring 2013",
+      "summary": "AnDevCon Spring 將於 5 月 28 至 31 日在波士頓舉行，對象是開發或銷售 Android 應用程式的軟體開發者。從 www.andevcon.com 進入線上報名頁面，依提示輸入 MEDIASPONSOR，購買 4 日票或 3 日票均可折抵 $100。",
+      "url": "http://andevcon.com/?utm_source=androidweekly&utm_medium=banner&utm_term=partnership&utm_campaign=Androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "為你的應用程式打造後端",
+      "summary": "應用程式準備好了，還缺個強大的後端嗎？9elements 專精於開發出色的網路服務，歡迎索取報價。",
+      "url": "http://9elements.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Sticky Grid Headers",
+      "summary": "Tonic Artos 開發的 Android 函式庫讓你輕鬆建立格狀檢視，分區顯示資料，並在捲動時將區段標題固定在頂端。",
+      "url": "http://tonicartos.github.com/StickyGridHeaders/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Simpl3r",
+      "summary": "提供簡單的抽象層，可將檔案分段直接上傳至 Amazon S3。",
+      "url": "https://github.com/jgilfelt/android-simpl3r",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ListViewAnimations",
+      "summary": "Niek Haarman 發布了為 ListView 加入動畫的函式庫，原始碼可在 BitBucket 取得。",
+      "url": "https://bitbucket.org/nhaarman/listviewanimations",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Chips EditText",
+      "summary": "Ketan Parmar 發布了 ChipsEditTextView，這個文字輸入欄位支援自動完成，會將每個項目顯示為獨立標籤，就像 Gmail 的收件者欄位。",
+      "url": "http://www.kpbird.com/2013/02/android-chips-edittext-token-edittext.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "tellandroid",
+      "summary": "這組工具讓你更容易使用 Android 模擬器的 telnet 通訊協定。",
+      "url": "https://github.com/vbabiy/tellandroid",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "如何為 Android 裝置設計介面",
+      "summary": "Meng To 發布了一份簡明指南，介紹如何為 Android 裝置設計介面。",
+      "url": "http://blog.mengto.com/how-to-design-for-android-devices/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Androidkickstartr 更新",
+      "summary": "Android Kickstarter 是個實用的小工具，可產生預先設定好的 Android 應用程式骨架。最近更新了幾個設定選項，準備從頭開發新專案的人可以試試。",
+      "url": "http://androidkickstartr.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Android Toolbox",
+      "title": "Android Weekly 工具箱！",
+      "summary": "要為手上的工作挑選合適的函式庫並不容易。我們整理了過去幾年開發 Android 時發現的許多函式庫。",
+      "url": "http://androidweekly.net/toolbox",
+      "sponsored": false
+    }
+  ]
+}

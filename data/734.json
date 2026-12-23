@@ -1,0 +1,217 @@
+{
+  "number": 734,
+  "date": "2026-07-05",
+  "href": "/issues/issue-734",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "發布 AI 代理的產出，供同事登入後查看",
+      "summary": "程式開發代理產生的每份 HTML 和 Markdown 檔案，都能透過 Display.dev 取得永久網址，供同事以公司的 Google/Microsoft SSO 或 OTP 登入查看。同事可直接在內文留言協作，代理能讀取留言並重新發布。內建版本紀錄與稽核日誌，支援任何代理，沒有廠商綁定，也不需按人數購買授權。",
+      "url": "https://display.dev/?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=sponsorship",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在多模組專案中使用 Koin Compiler？",
+      "summary": "Gabriel Bronzatti Moro 示範如何在多模組 Compose Multiplatform 專案中導入 Koin Compiler。",
+      "url": "https://blog.insert-koin.io/how-to-use-koin-compiler-in-a-multimodule-project-6bd8e57d5e4b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "安全車：KMP 的協程例外處理",
+      "summary": "KMP Bits 說明如何使用 SupervisorJob、supervisorScope 和 CoroutineExceptionHandler，限制協程失敗的影響範圍。",
+      "url": "https://medium.com/@kmpbits/safety-car-coroutine-exception-handling-in-kmp-kmp-bits-e824f6f2253d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "重新思考資料層：你可能還沒用過的進階 Android Repository 模式",
+      "summary": "Siarhei Krupenich 探討進階 Android Repository 模式，說明如何協調來自多個來源的並行資料，並依優先順序解決衝突。",
+      "url": "https://medium.com/@siarhei.krupenich/rethinking-the-data-layer-advanced-android-repositories-you-arent-using-0195f87250a1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Firebase 之外的選擇：用 Kotzilla 監控 Android 與 Kotlin Multiplatform 效能",
+      "summary": "Miguel Valdes Faura 在 NowInAndroid 上實測 Firebase Performance Monitoring 與 Kotzilla Platform，比較兩款工具各自的不足。",
+      "url": "https://medium.com/kotzilla/going-beyond-firebase-performance-monitoring-for-android-and-kotlin-multiplatform-with-kotzilla-c12bebc0593b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "只改寫三個檔案，就讓百萬行程式碼從 Java 執行緒遷移至 Kotlin 協程",
+      "summary": "Adrian Blanco 說明如何改寫三個核心檔案，讓百萬行 Android 程式碼在一夜之間從 Java 執行緒遷移至協程。",
+      "url": "https://medium.com/proandroiddev/switching-a-million-lines-of-code-from-java-threads-to-kotlin-coroutines-by-rewriting-three-files-6ba428bf8566",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "3 分鐘看懂 Compose",
+      "summary": "Marcin Moskała 從修飾器節點、版面配置階段到重組，逐步說明 Jetpack Compose 如何繪製 UI。",
+      "url": "https://kt.academy/article/compose_understand",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 如何偵測螢幕截圖",
+      "summary": "Edward Harker 說明 Android 偵測螢幕截圖的原理，並比較 Android 14 的回呼 API 與舊有的 MediaStore 做法。",
+      "url": "https://edwardharker.com/2026/07/01/how-screenshot-detection-works-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ShizuCallRecorder",
+      "summary": "免 root 的 Android 自由開源通話錄音工具，透過 Shizuku 錄下通話雙方的聲音。",
+      "url": "https://github.com/kitsumed/ShizuCallRecorder",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "OpenHearing",
+      "summary": "這款開源 Android 應用程式提供即時聽力輔助與個人化聲音放大設定，可搭配任何耳塞式耳機使用，無需 root。",
+      "url": "https://github.com/HMAKT99/OpenHearing",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Eclipsa Video：HDR 概覽",
+      "summary": "Google 發表 Android 17 內建的開放 HDR 新標準 Eclipsa Video，讓影片在各種顯示器上都能呈現一致的效果。",
+      "url": "http://android-developers.googleblog.com/2026/06/eclipsa-video-hdr-review.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Notebook 將停止官方維護",
+      "summary": "JetBrains 宣布將在 IntelliJ IDEA 2026.2 結束對 Kotlin Notebook 的官方維護，交由開源社群接手。",
+      "url": "https://blog.jetbrains.com/idea/2026/06/kotlin-notebook-sunset/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "BlueJ 加入 Kotlin 支援",
+      "summary": "JetBrains 宣布 BlueJ 開始支援 Kotlin。這款熱門的物件導向程式設計入門教學環境，已有超過 25 million 名學習者使用。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/07/kotlin-comes-to-bluej/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kodee 的 Kotlin 近況整理：Kotlin 15 週年、Kotlin 2.4.0 與 Kotlin Toolchain",
+      "summary": "JetBrains 整理 Kotlin 15 週年、Kotlin 2.4.0 發布、Kotlin Toolchain 0.11 與 Koog 1.0 等消息。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/06/kodees-kotlin-roundup-kotlin-turns-15-kotlin-2-4-0-and-the-kotlin-toolchain/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "與 Golden Kodee 得主對談",
+      "summary": "JetBrains 訪問 KotlinConf 2026 的五位 Golden Kodee Community Award 得主，聊聊他們對 Kotlin 生態系的貢獻。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/07/in-conversation-with-the-golden-kodee-winners/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Android Studio、AI 與 Skills 加快開發",
+      "summary": "Simona Milanovic 示範如何使用 Android Studio 的全新 AI 功能與 Skills，加快應用程式開發、遷移與維護。",
+      "url": "https://www.youtube.com/watch?v=SpiSeSzfNW4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "打造成功的應用程式：出色的新手引導能做到什麼？",
+      "summary": "Philipp Lackner 從歡迎畫面談到教學式體驗，說明如何設計有效的新手引導流程。",
+      "url": "https://www.youtube.com/watch?v=kouFJkcLKAQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "告別回呼",
+      "summary": "Dave Leeds 示範如何加上一層輕量的轉接程式碼，讓採用回呼的函式庫也能以協程呼叫。",
+      "url": "https://www.youtube.com/watch?v=Ii3wItuz1Po",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "透過測試打造穩健的應用程式：Android Developers Office Hours",
+      "summary": "Android Developers Office Hours 說明測試如何提升應用程式的穩健性與可靠性。",
+      "url": "https://www.youtube.com/watch?v=k3IldXfcDKc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose Multiplatform 新功能",
+      "summary": "Kotlin by JetBrains 介紹 Compose Multiplatform 的最新動態，包括 iOS 算繪、Web 功能與開發體驗的改進。",
+      "url": "https://www.youtube.com/watch?v=djrt5zsATtM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Sony 的 KMP 歷程：用 Kotlin Multiplatform 擴大 BLE 與硬體應用規模",
+      "summary": "Sergio Carrilho 回顧 Sony 的 6 年歷程，分享團隊如何以 KMP 和 Compose Multiplatform 推出以 BLE 為核心、供數百萬台裝置使用的應用程式。",
+      "url": "https://www.youtube.com/watch?v=VVf6txPZk3Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "打造智慧體驗：深入了解 AppFunctions（I/O Connect '26）",
+      "summary": "Ben Weiss 與 Jolanda Verhoef 深入介紹 AppFunctions，說明如何讓 AI 助理在 Android 上代使用者執行任務。",
+      "url": "https://www.youtube.com/watch?v=qtQMH8RBYIo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Media3 與 Gemini 進行創意影片剪輯",
+      "summary": "Kristina Simakova 與 Shahd AbuDaghash 示範如何結合 Gemini API 和 Jetpack Media3，在 Android 上自動完成創意影片剪輯。",
+      "url": "https://www.youtube.com/watch?v=UnDvXh7l85Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack XR 打造 3D 體驗（I/O Connect '26）",
+      "summary": "Dereck Bridié 介紹 Android XR 開發基礎，包括空間配置、3D 模型與空間影片。",
+      "url": "https://www.youtube.com/watch?v=OfgKsdp84hs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為下一代 Android 最佳化應用程式效能（I/O Connect '26）",
+      "summary": "因應 Android 17 更嚴格的記憶體限制，Android Developers 說明如何管理記憶體、減少應用程式的資源占用，並改善啟動效能。",
+      "url": "https://www.youtube.com/watch?v=4BlGtrTeCMU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "使用 Compose 新 API 打造自適應應用程式（I/O Connect '26）",
+      "summary": "Rob Orgiu 介紹 Compose 全新的 Grid、FlexBox 與 MediaQuery API，示範如何打造適用於各種裝置型態的自適應 UI。",
+      "url": "https://www.youtube.com/watch?v=RyO2H1VbqdM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 與 Gemini 為手錶、車載裝置與電視開發應用程式",
+      "summary": "Android Developers 說明如何運用 Jetpack Compose 和 Gemini，為 Wear OS、Android TV 與 Auto 設計各自適用的體驗。",
+      "url": "https://www.youtube.com/watch?v=ZtVQGkUKNAk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "搶先看 Declarative Gradle 的 Kotlin Ecosystem Plugin",
+      "summary": "Kotlin by JetBrains 預覽 Declarative Gradle 的 Kotlin Ecosystem Plugin，示範它如何簡化 Kotlin Multiplatform 的建置流程。",
+      "url": "https://www.youtube.com/watch?v=25Ngfn9Bhqc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Effective Kotlin 第 2 項：消除臨界區段",
+      "summary": "Marcin Moskała 說明消除臨界區段為何能讓並行執行的 Kotlin 程式碼更安全，也更容易維護。",
+      "url": "https://youtu.be/aK_UjKLW6dQ",
+      "sponsored": false
+    }
+  ]
+}

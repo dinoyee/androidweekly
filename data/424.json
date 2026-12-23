@@ -1,0 +1,203 @@
+{
+  "number": 424,
+  "date": "2020-07-26",
+  "href": "/issues/issue-424",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin/Native 記憶體管理發展藍圖",
+      "summary": "Kotlin/Native 現行的自動記憶體管理機制在並行處理上有所限制，團隊正在開發替代方案。既有程式碼仍可運作，也會持續獲得支援。",
+      "url": "https://blog.jetbrains.com/kotlin/2020/07/kotlin-native-memory-management-roadmap/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自訂 lint 規則",
+      "summary": "Anupam Singh 逐步示範如何建立自訂 lint 規則。",
+      "url": "https://medium.com/androidiots/androidiots-podcast-e18-custom-lints-349f0651d458",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "採用架構的最大好處",
+      "summary": "Rebecca Stockbridge 分享她認為採用特定架構風格最重要的好處。",
+      "url": "https://www.rstockbridge.dev/2020-07-20-architecture-consistency/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Vitals：深入探索冷啟動",
+      "summary": "本系列探討如何監控正式環境中 Android 應用程式的穩定性與效能。接下來幾篇文章中，Py 將探討如何監控冷啟動。",
+      "url": "https://dev.to/pyricau/android-vitals-diving-into-cold-start-waters-5hi6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dropbox 如何確保行動應用程式的分析資料可信",
+      "summary": "替功能加入使用者行為分析，看似簡單。Marianna Budnikova 說明實際執行時為何複雜得多。",
+      "url": "https://dropbox.tech/mobile/how-we-ensure-credible-analytics-on-dropbox-mobile-apps",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "整合 XNNPACK，加速 TensorFlow Lite",
+      "summary": "Marat Dukhan 宣布，Google 將 XNNPACK 函式庫整合進 TensorFlow Lite 後，浮點推論速度平均提升至原本的 2.3 倍。",
+      "url": "https://blog.tensorflow.org/2020/07/accelerating-tensorflow-lite-xnnpack-integration.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack App Startup 縮短啟動時間",
+      "summary": "啟動時間是所有應用程式的重要指標。Jetpack App Startup 函式庫提供簡單且高效的方式，可在應用程式啟動時初始化元件。",
+      "url": "https://android-developers.googleblog.com/2020/07/decrease-startup-time-with-jetpack-app.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在所有 Android 版本使用現代日期與時間 API（去除語法糖）",
+      "summary": "新版 Android Gradle plugin（v.4.0.0+）加入 Java 8+ API desugaring 支援。Bevan Steele 介紹這項功能如何讓舊版 Android 也能使用新的日期與時間 API。",
+      "url": "https://www.rockandnull.com/java-time-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Discord 如何簡化 Android 應用程式內的導覽",
+      "summary": "Donald Chen 介紹如何將新的導覽模式加入 Discord 應用程式。",
+      "url": "https://blog.discord.com/how-discord-made-android-in-app-navigation-easier-fbd904d12521",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Community Types 補足 Actions Builder 缺少的 System Entities",
+      "summary": "用過 Actions on Google 的新開發工具 Actions Builder，你可能會發現它的 System Entities 不如 DialogFlow 豐富。Denis Valášek 分享收錄這些定義的程式碼儲存庫。",
+      "url": "https://dev.to/denisvalasek/solving-missing-system-entities-in-actions-builder-community-types-1234",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "神祕的 SQLite 錯誤與解法",
+      "summary": "Alec Strong 介紹一個在 Android 30 出現的神祕錯誤。",
+      "url": "https://www.alecstrong.com/2020/07/sqlite-sdk-30/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Flow 實作 Android Model-View-Intent",
+      "summary": "Adam Hurwitz 深入分析多種 MVI 實作方式。",
+      "url": "https://proandroiddev.com/android-model-view-intent-with-kotlin-flow-ca5945316ec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Google I/O 應用程式遷移至 Hilt",
+      "summary": "Jose Alcérreca 分享團隊將 Google I/O 應用程式改用 Hilt 函式庫的經驗。",
+      "url": "https://medium.com/androiddevelopers/migrating-the-google-i-o-app-to-hilt-f3edf03affe5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Paging 3",
+      "summary": "Florina Muntenescu 宣布推出 Paging 3.0，目前版本為 alpha02。新版以 Kotlin 協同程式全面重寫，持續支援 Java，也加入開發者期待的功能。",
+      "url": "https://android-developers.googleblog.com/2020/07/getting-on-same-page-with-paging-3.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hilt 與 Dagger 註解速查表",
+      "summary": "Hilt 為專案中的每個 Android 類別提供容器，建立在應用程式中進行依賴注入（DI）的標準做法。這份速查表可快速查閱各種 Hilt 與 Dagger 註解的用途與用法。",
+      "url": "https://medium.com/androiddevelopers/hilt-and-dagger-annotations-cheat-sheet-9adea070e495",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "moko-errors",
+      "summary": "為 Android 與 iOS 的 Kotlin Multiplatform 開發提供自動例外處理。",
+      "url": "https://github.com/icerockdev/moko-errors",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "maskara",
+      "summary": "提供簡單的文字欄位格式化方式，不受輸入篩選器影響。",
+      "url": "https://github.com/santalu/maskara",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "aog-community-types",
+      "summary": "Community Types 收錄社群貢獻的開放型別，可搭配 Actions Builder 使用。",
+      "url": "https://github.com/DenisVCode/aog-community-types",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sunflower",
+      "summary": "這款園藝應用程式以 Android Jetpack 示範 Android 開發最佳實務。",
+      "url": "https://github.com/android/sunflower/?linkId=94528029",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "space-app",
+      "summary": "這款 Android 應用程式列出即將進行的火箭發射時程，並展示實際應用程式的架構。",
+      "url": "https://github.com/ValterKasper/space-app",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack 登上 GitHub",
+      "summary": "想查看 Jetpack 函式庫的原始碼或參與貢獻，也喜歡用 GitHub 嗎？Alan Viverette 宣布 Google 啟動新計畫，讓開發者能在熟悉的 GitHub 上參與 Jetpack 開發。",
+      "url": "https://medium.com/androiddevelopers/introducing-jetpack-on-github-c2c9f12e62a9",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 開發中發揮 Kotlin 的優勢",
+      "summary": "Nate Ebel 概述 Kotlin 在 Android 開發中的應用，探討現代 Android 開發採用的 Kotlin First 方針，以及如何善用 Kotlin。",
+      "url": "https://www.youtube.com/watch?v=-Yezh4oQjb8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：握住 Dagger 的 Hilt",
+      "summary": "本集 Chet 與 Romain 邀請 Jetpack 團隊的 Daniel Santiago 和 Dagger 團隊的 Eric Chang，一起聊 Hilt。",
+      "url": "http://androidbackstage.blogspot.com/2020/07/episode-145-grab-that-dagger-by-hilt.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "掌握 Navigation 導覽",
+      "summary": "Ian 介紹 Navigation 2.2 與 2.3 如何改進深層連結、新增回傳結果的 API 與導覽測試支援，並整合動態功能模組，讓常見任務與棘手情境都更容易處理。",
+      "url": "https://www.youtube.com/watch?v=09qjn706ITA&list=PLWz5rJ2EKKc9wZnLd8uWSK3VpnxS-Jjfo&index=6",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "One Shot：用 Shape Shifter 製作有意義的向量動畫",
+      "summary": "Garima Jain 在這場輕鬆的閃電演講中，示範如何讓設計師提供的單調 SVG 動起來，變成生動的動畫。",
+      "url": "https://www.youtube.com/watch?v=mU6x7CY1Moc&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 Android Performance Tuner",
+      "summary": "Android Performance Tuner 是 Android Game SDK 的新函式庫，可在 Android vitals 中查看遊戲效能分析。Dan Galpin 示範如何將它整合到遊戲中，並運用分析資料改善畫面細緻度與影格率。",
+      "url": "https://www.youtube.com/watch?index=3&v=9BHZY7F7lw8&linkId=94644884&list=PLWz5rJ2EKKc9UA3vUgdf-TUj5IRr3YWV9&app=desktop",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Hilt：Android 依賴注入",
+      "summary": "Hilt 是 Android 的依賴注入函式庫，可減少專案中手動注入依賴所需的樣板程式碼。Daniel 示範如何在應用程式中設定 Hilt、使用測試 API，並說明部分內部運作原理，呈現 Hilt 的優點。",
+      "url": "https://www.youtube.com/watch?v=B56oV3IHMxg&list=PLWz5rJ2EKKc9wZnLd8uWSK3VpnxS-Jjfo&index=3",
+      "sponsored": false
+    }
+  ]
+}

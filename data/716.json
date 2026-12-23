@@ -1,0 +1,133 @@
+{
+  "number": 716,
+  "date": "2026-03-01",
+  "href": "/issues/issue-716",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "一鍵發布白牌應用程式",
+      "summary": "以往每次發布白牌應用程式，都得重複相同步驟，登入、登出 Google Play Console 數十次。使用 Runway，在同一處操作一次就能全部發布。",
+      "url": "https://www.runway.team/use-case/white-label?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=feb-8-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Jetpack Compose 的實驗性 Styles API",
+      "summary": "Jaewoong Eum 探討實驗性的 Compose Styles API，說明如何以宣告式語法設定會隨互動改變的樣式，並運用自動動畫與高效率的 Modifier 失效處理機制。",
+      "url": "https://doveletter.dev/preview/articles/compose-styles",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用單元測試與 Koin 理解相依性注入",
+      "summary": "Tezov 透過觀察執行時解析相依項目的過程，探討 Koin 的實際運作方式。",
+      "url": "https://itnext.io/understanding-dependencies-injection-with-unit-tests-and-koin-04f4032f6bea",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Android Studio 裡最強的 AI 👊",
+      "summary": "寫程式的速度提升到 10x。只要交代 Firebender 製作完整畫面、推出功能或修正錯誤，就能看它代勞。Tinder、Adobe、Instacart 等公司的頂尖 Android 團隊都已實戰驗證。",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KMP 架構：選用純 Kotlin ViewModel 的理由",
+      "summary": "Fredrick Chibuzor Osuala 建議採用純 Kotlin ViewModel，由各平台管理作用域並封裝生命週期，讓 commonMain 保持獨立，也讓跨平台互通的行為更可預期。",
+      "url": "https://medium.com/@fredosuala/kmp-architecture-the-case-for-pure-kotlin-viewmodels-c85ce95499ee",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "給應用程式開發者的裝置端 RAG：嵌入向量、向量搜尋與延伸應用",
+      "summary": "Sasha Denisov 概述如何結合本機嵌入向量與向量搜尋，在裝置上實作 RAG。",
+      "url": "https://medium.com/google-developer-experts/on-device-rag-for-app-developers-embeddings-vector-search-and-beyond-47127e954c24",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "追查 Play Store 上難以重現的錯誤：R8、ART 驗證模式與 Firebase 初始化競態",
+      "summary": "Adit Lal 說明 Play Store 的 ART 驗證模式搭配 R8 完整模式時，可能觸發 Firebase 初始化競態。",
+      "url": "https://aditlal.dev/play-store-heisenbug-art-verify/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 與思考速度",
+      "summary": "Annyce Davis 探討 Compose 如何減輕認知負擔，加快除錯、預覽與測試。",
+      "url": "https://annycedavis.com/2026/02/jetpack-compose-and-the-speed-of-thinking.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 為 Large Content Viewer 加入導覽功能",
+      "summary": "Eevis Panula 為 Compose 的大型內容檢視器加入無障礙導覽。",
+      "url": "https://eevis.codes/blog/2026-02-28/adding-navigation-support-to-large-content-viewer-with-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Styles API：透過 8 個實作練習掌握宣告式樣式",
+      "summary": "Adit Lal 介紹 Compose 新的 Styles API，說明這個宣告式樣式層如何減少樣板程式碼。",
+      "url": "https://aditlal.dev/compose-styles/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣與 Android 開發相關的服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ProjectGuard",
+      "summary": "這款 Gradle 外掛程式可為專案的相依項目嚴格把關。",
+      "url": "https://github.com/rubensousa/ProjectGuard",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 17 第 2 個 Beta 版",
+      "summary": "Google 預覽 Android 17 Beta 2，重點包括新的系統挑選器、跨裝置接續功能，以及更嚴格的隱私保護。",
+      "url": "https://android-developers.googleblog.com/2026/02/the-second-beta-of-android-17.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "智慧作業系統：讓 AI 代理更能協助使用 Android 應用程式",
+      "summary": "Google 推出 AppFunctions 與 AI 驅動的 UI 自動化框架，讓 Gemini 等代理能探索 Android 應用程式提供的功能、呼叫功能並完成任務。",
+      "url": "https://android-developers.googleblog.com/2026/02/the-intelligent-os-making-ai-agents.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Flow API 入門",
+      "summary": "Dave Leeds 示範如何運用既有的集合與序列知識，輕鬆上手 Flow。",
+      "url": "https://www.youtube.com/watch?v=6dOXCV_8nEI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Nav3 中返回上一頁並回傳結果",
+      "summary": "Jov Mit 示範如何使用 Navigation 3，在返回上一頁時回傳結果。",
+      "url": "https://www.youtube.com/watch?v=V8iaROVm-eU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "資深開發者為 Jetpack Compose 狀態管理方式評級",
+      "summary": "Philipp Lackner 逐一介紹 Jetpack Compose 最常見的 5 種狀態管理方式，並以 S 級到 F 級評比。",
+      "url": "https://www.youtube.com/watch?v=Zwmcr6duzhY",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "KotlinConf'26 完整議程與講者名單",
+      "summary": "查看 KotlinConf’26 完整議程與講者陣容，探索主題演講、工作坊與業界專家帶領的實作場次。規劃行程、收藏必聽演講，準備展開一趟充滿啟發的 Kotlin 之旅！",
+      "url": "https://kotl.in/d2sgll",
+      "sponsored": false
+    }
+  ]
+}

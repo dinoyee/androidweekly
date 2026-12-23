@@ -1,0 +1,98 @@
+{
+  "number": 708,
+  "date": "2026-01-04",
+  "href": "/issues/issue-708",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Android Studio 裡最強大的 AI 👊",
+      "summary": "寫程式快 10 倍。告訴 Firebender 你要建立什麼畫面、推出什麼功能，或修正哪個錯誤，就能看它幫你完成。Tinder、Adobe、Instacart 等公司的頂尖 Android 團隊都已實戰驗證。",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 15 升級日記：遷移至目標 SDK 35 的挑戰",
+      "summary": "Azizkhuja Khujaev 分享遷移至 Android 15（API 35）的實務經驗，包括將目標設為 SDK 35 後遇到的行為變更，以及如何修正特定裝置與佈景主題下才出現的 UI 問題。",
+      "url": "https://medium.com/@azizkhadjaev/android-15-upgrade-diary-target-sdk-35-migration-challenges-088b3fef4d6e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "有條不紊地導入 Kotlin Multiplatform",
+      "summary": "Santiago Mattiauda 透過系列文章，分享如何順利導入 Kotlin Multiplatform。",
+      "url": "https://medium.com/@santimattius/list/adopting-kotlin-multiplatform-without-chaos-1e20a7c2c25c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不只共用邏輯：如何用 Kotlin Multiplatform 打造白牌 App",
+      "summary": "Anmol Verma 說明如何採用由設定驅動的 Kotlin Multiplatform 架構，讓白牌 App 共用約 70% 的程式碼，同時保留 Jetpack Compose 與 SwiftUI 的原生繪製方式。",
+      "url": "https://medium.com/@oianmol/beyond-shared-logic-building-a-whitelabel-app-with-kotlin-multiplatform-d220a0b196b2?postPublishedType=initial",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose Multiplatform 搭配使用 ViewModel 與 Navigation 3",
+      "summary": "Efe Budak 示範如何在 Compose Multiplatform 中搭配 ViewModel 與 Navigation 3，跨導覽目的地共用並管理 UI 狀態。",
+      "url": "https://efebu.medium.com/viewmodel-with-navigation-3-in-compose-multiplatform-300cc7dd58a8?sk=17fbc2cefdbfd85962243dcc3659fa26",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "週曆年：Java 日期格式用 YYYY 取代 yyyy 會怎樣？",
+      "summary": "Todd Ginsberg 說明為何在 Java 中誤用代表週曆年的 YYYY，會讓格式化後的日期出錯，以及如何修正並避免誤用。",
+      "url": "https://todd.ginsberg.com/post/java/beware-of-week-year/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的各種節點類型",
+      "summary": "Wolfram Rittmeyer 介紹 Compose 的主要節點類型，說明這些節點如何構成並支撐 Jetpack Compose 內部的 UI 樹。",
+      "url": "https://www.grokkingandroid.com/the-different-node-types-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 FunctionGemma 在裝置端呼叫函式",
+      "summary": "Sasha Denisov 示範 FunctionGemma 如何讓裝置端 AI 代理有效率地將自然語言轉為函式呼叫，供行動與網頁應用程式使用。",
+      "url": "https://medium.com/google-developer-experts/on-device-function-calling-with-functiongemma-39f7407e5d83",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣與 Android 開發相關的服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "到了 2026 年，原生 Android 開發還重要嗎？",
+      "summary": "Philipp Lackner 分享他對當前科技業就業困境的看法，並針對下一步的職涯方向提出明確建議。",
+      "url": "https://www.youtube.com/watch?v=fPm4yGATPDM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "將 Androidify 帶到 Wear OS",
+      "summary": "了解如何直接從 Android App 建立個人化的 Wear OS 錶面。",
+      "url": "https://www.youtube.com/watch?v=JgsPXZIKInw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Uber App 即時地圖背後的巧妙設計",
+      "summary": "Philipp Lackner 深入解析 Uber App 與後端如何協同運作，在串流傳輸數百萬筆駕駛與乘客即時位置資料的同時，維持 App 運作流暢。",
+      "url": "https://www.youtube.com/watch?v=gHIs0Mdow8M",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "從 700+ 期 Android Weekly 看開發趨勢",
+      "summary": "Carmen Alvarez 以 700 期 Android Weekly 為素材，呈現 Android 生態系對 RxJava 與 Jetpack Compose 的關注度在 13 年間如何變化。",
+      "url": "https://medium.com/@ms.carmen.alvarez/a-13-year-evolution-of-android-what-700-android-weekly-newsletters-reveal-about-rxjava-compose-cd3125ef6b21",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "number": 557,
+  "date": "2023-02-12",
+  "href": "/issues/issue-557",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Generic Variance Modifiers",
+      "summary": "Marcin Moskała digs into the details to help you better understand Kotlin's variance modifiers.",
+      "url": "https://kt.academy/article/ak-variance",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android In-App Subscriptions Made Easy",
+      "summary": "RevenueCat provides a backend and a wrapper around Apple's StoreKit and Google Play Billing to make implementing and managing in-app purchases and subscriptions easy. Integrate in minutes. Try for free.",
+      "url": "https://www.revenuecat.com?utm_source=android_weekly&utm_medium=paid&utm_campaign=feb_2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Space Hoisting: Should I use the padding Modifier or the Spacer composable?",
+      "summary": "In this blog post, Vinay Gaba explores the usage of padding Modifier and Spacer composable function in Jetpack Compose",
+      "url": "https://www.jetpackcompose.app/articles/space-hoisting-should-I-use-the-padding-modifier-or-the-spacer-composable",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose phases",
+      "summary": "In this article, Jolanda Verhoef helps create a mental model of how those APIs actually transform data into UI.",
+      "url": "https://medium.com/androiddevelopers/compose-phases-7fe6630ea037",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Share Android App Links with the Sharesheet",
+      "summary": "Sharing links to content inside of your application is an important action in Android. Summers Pittman shows how to do this in your Android app.",
+      "url": "https://medium.com/androiddevelopers/share-android-app-links-with-the-sharesheet-d04605df3f3a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introduction to Class Delegation",
+      "summary": "Dave Leeds covers everything there is to know about a powerful feature of Kotlin: Delegation.",
+      "url": "https://typealias.com/start/kotlin-delegation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Implement Continuous Deployment (CD) for Android With Azure",
+      "summary": "Miguel continues the series, showing how to automate the process of uploading an Android app to Firebase App Distribution for a QA team or to the Play Store for users.",
+      "url": "https://molidevwrites.com/how-to-implement-continuous-deployment-cd-for-android-with-azure/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Interface Naming Conventions",
+      "summary": "Adam McNeilly examines a special case of naming conventions: interfaces. This is because we not only have to name an interface, but we need to decide how to name the implementations as well.",
+      "url": "https://androiddev.blog/interface-naming-conventions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animated Counter in Jetpack Compose",
+      "summary": "In this article, sinasamaki creates a counter that animates when changed. The numbers will slide from up when increasing and from down while decreasing.",
+      "url": "https://www.sinasamaki.com/animated-counter/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose: A use case for view interop migration strategy",
+      "summary": "Jigar Brahmbhatt shares a case study in porting a screen to use Jetpack Compose in a production app.",
+      "url": "https://touchlab.co/jetpack-compose-a-use-case-for-view-interop-migration-strategy/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Keep your app from failing in a 64-bit-only Android phone",
+      "summary": "Ivan Memruk warns what to look out for as 64-bit-only devices become more mainstream.",
+      "url": "https://mindtherobot.com/blog/862/keep-your-app-from-failing-in-a-64-bit-only-android-phone/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Random Musings on the Android 14 Developer Preview 1",
+      "summary": "Mark Murphy rummages through the API differences report, the high-level overviews, and even the release blog post, to see if there are things that warrant more attention from developers",
+      "url": "https://commonsware.com/blog/2023/02/11/random-musings-android-14-dp1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Top 3 Challenges After Becoming an Engineering Manager",
+      "summary": "Magda Miu provides insights and recommendations on overcoming the challenges faced after taking on a new role as an Engineering Manager.",
+      "url": "https://magdamiu.com/2023/02/11/top-3-challenges-after-becoming-an-engineering-manager/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Everything you need to know about Side Effects in Compose",
+      "summary": "Alex Styl describes why side effect composables are important, what happens if you don't use them and what options there are so that you know what to use for each use case.",
+      "url": "https://www.composables.co/blog/side-effects",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Library Compatibility and PUBLIC API management",
+      "summary": "Pooja Shaji writes an article for all you library developers out there, with a tool that will help you maintain your library's compatibility between version updates.",
+      "url": "https://proandroiddev.com/android-library-compatibility-and-public-api-management-with-binary-compatibility-validator-971762957594",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Rebranding Londroid",
+      "summary": "Londroid is the oldest Android community meetup in London, going strong for 15 years. Ollie Strang writes about how the design and branding have been updated.",
+      "url": "https://novoda.com/blog/2023/02/02/rebranding-londroid/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Test Automation Engineer (Remote)",
+      "summary": "About the role We’re looking for an outstanding engineer to play a key role in scaling our testing process by automating our manual test suite and enabling our development teams to release faster with confidence. You’ll also have a strong QA mindset with a clear understanding of which user flows are",
+      "url": "https://www.komoot.com/jobs/523F75CD5C/android-test-automation-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kommute",
+      "summary": "Monitor your android apps network traffic for debugging",
+      "url": "https://github.com/snappdevelopment/Kommute",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-lints",
+      "summary": "This repository contains a collection of custom Android lint checks for Jetpack Compose, mostly ported from the original twitter/compose-rules project.",
+      "url": "https://slackhq.github.io/compose-lints/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-rules",
+      "summary": "A fork of the Twitter Jetpack Compose Rules by its original maintainer, this is a set of custom ktlint rules to ensure that your composables don't fall into common pitfalls, that might be easy to miss in code reviews.",
+      "url": "https://github.com/mrmans0n/compose-rules",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The K2 Compiler is going stable in Kotlin 2.0",
+      "summary": "JetBrains has been working on a new frontend for the Kotlin compiler (code-named “K2”) for quite a while. Roman Elizarov announces when the new compiler is going stable.",
+      "url": "https://blog.jetbrains.com/kotlin/2023/02/k2-kotlin-2-0/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Update Regarding Kotlin/Native Targets",
+      "summary": "Ekaterina Petrova shares some more details on Kotlin/Native's support of many targets thanks to its LLVM backend – 27 as of 1.8.0, to be exact!",
+      "url": "https://blog.jetbrains.com/kotlin/2023/02/update-regarding-kotlin-native-targets/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Sign-in solutions and passkeys with Android's new Credential Manager",
+      "summary": "Google announced the alpha release of Credential Manager, a new Jetpack API that allows app developers to simplify their users' authentication journey, while also increasing security with support of passkeys.",
+      "url": "https://android-developers.googleblog.com/2023/02/bringing-together-sign-in-solutions-and-passkeys-android-new-credential-manager.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Hundreds of thousands of developers are learning Jetpack Compose",
+      "summary": "Google had great success with Compose Camp, an Android meetup series where developers were able to learn Jetpack Compose, network with peers, and work on hands-on coding projects together",
+      "url": "https://android-developers.googleblog.com/2023/02/hundreds-of-thousands-of-developers-are-learning-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The first developer preview of Android 14",
+      "summary": "Google has released the first Developer Preview of Android 14, which continues its work to improve productivity as developers, along with enhancements to performance, privacy, security, and user customization.",
+      "url": "https://android-developers.googleblog.com/2023/02/first-developer-preview-android14.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin onboarding survey",
+      "summary": "JetBrains would like to learn from Kotlin newcomers about their experience and satisfaction with our learning materials in this short 15-minute survey.",
+      "url": "https://surveys.jetbrains.com/s3/kotlin-onboarding-tw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Worldwide January 2023",
+      "summary": "Playlist of all the presentations from Android Worldwide January 2023",
+      "url": "https://www.youtube.com/playlist?list=PLjQD4n5Df70EaU9HRznSmV9CuT4bx1_VV",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "From data to UI: Compose phases",
+      "summary": "Learn how Jetpack Compose transforms data into UI in this second episode of the Compose Layouts and Modifiers MAD Skills series!",
+      "url": "https://www.youtube.com/watch?v=0yK7KoruhSM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#WeArePlay | Valentin | Gronda | Austria",
+      "summary": "Meet Valentin from Innsbruck, Austria. He co-founded Gronda, a place where chefs can share their recipes and bring the world’s culinary knowledge into the pocket of foodies everywhere.",
+      "url": "https://www.youtube.com/watch?v=cQ-8zxORYHo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Permanent, temporary, and situational disabilities",
+      "summary": "Create apps that are accessible for all users, regardless of their permanent, temporary or situational disabilities",
+      "url": "https://www.youtube.com/watch?v=QcJhQnRyysM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android app performance with Perfetto",
+      "summary": "In this episode, Ivan Morgillo and Sebastiano Poggi learn about the Perfetto library. They talked about performance with Rahul Ravikumar and tried Perfetto on the Mastodon Tusky app.",
+      "url": "https://www.youtube.com/watch?v=YEX26m89fco",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Custom store listings in Google Play",
+      "summary": "In this video, Robert will show all the ways you can use custom store listings to boost conversions and reach more users for your app.",
+      "url": "https://www.youtube.com/watch?v=cdMwZF5b1kg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Flow for Android Development Crash Course",
+      "summary": "In this crash course, Lukas Lechner teaches the basics of using Kotlin Flows in Android Applications.",
+      "url": "https://www.youtube.com/watch?v=3GFOWrlrivA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Storing Esports Statistics With SqlDelight",
+      "summary": "Adam McNeilly's live stream where he implements support for storing match statistics in a local SqlDelight database in a KMM application.",
+      "url": "https://www.youtube.com/watch?v=NBRNa1rtRSA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose | Implementing a LazyColumn / RecyclerView | Part I",
+      "summary": "In this series of videos, Waseef Akhtar explores how easy it is to create a list of items using LazyColumn by creating a simple Puppy Adoption App.",
+      "url": "https://www.youtube.com/watch?v=_G0ndJLbaJI",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "We followed thousands of Android developers to the Android dev Mastodon server. So if you are on Mastodon, say hello 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

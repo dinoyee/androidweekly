@@ -1,0 +1,112 @@
+{
+  "number": 80,
+  "date": "2013-12-06",
+  "href": "/issues/issue-80",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發技巧：讓 Android ListView 捲動更流暢",
+      "summary": "對 Android 開發者而言，讓 ListView 捲動流暢是門難以掌握的技巧。本文整理了幾項簡單原則。",
+      "url": "http://nickbradbury.com/2013/12/05/un-jank-your-android-listview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Android 應用程式交叉編譯為 HTML5",
+      "summary": "舊金山州立大學副教授 Arno Puder 在這場演講中介紹如何運用 XMLVM 與 Emscripten 兩個開放原始碼專案，將部分以 Java 開發的 Android 應用程式交叉編譯成純 HTML5。",
+      "url": "https://air.mozilla.org/cross-compiling-android-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "企業規模的實機測試自動化",
+      "summary": "Russell Collins 過去 3 年的工作包括建置裝置測試實驗室、部署 Jenkins CI 系統，以及向各產品團隊推廣這套系統。",
+      "url": "http://everybodytests.blogspot.com/2013/11/enterprise-scale-live-device-test.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "舊版 WebView 與 Chromium WebView 效能比較",
+      "summary": "Tim Roes 對 4.4 KitKat 中以 Chrome 為基礎的新版 WebView 進行效能測試。",
+      "url": "https://www.timroes.de/2013/11/23/old-webview-vs-chromium-webview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "轉場動畫：第 4 篇",
+      "summary": "在系列完結篇中，Mark Allison 探討 ChangeBounds 轉場受限的原因，以及幾種可能的替代做法。",
+      "url": "http://blog.stylingandroid.com/archives/2191",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 Scala 搭配 RxJava，太棒了！",
+      "summary": "Charles Monge 探討如何用 Scala 開發 Android 應用程式時運用 RxJava。",
+      "url": "http://pommedeterresautee.blogspot.com/2013/11/rxjava-on-android-with-scala-awesome.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "SFX Entertainment 與 Arc90 徵 Android 開發者",
+      "summary": "SFX Entertainment 與 Arc90 誠徵 Android 開發者，一起設計並打造全新的音樂平台。你也有機會參與 iOS、網站、設計、Clojure 服務與資料科學等工作。工作地點為紐約，歡迎遠端工作。請來信 brianb@arc90.com。",
+      "url": "http://arc90.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Eventbrite 徵資深 Android 行動工程師",
+      "summary": "我們正在打造改變龐大產業的平台與工具，誠徵行動工程師加入團隊，開發創新的 Android 應用程式。熟悉用戶端 Java 與 Android SDK，且有紮實經驗嗎？歡迎聊聊。工作地點為美國加州舊金山。",
+      "url": "https://hire.jobvite.com/j?cj=okioXfwH&s=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Gradle 入門專案",
+      "summary": "Ravindra Kumar 建立了 Android 入門範例專案，示範如何整合多種工具：用 Gradle 自動化建置，以 Android Testing Framework、Robotium、Roboelectric（JUnit、Instrumentation）進行測試，並用 TravisCI 持續整合。",
+      "url": "https://github.com/ravidsrk/AndroidGradleStarter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Sprinkles",
+      "summary": "Sprinkles 可減少 Android 應用程式操作資料庫時所需的樣板程式碼，讓 SQL 處理它擅長的複雜查詢。它能協助新增、更新與刪除模型，也能代勞將游標資料轉成模型的繁瑣工作。Sprinkles 持續支援 Android 2.3 以上版本，在更舊的版本上應該也能運作。",
+      "url": "https://github.com/emilsjolander/sprinkles",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ADD 為你在 2014 年再度登場！",
+      "summary": "Android Developer Days 將於 2014 年 5 月 16、17 日在土耳其安卡拉舉行，帶領與會者拓展視野。本屆同樣免費，歡迎所有人參加，現已開放徵稿。",
+      "url": "http://www.androiddeveloperdays.com/add-is-reloading-not-only-for-2014-but-also-for-you/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "適合 Android 部落格的 WordPress 佈景主題",
+      "summary": "這款美觀的 WordPress 佈景主題可供個人免費使用，適合用在你的 Android 開發部落格。",
+      "url": "http://www.themeshock.com/android-wordpress-theme/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 0.3.7 發布",
+      "summary": "實驗性「Direct Gradle Invocation」模式現已成為預設。新版改善錯誤診斷、SDK 管理與 RTL 支援，提供版面配置算繪沙箱，新增可用來加入自訂 View、Service、BroadcastReceiver、Fragment、Daydream 等元件的範本，以及多項 Lint 檢查。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudio037released",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Android 測試",
+      "summary": "AppThwack 的 Trent Peterson 帶你認識 Android 測試，梳理自動化策略與測試工具。",
+      "url": "https://www.youtube.com/watch?v=Od9l-OGAXC8",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "mdevcon 徵求 Android 技術講者",
+      "summary": "年度行動開發者大會 mdevcon 正在徵求 Android 技術演講，投稿截止日為 12 月 22 日。獲選講者可參與整場大會，主辦單位也會負擔住宿及前往阿姆斯特丹的旅費。我們還要送 Android Weekly 讀者一張大會單日票！在社群媒體上分享本週報、mdevcon 或這次抽獎活動，再將貼文連結寄到 team@mdevcon.com，即可參加抽獎。",
+      "url": "http://mdevcon.com/posts/2013/10/17/call-for-papers-2014/",
+      "sponsored": false
+    }
+  ]
+}

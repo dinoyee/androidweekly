@@ -1,0 +1,196 @@
+{
+  "number": 199,
+  "date": "2016-04-03",
+  "href": "/issues/issue-199",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android N：升級版通知功能登場",
+      "summary": "Joe Birch 深入介紹通知 API 的幾項新功能，以及如何在 Android 應用程式中實作。",
+      "url": "https://medium.com/@hitherejoe/android-n-introducing-upgraded-notifications-d4dd98a7ca92#.xc4dkidsk",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Repository 設計模式",
+      "summary": "本文示範如何在本機 SQLite 資料儲存機制之上建立抽象層。",
+      "url": "https://medium.com/@krzychukosobudzki/repository-design-pattern-bc490b256006#.m3r5x887g",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓應用程式支援 Android N 多視窗的 5 個技巧",
+      "summary": "Ian Lake 分享 5 個技巧，幫你為 Android N 推出後的多視窗模式做好準備。",
+      "url": "https://medium.com/google-developers/5-tips-for-preparing-for-multi-window-in-android-n-7bed803dda64#.5992zk52c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Tasks 把工作項目帶進 IDE",
+      "summary": "本週技巧介紹 JetBrains IDE 中一項較少人知道的功能，可減少在工作項目與對應分支之間來回切換的步驟。在 IDE 的 Tasks & Contexts 選單中，就能定義及切換工作項目。",
+      "url": "https://medium.com/sebs-top-tips/use-tasks-to-bring-the-stories-to-you-android-studio-protip-5-7458380439d0#.ebxfnivrg",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxAndroidBLE：開發 Bluetooth Low Energy 功能的強大工具",
+      "summary": "Pawel Urban 介紹 RxAndroidBle，幫你解決 Android 上棘手的 Bluetooth Low Energy 開發問題。它以 RxJava 為基礎，將複雜的 API 封裝成易用的反應式 Observable。",
+      "url": "https://www.polidea.com/blog/RxAndroidBLE_the_most_Simple_way_to_code_Bluetooth_Low_Energy_devices/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "換個方式組織 Android 專案",
+      "summary": "如果每個畫面都有大量版面配置、Drawable 與尺寸資源，可以為各畫面建立獨立的資源資料夾。",
+      "url": "https://medium.com/google-developer-experts/android-project-structure-alternative-way-29ce766682f0#.3zbqvb9ti",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AutoValue 入門",
+      "summary": "在 Java 中實作值型別相當繁瑣。Google 的 AutoValue 函式庫能簡化這項工作，這次眾所期待的更新也加入了擴充機制，讓用法更有彈性。",
+      "url": "http://ryanharter.com/blog/2016/03/22/autovalue/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 撰寫 Android 測試",
+      "summary": "許多開發者看好 Kotlin 在 Android 上的前景，但並非人人都準備好冒險用新語言撰寫正式上線的程式碼。如果先只用 Kotlin 寫測試呢？",
+      "url": "https://medium.com/@sergii/using-kotlin-for-tests-in-android-6d4a0c818776#.s6a3df1i0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 Android 發展計畫",
+      "summary": "JetBrains 會在接下來幾個版本（1.0.X）持續改進工具鏈與函式庫，目前聚焦三個方向：加快開發流程、縮小執行階段函式庫，以及提供更完整的工具支援。",
+      "url": "http://blog.jetbrains.com/kotlin/2016/03/kotlins-android-roadmap/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Something O’Clock 第 1 篇",
+      "summary": "Mark Allison 展開新系列，介紹他為 4 月 1 日推出的錶面是怎麼做出來的。系列涵蓋 3 個部分：Wear 裝置上的應用程式、手機端的配套應用程式，以及存放共用程式碼與資源的函式庫。",
+      "url": "https://blog.stylingandroid.com/something-oclock-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jack 與 Jill 的另一面",
+      "summary": "Pavel Dudka 整理他對 Android 新工具鏈 Jack & Jill 的看法與疑慮。",
+      "url": "http://trickyandroid.com/the-dark-world-of-jack-and-jill/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Presenter 不需要生命週期事件",
+      "summary": "Hannes Dorfmann 認為 Presenter 不需要生命週期回呼方法，並在文中說明原因。",
+      "url": "http://hannesdorfmann.com/android/presenters-dont-need-lifecycle",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired：Android 開發者的求職平台",
+      "summary": "Android 開發者正搶手，何不讓企業主動找你？在 Hired 上，只要填寫 1 份申請，就能收到 Uber、Stripe、Facebook 等公司的 5+ 份工作邀約。立即加入 Hired，找到工作還可獲得 1k 獎金！",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "行動裝置使用者體驗中的動畫設計",
+      "summary": "精心設計的動畫讓人感受到使用體驗的細膩之處。在以使用者為核心的設計中，使用者注意到這些動畫時，也會感到愉悅。",
+      "url": "https://uxplanet.org/animation-in-mobile-ux-design-93263dc6c5f4#.8oj08366n",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Apple Android 應用程式 QA 工程師（38181776）",
+      "summary": "在 Apple，改變世界是日常工作。熱愛創新的人可以在這裡把興趣變成職業。工作需要全心投入，福利也很豐富。Apple 的產品品質享譽全球，我們需要你協助 Android 應用程式維持同樣的高標準。",
+      "url": "https://ars2.equest.com/?response_id=5b136eb36cf3a0f4dab3b33c81035a11",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Apple Android 應用程式軟體工程師（41632321）",
+      "summary": "在 Apple，改變世界是日常工作。熱愛創新的人可以在這裡把興趣變成職業。工作需要全心投入，福利也很豐富。在這裡，好點子很快就能化為出色的產品、服務與顧客體驗。想像一下，你能實現什麼？",
+      "url": "https://ars2.equest.com/?response_id=6c106dbdbb26bece33274d74492e4144",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "行動應用程式開發者",
+      "summary": "Khan Academy 致力於讓每個人無論身在何處，都能免費接受世界級教育。到 http://khan.co/ka_stories 看看你能帶來的影響，並加入團隊，運用 RxJava、Dagger、Retrofit 等最新 Android 技術開發應用程式，提供免費的優質學習內容。",
+      "url": "http://grnh.se/2cmief",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Yelp 協助世界各地的消費者找到優質在地商家。我們招募各種資歷的 Android 開發者，歡迎樂於為數百萬人打造愉快使用體驗、也願意主動為產品負責的你。",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-architecture",
+      "summary": "Android Architecture Blueprints 示範解決常見應用程式開發問題的不同做法。Google 在這個專案中以不同架構概念與工具，實作同一個應用程式。",
+      "url": "https://github.com/googlesamples/android-architecture",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxAndroidBLE",
+      "summary": "RxAndroidBle 能簡化 Android 上棘手的 Bluetooth Low Energy 開發工作。它以 RxJava 為基礎，將複雜的 API 封裝成易用的反應式 Observable。",
+      "url": "http://polidea.github.io/RxAndroidBle/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AboutLibraries",
+      "summary": "AboutLibraries 讓你輕鬆在應用程式中建立 Fragment 或 Activity，列出使用到的開源函式庫，也可以加上「關於本應用程式」區塊。",
+      "url": "http://mikepenz.github.io/AboutLibraries/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Xtendroid",
+      "summary": "Xtendroid 是 Android 專用的領域特定語言（DSL），可減少樣板程式碼，並提供開發工具支援。在 Eclipse 和 IntelliJ／Android Studio 中都能使用程式碼自動完成、除錯等功能。",
+      "url": "https://github.com/tobykurien/Xtendroid",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon SF 專題演講：Android 開發現況",
+      "summary": "Chet Haase 與 Romain Guy 在 Droidcon SF 2016 的專題演講。",
+      "url": "https://www.youtube.com/watch?v=IL50oWdgfNY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 GDE Annyce Davis 聊 Gradle",
+      "summary": "本集團隊與 Annyce Davis 聊 Gradle，從 Android 建置系統的基礎談起，也分享幾個縮短建置時間的技巧。",
+      "url": "http://fragmentedpodcast.com/episodes/33/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Lisa Neigut",
+      "summary": "Android Dialogs 終於有一集專談 Dialog！Lisa Neigut 分享她如何用 Dialog 讓焦點落在文字輸入上，以及將 Dialog 疊放在畫面指定位置的兩個技巧。",
+      "url": "https://www.youtube.com/watch?v=MZlxgCh-Zks&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 46: Softwear",
+      "summary": "本集 Tor 與 Chet* 訪問倫敦 Android Wear 團隊的 Zak Cohen，聊他在錶面、圖形方面的工作，以及參與過的其他 Android 專案。",
+      "url": "http://androidbackstage.blogspot.com/2016/03/episode-46-softwear.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29&utm_content=FeedBurner",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "RxJava 常見錯誤",
+      "summary": "RxJava 是個強大的框架，但開發者入門時經常遇到一些共通問題。Dan Lew 整理了使用 RxJava 時的常見錯誤與最佳實務。",
+      "url": "https://www.youtube.com/watch?v=QdmkXL7XikQ&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "number": 638,
+  "date": "2024-09-01",
+  "href": "/issues/issue-638",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動銀行 App 光靠安全 SDK 還不夠",
+      "summary": "你的行動銀行 App 真的安全嗎？只依賴安全 SDK，往往會讓防護出現缺口，使 App 暴露在風險中。這場線上研討會將分享全面保護行動銀行 App 的具體做法。立即報名。",
+      "url": "https://hubs.la/Q02KMDRv0",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 打造精準到像素的 UI",
+      "summary": "Mohitsoni 示範如何在 Jetpack Compose 中使用 aDp 函式庫，為各種裝置規格打造精準到像素的 UI。",
+      "url": "https://proandroiddev.com/creating-pixel-perfect-ui-with-jetpack-compose-17376455f16b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 與 collectAsLazyPagingItems",
+      "summary": "Dobri Kostadinov 探討如何在 Jetpack Compose 中使用 LazyColumn 有效率地管理大型資料集。",
+      "url": "https://proandroiddev.com/jetpack-compose-and-collectaslazypagingitems-a6c9adbf1a81",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Credential Manager 實作 Google 登入",
+      "summary": "Siva Ganesh Kantamani 示範如何使用最新的 Credential Manager API，透過 Google 登入驗證使用者身分。",
+      "url": "https://proandroiddev.com/google-sign-in-with-credential-manager-c54762376170",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gemma2 教學：用 Genkit 在本機開發 LLM 應用",
+      "summary": "Google 於 2024 年 6 月推出開源 LLM Gemma2。本文介紹如何使用 Firebase Genkit 向 Gemma2 發送請求。",
+      "url": "https://medium.com/firebase-developers/how-to-develop-using-the-gemma2-model-in-genkit-085f22ce68f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform App 從開發到上架",
+      "summary": "Zac Sweers 分享今年夏天從零開發一款 Kotlin Multiplatform 練手小 App 的心得。",
+      "url": "https://www.zacsweers.dev/writing-a-kotlin-multiplatform-app-from-start-to-store/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "String、StringBuffer 與 StringBuilder 的比較",
+      "summary": "Amit Shekhar 介紹 String、StringBuffer 與 StringBuilder。",
+      "url": "https://outcomeschool.com/blog/string-vs-stringbuffer-vs-stringbuilder",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Multiplatform 與原生 App 的未來",
+      "summary": "Kevin Galligan 說明為什麼值得用 Kotlin Multiplatform 和 Compose Multiplatform 建置原生 App。",
+      "url": "https://touchlab.co/cmp-and-the-future",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutine 測試：不會結束的測試與 backgroundScope",
+      "summary": "Kaushik Gopal 延續系列文章，介紹使用 Coroutines 時如何撰寫測試。",
+      "url": "https://kau.sh/blog/coroutine-testing-backgroundscope/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "初始資料該在 LaunchedEffect 還是 ViewModel 載入？",
+      "summary": "Jaewoong Eum 深入探討該在 composable 函式還是 ViewModel 中載入初始資料。",
+      "url": "https://skydoves.medium.com/loading-initial-data-in-launchedeffect-vs-viewmodel-f1747c20ce62",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "避免 Android App 意外排除裝置",
+      "summary": "Mike Yerou 透過實例示範如何使用 Android Studio 的 Merged Manifest 檢視畫面，診斷 AndroidManifest.xml 相關問題。",
+      "url": "https://www.paleblueapps.com/rockandnull/avoiding-unintentional-device-exclusion-android-app-releases/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Jetpack Compose 的主題配色",
+      "summary": "Stefano Natali 分享在 Compose App 中定義及管理色彩的最佳實務。",
+      "url": "https://proandroiddev.com/mastering-color-theming-in-jetpack-compose-a4ac53b9b7b5",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "aDp",
+      "summary": "這個 Jetpack Compose 函式庫可解決相同程式碼在不同 Android 裝置上呈現的 UI 差異。",
+      "url": "https://github.com/mohitsoni48/aDp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kopy",
+      "summary": "讓 Kotlin 巢狀物件的複製更簡單。",
+      "url": "https://github.com/JavierSegoviaCordoba/kopy",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "深入了解 Made by Google 最新消息",
+      "summary": "Google 已在 YouTube 和 developer.android.com 推出夏季特輯 #TheAndroidShow，逐一介紹本月 Made by Google 活動發表的消息。",
+      "url": "https://android-developers.googleblog.com/2024/08/tas24-recap.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Koala Feature Drop 穩定版登場！",
+      "summary": "Google 宣布推出 Android Studio Koala Feature Drop（2024.1.2）穩定版！",
+      "url": "https://android-developers.googleblog.com/2024/08/android-studio-koala-feature-drop-is-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KMMBridge 1.0 發布",
+      "summary": "KMMBridge 可協助你將 Kotlin Multiplatform 專案發布為 iOS XCFramework 二進位檔。這個版本以 Swift Package Manager（SPM）為重點，簡化了 KMMBridge 的設定與使用方式。",
+      "url": "https://touchlab.co/kmmbridge-v1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "IBM 推出 iOS 與 Android 行動 App 開發者專業證書",
+      "summary": "IBM 的 iOS 與 Android 行動 App 開發者專業證書提供深入訓練，涵蓋軟體工程基礎、使用者介面（UI）與使用者體驗（UX）設計，以及前後端開發工具。",
+      "url": "https://www.ibm.com/blogs/ibm-training/announcing-the-ios-and-android-mobile-app-developer-professional-certificate-from-ibm-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 在 2.0 之後的發展",
+      "summary": "了解 Kotlin 在 2.0 版之後的發展與未來方向。",
+      "url": "https://www.youtube.com/watch?v=55NL0vnjjJg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 技巧：著色器",
+      "summary": "深入了解如何在 Jetpack Compose 中搭配使用著色器與算繪效果，並將效果套用到整個 UI。",
+      "url": "https://www.youtube.com/watch?v=wJx7EhGaDow",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Spotless 自動整理程式碼！",
+      "summary": "Charfaoui Younes 示範如何設定及使用 Spotless 外掛程式，修正 Android 專案中的 lint 與格式問題。",
+      "url": "https://www.youtube.com/watch?v=3qz1SSCLgKw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Ketch：Android 檔案下載管理的整合方案",
+      "summary": "認識 Ketch，了解它如何整合 Android 的檔案下載管理。",
+      "url": "https://www.youtube.com/watch?v=HJUgGHPX1U8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Himanshu Singh 聊 Charty",
+      "summary": "Nicola Corti 邀請 Charty 的作者兼維護者 Himanshu Singh，暢談這個專為 Jetpack Compose 撰寫的圖表函式庫。",
+      "url": "https://thebakery.dev/88/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Now in Android 第 109 集",
+      "summary": "本集介紹 Android 15 Beta 4、Samsung 的 Galaxy Unpacked 活動、Google Play 全新的收藏功能，以及多款 AndroidX 函式庫的穩定版等消息。",
+      "url": "https://www.youtube.com/watch?v=x3sVb-Inu0c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#MadebyGoogle 帶給開發者的最新消息",
+      "summary": "夏季特輯 #TheAndroidShow 帶你回顧本月 Made by Google 活動的各項發表，掌握 Android 開發者需要知道的重點。",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc_RBOr2aSbutEG9tYjMBlay",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 的熱 Flow 與冷 Flow 該何時使用？",
+      "summary": "Philipp Lackner 以 Kotlin Flow 介紹熱資料流與冷資料流。",
+      "url": "https://www.youtube.com/watch?v=M8YtV47kaqA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "使用 Genkit 實作檢索增強生成（RAG）",
+      "summary": "Pavel 在這篇 Genkit 教學中深入說明如何使用 Genkit 實作 RAG。",
+      "url": "https://www.youtube.com/watch?v=p8ZlYAmbWHE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio Koala 有哪些新功能？",
+      "summary": "一覽 Android Studio Koala Feature Drop 2024.1.2 穩定版的所有新功能。",
+      "url": "https://www.youtube.com/watch?v=ZTYMPmbfx7E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "優先使用組合而非繼承：實務指南",
+      "summary": "Mohamad Rejeb 以實際專案為例，介紹繼承與組合，說明如何透過組合讓程式碼更有彈性且易於重用。",
+      "url": "https://www.youtube.com/watch?v=X_weppAAQBs",
+      "sponsored": false
+    }
+  ]
+}

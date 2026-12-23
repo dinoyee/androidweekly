@@ -1,0 +1,210 @@
+{
+  "number": 310,
+  "date": "2018-05-20",
+  "href": "/issues/issue-310",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rxify：startWith { MVI } 的陷阱",
+      "summary": "Rxify 咒語碰上 Kotlin 這類魔藥，有時會反噬。Garima Jain 已經踩過同一個坑三次，這次她分享經驗，幫你寫出更好的咒語。",
+      "url": "https://medium.com/@ragdroid/rxify-the-startwith-mvi-pitfall-68764ae8946d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一覽 Google Play Console 新功能",
+      "summary": "看看 Google 在 I/O 2018 發表的 Play Console 新功能，了解如何改善應用程式效能、拓展業務。",
+      "url": "https://android-developers.googleblog.com/2018/05/io-2018-everything-new-in-google-play.html",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為行動開發打造的持續整合與交付",
+      "summary": "Bitrise 為 Fox、InVision、Grindr、PagerDuty 及 40K+ 位開發者自動執行建置、測試與部署。你可以用 170+ 項整合打造強大的工作流程，再透過 CLI 在本機執行相同設定。註冊 Bitrise，幾分鐘內就能部署 Android 應用程式。",
+      "url": "https://www.bitrise.io/?utm_source=android_weekly&utm_medium=newsletter&utm_campaign=w20",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kakao 讓 UI 測試程式碼更好讀",
+      "summary": "受 Espresso 的寫法所限，光把 UI 測試程式碼改寫成 Kotlin，仍難以改善可讀性。好在 Kotlin 提供許多建構 DSL 的工具，Ilya Lim 便以此構想 UI 測試該有的樣貌。",
+      "url": "https://medium.com/@ilyalim/kakao-how-to-make-ui-testing-great-again-19972cf13740",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 單元測試最佳實務",
+      "summary": "用 Kotlin 寫單元測試既有趣也有難度。Philipp Hauer 分享最佳實務與撰寫原則，讓測試程式碼符合 Kotlin 慣例、精簡易讀，並在測試失敗時提供清楚的訊息。",
+      "url": "https://blog.philipphauer.de/best-practices-unit-testing-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Moshi 的 Kotlin 程式碼產生工具",
+      "summary": "Moshi 1.6 近期推出全新的 Kotlin 程式碼產生套件，可取代既有的反射套件。Zac Sweers 認為，這是 Kotlin 開源生態系近期最有意思的發展之一。",
+      "url": "https://medium.com/@sweers/exploring-moshis-kotlin-code-gen-dec09d72de5e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "有無 Service 與 WorkManager，背景工作怎麼做？",
+      "summary": "Google 推出 JetPack 元件 WorkManager，讓開發者能簡單有效率地處理背景工作與服務。Yonatan V. Levin 在系列文章中介紹使用 WorkManager 的理由與方法。",
+      "url": "https://medium.com/google-developer-experts/services-the-life-with-without-and-worker-6933111d62a6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "擔任 Android 工程師的第一年",
+      "summary": "Lara Martín 回顧從第一份 Android 開發工作起步、中途轉換公司，到當滿一年 Android 工程師的歷程。",
+      "url": "https://proandroiddev.com/a-year-as-android-engineer-55e2a428dfc8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle Kotlin DSL 缺少的遷移指南",
+      "summary": "這份 README 希望暫時補上指南的空缺，說明如何從 Groovy DSL 遷移到 Kotlin DSL。",
+      "url": "https://github.com/jnizet/gradle-kotlin-dsl-migration-guide",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Google Firebase 打造類似 Instagram 的 Android 應用程式",
+      "summary": "Dragos Holban 示範如何用 Google 的 Firebase 做出類似 Instagram 的應用程式，從扎實的基礎起步，功能則比完整版 Instagram 精簡。",
+      "url": "https://dragosholban.com/2018/05/13/build-an-instagram-like-android-app-using-google-firebase/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation 這道難題",
+      "summary": "Google 發表新的 Navigation Architecture Component 後，Maria Neumayer 興奮地展開研究，並在文中分享她的發現。",
+      "url": "https://medium.com/a-problem-like-maria/a-problem-like-navigation-e9821625a70e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 輕鬆愉快地寫 Espresso 測試",
+      "summary": "Gabor Varadi 利用 Kotlin 擴充函式簡化 Espresso 的用法。",
+      "url": "https://medium.com/@Zhuinden/pleasant-fun-painless-delightful-espresso-testing-with-kotlin-3ffeda58d45c",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 64k 位 Android 開發者",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "使用者體驗是 Daresay 所有工作的核心。我們期待對 Android 開發充滿熱忱的你參與產品構思、設計架構、撰寫程式碼及排除問題，與團隊合作，在各種精彩專案中開發數位產品。",
+      "url": "https://daresay.co/job/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Citymapper 是屢獲肯定的交通應用程式，我們也透過駕駛端應用程式營運自家的需求反應式運輸服務。如果你想為市民重新打造交通體驗，歡迎加入，不限資歷。我們提供具競爭力的薪資、股權或股票選擇權，以及其他新創福利。",
+      "url": "https://citymapper.workable.com/jobs/170231",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 基礎架構工程師",
+      "summary": "Yelp 幫助人們找到優質在地商家，現正招募資深 Android 工程師。我們重視良好的程式碼架構、完整的測試金字塔與快速的開發工具。模組化應用程式的建置時間 <1m，而且支援 Kotlin :)",
+      "url": "https://jobs.lever.co/yelp/7732ce3c-54f1-455d-881d-01b81093b631?lever-source=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（約聘）",
+      "summary": "我們正在招募全職約聘 Android 工程師，派駐 Snap Inc. 烏克蘭辦公室。你將與 Camera Platform 團隊密切合作，參與設計與開發每天有數百萬人使用的重要功能。",
+      "url": "https://boards.greenhouse.io/snapchat/jobs/1042253",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "MYPINPAD 開發改變產業的支付與身分驗證解決方案。我們正在招募 Android 開發者，加入人數精簡、經驗豐富的團隊。此為正職，工作地點在英國 Cardiff 辦公室。",
+      "url": "https://www.mypinpad.com/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MockK",
+      "summary": "Kotlin 的模擬物件函式庫，提供精簡的 DSL 來模擬物件行為。MockK 透過建立子類別或內聯，支援一般單元測試與 Android instrumentation 測試。",
+      "url": "http://mockk.io/ANDROID",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "espresso-helper",
+      "summary": "專為 Espresso 提供的 Kotlin 輔助工具集。",
+      "url": "https://github.com/Zhuinden/espresso-helper",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kakao",
+      "summary": "用 Kotlin 撰寫 Espresso 測試的簡易 DSL。",
+      "url": "https://github.com/agoda-com/Kakao",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 開發 Android 更順手了",
+      "summary": "Android KTX 已更名為 Core-KTX，並隨 Android Jetpack 推出 1.0 beta 版。",
+      "url": "https://www.youtube.com/watch?v=r_19VZ0xRO8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Android App Bundle 發布更小的應用程式",
+      "summary": "Android App Bundle 是新的上傳格式，包含應用程式所有編譯後的程式碼與資源，後續由 Google Play 產生 APK 並簽署。",
+      "url": "https://www.youtube.com/watch?v=9D63S4ZRBls&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2018 初印象",
+      "summary": "本集 Fragmented 中，Kaushik 與 Android Dialogs 的 Chiuki、Huyen，以及 Pocket Casts 的 Russell、Philip 聊聊對 Google I/O 2018 的第一印象。",
+      "url": "http://fragmentedpodcast.com/episodes/124/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：Navigation Controller",
+      "summary": "本集中，Chet 和 Tor 與 Ian Lake、Joe Baker-Malone 聊聊最近推出 alpha 版的 Navigation Architecture Component 與 Navigation Editor。",
+      "url": "http://androidbackstage.blogspot.com/2018/05/episode-92-navigation-controller.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Udacity 與 Google 的程式設計師 Kotlin 訓練營",
+      "summary": "透過實作範例快速掌握 Kotlin 語言基礎與最佳實務，從基本語法與運算一路學到高階函式與擴充功能。",
+      "url": "https://www.youtube.com/watch?v=tReVEvyLsLM&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Chicago Roboto 2018 議程影片",
+      "summary": "收錄 Chicago Roboto 2018 所有場次的影片。",
+      "url": "https://chicagoroboto.com/session-videos/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Architecture Components 改善應用程式架構",
+      "summary": "在 I/O 2017 發表的 Architecture Components 是 Jetpack 的一部分。搭配使用這些元件，就能省去樣板程式碼，更快打造穩健的應用程式，專心開發產品的獨到功能。",
+      "url": "https://www.youtube.com/watch?v=7p22cSzniBM&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Kotliners 研討會，2018 年 6 月 15 日",
+      "summary": "這場在匈牙利布達佩斯舉辦的研討會涵蓋各種 Kotlin 主題，講者包括 JetBrains、Facebook 成員及 Google Developer Experts 等。使用優惠碼「ANDROIDWEEKLYxKOTLINERS」可享 20% 折扣。",
+      "url": "https://www.conferenceforkotliners.com/",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "number": 82,
+  "date": "2013-12-21",
+  "href": "/issues/issue-82",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的高效能、低延遲音訊處理",
+      "summary": "Android 音樂應用程式 Heat Synthesizer 的作者 Nils Schneider 撰文探討 Android 在高效能、低延遲音訊處理上的問題。他介紹了幾種能讓處理效果更好的做法，也指出仍待解答的問題。",
+      "url": "http://heatvst.com/wp/2013/11/30/high-performance-low-latency-audio-on-android-why-it-still-doesnt-work/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Retrofit 和 Mockito 在 Android 上可靠地測試 API",
+      "summary": "Matt Swanson 用短文示範如何測試向 API 發送 HTTP 請求這類棘手的操作。他用 Retrofit 發出 REST 請求，再用 Mockito 模擬回應。",
+      "url": "http://mdswanson.com/blog/2013/12/16/reliable-android-http-testing-with-retrofit-and-mockito.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發技巧：在可捲動的檢視中使用 WebView（以 Email 應用程式為例）",
+      "summary": "Pedro Loureiro 從 AOSP Mail 應用程式中的幾個類別獲得靈感。",
+      "url": "https://plus.google.com/+PedroLoureiro/posts/FqU9Adzhtrv",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AndroidStaggeredGrid",
+      "summary": "這個 Android 交錯式格狀檢視支援多欄排列，各列大小可不同。",
+      "url": "https://github.com/etsy/AndroidStaggeredGrid",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ART 執行環境的 OAT 檔案格式",
+      "summary": "這是介紹最新版 Android Kitkat 的系列文章第 2 篇。Matthias Schaff 深入探討 ART 執行環境的新檔案格式 OAT，也簡介垃圾回收機制。",
+      "url": "https://plus.google.com/+MatthiasSchaff/posts/WGXSXv2Aukr",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Google Glass 開發 #1：Mirror API 與 GDK",
+      "summary": "從開發者的角度深入認識 Google Glass GDK。",
+      "url": "http://www.androidzeitgeist.com/2013/12/mirror-api-gdk-developing-google-glass.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 ActionBarSherlock 遷移到 ActionBarCompat",
+      "summary": "Wolfram Rittmeyer 詳細說明如何從已停止維護的 ActionBarSherlock 遷移到 Google 的 ActionBarCompat。",
+      "url": "http://www.grokkingandroid.com/migrating-actionbarsherlock-actionbarcompat/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 記憶體不足錯誤：成因、解法與最佳實務",
+      "summary": "透過具體範例，學習如何找出應用程式中難以追查的記憶體不足問題。",
+      "url": "http://blogs.innovationm.com/android-out-of-memory-error-causes-solution-and-best-practices/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "受限制設定檔的設定方式",
+      "summary": "Android 版 Netflix 昨天開始支援 Jelly Bean 的受限制設定檔。這項功能強大，卻少有應用程式採用。Gabriele Mariotti 示範如何在自己的應用程式中支援這項功能。",
+      "url": "http://gmariotti.blogspot.com/2013/12/restricted-profiles-settings.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "智慧手錶開發：第 2 篇",
+      "summary": "Mark Allison 延續系列文章，探討如何為智慧手錶開發 Android 應用程式。",
+      "url": "http://blog.stylingandroid.com/archives/2206",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Android 設計稿製作工具",
+      "summary": "Nikolai Prettner 分享了一款可繪製概念圖與設計稿的工具，內含多款 Google 應用程式及新版 Android 4.4 Kitkat 的豐富樣式。",
+      "url": "https://plus.google.com/+NikolaiPrettner/posts/BAY3ZigL2VV",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Social Point 徵資深遊戲開發者",
+      "summary": "你將參與遊戲開發，每天持續改進遊戲。應徵者須有紮實的 C++ 基礎、遊戲開發經驗，並熟悉 2D/3D 圖學及電腦圖學所需的數學。工作地點為巴塞隆納。",
+      "url": "http://hire.jobvite.com/j/?aj=oA1fXfwx&s=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Dagger 1.2 發布",
+      "summary": "Dagger 1.2 已在 Maven Central 上架。編譯器與執行環境都有多項效能改善，包括提升字串串接效率，以及改用讀寫鎖取代全域鎖。",
+      "url": "https://github.com/square/dagger/blob/master/CHANGELOG.md#readme",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Calligraphy",
+      "summary": "你也厭倦為了設定字型而自訂 View，或為了找出 TextView 而走訪整棵 ViewTree 嗎？Christopher Jenkins 也有同感，因此推出這個函式庫，讓 Android 應用程式更容易使用自訂字型。",
+      "url": "https://github.com/chrisjenx/Calligraphy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DynamicShareActionProvider",
+      "summary": "這是 Google 的 ShareActionProvider 的自訂實作，支援動態分享。應用程式先指定分享資料的類型，等使用者選好分享目標才產生資料，無須在建立 Activity 時就決定分享內容。",
+      "url": "https://github.com/nikwen/DynamicShareActionProvider",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 0.4.0 發布",
+      "summary": "新版支援 Android Gradle plugin 0.7.0，可匯入 Eclipse ADT 專案，並新增圖片資源匯入精靈。",
+      "url": "http://tools.android.com/recent/androidstudio040released",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "android-holo-colors-idea-plugin",
+      "summary": "這個 Android Studio 外掛的用法類似 android-holo-colors.com。為佈景主題命名，選擇 minSDKVersion、所需的 widget，並視需要選用相容性函式庫，即可產生對應配色的資源。",
+      "url": "https://github.com/jeromevdl/android-holo-colors-idea-plugin",
+      "sponsored": false
+    }
+  ]
+}

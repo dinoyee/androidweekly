@@ -1,0 +1,231 @@
+{
+  "number": 460,
+  "date": "2021-04-04",
+  "href": "/issues/issue-460",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Share KMM module with iOS via SPM",
+      "summary": "Paris Tsiogas' notes on sharing a Kotlin multiplatform module via Swift Package Manager with iOS.",
+      "url": "https://www.notion.so/Share-KMM-module-with-iOS-via-SPM-8580006dce61414980216a10a647e9f4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Common Design Patterns and App Architectures for Android",
+      "summary": "Discover how to make your Android code cleaner and easier to understand with these common design patterns for Android apps with this guide from Aaqib Hussain.",
+      "url": "https://www.raywenderlich.com/18409174-common-design-patterns-and-app-architectures-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Read the stories of Jenkins experts after cloud CI",
+      "summary": "“The tricky part is habit. Hitting the same thing over and over again will eventually become familiar. This can lead to unforeseen consequences — like using Jenkins when it is not really necessary. Do not be afraid to change things.” — Artur Dymorov, Android Developer",
+      "url": "https://www.bitrise.io/downloads/mobile-ci-after-jenkins?utm_source=android_weekly&utm_medium=sponsorhsip&utm_campaign=Jenkins2021",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Avoid launchIn",
+      "summary": "Bill Phillips considers why you need to be careful when using Coroutines' launchIn.",
+      "url": "https://www.billjings.com/posts/title/avoid-launchin/?up=",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Free Chat & Activity Feed APIs for Qualifying Teams",
+      "summary": "The Stream Maker Account provides qualifying teams with full and free access to Stream's Chat and Activity Feed APIs, making them accessible to side projects and new startups. No credit card is required.",
+      "url": "https://getstream.io/blog/maker-account/?utm_medium=promoted_newsletter&utm_source=android_weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modular Navigation with Jetpack Compose",
+      "summary": "Joe Birch shares some explorations he's been doing when adding Compose Navigation to a Modularised Android App.",
+      "url": "https://compose.academy/blog/modular_navigation_with_jetpack_compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What are Custom Intents for App Actions?",
+      "summary": "Jessica Dene Earley-Cha writes how the ability to say “Hey Google, open AND do x” can be achieved.",
+      "url": "https://medium.com/google-developers/break-out-from-the-sea-of-android-app-icons-what-are-custom-intents-for-app-actions-74095691f0b6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animating the Compose Galaxy",
+      "summary": "Suleyman Fatih Giris shares his learnings about animations in Jetpack Compose while building a Canvas-based galaxy animation.",
+      "url": "https://proandroiddev.com/animating-the-compose-galaxy-cfaea9dd8d09",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing Snackbar to undo actions in Jetpack Compose",
+      "summary": "Igor Escodro examines the best way to integrate the Snackbar control as an undo mechanism in Jetpack Compose.",
+      "url": "https://proandroiddev.com/implementing-snackbar-to-undo-actions-in-jetpack-compose-7b8ec92cf8a7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scoped recomposition in Jetpack Compose",
+      "summary": "How does Compose choose to re-execute it when the state changes? Zach Klippenstein takes a closer look to find the answer.",
+      "url": "https://dev.to/zachklipp/scoped-recomposition-jetpack-compose-what-happens-when-state-changes-l78",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Diving into Kotlin collections",
+      "summary": "Kotlin Collections! You’ve heard of them, you’ve used them – so it makes sense to learn even more about them!",
+      "url": "https://dev.to/kotlin/diving-into-kotlin-collections-587o",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AssistedInject is dead, long live AssistedInject!",
+      "summary": "AssistedInject library has been deprecated and the same functionality is now available directly in Dagger. Jake Wharton shares the steps needed to update your code.",
+      "url": "https://cashapp.github.io/2021-03-31/assisted-inject-is-dead-long-live-assisted-inject",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Working with Package Visibility",
+      "summary": "Apps targeting Android 11 or higher will only see a filtered list of apps and will need to declare the apps they need to interact with directly. This blog post by Meghan Mehta goes through best practices of how to adapt to this feature.",
+      "url": "https://medium.com/androiddevelopers/working-with-package-visibility-dc252829de2d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting to know the behaviors of your SDK dependencies",
+      "summary": "Fred Chung shares several tools you can use during the different development stages of your app to learn about SDKs and libraries' handling and usage of data, so you can better protect your users’ privacy.",
+      "url": "https://medium.com/androiddevelopers/getting-to-know-the-behaviors-of-your-sdk-dependencies-f3dfed07a311",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lock your Dagger in Gradle Modules",
+      "summary": "So you've broken down your app into numerous modules, but your Dagger setup suffers. Tomáš Mlynarič shows how to integrate Dagger into these modules more efficiently.",
+      "url": "https://proandroiddev.com/lock-your-dagger-in-gradle-modules-e4270d61e138",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Compose Beta on AS 4.1",
+      "summary": "Marcello Galhardo shares a way to integrate Jetpack Compose tools into Android Studio 4.1 via some workarounds.",
+      "url": "https://marcellogalhardo.dev/posts/2021/03/30/using-compose-beta-on-as-4-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ki: The Next Interactive Shell for Kotlin",
+      "summary": "Pasha Finkelshteyn introduces ki, a Kotlin Interactive Shell",
+      "url": "https://blog.jetbrains.com/kotlin/2021/04/ki-the-next-interactive-shell-for-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Humbly Confident Senior Android Developer",
+      "summary": "We build You Need A Budget (\"YNAB\"), software that genuinely changes people's lives. We are a forgiving and friendly place to work that runs on integrity, fairness, and respect. And we've always been 100% remote. If you're ready for a positive change, we have some big plans for our Android app!",
+      "url": "https://ynab.recruiterbox.com/jobs/fk0urrx?source=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "With tens of millions of active users and hundreds of thousands of daily downloads, we’re Europe’s leading iOS app developer. Now we’re setting our sights on taking the Play Store by storm. With a new frontier to conquer, we’re looking for a passionate and experienced native Android developer.",
+      "url": "https://bit.ly/3qP4olK",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer at onX",
+      "summary": "At onX we bring our devotion to the outdoors to work daily with a singular, powerful goal: to awaken the adventurer inside everyone. Using the latest Android and mapping technologies, you'll work on a suite of leading off-the-pavement GPS apps used by millions of explorers.",
+      "url": "https://onxmaps.hrmdirect.com/employment/job-opening.php?req=1513412",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Holi",
+      "summary": "Holi is a lightweight Jetpack Compose library of colors, gradients and cool utility functions for all your palette needs!",
+      "url": "https://github.com/patilsiddhesh/Holi",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kash",
+      "summary": "Kash is a shell written in and powered by Kotlin",
+      "url": "https://github.com/cbeust/kash",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "InflationInject",
+      "summary": "Constructor-inject views during XML layout inflation",
+      "url": "https://github.com/cashapp/InflationInject",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Piracy",
+      "summary": "When regular, high-quality content is pirated, the original authors suffer a loss in time and money, not to mention the frustration of it all. Mark Allison writes about this challenge that he is currently facing.",
+      "url": "https://blog.stylingandroid.com/piracy/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Collections Overview",
+      "summary": "In this episode, see what types of collections the Kotlin standard library offers and explore a common subset of operations available for all of the collections in the standard library.",
+      "url": "https://www.youtube.com/watch?v=F8jj7e-_jFA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Material Components: Snackbars",
+      "summary": "Snackbars give users a brief message about app processes at the bottom of their screens. Learn how snackbars can be used in your app by watching this short presentation by Nick Rout.",
+      "url": "https://www.youtube.com/watch?v=yLFwKb6lLVo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Mobile App Security - An Overview For Securing Your Mobile Project",
+      "summary": "In this episode, Nate Ebels discusses a high-level overview of Android app security and some action items to help improve your project's security today.",
+      "url": "https://www.youtube.com/watch?v=pegu6VqZmv4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "JaCoCo with Evgeny Mandrikov",
+      "summary": "This episode of The Developers' Bakery is all about testing and code coverage with Evgeny Mandrikov on stage!",
+      "url": "https://thebakery.dev/09/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Annyce Davis",
+      "summary": "Annyce Davis brings even more joy and enthusiasm while Dru and Nishant discuss her interview in ‘Living By The Code.’",
+      "url": "https://www.raywenderlich.com/21762771-annyce-davis-podcast-s11-e09",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fragmented: Quality over Quantity",
+      "summary": "In this episode, Donn returns for a solo episode to talk about his thoughts on Quality over Quantity and why it’s important to software development and productivity in general",
+      "url": "https://fragmentedpodcast.com/episodes/204/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "#IamaGDE: Kristina Simakova",
+      "summary": "Over the next few months, Google will be presenting spotlights of Google Developers Experts from across various product areas. Discover their stories, passions, and highlights of their community work.",
+      "url": "https://medium.com/google-developer-experts/iamagde-kristina-simakova-adffb183b8c3",
+      "sponsored": false
+    }
+  ]
+}

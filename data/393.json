@@ -1,0 +1,154 @@
+{
+  "number": 393,
+  "date": "2019-12-22",
+  "href": "/issues/issue-393",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 getter 實作計算屬性",
+      "summary": "Rahul Chowdhury 說明如何透過屬性的 getter 和 setter 實作計算屬性，讓程式碼更能表達意圖，也更容易讀懂。",
+      "url": "https://okkotlin.com/computed-properties/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons：圓形箭頭",
+      "summary": "Mark Allison 延續系列文章，示範如何製作 Animated Vector Drawables 動畫，並介紹實用的 AVD 技巧。",
+      "url": "https://blog.stylingandroid.com/animatedicons-arrow-circle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2020 年必備的 5 項 Android 技術",
+      "summary": "Jake Lee 參加 Droidcon London 2019 後，整理出他認為對開發者在 2020 年最重要的 5 項技術。",
+      "url": "https://blog.candyspace.com/5-essential-android-techniques-for-2020",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Coroutines 實作即時搜尋",
+      "summary": "Erik Hellman 分享他最近用 Kotlin Coroutines 實作即時搜尋功能時學到的方法。",
+      "url": "https://www.hellsoft.se/instant-search-with-kotlin-coroutines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "圖解軟體設計高手的八個習慣",
+      "summary": "頂尖的軟體設計師工作時有一套習慣，會運用學到的做法，並遵循特定原則。本文介紹其中幾項。",
+      "url": "https://thereader.mitpress.mit.edu/habits-of-expert-software-designers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MotionLayout：製作 Android 動畫的新方法",
+      "summary": "Péter Enyedi 回顧以往在應用程式中製作動畫的做法，再帶你上手 MotionLayout。",
+      "url": "https://blog.autsoft.hu/motionlayout-a-new-way-to-create-animations-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 CI 伺服器上選擇性執行 Android 模組的單元測試",
+      "summary": "假設專案有 30 個模組，每個模組都有大量程式碼和測試，但一個 pull request 只改了其中一個模組，該怎麼辦？Joe Birch 分享他如何調整 CI，只執行相關測試。",
+      "url": "https://overflow.buffer.com/2019/12/20/selectively-running-android-modularized-unit-tests-on-your-ci-server/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "對 TDD 的 6 個誤解：到處都要用 mock！",
+      "summary": "在 TDD 循環指南的第 6 篇中，Bartosz Skuza 深入探討測試中 mock 的用法。",
+      "url": "https://www.thedroidsonroids.com/blog/6-misconceptions-about-tdd-part-5-mocks-mocks-everywhere",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何實作 Kotlin Multiplatform",
+      "summary": "StefMa 分享程式碼，讓你能直接動手開發 Kotlin Multiplatform 專案，並附上可供套用的 GitHub 範本。",
+      "url": "https://proandroiddev.com/our-kotlin-multiplatform-implementation-c99ae369a0f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 開發的未來",
+      "summary": "Nate Ebel 推出全新系列的首篇文章，探索 Android 開發的最新工具、技巧與趨勢，幫助你跟上變化並拓展職涯。",
+      "url": "https://goobar.io/2019/12/16/navigating-the-future-of-android-development/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "D8 函式庫脫糖機制",
+      "summary": "Android Gradle plugin 4.0 的 alpha 版已支援核心函式庫脫糖。Jake Wharton 說明，即使應用程式支援的最低 API 等級早於 Java 8 基礎型別引入的版本，也能使用這些型別。",
+      "url": "https://jakewharton.com/d8-library-desugaring/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2020 年的 Kotlin Multiplatform",
+      "summary": "Kotlin Multiplatform 正從早期以工程探索為主的實驗，逐漸成為具競爭力的跨平台方案。Eric Maxwell 探討這項轉變對開發者的意義。",
+      "url": "https://www.bignerdranch.com/blog/kotlin-multiplatform-in-2020/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配 arrow-fx 使用 Kotlin Coroutines",
+      "summary": "Paco 示範如何將近期發布的 Arrow 函數式程式設計函式庫與 Kotlin Coroutines 搭配使用。",
+      "url": "https://www.pacoworks.com/2019/12/15/kotlin-coroutines-with-arrow-fx/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Big Nerd Ranch 的 Android 開發者職缺",
+      "summary": "Big Nerd Ranch 專為客戶開發能帶動業務成長的行動應用程式，也培訓開發者，並撰寫暢銷的 Big Nerd Ranch Guides 系列。我們正在招募 Android 工程師。進一步認識我們：https://www.bignerdranch.com/about-us/careers/",
+      "url": "https://bignerdranch.applytojob.com/apply/C1gTxdevJb/Android-Developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（Java/Kotlin）",
+      "summary": "我們開發的企業級 Android 用戶端會連接後端服務，供遍布德國各地的員工使用，是能源業務數位化的關鍵。",
+      "url": "https://www.thermondo.de/unternehmen/jobs/berlin-zentrale/position/105585/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Weatherapp",
+      "summary": "提供 5 天天氣預報的 Android 應用程式，採用最新工具，包括 Kotlin、Navigation、Room、LiveData、Databinding 和 Dagger 2。",
+      "url": "https://github.com/furkanaskin/Weatherapp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KotlinMultiplatformTemplate",
+      "summary": "這個 Kotlin Multiplatform 專案可作為範本，幫助你在自己的專案中開始使用 MPP。",
+      "url": "https://github.com/StefMa/KotlinMultiplatformTemplate",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KotlinConf 2019",
+      "summary": "KotlinConf 2019 是 JetBrians 第三屆專為 Kotlin 舉辦的年度大會。這份播放清單收錄了所有演講。",
+      "url": "https://www.youtube.com/playlist?list=PLQ176FUIyIUY6SKGl3Cj9yeYibBuRr3Hl",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "年終輕鬆聊",
+      "summary": "Donn 和 KG 在這集輕鬆回顧兩人的 2019 年，從 Dagger 聊到 Kotlin，再聊到 Kotlin Conf。歡迎收聽！",
+      "url": "https://fragmentedpodcast.com/episodes/185/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：顯示、輸入與觸覺回饋",
+      "summary": "Chet 和 Romain 遠赴倫敦，與 Michael Wright 聊高更新率螢幕（90/120 Hz）、HDR、與音訊連動的觸覺回饋，以及 Android 如何支援遊戲手把。話題還意外聊到了 Android API 委員會。",
+      "url": "http://androidbackstage.blogspot.com/2019/12/episode-129-display-input-and-haptics.html",
+      "sponsored": false
+    }
+  ]
+}

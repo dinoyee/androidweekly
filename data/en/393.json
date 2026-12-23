@@ -1,0 +1,154 @@
+{
+  "number": 393,
+  "date": "2019-12-22",
+  "href": "/issues/issue-393",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Computed properties with property getters",
+      "summary": "Rahul Chowdhury discusses how we can make our code more meaningful and easy to decipher using property getters and setters, a.k.a. computed properties.",
+      "url": "https://okkotlin.com/computed-properties/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons: Arrow Circle",
+      "summary": "Mark Allison continues the series looking at how to create some animations as Animated Vector Drawables and show some useful AVD techniques.",
+      "url": "https://blog.stylingandroid.com/animatedicons-arrow-circle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "5 Essential Android Techniques for 2020",
+      "summary": "After attending Droidcon London 2019, Jake Lee describes the top 5 techniques he feels will be important to developers in 2020.",
+      "url": "https://blog.candyspace.com/5-essential-android-techniques-for-2020",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Instant Search with Kotlin Coroutines",
+      "summary": "In this post, Erik Hellman explains the method he recently learned when he decided to implement an instant search feature using Kotlin Coroutines.",
+      "url": "https://www.hellsoft.se/instant-search-with-kotlin-coroutines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Eight Habits of Expert Software Designers: An Illustrated Guide",
+      "summary": "The best designers employ specific habits, learned practices, and observed principles when they work. Here are a few of them.",
+      "url": "https://thereader.mitpress.mit.edu/habits-of-expert-software-designers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MotionLayout: A new way to create animations on Android",
+      "summary": "Péter Enyedi takes a look at the previous approaches used to create animations in applications, and then get started with MotionLayout!",
+      "url": "https://blog.autsoft.hu/motionlayout-a-new-way-to-create-animations-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Selectively running Android modularized unit tests on your CI server",
+      "summary": "What if we have 30 modules, each with plenty of code / tests, and we open a pull request that only makes changes to one of those modules? In this article Joe Birch shares how he made some additions to the CI to help here!",
+      "url": "https://overflow.buffer.com/2019/12/20/selectively-running-android-modularized-unit-tests-on-your-ci-server/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "6 Misconceptions about TDD – Mocks, mocks everywhere!",
+      "summary": "In part 6 of this guide to the TDD cycle – this time, Bartosz Skuza takes a closer look at mocks in testing.",
+      "url": "https://www.thedroidsonroids.com/blog/6-misconceptions-about-tdd-part-5-mocks-mocks-everywhere",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Our Kotlin Multiplatform implementation",
+      "summary": "StefMa shares some code so that you can directly jump into Kotlin multiplatform and start by yourself. Additionally, he has a nice GitHub template for you as well.",
+      "url": "https://proandroiddev.com/our-kotlin-multiplatform-implementation-c99ae369a0f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigating the Future of Android Development",
+      "summary": "Nate Ebel starts the first installment of a new series dedicated to exploring the latest tools, tips, and trends in the world of Android development, helping you stay up to date and to grow in your career.",
+      "url": "https://goobar.io/2019/12/16/navigating-the-future-of-android-development/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "D8 Library Desugaring",
+      "summary": "Jake Wharton describes how applications have access to the foundational types from Java 8, even when their minimum supported API level is lower than when those types were introduced, with core library desugaring now available in Android Gradle plugin 4.0 alphas.",
+      "url": "https://jakewharton.com/d8-library-desugaring/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform in 2020",
+      "summary": "Kotlin Multiplatform is moving from an early stage, engineering focused, experiment into a solid contender in the multiplatform solution space. Eric Maxwell examines what this means for developers.",
+      "url": "https://www.bignerdranch.com/blog/kotlin-multiplatform-in-2020/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin coroutines with arrow-fx",
+      "summary": "Paco shows how a recent release of the Arrow functional library combines really well with Kotlin Coroutines.",
+      "url": "https://www.pacoworks.com/2019/12/15/kotlin-coroutines-with-arrow-fx/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ Big Nerd Ranch",
+      "summary": "Big Nerd Ranch specializes in developing business-building mobile apps for our clients, teaching fellow developers, and writing our best selling Big Nerd Ranch Guides. We are looking for Android Engineers to join our team. Learn more about us: https://www.bignerdranch.com/about-us/careers/",
+      "url": "https://bignerdranch.applytojob.com/apply/C1gTxdevJb/Android-Developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer (Java/Kotlin)",
+      "summary": "The Android client we develop is used by our Germany wide workforce and is key to the digitization of the energy business. It’s an enterprise-grade application which connects to our backend services.",
+      "url": "https://www.thermondo.de/unternehmen/jobs/berlin-zentrale/position/105585/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Weatherapp",
+      "summary": "5 Day Forecast app that works on Android and uses latest tools (Kotlin, Navigation, Room, LiveData, Databinding, Dagger 2)",
+      "url": "https://github.com/furkanaskin/Weatherapp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KotlinMultiplatformTemplate",
+      "summary": "This Kotlin Multiplatform can be used as a template to get started with MPP in your project",
+      "url": "https://github.com/StefMa/KotlinMultiplatformTemplate",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KotlinConf 2019",
+      "summary": "KotlinConf 2019 was JetBrians third annual conference dedicated entirely to Kotlin, and this playlist includes all of the presentations.",
+      "url": "https://www.youtube.com/playlist?list=PLQ176FUIyIUY6SKGl3Cj9yeYibBuRr3Hl",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Year End Decompress",
+      "summary": "In this decompress episode, Donn and KG talk about how their 2019 went. It goes from Dagger talk to Kotlin talk to Kotlin Conf talk. Give it a listen and enjoy",
+      "url": "https://fragmentedpodcast.com/episodes/185/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Display, Input and Haptics",
+      "summary": "In this episode, Chet and Romain travel all the way to London to have a chat with Michael Wright about high refresh rate displays (90/120 Hz), HDR, audio-coupled haptics, how gamepads are supported and, curiously, about the Android API council.",
+      "url": "http://androidbackstage.blogspot.com/2019/12/episode-129-display-input-and-haptics.html",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "number": 664,
+  "date": "2025-03-02",
+  "href": "/issues/issue-664",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Jetpack Compose 實作 Session Replay",
+      "summary": "本文回顧團隊為 Android 打造熱門功能 Session Replay 的過程，雖然艱辛，卻很有收穫。許多團隊透過 Bitdrift 觀測行動 App 的運作狀況，Session Replay 就是他們仰賴的功能之一。進一步了解開發過程，以及團隊實現可觀測性的獨特做法。",
+      "url": "https://blog.bitdrift.io/post/implementing-session-replay-android-compose?utm_campaign=sp&utm_medium=email&utm_source=aw",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 的 inline 與 reified 解決型別抹除問題",
+      "summary": "Ioannis Anifantakis 探討 Kotlin 的 inline 與 reified 關鍵字如何因應型別抹除，並示範如何用 noinline 與 crossinline 修飾詞控制 lambda 的內嵌行為。",
+      "url": "https://proandroiddev.com/kotlin-inline-reified-to-solve-type-erasure-and-a-practical-guide-on-noinline-crossinline-and-63ecbf693250",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Dynamic Delivery 發布 Android App 功能",
+      "summary": "Monika Kumar Jethani 說明 Google 的 Dynamic Delivery 如何運用 App Bundle 的進階功能，讓 App 的部分功能依條件發布，或在需要時才下載。",
+      "url": "https://medium.com/google-developer-experts/dynamic-delivery-for-a-android-apps-7360fc71c1bf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動銀行 App 的防詐與法規遵循",
+      "summary": "全球行動銀行使用者超過 3.6 billion 人，讓行動銀行 App 成為攻擊者的主要目標。立即報名線上講座，了解如何實施嚴謹的安全管控措施，保護 App 並符合法規要求。",
+      "url": "https://hubs.la/Q0370gQ00",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 在地化：讓每個 App 都能單獨設定語言",
+      "summary": "Narayan Panthi 說明如何在 Jetpack Compose 中實作 App 專屬語言偏好設定，涵蓋語言代碼設定、偏好儲存與自訂語言選擇器。",
+      "url": "https://blog.kotlin-academy.com/localization-in-jetpack-compose-71b7f7233243",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 祕訣：進階開發者愛用的 7 項強大功能",
+      "summary": "Nirav Tukadiya 介紹 7 項 Kotlin 功能，包括更完善的錯誤處理、型別安全、集合最佳化，以及 Jetpack Compose 中更好的狀態管理。",
+      "url": "https://proandroiddev.com/kotlin-secrets-7-powerful-features-the-top-1-of-developers-use-daily-161e16e2464d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "小心 READ_MEDIA_IMAGES：可能連 Alpha 版都無法發布",
+      "summary": "Alejandra Stamato 說明 Android 的 READ_MEDIA_IMAGES 權限可能引發哪些發布問題，包括無法部署到 Alpha 管道。",
+      "url": "https://proandroiddev.com/beware-of-read-media-images-not-just-a-feeling-of-rejection-aa1ddacaff5d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索多模組專案中的 Jetpack Compose 進階導覽",
+      "summary": "Philippe Boisney 探討多模組專案中的 Jetpack Compose 進階導覽策略，並建議建立專用模組，管理公開路徑與巢狀導覽圖。",
+      "url": "https://proandroiddev.com/exploring-jetpack-compose-advanced-navigation-in-a-multi-modules-project-30dc91e02292",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "大型專案採用 Kotlin Multiplatform 的擴充挑戰",
+      "summary": "Andrei Beriukhov 討論大型專案採用 Kotlin Multiplatform 時面臨的擴充挑戰，聚焦於函式庫遷移與原生平台整合。",
+      "url": "https://proandroiddev.com/kotlin-multiplatform-scalability-challenges-on-a-large-project-b3140e12da9d",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。來這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Mesh",
+      "summary": "Chris Sinco 用 Compose Desktop 打造了一款小工具，讓人能更輕鬆地反覆調整設計，製作精緻的網格漸層。",
+      "url": "https://github.com/c5inco/Mesh",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "申請 Google Summer of Code 2025，為 Kotlin 生態系貢獻心力",
+      "summary": "Kotlin Foundation 再次參與 Google Summer of Code（GSoC），讓貢獻者有機會投入形塑 Kotlin 生態系的開源專案。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/02/google-summer-of-code-2025-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 快速製作原型",
+      "summary": "Kaushik Gopal 深入探討 Android 開發者如何運用 Kotlin 快速製作原型。",
+      "url": "https://fragmentedpodcast.com/episodes/256/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Koin 創作者 Arnaud 談依賴注入",
+      "summary": "Arnaud Giuliani 在 Kotlin Khronicles Podcast 回顧 Kotlin 輕量級依賴注入框架 Koin 的誕生過程，並分享依賴注入的實務心得。",
+      "url": "https://open.spotify.com/episode/2heDcO3N56YlYr46blPVD1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ViewModel 該用個別欄位還是 data class 管理狀態？",
+      "summary": "Philipp Lackner 比較 MVVM 與 MVI 這兩種熱門狀態管理方式，分析各自的優缺點。",
+      "url": "https://www.youtube.com/watch?v=ZTebNp-FyYY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "JetBrains 的新 AI 程式設計代理能打造 Compose App 嗎？",
+      "summary": "Dave Leeds 介紹 JetBrains 推出的新 AI 程式設計代理 Junie。",
+      "url": "https://www.youtube.com/watch?v=XZuwlXNMm04",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Supabase Auth：電子郵件與 Google 登入、登入 UI 及 Credentials Manager",
+      "summary": "Daniel Atitienei 整合 Supabase 的 Google 與電子郵件驗證功能，並為 App 打造自訂註冊 UI。",
+      "url": "https://www.youtube.com/watch?v=ZgYvexniGDA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "開發者該擔心 AI 嗎？",
+      "summary": "Philipp Lackner 分享對 AI 程式設計趨勢的看法，探討未來可能出現的情境及其發生機率。",
+      "url": "https://www.youtube.com/watch?v=4EA9Ne7mKxw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "將 Android App 移植到網頁：第 1 部分",
+      "summary": "kt whisperer 推出共 3 集的迷你系列，示範如何運用 Kotlin/Wasm 與 Compose Multiplatform，將 Android App 移植到網頁上執行。",
+      "url": "https://www.youtube.com/watch?v=lxya-Ssy9pk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "務必避開的 3 個導覽問題",
+      "summary": "這部影片點出開發者使用型別安全的導覽函式庫時，常遇到的 3 個問題。",
+      "url": "https://www.youtube.com/watch?v=QpRuoxKd5SY",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "專訪工程總監 Tor Norbye",
+      "summary": "認識 Google 工程總監 Tor Norbye，他負責領導 Android Studio 的開發工作。",
+      "url": "https://android-developers.googleblog.com/2025/02/meet-android-studio-team-tor-norbye.html",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "專訪 Android 開發者體驗經理 Dan Dole",
+      "summary": "認識 Android Developer UX 的使用者體驗經理 Dan Dole，聽他從獨特角度談 Android 開發歷程。",
+      "url": "https://android-developers.googleblog.com/2025/02/meet-android-studio-team-dan-dole.html",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "圖解 GitHub 合併策略",
+      "summary": "Matt McKenna 用圖解說明 GitHub 的 merge commit、squash and merge 與 rebase and merge，呈現各種策略對提交紀錄與專案工作流程的影響。",
+      "url": "https://blog.mmckenna.me/github-merge-strategies-a-visual-explanation",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "在 BlueSky 追蹤我們",
+      "summary": "我們也在 BlueSky！",
+      "url": "https://androidweekly.bsky.social/",
+      "sponsored": false
+    }
+  ]
+}

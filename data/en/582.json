@@ -1,0 +1,182 @@
+{
+  "number": 582,
+  "date": "2023-08-06",
+  "href": "/issues/issue-582",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Permissions: A Quick and Easy Guide",
+      "summary": "Bevan Steele shows how to add Jetpack Compose Permissions to your app.",
+      "url": "https://www.rockandnull.com/how-to-request-permissions-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ready to Level Up Your App’s Experience?",
+      "summary": "Gain insights into the mobile user experience with comprehensive support for app hangs, user terminations, and incident details. Simplified error reproduction, the new flame graph engine visualizes stack traces leading up to Application Not Responding (ANR) errors, making error reproduction a breeze, and much more.",
+      "url": "https://www.instabug.com/blog/spring-2023-product-updates?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q223-june",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Help Us Improve the Performance of Your Compose Multiplatform Apps",
+      "summary": "Ekaterina Volodko shares how JetBrains is focusing on enhancing rendering performance and providing smooth, glitchless, and jank-free animation in Compose Multiplatform.",
+      "url": "https://blog.jetbrains.com/kotlin/2023/08/help-improve-compose-multiplatform-apps-performance/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Lint workflow using Github Actions",
+      "summary": "SaqibM shows how to create a workflow for Android Lint using GitHub Actions.",
+      "url": "https://proandroiddev.com/android-lint-workflow-using-github-actions-327b56cb6535",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Writing Swift-friendly Kotlin Multiplatform APIs — Part V: Exceptions",
+      "summary": "André Oriani shows how to code libraries that your iOS teammates will not frown upon using them. In this chapter: Exceptions!",
+      "url": "https://proandroiddev.com/writing-swift-friendly-kotlin-multiplatform-apis-part-v-exceptions-425998f579e1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Transforming UseCase: Embracing Fluent and Functional Approach",
+      "summary": "Stephen Siapno examines how to implement a Use Case that follows the principles of the Fluent and Fun Clean Architecture Series.",
+      "url": "https://proandroiddev.com/transforming-usecase-embracing-fluent-and-functional-approach-2023-eba69d2117d6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Try the K2 compiler in your Android projects",
+      "summary": "To help stabilize the new Kotlin K2 compiler and make sure you’re ready for Kotlin 2.0, Google is encourage you to try compiling your projects with the new compiler.",
+      "url": "https://android-developers.googleblog.com/2023/07/try-k2-compiler-in-your-android-projects.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I still see LiveData - where are the Flows?",
+      "summary": "Maia Grotepass makes the case for replacing LiveData with StateFlow and MutableLiveData with MutableStateFlow.",
+      "url": "https://www.maiatoday.net/p/i-still-see-livedata-where-are-the-flows/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sleepless Concurrency: delay() vs. Thread.sleep()",
+      "summary": "Shreyas Patil makes a comparison between sleep() and delay() to make sure we use the right one.",
+      "url": "https://blog.shreyaspatil.dev/sleepless-concurrency-delay-vs-threadsleep",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing FeedFlow, a minimalistic and opinionated RSS Reader",
+      "summary": "Marco Gomiero announces the release of FeedFlow, a minimalistic and opinionated RSS Reader built for Android, iOS & macOS using Kotlin and Compose Multiplatform.",
+      "url": "https://www.marcogomiero.com/posts/2023/introducing-feed-flow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Turbine and the combine operator",
+      "summary": "Donovan LaDuke shares a quick tip for an issue when testing a Flow result from a combine operator using the Turbine library.",
+      "url": "https://dladukedev.com/articles/005_turbine_combine/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Shutting down Firebase Dynamic Links",
+      "summary": "Gergely Orosz analyzes the shutdown of Firebase Dynamic Links, and what that means for developers.",
+      "url": "https://blog.pragmaticengineer.com/google-shutting-down-firebase-dynamic-links/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Team Lead (Remote EMEA)",
+      "summary": "As the Android Team Lead at komoot, you’ll lead, develop, and grow a highly motivated team of (currently) five Android developers and help shape the future of our Android app.",
+      "url": "https://www.komoot.de/jobs/5E0934A98B/android-team-lead",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "feed-flow",
+      "summary": "FeedFlow is a minimalistic and opinionated RSS Reader available on Android, iOS and macOS.",
+      "url": "https://github.com/prof18/feed-flow",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Apply for support from Google Play’s $2M fund in Latin America",
+      "summary": "Google's bringing back the Indie Games Fund for 2023 to selected small games studios based in Latin America.",
+      "url": "https://developers.googleblog.com/2023/08/indie-games-fund-apply-for-support-from-google-play-fund-in-latin-america.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Capture, edit, play, and share, the Media Developer Center has it all!",
+      "summary": "Google introduces the Media Developer Center, a new hub for documentation on Android media use cases and the place to find information you need to create best-in-class multi-device apps.",
+      "url": "https://medium.com/androiddevelopers/capture-edit-play-and-share-the-media-developer-center-has-it-all-1223ca07ea9c",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Health Connect brings deeper health and fitness insights",
+      "summary": "Google shows how some developers are taking advantage of the new Health Connect APIs.",
+      "url": "https://android-developers.googleblog.com/2023/08/health-connect-brings-together-peloton-oura-lifesum-for-deeper-health-and-fitness-insights.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Boost your Testing Skills with Test Builder Pattern!",
+      "summary": "Charfaoui Younes explains the concepts behind the Test Builder pattern and demonstrate its practical application in real-world scenarios so you can enhance your testing skills.",
+      "url": "https://www.youtube.com/watch?v=wWz4NXqwLYw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to create a chatbot with Firebase Firestore and PaLM on Android",
+      "summary": "Alex Mamo explains a simple solution for integrating Cloud Firestore with PaLM API on Android using Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=1K8PKXM8FVw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Top App Bar (Toolbar) - UX With Material3",
+      "summary": "Philipp Lackner shows how you can use the Material3 toolbar in a user friendly way with all the recommended scrolling animations.",
+      "url": "https://www.youtube.com/watch?v=EqCvUETekjk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Live Edit for Jetpack Compose",
+      "summary": "Live Edit introduces a new way to edit your app’s Compose UI by instantly deploying code changes to the running application on a physical device or emulator.",
+      "url": "https://www.youtube.com/watch?v=j1Db1J0c3s4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Integrating Google's ML Kit with CameraX and Jetpack Compose",
+      "summary": "Yanneck Reiß integrates the Text Recognition API with CameraX and Jetpack Compose, building a feature that detects and displays text from your camera feed in real-time.",
+      "url": "https://www.youtube.com/watch?v=wCADCaeS8-A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fixing touch target size in PLR",
+      "summary": "A quick note on how the Google Play Pre Launch Report reports on accessibility issues in your app.",
+      "url": "https://www.youtube.com/watch?v=2ae-5TlKL8U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon Berlin 2023",
+      "summary": "Videos of all the presentations from Droidcon Berlin 2023",
+      "url": "https://www.droidcon.com/content/?filter_postyear=2023&filter_post_event_tag=droidcon-berlin",
+      "sponsored": false
+    }
+  ]
+}

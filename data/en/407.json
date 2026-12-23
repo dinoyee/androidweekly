@@ -1,0 +1,196 @@
+{
+  "number": 407,
+  "date": "2020-03-29",
+  "href": "/issues/issue-407",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unboxing Koin 2.1",
+      "summary": "Arnaud Giuliani shares with you the result of several months of work on Koin 2.1.",
+      "url": "https://medium.com/koin-developers/unboxing-koin-2-1-7f1133ebb790",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App size reduction at Microsoft SwiftKey",
+      "summary": "The SwiftKey team take you through their journey of making their Android app smaller, from when they started analyzing the app to the changes and improvements they got.",
+      "url": "https://medium.com/android-microsoft/app-size-reduction-at-microsoft-swiftkey-f77d7d5916b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "BackPress handling in Android Fragments, The old and the new!",
+      "summary": "Mohammad Reza demonstrates how much simpler and easier the new way of handling back button presses.",
+      "url": "https://proandroiddev.com/backpress-handling-in-android-fragments-the-old-and-the-new-method-c41d775fb776",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Context free Android navigation",
+      "summary": "You want a ViewModel without Android code, but some dependencies need an Activity to navigate. Or perhaps you just want to use a class that requires a Context, poisoning code by pulling the Android framework in. Josef Raska shows how to avoid this.",
+      "url": "https://proandroiddev.com/context-free-android-navigation-c83c677e7798",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Retrofit cancelling multiple API calls",
+      "summary": "Baljeet Singh shows how we can manage the cancellation of our previous API calls before making a new one when using Retrofit.",
+      "url": "https://proandroiddev.com/retrofit-cancelling-multiple-api-calls-4dc6b7dc0bbd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 11: WindowInsets - Part 1",
+      "summary": "Getting Window Insets working correctly can be tricky. With the release of Android 11 DP, there is a new API available for handling Window Insets and they are good! In this short series, Mark Allison looks at these new APIs and see how much easier things have become.",
+      "url": "https://blog.stylingandroid.com/android11-windowinsets-part1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fixing RecyclerView nested scrolling in opposite direction",
+      "summary": "Christophe Beyls writes about embedding vertical scrolling RecyclerViews in a ViewPager2 control and keeping both horizontal and vertical gestures functional.",
+      "url": "https://medium.com/@BladeCoder/fixing-recyclerview-nested-scrolling-in-opposite-direction-f587be5c1a04",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A smarter SharedPreferences with Kotlin",
+      "summary": "Nick Rose provides a simple tip for using Kotlin to improve how you use SharedPrefences on Android.",
+      "url": "https://medium.com/@nicholas.rose/a-smarter-sharedpreferences-with-kotlin-ac5ecd2056c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fast Lane to Coroutines",
+      "summary": "Bhoomi Shah writes an in-depth overview of everything Coroutines.",
+      "url": "https://medium.com/mindful-engineering/fast-lane-to-coroutines-bce8388ed82b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing Firebase for Game Developers",
+      "summary": "Playlist of a Firebase announcement and presentations from the Google Games Dev Summit.",
+      "url": "https://www.youtube.com/playlist?list=PLl-K7zZEsYLk9FCO3uS5eKllDBc_TCw5h",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing the Activity Result APIs",
+      "summary": "In this post, Adam Bennett runs through the basics of the new Activity Result APIs, how you can create your own contracts, and how this allows us to abstract away even more responsibilities from your UI.",
+      "url": "https://adambennett.dev/2020/03/introducing-the-activity-result-apis/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Delegated properties in Kotlin",
+      "summary": "In this post you'll learn how \"by lazy\" in Kotlin works internally.",
+      "url": "https://www.rockandnull.com/delegated-properties-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A cautionary tale on Android: do not call System.exit()",
+      "summary": "In this post by Carlos Mota you'll learn why you should call finish instead of System.exit(). Nice system insights.",
+      "url": "https://medium.com/@cafonsomota/a-cautionary-tale-on-android-do-not-call-system-exit-5279e0d5dbe0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Name Mangling in Kotlin",
+      "summary": "This post by Nicola Corti will teach you why Kotlin is applying name mangling on inline classes. So if you're into debugging forensics and Java interop then this post is a must read.",
+      "url": "https://proandroiddev.com/name-mangling-in-kotlin-7d0e2a7a173a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android GitHub Actions Setup",
+      "summary": "GitHub Actions is the (not so new) hotness in workflow automation. This tutorial by António Valente walks you through some basic configuration on how to run some lint checks and tests.",
+      "url": "https://coletiv.com/blog/android-github-actions-setup/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Components Architecture in a Modular World",
+      "summary": "In this post Madalin Valceleanu walks you through a great collection of architecture best practices.",
+      "url": "https://proandroiddev.com/android-components-architecture-in-a-modular-word-7414a0631969",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Are you an Android developer who loves the outdoors? If you’re passionate about writing great software, love playing outside, believe in protecting access to public lands and want to dominate the off-pavement mobile GPS market, then come join onX!",
+      "url": "https://onxmaps.bamboohr.com/jobs/view.php?id=166",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sunflower",
+      "summary": "A gardening app illustrating Android development best practices with Android Jetpack.",
+      "url": "https://github.com/android/sunflower",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "minimise",
+      "summary": "Minimise app built using kotlin multiplatform for Android & iOS. It's purposeful is to help us think more about the purchases we make and rediscover the things that we already own.",
+      "url": "https://github.com/hitherejoe/minimise",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kotlin Date Range",
+      "summary": "Implementation of rangeTo operator for LocalDate and Date in Kotlin.",
+      "url": "https://github.com/moallemi/kotlin-date-range",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MarvelHeroes",
+      "summary": "A sample Marvel heroes application based on MVVM (ViewModel, Coroutines, LiveData, Room, Repository, Koin) architecture.",
+      "url": "https://github.com/skydoves/MarvelHeroes",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google for Games Developer Summit March 2020",
+      "summary": "All the info from the Google for Games Developer Summit.",
+      "url": "https://android-developers.googleblog.com/2020/03/google-for-games-developer-summit-march.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing dual-screen layouts for Android",
+      "summary": "Microsoft released a preview of its first dual-screen layout control for Java and Kotlin developers. The new control and associated helpers will enable you to build dynamic and responsive apps that take advantage of the Microsoft Surface Duo and its two screens.",
+      "url": "https://devblogs.microsoft.com/surface-duo/introducing-dual-screen-layouts-android/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Firebase Kotlin Extensions are out of Beta!",
+      "summary": "Google announces that Firebase KTX libraries are out of Beta and recommended for all Firebase developers using Kotlin in their Android apps!",
+      "url": "https://firebase.googleblog.com/2020/03/firebase-kotlin-ga.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Assembling your Jetpack",
+      "summary": "Tiem Song, Developer Programs Engineer on the Android DevRel team, goes over the variety of tools and libraries that Jetpack has to offer to make Android development easier than ever before",
+      "url": "https://www.youtube.com/watch?v=2h-vuXC0SF8&list=PLWz5rJ2EKKc8geRCxzdVBby5nYWVT3Vjy&index=2",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "User engagement for the Google Assistant",
+      "summary": "Measure an action success is measuring how effective the action is at bringing users back, presented by Jessica Dene Earley-Cha",
+      "url": "https://www.youtube.com/watch?v=OcRvVFOz3uA&list=PLOU2XLYxmsIKgPTizdYWPPYEpU96FCJrQ&index=2&t=113s",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "number": 185,
+  "date": "2015-12-27",
+  "href": "/issues/issue-185",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "佳節愉快！",
+      "summary": "祝大家佳節愉快，2016 年一切順利！",
+      "url": "http://androidweekly.net",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在單元、整合與功能測試中模擬相依物件",
+      "summary": "Artem Zin 示範如何撰寫 Android 應用程式，讓開發者更容易為它建立可靠的單元、整合與功能測試。",
+      "url": "http://artemzin.com/blog/how-to-mock-dependencies-in-unit-integration-and-functional-tests-dagger-robolectric-instrumentation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上高效解析 JSON",
+      "summary": "Android 應用程式串接第三方 API 時，有時需要下載大量 JSON 資料。Jackson 的 Streaming API 很適合用來解析這類資料。",
+      "url": "http://www.donnfelker.com/hi-performance-json-parsing-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "撐過殭屍末日的 Gradle 技巧",
+      "summary": "César Ferreira 分享 Android Gradle 建置流程中的幾項強大功能。",
+      "url": "https://medium.com/@cesarmcferreira/gradle-tips-tricks-to-survive-the-zombie-apocalypse-3dd996604341#.rlr1neh06",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用「Find Usages」時排除建置目錄",
+      "summary": "Mike Evans 分享 Android Studio 的「Find Usages」使用技巧。",
+      "url": "https://twitter.com/m_evans10/status/679325186966077440",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "先測試，再整合",
+      "summary": "考慮在 Android 應用程式中導入外部函式庫嗎？本文示範如何先撰寫測試，實際驗證函式庫的行為。",
+      "url": "https://medium.com/@orhanobut/test-before-integrate-e713090070d6#.rmbgibgno",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上實作 Twitter 的喜歡動畫",
+      "summary": "這篇教學逐步示範如何做出類似 Twitter 應用程式星號按鈕的動畫效果。",
+      "url": "http://frogermcs.github.io/twitters-like-animation-in-android-alternative/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "下雪了",
+      "summary": "Mark Allison 應景分享如何為 View 加上飄雪效果。",
+      "url": "https://blog.stylingandroid.com/snowfall/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Android 速查表",
+      "summary": "這份 PDF 速查表為開發者與設計師整理了版面配置與 Material Design 規範。",
+      "url": "http://inthecheesefactory.com/aca/The%20Android%20Cheese%20Sheet%20rev%204.pdf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "COBI.bike 徵資深 Android 開發者（不限性別）",
+      "summary": "COBI 軟體團隊正在尋找反應敏捷、經驗豐富，且樂於在快速成長的新創公司承擔責任的 Android 開發者。我們致力於推動智慧交通，相信自行車是其中重要的一環。若你也認同，歡迎聯絡 Jana（jobs@cobi.bike）。",
+      "url": "http://www.cobi.bike/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們正在尋找熱愛 Android 開發的夥伴，在科隆辦公室或新設的多特蒙德辦公室，於舒適的環境中挑戰有難度的專案。",
+      "url": "https://www.grandcentrix.net/2015/12/21/news/jobs/android-entwickler-mw-koeln/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "來 PSPDFKit 一起打造 SDK",
+      "summary": "你熟悉 Android，卻對一般的應用程式專案提不起勁嗎？我們的 SDK 獲多家知名企業採用，剛推出的版本 2 支援編輯註解。許多應用程式都使用 PSPDFKit，也帶給我們獨特的挑戰。加入我們，一起把 SDK 做得更好！",
+      "url": "https://pspdfkit.com/jobs/#section_android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ToggleDrawable",
+      "summary": "ToggleDrawable 可為 Drawable 建立轉場動畫。它以貝茲曲線取代 SVG 圖形，也相容於 API 19 以下的舊版系統。",
+      "url": "https://github.com/renaudcerrato/ToggleDrawable",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Showhidepasswordedittext",
+      "summary": "Show/Hide Password EditText 是 Android EditText 的簡單擴充，在欄位右側加入可點選的圖示，讓使用者切換密碼的顯示與隱藏。",
+      "url": "https://github.com/scottyab/showhidepasswordedittext",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "OpenALPR",
+      "summary": "OpenALPR 是以 C++ 撰寫的開源自動車牌辨識函式庫，提供 C#、Java、Node.js 與 Python 的語言繫結。此專案將它移植到 Android。",
+      "url": "https://github.com/SandroMachado/openalpr-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Actual Number Picker",
+      "summary": "Actual Number Picker 是用來選取數字的 Android 自訂 View。設計簡潔美觀，適合高度有限的版面，也能完全透過 XML 自訂。",
+      "url": "https://github.com/milosmns/actual-number-picker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SwipeMenuRecyclerView",
+      "summary": "從 SwipeMenuListView 延伸而來的 RecyclerView 滑動選單。",
+      "url": "https://github.com/TUBB/SwipeMenuRecyclerView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Clean Simple Calendar",
+      "summary": "小巧簡單的 Android 行事曆實作。",
+      "url": "https://github.com/dpreussler/clean-simple-calendar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "easypermissions",
+      "summary": "EasyPermissions 是一個封裝函式庫，可簡化以 Android M 或更新版本為目標的應用程式處理基本系統權限的邏輯。",
+      "url": "https://github.com/googlesamples/easypermissions",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LikeButton",
+      "summary": "Like Button 函式庫可用來製作動畫按鈕，效果類似在 Twitter 按下喜歡時出現的愛心動畫。",
+      "url": "https://github.com/jd-alexander/LikeButton",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "HashTagHelper",
+      "summary": "這個函式庫能醒目標示主題標籤（如「#example」），並讓使用者點選。",
+      "url": "https://github.com/Danylo2006/HashTagHelper",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Developer Show 第 007 集",
+      "summary": "Timothy Jordan 走訪倫敦，和幾位熟面孔聊天，還客串了一集 Supercharged，並帶回改善應用程式的建議，幫你迎接「黑色星期五購物月」的下載潮。",
+      "url": "https://www.youtube.com/watch?v=43seBO5pFLY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Lien Mamitsuka 談手勢操作",
+      "summary": "手勢能讓應用程式脫穎而出。Lien Mamitsuka 與 Periscope 團隊運用手勢，改善使用者重播與錄製影片的體驗。",
+      "url": "https://www.youtube.com/watch?v=2O1uz4Tpy0o",
+      "sponsored": false
+    }
+  ]
+}

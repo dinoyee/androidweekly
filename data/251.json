@@ -1,0 +1,210 @@
+{
+  "number": 251,
+  "date": "2017-04-02",
+  "href": "/issues/issue-251",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "初探 View 的工具提示",
+      "summary": "Bryan Herbst 介紹 Android O 新增的 Tooltips API。",
+      "url": "https://medium.com/@bherbst/preliminary-look-at-view-tooltips-b127583c5691",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "精準調整 Android 的自訂文字排版",
+      "summary": "只要在程式碼中調整幾個屬性，就能改變文字的排版效果。但設計軟體使用的度量單位與 Android 文字屬性不相容，因此要找出合適的屬性值並不容易。",
+      "url": "https://www.bignerdranch.com/blog/perfecting-custom-typography-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在正式環境用 Kotlin：該繼續還是放手？",
+      "summary": "Danny Preussler 探討 Kotlin 能否長久發展，並權衡利弊，把結論留給讀者自行判斷。",
+      "url": "https://medium.com/@dpreussler/kotlin-in-production-should-you-stay-or-should-you-go-a3428b44b236",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何用 Kotlin 讓 Android 工具列像果凍般晃動",
+      "summary": "Yalantis 團隊介紹用 Kotlin 開發 JellyToolbar 的過程，帶你一步步了解這個動畫是怎麼做出來的。",
+      "url": "https://yalantis.com/blog/toolbar-jelly-animation-kotlin-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "JUnit 5 與 Lambda 運算式",
+      "summary": "JUnit 5 的設計特別考量了 Java 8 的幾項新功能，其中一項就是 Lambda 運算式。Mark Allison 示範如何在 Android 上運用這些功能。",
+      "url": "https://blog.stylingandroid.com/junit-5-lambdas/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Espresso 和 Mockito 測試 MVP",
+      "summary": "Josias Sena 示範如何用 Espresso 和 Mockito 測試 Model View Presenter（MVP）架構。",
+      "url": "https://josiassena.com/testing-mvp-using-espresso-and-mockito/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "全端原生行動應用程式開發者的崛起",
+      "summary": "如果你目前只做原生行動應用程式開發，現在是學習後端技術的時候了。Erik Hellman 以網頁後端開發者需求曾大幅成長為例，說明行動開發對後端技能的需求也將增加。",
+      "url": "https://medium.com/@erikhellman/the-rise-of-the-full-stack-native-mobile-app-developer-a0757388bc1b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Reader Monad 在 Kotlin 中實作依賴注入",
+      "summary": "Jorge Castillo 示範如何把 Kotlin 的函數式程式設計功能當作依賴注入框架使用。",
+      "url": "https://medium.com/@JorgeCastilloPr/kotlin-dependency-injection-with-the-reader-monad-7d52f94a482e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 Lambda 如何運作，以及 setOnClickListener 如何轉成 Lambda 寫法",
+      "summary": "Antonio Leiva 深入解說 Kotlin 的 Lambda 運作方式，以及如何將只有一個方法的介面轉成 Lambda 寫法。",
+      "url": "https://antonioleiva.com/lambdas-kotlin-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不改動程式碼，也能讓 Java 更好讀",
+      "summary": "IntelliJ IDEA 團隊分享幾個技巧，讓 Java 程式碼更容易閱讀。",
+      "url": "https://medium.com/@andrey_cheptsov/making-java-code-easier-to-read-without-changing-it-adeebd5c36de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android Things 上使用 Arduino 函式庫",
+      "summary": "Marcos Placona 說明如何搭配使用 Arduino 與 Android Things，從環境設定一路示範到將 Arduino 執行個體傳給驅動程式，以存取感測器資料。",
+      "url": "https://www.androidthings.rocks/2017/03/28/how-to-use-android-libraries-with-android-things/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Things 上使用外接顯示器",
+      "summary": "Gautier Mechling 介紹 Android Things 可用的外接顯示方案，從 HDMI 到黑白 LCD 都涵蓋在內。",
+      "url": "http://nilhcem.com/android-things/external-displays",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Android 開發新工具 PaintCode",
+      "summary": "PaintCode 是向量繪圖應用程式，可將圖稿轉成易於使用的 Android Java 程式碼，適合繪製不受解析度限制的圖示與自訂 UI 元素。圖稿還能加入動畫，或透過參數調整。",
+      "url": "https://www.paintcodeapp.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "免費在實機上測試行動應用程式",
+      "summary": "加入 Kobiton Beta，隨時在需要的裝置上測試行動應用程式。無論是手動測試還是執行自動化指令碼，自動產生的操作紀錄都能幫你追蹤進度、更快找出問題。立即註冊，幾分鐘內就能開始測試。",
+      "url": "https://www.kobiton.com/?utm_source=Android%20Weekly&utm_medium=Android%20Weekly%20Newsletter&utm_campaign=Android%20Weekly%204.2&utm_content=Beta%20Message",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Streak YC S11 招募行動開發技術主管",
+      "summary": "我們正在尋找充滿好奇心的人，負責 Android 與 iOS 應用程式開發。無須加入 Gmail 團隊，也能為 Gmail 使用者打造行動應用程式。傾聽使用者的需求，做出他們喜愛、每天都會用的產品。",
+      "url": "https://www.streak.com/careers#MobileTechLead",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "eero 招募資深 Android 工程師",
+      "summary": "eero 正在打造未來的連網家庭，尋找資深 Android 工程師帶領團隊。你將指導其他工程師、改善建置流程、與 eero 的軟硬體團隊合作，並在未來的產品創新中扮演關鍵角色。",
+      "url": "https://boards.greenhouse.io/eero/jobs/79764#.WN69CRIrJo4",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "想用 Dagger 2、RxJava 和 Retrofit 打造出色的軟體嗎？The App Business 正在尋找有經驗的 Android 工程師，在步調快速的敏捷開發環境中，為 TfL、Met Office 和 Unilever 等客戶交付精良的軟體。",
+      "url": "https://app.jobvite.com/j?cj=oajG1fwU&s=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Tinder 招募資深 Android 工程師",
+      "summary": "你擅長 Android 開發、喜歡簡潔的程式碼，也想打造數千萬名使用者都看得到的產品嗎？Tinder 正在招募資深 Android 工程師，帶領產品更上一層樓。請由下方應徵。",
+      "url": "https://www.gotinder.com/jobs?gh_jid=264208",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "JellyToolbar",
+      "summary": "JellyToolbar 是帶有動畫的 View，操作時會呈現輕快的晃動效果。相關部落格文章介紹了實作方式。",
+      "url": "https://github.com/Yalantis/JellyToolbar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Router",
+      "summary": "Android Router 是 Android 元件化協定框架，用來降低複雜專案中各元件的耦合度。",
+      "url": "https://github.com/TangXiaoLv/Android-Router",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Typesetter",
+      "summary": "這個 Android 工具可呈現文字位置的變化。",
+      "url": "https://github.com/bignerdranch/Typesetter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Telegram",
+      "summary": "Telegram 是一款注重速度與安全的通訊應用程式，快速、簡單且免費。這個程式碼儲存庫收錄 Android 版 Telegram 的官方原始碼。",
+      "url": "https://github.com/DrKLO/Telegram",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Badger",
+      "summary": "Badger 是一個用途單純的通用函式庫，可替各種 Drawable 與選單項目加上徽章。",
+      "url": "https://github.com/volders/Badger",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Classyshark Calculate Size",
+      "summary": "這個由 DEX Ninja Boris Farber 開發的函式庫，可計算某項依賴在 APK 類別中占用的空間。",
+      "url": "https://github.com/borisf/classyshark-calculate-size",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SlidingRootNav",
+      "summary": "這是類似 DrawerLayout 的 ViewGroup，抽屜藏在內容 View 下方，移開內容即可顯示抽屜。",
+      "url": "https://github.com/yarolegovich/SlidingRootNav",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "邀你搶先體驗 Android Studio 預覽版",
+      "summary": "Google 公開了專門提供 Android Studio 預覽版的新網站。",
+      "url": "https://android-developers.googleblog.com/2017/03/calling-all-early-adopters-for-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Espresso 進階應用",
+      "summary": "Iñaki Villar 示範 Espresso 如何與不同框架整合，以及它在 Android 系統上的運作方式，深入介紹 Espresso 的進階機制。他也說明測試與插樁的方法，以及自己使用的工具。",
+      "url": "https://realm.io/news/mobilization-inaki-villar-espresso-beyond-the-basics/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Data Binding 實戰",
+      "summary": "Android 的 Data Binding 用途廣泛，搭配合適的架構，能讓程式碼更簡潔易懂。這場演講從 Data Binding 的基礎概念出發，接著很快進入進階技巧與功能。",
+      "url": "https://realm.io/news/droidkaigi-kevin-pelgrims-data-real-world-data-binding/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Droidcon Boston 4 月 10 至 11 日登場，最後報名機會！",
+      "summary": "首屆 Droidcon Boston 將於 2017 年 4 月 10 至 11 日在 South End 的 Calderwood Pavillion 舉行。為了讓有意參加的人都能到場，主辦單位提供技術社群專屬優惠。讀者透過此連結可折抵 $100，優惠只到 4 月 3 日午夜。",
+      "url": "https://www.eventbrite.com/e/droidcon-boston-tickets-31396904988?discount=LAST-CALL",
+      "sponsored": false
+    }
+  ]
+}

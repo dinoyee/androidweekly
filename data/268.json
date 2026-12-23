@@ -1,0 +1,182 @@
+{
+  "number": 268,
+  "date": "2017-07-30",
+  "href": "/issues/issue-268",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "串起 Unity 與 Android",
+      "summary": "Andreas Vourkos 解析用 Unity 建立的 Android App 架構，並示範如何運用 WindowManager 與不同類型的 Window，解決 Unity 5.6 帶來的問題。",
+      "url": "https://android.jlelse.eu/unity-and-android-connecting-the-dots-6368b31e86c5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 Bluetooth Low Energy（第 1 篇）",
+      "summary": "Andrew Lunsford 在本系列示範如何設定 Bluetooth Low Energy（BLE）用戶端與伺服器，並釐清 Generic Attribute Profile（GATT）的通訊流程。",
+      "url": "https://www.bignerdranch.com/blog/bluetooth-low-energy-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 搭配使用 Dagger、ButterKnife 與 MVP（第 1 篇）",
+      "summary": "Vandolf Estrellado 完整示範如何搭配使用 Dagger、ButterKnife 與 Model-View-Presenter（MVP）。這是系列的第 1 篇，共 3 篇。",
+      "url": "https://proandroiddev.com/how-to-android-dagger-2-10-2-11-butterknife-mvp-part-1-eb0f6b970fd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼每位 Android 開發者都該用 Anko",
+      "summary": "Anko 是運用 Kotlin 特性加快 Android 開發速度的函式庫，讓開發更方便。Adrián Bukros 介紹其中幾項實用功能。",
+      "url": "https://www.kotlindevelopment.com/why-should-use-anko/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 .class 檔看 Kotlin",
+      "summary": "Boris Farber 想了解 Kotlin 如何編譯成 Java/Dex 位元組碼，以及 Android 執行環境實際看到什麼。他介紹自己為此開發的開源工具。",
+      "url": "https://medium.com/@BorisFarber/exploring-the-class-side-of-kotlin-d4af0d1065e2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "函數式反應式程式設計入門",
+      "summary": "Dan Lew 在今年的演講中拆解函數式反應式程式設計（FRP）這個名稱，說明其由來與值得關注的原因。本文是演講的文字整理。",
+      "url": "http://blog.danlew.net/2017/07/27/an-introduction-to-functional-reactive-programming/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者必讀的 RxJava 指南",
+      "summary": "Android 開發者處理並行工作時有許多選擇。這份完整指南聚焦 ReactiveX for Java（RxJava），帶你學習它的用法。",
+      "url": "http://blog.jimbaca.com/essential-rxjava-guide-for-android-developers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "採用 Kotlin 前該考慮的難題",
+      "summary": "採用任何新語言都有實際成本，Kotlin 也未必適合每個團隊。Ryan Cooke 深入探討 Android 開發者使用 Kotlin 時可能面臨的挑戰，並提出解法。",
+      "url": "https://medium.com/@Pinterest_Engineering/the-case-against-kotlin-2c574cb87953",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Architecture Components：測試與其他議題",
+      "summary": "在系列最後一篇，Mark Allison 從整體角度回顧 Architecture Components 能為開發者帶來哪些好處。",
+      "url": "https://blog.stylingandroid.com/architecture-components-summary/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 RecyclerView 與 LayoutAnimation 製作動畫（第 2 篇）",
+      "summary": "學習如何用自訂動畫，將項目加入原本空白的 RecyclerView 格狀版面。",
+      "url": "https://medium.com/@patrick_iv/enter-animation-using-recyclerview-and-layoutanimation-part-2-grids-688829b1d29b",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild：為行動開發打造、開箱即用的 CI 與 CD 平台",
+      "summary": "Buddybuild 專為 iOS 與 Android 開發者整合 CI、CD 和使用者意見回饋。Slack、Meetup、Mozilla 等數千家公司採用 buddybuild，讓團隊能專心打造使用者喜愛的 App。立即註冊。",
+      "url": "https://www.buddybuild.com/?utm_source=newsletter&utm_medium=email&utm_campaign=android_weekly_0722&utm_term=Android",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Uber、Citi 與 500+ 位行動產業領袖齊聚舊金山",
+      "summary": "最具影響力的行動產品領袖盛會將於 2017 年回歸！Open Mobile Summit 將於 11 月 29 至 30 日在舊金山舉行，匯集全球頂尖品牌與行動優先的業界領袖，帶你掌握行動產業全貌與突破性的產品策略。立即索取活動手冊！",
+      "url": "http://www.openmobilemedia.com/san-francisco/?utm_source=Android+Weekly&utm_medium=Newsletter&utm_campaign=4860",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "我們的行動團隊負責規劃並打造無人駕駛車的車內體驗。我們讓乘客能與車輛互動、掌握行車狀況，對車輛的動作感到安心。我們採用迭代開發，逐步將 UX 構想融入產品。",
+      "url": "https://www.getcruise.com/careers/listing/701608",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "classyshark-bytecode-viewer",
+      "summary": "以 Java 程式碼與位元組碼兩種格式，檢視 Kotlin 產生的類別。",
+      "url": "https://github.com/borisf/classyshark-bytecode-viewer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "noise",
+      "summary": "Noise 為以 C 撰寫的 FFT 實作 kissfft 提供 Android 封裝，API 容易上手，也符合 Android 開發者熟悉的使用方式。",
+      "url": "https://github.com/paramsen/noise",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RoomRxJava",
+      "summary": "這個 Room 與 RxJava 範例示範如何用 Room 以 Observable 讀取資料庫。Observable 除了發出查詢結果，也會在資料異動時發出更新。",
+      "url": "https://github.com/srinurp/RoomRxJava",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Robolectric 3.4 發布",
+      "summary": "Robolectric 3.4 改善對 Android O Developer Preview 2、PackageManager 和許多其他 Android 類別的支援，並修正多項錯誤。",
+      "url": "https://github.com/robolectric/robolectric/releases/tag/robolectric-3.4",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Testing Support Library 1.0 推出了！",
+      "summary": "Google 宣布推出 Android Testing Support Library（ATSL）1.0。",
+      "url": "https://android-developers.googleblog.com/2017/07/android-testing-support-library-10-is.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Developer Preview 4 已推出，Android O 正式版即將登場！",
+      "summary": "Google 正陸續推出 Android O Developer Preview 4，讓開發者確認 App 已準備就緒。這是今年夏季稍晚向使用者推出 Android O 正式版前的最後一個預覽版。",
+      "url": "https://android-developers.googleblog.com/2017/07/developer-preview-4-now-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.0 Canary 8",
+      "summary": "Android Studio 3.0 Canary 8 已推出，此版著重提升穩定性，為達到 Beta 版的品質做準備。",
+      "url": "https://androidstudio.googleblog.com/2017/07/android-studio-30-canary-8-is-now.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：程式碼審查",
+      "summary": "Maria Neumayer 分享團隊如何改善程式碼審查流程。其中一個訣竅是在 pull request 附上圖片，讓審查者一眼看出 UI 預期的樣貌。",
+      "url": "https://www.youtube.com/watch?v=OWXttoCdL4U&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Reddit AMA 精華與更多話題",
+      "summary": "在這集輕鬆聊的節目中，DF 與 KG 先簡短回顧 Android 工程團隊近期在 Reddit 舉辦的 AMA 問答精華。",
+      "url": "http://fragmentedpodcast.com/episodes/91/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Architecture Components 2：資料持久化",
+      "summary": "Chet 與 Tor 邀請 Yigit Boyar 和 Sergei Vasilinetc，一起聊聊新的 Architecture Components 專案。",
+      "url": "http://androidbackstage.blogspot.com/2017/07/episode-73-architecture-components-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "鏡中世界：Android 上的電腦視覺",
+      "summary": "想知道你的 Android 裝置看見了什麼嗎？跟著 Adrián Catalán 透過不同範例探索行動裝置上的電腦視覺，並認識現有視覺 API 的基本用法。",
+      "url": "http://news.realm.io/news/through-the-looking-glass-eyes-of-an-android-droidcon-2017/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 Android 的 View 與手勢",
+      "summary": "Caren Chang 說明 setOnClickListener() 與 setOnLongClickListener() 的運作方式，並探討 Android 如何配置 View 階層。",
+      "url": "https://news.realm.io/news/understanding-android-views-and-gestures-android-meetup-chang-2017/",
+      "sponsored": false
+    }
+  ]
+}

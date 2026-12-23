@@ -1,0 +1,189 @@
+{
+  "number": 753,
+  "date": "2026-11-15",
+  "href": "/issues/issue-753",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile debugging: full context, no sampling",
+      "summary": "Debugging mobile apps is weird: intermittent connections, mid-onboarding drop-offs, edge cases on devices you've never tested. bitdrift captures 100% of data, unsampled and in real time, so it’s immediately queryable by engineers and agents. Try bitdrift: mobile observability for the real world.",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pit Board Reading: Accessibility in Compose Multiplatform",
+      "summary": "KMP Bits explores making Compose Multiplatform UIs accessible to TalkBack and VoiceOver through semantics and labels.",
+      "url": "https://medium.com/@kmpbits/pit-board-reading-accessibility-in-compose-multiplatform-kmp-bits-4be2c9bffe4c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How SmileID Scaled Identity Verification to 18,000+ Android Device Types with CameraX",
+      "summary": "Donovan McMurray explains how SmileID used CameraX to scale identity verification across 18,000+ Android device types.",
+      "url": "https://developer.android.com/blog/posts/smileid-camerax-android-identity-verification",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Clear your Kotlin's code mutation report using Jev",
+      "summary": "Leonidas Partsas outlines using Jev to triage PIT mutation testing reports for Kotlin projects.",
+      "url": "https://le0nidas.gr/2026/11/08/clear-your-kotlins-code-mutation-report-using-jev",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating a Real Android App to Kotlin Multiplatform 3/4 — Sharing the UI without losing safety net",
+      "summary": "Daniel Voko explains sharing Compose UI across Kotlin Multiplatform while keeping Roborazzi screenshot tests working.",
+      "url": "https://proandroiddev.com/migrating-a-real-android-app-to-kotlin-multiplatform-3-4-sharing-the-ui-without-losing-safety-net-f74a6bf408ae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building Reliable Text Editing in Compose: TextFieldState, TextFieldBuffer, and Compose 1.12 Styling",
+      "summary": "Arda Kazancı explains why Compose text fields are moving to TextFieldState and how to structure it.",
+      "url": "https://ardakazanci.com/posts/building-reliable-text-editing-in-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Recalculated, not recomposed: what does one tap cost in a Compose paywall?",
+      "summary": "Jaewoong Eum examines why one tap in a Compose paywall costs hundreds of milliseconds.",
+      "url": "https://www.revenuecat.com/blog/engineering/android-paywall-improve",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Morph Text dissolves one word into the next",
+      "summary": "Juan Silva explains how to port the Gooey text morphing effect to Compose using blur and threshold colour matrices.",
+      "url": "https://dev.to/lightscout/how-morph-text-dissolves-one-word-into-the-next-47cl",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android UI thread vs. RenderThread: what actually happens when a frame is drawn",
+      "summary": "Ravi Rawal explains how the UI thread and RenderThread split frame work, and why jank can persist.",
+      "url": "https://ravirawal13.medium.com/android-ui-thread-vs-renderthread-3f54bb74340f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Type-Safe Deep Links in Jetpack Navigation 3: UriDeepLinkMatcher, DeepLinkSerializer, and Synthetic Back Stacks",
+      "summary": "Arda Kazancı explains type-safe deep links in Navigation 3 with matchers, custom serializers, and synthetic back stacks.",
+      "url": "https://ardakazanci.com/posts/type-safe-deep-links-jetpack-navigation-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Rough First Sketch of the Compose Runtime",
+      "summary": "Wolfram Rittmeyer outlines the high-level architecture of the Compose runtime, from composition and recomposition to the snapshot system.",
+      "url": "https://www.grokkingandroid.com/a-rough-first-sketch-of-the-compose-runtime/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "stop filling the google play data safety form manually",
+      "summary": "Wajahat Karim explains how an open-source agent skill generates Google Play data safety CSVs automatically.",
+      "url": "https://www.wajahatkarim.com/2026/11/stop-filling-play-data-safety-manually",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "IntelliJ and Android Studio Are Dropping Swift. Where Do KMP Devs Write Their iOS Code Now?",
+      "summary": "Chetan Gupta examines where Kotlin Multiplatform developers write iOS code after IntelliJ drops Swift editing support.",
+      "url": "https://chetan-garg36.medium.com/intellij-and-android-studio-are-dropping-swift-where-do-kmp-devs-write-their-ios-code-now-3f5a54cf8288?sk=3ec3e31797f47402d8f3ddddc218b951",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Data Class vs Class: equals, copy, componentN and Bytecode",
+      "summary": "Mayank Kumar explains how Kotlin data classes generate equals, copy, and componentN, and where they break.",
+      "url": "https://imayankkumar.com/blog/kotlin-data-class/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 1.13 and Android Graphics: MeshGradientPainter, MorphPolygonShape, Progressive Blur, and RuntimeColorFilter",
+      "summary": "Arda Kazancı explores Compose 1.13 graphics features, including mesh gradients, morphing shapes, progressive blur, and wide color gamut.",
+      "url": "https://ardakazanci.com/posts/new-graphics-features-in-jetpack-compose-and-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The New Android 17 Standard: Why Memory Budgeting is no Longer Optional",
+      "summary": "Santiago Mattiauda explains Android 17's per-app memory limits, how the system terminates overbudget apps, and how to detect them.",
+      "url": "https://medium.com/@santimattius/the-new-android-17-standard-why-memory-budgeting-is-no-longer-optional-9e6601410581",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Play Data Safety",
+      "summary": "A Claude Code and Gemini CLI skill that fills Google Play's Data safety form from your app's real code.",
+      "url": "https://github.com/wajahatkarim3/play-data-safety-skill",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "phonedriver",
+      "summary": "A Rust-based MCP server and CLI that lets AI agents like Claude Code control Android and iOS phones.",
+      "url": "https://github.com/hridaya423/phonedriver",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-hilt-extension",
+      "summary": "A Hilt extension that adds Perfetto tracing for Hilt creation and injection, plus coroutine helpers.",
+      "url": "https://github.com/santimattius/android-hilt-extension",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Powering Seamless Player Sign-In: Introducing the Open-Source Sign in with Google Plugin for Unity",
+      "summary": "Google announces an open-source Sign in with Google plugin for Unity, compatible with Unity 6.5 and Credential Manager.",
+      "url": "https://developer.android.com/blog/posts/open-source-google-sign-in-unity",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#106 - Do we still need Android Studio?",
+      "summary": "The Developers' Bakery hosts discuss whether Android developers still need Android Studio amid AI coding agents.",
+      "url": "https://thebakery.dev/106/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Learn Agentic Development as a Beginner - NEW Course & Special Launch Deal",
+      "summary": "Philipp Lackner introduces his new beginner course on agentic development, with an early-bird launch deal.",
+      "url": "https://www.youtube.com/watch?v=PtD7mQoIT5w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android AppFunctions: Exposing Your App to AI Agents",
+      "summary": "Nav Singh shows how AppFunctions lets Android apps expose capabilities to AI agents.",
+      "url": "https://youtu.be/VjJtFcsesuQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Koin & the Kotlin Compiler",
+      "summary": "Arnaud Giuliani explains how Koin moves to the Kotlin compiler for compile-time safety, a safer DSL, and DI migration.",
+      "url": "https://www.youtube.com/watch?v=Qjl50Y4L0DY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build secure AI Android apps in Google AI Studio with Firebase AI Logic & App Check",
+      "summary": "Firebase's Rosário shows how Google AI Studio auto-wires Firebase AI Logic and App Check into Android apps.",
+      "url": "https://www.youtube.com/watch?v=ms3vRyTM8w0",
+      "sponsored": false
+    }
+  ]
+}

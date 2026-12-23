@@ -1,0 +1,168 @@
+{
+  "number": 415,
+  "date": "2020-05-24",
+  "href": "/issues/issue-415",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Ultimate Guide to Android Bluetooth Low Energy",
+      "summary": "Chee Yi Ong goes over the basics of BLE that Android developers need to know, as well as walk through real-world examples of common BLE operations like scanning, connecting, reading, writing and setting up indications or notifications.",
+      "url": "https://punchthrough.com/android-ble-guide/?utm_source=BlogEmail&utm_medium=Email&utm_campaign=UltimateGuideAndroidBLE&mc_cid=90ca5a8b0b&mc_eid=7aa903ffa8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding RxJava Create and fromCallable Operator",
+      "summary": "Amit Shekhar compares the RxJava Create and fromCallable operators to help understand when to use each on your use-case.",
+      "url": "https://blog.mindorks.com/understanding-rxjava-create-and-fromcallable-operator",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SavedStateHandle to the Rescue",
+      "summary": "Patrick Dattilio describes how to inject persistence into your AndroidX ViewModels.",
+      "url": "https://medium.com/making-meetup/savedstatehandle-to-the-rescue-bec7ce8257f1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build and operate Android apps faster with Bitrise",
+      "summary": "From Android-specific solutions to full cross-platform support, we aim to streamline your development process through one, easy-to-use service. Whether you work in Kotlin, React Native, or any other framework, Bitrise is the way to go. Sign up for a free trial today!",
+      "url": "https://www.bitrise.io/features/android-features?utm_source=sponsorship_newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweeklyQ22020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Unidirectional Data Flow — Kotlin Flow vs. RxJava",
+      "summary": "Adam Hurwitz compares and contrasts implementing unidirectional data flow in RxJava vs Kotlin Coroutines' Flow.",
+      "url": "https://proandroiddev.com/udf-flowvsrx-a792b946d75c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Easy Android Scopes",
+      "summary": "Ryan Harter takes a look at some of the existing approaches that allow us to create presenters that will live in the context of our views, and then shares an alternate approach that he's used to ensure presenters are properly bound to their view’s lifecycle.",
+      "url": "https://ryanharter.com/blog/2020-03-13-easy-android-scopes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "View Binding: The Definitive way to access views on Android",
+      "summary": "Antonio Leiva describes View Binding, a new view access mechanism that was released in conjunction with Android Studio version 3.6 which has several advantages that make it the most interesting option today.",
+      "url": "https://antonioleiva.com/view-binding-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🌊 StateFlow, End of LiveData?",
+      "summary": "In this article, Shreyas Patil shows how to use Kotlin Coroutine StateFlow in Android in place of LiveData.",
+      "url": "https://medium.com/scalereal/stateflow-end-of-livedata-a473094229b3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Leveraging AssistedInjection to inject ViewModels",
+      "summary": "Sometimes when injecting objects using Dagger, things can get tricky if you need a runtime argument to construct your class. Gabor Varadi shows a technique for making this work.",
+      "url": "https://proandroiddev.com/dagger-party-tricks-leveraging-assistedinjection-to-inject-viewmodels-with-savedstatehandle-and-93fe009ad874",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Shape: Living On The Edge",
+      "summary": "Mark Allison shows how we can change the behavior of how Material 2.0 edges are rendered and this provides us with even more possibilities for customizing our shapes. Since we cannot control the edge rendering from XML, we have to start doing things in Kotlin.",
+      "url": "https://blog.stylingandroid.com/material-shape-edges/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reification of the Erased",
+      "summary": "Generics can be limiting when you need to access type info in a generic function, and the compiler tells you the info doesn’t exist! Murat Yener describes how reification helps with this when writing Kotlin code.",
+      "url": "https://medium.com/androiddevelopers/reification-of-the-erased-41e246725d2c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Result Monad",
+      "summary": "In this post Adam Bennett explains why we need a Result class, how it works, what problems it solves, and shows some examples of how we use it at the end.",
+      "url": "https://adambennett.dev/2020/05/the-result-monad/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Humbly Confident Senior Android Developer",
+      "summary": "We build “You Need a Budget”, the best budgeting software around. For more than a decade, people have been buying YNAB and then telling their friends how it changed their lives. We're looking for a Senior Android Developer to join us in helping people gain total control of their money.",
+      "url": "https://ynab.recruiterbox.com/jobs/fk0qvv6",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Decorator",
+      "summary": "Decorator is an Android library that helps creating composable margins and dividers in RecyclerViews",
+      "url": "https://github.com/cabriole/Decorator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "gradle-static-analysis-plugin",
+      "summary": "Easy and consistent setup of static analysis tools for Android and Java projects",
+      "url": "https://github.com/GradleUp/gradle-static-analysis-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TransformationLayout",
+      "summary": "Transform into a different view or activity using morphing animations. Using Transformation motions of new material version",
+      "url": "https://github.com/skydoves/TransformationLayout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeAcademy-Playground",
+      "summary": "Playground project for the Jetpack Compose APIs",
+      "url": "https://github.com/hitherejoe/ComposeAcademy-Playground",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Say hello to the helpful Firebase Emulator",
+      "summary": "Google introduces the Emulator UI to the Firebase community, a local web app that allows you to manage local emulators that make up the Firebase Local Emulator Suite.",
+      "url": "https://firebase.googleblog.com/2020/05/local-firebase-emulator-ui.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Hosting, an origin story",
+      "summary": "In this episode David East tells you the story of how Firebase Hosting got started. You'll hear from the first ever engineer on the product (Chris Raynor), the current technical lead (Michael Bleigh), and even another engineer (Dahlia Salem) will teach you how to run server code on Firebase Hosting.",
+      "url": "http://firebasepodcast.googledevelopers.libsynpro.com/-firebase-hosting-an-origin-story",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Week 6 - Navigation Architecture Component",
+      "summary": "This week's lecture by Nate Ebel will teach you how to implement Fragment navigation in your app using the Navigation Architecture Component from Android Jetpack.",
+      "url": "https://www.youtube.com/watch?v=f8sBujQmEIw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AndroidX. Jetpack. AndroidX. Jetpack. Whatever.",
+      "summary": "In this episode, Romain, Chet and Tor talked with Nick Anthony and Alan Viverette from the AndroidX team about... AndroidX. And Jetpack. An",
+      "url": "http://androidbackstage.blogspot.com/2020/05/episode-139-androidx-jetpack-androidx.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Remote work and Mobile DevOps with Joe Birch",
+      "summary": "This episode focuses on different aspects of remote work, Mobile DevOps, and how to remain productive from home, featuring special guest: Joe Birch.",
+      "url": "https://blog.bitrise.io/podcast-with-joe-birch",
+      "sponsored": false
+    }
+  ]
+}

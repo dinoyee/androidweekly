@@ -1,0 +1,196 @@
+{
+  "number": 407,
+  "date": "2020-03-29",
+  "href": "/issues/issue-407",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "開箱 Koin 2.1",
+      "summary": "Arnaud Giuliani 分享歷經數月開發的 Koin 2.1 成果。",
+      "url": "https://medium.com/koin-developers/unboxing-koin-2-1-7f1133ebb790",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Microsoft SwiftKey 如何縮小 App 體積",
+      "summary": "SwiftKey 團隊分享縮小 Android App 體積的過程，從最初的分析一路談到實際修改與改善成果。",
+      "url": "https://medium.com/android-microsoft/app-size-reduction-at-microsoft-swiftkey-f77d7d5916b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Fragment 處理返回鍵的新舊做法",
+      "summary": "Mohammad Reza 示範新的返回鍵處理方式，看看實作能簡化多少。",
+      "url": "https://proandroiddev.com/backpress-handling-in-android-fragments-the-old-and-the-new-method-c41d775fb776",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不依賴 Context 的 Android 導覽",
+      "summary": "想讓 ViewModel 不含 Android 程式碼，有些依賴項目卻需要 Activity 才能導覽；有時只是想使用某個類別，也因它需要 Context 而引入 Android 框架。Josef Raska 示範如何避免這些情況。",
+      "url": "https://proandroiddev.com/context-free-android-navigation-c83c677e7798",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Retrofit 取消多個 API 呼叫",
+      "summary": "Baljeet Singh 示範如何在使用 Retrofit 發出新的 API 呼叫前，取消先前的呼叫。",
+      "url": "https://proandroiddev.com/retrofit-cancelling-multiple-api-calls-4dc6b7dc0bbd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 11 的 WindowInsets（第 1 篇）",
+      "summary": "要正確處理 Window Insets 並不容易。Android 11 DP 推出了好用的新 API，Mark Allison 在這個短篇系列中介紹這些 API，看看現在的做法簡化了多少。",
+      "url": "https://blog.stylingandroid.com/android11-windowinsets-part1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "修正 RecyclerView 不同方向的巢狀捲動問題",
+      "summary": "Christophe Beyls 介紹如何將垂直捲動的 RecyclerView 嵌入 ViewPager2，讓水平與垂直手勢都能正常運作。",
+      "url": "https://medium.com/@BladeCoder/fixing-recyclerview-nested-scrolling-in-opposite-direction-f587be5c1a04",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 更靈活地使用 SharedPreferences",
+      "summary": "Nick Rose 分享一個簡單的 Kotlin 技巧，改善在 Android 上使用 SharedPreferences 的方式。",
+      "url": "https://medium.com/@nicholas.rose/a-smarter-sharedpreferences-with-kotlin-ac5ecd2056c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "快速掌握 Coroutines",
+      "summary": "Bhoomi Shah 全面且深入地介紹 Coroutines。",
+      "url": "https://medium.com/mindful-engineering/fast-lane-to-coroutines-bce8388ed82b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為遊戲開發者介紹 Firebase",
+      "summary": "這份播放清單收錄 Google Games Dev Summit 的 Firebase 消息與演講。",
+      "url": "https://www.youtube.com/playlist?list=PLl-K7zZEsYLk9FCO3uS5eKllDBc_TCw5h",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Activity Result APIs",
+      "summary": "Adam Bennett 介紹新版 Activity Result APIs 的基礎用法、如何建立自訂合約，以及如何藉此將更多職責從 UI 中抽離。",
+      "url": "https://adambennett.dev/2020/03/introducing-the-activity-result-apis/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的委派屬性",
+      "summary": "本文介紹 Kotlin 的 by lazy 在內部如何運作。",
+      "url": "https://www.rockandnull.com/delegated-properties-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發警示：別呼叫 System.exit()",
+      "summary": "Carlos Mota 從系統運作原理解釋，為何應呼叫 finish 而非 System.exit()。",
+      "url": "https://medium.com/@cafonsomota/a-cautionary-tale-on-android-do-not-call-system-exit-5279e0d5dbe0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的名稱修飾機制",
+      "summary": "Nicola Corti 解釋 Kotlin 為何對行內類別套用名稱修飾。對深入追查程式錯誤或 Java 互通性感興趣的開發者值得一讀。",
+      "url": "https://proandroiddev.com/name-mangling-in-kotlin-7d0e2a7a173a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android 專案設定 GitHub Actions",
+      "summary": "GitHub Actions 雖已推出一段時間，仍是工作流程自動化的熱門工具。António Valente 示範如何透過基本設定執行 Lint 檢查與測試。",
+      "url": "https://coletiv.com/blog/android-github-actions-setup/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "模組化開發中的 Android 元件架構",
+      "summary": "Madalin Valceleanu 帶你認識一系列架構設計的最佳做法。",
+      "url": "https://proandroiddev.com/android-components-architecture-in-a-modular-word-7414a0631969",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 位 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "你是熱愛戶外活動的 Android 開發者嗎？如果你熱衷於撰寫優質軟體、喜歡走向戶外、相信應保障大眾使用公有土地的權利，並想在越野行動 GPS 市場取得領先地位，歡迎加入 onX！",
+      "url": "https://onxmaps.bamboohr.com/jobs/view.php?id=166",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sunflower",
+      "summary": "一款園藝 App，示範使用 Android Jetpack 開發 Android App 的最佳做法。",
+      "url": "https://github.com/android/sunflower",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "minimise",
+      "summary": "Minimise 是以 Kotlin Multiplatform 為 Android 和 iOS 打造的 App，幫助我們在購物前多想一想，重新發掘已經擁有的物品。",
+      "url": "https://github.com/hitherejoe/minimise",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kotlin Date Range",
+      "summary": "為 Kotlin 中的 LocalDate 與 Date 實作 rangeTo 運算子。",
+      "url": "https://github.com/moallemi/kotlin-date-range",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MarvelHeroes",
+      "summary": "以 MVVM 架構打造的 Marvel 英雄範例 App，使用 ViewModel、Coroutines、LiveData、Room、Repository 與 Koin。",
+      "url": "https://github.com/skydoves/MarvelHeroes",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google for Games Developer Summit March 2020",
+      "summary": "彙整 Google for Games Developer Summit 的所有資訊。",
+      "url": "https://android-developers.googleblog.com/2020/03/google-for-games-developer-summit-march.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "認識 Android 雙螢幕版面配置",
+      "summary": "Microsoft 為 Java 與 Kotlin 開發者推出首款雙螢幕版面配置控制項的預覽版。新控制項與配套工具可協助你打造動態、響應式的 App，充分運用 Microsoft Surface Duo 的兩個螢幕。",
+      "url": "https://devblogs.microsoft.com/surface-duo/introducing-dual-screen-layouts-android/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Firebase Kotlin Extensions 結束 Beta 測試！",
+      "summary": "Google 宣布 Firebase KTX 函式庫已結束 Beta 測試，並建議所有在 Android App 中使用 Kotlin 的 Firebase 開發者採用。",
+      "url": "https://firebase.googleblog.com/2020/03/firebase-kotlin-ga.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "組裝你的 Jetpack",
+      "summary": "Android DevRel 團隊的開發者計畫工程師 Tiem Song 介紹 Jetpack 提供的各種工具與函式庫，說明它們如何讓 Android 開發比以往更輕鬆。",
+      "url": "https://www.youtube.com/watch?v=2h-vuXC0SF8&list=PLWz5rJ2EKKc8geRCxzdVBby5nYWVT3Vjy&index=2",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Assistant 的使用者參與度",
+      "summary": "Jessica Dene Earley-Cha 介紹如何評估 Action 吸引使用者回訪的成效，藉此衡量 Action 是否成功。",
+      "url": "https://www.youtube.com/watch?v=OcRvVFOz3uA&list=PLOU2XLYxmsIKgPTizdYWPPYEpU96FCJrQ&index=2&t=113s",
+      "sponsored": false
+    }
+  ]
+}

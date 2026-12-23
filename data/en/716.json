@@ -1,0 +1,133 @@
+{
+  "number": 716,
+  "date": "2026-03-01",
+  "href": "/issues/issue-716",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Release white-label apps with a single click",
+      "summary": "Shipping white-label apps used to mean repeating the same steps and signing in and out of Google Play Console dozens of times per release. With Runway, ship everything in one place, just once.",
+      "url": "https://www.runway.team/use-case/white-label?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=feb-8-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing the Experimental Styles API in Jetpack Compose",
+      "summary": "Jaewoong Eum examines the experimental Compose Styles API for declarative, interaction-aware styling with automatic animations and efficient modifier invalidation.",
+      "url": "https://doveletter.dev/preview/articles/compose-styles",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Dependencies injection with unit-tests and Koin",
+      "summary": "Tezov explores how Koin actually works by observing what happens when dependencies are resolved at runtime.",
+      "url": "https://itnext.io/understanding-dependencies-injection-with-unit-tests-and-koin-04f4032f6bea",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KMP Architecture: The Case for Pure Kotlin ViewModels",
+      "summary": "Fredrick Chibuzor Osuala recommends pure Kotlin ViewModels with platform-owned scope and lifecycle wrappers to keep commonMain independent and interop predictable.",
+      "url": "https://medium.com/@fredosuala/kmp-architecture-the-case-for-pure-kotlin-viewmodels-c85ce95499ee",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "On-Device RAG for App Developers: Embeddings, Vector Search, and Beyond",
+      "summary": "Sasha Denisov outlines on-device RAG using local embeddings plus vector search.",
+      "url": "https://medium.com/google-developer-experts/on-device-rag-for-app-developers-embeddings-vector-search-and-beyond-47127e954c24",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hunting the Play Store Heisenbug: R8, ART Verify Mode, and Firebase Init Races",
+      "summary": "Adit Lal shows Play Store ART verify mode plus R8 full mode can trigger a Firebase init race.",
+      "url": "https://aditlal.dev/play-store-heisenbug-art-verify/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose and the Speed of Thinking",
+      "summary": "Annyce Davis considers how Compose removes cognitive drag, speeding up debugging, previews, and testing.",
+      "url": "https://annycedavis.com/2026/02/jetpack-compose-and-the-speed-of-thinking.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adding Navigation support to Large Content Viewer with Compose",
+      "summary": "Eevis Panula adds accessible navigation to a Compose large-content viewer.",
+      "url": "https://eevis.codes/blog/2026-02-28/adding-navigation-support-to-large-content-viewer-with-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Compose Styles API: Building 8 Labs to Master Declarative Styling",
+      "summary": "Adit Lal highlights Compose’s new Styles API as a declarative styling layer that cuts boilerplate.",
+      "url": "https://aditlal.dev/compose-styles/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ProjectGuard",
+      "summary": "A Gradle plugin that acts as a powerful gatekeeper for your project's dependencies.",
+      "url": "https://github.com/rubensousa/ProjectGuard",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The Second Beta of Android 17",
+      "summary": "Google previews Android 17 Beta 2, centered on new system pickers, cross-device handoff, and privacy tightening.",
+      "url": "https://android-developers.googleblog.com/2026/02/the-second-beta-of-android-17.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The Intelligent OS: Making AI agents more helpful for Android apps",
+      "summary": "Google introduces AppFunctions and an AI-driven UI automation framework so Gemini and other agents can discover, invoke, and complete Android app tasks.",
+      "url": "https://android-developers.googleblog.com/2026/02/the-intelligent-os-making-ai-agents.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Intro to Kotlin's Flow API",
+      "summary": "Dave Leeds shows how your experience with collections and sequences can make it easy for you to start working with Flows.",
+      "url": "https://www.youtube.com/watch?v=6dOXCV_8nEI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Navigate Back With Results In Nav3",
+      "summary": "Jov Mit shows how to navigate back sending results using Navigation 3.",
+      "url": "https://www.youtube.com/watch?v=V8iaROVm-eU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Senior Developer Ranks Jetpack Compose State Management Approaches",
+      "summary": "Philipp Lackner goes over the 5 most common state management approaches for Jetpack Compose and rank them from S-tier to F-tier.",
+      "url": "https://www.youtube.com/watch?v=Zwmcr6duzhY",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "KotlinConf'26: Full Schedule and Speaker List",
+      "summary": "Discover the complete agenda and full speaker lineup for KotlinConf’26. Explore the keynote, workshops, and hands-on sessions led by industry experts. Plan your experience, bookmark must-see talks, and get ready for an inspiring Kotlin journey!",
+      "url": "https://kotl.in/d2sgll",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "number": 27,
+  "date": "2012-05-18",
+  "href": "/issues/issue-27",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 DialogFragment",
+      "summary": "Fragment 能將 Activity 拆成更小、更容易重複使用的元件。Fragment 最早隨 Honeycomb 推出，透過 v4 Compat 函式庫，舊裝置也能使用。本教學示範如何用 Fragment 建立基本的輸入對話框。",
+      "url": "http://android-developers.blogspot.de/2012/05/using-dialogfragments.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android CookBook",
+      "summary": "條條大路通羅馬，但有時你想找出最佳路徑。Android Cookbook 彙集社群貢獻的教學，說明如何完成特定工作，例如處理 GUI，或實作跨行程與行程內通訊。",
+      "url": "http://androidcookbook.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 31 天：第 6 天",
+      "summary": "Android 31 天系列第 6 天介紹選項選單與 Activity 基底類別。",
+      "url": "http://chrisrisner.com/31-Days-of-Android--Day-6%E2%80%93Options-Menus-and-Base-Activities",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "StrictMode",
+      "summary": "遇到應用程式無回應（ANR）或記憶體洩漏，卻不知道原因？啟用 StrictMode 就能取得更多應用程式執行資訊。",
+      "url": "https://developer.android.com/reference/android/os/StrictMode.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-image-manager",
+      "summary": "這款圖片管理工具能以簡單、高效能的方式非同步載入圖片資源，並提供載入不同版本、控制圖片品質等選項。",
+      "url": "http://code.google.com/p/android-image-manager/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ContractFragment",
+      "summary": "這則 gist 示範如何實作 ContractFragment，確保其所屬的 Activity 實作約定的介面。",
+      "url": "https://gist.github.com/2621173",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "用 Loader 載入 Cursor 以外的資料",
+      "summary": "如果你想用 AsyncTaskLoader 從網路載入資料，這段簡短的程式碼可以幫上忙。",
+      "url": "http://andappdevlog.tumblr.com/post/6756906908/using-loaders-beyond-cursors",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AdbToggleAccessLib",
+      "summary": "用來與 AdbToggle 通訊的函式庫。",
+      "url": "https://github.com/ramdroid/AdbToggleAccessLib",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 調整 Android 策略",
+      "summary": "Google 收購 Motorola 時，許多廠商擔心自家裝置在 Android 生態系中受到次等待遇。如今 Google 調整策略，將下一版 Android OS 的預覽資格從單一廠商擴及所有廠商，讓各家都能提早整合自訂擴充功能。",
+      "url": "http://online.wsj.com/article/SB10001424052702304371504577406511931421118.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 收入報告 #12",
+      "summary": "又一篇精彩的 Android 收入報告。想在 Google Play 商店賺錢，這是必讀資料。",
+      "url": "http://droid-blog.net/2012/05/13/android-income-report-12-may-12/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Android 應用程式設計模式",
+      "summary": "需要設計靈感嗎？Android App Patterns 收錄了多種 UI 設計模式的優秀範例。",
+      "url": "http://www.android-app-patterns.com/",
+      "sponsored": false
+    },
+    {
+      "section": "App of the Week",
+      "title": "AdbToggle",
+      "summary": "AdbToggle 是一款安全工具，可用來開啟或關閉 USB 偵錯。",
+      "url": "https://play.google.com/store/apps/details?id=com.ramdroid.adbtoggle",
+      "sponsored": false
+    }
+  ]
+}

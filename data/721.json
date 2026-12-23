@@ -1,0 +1,168 @@
+{
+  "number": 721,
+  "date": "2026-04-05",
+  "href": "/issues/issue-721",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "一鍵發布白牌應用程式",
+      "summary": "過去每次發布白牌應用程式，都得重複相同步驟，還要登入、登出 Google Play Console 數十次。現在用 Runway，在同一處操作一次就能全部發布。",
+      "url": "https://www.runway.team/use-case/white-label?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=feb-8-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過單元測試掌握 Koin Annotations 與 Koin Compiler",
+      "summary": "Tezov 示範如何搭配 Koin、Koin Compiler 與註解產生依賴關係圖，再透過單元測試驗證整個結果。",
+      "url": "https://blog.insert-koin.io/mastering-koin-annotations-with-the-koin-compiler-through-unit-tests-f5d169dad8f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 協同程式橋接：將任何採用回呼的 Android API 轉為 suspend 函式",
+      "summary": "Jaewoong Eum 說明如何用 suspendCoroutine 橋接模式，將採用回呼的 Android API 轉為簡潔的 suspend 函式。",
+      "url": "https://www.revenuecat.com/blog/engineering/kotlin-coroutine-bridge/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AppFunctions 為 Android 應用程式帶來哪些可能",
+      "summary": "Shreyas Patil 介紹 Android 的新 API AppFunctions，讓 AI 代理和助理能呼叫應用程式的功能。",
+      "url": "https://blog.shreyaspatil.dev/the-future-of-android-apps-with-appfunctions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 載入指示器：用數學打造載入動畫",
+      "summary": "Jorge Castillo 分享一組以數學原理製作的動態載入指示器。",
+      "url": "https://composeinternals.com/composeloaders",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose TextField 長度上限的隱藏問題",
+      "summary": "inDrive.Tech 說明 Jetpack Compose 內建的 maxLength 篩選器為何會略過程式碼觸發的文字變更，導致 TextField 完全無法使用。",
+      "url": "https://hackernoon.com/a-hidden-problem-in-jetpack-compose-textfield-max-length",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "畫出設計界線：用 Detekt 落實設計系統規範",
+      "summary": "KMP Bits 示範如何撰寫自訂 Detekt 規則來落實設計系統規範，例如禁止在 Compose 程式碼中寫死顏色。",
+      "url": "https://medium.com/@kmpbits/the-white-lines-enforcing-design-system-rules-with-detekt-kmp-bits-835bec7a6efe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "IntelliJ IDEA 新增協同程式警告",
+      "summary": "Marcin Moskala 介紹 IntelliJ IDEA 針對 Kotlin 協同程式常見誤用新增的警告，涵蓋 awaitAll、currentCoroutineContext 等。",
+      "url": "https://kt.academy/article/intellij-coroutines-new-warnings",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Kotlin Multiplatform 實作拖放功能",
+      "summary": "Nick Skelton 示範如何用 Compose 在 Kotlin Multiplatform 實作拖放功能，並說明遇到實驗性 API 文件說明不足時該如何處理。",
+      "url": "https://medium.com/google-developer-experts/how-to-implement-drag-and-drop-in-kotlin-multiplatform-5f00937545de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用新函式庫輕鬆在 Compose 加入生物辨識驗證",
+      "summary": "Nav Singh 示範如何使用新的 biometric-compose 函式庫，直接在 Jetpack Compose 整合生物辨識驗證。",
+      "url": "https://medium.com/proandroiddev/biometric-auth-in-compose-made-easy-the-new-library-you-need-29814270506d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose HotSwan 在 Android 實機上熱重載 Jetpack Compose",
+      "summary": "Jaewoong Eum 示範如何使用 Compose HotSwan，在 Android 實機上熱重載 Jetpack Compose UI。",
+      "url": "https://skydoves.medium.com/jetpack-compose-hot-reload-on-real-android-devices-with-compose-hotswan-2f5dfccd55bf",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向全球超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣 Android 開發相關服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "wiretapKMP",
+      "summary": "這款 Kotlin Multiplatform 網路檢查 SDK 不需代理伺服器，即可攔截 HTTP 與 WebSocket 流量、模擬 API 回應，並限制請求速率。",
+      "url": "https://github.com/skymansandy/wiretapKMP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cascade-editor",
+      "summary": "這款 Compose Multiplatform 原生區塊式富文字編輯器支援拖放、斜線指令與自訂區塊類型。",
+      "url": "https://github.com/linreal/cascade-editor",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Media3 1.10 發布",
+      "summary": "Google 發布 Media3 1.10，加入 Material 3 Compose 播放控制元件與新的 Player 可組合函式，並改善 Transformer 匯出時的速度調整功能。",
+      "url": "http://android-developers.googleblog.com/2026/03/media3-110-is-out.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Panda 3 讓 Agent Mode 更容易引導與控制",
+      "summary": "Google 發布 Android Studio Panda 3，可用代理技能自訂 AI 工作流程，並提供更細緻的 Agent Mode 權限控制，也更新了車載應用程式開發支援。",
+      "url": "http://android-developers.googleblog.com/2026/04/Increase-Guidance-and-Control-over-Agent-Mode-with-Android-Studio-Panda-3.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓 Wear OS 應用程式符合 64 位元要求",
+      "summary": "Google 宣布，自 2026 年 9 月 15 日起，Wear OS 應用程式的原生程式碼須支援 64 位元，並說明開發者該如何準備。",
+      "url": "http://android-developers.googleblog.com/2026/04/get-your-wear-os-apps-ready-for-64-bit-requirement.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Gemma 4 登陸 AICore Developer Preview",
+      "summary": "Google 宣布可透過 AICore Developer Preview 使用 Gemma 4。Gemma 4 是下一代裝置端 AI 模型 Gemini Nano 4 的基礎。",
+      "url": "http://android-developers.googleblog.com/2026/04/AI-Core-Developer-Preview.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Gemma 4：Android 本機 AI 代理的新標準",
+      "summary": "Google 發布 Android 版 Gemma 4，讓開發者能在 Android Studio 使用本機 AI 程式設計輔助，也能開發在裝置端執行 AI 的應用程式。",
+      "url": "http://android-developers.googleblog.com/2026/04/gemma-4-new-standard-for-local-agentic-intelligence.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 支援 Gemma 4：Google 能力最強的本機程式設計代理模型",
+      "summary": "Google 宣布 Android Studio 現已支援 Gemma 4，可在本機使用 AI 輔助程式設計，兼顧隱私與成本效益。",
+      "url": "http://android-developers.googleblog.com/2026/04/android-studio-supports-gemma-4-local.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android KTX 近況",
+      "summary": "Jake Wharton 宣布 Android KTX 系列函式庫將陸續退場，其中的 Kotlin 擴充功能已併入各自對應的 AndroidX 函式庫。",
+      "url": "https://jakewharton.com/an-update-on-android-ktx/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何用 Gemma 4 打造裝置端 AI 功能",
+      "summary": "Android Developers 示範如何用新的 Gemma 4 模型，為 Android 應用程式打造裝置端 AI 體驗。",
+      "url": "https://www.youtube.com/watch?v=iB5POKmXfWY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Gemma 4 輔助程式設計，開發 Android 應用程式",
+      "summary": "Android Developers 示範如何用 Gemma 4 在本機輔助程式設計，打造具備 AI 功能的 Android 應用程式。",
+      "url": "https://www.youtube.com/watch?v=4iPn1qRVsNY",
+      "sponsored": false
+    }
+  ]
+}

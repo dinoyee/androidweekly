@@ -1,0 +1,154 @@
+{
+  "number": 147,
+  "date": "2015-04-05",
+  "href": "/issues/issue-147",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dirty Phrasebook",
+      "summary": "2015 年 4 月 1 日，Mark Allison 在 Google Play 推出惡搞應用程式 Dirty Phrasebook，靈感來自 Monty Python 的短劇《Dirty Hungarian Phrasebook》。他將在這個系列中剖析程式碼，並在最後一篇發布時開放原始碼。",
+      "url": "https://blog.stylingandroid.com/dirty-phrasebook-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "和 Dan Lew 聊 RxJava（第 2 集）",
+      "summary": "這集 Fragmented 中，Donn 和 Kaushik 繼續與 Dan Lew 暢談 RxJava。這是全系列 2 集的最終回，介紹多個實用的 RxJava 運算子，以及在 Android 上使用 RxJava 的細節。",
+      "url": "http://fragmentedpodcast.com/episodes/4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 測試便車指南，第 2 篇：Espresso",
+      "summary": "系列第 2 篇由 Wiebe Elsinga 介紹功能測試框架 Espresso。",
+      "url": "http://wiebe-elsinga.com/blog/the-hitchhikers-guide-to-android-testing-part-2-espresso/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Android 的 Mosby MVP 函式庫",
+      "summary": "Mosby 協助你在 Android 上實作 Model-View-Presenter 模式，打造穩健、可重用的軟體。它也提供 ViewState 等功能，讓螢幕方向變更更容易處理。",
+      "url": "http://hannesdorfmann.com/android/mosby/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 圖形管線：從按鈕到畫面緩衝區",
+      "summary": "這個分為上下兩篇的系列深入剖析 Android 圖形管線的運作細節，適合對 Android 底層機制感興趣的讀者。",
+      "url": "https://blog.inovex.de/android-graphics-pipeline-from-button-to-framebuffer-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "發布到 Google Play：Android 的持續交付",
+      "summary": "本文說明如何設定專案，讓應用程式自動發布到 Google Play 的 Alpha 測試管道。",
+      "url": "http://stablekernel.com/blog/deploying-google-play-continuous-delivery-android-part-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Dagger 1 遷移到 Dagger 2",
+      "summary": "本文介紹相依性注入框架 Dagger 1 和 2 的差異，以及如何將應用程式遷移到新版。",
+      "url": "http://frogermcs.github.io/dagger-1-to-2-migration/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自訂 Drawable",
+      "summary": "Ryan Harter 示範如何用自訂 Drawable 封裝邏輯，做法和自訂 View 相同。",
+      "url": "http://ryanharter.com/blog/2015/04/03/custom-drawables/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 5.1 的 AlarmManager 回歸問題",
+      "summary": "Mark Murphy 介紹 Android 5.1 中 AlarmManager 行為出現的回歸問題。",
+      "url": "http://commonsware.com/blog/2015/03/23/alarmmanager-regression-android-5p1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 開發 Android（II）：建立新專案",
+      "summary": "Antonio Leiva 用 Kotlin 建立 Android 範例應用程式，連接音樂 REST API，取得多個樂團的資訊。",
+      "url": "http://antonioleiva.com/kotlin-android-create-project/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "免費在 Intel 裝置上測試 Android 應用程式",
+      "summary": "透過虛擬測試服務，確認應用程式能在 Intel Architecture 上順暢執行。上傳程式碼並執行測試，即可取得詳細的效能資料與報告。",
+      "url": "https://software.intel.com/en-us/android/app-testing?utm_source=Android+Weekly&utm_medium=Banner+Ad&utm_campaign=Android+ASMO+Q2-15+Android+Weekly&utm_content=General+Developers+sponsored+post",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 講師",
+      "summary": "Treehouse 是一家教育科技公司。加入 Treehouse 的教學團隊，你將為世界各地的學生製作一流的影音教材。",
+      "url": "https://teamtreehouse.com/jobs/at-treehouse-ebed6e78-fc74-40f2-aad2-aee0fb682613",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "PopJam 資深 Android 工程師",
+      "summary": "Mind Candy 正在招募優秀的 Android 工程師，一起打造全球最精彩的兒童社群應用程式 PopJam！你將帶領 Android 團隊，與設計師及高階主管密切合作，為孩子打造精彩的社群創作應用程式。",
+      "url": "https://hire.jobvite.com/j?cj=obFI0fwi&s=Android_Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Storehouse Android 工程師",
+      "summary": "Storehouse 正在尋找思路敏捷、富有創意的工程師，開創我們的 Android 專案。你將為專案打下基礎，決定應用程式的核心運作方式。我們的團隊精簡，你將深度參與塑造公司、產品與團隊文化。",
+      "url": "https://www.storehouse.co/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MPAndroidChart",
+      "summary": "功能強大的 Android 圖表函式庫，支援折線圖、長條圖、圓餅圖、雷達圖和 K 線圖，也支援縮放、拖曳與動畫。",
+      "url": "https://github.com/PhilJay/MPAndroidChart",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Waiting Dots",
+      "summary": "這個小巧的函式庫提供的是……彈跳的小圓點。",
+      "url": "https://github.com/tajchert/WaitingDots",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DaVinci",
+      "summary": "DaVinci 是 Android Wear 的圖片下載與快取函式庫。",
+      "url": "https://github.com/florent37/DaVinci",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Logger",
+      "summary": "簡單、美觀又強大的 Android 日誌記錄工具。",
+      "url": "https://github.com/orhanobut/logger",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "對職涯最有幫助的一件事",
+      "summary": "如果你想在業界脫穎而出，讓職涯更上一層樓，有一件事能為你帶來意想不到的機會。究竟是什麼？",
+      "url": "http://www.donnfelker.com/the-single-best-thing-you-can-do-for-your-career/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "用 CircleCI 為 Android 導入持續整合（第 2 篇）",
+      "summary": "Donn Felker 在這段螢幕錄影中示範如何架設私有 CircleCI 建置伺服器，透過持續整合自動建置 Android 應用程式。",
+      "url": "https://caster.io/android/episode-2-android-continuous-integration-with-circleci/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Groovy 與 Gradle 入門",
+      "summary": "Daniel Lew 介紹 Groovy、Gradle 與 Android 外掛程式。",
+      "url": "https://www.youtube.com/watch?v=fHhf1xG0pIA",
+      "sponsored": false
+    }
+  ]
+}

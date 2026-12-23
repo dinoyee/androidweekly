@@ -1,0 +1,161 @@
+{
+  "number": 288,
+  "date": "2017-12-17",
+  "href": "/issues/issue-288",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 開發 Android 相簿應用程式",
+      "summary": "Hammad Tariq 用 Kotlin 開發完整的 Android 相簿應用程式，並提供全部原始碼。教學涵蓋多個用 Kotlin 開發 Android 應用程式的主題。",
+      "url": "http://developine.com/develop-android-image-gallery-app-kotlin-with-source-code/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle Kotlin DSL 的威力",
+      "summary": "Simon Wirtz 開始用 Kotlin DSL，將大部分以 Groovy 撰寫的 gradle.build 指令碼遷移至 Kotlin 的 gradle.build.kts 指令碼，並分享實作過程。",
+      "url": "https://blog.simon-wirtz.de/the-power-of-gradle-kotlin-dsl/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在團隊內舉辦研討會",
+      "summary": "Christian Dehning 今年忙得無法參加研討會，於是在公司辦了一場小型研討會。成效相當好，他也分享了籌辦方式。",
+      "url": "https://medium.com/car2godevs/how-to-host-a-conference-within-your-team-2540f8df10d7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Big Nerd Ranch Android 培訓僅剩少數名額",
+      "summary": "由兼具作者與開發者身分的講師授課。學員可以學習新技能、結識其他開發者，也能就特定專案獲得協助。Android Weekly 讀者在 1 月 1 日前使用優惠碼「BNR_AndWkly_100off」可折抵 100 美元，部分課程將於本月底截止報名！",
+      "url": "https://www.bignerdranch.com/training/courses/advanced-android/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配 Firebase 使用 Architecture Components（第 1 篇）",
+      "summary": "Doug Stevenson 在這個系列中探討如何搭配 Android Architecture Components 與 Firebase Realtime Database SDK，規劃應用程式架構。",
+      "url": "https://firebase.googleblog.com/2017/12/using-android-architecture-components.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "任務堆疊",
+      "summary": "Mark Allison 探討任務堆疊的導覽行為，並介紹幾種控制與調整方式，讓導覽更自然。",
+      "url": "https://blog.stylingandroid.com/task-stack/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開箱即用的 CI/CD，依你的需求設定",
+      "summary": "只需點幾下就能完成設定，省去重複作業、更新問題與建置伺服器維護。來看看 Toyota 和 Sainsbury’s 等公司為何信賴 Nevercode，這款工具值得每位 Android 開發者列入聖誕願望清單。",
+      "url": "https://nevercode.io/?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-17-dec",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MVP、生命週期與 Dispatcher，怎麼搭在一起？",
+      "summary": "Mike Nakhimovich 參與打造以 MVP 為基礎的單一 Activity 架構，搭配能感知生命週期的 Presenter 與負責分派狀態變更的反應式 Dispatcher，全程使用 Kotlin。",
+      "url": "https://medium.com/s23nyc-tech/mvp-lifecycles-dispatchers-oh-my-19eda37a1a52",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 中使用含多個函式的監聽器",
+      "summary": "Antonio Leiva 示範如何在 Kotlin 中簡化與多函式監聽器的互動。",
+      "url": "https://antonioleiva.com/listeners-several-functions-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 進行跨平台原生開發的架構",
+      "summary": "Marcin Moskala 示範如何採用共通架構，全程以 Kotlin 開發 Android、網頁與桌面應用程式。",
+      "url": "https://blog.kotlin-academy.com/architecture-for-multiplatform-development-in-kotlin-cc770f4abdfd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆測試 RxJava 程式碼",
+      "summary": "Niklas Baudy 介紹 RxJava 2 中較少人注意的 test() 函式，可用來輕鬆測試 RxJava 2 串流。這個函式也已移植回 RxJava 1。",
+      "url": "https://medium.com/@vanniktech/testing-rxjava-code-made-easy-4cc32450fc9a",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "刊登職缺，觸及超過 60k 名 Android 開發者",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "daggraph",
+      "summary": "為 Android 開發者打造的 Dagger 相依關係圖產生器。",
+      "url": "https://github.com/dvdciri/daggraph",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Cipher.so",
+      "summary": "用簡單的方式將敏感資料加密後存入原生 .so 函式庫。",
+      "url": "https://github.com/MEiDIK/Cipher.so",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Barista",
+      "summary": "Barista 讓 UI 測試寫起來更快、更簡單，結果也更容易預期。它以 Espresso 為基礎，提供簡單、易於探索的 API，省去常見 Espresso 操作中大部分的樣板程式碼與冗長寫法。",
+      "url": "https://github.com/SchibstedSpain/Barista",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "artist",
+      "summary": "Artist 是一款 Gradle 外掛，可自動產生一組基本 Android View 的程式碼。",
+      "url": "https://github.com/uber/artist",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TimeLineView",
+      "summary": "這個簡單的時間軸 View 展現了 ConstraintLayout 與 RecyclerView 的能力，無須自行繪製，直接整合即可使用。",
+      "url": "https://github.com/po10cio/TimeLineView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kotshi",
+      "summary": "這個註解處理器可根據 Kotlin 資料類別產生 Moshi 轉接器。",
+      "url": "https://github.com/ansman/kotshi",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ARCore 開發人員預覽版 2",
+      "summary": "Google 發布 ARCore 開發者預覽版更新，為 SDK 帶來多項技術改進。",
+      "url": "https://www.blog.google/products/google-vr/arcore-developer-preview-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "橫幅廣告的建議做法與常見錯誤",
+      "summary": "本文詳述發布商使用橫幅廣告時應遵循的做法，以及應避免的常見錯誤。",
+      "url": "https://hackernoon.com/mobile-ad-formats-lab-3-banner-ads-dos-and-donts-cdb63cd831de",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 ConstraintLayout 與 ConstraintSet 製作關鍵影格動畫",
+      "summary": "Sean McQuillan 介紹如何用 ConstraintLayout 與 ConstraintSet 製作複雜動畫。",
+      "url": "https://www.youtube.com/watch?v=OHcfs6rStRo&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Ray Ryan 聊 Reactive Workflow 模式",
+      "summary": "本集由 Kaushik 和 Donn 訪問 Square 的 Ray Ryan，討論 Reactive Workflow 模式。",
+      "url": "http://fragmentedpodcast.com/episodes/106/",
+      "sponsored": false
+    }
+  ]
+}

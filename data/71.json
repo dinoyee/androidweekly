@@ -1,0 +1,133 @@
+{
+  "number": 71,
+  "date": "2013-10-04",
+  "href": "/issues/issue-71",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "建立導覽抽屜",
+      "summary": "本教學示範如何實作導覽抽屜這種 UI 設計模式。",
+      "url": "http://hmkcode.com/android-creating-a-navigation-drawer/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 AAR 發布到 Maven Central",
+      "summary": "開發了實用的 Android 函式庫，想透過 Maven Central 分享給大家嗎？Gabriele Mariotti 撰文說明發布方式，也值得參考文中連結的 Chris Banes 文章。",
+      "url": "http://gmariotti.blogspot.com/2013/09/publish-aar-file-to-maven-central-with.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在短時間內行銷遊戲",
+      "summary": "本月 Colm 除了繼續參加他熱衷的 One Game A Month，也加入了新挑戰 October Challenge。目標很簡單：「完成一款遊戲、推向市場、賺到 $1。」他分享了幾個達成目標的點子。",
+      "url": "http://blog.gambrinous.com/2013/10/03/marketing-your-game-in-a-rush/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "串接 Google Analytics 與 Google Play，深入了解應用程式使用情形",
+      "summary": "要增加應用程式安裝數，了解使用者很重要：他們如何發現你的應用程式、使用哪些裝置、開啟後做些什麼，以及多久回來一次。Google Analytics 與 Google Play Developer Console 的新整合，讓這些資訊更容易掌握。",
+      "url": "http://android-developers.blogspot.com/2013/10/improved-app-insight-by-linking-google.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "惡意軟體幾乎無法突破 Android 防護",
+      "summary": "Google 的 Android 安全主管 Adrian Ludwig 公布數據，估計在所有 Android 應用程式安裝案例中，能避開系統多層防護並對使用者造成傷害的比例低於 0.001%。",
+      "url": "http://qz.com/131436/contrary-to-what-youve-heard-android-is-almost-impenetrable-to-malware/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android ListView：可持續載入資料的 Adapter",
+      "summary": "本文說明如何為 ListView 建立可持續載入資料的 Adapter，讓使用者捲動到清單底部時，自動載入更多資料。",
+      "url": "http://www.survivingwithandroid.com/2013/10/android-listview-endless-adapter.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "票選結果：你用什麼元件處理應用程式內部通訊？",
+      "summary": "上週我們發起投票，調查大家用哪些軟體元件處理應用程式內部通訊。投票已結束，LocalBroadcastManager 最受歡迎，可能是因為它隨 Android 系統提供。第 2 名是 Otto（34%），第 3 名是 EventBus（25%）。我們認為後兩者比 LocalBroadcastManager 更好，因為寫出來的程式碼更精簡易讀。",
+      "url": "http://twtpoll.com/bj3pwebkltgrhx2",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Photoshop 與 GIMP 適用的 Android UI Design Kit 4.3 發布！",
+      "summary": "Taylor Ling 更新了 Android UI 設計套件，跟上最新的 UI 變動。套件同時支援 Photoshop 和許多設計師也在使用的 GIMP，並提供 Nexus 4 與 Nexus 7（2013）的設計範本。",
+      "url": "https://plus.google.com/u/0/110199935346260350060/posts",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "小改動的影響：意外封存事件",
+      "summary": "這篇 Android 案例研究探討 Pocket 的閱讀介面加入向上導覽按鈕（Up Button）後，對使用者操作造成的影響。",
+      "url": "http://getpocket.com/blog/2013/10/tiny-impacts-the-case-of-the-accidental-archive/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "極簡介面設計與資料像素比",
+      "summary": "Roman Nurik 探討使用者介面為何要採用極簡設計，以及該簡化到什麼程度。",
+      "url": "https://medium.com/p/49df9dcd997a",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Secure preferences",
+      "summary": "具備 root 權限的使用者可以擷取 Shared Preferences 儲存的資料。Android secure preferences 封裝了 Shared Preferences 物件，會將鍵和值加密。",
+      "url": "https://github.com/scottyab/secure-preferences",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "AndroidTO 2013",
+      "summary": "AndroidTO 是加拿大首屈一指的 Android 開發者大會，於 2013 年 10 月 17 日舉行。今年的講者包括 Square Inc 資深設計師 Collin Wikman、500px 資深設計師 Adam Shutsa、Tumblr 行動工程經理 Chris Haseman，以及 Rogers Communications Inc 新興業務執行副總裁 Dave Robinson 等人。",
+      "url": "http://www.androidto.com/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Droidcon London 2013",
+      "summary": "Droidcon 將於 2013 年 10 月 24 至 27 日舉行，涵蓋行動裝置、電視、汽車、遊戲等各種 Android 主題。講者包括以 Gradleware 聞名的 Hans Dockter、Proguard 與 Dexguard 開發者 Eric Lafortune、獨立遊戲新星 Nicoll Hunt，以及 Expedia 的 Dan Lew 與 Chris Arvin 等人。",
+      "url": "http://uk.droidcon.com/2013/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "appsworld 開發者大會暨展覽",
+      "summary": "邁入第 4 年的 Apps World，已成為全球應用程式產業的指標性跨平台活動。大會透過 12 個主題的工作坊、快速交流、一對一會談、派對及頒獎活動，探討應用程式生態系的各項議題。",
+      "url": "http://www.apps-world.net/europe/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Mini Mobile Device Lab",
+      "summary": "要在多種裝置及其瀏覽器上測試網頁並不容易。目前較好的做法，是將網址輸入裝置管理工具，或在每台裝置上持續開著應用程式，以 WebView 進行測試。這個虛擬裝置實驗室可讓你指定瀏覽器，立即在所有已設定的裝置上開啟網址。專案仍在開發初期，使用時可能遇到問題，歡迎協助開發、回報錯誤或提出功能需求。",
+      "url": "https://github.com/GoogleChrome/MiniMobileDeviceLab",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Crashlytics 推出 Android Studio 外掛程式",
+      "summary": "輕量跨平台的當機記錄工具 Crashlytics 推出 Android Studio 外掛程式，可自動完成設定，讓應用程式將所有例外狀況回報至 Crashlytics 的網頁應用程式。",
+      "url": "http://www.crashlytics.com/blog/launching-crashlytics-for-android-studio/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 0.2.11 發布",
+      "summary": "最新版 Android Studio 帶來多項改進。",
+      "url": "http://tools.android.com/recent/androidstudio0211released",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "3D 列印的 Android Jelly Bean 與 Kit Kat",
+      "summary": "一直想要立體版的 Android Jelly Bean 或 Kit Kat 嗎？這間 Etsy 商店提供多種顏色可選。",
+      "url": "http://www.etsy.com/listing/162737409/blue-androidtm-jelly-bean",
+      "sponsored": false
+    }
+  ]
+}

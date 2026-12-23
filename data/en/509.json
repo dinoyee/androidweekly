@@ -1,0 +1,231 @@
+{
+  "number": 509,
+  "date": "2022-03-13",
+  "href": "/issues/issue-509",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin and Domain-Driven Design—Value Objects",
+      "summary": "Florian Benz shows how Kotlin makes working with value objects fun",
+      "url": "https://dev.to/flbenz/kotlin-and-domain-driven-design-value-objects-4m32",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Join Mobile March Madness and Win up to $1000",
+      "summary": "Embrace is hosting a NCAA tournament bracket pool to celebrate the hardworking people in mobile. It's free to enter with cash prizes of $1000 for first and $500 for second. Join now and put your college basketball winner-picking skills to the test!",
+      "url": "https://go.embrace.io/EVNT-Mobile-March-Madness_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-507",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Promise compose compiler and imply when you'll change",
+      "summary": "Shreyas Patil shows two annotations that can help Compose determine when values change.",
+      "url": "https://blog.shreyaspatil.dev/promise-compose-compiler-and-imply-when-youll-change",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unit testing with Mockk tips and tricks: Part 1",
+      "summary": "David shares some tips and tricks in MockK like testing Private methods with their return value and LiveData changes.",
+      "url": "https://dev.to/davidibrahim/unit-testing-with-mockk-tweaks-and-tricks-part1-2f6i",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What is Mobile APM you ask?",
+      "summary": "Check out our 'Mobile Application Performance Monitoring Guide' to learn which metrics you should be monitoring for your next app release, how to balance between feature development and performance improvement, and much more!",
+      "url": "https://try.instabug.com/ebook/mobile-application-monitoring-guide/?utm_source=androidweekly&utm_medium=sponsorship&utm_campaign=fy22-q1-spon-android",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Step by Step Guide to Download Files With WorkManager",
+      "summary": "Rahul Ray foes through a step-by-step example of implementing a download feature in your apps using WorkManager.",
+      "url": "https://proandroiddev.com/step-by-step-guide-to-download-files-with-workmanager-b0231b03efd1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cleaner Previews in Compose with PreviewParameter",
+      "summary": "Hitesh Chopra shows how to optimize your Jetpack Compose previews with the PreviewParameter annotation.",
+      "url": "https://proandroiddev.com/cleaner-previews-in-compose-with-previewparameter-1bb9c48facbc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Demystifying Jetpack Glance for app widgets",
+      "summary": "Glance APIs are not interoperable with Jetpack Compose and also have certain limitations. In this post, Marcel Pintó demystifies some of these limitations and highlight the key points to consider when building AppWidgets with Glance.",
+      "url": "https://medium.com/androiddevelopers/demystifying-jetpack-glance-for-app-widgets-8fbc7041955c?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Firebase Performance Monitoring optimized app startup time",
+      "summary": "This article by Viswanathan Munisamy gives a deep dive into the Firebase Performance Monitoring tool and its impact during an Android application’s cold start.",
+      "url": "https://firebase.googleblog.com/2022/03/how-Firebase-Performance-Monitoring-optimized-app-startup-time.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Play Time with Jetpack Compose",
+      "summary": "Learn about Google Play Store’s strategy for adopting Jetpack Compose, how they overcame specific performance challenges, and improved developer productivity and happiness",
+      "url": "https://android-developers.googleblog.com/2022/03/play-time-with-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting Started with In-App Purchases",
+      "summary": "Mattia Ferigutti teaches how to get started with in-app purchases and implement this library inside your next project",
+      "url": "https://www.raywenderlich.com/29912054-getting-started-with-in-app-purchases",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Enabling Certificate Transparency checks in WebViews",
+      "summary": "Matthew Dolan explores the issues surrounding WebView support for Certificate Transparency checks.",
+      "url": "https://proandroiddev.com/android-security-enabling-certificate-transparency-checks-in-webviews-f32e52e295c9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Providing data using CompositionLocal",
+      "summary": "James Shvarts writes about CompositionLocal, an API in Compose that lets you share values between composables implicitly (without passing them as parameters).",
+      "url": "https://www.valueof.io/blog/compose-compositionlocal-compositionlocalprovider",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Redux implementation for Kotlin Multiplatform",
+      "summary": "Amr Yousef outlines how he implemented a Redux-inspired state management solution for a recent Kotlin multiplatform project and how it is connected to UI on Android and iOS.",
+      "url": "https://amryousef.me/redux-kmp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Clean StateFlow Transformations in Kotlin",
+      "summary": "StateFlow doesn't provide the simple transformations that LiveData does, so Matt Robertson how to add these with extension functions.",
+      "url": "https://proandroiddev.com/clean-stateflow-transformations-in-kotlin-608f4c7de5ab",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (Remote)",
+      "summary": "We’re looking for a nimble Senior Android Developer who wants to see their code used by millions of people around the world. Joining us means you’ll be working in our senior level team of Android Dev and cooperating with an experienced CTO, an award-winning designer, and a team of researchers.",
+      "url": "https://apply.workable.com/fabulousco/j/D5C26AAF24/?utm_source=android_weekly&utm_medium=email",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer (London or remote)",
+      "summary": "Ctrl Group is building digital health products to bring personalised health care to everyone. We’re looking for an Android engineer to join our team in London, or work remotely. We use Kotlin and Jetpack Compose and our whole team uses the Shape Up model of product development.",
+      "url": "https://www.ctrl-group.com/careers/android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer (Berlin (Remote))",
+      "summary": "You’ll work on all parts of the Android app and make outdoor adventures easily accessible to our users. You’ll develop diverse features for navigation, routing, social interaction, and content visualization that will make your work challenging and fun.",
+      "url": "https://apply.workable.com/komoot/j/EBFDAAA6FF/apply/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer, Android (United States, Remote)",
+      "summary": "We build fully-native Android apps that healthcare professionals use on a daily basis to increase productivity and improve patient care. Our apps are 100% Kotlin utilizing the latest Jetpack libraries and we are currently converting to Jetpack Compose. Join our entirely remote Android team!",
+      "url": "https://grnh.se/10c6adfb1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software Engineer (United States)",
+      "summary": "GoPro's Android Software Engineers are responsible for developing, implementing, and testing of software on Android devices that are part of an interconnected ecosystem connecting cameras, cloud, phones, and people.",
+      "url": "https://grnh.se/4f91616b1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer (Toronto, Ontario & Vancouver, British Columbia)",
+      "summary": "Konrad is looking for Android developers of all experience levels to join our mobile team building native apps for the world’s most exciting companies. Our team of 200+ developers is always looking to solve challenging problems, learn, and have fun!",
+      "url": "https://grnh.se/288422e83us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Metaphor",
+      "summary": "Metaphor is the library to easily add Material Motion animations",
+      "url": "https://github.com/AndroidPoet/Metaphor",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "colorpicker-compose",
+      "summary": "Jetpack Compose color picker library that allows you to get colors from any images like gallery pictures by tapping on the desired color. Also, it supports brightness and alpha slider, which can adjust your ARGB factors",
+      "url": "https://github.com/skydoves/colorpicker-compose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "App Excellence Summit 2022, April 12th",
+      "summary": "Join Google on April 12 to get the knowledge needed to build high quality Android Apps and scale your business.",
+      "url": "https://android-developers.googleblog.com/2022/03/app-excellence-summit-2022.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Freeing up 60% of storage for apps",
+      "summary": "To prevent unnecessary uninstalls and help users get more out of their devices, Google started working on a new feature that would enable app archiving.",
+      "url": "https://android-developers.googleblog.com/2022/03/freeing-up-60-of-storage-for-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TOA: Adaptive Layouts In Jetpack Compose",
+      "summary": "In this session, Adam McNeilly looks at building adaptive layouts in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=Spp9RRm3hIQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Zarah’s Android developer community story",
+      "summary": "See Zarah Dominguez’s journey as an Android developer. Hear how she was able to find an empowering community of developers from all over the world that share her passion and interest in Android. Find yours today!",
+      "url": "https://www.youtube.com/watch?v=ZKbuqDbk-0c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#TheAndroidShow: Tablets, Jetpack Compose, and Android 13",
+      "summary": "Watch #TheAndroidShow hosted by Florina and Huyen. This episode covers: Behind the scenes for Jetpack Compose, Tablets and large screens, Android 13 & other important themes for Android this year.",
+      "url": "https://www.youtube.com/watch?v=WL9h46CymlU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kodein with Salomon Brys",
+      "summary": "Nicola Corti welcomes Kodein and Salomon Brys on stage to discuss dependency injection in Kotlin.",
+      "url": "https://thebakery.dev/29/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Chats – Progressing your Android Carrier",
+      "summary": "Scott is a mid Android Engineer and wanted to know how he could advance his carreer. We discussed about next steps and how to approach them.",
+      "url": "https://www.youtube.com/watch?v=ApxsJWOyPlw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack compose - MVVM State management in a simple way",
+      "summary": "In this video, you will learn how to manage all the states of a screen using only one state variable",
+      "url": "https://www.youtube.com/watch?v=KTvP27FpXd0",
+      "sponsored": false
+    }
+  ]
+}

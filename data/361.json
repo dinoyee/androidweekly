@@ -1,0 +1,203 @@
+{
+  "number": 361,
+  "date": "2019-05-12",
+  "href": "/issues/issue-361",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 應用程式內更新",
+      "summary": "過去，開發者得先在 Google Play 商店發布新版，再等使用者收到更新。Joe Birch 介紹 Play Core 函式庫新增的 In-App Updates，以及如何在應用程式中使用這項功能。",
+      "url": "https://joebirch.co/2019/05/07/exploring-in-app-updates-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android CameraX：預覽、分析與拍攝",
+      "summary": "CameraX 是 Android Jetpack 函式庫，旨在簡化相機功能開發。Husayn Hakeem 深入介紹 Google 推出的這套新函式庫。",
+      "url": "https://proandroiddev.com/android-camerax-preview-analyze-capture-1b3f403a9395",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "熱門 Android 應用程式架構完整指南",
+      "summary": "應用程式規模一大，維護就容易變得混亂。即使知道架構有助於擴充，也很難判斷何時該用哪一種。Advanced Android App Architecture 透過有趣易讀的教學，帶你快速掌握適合的架構。",
+      "url": "https://store.raywenderlich.com/products/advanced-android-app-architecture",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入探索 Jetpack Compose",
+      "summary": "Thijs Suijten 搶先介紹 Jetpack Compose，這套反應式 UI 工具組完全以 Kotlin 開發，與 React、Litho、Flutter 等既有 UI 框架頗為相似。",
+      "url": "https://medium.com/q42-engineering/android-jetpack-compose-895b7fd04bf4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Hired 找到下一份 Android 工作",
+      "summary": "Hired 是排名第 1 的 Android 開發者求職平台，運用先進技術為你媒合全球最具創新力的企業。只要建立 1 份個人檔案，就能探索數千個工作機會，讓求職更簡單。",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "People + AI Guidebook",
+      "summary": "Google 的 AI 產品設計指南，介紹如何以人為本設計產品。",
+      "url": "https://pair.withgoogle.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow 與 Coroutines",
+      "summary": "Roman Elizarov 深入探討 Flow 與 Coroutines 在設計上如何互相配合。",
+      "url": "https://medium.com/@elizarov/kotlin-flows-and-coroutines-256260fb3bdb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "儲存巢狀 RecyclerView 的捲動位置",
+      "summary": "RecyclerView 回收項目時，預設不會保留項目狀態。Joey Tan 示範如何記住巢狀 RecyclerView 的捲動位置。",
+      "url": "https://android.jlelse.eu/storing-scroll-positions-of-nested-recyclerviews-9e9e8eb3196d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "泛型＋反射＋型別推論＋具體化型別＝Kotlin 的魔法",
+      "summary": "Kotlin 讓反射與泛型用起來比以往更容易。Jacques Smuts 以一個例子示範用法。",
+      "url": "https://jacquessmuts.github.io/post/generic_interface_and_methods/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Jetpack 與生命週期",
+      "summary": "在 Android 上處理設定變更有時很棘手。Marcos Placona 示範如何用 Jetpack 的 ViewModel 類別輕鬆處理。",
+      "url": "https://www.placona.co.uk/android-jetpack-and-lifecycles/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "2019 年必看的 UX 設計趨勢",
+      "summary": "2019 年已過了一季，Vamsi Batchu 分享他對今年 UX 發展方向的看法。",
+      "url": "https://uxdesign.cc/ux-design-trends-2019-205b0added8a",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "idagio 資深 Android 工程師",
+      "summary": "我們正在尋找熱愛開發、重視產品的資深 Android 工程師加入行動開發團隊。Android 團隊負責開發原生應用程式，讓聽眾輕鬆串流收聽最完整的古典音樂曲庫。",
+      "url": "https://idagio-jobs.personio.de/job/106046",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Jetpack Compose",
+      "summary": "Jetpack Compose 是可獨立發布的工具組，旨在簡化 UI 開發，結合反應式程式設計模型與 Kotlin 簡潔易用的特性。",
+      "url": "https://developer.android.com/jetpack/compose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Fabric 遷移時程更新",
+      "summary": "Fabric/Firebase 團隊公布 Fabric 持續整合至 Firebase 的後續時程。",
+      "url": "https://fabric.io/blog/updates-to-migration-roadmap-and-timeline",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 成為 Google 開發 Android 應用程式的首選語言",
+      "summary": "Google 宣布，Kotlin 現已成為 Google 優先推薦給 Android 應用程式開發者的程式語言。",
+      "url": "https://techcrunch.com/2019/05/07/kotlin-is-now-googles-preferred-language-for-android-app-development/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 新功能助你開發、發布並擴大使用者群",
+      "summary": "Google 發表多項新工具與功能，協助開發者打造、發布及推廣應用程式與遊戲，其中許多項目源自開發者的意見與建議。",
+      "url": "https://android-developers.googleblog.com/2019/05/whats-new-in-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 最新動態：Q Beta 3 與更多更新",
+      "summary": "Android Q 聚焦三大主題：創新、安全與隱私，以及數位健康。本文整理值得關注的功能。",
+      "url": "https://android-developers.googleblog.com/2019/05/whats-new-in-android-q-beta-3-more.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Project Treble 與 Project Mainline 讓系統更快跟上更新",
+      "summary": "每次發布新版作業系統，Google 都致力讓更多 Android 裝置取得最新改進。例如，Project Mainline 讓 Google 能像更新應用程式一樣，透過 Google Play 更新作業系統核心元件。",
+      "url": "https://android-developers.googleblog.com/2019/05/fresher-os-with-projects-treble-and-mainline.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.5 Beta",
+      "summary": "Google 去年啟動 Project Marble，著重提升整合開發環境（IDE）基本功能與工作流程的穩定性。Android Studio 3.5 集結了這項計畫的成果。",
+      "url": "https://android-developers.googleblog.com/2019/05/android-studio-35-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Jetpack 與 Jetpack Compose 最新動態",
+      "summary": "Google 介紹 11 套現已可用於開發的 Jetpack 函式庫，以及仍在開發初期、旨在簡化 UI 開發的開源專案 Jetpack Compose。",
+      "url": "https://android-developers.googleblog.com/2019/05/whats-new-with-android-jetpack.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "安全強化措施陸續登場",
+      "summary": "Android Q 的眾多新功能中，也有幾項重要的安全強化措施。每一版 Android 都會加入新的安全功能，而「安全強化」通常指提升既有元件的安全性。",
+      "url": "https://android-developers.googleblog.com/2019/05/queue-hardening-enhancements.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Q 安全性新功能",
+      "summary": "Google 揭曉 Android Q 將整合的各項安全新功能，並在本文簡要整理平台新增的保護措施。",
+      "url": "https://android-developers.googleblog.com/2019/05/whats-new-in-android-q-security.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Everywhere",
+      "summary": "這系列活動由社群主辦，帶你學習 Kotlin 在 Android、Google Cloud Platform 與多平台開發中的基礎知識與最佳實務。",
+      "url": "http://kotl.in/everywhere",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2019 的 Android 與 Play 議程",
+      "summary": "這份播放清單收錄 Google I/O 2019 的所有 Android Developers 議程影片。",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc9FfSQIRXEWyWpHD6TtwxMM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何展開軟體工程職涯",
+      "summary": "這個新系列幫助初入科技業的人自信上工，適合剛接下第一份正職或實習工作的人。",
+      "url": "https://www.youtube.com/playlist?list=PL1hNTJtl-Vt5FGkgnfo3e0HjK-YPYCQzR",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Makers 2019",
+      "summary": "這份播放清單收錄 Android Makers 2019 的所有演講。",
+      "url": "https://www.youtube.com/playlist?list=PLn7H9CUCuXAu5r4kT8RcK8B2GuBqMODX3&app=desktop",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "拆解 Kotlin 語法糖與效能影響",
+      "summary": "Ionuț Baloșin 拆解幾項 Kotlin 語言功能，展示它們如何編譯成位元組碼，幫助讀者理解底層運作方式。",
+      "url": "https://www.youtube.com/watch?v=D2a2vK-mfp4&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

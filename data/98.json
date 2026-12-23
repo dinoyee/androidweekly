@@ -1,0 +1,112 @@
+{
+  "number": 98,
+  "date": "2014-04-20",
+  "href": "/issues/issue-98",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "善用 ProGuard 打造輕量程式碼",
+      "summary": "我們在 Crashlytics 花了許多時間用 ProGuard 開發輕量函式庫，協助開發者推出出色的產品。這裡分享幾個實用策略，讓你在打造輕量 App 或函式庫時，更有效地運用 ProGuard。",
+      "url": "http://www.crashlytics.com/blog/mastering-proguard-for-building-lightweight-android-code/?utm_source=sponsor&utm_medium=androidweekly&utm_campaign=androidweekly_4.20.2014&utm_content=article_link",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bluetooth LE 系列第 2 篇",
+      "summary": "Mark Allison 規劃了 Service 與 Activity 的架構，讓 Bluetooth 操作與 UI 保持獨立。",
+      "url": "http://blog.stylingandroid.com/archives/2408",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實用的 Android adb 指令",
+      "summary": "這些 Android adb 指令既可手動執行，也可用來自動化建置或測試流程。",
+      "url": "http://www.growingwiththeweb.com/2014/01/handy-adb-commands-for-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "完整的 Activity 與 Fragment 生命週期圖",
+      "summary": "為了釐清各個環節如何銜接，Steve Pomeroy 做了一番研究，整理出完整的 Android Activity 與 Fragment 生命週期圖。",
+      "url": "https://plus.google.com/+StevePomeroy/posts/HsthxN21Yp1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "模擬 Activity 設定變更",
+      "summary": "你知道 Activity.recreate() 嗎？Alex Lockwood 介紹了這個方法。",
+      "url": "https://plus.google.com/+AlexLockwood/posts/Dx2j7Mr6qqk",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Java 與 C 在 Nexus 5 上的效能比較",
+      "summary": "本文採用以 mkfilter 產生的係數調整而成的 DSP 濾波器，比較三種實作的效能：C、Java，以及經過手動最佳化的 Java。",
+      "url": "http://www.learnopengles.com/a-performance-comparison-between-java-and-c-on-the-nexus-5/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "最強大的 Android 當機回報方案",
+      "summary": "少花時間找出當機原因，把更多時間用在修正問題。Crashlytics 即時提供可據以修正問題的深入分析，甚至能指出 App 在哪一行程式碼當機。Square、Yelp、Path 等 App 都信賴 Crashlytics，開發者席次無上限，完全免費！",
+      "url": "http://try.crashlytics.com/?utm_source=sponsor&utm_medium=androidweekly&utm_campaign=androidweekly_4.20.2014&utm_content=sponsor_link",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "我們喜愛的社群 #AndroidWear 點子",
+      "summary": "Roman Nurik 精選了網路上幾個有意思的 Android Wear 設計。",
+      "url": "https://plus.google.com/u/0/+AndroidDevelopers/posts/j7b46xicE7u",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "OPENICONIC",
+      "summary": "開放原始碼圖示集，收錄 218 個圖示，提供 SVG、網頁字型和點陣圖格式。",
+      "url": "https://useiconic.com/open/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "爐邊對談：Android 設計",
+      "summary": "Android 設計副總裁 Matias Duarte 與 The Verge 總編輯 Josh Topolsky 暢談設計。",
+      "url": "http://vimeo.com/91688685",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DraggablePanel",
+      "summary": "這個 Android 函式庫能以可拖曳元件打造 UI，效果類似 YouTube 最新的介面元件。",
+      "url": "https://github.com/pedrovgs/DraggablePanel",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Droidcon Berlin 2014",
+      "summary": "Droidcon 聚焦 Android，讓你認識社群夥伴、掌握最新發展，也能上台分享自己的 App 與解決方案，或討論眼前的難題。Android Weekly 團隊的 Sebastian 和 Martin 也會參加週六的 BarCamp！",
+      "url": "http://de.droidcon.com/2014/tickets",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "花 10 分鐘填寫開發者問卷",
+      "summary": "VisionMobile 推出新的 App 開發者問卷，探討 App 市場的機會與挑戰。調查結果將於 7 月以免費研究報告公開。填答者有機會獲得 iPhone 5s、Galaxy S5、Sphero、Lego Mindstorm 機器人、Raspberry Pi Ultimate Starter Ki、Das Keyboard 等獎品！",
+      "url": "http://www.vmob.me/DE3Q14AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 0.5.5 發布",
+      "summary": "新版加入資源類型檢查，也支援最新版支援函式庫隨附的新註解，另有多項改進。",
+      "url": "http://tools.android.com/recent/androidstudio055released",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "將 App 移植到 Nokia X",
+      "summary": "Nokia X 是 2 月在巴塞隆納 Mobile World Congress 發表的新平台與智慧型手機系列，主要瞄準成長型市場對平價智慧型手機日益增加的需求。Android App 只要稍作調整，就能在 Nokia X 裝置上執行。Nokia 將在 droidcon 協助開發者把 App 移植到新平台。",
+      "url": "http://de.droidcon.com/2014/port-apps-nokia-x-%E2%80%93-50-smartphones-prizes",
+      "sponsored": false
+    }
+  ]
+}

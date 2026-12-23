@@ -1,0 +1,203 @@
+{
+  "number": 755,
+  "date": "2026-11-29",
+  "href": "/issues/issue-755",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在這裡刊登你的廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何用同一套程式碼將 Paid 移植到 Stripe 讀卡機",
+      "summary": "Mike Yerou 說明 Paid 如何用同一套程式碼，將以 Kotlin Multiplatform 開發的 POS App 移植到 Stripe 讀卡機。",
+      "url": "https://www.paleblueapps.com/rockandnull/how-we-ported-paid-to-stripe-card-readers-with-one-kotlin-codebase/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Android 版 Firebase App Check 保護後端",
+      "summary": "Darryl Bayliss 示範如何搭配 Firebase App Check 與 Play Integrity 保護後端。",
+      "url": "https://darrylbayliss.net/protecting-your-backend-using-firebase-app-check/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 編譯器外掛如何運作",
+      "summary": "Wolfram Rittmeyer 說明 Compose 編譯器外掛如何在 Kotlin 編譯器的前端與後端階段轉換 Composable 函式。",
+      "url": "https://www.grokkingandroid.com/how-the-compose-compiler-plugin-works/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解決 Jetpack Compose 遷移的最後一大難題：用 WebContent 無縫整合 WebView",
+      "summary": "Nav Singh 示範如何使用 Compose Web 的全新 WebContent API，讓網頁工作階段在螢幕旋轉後仍能持續。",
+      "url": "https://medium.com/proandroiddev/fixing-jetpack-composes-last-big-migration-pain-point-seamless-webviews-with-webcontent-abb46db3110a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "診斷與遙測：如何偵測與追蹤正式環境中的記憶體問題",
+      "summary": "Santiago Mattiauda 說明如何使用 Android 17 工具，在正式環境中偵測記憶體問題、擷取資料並加以分析。",
+      "url": "https://medium.com/@santimattius/diagnostics-and-telemetry-how-to-detect-and-track-memory-issues-in-production-f047bf5f7229",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我用文字清單與離線 AI 取代了主畫面",
+      "summary": "Akshay Sharma 分享 Foyer 的開發過程。這款以文字為主的 Android 啟動器內建離線 AI 助理，會先透過路由元件分派請求。",
+      "url": "https://ak1.io/blog/2026/11/25/foyer-quiet-launcher-offline-assistant/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 Gemini Nano：打造裝置端 AI 摘要工具",
+      "summary": "Anand Gaur 示範如何使用 Gemini Nano 與 ML Kit GenAI APIs 打造裝置端摘要工具。",
+      "url": "https://aimobilecoders.com/blog/gemini-nano-on-android-build-a-private-on-device-ai-summarizer-with-ml-kit-genai-apis",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在沒有網路權限的 Android App 中離線執行 LLM",
+      "summary": "Yogin Parmar 說明如何在沒有 INTERNET 權限的 Android App 中，離線執行經過微調的 LLM。",
+      "url": "https://dailybudget.dpdns.org/guides/offline-llm-android-app",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的值類別是什麼？何時會建立物件？",
+      "summary": "Mayank Kumar 說明 Kotlin 值類別的概念，以及執行時究竟在哪些情況下會建立物件。",
+      "url": "https://imayankkumar.com/blog/kotlin-value-class/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "iPhone App 無回應與 Android ANR：成因與修正方式",
+      "summary": "Shahid Hussain 說明如何找出並修正主執行緒上的工作造成的 iPhone App 無回應與 Android ANR。",
+      "url": "https://shahidhussain.dev/blog/app-hangs-and-anrs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的智慧重組：衍生狀態與延後讀取",
+      "summary": "Ravi Rawal 說明如何使用 computedStateOf 並延後讀取狀態，減少 Jetpack Compose 不必要的重組。",
+      "url": "https://medium.com/@ravirawal13/jetpack-compose-state-read-optimization-64e9fcbc4ca0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose HotSwan 全面免費開放",
+      "summary": "Jaewoong Eum 說明 Compose HotSwan 2.3.0 改為免費的原因，並介紹其在 Android、iOS 與桌面平台上支援結構變更的熱重載功能。",
+      "url": "https://hotswan.dev/blog/compose-hotswan-is-free",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "技能檢視：深入了解 Android Skills 儲存庫",
+      "summary": "Kevin Schildhorn 檢視 Google 新推出的 Android Skills 儲存庫，聚焦測試環境設定，以及從 iOS 遷移至 Android。",
+      "url": "https://touchlab.co/reviewing-the-android-skills-repo",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "軌道載入動畫",
+      "summary": "Sinasamaki 示範如何用 Jetpack Compose Canvas 製作 3D 圓點繞行的載入動畫。",
+      "url": "https://www.sinasamaki.com/orbit-loader/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 2.5.0-RC2 值物件：以無物件識別性的方式建立 Android MVI 狀態模型",
+      "summary": "Arda Kazancı 探討如何使用 Kotlin 2.5 的值物件與多欄位值類別，為 Android MVI 狀態建模。",
+      "url": "https://ardakazanci.com/posts/kotlin-2-5-value-objects-android-mvi-state/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "會擺動的滑桿",
+      "summary": "sinasamaki 展示一款 Compose 滑桿，其滑塊會隨拖曳速度擺動。",
+      "url": "https://www.sinasamaki.com/swing-slider/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Prevue",
+      "summary": "每次存檔時，這款工具都會在瀏覽器中重新繪製 Jetpack Compose 與 Compose Multiplatform 預覽，無須使用 Android Studio。",
+      "url": "https://github.com/kakao/prevue",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AssAndroid",
+      "summary": "輕量 Android 函式庫，可匿名記錄畫面瀏覽情形，不收集裝置 ID 或個人資料。",
+      "url": "https://github.com/ClewigFr/AssAndroid",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Foyer",
+      "summary": "以文字為主的 Android 啟動器，AI 助理完全在裝置上執行，無須帳號或伺服器。",
+      "url": "https://github.com/akshay2211/Foyer",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Benchmark 2.0：AI 程式開發代理如何處理更難的任務與閉源程式碼",
+      "summary": "JetBrains 發布 Kotlin Benchmark 2.0，以更難的任務與閉源 Kotlin 程式碼測試 AI 程式開發代理的表現。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/11/kotlin-benchmark-2-0-how-ai-coding-agents-handle-harder-tasks-and-closed-source-code/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Advent of Code 2026：用 Kotlin 解題的季節到了",
+      "summary": "JetBrains 公布 Advent of Code 2026 的直播、Kotlin 排行榜，以及為 Kotlin 解題者準備的獎品。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/11/advent-of-code-2026-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Heroes 第 15 回：週年紀念版",
+      "summary": "JetBrains 宣布 Kotlin 程式設計競賽 Kotlin Heroes 第 15 回將於 12 月 8 日舉行。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/11/kotlin-heroes-episode-15-anniversary-edition/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Security Newsletter 創刊",
+      "summary": "JetBrains 推出 Kotlin Security Newsletter，追蹤 Kotlin 及其生態系的安全性修正。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/11/introducing-the-kotlin-security-newsletter/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為什麼你的 Android App 在第 1 天最慢？",
+      "summary": "Ishan Khanna 說明 Android App 為何在更新後啟動緩慢，以及如何透過 Baseline Profiles 解決問題。",
+      "url": "https://youtu.be/wmUYcQjFkok",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Spec-Kit、OpenSpec 或自訂框架，哪個最適合 SDD？",
+      "summary": "Philipp Lackner 比較 Spec-Kit、OpenSpec 與自訂框架在規格驅動的 AI 程式開發中的應用。",
+      "url": "https://www.youtube.com/watch?v=Ln64NESfgzg",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "黑色星期五：KotlinConf 門票現省 35%",
+      "summary": "今天是以黑色星期五優惠價購買 KotlinConf 2027 門票的最後一天！4 月 22–23 日，與 2,000+ 名開發者齊聚克拉科夫，見見打造 Kotlin 的 JetBrains 團隊，並與開發行動、後端、網頁、跨平台及 AI 應用程式的同好交流。除了精彩議程，還有豐富的交流機會與難忘的派對！立即購票。",
+      "url": "https://kotl.in/kotlinconf-2027-bf-androidweekly",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "number": 592,
+  "date": "2023-10-15",
+  "href": "/issues/issue-592",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "KMP Team Workflows with KMMBridge",
+      "summary": "Kevin Galligan's series of articles about KMMBridge, a tool that allows you to publish Xcode Framework binaries from Kotlin that can be distributed, for your team internally, or to outside developers.",
+      "url": "https://touchlab.co/kmmbridge-team-workflows",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Take Embrace’s Mobile Engineer Experience Survey",
+      "summary": "Take our brief (<5 minutes) survey about what it’s like working as a mobile engineer. The first 100 respondents get a $25 gift card, and all respondents get a free copy of the final insights.",
+      "url": "https://qfreeaccountssjc1.az1.qualtrics.com/jfe/form/SV_8BNGWZeXjVbnd8q?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Pragmatic Introduction To Dagger on Android Part 1: Why use Dagger?",
+      "summary": "Newcomers have struggled to understand why Dagger is used, what Dependency Injection is, and how to set Dependency Injection up in their own projects. Daniel Perez shares this introduction for those getting started.",
+      "url": "https://danperez.dev/blog/1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Achieve Compile-Time Safety with Koin in Record Time",
+      "summary": "Arnaud Giuliani announces Koin Annotations 1.3, which brings a groundbreaking feature that allows you to activate compile-time safety!",
+      "url": "https://blog.cloud-inject.io/compile-time-safety-with-koin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Handling Loading states of Android Paging 3",
+      "summary": "Abu Yousuf shares a guide to manage and present loading states when using the AndroidX paging library.",
+      "url": "https://medium.com/@yousuf.kuet08/handling-loading-states-of-android-paging-3-777fec773b06",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "An easier way to mock network calls on Android",
+      "summary": "Arildo Borges Jr presents a new tool to make network mocks easier on Retrofit, Volley and any OkHttp based tool.",
+      "url": "https://proandroiddev.com/introducing-iris-mock-an-easier-way-to-mock-network-calls-on-android-11de6ff43316",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing Android apps for flaky network situations with Flaker",
+      "summary": "Rohan Maity introduces a new tool to test your apps for flaky and slow networks to see how they behave under flaky conditions.",
+      "url": "https://proandroiddev.com/testing-android-app-for-your-flaky-network-situations-with-flaker-64642a30926a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Device Streaming: The latest devices you need, when you need them",
+      "summary": "Chris Assigbe examines Device Streaming in Android Studio, which allows you to access the real physical devices you need when you need them, all directly from within Android Studio.",
+      "url": "https://medium.com/androiddevelopers/device-streaming-the-latest-devices-you-need-when-you-need-them-4472d28d0c57",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dynamic Links are Dead. What's next?",
+      "summary": "Pavel Ryabov recently released a Firebase Extension called FlowLinks that offers a powerful alternative to Dynamic Links, featuring must-have features and an easy set-up process.",
+      "url": "https://medium.com/firebase-developers/dynamic-links-are-dead-what-to-do-c73ad0669540",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Android 14: Screenshot Detection",
+      "summary": "Joe Birch examines the new Screenshot Detection API in Android 14, which allows apps to reliably check when a screenshot has been captured.",
+      "url": "https://joebirch.co/android/exploring-android-14-screenshot-detection/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Downloading Files in Android with DownloadManager",
+      "summary": "Mike Yerou takes a look at DownloadManager, a class provided by the Android OS since version 2, as the most convenient solution to implement file downloads in your app.",
+      "url": "https://www.rockandnull.com/downloading-files-in-android-with-downloadmanager/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Extensions in Kotlin",
+      "summary": "Marcin Moskała writes about extensions - a powerful Kotlin feature that is often used to create convenient and meaningful utils and to control our code better.",
+      "url": "https://kt.academy/article/kfde-extensions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Jetpack Compose Performance With Examples: Part 1",
+      "summary": "Sagar Khurana breaks down strategies for writing efficient composables in this multi-part series.",
+      "url": "https://www.getyourguide.careers/posts/mastering-jetpack-compose-performance-part-1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Protect Kotlin Multiplatform projects from architecture guidelines violations",
+      "summary": "Lahiru Jayawickrama's step-by-step instructions on integrating Konsist with Kotlin Multiplatform Mobile.",
+      "url": "https://medium.com/@lahirujay/konsist-protect-kotlin-multiplatform-projects-from-architecture-guidelines-violations-d88db0614cbd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Data Classes and Destructuring",
+      "summary": "Dave Leeds covers data classes and destructuring in Kotlin.",
+      "url": "https://typealias.com/start/kotlin-data-classes-and-destructuring/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "iris-mock",
+      "summary": "A kotlin-first tool to intercept android network calls, modify requests/responses and mock entire APIs. Also includes a cool DSL, that helps to reduce boilerplate code and simplify development.",
+      "url": "https://github.com/arildojr7/iris-mock",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Flaker",
+      "summary": "A flaky network simulator for your mobile app",
+      "url": "https://github.com/RotBolt/Flaker?source=post_page-----64642a30926a--------------------------------",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "anypass-kmp",
+      "summary": "AnyPass: A Compose Multiplatform app for your all-in-one password management.",
+      "url": "https://github.com/getspherelabs/anypass-kmp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FocusBloom",
+      "summary": "A Kotlin Multiplatform app that helps users enhance their productivity and time management skills through focused work intervals and short breaks.",
+      "url": "https://github.com/JoelKanyi/FocusBloom",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "MediaPipe On-Device Text-to-Image Generation Solution",
+      "summary": "Image Generator is available as an early, experimental solution, allowing you to easily generate images entirely on-device in as quickly as ~15 seconds.",
+      "url": "https://developers.googleblog.com/2023/10/mediapipe-on-device-text-to-image-generation-solution-now-available-for-android-developers.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Master Adaptive Screen Sizes For Foldable Support",
+      "summary": "Yanneck Reiß shows how to provide the best user-experience for all of your users with adaptive layouts for foldable smartphones using Jetpack Compose!",
+      "url": "https://www.youtube.com/watch?v=Yvv0KR785u4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "THIS is How I Create & Style Tabs in Jetpack Compose",
+      "summary": "Jov Mit shares an approach to create and style tabs in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=BqAMeZvXtvg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Room Database - Using Foreign Keys!",
+      "summary": "Charfaoui Younes shows how to use the Foreign Keys in Room database to create relationships between entities for one-to-one relationships and one-to-many relationships.",
+      "url": "https://www.youtube.com/watch?v=a7bHKh60bNY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gestures in Jetpack Compose",
+      "summary": "In this video, Jolanda shows you how to create beautiful, rich interactions. After this video, you’ll be able to reason about, and easily implement custom gestures.",
+      "url": "https://www.youtube.com/watch?v=1tkVjBxdGrk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AI Landmark Recognition With Tensorflow Lite and CameraX on Android",
+      "summary": "Philipp Lackner teaches how you can integrate a Tensorflow Lite model into your Android app to recognize landmarks with your camera by using the CameraX library.",
+      "url": "https://www.youtube.com/watch?v=ViRfnLAR_Uc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Maestro: Android modern UI Testing",
+      "summary": "Maestro is a simple and effective mobile UI testing framework, built on learnings from its predecessors (Appium, Espresso, UIAutomator, XCTest) and allows you to easily define and test your Flows.",
+      "url": "https://www.youtube.com/watch?v=4hRdXBAgeaA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon NYC 2023",
+      "summary": "Videos of all the presentations from Droidcon NYC 2023",
+      "url": "https://www.droidcon.com/content/?filter_postyear=2023&filter_post_event_tag=droidcon-new-york",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "number": 400,
+  "date": "2020-02-09",
+  "href": "/issues/issue-400",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 MotionLayout 中處理動態資料",
+      "summary": "能用 MotionLayout 為動態資料製作動畫嗎？Isaac Chai 示範如何透過 MotionLayout API，在程式碼中動態建立 MotionScene。",
+      "url": "https://medium.com/androiddevelopers/working-with-dynamic-data-in-motionlayout-9dbbcfe5ff75",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android 應用程式的畫面導覽更簡潔",
+      "summary": "Vasiliy Zukanov 探討 Android 應用程式的畫面導覽、架構，以及 Navigation Architecture Component。",
+      "url": "https://www.techyourchance.com/navigation-between-screens-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 樣式設計：主題與樣式的差異",
+      "summary": "這是 Chris Banes 與 Nick Butcher 解說 Android 樣式設計的系列首篇，幫你掌握樣式設定，輕鬆打造好看的應用程式。",
+      "url": "https://medium.com/androiddevelopers/android-styling-themes-vs-styles-ebe05f917578",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "談談 Nothing",
+      "summary": "Nothing 是 Kotlin 的特殊型別，常用於錯誤處理。Zac Sweers 探討它究竟有多實用（提示：真的很有用！）。",
+      "url": "https://www.zacsweers.dev/its-nothing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Dagger Reflect 加快建置速度",
+      "summary": "Nelson Osacky 發現 Dagger 占了很大一部分建置時間。改用 Dagger Reflect 後，本機建置時間最多縮短了 50%，維護成本也很低。",
+      "url": "https://developers.soundcloud.com/blog/dagger-reflect",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 EditText 的使用細節",
+      "summary": "Markus Hintersteiner 寫了一款結合記事本與計算機的應用程式，並整理使用 EditText 控制項時遇到的幾個小難題與心得。",
+      "url": "https://markushintersteiner.at/blog/adventures_in_the_land_of_edittext/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用伺服器驅動 UI 建立動態畫面",
+      "summary": "Vipul Asri 介紹原生行動應用程式開發中，由伺服器驅動動態 UI 的概念。",
+      "url": "https://proandroiddev.com/dynamic-screens-using-server-driven-ui-in-android-262f1e7875c1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的方法參照如何運作",
+      "summary": "方法參照是 Tushar Saha 最喜歡的 Kotlin 功能之一，他在本文解說其運作方式。",
+      "url": "https://proandroiddev.com/how-method-reference-works-kotlin-8486827876c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Multiplatform 進行跨平台開發",
+      "summary": "你知道 Kotlin 也能用來開發網頁、iOS、Mac、Linux、Android 等平台的應用程式嗎？Nate Ebel 示範 Kotlin Multiplatform 如何做到這一點。",
+      "url": "https://goobar.io/2020/02/03/kotlin-multiplatform-cross-platform-development-with-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的工具類別",
+      "summary": "Tam H. Doan 示範如何將方法放進 object 建立工具類別，或直接使用套件層級的函式。",
+      "url": "https://proandroiddev.com/utils-class-in-kotlin-387a09b8d495",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 密封類別的威力（Lord Codes）",
+      "summary": "想用單一型別表示多種形式，讓每種形式都能是固定值，也能攜帶自己的資料嗎？Andrew Lord 示範 Kotlin 的密封類別如何滿足這項需求。",
+      "url": "https://www.lordcodes.com/articles/the-power-of-sealed-classes-in-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 RxJava 到 Kotlin Flow：背壓",
+      "summary": "Vasya Drobushkov 簡要比較 RxJava 與 Kotlin Flow 處理背壓的方式。",
+      "url": "https://proandroiddev.com/from-rxjava-to-kotlin-flow-backpressure-d1fb91e6dea8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android ViewModel：在程序終止後保留狀態",
+      "summary": "Ahmed Rizwan 分享一個簡單做法，讓 Android 程序終止後仍能還原 ViewModel 的狀態。",
+      "url": "https://android.jlelse.eu/android-viewmodels-saving-state-across-process-death-a3f447bf839a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose 的 TopAppBar",
+      "summary": "Joe Birch 介紹 TopAppBar 元件，示範如何在畫面上加入 Toolbar 或 AppBar。",
+      "url": "https://joebirch.co/2020/02/07/exploring-jetpack-compose-topappbar/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用這些 Android 開發工具提升開發效率",
+      "summary": "Rebecca Franks 列出幾款讓她日常開發更輕鬆的工具。",
+      "url": "https://medium.com/over-engineering/become-a-master-builder-with-these-android-dev-tools-1975a3cb6a6e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "View Binding 與 merge",
+      "summary": "View Binding 於 2019 年推出。Mark Allison 使用時發現一個容易忽略的小問題，並分享三種簡單的處理方式。",
+      "url": "https://blog.stylingandroid.com/view-binding-merge/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 行動開發工程師",
+      "summary": "加入我們規模精簡、快速成長的團隊，一起開發已有數千款 Android 應用程式整合的 Android Messenger SDK。你可以深入研究行動作業系統，同時為數千萬名使用者打造美觀且高品質的介面與體驗。",
+      "url": "https://grnh.se/7663d7791",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin 開發者",
+      "summary": "無論身在何處，都能與全球頂尖品牌合作開發 Android/Kotlin 專案。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "filebox",
+      "summary": "適用於 Android 的非同步檔案下載工具。",
+      "url": "https://github.com/lyrebirdstudio/filebox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KaMPKit",
+      "summary": "KaMP Kit 集結程式碼與工具，協助行動開發團隊快速上手 Kotlin Multiplatform。",
+      "url": "https://github.com/touchlab/KaMPKit",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developers Blog：逐步淘汰 DX",
+      "summary": "Google 在 2017 年推出 D8 取代 DX。這款新的 DEX 編譯器速度更快，產生的 APK 也更小。DX 現已進入第二階段的淘汰流程，尚未遷移的開發者請儘快改用 D8。",
+      "url": "https://android-developers.googleblog.com/2020/02/the-path-to-dx-deprecation.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "改善智慧家庭 Action 的審查流程",
+      "summary": "Google 宣布改善智慧家庭 Action 的審查流程，讓開發者能在 Actions 控制台更清楚掌握進度，並縮短核准所需的時間。",
+      "url": "https://developers.googleblog.com/2020/02/improving-smart-home-action-reviews.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Surface Duo SDK 預覽版",
+      "summary": "Surface Duo SDK 預覽版已開放開發者使用。",
+      "url": "https://devblogs.microsoft.com/surface-duo/the-surface-duo-sdk-preview-for-developers-is-available/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Budapest 2019 年 1 月聚會",
+      "summary": "這份播放清單取代上週的 Android Budapest 聚會連結，收錄兩場演講的剪輯影片：István Juhos 的「使用 WorkManager」與 Márton Braun 的「向 Moshi 說聲嗨」。",
+      "url": "https://www.youtube.com/playlist?list=PLL6bYAeaK3iS6jeW408wcf6bbepXT0CNI&app=desktop",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：用 Store 儲存資料",
+      "summary": "本集由 Chet 和 Romain 訪問 Jetpack 團隊的 Yigit Boyar 與 Dropbox 的 Mike Nakhimovich。Mike 和 Yigit 近來一直在開發名為 Store 的開源函式庫。",
+      "url": "https://androidbackstage.blogspot.com/2020/02/episode-132-storing-data-with-store.html",
+      "sponsored": false
+    }
+  ]
+}

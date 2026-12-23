@@ -1,0 +1,203 @@
+{
+  "number": 675,
+  "date": "2025-05-18",
+  "href": "/issues/issue-675",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "New research report on OpenTelemetry for mobile",
+      "summary": "Check out the survey results from 400+ IT professionals on how they're adopting OpenTelemetry for mobile. Key insights include the state of mobile observability maturity, why OpenTelemetry is influencing tool-buying decisions, and where teams are planning to invest in OTel in the near future.",
+      "url": "https://get.embrace.io/opentelemetry-for-mobile-whats-now-and-whats-next?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-5-18-2025",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Merge Your Computations",
+      "summary": "Romain Guy shows how merging transformation functions in Jetpack Compose’s matrix operations can cut instruction counts by 85% for major performance gains.",
+      "url": "https://www.romainguy.dev/posts/2025/merge-your-computations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "10 Jetpack Compose UI Tricks You Probably Don’t Know",
+      "summary": "Dobri Kostadinov shows how to elevate your UI skills with these lesser-known Jetpack Compose features.",
+      "url": "https://proandroiddev.com/10-jetpack-compose-ui-tricks-you-probably-dont-know-d3dd63b617c9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "UI layer architecture for persistent UI elements",
+      "summary": "TJ Dahunsi recommends defining persistent UI elements per screen in Compose using Scaffold to improve modularity and reduce coupling.",
+      "url": "https://www.tunjid.com/articles/ui-layer-architecture-for-persistent-ui-elements-68248e8ecc8e85f53ce1aa46",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutine Cancellation: An Advanced Guide",
+      "summary": "Omar offers an advanced guide to Kotlin coroutine cancellation, focusing on cooperative mechanisms, common pitfalls, and lifecycle management best practices.",
+      "url": "https://omaroid.medium.com/kotlin-coroutine-cancellation-an-advanced-guide-867cb43b5a48",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Express Yourself: Designing with Material 3 Expressive in Compose",
+      "summary": "Nav Singh introduces Material 3 Expressive’s new Jetpack Compose components—such as split buttons, loading indicators, FAB menus, and connected button groups—highlighting their implementation and design enhancements.",
+      "url": "https://navczydev.medium.com/express-yourself-designing-with-material-3-expressive-in-compose-215818c18e91",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing Passkeys in Android — A Full-Stack Guide",
+      "summary": "Tom Colvin shares a full-stack guide to implementing passkeys in Android using Jetpack Credential Manager and a Node.js backend with SimpleWebAuthn.",
+      "url": "https://proandroiddev.com/implementing-passkeys-in-android-a-full-stack-guide-9436744af9ab",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to load data in Kotlin with Coroutines: MVVM",
+      "summary": "Nek.12 outlines common pitfalls in Kotlin data loading—such as eager fetching and improper lifecycle handling—and advocates for using combine and stateIn with SharingStarted.WhileSubscribed to manage UI state reactively and efficiently.",
+      "url": "https://proandroiddev.com/how-to-load-data-kotlin-898f9add9c6f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "XML to Compose in Production: An Android Journey — Part 2",
+      "summary": "Iago Fucolo details migrating a feature from XML to Compose using reusable components, StateFlow for UI state, and the Slot API for scalable architecture.",
+      "url": "https://proandroiddev.com/xml-to-compose-in-production-an-android-journey-part-2-eeb425ed971a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Android Show: I/O Edition - what Android devs need to know!",
+      "summary": "Google previews Android 16 in The Android Show: I/O Edition, highlighting Material 3 Expressive design, Wear OS 6 updates, Live Updates API, and new professional media features.",
+      "url": "https://android-developers.googleblog.com/2025/05/the-android-show-io-edition.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing Compose Desktop apps: preparations",
+      "summary": "Thomas Künneth discusses preparing Compose Multiplatform desktop apps for testing across OS and CPU architectures, stressing cross-platform build validation.",
+      "url": "https://dev.to/tkuenneth/testing-compose-desktop-apps-preparations-gg",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing a Gradle Plugin that interacts with Git",
+      "summary": "Marco Gomiero details how to automate testing of a Gradle plugin that interacts with Git by using Gradle TestKit and local bare repositories.",
+      "url": "https://www.marcogomiero.com/posts/2025/test-gradle-plugin-git/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Eliminating Array Bounds Checks",
+      "summary": "Romain Guy explains how Kotlin developers can reduce unnecessary array bounds checks by using techniques like inline functions and value classes.",
+      "url": "https://www.romainguy.dev/posts/2025/eliminating-array-bounds-checks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coding by Magic",
+      "summary": "Dan Lew critiques “coding by magic”—practices like reflection, convention-based logic, and hidden global state—that hinder code navigation and refactoring.",
+      "url": "https://blog.danlew.net/2025/05/13/coding-by-magic/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Jetpack Compose for Widgets with Glance",
+      "summary": "Joe Birch explores building a home screen widget with Jetpack Glance, showcasing its use to display Buffer’s “streaks” feature.",
+      "url": "https://joebirch.co/android/exploring-jetpack-compose-for-widgets-with-glance/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WikWok",
+      "summary": "WikWok is a beautiful and functional Jetpack Compose app that transforms your Wikipedia reading experience into an engaging, TikTok-style article feed. Learn something new with every scroll!",
+      "url": "https://github.com/terrakok/WikWok",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kdoctor",
+      "summary": "KDoctor is a command-line tool that helps to set up the environment for Kotlin Multiplatform Mobile app development.",
+      "url": "https://github.com/Kotlin/kdoctor",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "caupain",
+      "summary": "Caupain is a tool to help you keep your Gradle versions catalogs up to date. It is fast, simple to use, and provides a simple report to help you know what dependencies you need to update.",
+      "url": "https://github.com/deezer/caupain",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "zentone",
+      "summary": "Easily generate audio tone of a specific frequency and volume in Android.",
+      "url": "https://github.com/nisrulz/zentone",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "🎬 Watch KotlinConf 2025 live!",
+      "summary": "Wherever you are, tune in to the livestream to watch the main track, bringing you keynotes and sessions from the heart of the event. 📅 May 22 🕘 Streaming starts at 9:00 am CEST with the keynote.",
+      "url": "https://www.youtube.com/live/PYAPymKRKVA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Vibe Coding with Firebase Studio",
+      "summary": "Discover how to use Firebase Studio's App Prototyper to quickly build AI applications. Follow along as we build an app to estimate food macros and customize the app with Gemini.",
+      "url": "https://www.youtube.com/watch?v=U0Euvr4DEcE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Notebooks - CMP iOS is Stable!",
+      "summary": "Dave Leeds covers recent updates in Kotlin, Android, Jetpack Compose, Compose Multiplatform, and explores new IntelliJ IDEA Community Edition notebook features.",
+      "url": "https://www.youtube.com/watch?v=3em_mmL8F3g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Devs Live Stream - Localization & C̶l̶e̶a̶n̶ Pragmatic Architecture",
+      "summary": "Jov Mit continues the livestream, focusing on localization and C̶l̶e̶a̶n̶ Pragmatic Architecture.",
+      "url": "https://www.youtube.com/watch?v=J0bj9jD3WYM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "5 Anti-Patterns With Coroutines & Flows You MUST Avoid!",
+      "summary": "Philipp Lackner shares 5 big anti-patterns with you when it comes to using coroutines & Flows.",
+      "url": "https://www.youtube.com/watch?v=JyBq76N4Zc4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How Kotlin is Powering TV Broadcasts Worldwide",
+      "summary": "Sebastian and Márton are joined by Denis Borisevich from RIEDEL Communications, and learn about how Kotlin is used behind-the-scenes to power media, sports, and entertainment broadcasts watched by millions around the globe",
+      "url": "https://www.youtube.com/watch?v=SRaVtWFOUw4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How I Stay Productive As a Software Engineer",
+      "summary": "Daniel Atitienei shares some tips to help stay productive as a software engineer.",
+      "url": "https://www.youtube.com/watch?v=BRC28RZthX0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Android Show: I/O Edition",
+      "summary": "Hang out with Sameer Samat, President of Android Ecosystem, and the Android team to learn about the innovative new experiences coming to Android. We’re packing Android with beauty, smarts, and security.",
+      "url": "https://www.youtube.com/watch?v=l3yDd3CmA_Y",
+      "sponsored": false
+    }
+  ]
+}

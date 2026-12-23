@@ -1,0 +1,245 @@
+{
+  "number": 491,
+  "date": "2021-11-07",
+  "href": "/issues/issue-491",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 與 SwiftUI 比較",
+      "summary": "Mohit Sarveiya 探討 Jetpack Compose 與 SwiftUI 的異同。",
+      "url": "https://codingwithmohit.com/mobile/jetpack_compose_vs_swiftui/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 打造聊天功能",
+      "summary": "試用 Stream 全新的 Jetpack Compose Chat SDK！教學示範如何用幾行程式碼加入 App 內訊息功能，並介紹各元件可彈性調整及自訂的選項。所有程式碼皆已開源，歡迎提供意見或參與貢獻。",
+      "url": "https://getstream.io/chat/compose/tutorial/?utm_source=android_weekly&utm_medium=ne[%E2%80%A6]tm_campaign=androidweekly_oct2021_composechatmessagingtutorial",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的編解碼器支援",
+      "summary": "Ian Bird 簡介 Android 的 MediaCodec API，說明其用途、如何查詢裝置支援的編解碼器，並分享整合至 App 時的使用技巧。",
+      "url": "https://ianbird.dev/android-mediacodec/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握打造高品質 App 所需的效能資訊",
+      "summary": "App 啟動或載入太慢？網路請求逾時？畫面繪製有問題或介面卡住？Instabug 提供解決效能問題所需的資訊，讓你從使用者角度衡量並追蹤 App 品質。立即開始，推出使用者喜愛的 App。",
+      "url": "https://try.instabug.com/appquality?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q421-oct&utm_content=spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓冷 Flow 配合生命週期運作",
+      "summary": "SharedFlow 與 StateFlow 推出後，許多開發者開始從 LiveData 遷移，讓各層使用一致的 API。Hicham Boushaba 說明為什麼一旦把 View 的生命週期納入考量，遷移就變得複雜。",
+      "url": "https://dev.to/hichamboushaba/making-callback-flows-lifecycle-aware-2dai",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用狀態描述 Android 畫面",
+      "summary": "Gabriel Peal 分享如何將 Android 畫面建模為狀態，以及他對這種做法的看法。",
+      "url": "https://gpeal.medium.com/modeling-android-screens-as-state-97aa5511657d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose for Wear OS：導覽",
+      "summary": "Nikit Bhandari 示範如何在 Wear OS 中實作導覽功能。",
+      "url": "https://proandroiddev.com/compose-for-wear-os-navigation-40c42bce9df7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的多主題截圖測試",
+      "summary": "Fábio Carballo 分享近期遇到的挑戰：如何加入截圖測試支援，並讓測試能輕鬆擴充到多種主題。",
+      "url": "https://www.fabiocarballo.dev/blog/multi_theme_screenshots_tests_in_compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我花了 3 年用 Kotlin 撰寫 Android Contacts API",
+      "summary": "Vandolf Estrellado 介紹自己打造的開源 Contacts API，並分享三年來私下撰寫「開源」程式碼所犯的錯誤與學到的教訓。",
+      "url": "https://dev.to/vestrel00/i-spent-3-years-writing-an-android-contacts-api-in-kotlin-with-java-interop-what-ive-learned-54hp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入分頁載入：搭配網路與資料庫",
+      "summary": "TJ 示範如何在 ViewModel 中用 Room 函式庫快取資料，避免頻繁發出網路請求。",
+      "url": "https://medium.com/androiddevelopers/going-deeper-paging-from-network-and-database-in-the-mad-skills-series-9c98250b246b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 SwiftUI 與 Compose 開發 iOS 和 Android 的 App 小工具",
+      "summary": "John O'Reilly 在同一個專案中比較用 SwiftUI 和 Jetpack Compose 製作 App 小工具的做法，兩個平台的小工具都使用同一份 Kotlin Multiplatform 共用程式碼。",
+      "url": "https://johnoreilly.dev/posts/ios-android-widget-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Trello Android 如何從 Gson 遷移到 Moshi",
+      "summary": "Dan Lew 最近將處理 JSON 的函式庫從 Gson 換成 Moshi。轉換過程有些棘手，因此他記錄了整個流程。",
+      "url": "https://blog.danlew.net/2021/11/01/how-trello-android-converted-from-gson-to-moshi/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "趕象記",
+      "summary": "Tony Robalik 概述他與 Square 團隊如何改善包含超過 3500 個模組的 Gradle 建置流程。",
+      "url": "https://developer.squareup.com/blog/herding-elephants/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose：Modifier 基礎",
+      "summary": "Bevan Steele 說明 XML 版面配置屬性與 Compose Modifier 之間的主要差異。",
+      "url": "https://www.rockandnull.com/jetpack-compose-modifier/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者，快來報名 droidcon Italy！",
+      "summary": "droidcon Italy 將於 11 月 11–12 日全程線上舉行，全球 Android 專家將分享開發案例、技術與新點子。今年重點包括 Jetpack Compose、Kotlin Multiplatform、測試與安全。歡迎和 Android 社群一起精進技術，詳情與報名請見活動頁面。",
+      "url": "https://pretix.eu/advento/droidcon21/?utm_source=adweekly&utm_medium=dem&utm_campaign=dc21tix",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 軟體工程師",
+      "summary": "Squarespace 招募資深 Android 軟體工程師加入緊密合作的小團隊，負責 Android App 的完整開發流程，並規劃 Squarespace 在行動裝置上的長期發展方向。直屬主管為紐約市的工程經理。",
+      "url": "https://grnh.se/3b73d1d61us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "現在的電商網站就是 💀 😴 💩。消費文化正經歷巨變，我們正在打造令人驚豔的產品，想走在這波變革的最前線。我們正在找團隊的首位 Android 工程師，一起打造讓人眼睛一亮、能為未來立下標準的 App。",
+      "url": "https://jobs.ashbyhq.com/retro/778522b4-096a-4e10-bc0a-b6d6f7c58f7b",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Kotlin Multiplatform Mobile 開發者",
+      "summary": "Touchlab 再次擴編，已有幾個令人期待的專案準備展開！如果你有 Android／Kotlin 經驗，也想投入 KMM 開發，歡迎加入。有 iOS 經驗更好，但我們知道多數 Android 開發者都需要從頭學，Touchlab 正是學習這些技能的好地方。",
+      "url": "https://touchlab.co/kotlin-multiplatform-mobile-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 架構師",
+      "summary": "IMG.LY 招募有經驗的 Android 架構師，主責新功能並參與整個開發流程。你將參與 SDK 各層的開發，與客戶交流以了解需求，並與兼具創意和技術實力的設計師及開發者合作。",
+      "url": "https://imgly.jobs.personio.de/job/399317?_pc=517328#apply",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Konrad 招募各種資歷的 Android 開發者加入行動團隊，為全球令人矚目的企業打造原生 App。我們有 200+ 名開發者，樂於挑戰難題、學習並享受開發的樂趣。",
+      "url": "https://grnh.se/72f3d9503us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Konrad 招募各種資歷的 Android 開發者加入行動團隊，為全球令人矚目的企業打造原生 App。我們有 200+ 名開發者，樂於挑戰難題、學習並享受開發的樂趣。",
+      "url": "https://grnh.se/ac93d1fa3us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（Kotlin）",
+      "summary": "我們開發全原生 Android App，協助醫療專業人員提升日常工作效率、改善病患照護。App 採用 100% Kotlin 與最新 Jetpack 函式庫，目前正轉用 Jetpack Compose。歡迎加入全遠端的 Android 團隊！",
+      "url": "https://grnh.se/10c6adfb1us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PasswordValidationView",
+      "summary": "具備動畫效果的 Android UI 元件，可驗證密碼。",
+      "url": "https://github.com/kojofosu/PasswordValidationView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "contacts-android",
+      "summary": "以 Kotlin 撰寫、可與 Java 互通的 Android Contacts API 函式庫。無須再操作 ContentProviders、游標或 ContactsContract，就能打造自己的聯絡人 App。",
+      "url": "https://github.com/vestrel00/contacts-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "version-catalog-update-plugin",
+      "summary": "這個外掛程式會根據 versions plugin 判定的版本更新，讓 Gradle 版本目錄的 TOML 檔保持最新。",
+      "url": "https://github.com/littlerobots/version-catalog-update-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Firebase 中的 Google Analytics 資訊主頁更新",
+      "summary": "最近造訪 Firebase 控制台的 Analytics 區塊，可能會發現資訊主頁已更新，另有全新的即時檢視畫面與幾項介面改進。",
+      "url": "https://firebase.googleblog.com/2021/11/updated-google-analytics-dashboard.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Worldwide 2021 年 10 月場",
+      "summary": "Android Worldwide 10 月演講播放清單，主題包括 WorkManager、Flow、Compose、Kotlin Multiplatform 與程式碼縮減。",
+      "url": "https://www.youtube.com/playlist?list=PLjQD4n5Df70GNpn2PDhjxggdbAAzBHkXL",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Windows 11 能更快完成 Android App 建置嗎？",
+      "summary": "Windows 11 已推出，Microsoft 也開放 Windows 10 使用者升級。這部影片探討升級到 Windows 11 能否縮短 Android App 的建置時間。",
+      "url": "https://www.youtube.com/watch?v=Alzd_RNfPxk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Paging 進階技巧：資料轉換、分隔項目與更多用法",
+      "summary": "TJ Dahunsi 介紹 Paging 的各種操作，包括透過資料轉換插入分隔項目、何時該建立新的 Pager，以及取用 PagingData 時有哪些自訂選項。",
+      "url": "https://www.youtube.com/watch?v=ZARz0pjm5YM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 基礎實作：跟著寫程式碼",
+      "summary": "跟著 Android 專家動手練習 Jetpack Compose 基礎，並觀看現場觀眾問答。",
+      "url": "https://www.youtube.com/watch?v=k3jvNqj4m08",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從全貌認識 K2 編譯器",
+      "summary": "JetBrains 介紹即將進入 Preview 階段的新一代 K2 Kotlin 編譯器。",
+      "url": "https://www.youtube.com/watch?v=db19VFLZqJM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何快速熟悉陌生的程式碼庫",
+      "summary": "Rahul Pandey 分享幾個實用技巧，幫你快速掌握新接手的程式碼庫。",
+      "url": "https://www.youtube.com/watch?v=QLCq91qrMC0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "100 秒認識 Kotlin",
+      "summary": "用 100 秒快速了解 Kotlin 提供的各項功能。",
+      "url": "https://www.youtube.com/watch?v=xT8oP0wy-A0",
+      "sponsored": false
+    }
+  ]
+}

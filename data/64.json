@@ -1,0 +1,105 @@
+{
+  "number": 64,
+  "date": "2013-06-21",
+  "href": "/issues/issue-64",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Context？哪個 Context？",
+      "summary": "多數 Android 開發者憑直覺使用 Context 物件，有時會用錯。Dave Smith 撰文說明 Android 中 Context 的概念與正確用法。",
+      "url": "http://www.doubleencore.com/2013/06/context/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cloud Save（第 2 篇）",
+      "summary": "Mark Allison 的 Cloud Save 教學系列第 2 篇。",
+      "url": "http://blog.stylingandroid.com/archives/1846",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cloud Save（第 3 篇）",
+      "summary": "Mark Allison 的 Cloud Save 教學系列第 3 篇。",
+      "url": "http://blog.stylingandroid.com/archives/1861",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "沒有 UI 的 Fragment",
+      "summary": "Lars Vogel 更新了 Fragment 教學，說明如何使用不含 UI、可保留執行個體的 Fragment，處理 Android 應用程式的設定變更。",
+      "url": "http://www.vogella.com/articles/AndroidFragments/article.html#headlessfragments",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fused Location Provider 範例",
+      "summary": "Fused Location Provider 會依需求管理底層定位技術，提供最合適的定位結果。Ketan Parmar 透過範例應用程式示範用法。",
+      "url": "http://www.kpbird.com/2013/06/fused-location-provider-example.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ListView 的混合選取操作",
+      "summary": "Kiran Rao 示範如何在 ListView 中支援兩種操作：輕點開啟單一項目，長按則可進入多選模式，對選取的項目執行相同操作。",
+      "url": "http://curioustechizen.blogspot.com/2013/06/android-listviews-hybrid-choice-behavior.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Android 應用程式遷移至 Android Studio",
+      "summary": "Jason Snell 逐步說明如何將 Android 應用程式從 Eclipse 遷移至 Android Studio。",
+      "url": "http://blog.newrelic.com/2013/06/07/migrating-your-android-app-from-eclipse-to-android-studio/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile Backend Starter",
+      "summary": "Mobile Backend Starter 範例提供可直接部署的通用雲端後端，以及內含通用用戶端框架類別的 Android 用戶端，適合不熟悉後端開發的人入門。",
+      "url": "https://developers.google.com/cloud/samples/mbs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "GlobalView Head",
+      "summary": "Facebook 最近在 Messenger 推出 Chat Head，透過浮在所有已開啟應用程式上方的 View 通知使用者並顯示最新資訊。本文說明如何實作這種效果。",
+      "url": "http://abhan.github.io/AndroidDemo/GlobalViewHead.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ActionBar-PullToRefresh v0.3",
+      "summary": "Chris Banes 已將 ActionBar-PullToRefresh v0.3 發布至 MavenCentral。",
+      "url": "https://plus.google.com/+ChrisBanes/posts/KRNvY1ZrQ9F",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FlowTextView",
+      "summary": "這個繼承自 RelativeLayout 的 TextView 能讓文字繞排在版面配置中的任何子 View 周圍。",
+      "url": "https://code.google.com/p/android-flowtextview/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android 版 StyledDialogs",
+      "summary": "這個函式庫讓你能輕鬆使用對話方塊並自訂樣式。",
+      "url": "https://github.com/inmite/android-styled-dialogs",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Selendroid",
+      "summary": "Selendroid 是自動化測試框架，可操作 Android 原生與混合式應用程式的 UI。測試使用 Selenium 2 用戶端 API 撰寫，可在模擬器與實機上執行。Selendroid 也能作為節點加入 Selenium Grid，以擴充測試規模並平行執行測試。",
+      "url": "http://selendroid.io",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 0.1.6",
+      "summary": "Android Studio 0.1.6 已釋出，修正了部分錯誤並做了小幅調整。",
+      "url": "http://tools.android.com/recent/androidstudio016released",
+      "sponsored": false
+    }
+  ]
+}

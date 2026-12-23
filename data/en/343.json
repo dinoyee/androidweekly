@@ -1,0 +1,126 @@
+{
+  "number": 343,
+  "date": "2019-01-06",
+  "href": "/issues/issue-343",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "A view on testing Android apps",
+      "summary": "In this article, Alin provides a guideline for writing a robust unit test suite so that your app can have better test coverage and reliable tests.",
+      "url": "https://proandroiddev.com/writing-integration-tests-in-android-b0436978ed7b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Thoughts after two years as an Android Developer",
+      "summary": "On his second anniversary as an Android developer, Jakub Anioła shares some thoughts with people who are just starting with native mobile development.",
+      "url": "https://medium.com/@bards95/thoughts-after-two-years-as-an-android-developer-d90a27ed00a7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sharing Dagger 2 @Modules across multiple build targets",
+      "summary": "What if I want to build the same app in two versions, where most of the code is shared, but the other app has some extra features on top of it? Lukas Vyletel shares some insight.",
+      "url": "https://medium.com/@vyletel/sharing-dagger-2-modules-across-multiple-build-targets-in-android-apps-84012cd5a570",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Find Your Next Android Job With Hired",
+      "summary": "Hired is the #1 job marketplace for Android Developers. We use cutting-edge technology to match you with the world’s most innovative companies. Simplify your job search - create 1 profile and unlock thousands of opportunities on Hired.",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google just terminated our start-up's Google Play Publisher Account",
+      "summary": "An open letter from Pablo A. Martínez to the Android Community and especially to Purnima Kochikar, director of Google Play, Apps & Games at Google.",
+      "url": "https://android.jlelse.eu/google-just-terminated-our-start-up-google-play-publisher-account-on-christmas-day-5cb69a454da0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "8 Steps to Google Pay on Android",
+      "summary": "We all want to make things simpler and better or users, so in this article, Joe Birch shows how you can get Google Pay integrated into your Android Application with 8 individual steps.",
+      "url": "https://medium.com/@hitherejoe/8-steps-to-google-pay-on-android-9fb899bfbfcb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Terrified of speaking at a conference? Submit anyway!",
+      "summary": "For Anita Singh, sharing what she's learned through speaking has been an incredible experience, though 100% terrifying. In this post, she shares what worked for her in getting started.",
+      "url": "https://hackernoon.com/terrified-of-speaking-at-a-conference-submit-anyway-41dfc8deae86",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Muselee 2: Basic Modules",
+      "summary": "Mark Allison continues his series on building a well-architected app from scratch. Previously he described breaking out the app into modules, and now shows why it's important to limit what we put into the core module.",
+      "url": "https://blog.stylingandroid.com/muselee-basic-modules/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Smooth cross RecyclingViews Swipe",
+      "summary": "If you've ever mixed horizontal and vertical scrolling RecyclerVIews, you know there are a few tricks to make them work smoothly. Here Elye describes a very simple trick to making them work well.",
+      "url": "https://medium.com/@elye.project/smooth-cross-recyclingviews-swipe-cc2810e13e0a?sk=eee448ba230f0a764512f0142f8674e1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Ship an App Rewrite Without Risking Your Entire Business",
+      "summary": "This article is the fifth in a series covering how Uber’s mobile engineering team developed the newest version of their driver app, codenamed Carbon, a core component of their ridesharing business.",
+      "url": "https://eng.uber.com/carbon-dual-binary-mobile-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to maximize Android’s UI reusability — 5 common mistakes",
+      "summary": "In this article, Carlos Rubio goes through some common mistakes that affect his UI’s reusability and see how reusable UIs can make the code more readable and testable.",
+      "url": "https://proandroiddev.com/how-to-maximize-androids-ui-reusability-5-common-mistakes-cb2571216a9f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Write an Android Studio Plugin Part 4: Jira Integration",
+      "summary": "In this fourth article, Marcos Holgado uses that persisted settings data to quickly integrate Jira with the plugin.",
+      "url": "https://proandroiddev.com/write-an-android-studio-plugin-part-4-jira-integration-cd54df01cff6",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 65k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "How not to lose users during app onboarding (Part 1)",
+      "summary": "Annemarie Bufe describes why having some sort of onboarding process for new users of your app is so important. Also, check out Part 2 where she takes a more detailed look at app onboarding.",
+      "url": "https://uxcam.com/blog/app-onboarding-part1/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "flowzard",
+      "summary": "Isolates navigation from UI and Business logic by providing simple navigation mechanism.",
+      "url": "https://github.com/hakobast/flowzard",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "syndication",
+      "summary": "A Kotlin library for reading RSS 2.0 and ATOM 1.0 syndication feeds.",
+      "url": "https://github.com/ouattararomuald/syndication",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GradleKotlinConverter",
+      "summary": "Convert from Groovy to Kotlin DSL for Gradle, focused on Android",
+      "url": "https://github.com/bernaferrari/GradleKotlinConverter",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "number": 617,
+  "date": "2024-04-07",
+  "href": "/issues/issue-617",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Expo App 疑難排解技巧與最佳實務",
+      "summary": "如果你曾在 Expo 遇到問題，這場活動會教你使用 Debug IDs、快速上傳 source maps，並分享讓開發更順手的技巧。立即報名。",
+      "url": "https://sentry.io/resources/troubleshooting-expo-apps-workshop/?utm_source=androidweekly&utm_medium=paid-community&utm_campaign=mobile-fy25q1-expoworkshop&utm_content=newsletter-expo-noheadshot-rsvp",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓使用者分享 App 的深層連結",
+      "summary": "Stylianos Gakis 示範如何在導覽總覽畫面加入 App 連結分享功能。",
+      "url": "https://dev.to/gakisstylianos/enable-recents-url-sharing-using-androidxnavigation-1189?signin=true",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "技術債如何拖累 Android App 開發",
+      "summary": "Olwethu Pissot 分享 Kotzilla 開發者調查的一項重要發現。",
+      "url": "https://blog.cloud-inject.io/technical-debt-and-android-app-development",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Genius Scan SDK 為 App 加入文件掃描功能",
+      "summary": "在 App 中嵌入可靠且支援 OCR 的文件掃描器，讓客戶擷取清晰易讀的高品質文件，也方便你後續處理。Genius Scan 技術獲得數百家公司與數百萬名使用者信賴，支援 Android、iOS 與跨平台框架。",
+      "url": "https://geniusscansdk.com/?utm_source=android_weekly&utm_medium=referral&utm_campaign=android_weekly_2024_04_07",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Kotlin Multiplatform 的導覽方案",
+      "summary": "Thomas Kioko 分享自己摸索並選定導覽方案的過程與心得。",
+      "url": "https://proandroiddev.com/navigating-the-waters-of-kotlin-multiplatform-exploring-navigation-solutions-eef81aaa1a61",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "加快 Gradle 專案的依賴同步速度",
+      "summary": "Harsh Shandilya 探討幾種縮短 Gradle 專案載入時間的方法。",
+      "url": "https://msfjarvis.dev/posts/improving-dependency-sync-speeds-for-your-gradle-project/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 載入動畫",
+      "summary": "sinasamaki 為 Android App 打造吸睛的載入動畫。",
+      "url": "https://www.sinasamaki.com/loading-animation-view/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android Photo Picker",
+      "summary": "Joe Birch 簡介如何在 App 的 Composable UI、Activity 與 Fragment 中使用 Android Photo Picker。",
+      "url": "https://joebirch.co/android/exploring-the-android-photo-picker/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Jetpack Compose 到 Compose Multiplatform",
+      "summary": "Gustavo Fão Valvassori 示範只要做幾處調整，就能為 iOS、macOS 與 Web 等其他平台建置同一款 App。",
+      "url": "https://touchlab.co/compose-multiplatform-transition-guide",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 Gemini LLM 進行 OCR",
+      "summary": "Paul Blundell 簡介如何在 Android 上設定 Gemini API 用戶端 SDK，對圖片進行光學字元辨識（OCR）。",
+      "url": "https://blog.blundellapps.co.uk/ocr-with-gemini-llm-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何實作生物辨識驗證",
+      "summary": "Megh Lath 示範如何在 Android App 中搭配 Jetpack Compose 與 AES 加密實作生物辨識驗證，提升安全性與使用者體驗。",
+      "url": "https://canopas.com/how-to-implement-biometric-authentication-with-jetpack-compose-and-aes-encryption-1b72cfccf4d4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "設定 Swift 套件匯出",
+      "summary": "JetBrains 發布新指南，說明如何將 Kotlin Multiplatform 框架匯出為 SwiftPM 依賴項目。",
+      "url": "https://kotlinlang.org/docs/native-spm.html",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "measure-builds-gradle-plugin",
+      "summary": "在建置結束時回報建置指標的 Gradle 外掛程式。",
+      "url": "https://github.com/Automattic/measure-builds-gradle-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-report-to-html",
+      "summary": "這套工具包含 Gradle 外掛程式與 CLI，可將 Jetpack Compose 編譯器的指標與報告轉成排版易讀的 HTML 頁面。",
+      "url": "https://github.com/PatilShreyas/compose-report-to-html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "navigation-recents-url-sharing",
+      "summary": "這個函式庫能輕鬆整合 Android OS 的「最近使用的應用程式」畫面。它會自動判斷目前畫面是否有深層連結，並透過 URL Sharing 功能提供可複製或分享的連結。",
+      "url": "https://github.com/StylianosGakis/navigation-recents-url-sharing",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "composable-sheep-lib",
+      "summary": "這個函式庫收錄 Composable Sheep、Composable Fluff 與 Loading Sheep 的獨立函式。",
+      "url": "https://github.com/nicole-terc/composable-sheep-lib",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ktor Plugin Registry 上線了！",
+      "summary": "全新的 Ktor Plugin Registry 開放社群向 Ktor 團隊提交外掛程式，將外掛程式分類以方便搜尋，並提供使用者所需的文件。",
+      "url": "https://blog.jetbrains.com/kotlin/2024/04/the-ktor-plugin-registry/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "2024 年 Kotlin Multiplatform 開發現況調查",
+      "summary": "這份調查旨在了解 2024 年 Kotlin Multiplatform 的開發現況。",
+      "url": "https://www.snappmobile.io/kmp",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 建立自適應導覽列",
+      "summary": "Daniel Atitienei 在這篇教學中示範如何用 Jetpack Compose 建立自適應導覽列。",
+      "url": "https://www.youtube.com/watch?v=C8ILDBfTAq4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose Canvas API 打造速度表元件",
+      "summary": "Mohsen Mirhoseini 與 Saurabh Arora 帶你一步步用 Jetpack Compose Canvas 畫出亮眼的速度表。",
+      "url": "https://www.youtube.com/watch?v=gSDoOOalX_o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Guilherme Oenning 聊 Aptabase",
+      "summary": "Nicola Corti 專訪 Aptabase 創作者 Guilherme Oenning。",
+      "url": "https://thebakery.dev/79/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "改善專案架構的實用技巧",
+      "summary": "Stevdza-San 分享幾個改善 App 架構的技巧。",
+      "url": "https://www.youtube.com/watch?v=fMKZ180fuLc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 預覽參數提供者",
+      "summary": "Charfaoui Younes 示範如何為預覽用的 Composable 函式提供資料，輕鬆實作會隨資料變化的預覽。",
+      "url": "https://www.youtube.com/watch?v=5Lcs5y9E-dk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 ExoPlayer 改善影片播放體驗",
+      "summary": "Alexey Bykov 分享官方文件以外的 ExoPlayer 實用技巧。",
+      "url": "https://www.youtube.com/watch?v=ZcL6r_Hlwyw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "一次看懂 Kotlin 的各種陳述類別",
+      "summary": "Kotlin 提供多種類別，Dave Leeds 在影片中逐一介紹。",
+      "url": "https://www.youtube.com/watch?v=KvehHqnEXuc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio Iguana、Compose Multiplatform 的變更與更多消息",
+      "summary": "Philipp Lackner 整理 2024 年 4 月的 Android 開發消息。",
+      "url": "https://www.youtube.com/watch?v=WYu-z1cIfl4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play PolicyBytes：2024 年 4 月政策更新",
+      "summary": "Android 與 Google Play 產品行銷經理 Payal 分享 2024 年 4 月 Google Play 政策公告的重要更新。",
+      "url": "https://www.youtube.com/watch?v=Q1NmhIwlyl4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase 推出新版 Release Monitoring 資訊主頁",
+      "summary": "Firebase Release Monitoring 資訊主頁的 Beta 版可即時監控評估發布狀況所需的各項資料，讓團隊更有把握。",
+      "url": "https://www.youtube.com/watch?v=_KvbjXGemvU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2024、女性歷史月、Android 上的 Vulkan 與更多消息",
+      "summary": "本期整理 Google I/O 2024、女性歷史月、Android 上的 Vulkan 等最新消息。",
+      "url": "https://www.youtube.com/watch?v=BM3cjQGHGrY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin/Wasm：一次編譯，到處執行",
+      "summary": "了解 Kotlin/Wasm 工具、編譯器與生態系的最新進展。Zalim Bashorov 以實例示範 Kotlin/Wasm 在不同環境中的用法。",
+      "url": "https://www.youtube.com/watch?v=eEjrlctqTF8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 為地圖疊圖：GroundOverlay 教學與程式碼",
+      "summary": "Luca Nicoletti 示範如何用 Jetpack Compose 將圖片以 GroundOverlay 疊加在 Google 地圖上。",
+      "url": "https://www.youtube.com/watch?v=FOiuuhORvxQ",
+      "sponsored": false
+    }
+  ]
+}

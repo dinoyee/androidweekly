@@ -1,0 +1,189 @@
+{
+  "number": 245,
+  "date": "2017-02-19",
+  "href": "/issues/issue-245",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "寫出出色的單元測試",
+      "summary": "Jeroen Mols 提出三條簡單的原則，幫你大幅提升測試能力。每條原則都附上實用技巧，方便立即上手。",
+      "url": "http://jeroenmols.com/blog/2017/02/16/unittests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Kotlin 測試中使用模擬物件",
+      "summary": "Roger Silva 示範如何模擬 Kotlin 物件，無須為了單元測試改變物件預設的不可變特性。",
+      "url": "https://medium.com/@orogersilva/helping-androiddev-to-mock-tests-in-kotlin-ab3be5204559#.sxoxg1p6c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我為什麼要移除上帝物件，又是怎麼做的",
+      "summary": "在 Android 開發中，Context 是大家熟悉又愛恨交織的上帝物件。The Philosophical Hacker 說明為什麼要消除 Context 在應用程式中無所不管的角色，以及如何著手。",
+      "url": "https://www.philosophicalhacker.com/post/towards-godless-android-development-how-and-why-i-kill-god-objects/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 應用程式中撥打電話與收發簡訊",
+      "summary": "Chike Mgbemena 介紹 Android Telephony 和 SMS API，示範如何從應用程式撥打電話、監聽通話事件，以及收發簡訊。",
+      "url": "https://code.tutsplus.com/tutorials/how-to-make-calls-and-use-sms-in-android-apps--cms-28168",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android Things 打造電力監測應用程式",
+      "summary": "Rebecca Franks 分享她用 Android Things、Firebase 和 Raspberry Pi 監測家中供電狀態的應用程式，並附上 GitHub 儲存庫。",
+      "url": "https://riggaroo.co.za/android-things-electricity-monitoring-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Keystore 系統儲存與讀取敏感資訊",
+      "summary": "Josias Sena 說明如何運用 Android Keystore 儲存密碼或其他敏感資料，以及如何加密與解密這些資料。",
+      "url": "https://medium.com/@josiassena/using-the-android-keystore-system-to-store-sensitive-information-3a56175a454b#.h1sub91oo",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "迷路的機器人與神奇的 Dagger",
+      "summary": "介紹 Android 的依賴注入，以及如何使用 Dagger 2 實作。",
+      "url": "https://medium.com/rocknnull/the-lost-droid-and-the-magic-dagger-an-intro-to-dependency-injection-for-android-c686f4399117#.c8u7k4fpf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Wear 2.0：Match Timer（第 1 篇）",
+      "summary": "Mark Allison 將先前文章介紹的 Match Timer 應用程式更新至 Android Wear 2.0。",
+      "url": "https://blog.stylingandroid.com/wear-2-0-match-timer-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不使用 Fragment 的 ViewPager",
+      "summary": "本文說明如何在不使用 Fragment 的情況下運用 ViewPager。",
+      "url": "http://www.ottodroid.net/?p=523",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android 應用程式做壓力測試",
+      "summary": "Mostafa Gazar 分享幾個為應用程式做壓力測試的技巧。",
+      "url": "https://android.jlelse.eu/stress-testing-android-apps-601311ebf590#.sqeo44rhv",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 的 Subscription 如何造成記憶體洩漏",
+      "summary": "Marcin Robaczyński 探討使用 RxJava Subscription 時容易踩到的一個陷阱：一不小心就會造成記憶體洩漏。",
+      "url": "https://medium.com/@scanarch/how-to-leak-memory-with-subscriptions-in-rxjava-ae0ef01ad361#.20w4lbkxq",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的單元測試可能沒想像中可靠",
+      "summary": "即使單元測試通過，受測程式碼仍可能在裝置上執行失敗。",
+      "url": "https://afterecho.uk/blog/your-unit-tests-might-not-be-as-reliable-as-you-thought.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "飛航模式：讓 Trello 行動版支援離線使用",
+      "summary": "Dan Lew 分享 Trello 團隊如何在 Android 應用程式中實作離線功能。",
+      "url": "http://tech.trello.com/sync-architecture/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發自學資源",
+      "summary": "想投入 Android 開發嗎？Corey Latislaw 彙整了一系列自學資源。",
+      "url": "https://twitter.com/corey_latislaw/status/831624360175603713?s=03",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "免費在實機上測試行動應用程式",
+      "summary": "加入 Kobiton Beta，隨時選用所需裝置測試行動應用程式。無論手動測試或執行自動化腳本，系統都會自動產生活動記錄，幫你追蹤進度、更快找出問題。立即註冊，幾分鐘內就能開始測試。",
+      "url": "http://kobiton.com?utm_source=Android%20Weekly&utm_campaign=android_weekly_2.19&utm_medium=newsletter%20sponsorship&utm_content=beta%20message",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Zendesk 在應用程式內提供客服",
+      "summary": "Android Weekly 讀者專屬優惠：使用優惠碼「DEV238」可省下 $177。透過 Zendesk 的 Mobile SDK，你也能像 Rovio Games 和 Swiftkey 一樣，快速輕鬆地為應用程式加入功能豐富的原生客服服務。立即試用。",
+      "url": "https://www.zendesk.com/in-app-customer-service/?utm_medium=email&utm_source=Android_Weekly_Issue_238&utm_campaign=Android%2BWeekly",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "想參與開發全球領先的玩家影音平台與社群嗎？加入 Twitch！",
+      "url": "https://jobs.lever.co/twitch/8957b377-85c7-49a1-9329-282f04aab78b?lever-source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Agoda 是亞洲規模最大、成長最快的線上訂房平台，隸屬全球最大的線上旅遊公司 Priceline Group。Android 應用程式是我們的核心業務，你將參與開發一款已大幅演進、仍有成長空間的產品。",
+      "url": "http://grnh.se/gpxu2b1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Alerter",
+      "summary": "這個函式庫旨在突破 Toast 和 Snackbar 的限制，同時簡化版面配置。",
+      "url": "https://github.com/Tapadoo/Alerter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sensey",
+      "summary": "這個 Android 手勢偵測函式庫簡單易用，可省去設定手勢偵測時大部分的樣板程式碼。",
+      "url": "https://github.com/nisrulz/sensey",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "mkloader",
+      "summary": "美觀、動畫流暢的自訂載入指示元件。",
+      "url": "https://github.com/nntuyen/mkloader",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.1 候選版登場",
+      "summary": "Kotlin 1.1 終於進入候選版階段。",
+      "url": "https://blog.jetbrains.com/kotlin/2017/02/kotlin-1-1-release-candidate-is-here/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play Services 10.2 版本說明",
+      "summary": "Google Play services 10.2 版本更新重點。",
+      "url": "https://developers.google.com/android/guides/releases#february_2017_-_v102",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 上實作 MVVM",
+      "summary": "Petr Nohejl 介紹如何在 Android 上實作 MVVM，並示範使用 Data Binding Library 能讓實作變得多簡單。",
+      "url": "https://www.youtube.com/watch?v=vnBmdKkMLZw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "給 Android 開發者的 Effective Java：第 #14 條",
+      "summary": "在這集迷你 Fragment 節目中，Donn 解說 Effective Java 系列第 #14 條：公開類別應透過存取方法讀寫欄位，避免直接公開欄位。",
+      "url": "http://fragmentedpodcast.com/episodes/73/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "給大家的 RxJava 入門",
+      "summary": "Hugo Visser 介紹 RxJava 是什麼、如何用它解決 Android 應用程式中的問題，也從常見錯誤談如何避免踩坑。",
+      "url": "https://realm.io/news/mobilization-hugo-visser-rxjava-for-rest-of-us/",
+      "sponsored": false
+    }
+  ]
+}

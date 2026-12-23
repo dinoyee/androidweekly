@@ -1,0 +1,147 @@
+{
+  "number": 86,
+  "date": "2014-01-26",
+  "href": "/issues/issue-86",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Phrase 格式化 Android 字串",
+      "summary": "Phrase 是一個輕量的 Android 函式庫，用來替換文字中的預留位置。Square 將 Square Register 譯成法文和日文後，發現了幾個小問題，Phrase 就是為了解決這些問題而開發的。",
+      "url": "http://corner.squareup.com/2014/01/phrase.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用手指畫出形狀",
+      "summary": "Gabriele Mariotti 示範如何根據觸控事件在畫布上繪圖。",
+      "url": "http://gmariotti.blogspot.com/2014/01/drawing-shapes-with-fingers.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的執行緒排程",
+      "summary": "Alex Lockwood 介紹 Android 如何排程執行緒，並簡單示範如何明確設定執行緒優先順序，讓應用程式在多個執行緒於背景執行時仍能即時回應。",
+      "url": "http://www.androiddesignpatterns.com/2014/01/thread-scheduling-in-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SurfaceView 影片裁切",
+      "summary": "本教學帶你用 TextureView 播放 assets 資料夾中的影片。使用者點選螢幕時，應用程式會調整 TextureView 的大小，並將影片裁切成符合檢視區的新尺寸。",
+      "url": "https://github.com/dmytrodanylyk/dmytrodanylyk/blob/gh-pages/articles/surface-view-video-cropping.md",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 錯落式網格",
+      "summary": "開發新版 Etsy for Android 時，團隊希望使用者在各種裝置上都能有良好體驗。本文深入介紹團隊剛開源的網格元件如何實作。",
+      "url": "http://codeascraft.com/2014/01/13/android-staggered-grid/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Flow 和 Mortar 簡化 Android 應用程式",
+      "summary": "Square 開發團隊提出 Fragment 的替代做法。Flow 以類似 URL 的路由組織各個畫面，觸發路由時則由 Mortar 建立所需物件。Mortar 應用程式的每個區段都由 Blueprint 定義，各有專屬模組；若搭配 Flow，每個區段就是一個畫面。模組通常會提供單例 Presenter，這個檢視控制器有簡單的生命週期，並以專屬的 Bundle 保存狀態。這兩個函式庫可在本期的函式庫與程式碼專區找到。",
+      "url": "http://corner.squareup.com/2014/01/mortar-and-flow.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TextClock 第 2 版（第 4 篇）",
+      "summary": "Mark Allison 製作文字時鐘的系列教學第 4 篇。",
+      "url": "http://blog.stylingandroid.com/archives/2277",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Wearables DevCon",
+      "summary": "穿戴式應用程式指標活動 Wearables DevCon 將於 3 月 5 至 7 日在舊金山舉行。使用優惠碼 WEARIT 可折抵 $200。",
+      "url": "http://www.wearablesdevcon.com",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Eventbrite 徵求資深 Android 行動工程師",
+      "summary": "我們正在招募資深 Android 行動工程師，一起打造全球數百萬人使用的前沿應用程式。如果你熟悉用戶端 Java 開發與 Android SDK，歡迎聊聊。",
+      "url": "https://hire.jobvite.com/j?cj=okioXfwH&s=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "你的公司或專案需要更多 Android 開發者嗎？在我們的週報刊登職缺，讓數千名潛在應徵者看見！",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "輕鬆發出 Android 網路請求",
+      "summary": "1. 將描述遠端服務、帶有註解的介面交給 RoboZombie，它就會產生對應的代理實作。2. 呼叫代理物件的方法即可發出網路請求。",
+      "url": "http://sahan.me/RoboZombie",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Discrollview",
+      "summary": "有些網站採用稱為「discrollver」的設計模式，捲動頁面時，元件會透過淡入、平移或縮放進入畫面。Flavien Laurent 希望用 DiscrollView 把這種效果帶到 Android。",
+      "url": "https://github.com/flavienlaurent/discrollview",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CircleImageView",
+      "summary": "這個高效能的圓形 ImageView 很適合顯示個人頭像，支援各種 Drawable，包括 Picasso 的 PicassoDrawable 和其他非標準 Drawable。",
+      "url": "https://github.com/hdodenhof/CircleImageView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FadingActionBar",
+      "summary": "FadingActionBar 函式庫可重現 Play Music 中動作列的淡入淡出效果。剛推出的 v3.1.0 最大的改變是內容可以放在 WebView 裡，新範例示範了這項用法。",
+      "url": "https://github.com/ManuelPeinado/FadingActionBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Flow",
+      "summary": "Flow 是個小型函式庫，可將應用程式描述為一組相對獨立的畫面。這些畫面可以推入返回堆疊，保留導覽紀錄。",
+      "url": "https://github.com/square/flow/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Mortar",
+      "summary": "Mortar 是個簡單的函式庫，方便你將邏輯精簡的檢視元件與專屬控制器（Presenter）配對，減少 Activity 生命週期變化帶來的影響。",
+      "url": "https://github.com/square/mortar/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Michelangelo",
+      "summary": "這個 Android 函式庫用來從版面配置建立檢視元件，透過註解處理自動產生繁瑣的程式碼，簡化複合檢視元件的實作。",
+      "url": "https://github.com/RomainPiel/Michelangelo",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "一起協助開發 DevAppsDirect",
+      "summary": "DevAppsDirect 是一款實用的 Android 應用程式，收錄許多示範程式，數量也持續增加。作者正邀請開發者社群一起參與開發與函式庫整合。",
+      "url": "https://plus.google.com/110117120873163164212/posts/5kmEHSqA9pR",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 正為 Android 開發健身 API",
+      "summary": "有跡象顯示，Google 將推出用於分享或儲存健身資料的 API。",
+      "url": "http://googlesystem.blogspot.com/2014/01/google-works-on-fitness-api-for-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 的 ADB 外掛程式",
+      "summary": "Philippe Breault 為 Android Studio 開發了一款實用外掛程式，把原本需手動執行的解除安裝、重新啟動應用程式或清除應用程式資料等操作自動化。",
+      "url": "https://plus.google.com/+PhilippeBreault/posts/Hr5E8kHmvBB",
+      "sponsored": false
+    }
+  ]
+}

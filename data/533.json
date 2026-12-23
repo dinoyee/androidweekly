@@ -1,0 +1,203 @@
+{
+  "number": 533,
+  "date": "2022-08-28",
+  "href": "/issues/issue-533",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 KSP 產生程式碼",
+      "summary": "Jintin 逐步示範如何建立簡單的 KSP 外掛程式來產生 Kotlin 程式碼。",
+      "url": "https://medium.com/google-developer-experts/ksp-for-code-generation-dfd2073a6635",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Google Play Console 中解決應用程式當機與 ANR 問題",
+      "summary": "正在處理影響 Google Play Store 排名的棘手當機與 ANR 問題嗎？這場網路研討會將介紹 Android vitals 提供的資料、現有缺口，以及如何掌握所需資訊來解決這些難題。",
+      "url": "https://go.embrace.io/WBNR-Why-You-Should-Care-About-Android-Vitals_1GET.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-8-28",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為應用程式加入資料匯出與匯入功能",
+      "summary": "Bevan Steele 介紹在應用程式中實作資料匯入與匯出機制的最簡單做法。",
+      "url": "https://www.rockandnull.com/backup-app-data-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升應用程式效能的 6 項 Jetpack Compose 指引",
+      "summary": "Marin 與 Jaewoong 示範如何依循 Stream 的 Jetpack Compose 指引改善應用程式效能。",
+      "url": "https://getstream.io/blog/jetpack-compose-guidelines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 版本發布控制中心",
+      "summary": "Runway 串接 GitHub、CI、Play Console 等現有工具，自動啟動發布流程、提交並發布版本，還可依自訂設定自動分階段推出，省去來回協調的功夫，讓你專注於開發。",
+      "url": "https://www.runway.team/?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=aug_28",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "妥善快取 Android WebView",
+      "summary": "Vishal Ratna 示範如何可靠地快取 Android WebView，同時避免 Context 洩漏。",
+      "url": "https://medium.com/microsoft-mobile-engineering/clean-android-webview-caching-9b871b3579f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android ViewModel 注入參數",
+      "summary": "Alex 示範如何透過參數注入分離應用程式的不同職責，讓程式碼更易讀、易測試。",
+      "url": "https://dev.to/lex_fury/parameter-injection-for-android-viewmodels-cjl",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "什麼是 Kotlin 的尾隨 Lambda 與尾隨逗號？",
+      "summary": "Vincent Tsen 介紹尾隨 Lambda 與尾隨逗號，說明為什麼這 2 項 Kotlin 功能值得初學者掌握。",
+      "url": "https://dev.to/vtsen/what-is-trailing-lambda-and-comma-in-kotlin-3d1o",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為兒童設計高品質的應用程式",
+      "summary": "我們諮詢學界專家，制定兒童應用程式的品質評分架構。全美各地的教師依此為 Play Store 上的應用程式評分。了解教師重視哪些特點，讓你的應用程式脫穎而出。",
+      "url": "https://playacademy.exceedlms.com/student/path/22151?utm_source=youtube&utm_medium=social&utm_campaign=coursetrailer&utm_content=designforkidscoursetrailer",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "導入 Android 通知權限的實用技巧",
+      "summary": "Terence Zhang 分享如何在將目標版本設為 Android 13 前，改善應用程式的使用者體驗。",
+      "url": "https://medium.com/androiddevelopers/top-tips-for-adopting-androids-notification-permission-bf69afd677b8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用現代 Android 開發技術打造媒體應用程式",
+      "summary": "Avish Parmar 探討開發 Android 媒體應用程式的現代做法，將媒體播放範例改用 Compose，並更新為使用 Media3 等現代函式庫。",
+      "url": "https://medium.com/androiddevelopers/mad-about-media-f536f7d601c",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 70k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "行動應用程式工程師（Android／Kotlin，北美遠端）",
+      "summary": "我們的小型遠端團隊正在招募優秀開發者。這裡有技術挑戰、有趣的夥伴，也有發揮影響力的機會。我們的營收每年成長 400 %，開發計畫也已排滿，現在正是加入的好時機！",
+      "url": "https://jobs.lever.co/circlemedical/a2d0b015-8ed9-4957-a4b7-f1159e249d79?lever-origin=applied&lever-source%5B%5D=Android%20Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 平台工程師－AOSP（美國，遠端）",
+      "summary": "加入 GoDaddy Payments，為商家與顧客在 GoDaddy Smart Terminals 上打造一流的支付體驗。作為 PoyntOS 團隊的核心成員，你將修改 AOSP，並為支付終端機開發 Android 系統應用程式。",
+      "url": "https://grnh.se/836532c73us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（遠端）",
+      "summary": "Scandit 結合現代機器學習方法與電腦視覺，為智慧型手機、穿戴式裝置與機器人開發即時電腦視覺解決方案。我們正在擴編工程團隊，招募 Android 軟體工程師。",
+      "url": "https://www.scandit.com/careers/job-description/?gh_jid=2598368",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pagecurl",
+      "summary": "這個函式庫能呈現翻頁效果，適用於電子書閱讀器、自訂新手引導畫面等情境。",
+      "url": "https://github.com/oleksandrbalan/pagecurl",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kalendar",
+      "summary": "簡易的 Compose 行事曆。",
+      "url": "https://github.com/hi-manshu/Kalendar",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "集中監控所有深層連結",
+      "summary": "Google 在 Play Console 新增深層連結專頁，讓你更容易確認連結是否正常運作。",
+      "url": "https://android-developers.googleblog.com/2022/08/monitor-your-deep-links-in-one-place.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Wear OS Tiles Material 函式庫：快速打造 Tiles",
+      "summary": "Google 宣布推出 Tiles Material 函式庫。",
+      "url": "https://android-developers.googleblog.com/2022/08/wear-os-tiles-material-library-build-tiles-fast.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "CameraX 1.2 進入 Beta 階段",
+      "summary": "CameraX 1.2 正式進入 Beta 階段，新增 ML Kit 整合與 Zero-Shutter Lag 支援。",
+      "url": "https://android-developers.googleblog.com/2022/08/camerax-12-is-now-in-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Cross-device SDK 開發者預覽版登場",
+      "summary": "Google 推出全新 Android Cross-device SDK 的開發者預覽版。",
+      "url": "https://android-developers.googleblog.com/2022/07/announcing-cross-device-SDK-Developer-Preview-for-Android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jake Wharton 與 Saket Narayan 談 CashApp 如何使用 Compose",
+      "summary": "Jake Wharton 與 Saket Narayan 分享 CashApp 如何使用 Kotlin 與 Compose，以及為何他們認為「是時候讓 XML 退場了！」",
+      "url": "https://www.youtube.com/watch?v=-ZExs9Gncic",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TikTok 用 Android 工具改善使用者體驗",
+      "summary": "為了縮短啟動時間，TikTok 使用 Jetpack 的 App Startup 函式庫與 Android Studio 的 Layout Inspector，找出可以改善之處並加以調整。",
+      "url": "https://www.youtube.com/watch?v=k9Pdgiugleg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 初學者入門：Kotlin 中的委派",
+      "summary": "在這門迷你課程中，Charfaoui Younes 介紹變數、運算子、字串、if-else 陳述式、for 與 while 迴圈、函式及物件導向程式設計（OOP）。",
+      "url": "https://www.youtube.com/watch?v=4kN6F8Xyw68",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何用 Kotlin 的函式介面（SAM）寫出簡潔的程式碼？",
+      "summary": "了解如何用 Lambda 運算式實作只有一個抽象方法的介面，省去定義新類別或建立匿名物件的步驟。",
+      "url": "https://www.youtube.com/watch?v=_kG4Gd4VXsU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gabriel Ittner 與 Hannes Dorfmann 談 FlowRedux",
+      "summary": "Nicola Corti 邀請 Gabriel 與 Hannes 分享他們參與開發的 FlowRedux，這套 MVI 架構函式庫可用於 Android 與其他平台。",
+      "url": "https://thebakery.dev/41/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Baseline Profiles 改善效能",
+      "summary": "Tomáš Mlynarič 介紹如何開始使用 Jetpack Macrobenchmark 函式庫進行效能基準測試。",
+      "url": "https://www.youtube.com/watch?v=WWdDzXgrkmg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "打造功能強大的多裝置體驗",
+      "summary": "認識 Cast、BlockStore 與新的抽象層 D2DI 等工具，了解如何打造橫跨不同平台與裝置型態的多裝置體驗。",
+      "url": "https://www.youtube.com/watch?v=H6UxTnghkMw",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "number": 613,
+  "date": "2024-03-10",
+  "href": "/issues/issue-613",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Snapshot Testing Libraries for Android: Paparazzi vs Shot",
+      "summary": "Fajar Febriyan compares Paparazzi and Shot libraries to see how they have different methods and produce different results.",
+      "url": "https://medium.com/astronauts-id/snapshot-testing-libraries-for-android-paparazzi-vs-shot-d3e7427ea534",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Survey Results: 2024 Mobile App Builders Report",
+      "summary": "Grab your copy of our latest report, with results found in a survey of 1,000+ global mobile app builders, including engineers, engineering managers, CTOs, and VPs. Discover their priorities and pain points, how these factors affect app building, and how you can leverage the key take-aways to improve your mobile app.",
+      "url": "https://get.embrace.io/mobile-app-builders-report/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-3-10-24&campaign_id=701Ux000005ubusIAA",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Drag and Drop using Modifier.dragAndDropSource/Target",
+      "summary": "Explore Jetpack Compose's latest dragAndDropTarget and dragAndDropSource modifiers.",
+      "url": "https://canopas.com/how-to-drag-and-drop-using-modifier-drag-and-drop-source-target-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Designing your account deletion experience with users in mind",
+      "summary": "To help you build trust and design a user-friendly experience that helps meet our policy requirements, consider these 5 best practices when implementing your account deletion solution.",
+      "url": "https://android-developers.googleblog.com/2024/03/designing-your-account-deletion-experience-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pick the right JDK for Android Studio",
+      "summary": "A quick tip by Kaushik Gopal on setting up the JDK for your project.",
+      "url": "https://kau.sh/blog/studio-jdk/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "remember vs rememberSaveable",
+      "summary": "Amit Shekhar writes about the difference between remember and rememberSaveable in Jetpack Compose.",
+      "url": "https://amitshekhar.me/blog/remember-vs-remembersaveable",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Downloadable and Preloaded Fonts on Android",
+      "summary": "Donovan LaDuke examines downloadable fonts in Android, and the potentially more efficient preloaded fonts as well.",
+      "url": "https://dladukedev.com/articles/031_preload_typeface_compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why Your App Should Have Both Dark And Light Themes",
+      "summary": "Eevis Panula explains why having both of them is essential and provides further reading on the topic.",
+      "url": "https://eevis.codes/blog/2024-03-07/why-your-app-should-have-both-dark-and-light-themes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Tips and Conventions for the @Composables",
+      "summary": "Learn more about creating more developer-friendly composables in this article from Tomáš Repčík.",
+      "url": "https://proandroiddev.com/jetpack-compose-tips-and-conventions-for-the-composables-to-make-them-better-0602e558b722",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Stop Debating in Code Reviews. Start Enforcing with Lint Rules",
+      "summary": "Stelios Frantzeskakis shows how to enforce architecture and best practices as unit tests with Konsist.",
+      "url": "https://proandroiddev.com/stop-debating-in-code-reviews-start-enforcing-with-lint-rules-6632c907ea94",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Play Console's new in-app update mechanism: no code changes required",
+      "summary": "Mike Yerou examines Play Console's built-in feature for prompting updates, with no code changes required.",
+      "url": "https://www.paleblueapps.com/rockandnull/android-in-app-update-prompt/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Test different screen and window sizes",
+      "summary": "The Android team has published some more official guidance on testing.",
+      "url": "https://developer.android.com/training/testing/different-screens",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a macOS screen saver in Kotlin",
+      "summary": "This article documents how Márton Braun created a custom screen saver for macOS, built almost entirely in Kotlin, using the powers of Kotlin Multiplatform to target macOS.",
+      "url": "https://zsmb.co/building-a-macos-screen-saver-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting Started with Web Assembly and Kotlin Multiplatform",
+      "summary": "Gustavo Fão Valvassori shows how to use Kotlin Multiplatform to write code that runs in the browser using Web Assembly.",
+      "url": "https://touchlab.co/kotlin-wasm-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Roboto Conference: where tech meets beauty",
+      "summary": "Join us at Roboto Conference 2024 in Verona, Italy, on June 6-7. Explore Android and Kotlin advancements, connect with experts, and boost your skills. Embrace the global Android community in one of Italy’s most beautiful cities. Secure your spot now!",
+      "url": "https://www.robotoconference.com/?utm_source=newsletter&utm_medium=email&utm_campaign=sub1&utm_id=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kmp-missing-targets",
+      "summary": "Gradle plugin which identifies multiplatform targets you should be supporting",
+      "url": "https://github.com/JakeWharton/kmp-missing-targets",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-dependency-catalog",
+      "summary": "This project is a shared Android dependency catalog for projects that use Gradle's version catalog feature. It's also used for generating a dependency cache for use in CIs to speed up builds.",
+      "url": "https://github.com/Automattic/android-dependency-catalog",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Firebase App Distribution Introduces Automated Tester (Beta)",
+      "summary": "Announcing a powerful new addition to Firebase App Distribution – automated smoke testing for Android apps.",
+      "url": "https://firebase.blog/posts/2024/02/automated-smoke-testing-app-distribution",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Large Language Models On-Device with MediaPipe and TensorFlow Lite",
+      "summary": "This new release enables Large Language Models (LLMs) to run fully on-device across platforms",
+      "url": "https://developers.googleblog.com/2024/03/running-large-language-models-on-device-with-mediapipe-andtensorflow-lite.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developers Blog: Better, faster, stronger time zone updates on Android",
+      "summary": "Google has improved the speed of updates of the time zone database on users' devices.",
+      "url": "https://android-developers.googleblog.com/2024/03/better-faster-stronger-time-zone-updates-on-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing the Fused Orientation Provider API: Consistent device orientation for all",
+      "summary": "The Fused Orientation Provider (FOP) is a new API in Google Play services that provides quality and consistent device orientation by fusing signals from accelerometer, gyroscope and magnetometer.",
+      "url": "https://android-developers.googleblog.com/2024/03/introducing-fused-orientation-provider-api.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developers Blog: Introducing a new Text-To-Speech engine on Wear OS",
+      "summary": "Google announced the release of a new Text-To-Speech (TTS) engine that is performant and reliable on WearOS.",
+      "url": "https://android-developers.googleblog.com/2024/03/introducing-new-text-to-speech-engine-wear-os.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Imperative, declarative, object oriented, functional",
+      "summary": "Maia Grotepass' talk is a comparative view of four interrelated programming paradigms: imperative, declarative, object oriented, and functional - from a Kotlin perspective.",
+      "url": "https://www.youtube.com/watch?v=KuuRRiAzIZs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Keyboard GIFs & Stickers Using Jetpack Compose",
+      "summary": "Daniel Atitienei shows how to display stickers & GIFs using Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=n4RhRyBb2t8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Lyricist & Voyager - Navigating the Compose Multiverse",
+      "summary": "Dive into the Compose multiverse with the latest episode of Talking Kotlin! In this insightful conversation, Seb and Hadi, bring on a special guest, Adriel Café, to discuss two powerful libraries in the Kotlin ecosystem – Lyricist and Voyager.",
+      "url": "https://www.youtube.com/watch?v=haTx5uweXi4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Developer guidance for Google Play Protect enhanced fraud protections",
+      "summary": "Learn how new enhanced fraud protections may impact distribution of your apps. Explore best practices and developer resources to help fix potential issues with your apps and instructions for filing an appeal if needed.",
+      "url": "https://www.youtube.com/watch?v=DeEmqBydY24",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "THIS Is How You Create Custom Shapes in Jetpack Compose",
+      "summary": "Philipp Lackner shows you how to create custom shapes in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=LEuxvDVA9pA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Here's What's NEW in Compose Multiplatform v1.6.0",
+      "summary": "Learn more about what shipped in Compose Multiplatform v1.6.0.",
+      "url": "https://www.youtube.com/watch?v=Zzb-fryOazs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 15 DP 1, Stable Studio Iguana, Cloud Photo Picker, and more!",
+      "summary": "Learn about the first developer preview of Android 15, the stable release of Android Studio Iguana, ML Kit Document Scanning, the Wear OS Hybrid Interface, Nested Scrolling, Strong Skipping, and Shape Morphing in Compose, and more!",
+      "url": "https://www.youtube.com/watch?v=tiNXsmbcKgA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The latest in Android foldables and Wear OS at MWC'24",
+      "summary": "Mobile World Congress is when Android device makers show off their latest devices, and we saw a number of new wearables and foldables for developers to get started building",
+      "url": "https://www.youtube.com/watch?v=BcGfpspxX2E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Behind the scenes with Gemini Nano and AICore",
+      "summary": "In this segment in #TheAndroidShow, go behind the scenes with Gemini Nano, Google’s most efficient model built for on-device tasks, and AICore, Android’s system service for on-device foundation models",
+      "url": "https://www.youtube.com/watch?v=hHIMUgTuoXE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "New #Firebase Extensions with Gemini",
+      "summary": "Building interactive experiences with generative AI is now easier than ever with the new Extensions: Multimodal Tasks with the Gemini API and Build Chatbot with the Gemini API.",
+      "url": "https://www.youtube.com/watch?v=HIi-DuLKff8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Live Coding: Building an Image Sharing App with Metadata Magic!",
+      "summary": "Dive into our live coding session where we build an innovative image sharing app, focusing on manipulating images' metadata before sharing.",
+      "url": "https://www.youtube.com/watch?v=U56WKjcpRG4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Variance... without Generics!",
+      "summary": "Dave Leeds unlocks the mental model of generic variance by first teaching how variance works with regular type hierarchies!",
+      "url": "https://www.youtube.com/watch?v=6moaoAJui_4",
+      "sponsored": false
+    }
+  ]
+}

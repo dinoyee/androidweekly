@@ -1,0 +1,203 @@
+{
+  "number": 469,
+  "date": "2021-06-06",
+  "href": "/issues/issue-469",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Cautionary Tale",
+      "summary": "Adam Bennett shares a post mortem on how he accidentally pinged every Android customer in production, and a little bit of advice so that it doesn’t happen to you.",
+      "url": "https://adambennett.dev/2021/06/a-cautionary-tale/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose - List / Detail: Foldables",
+      "summary": "In this article, Mark Allison shows how Compose makes it relatively easy to handle the logic of whether to show a side-by-side layout or a two-page layout depending on the screen size.",
+      "url": "https://blog.stylingandroid.com/compose-list-detail-foldables/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Passwordless authentication using the SIM Card",
+      "summary": "Access the authentication mechanism used by Mobile Network Operators. Integrate tru.ID APIs to verify real mobile phone numbers and replace SMS 2FA with a new SIM-based method.",
+      "url": "https://developer.tru.id/tutorials/passwordless-auth-android?utm_source=android_weekly&utm_medium=newsletter&utm_campaign=20210606",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to create Bottom Navigation Bar with Jetpack Compose",
+      "summary": "John Codeos walks through step-by-step how to add a bottom nav bar with Jetpack Compose.",
+      "url": "https://johncodeos.com/how-to-create-bottom-navigation-bar-with-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The ABC of Modularization for Android in 2021",
+      "summary": "Christopher Elias' goal with this article is to make sure you have a better understanding of modularization.",
+      "url": "https://proandroiddev.com/the-abc-of-modularization-for-android-in-2021-e7b3fbe29fca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to mock under instrumentation test with MockK and Dexopener",
+      "summary": "In our effort to keep the benefits of UI tests while at the same time increase the stability, Tim Rijckaert and his team converted a big chunk of our test cases to test fragments in isolation.",
+      "url": "https://proandroiddev.com/how-we-made-our-ui-tests-more-stable-with-mockk-and-dexopener-c78b02a86de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation in Feature Modules",
+      "summary": "In the previous article, you learned how to use navigation in a multi module project. Next, Murat Yener takes it a step further and converts the coffee module to a feature module.",
+      "url": "https://medium.com/androiddevelopers/navigation-in-feature-modules-322ac3d79334",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Recapping building across devices",
+      "summary": "At Google I/O this year, they presented about how your app can take advantage of Android's different screens, both large and small. Here are the top things you should know!",
+      "url": "https://android-developers.googleblog.com/2021/05/io-recap-building-across-devices.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "From Junior to Master in Kotlin — 2 (Safe null)",
+      "summary": "Gerardo Lopez Falcón continues his series on Kotlin programming, this time covering null safety in Kotlin.",
+      "url": "https://medium.com/google-developer-experts/from-junior-to-master-in-kotlin-2-safe-null-188839da41ab",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Efficient lists with DiffUtil and ListAdapter",
+      "summary": "This article by Anthony Kiniyalocts shows you how to leverage DiffUtil and ListAdapter to avoid pitfalls, and provide a more efficient user experience, while reducing boilerplate code.",
+      "url": "https://bignerdranch.com/blog/efficient-lists-with-diffutil-and-listadapter/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Kotlin modifier that shouldn't be there",
+      "summary": "Danny Preussler takes you on a journey and shows that sometimes you might need a \"final val\" on a property.",
+      "url": "https://proandroiddev.com/the-modifier-that-shouldnt-be-there-77ff941f0529",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines and Swift, revisited",
+      "summary": "Russell Wolf writes an update about his approaches to interop between Kotlin coroutines and RxSwift.",
+      "url": "https://dev.to/touchlab/kotlin-coroutines-and-swift-revisited-j5h",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "QA engineers, functional and UI testing",
+      "summary": "This is the second in a series of blog posts in which Mirek Stanek outlines Android app testing. Here he covers QA engineers, functional and UI testing.",
+      "url": "https://medium.com/azimolabs/qa-engineers-functional-and-ui-testing-63a6e7ca4e41",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android App Developer",
+      "summary": "You take the lead in developing the DeepL Android app. With your previous experience, you will bring exciting ideas and approaches to the development of our Android app to our native apps team. You can expect a small, but very efficient and well-organized team with fast decision-making processes!",
+      "url": "https://jobs.deepl.com/o/android-app-developer-fmd-cologne-paderborn-or-remote?source=Androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "About the role • Programming of software products, features and services for Google’s Android platform within the mobile product roadmap. • Participation in software design, estimation of development tasks, unit-testing, QA process, troubleshooting & code debugging • Liaison with partners",
+      "url": "https://workforus.theguardian.com/index.php/jobs/kin00022n/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Lead Developer Kotlin",
+      "summary": "BAM is looking for a lead developer Kotlin to take part in its growth (+500% since 2015). Your goal is going to help our clients tackle their business problems thanks to mobile apps by using the lastest technologies.",
+      "url": "https://www.welcometothejungle.com/fr/companies/bam/jobs/tech-lead-react-kotlin_paris",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CompleteKotlin",
+      "summary": "Gradle Plugin to enable auto-completion and symbol resolution for all Kotlin/Native platforms.",
+      "url": "https://github.com/LouisCAD/CompleteKotlin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Enter the Indie Games Festival from Google Play",
+      "summary": "Submit your game to this competition if you want to get featured on Google Play and win promotions and other prizes that will give your game the recognition it deserves.",
+      "url": "https://www.youtube.com/watch?v=ORpWYvAGi1Q",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "FlowMarbles",
+      "summary": "Interactive diagram of Kotlin Flow operators",
+      "url": "https://flowmarbles.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Digest Google I/O",
+      "summary": "Nate Ebel covers how to digest Google I/O and other developer events so you can stay up to date with the latest developer news.",
+      "url": "https://www.youtube.com/watch?v=ciKPVNwkSvk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Pick What Technology to Learn Next",
+      "summary": "In this episode, Donn answers a listener’s question. The listener wanted to know how to choose what to learn next in Tech.",
+      "url": "https://fragmentedpodcast.com/episodes/213/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Material Witnesses",
+      "summary": "In this episode, Chet and Romain welcome Hunter and Nick from the Material Design team",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-165-material-witnesses",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Five Highlights From the Kotlin Roadmap 2021",
+      "summary": "JetBrains updated the Kotlin roadmap to share the new plans for 2021 and beyond! In this video, learn about the five most exciting highlights from this update",
+      "url": "https://www.youtube.com/watch?v=YnfhFacB2dM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Friends App Android Client Ep18",
+      "summary": "Jov Mit continues the refactoring from the last episode, pushing the data from the shipping code towards the tests so that the abstractions will live in the shipping code, and the data will stay in the tests.",
+      "url": "https://www.youtube.com/watch?v=LIk2pr0wb2s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigation in feature modules",
+      "summary": "On this episode of the second MAD Skills series on Navigation, Murat will demonstrate a live coding session on using the Navigation component in feature modules.",
+      "url": "https://www.youtube.com/watch?v=iURWvHxTM3k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Where Did My Jetpack Compose Modifier Go?",
+      "summary": "In this video, Adam McNeilly goes over a common confusion when learning Jetpack Compose - why are some Modifiers unresolved when I try to make my own composable?",
+      "url": "https://www.youtube.com/watch?v=_L6G_8RyexM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "refreshVersions with Louis CAD",
+      "summary": "Talking with Louis CAD about refreshVersions, a Gradle plugin to help you keep your third-party dependencies up to date.",
+      "url": "https://thebakery.dev/12/",
+      "sponsored": false
+    }
+  ]
+}

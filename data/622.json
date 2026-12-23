@@ -1,0 +1,175 @@
+{
+  "number": 622,
+  "date": "2024-05-12",
+  "href": "/issues/issue-622",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "工作坊：整合 Embrace 的 Android SDK",
+      "summary": "5 月 23 日（週四），Embrace 的解決方案工程師將用 30 分鐘帶你逐步整合 Android SDK，示範如何用開源 SDK 監控並改善 Android 應用程式。立即報名！",
+      "url": "https://get.embrace.io/integration-workshop-android/?utm_source=newsletter&utm_medium=email&utm_campaign=android-weekly-5-2024",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "什麼才算原生？",
+      "summary": "Guilherme Delgado 探討「原生」究竟意味著什麼。",
+      "url": "https://proandroiddev.com/whats-native-c8d84ccda667",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 版 Material Design Components 1.11.0 與 1.12.0",
+      "summary": "James Williams 介紹最新版 Material Design Components 函式庫新增的色彩選項，以及輪播元件的改進。",
+      "url": "https://material.io/blog/android-stable-release-1-12-0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "名字相似的兩大概念：系統設計與設計系統大對決",
+      "summary": "Qamar A. Safadi 釐清「系統設計」與「設計系統」的差異。",
+      "url": "https://medium.com/google-developer-experts/twinning-titans-system-design-vs-design-system-let-the-showdown-begin-2ddbbd90eabc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何發布 Kotlin Multiplatform iOS 應用程式",
+      "summary": "Marco Gomiero 延續系列文章，示範如何用 GitHub Actions 將 Kotlin Multiplatform iOS 應用程式上架到 App Store。",
+      "url": "https://www.marcogomiero.com/posts/2024/kmp-ci-ios/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Jetpack Compose 效能：第 2 篇",
+      "summary": "Sagar Khurana 深入介紹 Compose Compiler Metrics Plugin，說明不可變物件與可變物件的差異，並提供常見效能問題的實用解法。",
+      "url": "https://www.getyourguide.careers/posts/mastering-jetpack-compose-performance-part-2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "拿 Slack 來試試，抓記憶體洩漏也找點樂子",
+      "summary": "Pierre-Yves Ricau 拿 Slack 的 Android 應用程式實測新版 LeakCanary 工具組，一起看看他發現了什麼。",
+      "url": "https://blog.p-y.wtf/cutting-some-slack-for-leaks-and-giggles",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "有意識地最佳化 Compose 2：從組合著手",
+      "summary": "Andrey Bogomolov 分享最佳化 Compose 的新發現與進階做法。",
+      "url": "https://proandroiddev.com/conscious-compose-optimization-2-tackling-composition-f3e42ce3069d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 KMP 將 Android 應用程式移植到 iOS，第 III 篇：UI 與 Compose Multiplatform",
+      "summary": "Igor Escodro 延續系列文章，這次聚焦於如何用 Compose Multiplatform 建立跨平台使用者介面。",
+      "url": "https://proandroiddev.com/migrating-an-android-app-to-ios-with-kmp-part-iii-ui-and-compose-multiplatform-b5e01cc0769a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 K2 做準備",
+      "summary": "K2 即將推出。若你的專案還沒準備好，Zac Sweers 整理了幾個值得留意的地方。",
+      "url": "https://www.zacsweers.dev/preparing-for-k2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 中運用 Koin 的延遲載入模組與背景載入",
+      "summary": "本文重新介紹 Koin 對延遲載入模組與背景載入的支援，示範如何運用兩者改善 Kotlin 應用程式。",
+      "url": "https://blog.kotzilla.io/lazy-modules-in-kotlin-with-koin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 導覽入門指南更新版",
+      "summary": "Liam Spradlin 更新指南，介紹如何用 Material 元件打造流暢的應用程式導覽體驗。",
+      "url": "https://interfacecafe.com/an-updated-primer-on-android-navigation/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。來這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Ketch",
+      "summary": "以 WorkManager 為基礎的 Android 檔案下載函式庫。",
+      "url": "https://github.com/khushpanchal/Ketch",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "junit5-robolectric-extension",
+      "summary": "這個專案旨在串接 JUnit 5 與 Robolectric，讓兩者能搭配使用。",
+      "url": "https://github.com/apter-tech/junit5-robolectric-extension",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Google Play SDK Console 打造更好、更安全的 SDK",
+      "summary": "Google 已將 SDK Console 開放給所有 SDK，只要 SDK 透過 Google 可驗證的正式 Maven 存放庫發布即可。",
+      "url": "https://android-developers.googleblog.com/2024/05/build-better-safer-sdks-google-play-sdk-console.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 更新更頻繁，內容更聚焦",
+      "summary": "Google 宣布以全新的「Feature drops」更頻繁地推出 Android Studio 更新。",
+      "url": "https://android-developers.googleblog.com/2024/05/more-frequent-focused-updates-for-android-studio.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "5 月 14 日線上收看 Google I/O",
+      "summary": "今年的 Google I/O 將於 5 月 14 日登場，邀請你線上參與！",
+      "url": "https://developers.googleblog.com/en/tune-in-for-google-io-on-may-14/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firestore 的多欄位範圍與不等式條件",
+      "summary": "Firestore 現已支援在單一查詢中，對多個欄位套用範圍與不等式篩選條件。本文介紹這項新功能。",
+      "url": "https://www.youtube.com/watch?v=qMZ_q-iHqsU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 的共用元素轉場",
+      "summary": "Daniel Atitienei 示範如何用新的共用元素轉場 API 打造吸睛的轉場效果。",
+      "url": "https://www.youtube.com/watch?v=LQbhbItoPBY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Jetpack Compose 實作共用元素轉場",
+      "summary": "Compose 終於有共用元素轉場 API 了！Philipp Lackner 示範如何使用。",
+      "url": "https://www.youtube.com/watch?v=mE5bLb42_Os",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "跟著 Sarp Remzi Aksu 用 7 個步驟掌握 Kotlin",
+      "summary": "Sarp Remzi Aksu 分享 Kotlin 開發中的棘手情境，並用 7 個步驟帶你一一克服。",
+      "url": "https://www.youtube.com/watch?v=sZDl720BeJ4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在新版 Sonatype Central 平台發布 KMP 函式庫的完整指南",
+      "summary": "在新版 Sonatype Central 平台發布 KMP 函式庫的完整指南。",
+      "url": "https://www.youtube.com/watch?v=NPUehp4KpSs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "告別以 String 定義的路由！新版 Compose Navigation 登場",
+      "summary": "快速認識 Compose Navigation 新增的型別安全導覽。",
+      "url": "https://www.youtube.com/watch?v=r1gpJK7b0S4",
+      "sponsored": false
+    }
+  ]
+}

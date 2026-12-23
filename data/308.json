@@ -1,0 +1,224 @@
+{
+  "number": 308,
+  "date": "2018-05-06",
+  "href": "/issues/issue-308",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 擴充函式自訂警示對話框",
+      "summary": "Mohammed Audhil 找到一種簡潔的 Kotlin 寫法，能讓整個應用程式重複使用同一個警示對話框類別。",
+      "url": "https://android.jlelse.eu/android-custom-alert-dialogs-kotlin-extension-functions-kotlin-higher-order-functions-life-682305c5322e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SQLite、SQLDelight 愛上 Kotlin Multiplatform",
+      "summary": "Kevin Galligan 正嘗試用 Kotlin Multiplatform 撰寫跨平台應用程式。雖然還缺不少環節，他已補上其中幾塊拼圖，朝這個目標邁進。",
+      "url": "https://touchlab.co/sqlite-sqldelight-%E2%9D%A4%EF%B8%8F-kotlin-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ImageDecoder：後製處理與遮罩",
+      "summary": "Mark Allison 以幾項後製處理功能，為介紹新 ImageDecoder 的系列收尾。這套 API 簡潔又強大，提供了製作各種有趣效果的框架。",
+      "url": "https://blog.stylingandroid.com/image-decoder-post-processing-and-masks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為行動開發打造的持續整合與交付",
+      "summary": "Bitrise 為 Fox、InVision、Grindr、PagerDuty 及 40K+ 位開發者自動執行建置、測試與部署。你可以用 170+ 項整合打造強大的工作流程，再透過 CLI 在本機執行相同設定。註冊 Bitrise，幾分鐘內就能部署 Android 應用程式。",
+      "url": "https://www.bitrise.io/?utm_source=android_weekly&utm_medium=newsletter&utm_campaign=w18",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 建立 DSL",
+      "summary": "Kotlin 提供強大的語言功能，可用來自訂內部領域專用語言（DSL）。Simon Wirtz 以一個採用 DSL 作為 API 的函式庫為例，示範如何用 Kotlin 建立 DSL。",
+      "url": "https://kotlinexpertise.com/create-dsl-with-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 coroutine actor 更靈活地處理非同步事件",
+      "summary": "Erik Hellman 先前的範例不適合處理持續產生的事件，例如點擊監聽器等來源送出的事件串流。本文介紹如何在 coroutines 中使用 actor 解決這個問題。",
+      "url": "https://hellsoft.se/even-smarter-async-with-coroutine-actors-6d35d8f5c8f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nanoscope：極精準的 Android 方法追蹤工具",
+      "summary": "Uber 團隊推出 Nanoscope，能極精準地追蹤 Android 方法的執行。",
+      "url": "https://eng.uber.com/nanoscope/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 Google ARCore 入門",
+      "summary": "Google 的 ARCore 平台可建立虛擬物件，透過裝置相機將它們融入真實世界。跟著 Novoda 團隊認識 ARCore 的幾個核心概念，從零開始打造擴增實境應用程式。",
+      "url": "https://blog.novoda.com/getting-started-with-google-arcore-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 RxJava 到 Kotlin coroutines",
+      "summary": "Chris Banes 分享如何重構一個大量使用 RxJava 的應用程式，讓它也能使用 Kotlin coroutines，特別說明如何將 Single、Maybe、Completable 來源改用 coroutines。",
+      "url": "https://medium.com/@chrisbanes/rxjava-to-kotlin-coroutines-1204c896a700",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "融入 Android 開發者社群",
+      "summary": "Tyler McCraw 分享一系列資源，幫助你融入更廣大的 Android 開發者社群。",
+      "url": "https://medium.com/@w3bshark/immerse-yourself-in-the-android-developer-community-a15bb299ee1f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Android 的 ActionMode",
+      "summary": "針對情境式選單，官方文件建議用 Android 的 ActionMode 顯示情境操作。Nick Rout 示範如何使用這個模式。",
+      "url": "https://medium.com/over-engineering/using-androids-actionmode-e903181f2ee3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "啟用 ProGuard 的最佳實務",
+      "summary": "Jeb Ware 的建議多半圍繞著程式碼混淆可能引出的問題。這些問題只有在執行階段走到特定程式碼路徑時才會浮現，因此多數建議都著重於提高發現問題的機會。",
+      "url": "https://jebware.com/blog/?p=517",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的單向資料流（第 2 篇）",
+      "summary": "第 2 篇中，Cesar Valiente 逐一介紹各個元件，透過程式碼片段說明其結構與主要職責。",
+      "url": "https://proandroiddev.com/unidirectional-data-flow-on-android-the-blog-post-part-2-b8cfedb1265a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Firebase 開發者資源",
+      "summary": "Kaan Mamikoglu 分享可用來入門 Firebase、深入學習、提問或掌握最新動態的資源。",
+      "url": "https://medium.com/@iamkaan/resources-for-firebase-developers-a29cd3d41a93",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines：搭配 Retrofit 2 熟練處理並行工作",
+      "summary": "Kotlin coroutines 讓你以循序寫法執行非同步工作，建立 coroutine 的成本也比建立執行緒低。Veeresh Charantimath 示範其運作方式。",
+      "url": "https://medium.com/@veeresh.charantimath8/kotlin-coroutines-handling-concurrency-like-a-pro-retrofit2-coroutines-31cd0611fd91",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 智慧家庭應用程式中繪製自訂光照",
+      "summary": "Gabor Novak 分享如何用向量圖形呈現光線照亮房間的效果。",
+      "url": "https://medium.com/@gabornovak/custom-light-drawing-in-an-android-smart-home-app-2e5f4caeb827",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 中設定 Retrofit 2 用戶端",
+      "summary": "Akshay Moorthy 說明如何完整設定 Retrofit 2 用戶端，使其支援 SSL 憑證、驗證標頭等功能。",
+      "url": "https://proandroiddev.com/configuring-retrofit-2-client-in-android-130455eaccbd",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 64k 位 Android 開發者",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Amazon Key Android 應用程式開發者",
+      "summary": "Amazon Key 團隊正開拓安全的出入管理、配送與服務，誠徵熱忱的 Android 開發者。須具備 CS、CE 或 EE 學士學位、4+ 年軟體開發及 2+ 年消費型 Android 應用程式開發經驗。具 CS 碩士學位，或具備 Android 框架與 SDK、Android Wear、Kotlin、iOS 及雲端經驗者尤佳。",
+      "url": "https://www.amazon.jobs/en/jobs/646385/android-software-development-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "我們是 Daimler AG 子公司 Mercedes-Benz.io 的應用程式團隊。我們讓所有用車人都能取得所需的服務與資訊，讓體驗、保養與使用汽車變得更簡單愉快。歡迎加入我們，擔任資深 Android 開發者。",
+      "url": "https://short.sg/j/1810316",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "MYPINPAD 開發改變產業的支付與身分驗證解決方案。我們正在招募 Android 開發者，加入人數精簡、經驗豐富的團隊。工作以遠端為主，視需要到英國 Bristol 或 Cardiff 辦公。",
+      "url": "https://www.mypinpad.com/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 基礎架構工程師",
+      "summary": "Yelp 幫助人們找到優質在地商家，現正招募資深 Android 工程師。我們重視良好的程式碼架構、完整的測試金字塔與快速的開發工具。模組化應用程式的建置時間 <1m，而且支援 Kotlin :)",
+      "url": "https://jobs.lever.co/yelp/7732ce3c-54f1-455d-881d-01b81093b631?lever-source=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Flashbar",
+      "summary": "高度可自訂、功能強大又容易上手的 Android 警示函式庫。",
+      "url": "https://github.com/aritraroy/Flashbar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TlsLibrary",
+      "summary": "以 Kotlin 撰寫的簡易 TlsLibrary，提供建立 TLS 連線的 DSL。",
+      "url": "https://github.com/s1monw1/TlsLibrary",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "nanoscope",
+      "summary": "極精準的 Android 方法追蹤工具。",
+      "url": "https://github.com/uber/nanoscope",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Briar 1.0 RC",
+      "summary": "Briar 是開源、去中心化的安全通訊軟體，即使無法連上網際網路，也能透過藍牙通訊。原始碼值得一讀，當中有許多依循標準做法的實例，例如依賴注入與連線狀態檢查。",
+      "url": "https://briarproject.org/download.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "投資新創公司與 Google Assistant 的未來",
+      "summary": "為鼓勵開發者在語音助理應用程式上發揮創意，Google 推出新的投資計畫，支持同樣看好數位助理生態系的早期新創公司，協助實現新構想，拓展數位助理的應用可能。",
+      "url": "https://www.blog.google/products/assistant/investing-startups-and-future-google-assistant/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon Italy 2018",
+      "summary": "收錄 Droidcon Italy 2018 的所有演講。",
+      "url": "https://www.youtube.com/playlist?list=PL4ebO4PmeAi4-3fhc8rD-IRQcsiK-tXQP",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "搶先看 Kotlin 行動跨平台開發（Android 與 iOS）",
+      "summary": "KotlinConf 後，Kotlin/Native 的跨平台開發引發許多討論，實際成果仍有限。Kevin 介紹幾個即將推出的函式庫，在 iOS 上示範 SqlLite 與其他架構函式庫，並說明入門所需的元件。",
+      "url": "https://www.youtube.com/watch?v=_oujlTE0LiY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ADB 90：Spanspanspanspan",
+      "summary": "本集中，Chet 與 Florina Muntenescu、Clara Bayarri 聊文字處理，話題從 spanning、spannables、spans，一路聊到……當然還是 spans，以及其他相關主題。",
+      "url": "http://androidbackstage.blogspot.com/2018/05/episode-90-spanspanspanspan.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "初次擔任研討會講者的經驗",
+      "summary": "Nate Ebel 終於鼓起勇氣投稿研討會時，就決定若獲選，要把整個演講過程記錄下來。他希望藉由公開分享經驗，鼓勵同樣考慮踏出這一步的人。",
+      "url": "https://www.youtube.com/watch?v=RGeGRJUSuX8&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

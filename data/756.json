@@ -1,0 +1,252 @@
+{
+  "number": 756,
+  "date": "2026-12-06",
+  "href": "/issues/issue-756",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "別讓使用者踩雷，讓我們先接住出包的程式碼",
+      "summary": "你交付的程式碼比以往更多，有些偏偏在沒測過的裝置上出包。bitdrift 直接在裝置上即時記錄每一次工作階段，全程不抽樣，讓你和 AI 代理都能看到問題、重現步驟和影響範圍。試試 bitdrift，掌握行動應用程式在實際使用時的狀況。",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "PWA 有哪些問題？",
+      "summary": "Konstantin Tskhovrebov 整理 PWA 的不足，包括滿版顯示時的內距、深層連結，以及安裝方式受瀏覽器限制等問題。",
+      "url": "https://terrablog.pages.dev/blog/pwa-problems/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 init 區塊何時執行？",
+      "summary": "Mayank Kumar 說明 Kotlin 的 init 區塊何時執行、為何在區塊內讀取屬性時可能得到 null，以及建構子如何與 init 區塊配合。",
+      "url": "https://imayankkumar.com/blog/kotlin-init-block/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的 Android 版本要等多少人經手才能發布？",
+      "summary": "一次典型的行動應用程式發布約有 27 人經手，每次交接都增加延誤風險。在規模最大的發布團隊中，59% 的工程主管表示，多數版本都未能如期發布。參閱《2026 行動應用程式發布管理現況報告》，看看你的團隊表現如何。",
+      "url": "https://www.runway.team/state-of-mobile-release-management?utm_source=android-weekly&utm_medium=newsletter&utm_campaign=mrm-report&utm_content=2026-12-06",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Haze 2.2：Glass 換上新面貌",
+      "summary": "Chris Banes 發布 Haze 2.2，新增連續曲率圓角與按壓放大效果，並微調 Clear 玻璃效果。",
+      "url": "https://chrisbanes.me/posts/haze-2.2.0/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 2.5.0 與後續版本的值類別",
+      "summary": "Alejandro Serrano Mena 介紹 Kotlin 2.5.0 的完整值類別功能，並與資料類別及 Project Valhalla 比較。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "因地制宜：Compose Multiplatform 的在地化與地區格式",
+      "summary": "KMP Bits 說明 Compose Multiplatform 除了翻譯字串，還能如何處理複數形式，並依地區慣例顯示數字、貨幣與日期。",
+      "url": "https://medium.com/@kmpbits/local-rules-localization-and-locale-aware-formatting-in-compose-multiplatform-kmp-bits-96b534b25425",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Vulkan：高效能 Android 遊戲的關鍵標準",
+      "summary": "Dohyun Kim 透過實例說明 Vulkan 如何減少 Android 遊戲的卡頓、發熱與耗電。",
+      "url": "https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Decomposer 更新",
+      "summary": "Wolfram Rittmeyer 分享自己的 Decomposer 分支，新增 Kotlin 2.4 支援，也能搜尋 Compose 產生的程式碼。",
+      "url": "https://www.grokkingandroid.com/decomposer-updates/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我在 Compose 實作共用元素轉場時犯過的錯",
+      "summary": "Harsh Shandilya 回顧在 Compose 實作共用元素轉場時踩過的坑，從 Navigation3 的錯誤談到清單的作用域。",
+      "url": "https://msfjarvis.dev/posts/mistakes-i-made-with-shared-transitions-in-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play 封閉測試：12 名測試人員，連續 14 天",
+      "summary": "Shahid Hussain 說明 Google Play 對個人帳戶的 14 天封閉測試規定，以及如何通過測試。",
+      "url": "https://shahidhussain.dev/blog/google-play-closed-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AI 代理修正 Android 閃退、ANR 與啟動緩慢問題",
+      "summary": "Miguel Valdes Faura 示範如何用 AI 代理修正 Now in Android 的閃退、ANR 與啟動緩慢問題。",
+      "url": "https://medium.com/kotzilla/fix-android-crashes-anrs-and-slow-startup-with-your-ai-agent-645ce619208d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我的遠端職缺 App：哪些程式碼用 Kotlin 共用，哪些保留原生實作？",
+      "summary": "Manuel 說明他如何決定職缺 App 的哪些部分使用 Kotlin Multiplatform 共用程式碼，哪些交由各平台原生實作。",
+      "url": "https://dev.to/noloman/what-i-put-in-shared-kotlin-code-and-what-i-kept-native-in-a-remote-jobs-app-4b9a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用設計系統讓 Compose Multiplatform 介面保持一致",
+      "summary": "Kevin Desai 說明如何透過共用的設計系統模組，讓多款 App 的 Compose Multiplatform 介面保持一致。",
+      "url": "https://androidadventures.dev/you-need-a-design-system-consistent-uis-with-compose-multiplatform-851995cdcfd6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 public、private、protected 和 internal 有何差異？",
+      "summary": "Mayank Kumar 解說 Kotlin 的 public、private、protected 和 internal 修飾詞，也說明 internal 編譯成位元組碼後的樣貌。",
+      "url": "https://imayankkumar.com/blog/kotlin-visibility-modifiers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose HotSwan 開源了",
+      "summary": "Jaewoong Eum 宣布 Compose HotSwan 開源，導覽程式碼儲存庫，並說明如何從終端機進行熱重載。",
+      "url": "https://hotswan.dev/blog/compose-hotswan-is-open-source",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我如何用 Kotlin Multiplatform 讓跨平台程式碼共用率達到 90.64%",
+      "summary": "WolfOf 說明 SnapLedger 如何透過 Kotlin Multiplatform，讓 Android、iOS 與桌面版的程式碼共用率達到 90.64%。",
+      "url": "https://dev.to/wolfof420street/how-i-reached-9064-shared-code-in-kotlin-multiplatform-across-android-ios-desktop-and-lan-sync-gj0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 1.13 的漸進模糊：四種值得用在產品中的互動設計",
+      "summary": "Arda Kazancı 探討四種適用於 Jetpack Compose 1.13 介面設計的漸進模糊互動模式。",
+      "url": "https://ardakazanci.com/posts/progressive-blur-jetpack-compose-four-patterns/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Foxlet Translate",
+      "summary": "以 Mozilla 的 Bergamot 引擎與模型打造的 Kotlin 函式庫，可直接在 Android 裝置上離線翻譯文字。",
+      "url": "https://github.com/yinvoke/foxlet-translate",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Emuly",
+      "summary": "免費工具，可在你自己的 GitHub Codespace 中執行 Android 模擬器，並由程式開發代理操控。",
+      "url": "https://github.com/codewarnab/emuly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Compose HotSwan",
+      "summary": "Gradle 外掛與執行環境，可將 Jetpack Compose 的變更熱重載至執行中的 Android、桌面與 iOS App。",
+      "url": "https://github.com/skydoves/compose-hotswan",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Waffle",
+      "summary": "可自行架設的 Flipper 替代工具，能擷取 App 的 HTTP 與 Socket 流量，並模擬回應。",
+      "url": "https://github.com/dev-weiqi/waffle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Fast Compose",
+      "summary": "可即時解譯 Jetpack Compose 原始碼的執行環境，無須編譯、建置或等待。",
+      "url": "https://github.com/fast-compose/fast-compose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 2.5.0 發布",
+      "summary": "JetBrains 發布 Kotlin 2.5.0，Kotlin/Wasm 進入穩定版，新增 Java 28 支援，Swift 匯出功能進入 Beta。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kodee 的 Kotlin 精選：用一道提示詞打造下一款 App、全新協程課程與 LinkedIn 上的 Kotlin",
+      "summary": "JetBrains 的 Kodee 本期整理了 Kotlin 2.5.0-RC2、全新協程課程，以及 Kotlin 在 LinkedIn 上的動態。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform 1.13.0 發布",
+      "summary": "JetBrains 發布 Compose Multiplatform 1.13.0，支援 SwiftUI/UIKit 依內容調整尺寸、與 WebGL 互通，並加快桌面版啟動速度。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Spring AI Agent 對 Koog 使用者有何影響？",
+      "summary": "JetBrains 宣布由 Spring AI Agent 接替 Koog，Koog 將不再新增功能。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "適用於 Java 與 Kotlin 的 Spring AI Agent：JetBrains 與 Spring 合作的下一步",
+      "summary": "Spring 團隊與 JetBrains 推出實驗性框架 Spring AI Agent，可用於在 Spring Boot 中打造可靠的 AI 代理。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 生態系安全摘要 #1",
+      "summary": "JetBrains 推出首期 Kotlin 生態系安全摘要，整理 Kotlin 2.5.0、Ktor 與 kotlinx.serialization 的安全性修正。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 17 QPR2 已在 AOSP 釋出",
+      "summary": "Google 將 Android 17 QPR2 推送至 AOSP，新增記憶體預算與程序結束診斷功能，並重新設計子母畫面體驗。",
+      "url": "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 18 首個 Beta 版",
+      "summary": "Google 發布首個 Android 18 Beta 版，為執行背景服務的各個程序設定記憶體軟性上限，並改為每兩週推出一個 Beta 版。",
+      "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Agentic Firebase 系列登場",
+      "summary": "Firebase 推出影片系列，介紹如何透過外掛、代理技能與 MCP 伺服器，讓程式開發代理使用 Firebase。",
+      "url": "https://www.youtube.com/watch?v=86TFYugNtIg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為你的程式開發代理配備工具",
+      "summary": "Firebase 示範如何為程式開發代理加上代理技能、MCP 伺服器與外掛。",
+      "url": "https://www.youtube.com/watch?v=VlIjkezWse4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用程式開發代理入門 Firebase AI Logic",
+      "summary": "Firebase 示範如何讓程式開發代理在 Kotlin App 中設定 Firebase AI Logic，加入生成式 AI 功能。",
+      "url": "https://www.youtube.com/watch?v=9KsNVP1slAQ",
+      "sponsored": false
+    }
+  ]
+}

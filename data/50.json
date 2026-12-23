@@ -1,0 +1,119 @@
+{
+  "number": 50,
+  "date": "2013-01-18",
+  "href": "/issues/issue-50",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 外部儲存空間輔助類別",
+      "summary": "Fred Medlin 撰文示範如何運用輔助類別，遵循 DRY 原則，避免重複撰寫程式碼。",
+      "url": "http://toastmo.com/blog/2013/01/09/android-external-storage-helper/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 主畫面小工具教學",
+      "summary": "Lars Vogel 更新了主畫面小工具教學。想自己動手做一個，別錯過這篇。",
+      "url": "http://www.vogella.com/articles/AndroidWidgets/article.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "iOS 與 Android 應用程式的持續建置與部署",
+      "summary": "本文簡介如何用 Jenkins 持續建置及部署 iOS 與 Android 應用程式。",
+      "url": "http://blog.w3i.com/2012/08/08/continuous-build-and-deployment-for-ios-and-android-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 應用程式中整合 Instagram",
+      "summary": "需要在應用程式中整合 Instagram 嗎？Ketan Parmar 撰文示範了做法。",
+      "url": "http://www.kpbird.com/2013/01/android-instagram-integration.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "stORM",
+      "summary": "David Chandler 又寫了一篇入門文章，介紹 Android ORM 專案 stORM。stORM 目前尚未支援資料關聯，這可能會影響選擇。若需要更成熟可靠的方案，可以看看 greenDAO。stORM 本身仍相當有潛力。",
+      "url": "http://turbomanage.wordpress.com/2012/12/11/storm-preview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DateUtils",
+      "summary": "Chris Banes 開始撰寫實用程式碼片段系列，首篇介紹 DateUtils。來看看這些省時的寫法。",
+      "url": "http://www.senab.co.uk/2013/01/15/snippet-dateutils/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google TV 開發入門",
+      "summary": "想開始為 Google TV 開發應用程式，可以從這篇簡短教學入手。",
+      "url": "http://www.isharecodes.com/2013/01/android-getting-started-developing-for.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "多螢幕支援，第 5 篇",
+      "summary": "Mark Allison 發表了多螢幕支援系列的第 5 篇文章。",
+      "url": "http://blog.stylingandroid.com/archives/1456",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Bugdroid 需要你！徵 Android/Linux 工程師",
+      "summary": "Genymobile 是專精 Android 作業系統與應用程式的法國公司。我們正在找熱愛 Linux 技術、Android 和重金屬音樂的夥伴。想參與家庭自動化、連網裝置等創新專案嗎？加入我們吧！",
+      "url": "https://genymobile.recruiterbox.com/jobs?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ImageLoader",
+      "summary": "我有時覺得，每間優秀的開發工作室都會先推出自己的開源 ImageLoader 元件。這款元件有驗收測試，看來頗可靠。如果你還沒找到中意的，不妨看看。",
+      "url": "https://github.com/novoda/ImageLoader",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-DirectoryChooser",
+      "summary": "你的應用程式需要目錄選擇器嗎？Pascal Hartig 釋出了一份可直接用在專案中的參考實作。",
+      "url": "https://github.com/passy/Android-DirectoryChooser",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-Validator",
+      "summary": "Benjamin Besse 以函式庫專案的形式釋出了 Android Validator，用於表單驗證。",
+      "url": "https://github.com/throrin19/Android-Validator",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "在 Play 商店回覆評論",
+      "summary": "好消息，我們放完寒假回來了！Google 也送上新年禮物，開發者現在可以在 Play 商店回覆評論了。",
+      "url": "http://www.droid-life.com/2013/01/09/google-adds-ability-for-all-developers-to-reply-to-comments-in-play-store/",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "Toast 可能遭封鎖，別用來顯示重要訊息",
+      "summary": "Harri Smått 發現，在 Android 4.1 關閉通知時，Toast 也會一併停用。這項發現引起了社群的不滿。",
+      "url": "http://commonsware.com/blog/2013/01/15/toasts-should-not-be-important-may-be-blocked.html",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "另一位開發者給我的應用程式打 1 星",
+      "summary": "一則開發者互相攻訐的故事。大家一起維護友善的社群吧，別讓惡意成風。",
+      "url": "http://to.reddit.com/r/Android/comments/1665en/my_app_is_getting_1star_ratings_from_another_dev/",
+      "sponsored": false
+    }
+  ]
+}

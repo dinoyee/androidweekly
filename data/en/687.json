@@ -1,0 +1,196 @@
+{
+  "number": 687,
+  "date": "2025-08-10",
+  "href": "/issues/issue-687",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Join the world’s largest mobile hackathon!",
+      "summary": "Build and launch your app in RevenueCat’s Shipaton for a chance to win over $350,000 in prizes, get featured in Times Square, and join a global community of indie developers. You can join the fun today!",
+      "url": "https://revenuecat-shipaton-2025.devpost.com/?utm_medium=sponsored&utm_source=AndroidWeekly&utm_campaign=general_sponsorship",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Parallel Bits - Which Parts of Gradle Run in Parallel",
+      "summary": "Aurimas Liutikas outlines safe and unsafe ways to enable various forms of parallel execution in Gradle builds.",
+      "url": "https://www.liutikas.net/2025/07/29/Parallel-Bits.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hot take : When Encapsulation Becomes Ceremony",
+      "summary": "Yves Kalume warns that using encapsulation as ceremony is counterproductive and should be reserved for when it adds real protective value.",
+      "url": "https://yveskalume.dev/hot-take-when-encapsulation-becomes-ceremony",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Firebase Isn't Wrong. It's just Incomplete.",
+      "summary": "📢 FREE WEBINAR: The Kotzilla Platform is the Firebase Performance Monitoring alternative for modern Kotlin apps using Koin for DI. Arnaud Giuliani & Miguel will demonstrate how you can get deeper insights without manual tracing—proactively catching issues before they impact users.",
+      "url": "https://content.kotzilla.io/-firebase-alternatives-for-kotlin?utm_campaign=148104437-Lead%20Gen%202025%20-%20Kotzilla%20Platform&utm_source=Android%20Weekly&utm_term=Firebase%20alternative&utm_content=Firebase%20webinar%20registration%20form",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Unstyled: The missing Design System layer for Compose UI",
+      "summary": "Alex Styl's new Compose Unstyled builds on Compose Foundation to offer fully renderless, accessible components plus flexible theming APIs, enabling developers to create platform-neutral design systems with ease.",
+      "url": "https://composables.com/blog/introducing-compose-unstyled",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Demystifying Gradle",
+      "summary": "Aayush Bansal outlines Gradle’s settings and build file basics for project setup, plugin configuration, and dependency management.",
+      "url": "https://dev.to/bansalayush/breaking-the-build-demystifying-gradle-98g",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Animated Splash Screens with Compose",
+      "summary": "Jan Rabe created androidx-splashscreen-compose to enhance Android 12’s SplashScreen by seamlessly injecting animated Compose content",
+      "url": "https://medium.com/@kibotu/android-animated-splash-screens-compose-b17efcaadd53",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Magic Behind Retrofit: Interface to API Gateway",
+      "summary": "Karan Gourisaria explains that Retrofit turns interface methods into efficient HTTP requests via dynamic proxies and prebuilt ServiceMethod blueprints.",
+      "url": "https://proandroiddev.com/retrofit-magic-service-interface-8efd486c8996",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Design Smarter with Android 16’s Adaptive Layouts",
+      "summary": "Suchi Bansal shows how to use window size classes with Compose Material 3 Adaptive components to streamline layout adaptation across devices.",
+      "url": "https://proandroiddev.com/design-smarter-with-android-16s-adaptive-layouts-6efbbba18198",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Just Gave Android Developers Superpowers — Here’s How I’m Using Them",
+      "summary": "Jose Garcia demonstrates ML Kit’s on-device GenAI APIs for summarization, proofreading, rewriting, and image captions in the SmartWriter app.",
+      "url": "https://proandroiddev.com/google-just-gave-android-developers-superpowers-heres-how-i-m-using-them-e888493f998e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Integration Testing on Android: A Practical Guide with Hilt, Compose & Room",
+      "summary": "Tobi Oyelekan demonstrates integration testing in Android using Hilt, fake services, in-memory Room, Compose, and the robot pattern for clear, end-to-end UI checks.",
+      "url": "https://proandroiddev.com/integration-testing-on-android-a-practical-guide-with-hilt-compose-room-73d49e243001",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fix Raw RTMP Live Streaming on Android: The Missing Piece for ExoPlayer (Part 2)",
+      "summary": "Shubham Kumar Gupta demonstrates using LiveConfiguration in Media3 or RTMP-to-HLS conversion to support reliable low-latency RTMP playback.",
+      "url": "https://proandroiddev.com/fix-raw-rtmp-live-streaming-on-android-the-missing-piece-for-exoplayer-part-2-fe62cf18a03f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A New Side Effect to Bridge Between Composition and Retention Lifecycles",
+      "summary": "Jaewoong Eum examines the upcoming RetainedEffect, a durable side-effect API that retains behavior across composition changes and triggers cleanup only upon permanent disposal.",
+      "url": "https://proandroiddev.com/previewing-retainedeffect-a-new-side-effect-to-bridge-between-composition-and-retention-lifecycles-685b9e543de7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What is HDR?",
+      "summary": "John Reck explains that HDR delivers richer visuals using transfer functions and color gamut while UltraHDR ensures backward compatibility with SDR.",
+      "url": "https://android-developers.googleblog.com/2025/08/what-is-hdr.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Now in Android #120",
+      "summary": "Daniel Galpin outlines Android’s new Canary channel, Gemini Agent Mode in Studio, and upcoming 16 KB page-size requirements, and much more",
+      "url": "https://medium.com/androiddevelopers/now-in-android-120-76eb908b9a8c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Material 3 for Compose: Large Top App Bar | Joe Birch",
+      "summary": "Joe Birch showcases how the Material 3 LargeTopAppBar animates between expanded and collapsed states in response to scrolling, enhancing user engagement.",
+      "url": "https://joebirch.co/android/exploring-material-3-for-compose-large-top-app-bar/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "androidx-splashscreen-compose",
+      "summary": "Drop-in animated splash screens for Android. Uses Jetpack Compose + AndroidX SplashScreen for smooth brand experiences without platform fights.",
+      "url": "https://github.com/kibotu/androidx-splashscreen-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Context-sensitive resolution in Kotlin 2.2",
+      "summary": "Kotlin 2.2 makes the compiler even smarter by introducing context-sensitive resolution as an experimental feature.",
+      "url": "https://www.youtube.com/watch?v=aF8RYQrJI8Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Build Scalable AI Agents with Kotlin, Ktor & Koog",
+      "summary": "Using Kotlin Coroutines and Ktor we can easily build reactive, and lightweight services and by leveraging Koog, the Kotlin-based framework for building and running AI agents.",
+      "url": "https://www.youtube.com/watch?v=AGHONAx8gjQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "New Kotlin Version, Cool KMP Changes & More",
+      "summary": "In this Android news episode, Philipp Lackner goes over cool Kotlin related changes for both the Kotlin language and Kotlin/Compose Multiplatform.",
+      "url": "https://www.youtube.com/watch?v=3uNC9IdIz1I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Studio Updates, Client and Admin SDK Upgrades",
+      "summary": "Joe Spiro highlights July 2025 Firebase Studio updates, SDK changes, and new CLI and Admin SDK releases.",
+      "url": "https://www.youtube.com/watch?v=QqcV8HD2h5g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Consume a Runtime-Enabled SDK",
+      "summary": "The SDK Runtime is a new architecture in Android 14 designed to build trust and safeguard user data by isolating third party code in a secure environment—a sandbox.",
+      "url": "https://www.youtube.com/watch?v=8ocelXB1Qoc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Right Way To Convert Groovy Scripts To KTS",
+      "summary": "Jov Mit discusses the right way to convert Groovy scripts to KTS.",
+      "url": "https://www.youtube.com/watch?v=EG1H7ns6dFI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Now in Android: 120",
+      "summary": "Dan covers Android Canaries, Agentic AI, 16 KB Page Size requirements, and new subscription tools, and more!",
+      "url": "https://www.youtube.com/watch?v=z7mHJfh7po0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Multimodal Gemini in Android Studio: AI-powered UI development",
+      "summary": "Paris and Diego on the UI Tools team in Android Studio highlight multimodal Gemini features and show them off with a few demos. See how AI can help you receive and understand designer specs, generate code from images, and accelerate UI iteration.",
+      "url": "https://www.youtube.com/watch?v=hAjUByneFEg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "GPT-5 writes Kotlin! Trying the newest OpenAI model in Junie and AI Assistant",
+      "summary": "GPT-5 is out, and of course it writes great Kotlin code! We're putting it to the test in JetBrains Junie and AI Assistant.",
+      "url": "https://www.youtube.com/watch?v=YIelyGgME5g",
+      "sponsored": false
+    }
+  ]
+}

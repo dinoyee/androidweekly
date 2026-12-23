@@ -1,0 +1,175 @@
+{
+  "number": 275,
+  "date": "2017-09-17",
+  "href": "/issues/issue-275",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "MapMe — the Android maps adapter",
+      "summary": "Josh Burton introduces MapMe, an Android library written in Kotlin, bringing the adapter pattern to maps.",
+      "url": "https://medium.com/default-to-open/mapme-the-android-maps-adapter-bfca21713772",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "CloudRail - Connect to APIs 10x Faster",
+      "summary": "Why worry about coding every different API for Dropbox, Google Drive, OneDrive and Box when we connect to them all with a single interface? Unified APIs for Cloud Storage, Social Log-Ins, Payment, SMS, Email, Video, PoI and more. 100% free with the community edition. Get started now!",
+      "url": "https://cloudrail.com",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Testability – Part 1",
+      "summary": "In this short series, Mark Allison takes a look into some techniques which will enormously assist in making our Kotlin classes testable.",
+      "url": "https://blog.stylingandroid.com/kotlin-testability-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModels and LiveData: Patterns + AntiPatterns",
+      "summary": "Here Jose Alcérreca examines some patterns and anti-patterns for ViewModel and LiveData usage.",
+      "url": "https://medium.com/google-developers/viewmodels-and-livedata-patterns-antipatterns-21efaef74a54",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Taming state and side effects on Android",
+      "summary": "Ivan Kupalov proposes a Redux-like approach to managing state in your Android apps.",
+      "url": "https://medium.com/@charlag/taming-state-and-side-effects-on-android-d4749a8a50bc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reactive Apps With MVI - PART 7",
+      "summary": "In this blog post, Hannes Dorfmann discusses how the problem SingleLiveEvent claims to solve can be solved with Model-View-Intent and proper state management.",
+      "url": "http://hannesdorfmann.com/android/mosby3-mvi-7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Make your Android Project pop with Remixer",
+      "summary": "Remixer is a framework by Google to iterate quickly on UI changes by allowing you to adjust UI variables without needing to rebuild (or even restart) your app. You can adjust Numbers, Colors, Booleans, and Strings. Let’s see how",
+      "url": "https://android.jlelse.eu/make-your-android-project-pop-with-remixer-by-google-26366a02f146",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating a Reactive Data Layer with Realm and RxJava2",
+      "summary": "To understand how to use Realm effectively with RxJava2, Gábor Váradi delves into why Realm is suitable to be exposed as a reactive event source, and how to use its reactivity to the fullest.",
+      "url": "https://academy.realm.io/posts/creating-a-reactive-data-layer-with-realm-and-rxjava2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to use AsyncListUtil",
+      "summary": "Jason Feinstein shares a tutorial for the Support Library’s AsyncListUtil, and how to correctly back your RecyclerView with data from a SQLite database.",
+      "url": "https://android.jlelse.eu/how-to-use-asynclistutil-16b5175bb468",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Development Syllabus",
+      "summary": "In this course, you are going to learn the basics of developing apps for android. It will help you through each step, right from setting up to publishing your app to the play store.",
+      "url": "https://novicedock.com/learn/computer-science/android-development",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Large Database Queries on Android",
+      "summary": "In this blog post, Chris Craik goes over SQLiteCursor paging problems, and why that motivated him to use small queries with the Room Persistence and Paging libraries in the Android Architecture Components.",
+      "url": "https://medium.com/google-developers/large-database-queries-on-android-cb043ae626e8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a Guitar Chord Tutor for Actions on Google: Part One",
+      "summary": "This article is meant to be a higher level intro to building for the platform to demonstrate the tools and approaches used for creating a Google Action.",
+      "url": "https://medium.com/@hitherejoe/building-a-guitar-chord-tutor-for-google-actions-part-one-975e4f855e58",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "On the Bottom Navigation Bar",
+      "summary": "Juhani Lehtimäki dives into how bottom navigations can help consolidate cross-platform designs while keeping to Android navigation guidelines.",
+      "url": "https://medium.com/android-ui-patterns/on-the-bottom-navigation-bar-d07d9b4b5e18",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Head of Android / Android Developer",
+      "summary": "CashQuizz GmbH, a leading gaming company, is looking for additional Android Developers to join the Team. We offer the opportunity to join an amazing working environment, where excellence is rewarded. If you are a skilled developer, a cool person & interested in a Mobile Gaming Career - apply now!",
+      "url": "https://www.cashquizz.com/jobs-en",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "material-remixer-android",
+      "summary": "Remixer is a framework to iterate quickly on UI changes by allowing you to adjust UI variables without needing to rebuild (or even restart) your app. You can adjust Numbers, Colors, Booleans, and Strings.",
+      "url": "https://github.com/material-foundation/material-remixer-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AdaptiveIconPlayground",
+      "summary": "An Android app for experimenting with Adaptive Icons.",
+      "url": "https://github.com/nickbutcher/AdaptiveIconPlayground",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MapMe",
+      "summary": "MapMe is an Android library for working with Maps. MapMe brings the adapter pattern to Maps, simplifying the management of markers and annotations.",
+      "url": "https://github.com/TradeMe/MapMe",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Paging Library",
+      "summary": "The paging library makes it easier for your app to gradually load information as needed from a data source, without overloading the device or waiting too long for a big database query",
+      "url": "https://developer.android.com/topic/libraries/architecture/paging.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "JUnit 5 User Guide",
+      "summary": "JUnit 5.0 has been released and is available for use for writing Android tests.",
+      "url": "http://junit.org/junit5/docs/current/user-guide/#release-notes-5.0.0",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.0 Beta 6 is now Available",
+      "summary": "Android Studio 3.0 Beta 6 is now available in the Canary, Dev and Beta channels",
+      "url": "https://androidstudio.googleblog.com/2017/09/android-studio-30-beta-6-is-now.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TextView: Now with Auto-Sizing",
+      "summary": "With Android O and Support Lib 26, TextView gains a new property: autoSizeTextType, which allows the text to scale uniformly when working with dynamic content.",
+      "url": "https://www.youtube.com/watch?v=fjUdJ2aVqE4&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Developer Days Europe 2017",
+      "summary": "Google Developer Days Europe 2017 took place in Krakow, Poland. In this playlist, you can find all the recorded sessions from the event, across all tracks (Develop on Mobile, Mobile Web, Beyond Mobile, and Android).",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsIJz-cYWfjQP8SV7n8C-PTVm",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Internals with Effie Barak",
+      "summary": "In ADB episode 77, Chet and Tor talk with Effie Barak from Pinterest about Android internals and about measuring and improving app performance.",
+      "url": "http://androidbackstage.blogspot.com/2017/09/episode-77-android-internals-from-effie.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Romain Guy on Displays, CPU’s, GPU’s and Color",
+      "summary": "In this episode, Romain Guy from Google gives us the lowdown on everything that's important for displaying graphics on mobile devices: refresh rates, vsync, double-buffering, color spaces, and more.",
+      "url": "http://fragmentedpodcast.com/episodes/96/",
+      "sponsored": false
+    }
+  ]
+}

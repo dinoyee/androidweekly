@@ -1,0 +1,196 @@
+{
+  "number": 475,
+  "date": "2021-07-18",
+  "href": "/issues/issue-475",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "歡迎，你是第 12345 位訪客",
+      "summary": "Maia Grotepass 介紹一個 Jetpack Compose 計數器元件，讓每個數字各自滾動，呈現里程表的效果。",
+      "url": "https://www.maiatoday.net/p/welcome-you-are-visitor-number-12345/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造客製化通訊應用程式的 #1 聊天 API",
+      "summary": "Stream 的開放原始碼 Chat SDK 涵蓋應用程式內通訊所需的頻道、訊息、討論串、附件、表情回應、離線支援與即時事件，並提供易於整合的 UI 實作。立即試試全新 Android 教學，了解為何超過十億名終端使用者所用的動態消息與聊天功能由 Stream 提供支援！",
+      "url": "https://getstream.io/chat/sdk/android/?utm_source=android_weekly&utm_medium=promoted_newsletter&utm_content=developer&utm_campaign=07_18_2021",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Jetpack Navigation Component",
+      "summary": "Frank Morara 說明 Jetpack Navigation 如何幫助 Android 開發者綜觀應用程式架構，並理解使用者將如何與應用程式互動。",
+      "url": "https://hashnode.com/post/android-jetpack-navigation-part-i-introduction-ckr0dquu90tv75bs15zsf3kiw",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配 Android Gradle Plugin 使用 ProGuard",
+      "summary": "隨著 AGP 7 即將推出，ProGuard 需要新的 Android 專案整合方式。ProGuard 7.1 因此推出專用 Gradle 外掛程式，讓 ProGuard 接入既有的 Gradle 建置流程，升級 AGP 7 後仍可繼續使用。Guardsquare 的最新文章介紹如何取得外掛程式，並用在 Android 專案中。",
+      "url": "https://www.guardsquare.com/blog/using-proguard-with-the-android-gradle-plugin?utm_source=newsletter&utm_medium=paid-social&utm_campaign=newsletter&utm_term=androidweekly&utm_content=proguard",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Jetpack Proto DataStore",
+      "summary": "Satya Pavan Kantamani 介紹 Jetpack 推薦的資料儲存方案，透過 Protobufs 儲存資料並確保型別安全。",
+      "url": "https://proandroiddev.com/android-jetpack-proto-datastore-a11ff8edcda8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我如何為 Google Play 製作好看的螢幕截圖",
+      "summary": "Yahor Urbanovich 分享幾個技巧，讓你的應用程式截圖在 Google Play 商店中更吸睛。",
+      "url": "https://proandroiddev.com/how-i-made-beautiful-screenshots-for-google-play-developer-experience-61ce108fa6b4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕點一下就能配對 Android 裝置：Fast Pair",
+      "summary": "如果你正為特定裝置開發配套應用程式，例如穿戴式裝置或 IoT 應用程式，Isai Damier 示範如何用 Fast Pair Service 簡化裝置與 Android 手機的配對流程，為開發者與使用者省下工夫。",
+      "url": "https://medium.com/androiddevelopers/connect-your-android-users-with-a-tap-fast-pair-ce31d486baff",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "學用 Jetpack Compose 的 Live Templates",
+      "summary": "Matt McKenna 示範如何為 Jetpack Compose 建立 Live Templates，加快開發速度。",
+      "url": "https://mmckenna.me/learning-live-templates-for-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 是 MVI 缺少的那塊拼圖嗎？",
+      "summary": "Garima Jain 回答這個問題：「MVI 確實能搭配 Jetpack Compose，但兩者搭配起來好用嗎？」",
+      "url": "https://medium.com/google-developer-experts/jetpack-compose-missing-piece-to-the-mvi-puzzle-44c0e60b571",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 Kotlin Multiplatform 建置 XCFramework",
+      "summary": "Marco Gomiero 深入探討如何使用 Kotlin Multiplatform 建置更符合當前需求的 iOS 函式庫。",
+      "url": "https://www.marcogomiero.com/posts/2021/build-xcframework-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 二進位相容性驗證外掛程式檢查公開 API",
+      "summary": "Márton Braun 介紹 Kotlin 二進位相容性驗證外掛程式的用途、安裝與設定方式，以及如何用它改善函式庫專案。",
+      "url": "https://dev.to/zsmb13/keeping-public-api-in-check-with-the-kotlin-binary-validator-plugin-2b6m",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用道地的 Kotlin 解 Advent of Code 謎題：第 1 天",
+      "summary": "Svetlana Isakova 準備了解題範例，幫助社群學習道地的 Kotlin 寫法，也鼓勵更多開發者日後用 Kotlin 挑戰 Advent of Code。",
+      "url": "https://www.youtube.com/watch?v=o4emra1xm88",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用道地的 Kotlin 解 Advent of Code 謎題",
+      "summary": "Svetlana Isakova 準備了解題範例，幫助社群學習道地的 Kotlin 寫法，也鼓勵更多開發者日後用 Kotlin 挑戰 Advent of Code。",
+      "url": "https://dev.to/kotlin/solving-advent-of-code-puzzles-in-idiomatic-kotlin-1m62",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一探 Jetpack Core Splashscreen",
+      "summary": "Thomas Künneth 介紹全新的 Jetpack Core Splashscreen 函式庫。",
+      "url": "https://dev.to/tkuenneth/a-peek-inside-jetpack-core-splashscreen-odo",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 Kotlin Multiplatform 撰寫命令列工具",
+      "summary": "Jean-Michel Fayard 用 Kotlin Multiplatform 打造了一款 CLI 工具，並將它打包成範本專案，讓你更快上手。",
+      "url": "https://dev.to/jmfayard/how-to-write-a-command-line-tool-with-kotlin-multiplatform-45g2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "建置工具實作：小型 Kotlin 應用程式的製作過程",
+      "summary": "Tony Robalik 說明如何用 Kotlin 撰寫小型命令列工具，並將它打包，方便在各處使用。",
+      "url": "https://dev.to/autonomousapps/tools-of-the-build-trade-the-making-of-a-tiny-kotlin-app-3eba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我第一次用 Jetpack Compose 做遊戲",
+      "summary": "Daniel Butler 嘗試用 Jetpack Compose 打造一款類似 Pacman 的復古風遊戲，並做了幾項簡化，讓開發目標更容易達成。",
+      "url": "https://dbtechprojects.hashnode.dev/my-first-attempt-at-creating-a-game-with-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Mimo 相信，寫程式能為人開啟少有其他技能能帶來的機會，因此我們希望讓更多人有機會學寫程式。Android 是達成目標的關鍵，我們正在尋找有熱忱、重視產品的 Android 開發者加入團隊。",
+      "url": "https://jobs.getmimo.com/o/android-developer-wien",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Pacman_Compose",
+      "summary": "用 JetpackCompose 製作的 Pacman。",
+      "url": "https://github.com/danielmbutler/Pacman_Compose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Grazel",
+      "summary": "Grazel 是一款 Gradle 外掛程式，可為指定的 Android、Kotlin 或 Java 專案自動產生有效的 Bazel 檔案。",
+      "url": "https://github.com/grab/Grazel",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 12 Beta 3 與定案版 API",
+      "summary": "Beta 3 包含已定案的 Android 12 API 與官方 SDK。你現在就能開始測試並更新應用程式，趕在 Beta 4 進入平台穩定階段前做好準備。",
+      "url": "https://android-developers.googleblog.com/2021/07/android-12-beta-3.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "認識 Android Game Development Kit",
+      "summary": "Google 推出 Android Game Development Kit（AGDK），提供一整套工具與函式庫，協助你開發、最佳化並發布高品質的 Android 遊戲。",
+      "url": "https://android-developers.googleblog.com/2021/07/introducing-android-game-development-kit.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google for Games Developer Summit 最新消息",
+      "summary": "進一步了解 Google 在 Game Developer Summit 分享的各項消息，以及你現在就能如何開始運用。",
+      "url": "https://android-developers.googleblog.com/2021/07/updates-from-google-for-games-developer.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "全新程式碼實作教學：Lemonade 應用程式",
+      "summary": "Android Basics in Kotlin 全新的程式碼實作教學已上線！",
+      "url": "https://developer.android.com/codelabs/basic-android-kotlin-training-project-lemonade#0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 在教育領域的應用",
+      "summary": "Ksenia 討論近期越來越多教育機構與教師開始教授 Kotlin 的趨勢，採用 Kotlin 的知名學府包括史丹佛大學、劍橋大學、倫敦帝國學院及芝加哥大學等。",
+      "url": "https://www.youtube.com/watch?v=Qvs4RB5wW88",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "嗨，我是 Victoria",
+      "summary": "Victoria Gonda 是 Square 的 Android 工程師、國際講者，也是技術書籍作者。她分享自己如何一步步成為今天的工程師。",
+      "url": "https://victoriagonda.com/blogs/2021/my-journey-to-now.html",
+      "sponsored": false
+    }
+  ]
+}

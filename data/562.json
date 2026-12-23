@@ -1,0 +1,245 @@
+{
+  "number": 562,
+  "date": "2023-03-19",
+  "href": "/issues/issue-562",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Fastlane 在本機建置並發布到 Play Store",
+      "summary": "Bevan Steele 在這 2 篇系列文章中，介紹如何用最簡單的方式，透過 GitHub Actions 為 Android 應用程式建立 CI/CD 系統。",
+      "url": "https://www.rockandnull.com/fastlane-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Wildlife Studios 的行動遊戲效能訣竅",
+      "summary": "名列前 10 大行動遊戲工作室的 Wildlife Studios 分享如何提升遊戲品質，讓更多玩家自然找到遊戲。這場線上研討會將帶你向頂尖團隊取經，打造一流的玩家體驗。",
+      "url": "https://go.embrace.io/WBNR-Wildlife-Maximizes-Performance-Discoverability_1AndroidWeekly.html",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "隱私速查表",
+      "summary": "這份速查表整理了 Android 上實用的隱私 API，以及設計應用程式時應牢記的最佳實務。",
+      "url": "https://developer.android.com/privacy/cheat-sheet",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Command 模式簡化使用者操作",
+      "summary": "Saldi Sourabh 介紹 Command 模式，並示範如何在 Jetpack Compose 中運用。",
+      "url": "https://proandroiddev.com/streamlining-user-actions-with-the-command-pattern-a-practical-guide-72e2064b4ce7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "善用 Android 既有的隱私機制變更，提升使用者信任",
+      "summary": "Terence Zhang 介紹隱私最佳實務，幫助你提升應用程式品質與受歡迎程度。",
+      "url": "https://medium.com/androiddevelopers/how-to-leverage-recent-android-privacy-changes-to-increase-user-trust-b3a9648b53bd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓車上也能使用你的影音應用程式",
+      "summary": "要讓內建 Google 的車款支援你的影音應用程式並不難，Ben Sagmoe 帶你了解需要做哪些事。",
+      "url": "https://medium.com/androiddevelopers/bring-your-video-app-to-cars-d84366a1f5e9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在多模組應用程式中使用 WorkManager",
+      "summary": "TJ 詳細說明多模組應用程式 Now in Android 如何設定及使用 WorkManager。",
+      "url": "https://medium.com/androiddevelopers/workmanager-in-multi-module-apps-cb082b86068",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Android 應用程式效能：用 Perfetto 分析瓶頸",
+      "summary": "Shreyas Patil 以簡單範例示範如何用 Perfetto 找出效能問題。",
+      "url": "https://blog.shreyaspatil.dev/mastering-android-app-performance-analyzing-bottlenecks-with-perfetto",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose Navigation 處理深層連結",
+      "summary": "Alex Styl 示範如何使用 Jetpack Compose Navigation 函式庫，在 Jetpack Compose 應用程式中處理深層連結。",
+      "url": "https://www.composables.co/blog/deeplinks",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "整理你的檢視元件：Jetpack Compose 篇",
+      "summary": "Marco Gomiero 分享他如何整理理財應用程式 MoneyFlow 的程式碼。這款應用程式以 Kotlin Multiplatform、Jetpack Compose 和 Swift UI 開發。",
+      "url": "https://www.marcogomiero.com/posts/2023/organize-view-compose-edition/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose：Switch",
+      "summary": "Alex Zhukovich 示範如何在 Jetpack Compose 中建立及自訂 Switch 元件，並測試其狀態是否正確。",
+      "url": "https://alexzh.com/jetpack-compose-switch/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 前景服務指南",
+      "summary": "要正確使用 Android 前景服務並不容易。Erik Hellman 說明有哪些限制，以及如何讓服務正常運作。",
+      "url": "https://www.hellsoft.se/your-guide-to-foreground-services-on-andorid/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Kotlin 的 Context Receivers",
+      "summary": "Simon Wirtz 探討 Kotlin 為何需要 Context Receivers，以及如何使用這項功能。",
+      "url": "https://medium.com/@s1m0nw1/exploring-kotlins-context-receivers-280ca45864d0",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報與社群媒體接觸全球超過 80k 名 Android 開發者。如果你的產品或服務能幫上 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（瑞典斯德哥爾摩）",
+      "summary": "Bontouch 的目標簡單而遠大：打造全球最棒的應用程式。我們的產品遍及 196 個國家，使用人數超過 5,000 萬。斯德哥爾摩與卡爾馬都在徵才，歡迎加入！",
+      "url": "https://careers.bontouch.com/jobs/1460951-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Planning Center 行動應用程式開發者（加州卡爾斯巴德，遠端）",
+      "summary": "我們開發工具，協助教會整理資訊、協調活動、與團隊溝通並聯繫會眾。團隊採全遠端工作，使用 GitHub、Slack、Notion 和 Zoom 等工具，重視非同步工作與團隊協作。覺得適合你嗎？歡迎加入！",
+      "url": "https://apply.workable.com/pco/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MusicApp-KMP",
+      "summary": "這款音樂播放器採用 Compose Multiplatform UI 開發，支援 #Android、#iOS、#Desktop 和 #Web 平台。",
+      "url": "https://github.com/SEAbdulbasit/MusicApp-KMP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dataclassgenerate",
+      "summary": "DataClassGenerate（簡稱 DCG）是 Kotlin 編譯器外掛程式，用來解決 Kotlin 資料類別使 Android APK 體積增加的問題。",
+      "url": "https://github.com/facebookincubator/dataclassgenerate",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "awesome-ktor",
+      "summary": "精選 Ktor 框架生態系的書籍、教學、課程與資源。",
+      "url": "https://github.com/mjovanc/awesome-ktor",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 開發者隱私週",
+      "summary": "Android 開發者隱私週期間，Google 聚焦於開發者可以採取哪些措施，確保應用程式安全並兼顧隱私。",
+      "url": "https://android-developers.googleblog.com/2023/03/privacy-week-for-android-developers.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Google Play Games 串連行動裝置與 PC 的遊戲體驗",
+      "summary": "Google 宣布將持續簡化並改善 Google Play Games on PC 的導入流程，讓跨平台遊戲開發更容易。",
+      "url": "https://android-developers.googleblog.com/2023/03/GGDS23-google-play-games-on-PC.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play Games on PC：今天就開始導入",
+      "summary": "讓玩家享受沉浸、流暢的跨平台遊戲體驗。",
+      "url": "https://play.google.com/about/googleplaygames/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "2023 Google for Games Developer Summit 產品更新重點",
+      "summary": "Google 分享 Android 與 Google Play 的最新工具與見解，幫助開發者打造人人都能玩的遊戲。",
+      "url": "https://android-developers.googleblog.com/2023/03/GGDS-recap-blog.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 通知權限指南",
+      "summary": "Coding with Italians 團隊邀請 Google 的 Marcel Pinto，討論 Android 通知權限與隱私這兩項熱門議題。",
+      "url": "https://www.youtube.com/watch?v=l1Ki9JKuMow",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "打造 MVVM 字典應用程式（MVVM 與 Jetpack Compose）",
+      "summary": "Breens Robert 提供完整入門指南，帶你採用建議的設計模式，以 MVVM 設計及建置 Android 應用程式。",
+      "url": "https://www.youtube.com/watch?v=Ih76ooTWw6E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TOA：找出並修正競爭條件",
+      "summary": "Adam McNeilly 深入探討將多項工作標示為已完成時出現的競爭條件，並研究解法。",
+      "url": "https://www.youtube.com/watch?v=7b9vWhGMYwI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 隱私權沙箱",
+      "summary": "Alex 在影片中詳述 Android 上 Privacy Sandbox 計畫的最新進展，以及透過 Developer Preview Programme 和近期推出的 Beta 計畫展開測試的安排。",
+      "url": "https://www.youtube.com/watch?v=NYu0cD8WAm4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Jetpack Compose 中使用 Activity Result API",
+      "summary": "Charfaoui Younes 探討如何在 Jetpack Compose 中使用 Activity Result Contracts。Jetpack Compose 是打造原生 Android UI 的現代工具組。",
+      "url": "https://www.youtube.com/watch?v=mXWLpwBAnkg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "配色方案是如何產生的",
+      "summary": "了解色彩演算法如何有系統地調整來源色的色相與彩度，衍生出 4 個與之搭配的關鍵色，再用這些顏色建立色調調色盤。",
+      "url": "https://www.youtube.com/watch?v=i-GN0d76e-Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 版面配置與 Modifier 線上問答",
+      "summary": "Chris Arriola、Jolanda Verhoef、Simona Stojanovic 與 Andrei Shikov 線上解答你對 Compose 版面配置與 Modifier 的疑問。",
+      "url": "https://www.youtube.com/watch?v=zGP7-VvjmTQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Room 完整入門指南",
+      "summary": "Philipp Lackner 詳解 Android 上的 Room 與本機資料庫，帶你動手實作自己的資料庫。",
+      "url": "https://www.youtube.com/watch?v=bOd3wO0uFr8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google for Games Developer Summit 2023",
+      "summary": "聽 Android、Google Play、Ads、YouTube 與 Cloud 團隊主管介紹遊戲開發新方案，了解如何更輕鬆地打造高品質遊戲、擴大業務規模，並觸及全球持續成長的玩家族群。",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsIJu5QftXLRJWyR-l5jLRllL",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon Italy 2022",
+      "summary": "收錄 droidcon Italy 2022 所有演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PL4ebO4PmeAi6nRLcUNXlAIpFy6cY8_FUT",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "我們跟著數千名 Android 開發者加入了 Android 開發社群的 Mastodon 伺服器。如果你也在 Mastodon，來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

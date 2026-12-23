@@ -1,0 +1,91 @@
+{
+  "number": 74,
+  "date": "2013-10-25",
+  "href": "/issues/issue-74",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting Your SMS Apps Ready for KitKat",
+      "summary": "To provide you with a fully supported set of APIs for building SMS apps and to make the user experience for messaging more predictable, Android 4.4 (KitKat) makes the existing APIs public and adds the concept of a default SMS app, which the user can select in system settings. This means that if you are using the hidden SMS APIs on previous platform versions, you need to make some adjustments so your app continues to work when Android 4.4 is released later this year.",
+      "url": "http://android-developers.blogspot.com/2013/10/getting-your-sms-apps-ready-for-kitkat.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How I made an Android game in 23 days",
+      "summary": "Milan Babuškov shares how he created an Android game in 23 days for Ludum Dare, with a blog post for each day.",
+      "url": "http://bigosaur.com/blog/23days",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ActionBarCompat - Part 3",
+      "summary": "In this article Mark Allison takes a look at the Java code and begin working on the changes that needed to make it backwardly compatible to API level 7 using ActionBarCompat.",
+      "url": "http://blog.stylingandroid.com/archives/2061",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Automating our Android App with Gradle and DeployGate",
+      "summary": "This blog post shows how Snap Interactive creates Android app builds and distributes it automatically to testers via the DeployGate service.",
+      "url": "http://www.snap-interactive.com/blog/automating-our-android-app-with-gradle-and-deploygate/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Interview with Android indie developer interview: Veaceslav Grec",
+      "summary": "Another Android indie developer interview by Bartek.",
+      "url": "http://androiddreamrevised.blogspot.com/2013/10/android-indie-developer-interview_24.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Setting up the Android Google Volley ImageLoader for NetworkImageView",
+      "summary": "Matthew Mombrea shows some code for hooking up Volley's ImageLoader and NetworkImageView",
+      "url": "http://cypressnorth.com/mobile-application-development/setting-android-google-volley-imageloader-networkimageview/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Firebase: A Real-Time Backend for Your Android App",
+      "summary": "Using Firebase's Java SDK, you can easily add real-time features to your app without worrying about networking, scaling, or writing complicated server code. Firebase's synchronization-based API is perfect for building cross-platform apps, and handles caching, reconnecting, and data merging. Get started in 2 minutes with the Quickstart Guide.",
+      "url": "https://www.firebase.com/docs/java-quickstart.html?utm_source=Android+Weekly+Newsletter&utm_medium=email&utm_campaign=Android+Weekly+10-25",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "In-App Customer Support",
+      "summary": "Finally, native customer support for iOS and Android apps. Increase retention and reduce negative reviews.",
+      "url": "http://launchbit.com/taz/10355-4975-",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Stateful nine-patches with Smart Objects",
+      "summary": "Android Design Protip from Roman Nurik and Richard Ngo about using Smart Objects and Layer Based Slices to optimize production of stateful nine-patch assets.",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/Xi8f1B1MBHG",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SlidingUpPanel",
+      "summary": "The 2.2 version of the Umano Android app features a sexy sliding up draggable panel for the currently playing article. This type of a panel is a common pattern also used in the Google Music app and the Rdio app. This is an open source implementation of this component that you are free to take advantage of in your apps.",
+      "url": "https://github.com/umano/AndroidSlidingUpPanel",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "How to get the Monokai Color theme in Android Studio",
+      "summary": "If you are tired of the default look of Android Studio (and IntelliJ which it is based on), this article show how to switch to the better looking Monokai theme from Sublime Text 2.",
+      "url": "http://envyandroid.com/archives/1000/monokai-theme-in-android-studio-and-intellij",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio Tips & Tricks: Moving Around",
+      "summary": "In this series of posts, Philippe Breault will go from very basic productivity tricks that everyone should know to more advanced topics in Android Studio.",
+      "url": "http://www.developerphil.com/android-studio-tips-tricks-moving-around/",
+      "sponsored": false
+    }
+  ]
+}

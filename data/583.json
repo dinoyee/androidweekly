@@ -1,0 +1,252 @@
+{
+  "number": 583,
+  "date": "2023-08-13",
+  "href": "/issues/issue-583",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "撰寫方便 Swift 使用的 Kotlin Multiplatform API，第 VI 篇",
+      "summary": "André Oriani 示範如何撰寫讓團隊成員用得順手的函式庫，本篇探討列舉與密封類別。",
+      "url": "https://medium.com/proandroiddev/writing-swift-friendly-kotlin-multiplatform-apis-part-vi-e2c802238ae4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "10 月 4–5 日參加 Mobile DevOps Summit 2023",
+      "summary": "這場為期兩天的免費活動邀請 eBay、Reddit、AWS 等企業的 50+ 位業界講者，帶來 40+ 場工作坊與議程。從實際案例了解團隊如何成功導入 Mobile DevOps，歡迎查看講者名單。",
+      "url": "https://summit.bitrise.io/page/2783516/speakers?utm_source=sponsorship&utm_medium=cpc&utm_campaign=mobile-devops-summit-2023&utm_content=androidweeklyQ3",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一窺 K2 在 nowinandroid 的表現",
+      "summary": "K2 是 Kotlin 編譯器的新前端。Iñaki Villar 分享在 nowinandroid 專案中使用 K2 的結果。",
+      "url": "https://dev.to/cdsap/a-glimpse-of-k2-in-nowinandroid-1b1k",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Multiplatform：在 iOS 上管理 UI 狀態",
+      "summary": "Guilherme Delgado 探討更新 Compose UI 的技巧，特別是與 iOS 共用版面配置時的做法。",
+      "url": "https://proandroiddev.com/compose-multiplatform-managing-ui-state-on-ios-45d37effeda9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "簡單的 API 也可以很優雅",
+      "summary": "Ryan Harter 探討 javax.inject.Provider 介面的設計為何優雅。",
+      "url": "https://ryanharter.com/blog/2023/08/simple-apis-are-elegant-apis/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的狀態持有者",
+      "summary": "Donovan J. LaDuke 探討如何透過狀態持有者釐清並簡化狀態管理，將狀態視為單一資料流。",
+      "url": "https://dladukedev.com/articles/006_stateholders/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 為 Android TV 打造分頁導覽",
+      "summary": "Joe Birch 介紹專為電視應用程式設計的額外 API、使用方式，以及為何應優先選用這些 API，而非傳統的 TabRow 可組合函式 API。",
+      "url": "https://joebirch.co/android/tabbed-navigation-for-android-tv-using-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為可組合函式加入抖動動畫",
+      "summary": "sinasamaki 探討如何用自訂 Modifier 建立一套機制，輕鬆做出各具特色的抖動動畫。",
+      "url": "https://www.sinasamaki.com/shake-animations-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報和社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫助 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助貼文！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 主任軟體工程師（美國遠端）",
+      "summary": "MyFitnessPal 正在招募 Staff Engineer，負責帶領技術方向、指導同事並協助他們發揮能力，依產品規劃交付功能。你將專注於 13m+ 名使用者最重視的功能之一。若你有 Kotlin Coroutines 和 Flow 經驗，歡迎聊聊。",
+      "url": "https://boards.greenhouse.io/myfitnesspal/jobs/5264214",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（遠端）",
+      "summary": "Scruff 和 Jack’d 是全球規模名列前茅的兩款 Android LGBTQ+ 交友應用程式。我們正在南美洲、北美洲及歐洲招募經驗豐富的 Android 工程師，一起打造下一代 Scruff 和 Jack’d。",
+      "url": "https://grnh.se/922e96194us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ohteepee",
+      "summary": "簡單易用、可自訂的 Jetpack Compose OTP／PIN 函式庫。",
+      "url": "https://github.com/composeuisuite/ohteepee",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "jetpack-compose-ui-arch-plugin",
+      "summary": "Jetpack Compose UI Architecture Plugin 提供一組範本，加快 Jetpack Compose 新功能的開發。",
+      "url": "https://github.com/levinzonr/jetpack-compose-ui-arch-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "live-plugin",
+      "summary": "可在執行期間撰寫 IntelliJ 外掛的 IntelliJ 外掛。",
+      "url": "https://github.com/dkandalov/live-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-explorer",
+      "summary": "可快速檢視反組譯後 Kotlin 程式碼的桌面工具。",
+      "url": "https://github.com/romainguy/kotlin-explorer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-look-and-feel",
+      "summary": "提供適用於 iOS 的 Compose Multiplatform UI 元件（Cupertino Widgets）等功能。",
+      "url": "https://github.com/alexzhirkevich/compose-look-and-feel",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ClockYou",
+      "summary": "使用 Material Design 3（You）與 Jetpack Compose 打造的多功能時鐘應用程式。",
+      "url": "https://github.com/you-apps/ClockYou",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack WindowManager 1.1 穩定版發布",
+      "summary": "針對不同裝置外型最佳化 Android 應用程式時，Jetpack WindowManager 是最重要的函式庫之一。這次發布是重要里程碑，帶來多項新功能與改進。",
+      "url": "https://android-developers.googleblog.com/2023/08/jetpack-windowmanager-11-is-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "認識 Jetpack Emoji Picker：在 Android 應用程式加入表情符號的新方法",
+      "summary": "只要在應用程式中加入幾行程式碼，就能立即開始使用表情符號。",
+      "url": "https://android-developers.googleblog.com/2023/08/introducing-jetpack-emoji-picker.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose for Wear OS 與 Wear Tiles 1.2 函式庫推出穩定版",
+      "summary": "Compose for Wear OS 和 Wear Tiles 函式庫的 1.2 版已進入穩定階段，並帶來多項新功能。",
+      "url": "https://android-developers.googleblog.com/2023/08/compose-for-wear-os-and-tiles-1-2-libraries-now-stable-new-features.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack Compose ’23 年 8 月版新功能",
+      "summary": "Google 隨 Compose ’23 年 8 月版 Bill of Materials 發布 Jetpack Compose 1.5。由於 Modifier 重構的主要部分已合併，此版本著重於效能改善。",
+      "url": "https://android-developers.googleblog.com/2023/08/whats-new-in-jetpack-compose-august-23-release.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 14 Beta 5",
+      "summary": "距離 Android 14 正式發布只剩幾週，Google 推出 Beta 5，這是 Android 14 Beta 計畫中最後一次排定的更新。",
+      "url": "https://android-developers.googleblog.com/2023/08/android-14-beta-5.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "選擇合適的儲存空間存取方式",
+      "summary": "Android 14 新增 Selected Photos Access 功能。正式版即將推出，開發者應測試應用程式，確認仍可正常運作。",
+      "url": "https://android-developers.googleblog.com/2023/08/choosing-right-storage-experience.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Startup Success Days India 2023",
+      "summary": "Startup Success Days 系列活動匯集創辦人、開發者、導師、創投、產業領袖與 Google 員工。",
+      "url": "https://rsvp.withgoogle.com/events/startup-success-days/home",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 14 首創行動網路連線安全功能",
+      "summary": "Android 14 支援在受管理的裝置群組中停用 2G，也新增功能，可停用使用空加密演算法的行動網路連線。",
+      "url": "https://security.googleblog.com/2023/08/android-14-introduces-first-of-its-kind.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Jetpack Compose UI 架構範本",
+      "summary": "Jetpack Compose UI Architecture Plugin 提供一組範本，加快 Jetpack Compose 新功能的開發。",
+      "url": "https://plugins.jetbrains.com/plugin/19034-jetpack-compose-ui-architecture-templates",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Dmitry Kandalov 聊 LivePlugin",
+      "summary": "Nicola Corti 邀請 LivePlugin 作者 Dmitry Kandalov 對談。使用 LivePlugin，就能快速為 IntelliJ 與其他 JetBrains IDE 製作外掛。",
+      "url": "https://thebakery.dev/64/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "拖慢應用程式的 5 種常見程式碼模式",
+      "summary": "Anastasia Matveeva、Brian Cooley 與 Scarlett Iu 探討多項影響效能的因素，包括執行緒佇列、主執行緒使用不當、不必要的 UI 依賴、太晚排程或循序執行網路請求、依賴計時器，以及舊有程式碼。",
+      "url": "https://www.youtube.com/watch?v=2F-Ce7TvNGI&t=5s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "底部應用程式列：用 Material3 設計使用者體驗",
+      "summary": "Philipp Lackner 介紹 Material3 的底部應用程式列，示範如何加入選單項目和浮動操作按鈕，並說明相關的使用者體驗最佳實務。",
+      "url": "https://www.youtube.com/watch?v=Dlav7VIAQ3E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "逐步發布 Android 函式庫",
+      "summary": "Charfaoui Younes 逐步說明如何設定 Maven Publishing，並透過 GitHub Packages 發布函式庫，供其他開發者使用。",
+      "url": "https://www.youtube.com/watch?v=h5awdxf4k2I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio Giraffe、K2 編譯器與 Jetpack Compose Live Edit",
+      "summary": "本集介紹 Android Studio Giraffe 穩定版、新一代 K2 編譯器的近況，以及 Jetpack Compose Live Edit。",
+      "url": "https://www.youtube.com/watch?v=rdtBudmc03M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 的 Firebase Authentication 入門",
+      "summary": "Marina 在影片中示範如何在以 Jetpack Compose 打造的 Android 應用程式中開始使用 Firebase Authentication。",
+      "url": "https://www.youtube.com/watch?v=wm626abfMM8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Instabee 如何在 iOS 正式環境使用 Compose Multiplatform",
+      "summary": "本集邀請 Instabee 工程師分享在 iOS 正式環境使用 Compose Multiplatform 的經驗。",
+      "url": "https://www.youtube.com/watch?v=YsQ-2lQYQ8M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "打造 Compose Multiplatform 應用程式",
+      "summary": "Mohamad Rejeb 推出新系列，示範如何從零開始打造 Compose Multiplatform 應用程式。這份播放清單將收錄系列中的所有演講。",
+      "url": "https://www.youtube.com/playlist?list=PLqyP7povlwnKYOYzqpkqUouqMAOh7MFGS",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "預設值的力量",
+      "summary": "Eevis Panula 探討哪些人被視為預設對象、哪些人被排除在外，以及科技產品有哪些預設設定、如何善用這些設定。",
+      "url": "https://eevis.codes/blog/2023-08-07/the-power-of-default/",
+      "sponsored": false
+    }
+  ]
+}

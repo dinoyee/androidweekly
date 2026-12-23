@@ -1,0 +1,168 @@
+{
+  "number": 602,
+  "date": "2023-12-24",
+  "href": "/issues/issue-602",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose walk-through part 2: Managing state",
+      "summary": "In this second part of a series, Mike Yerou helps you understand how the state works in Compose.",
+      "url": "https://www.rockandnull.com/jetpack-compose-state-management-essentials/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "JavaScript interoperability",
+      "summary": "Marcin Moskała explains how exposing Kotlin code to JavaScript is not that simple, but it’s possible, and it makes a lot of sense in some cases.",
+      "url": "https://kt.academy/article/ak-js-interop",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Styling your components on Compose Web",
+      "summary": "Styling your UI is a very important part of any application. This article explores how to style our Compose Web components.",
+      "url": "https://touchlab.co/html-compose-styles",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Crash Course on the Android UI Layer | Part 2",
+      "summary": "Time for Part 2! Manuel Vivo covers state holders and other UI layer-related topics such as where to hoist state and save UI state on Android.",
+      "url": "https://medium.com/bumble-tech/crash-course-on-the-android-ui-layer-part-2-2335171467e0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Live Streaming and Audio Equalizer with ExoPlayer in Jetpack Compose",
+      "summary": "Megh Lath goes through setting up ExoPlayer with Media3 to support live streaming and how to integrate an audio equalizer to provide users with a personalized audio experience.",
+      "url": "https://blog.canopas.com/live-streaming-and-audio-equalizer-with-exoplayer-in-jetpack-compose-a74fb5eb93cb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "[Jetpack Compose] Improving RoundCornerShape appearance in narrow widths",
+      "summary": "When the width of the widget is too small, Compose scales down the corner radius proportionally. ZhangKe shows a way to avoid this if your designs require it.",
+      "url": "https://proandroiddev.com/jetpack-compose-improving-roundcornershape-appearance-in-narrow-widths-a46dff766bf2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Integrating Google Sign-In into Kotlin Multiplatform",
+      "summary": "Mirzamehdi Karimov shares how to implement Google Sign-In in Kotlin Multiplatform.",
+      "url": "https://proandroiddev.com/integrating-google-sign-in-into-kotlin-multiplatform-8381c189a891",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Increase your app’s availability across device types",
+      "summary": "Remove unnecessary feature requirements that prevent users from downloading your app on devices that don’t support the features.",
+      "url": "https://android-developers.googleblog.com/2023/12/increase-your-apps-availability-across-device-types.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tiled Image Backgrounds in Jetpack Compose",
+      "summary": "Donovan LaDuke shares an approach to tiling image backgrounds in Jetpack Compose.",
+      "url": "https://dladukedev.com/articles/025_tiled_background_jetpack_compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Simplifying Navigation in Multi-Module Android Apps with Compose Destinations",
+      "summary": "Colin Lee aims to share insights and to help guide others in finding a simpler path with the Compose Destinations library.",
+      "url": "https://colintheshots.com/blog/2023/12/21/simplifying-navigation-in-multi-module-android-apps-with-compose-destinations/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "An updated theming experience with Material Theme Builder 2.0",
+      "summary": "Celebrate two years of Material Theme Builder with a major update including Color Match.",
+      "url": "https://material.io/blog/material-theme-builder-2-color-match",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-destinations",
+      "summary": "A KSP library that processes annotations and generates code that uses Official Jetpack Compose Navigation under the hood.",
+      "url": "https://github.com/raamcosta/compose-destinations",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlinx-kover",
+      "summary": "Kotlin Code Coverage Toolset",
+      "url": "https://github.com/Kotlin/kotlinx-kover",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Koin's 2024 Evolution into a Kotlin Integration Platform",
+      "summary": "The Koin crew shares the exciting roadmap that lies ahead for Koin in 2024.",
+      "url": "https://blog.cloud-inject.io/koin-2024-roadmap",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Thank you for creating excellent apps, across devices in 2023!",
+      "summary": "As we approach the end of 2023, Anirudh Dewani, Director of Android Developer Relations takes a moment to reflect on all that we've accomplished together as a community, and sends a huge *thank you* for all of your work!",
+      "url": "https://android-developers.googleblog.com/2023/12/thank-you-2023.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "#WeArePlay | Meet Steven from Indonesia",
+      "summary": "From Lisbon to Dubai, let’s meet the creators behind the game-changing apps supporting communities, bringing innovation and joy to people.",
+      "url": "https://android-developers.googleblog.com/2023/12/weareplay-meet-steven-from-indonesia-more-stories-from-around-the-world.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "SQLDelight 2.0.1 includes big fix for Kotlin Native!",
+      "summary": "The 2.0.1 update for SQLDelight is out now and features a crucial bug fix addressing thread safety issues in Kotlin Native.",
+      "url": "https://touchlab.co/2023-12-21-upgrade-to-sqldelight-201",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin under the hood: how to get rid of recursion",
+      "summary": "Is recursion always evil? Max Sidorov takes a look at various recursion optimization methods and measures them.",
+      "url": "https://proandroiddev.com/kotlin-under-the-hood-how-to-get-rid-of-recursion-5a34162e890b",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "A novel architecture for Multiplatform applications with Pavel Lahoda",
+      "summary": "Deciding what is the right architecture for your mobile application can be a challenging task, as there are many options that popped-up over the time.",
+      "url": "https://www.youtube.com/watch?v=5ZeF24yXigk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Performance Optimization with @Stable and @Immutable in Compose",
+      "summary": "Philipp Lackner shows how you can optimize your performance with Stable and Immutable in Jetpack Compose",
+      "url": "https://www.youtube.com/watch?v=_FtKhWvHiTg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "HoYoverse & Netmarble unlocked the multi-lingual opportunity on Google Play",
+      "summary": "Let's hear how HoYoverse and Netmarble grow their business by serving multi-lingual users on Google Play.",
+      "url": "https://www.youtube.com/watch?v=E3gxhqwW9c4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "(W)rap - Android Developers Backstage",
+      "summary": "Tor, Romain, and Chet talk about some of the many things that happened this year in the world of Android development, including new devices and form factors, tool improvements, AndroidX features and libraries, and Jetpack Compose releases",
+      "url": "https://www.youtube.com/watch?v=6x_BcfnWkHY",
+      "sponsored": false
+    }
+  ]
+}

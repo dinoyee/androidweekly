@@ -1,0 +1,168 @@
+{
+  "number": 163,
+  "date": "2015-07-26",
+  "href": "/issues/issue-163",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 RecyclerView 實作拖曳與滑動",
+      "summary": "本文延續前篇，加入格線版面配置、以控制柄啟動拖曳、標示選取的 View，以及自訂滑動動畫。",
+      "url": "https://medium.com/@ipaulpro/drag-and-swipe-with-recyclerview-6a6f0c422efd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Prism 基礎，第 2 篇",
+      "summary": "Mark Allison 繼續介紹 Prism，這是一款全新的 Android 動態主題函式庫。",
+      "url": "https://blog.stylingandroid.com/prism-fundamentals-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升 Gradle 建置效率",
+      "summary": "Saúl Molinero 分享幾個實用的 Gradle 建置技巧。",
+      "url": "http://saulmm.github.io/squeezing-gradle-builds/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "嘿，我的 char[] 呢？",
+      "summary": "Android M preview 2 發布後，有人發現 LeakCanary 在剖析堆積傾印時會崩潰。LeakCanary 原本會從 String 物件的 char 陣列讀取執行緒名稱，但到了 Android M，這個陣列竟然不見了！",
+      "url": "https://corner.squareup.com/2015/07/dude-wheres-my-char.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Glide：Yelp 的 Android 應用程式如何載入圖片",
+      "summary": "Yelp 工程師評估了多種平行下載與處理多張圖片的方案，最後選擇 Glide，因為它兼顧效能、易用性，功能也很完整。",
+      "url": "http://engineeringblog.yelp.com/2015/07/glide-how-yelps-android-app-loads-images.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我對 Android 單元測試的評價",
+      "summary": "Matthias Käppler 認為，到了 2015 年，Android 單元測試依然有問題。情況或許比以前好一些，但幾個根本問題仍然存在。",
+      "url": "https://plus.google.com/+MatthiasK%C3%A4ppler/posts/8sBUyYyRXfn",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Design Support Library 概覽",
+      "summary": "Paul Trebilcox-Ruiz 以圖解方式介紹 Design Support Library 提供的控制項。",
+      "url": "http://code.tutsplus.com/articles/overview-of-the-android-design-support-library--cms-24234",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何測試錶面？",
+      "summary": "Chiu-Ki Chan 設計了一款 Android Wear 錶面，顯示時間時會依當天步數換上不同的貓咪。這樣的錶面該怎麼測？",
+      "url": "http://blog.sqisland.com/2015/07/how-to-test-a-watch-face.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 InstaMaterial 用上 Design Support Library",
+      "summary": "作者更新了 InstaMaterial 原始碼，以 Google 的 Material 支援函式庫提供的 View 取代原本的自訂實作。",
+      "url": "http://frogermcs.github.io/instamaterial-meets-design-support-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "以 TDD 開發 Hacker News 的 Android 用戶端",
+      "summary": "本文及預計推出的後續文章分享幾項實作技巧，介紹如何依循 TDD 流程開發 Hacker News 用戶端。",
+      "url": "http://www.philosophicalhacker.com/2015/07/17/making-a-tdd-based-hackernews-client-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 資料繫結：再見 Presenter，你好 ViewModel！",
+      "summary": "作者借用 Hannes Dorfmann 介紹 Ted Mosby 框架時的圖解，說明如何透過 Google 新提供的 Data Binding 支援，從 MVP 轉向 MVVM。",
+      "url": "http://tech.vg.no/2015/07/17/android-databinding-goodbye-presenter-hello-viewmodel/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "1 週內收到 5+ 份工作邀約！",
+      "summary": "Hired 讓優秀的 Android 開發者在求職時掌握更多主動權。建立個人檔案後，科技公司會在 1 週內主動找上你！你可以事先得知薪資與股權條件，也能自由決定是否接受邀約。感興趣嗎？今天就加入 Hired！",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-q3_15-androidweeklyspons",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "把 FAB 做對",
+      "summary": "UX GDE Taylor Ling 分析幾款採用最新 L 版本的應用程式後，驚訝地發現 FAB 的實作差異很大，連 Google 自家的應用程式也不例外。",
+      "url": "http://androiduiux.com/2015/07/22/make-the-right-fab/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "主導 Peak Android 應用程式的新功能開發，解決用戶端效能與擴充性難題，運用 Android 平台專業知識協助團隊做出設計與工程決策，並改善單元測試與持續整合流程。",
+      "url": "https://peak.workable.com/jobs/88266",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（不限男女）",
+      "summary": "Rheinfabrik 徵才中！公司於 2012 年成立，位於德國 Düsseldorf，專為 iOS 與 Android 開發高品質行動應用程式。自 2015 年起，Rheinfabrik 成為全球領先的飯店搜尋與比價引擎 trivago 的獨家解決方案合作夥伴。",
+      "url": "http://www.rheinfabrik.de/i-love-android.pdf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Booking.com 徵 Android 開發者",
+      "summary": "加入我們，一起讓最棒的旅遊應用程式更好用。Booking.com 是最大的住宿預訂平台，每天有 850 000 筆預訂，許多挑戰等你來解決！",
+      "url": "https://workingatbooking.com/vacancies/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Dart",
+      "summary": "Dart 2.0 加入了名為 Henson 的新模組。這個註解處理器可協助你在不同的 Activity 之間切換。",
+      "url": "https://github.com/f2prateek/dart",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Retroauth",
+      "summary": "以 Retrofit 為基礎的 Android 函式庫，方便處理需要驗證身分的請求。",
+      "url": "https://github.com/Unic8/retroauth",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 BLE 信標指引方向",
+      "summary": "Google 發布了任何人都能使用的 BLE 信標開放格式 Eddystone，拓展信標技術的應用範圍。Eddystone 穩健且易於擴充，支援多種訊框類型以因應不同用途，也支援版本管理，方便加入新功能。",
+      "url": "http://googledevelopers.blogspot.com/2015/07/lighting-way-with-ble-beacons.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "透過 Nearby API 與周遭裝置連線",
+      "summary": "Nearby 提供近距離通訊 API「Nearby Messages」，讓 iOS 與 Android 裝置能探索彼此及附近的信標，並與之通訊。",
+      "url": "http://googledevelopers.blogspot.com/2015/07/connect-with-world-around-you-through.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Smartphone Test Farm",
+      "summary": "透過瀏覽器操控及管理智慧型手機實機。",
+      "url": "https://openstf.github.io/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Android Dialogs 專訪 Richa Khandelwal",
+      "summary": "Chiu-Ki 在 Mountain View 與 Coursera 資深軟體工程師 Richa Khandelwal 聊 Android 和 VIPER。",
+      "url": "https://www.youtube.com/watch?v=VTaguVtvuYI",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "在 Google+ 追蹤我們",
+      "summary": "",
+      "url": "https://plus.google.com/108270462768813988861/posts",
+      "sponsored": false
+    }
+  ]
+}

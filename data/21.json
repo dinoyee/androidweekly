@@ -1,0 +1,91 @@
+{
+  "number": 21,
+  "date": "2012-03-30",
+  "href": "/issues/issue-21",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Maven 開發 Android 應用程式",
+      "summary": "本文介紹如何將 Android 開發流程整合到整體自動化建置環境中。",
+      "url": "http://www.wakaleo.com/blog/302-android-development-with-maven",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "以訊息為基礎的 MVC",
+      "summary": "本文介紹一種實作方式，依 MVC 模式將應用程式碼分為三層，再透過 Android 訊息框架連接檢視層與控制器。",
+      "url": "http://mindtherobot.com/blog/675/android-architecture-message-based-mvc/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Looper 與 Handler 入門",
+      "summary": "本文簡介 Looper 和 Handler 這兩個實用的類別。",
+      "url": "http://mindtherobot.com/blog/159/android-guts-intro-to-loopers-and-handlers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Intent 與 Intent 篩選器",
+      "summary": "這個範例示範如何建立 Intent，針對指定的電話號碼啟動撥號操作。",
+      "url": "http://mobileorchard.com/android-app-development-intents-and-intent-filters/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Active Record",
+      "summary": "適用於 Android 的輕量級資料持久化函式庫。",
+      "url": "http://code.google.com/p/android-active-record/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "適用於 Android 的 Maven 外掛程式",
+      "summary": "一款簡單易用的 Android 開發用 Maven 外掛程式。",
+      "url": "https://github.com/jberkel/maven-android-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Resources",
+      "title": "Phongap",
+      "summary": "PhoneGap 以開放原始碼實作開放標準。開發者與企業可用它製作免費、商業或開放原始碼的行動應用程式，也可以兼具這些性質。",
+      "url": "http://phonegap.com/about",
+      "sponsored": false
+    },
+    {
+      "section": "Resources",
+      "title": "ActiveAndroid",
+      "summary": "ActiveAndroid 採用 Active Record 模式實作 ORM，讓你不必寫任何 SQL 陳述式，就能儲存與讀取 SQLite 資料庫中的紀錄。",
+      "url": "https://www.activeandroid.com/about/",
+      "sponsored": false
+    },
+    {
+      "section": "Resources",
+      "title": "Swappa",
+      "summary": "買賣使用痕跡少的二手 Android 裝置。",
+      "url": "http://swappa.com/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Drive",
+      "summary": "Google Drive 螢幕截圖顯示儲存空間為 2GB，服務預計於 4 月中旬推出。",
+      "url": "http://www.talkandroid.com/102428-leak-google-drive-screenshot-shows-2gb-of-storage-on-tap-for-mid-april/",
+      "sponsored": false
+    },
+    {
+      "section": "Screencasts",
+      "title": "測試驅動開發",
+      "summary": "這段螢幕錄影示範如何以測試驅動開發建立經典的 Hello World 應用程式。",
+      "url": "http://watchlaterapp.com/aikR",
+      "sponsored": false
+    },
+    {
+      "section": "App of the Week",
+      "title": "AirDriod",
+      "summary": "AirDroid 快速又免費，讓你透過網頁瀏覽器，以無線方式管理及操控 Android 裝置。",
+      "url": "https://play.google.com/store/apps/details?id=com.sand.airdroid&feature=search_result#?t=W251bGwsMSwxLDEsImNvbS5zYW5kLmFpcmRyb2lkIl0.",
+      "sponsored": false
+    }
+  ]
+}

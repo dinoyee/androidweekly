@@ -1,0 +1,245 @@
+{
+  "number": 758,
+  "date": "2026-12-20",
+  "href": "/issues/issue-758",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登開發者廣告",
+      "summary": "Android Weekly 提供電子報與社群廣告版位。",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "共用 KMP 建置設定",
+      "summary": "透過 build-logic 慣例外掛，讓多個模組沿用同一套 Gradle 規則。",
+      "url": "https://medium.com/@kmpbits/spec-chassis-convention-plugins-and-build-logic-in-kotlin-multiplatform-kmp-bits-19ab28d41fab?source=rss-7a64779f2182------2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Multiplatform 五週年",
+      "summary": "開發團隊回顧五年歷程，社群分享跨平台應用作品。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 開發者怎麼使用 AI？",
+      "summary": "JetBrains 從 623 位開發者的問卷整理 AI 工具的用途與使用困難。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "把擱置的 App 點子做出來",
+      "summary": "作者介紹如何搭配 KMP、Kotlin Toolchain 與 AI 代理開發跨平台 App。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 AI 代理檢查 Compose 效能",
+      "summary": "官方 Compose 效能技能能協助找出 AI 撰寫程式時容易漏看的掉幀問題。",
+      "url": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 何時回收記憶體？",
+      "summary": "了解以時間觸發垃圾回收時，系統如何權衡運算成本與可釋放的記憶體。",
+      "url": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在裝置上執行生醫 EmbeddingGemma",
+      "summary": "John O’Reilly 將 LiteRT-LM 接進 Compose Multiplatform App，在裝置端執行嵌入模型。",
+      "url": "https://johnoreilly.dev/posts/embeddinggemma-biomed-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "製作 Android 桌面啟動器",
+      "summary": "從處理 Home Intent 到設定主題，逐步用 Compose 做出啟動器。",
+      "url": "https://androidessence.com/building-custom-launcher/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 DroidSim 在 Mac 上執行 Android App",
+      "summary": "作者實測免開模擬器的執行方式，記錄成功與失敗的情境。",
+      "url": "https://retar.app/blog/droidsim-android-app-on-mac",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow 吃掉了本該拋出的錯誤",
+      "summary": "透過 AssertionError 的例子，看 Flow 的 catch 如何隱藏嚴重錯誤。",
+      "url": "https://chetan-garg36.medium.com/my-kotlin-flow-refused-to-crash-and-thats-the-bug-a6e8ace86845",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "trivago 如何整合兩個平台的程式碼",
+      "summary": "團隊分享用 KMP 將 iOS 與 Android App 整合到共用程式碼庫的經驗。",
+      "url": "https://tech.trivago.com/post/2026-12-16-building-one-trivago-how-we-unified-ios-and-android-with-kmp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android 端對端測試經得起重構",
+      "summary": "Touchlab 探討如何驗證使用者看得到的行為，降低測試對內部實作的依賴。",
+      "url": "https://touchlab.co/implementation-agnostic-e2e-testing-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DataStore 單次讀取該用哪個 API？",
+      "summary": "比較 fetchCurrentData() 與 data.first()，說明前者如何省去 Flow 的額外成本。",
+      "url": "https://ardakazanci.com/posts/datastore-fetchcurrentdata-vs-data-first/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "小型 App 的 Baseline Profile 實測",
+      "summary": "作者量測啟動時間，觀察小型 App 加入 Baseline Profile 後的改善幅度。",
+      "url": "https://androidadventures.dev/what-to-expect-from-a-baseline-profile-in-a-small-app-dad2fa8898be",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Caliper APM 行動效能監控",
+      "summary": "可自行架設，單一 Go 執行檔支援 Android、iOS、Flutter 與 React Native。",
+      "url": "https://github.com/caliper-apm/caliper",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AleaKeys 隨機排列鍵盤",
+      "summary": "Android 與 iOS 的 PIN 和密碼鍵盤，每次開啟時重新排列按鍵。",
+      "url": "https://github.com/omerinero/AleaKeys",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-automapper 物件映射工具",
+      "summary": "透過 KSP 在編譯時產生物件與 DTO 轉換程式碼，支援 KMP 且無須反射。",
+      "url": "https://github.com/jacksever/kotlin-automapper",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "在 Apple Silicon Mac 上執行 APK",
+      "summary": "這款開源工具可執行未修改的 APK，也能在 Docker 中以無介面模式供 CI 使用。",
+      "url": "https://apksim.dev/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "codex go 手機端工具",
+      "summary": "將 Codex CLI 帶到 Android 手機，提供裝置端虛擬螢幕自動操作功能。",
+      "url": "https://github.com/chongyangzhang92-hub/codex-go",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Toolchain 0.15 支援 KAR",
+      "summary": "新版支援 Kotlin 2.5 與 KAR 相依套件，並調整快取指令及預設版本。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 推出長期安全支援",
+      "summary": "JetBrains 提供付費訂閱，將特定安全修正回補到較舊的 Kotlin 版本。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "AndroidX 生物辨識函式庫更新",
+      "summary": "AndroidX Biometric 1.4.0 針對 Jetpack Compose 與現代 Android 應用重新設計。",
+      "url": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android CLI 與開發技能更新",
+      "summary": "新增 Compose 預覽、Crashlytics 訊號、效能分析，以及超過 40 項供 AI 代理使用的技能。",
+      "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 2026 年回顧",
+      "summary": "整理應用探索、跨裝置遊戲，以及協助開發者改善品質與營收的新工具。",
+      "url": "https://developer.android.com/blog/posts/notes-from-google-play-2026",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android XR 開發者的眼鏡應用",
+      "summary": "Google 介紹 XR Catalyst 團隊為有線 XR 眼鏡與智慧眼鏡打造的應用。",
+      "url": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "設定 Firebase 費用上限",
+      "summary": "影片示範如何設定支出上限、啟用限制、接收電子郵件提醒及解除上限。",
+      "url": "https://www.youtube.com/watch?v=h1A_Qb0SBAg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何迭代 AI 產生的 App 設計",
+      "summary": "Philipp Lackner 在開發實錄第 4 集展示如何逐步調整 AI 產生的介面。",
+      "url": "https://www.youtube.com/watch?v=q42MijTI2b8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 2.5 新功能導覽",
+      "summary": "JetBrains 介紹依名稱解構與值類別等語言更新。",
+      "url": "https://www.youtube.com/watch?v=MWxndFk6wtI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "實際操作 Android CLI 新指令",
+      "summary": "Android 團隊示範更新後的命令列工具，以及經過評測的官方開發技能。",
+      "url": "https://www.youtube.com/watch?v=8KVg1wWfTVE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase 2026 影音回顧",
+      "summary": "涵蓋電話驗證、Firestore 全文搜尋與 SQL Connect 等更新。",
+      "url": "https://www.youtube.com/watch?v=puDZOIphtcE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play 年度影音回顧",
+      "summary": "開發團隊回顧跨裝置遊戲、應用曝光與 AI 工作流程工具的年度更新。",
+      "url": "https://www.youtube.com/watch?v=Izh5G7xkvkE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "拆解 AI 影片剪輯 App 架構",
+      "summary": "Philipp Lackner 在開發實錄第 5 集說明影片剪輯應用的系統設計。",
+      "url": "https://www.youtube.com/watch?v=P2TpxgP387k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 1.13 穩定版導覽",
+      "summary": "Android 團隊介紹這一版的 Material 3 與格狀版面配置更新。",
+      "url": "https://www.youtube.com/watch?v=tPrcc7s9vxA",
+      "sponsored": false
+    }
+  ]
+}

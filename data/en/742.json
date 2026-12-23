@@ -1,0 +1,259 @@
+{
+  "number": 742,
+  "date": "2026-08-30",
+  "href": "/issues/issue-742",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile debugging: full context, no sampling",
+      "summary": "Debugging mobile apps is weird: intermittent connections, mid-onboarding drop-offs, edge cases on devices you've never tested. bitdrift captures 100% of data, unsampled and in real time, so it’s immediately queryable by engineers and agents. Try bitdrift: mobile observability for the real world.",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Torque Spec: Shared Form State and Validation in KMP",
+      "summary": "KMP Bits builds Composure, a shared form-state library adding typed validation, touch/dirty tracking, and cross-field rules.",
+      "url": "https://medium.com/@kmpbits/torque-spec-shared-form-state-and-validation-in-kmp-kmp-bits-f86bc0dad79f?source=rss-7a64779f2182------2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose & kotlinx.html",
+      "summary": "Jake Wharton uses Molecule to stream live HTML updates from Compose state over WebSockets with kotlinx.html.",
+      "url": "https://jakewharton.com/compose-and-kotlinx-html/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to build a KMP Library using Xcode Cloud",
+      "summary": "Darryl Bayliss explains how to install a JDK via Homebrew so Xcode Cloud can build a KMP library's Gradle build.",
+      "url": "https://darrylbayliss.net/how-to-build-a-kmp-library-using-xcode-cloud/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Consuming SKIE Flows in SwiftUI",
+      "summary": "Gustavo Fão Valvassori shows how SKIE simplifies consuming Kotlin Flows inside SwiftUI views.",
+      "url": "https://touchlab.co/skie-swiftui",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Recompositions That Weren't There!",
+      "summary": "Qamar A Safadi uses memory allocation data to uncover hidden Compose recompositions the Layout Inspector missed, then fixes them.",
+      "url": "https://medium.com/@qamar_safadi/the-recompositions-that-werent-there-d2cf429c47f2?sharedUserId=qamar_safadi",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Turning the page: a real page-curl on iOS with Compose Multiplatform",
+      "summary": "Zeyad Gasser forks Android's pagecurl library to bring a real page-curl animation to iOS with Compose Multiplatform.",
+      "url": "https://medium.com/@zeyad.gasser/turning-the-page-a-real-page-curl-on-ios-with-compose-multiplatform-608ffd4acbdd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Handling Asynchronous Images in Android Screenshot Tests",
+      "summary": "Alex Zhukovich shows how to make screenshot tests deterministic using coil-test fake image loaders or Compose inspection mode.",
+      "url": "https://alexzh.com/handling-asynchronous-images-in-android-screenshot-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Jetpack Compose's New SelectionState API",
+      "summary": "Nav Singh explores Jetpack Compose's new SelectionState API for programmatic, hoisted text selection control.",
+      "url": "https://medium.com/proandroiddev/mastering-jetpack-composes-new-selectionstate-api-13dfa05f49db",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building an Android App by Hand, One Layer at a Time",
+      "summary": "Rifqi M Fahmi rebuilds an Android app from a single .class file, adding javac, kotlinc, and Gradle layers by hand.",
+      "url": "https://rifqimfahmi.dev/blog/building-an-android-app-by-hand-one-layer-at-a-time",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MLKitShowcase",
+      "summary": "A Jetpack Compose showcase app demonstrating ML Kit barcode scanning, text recognition, and document scanning with CameraX.",
+      "url": "https://github.com/iVamsi/MLKitShowcase",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Live-Notifications-Demo",
+      "summary": "A sample app demonstrating Android 16 Live Updates delivery tracking with Notification.ProgressStyle and Jetpack Compose.",
+      "url": "https://github.com/iVamsi/Live-Notifications-Demo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Compose Gradients - Gradients for Android developers",
+      "summary": "A searchable gallery of ready-to-use Jetpack Compose gradients with copyable code for each design.",
+      "url": "https://composegradients.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MBCompass",
+      "summary": "A FOSS Android compass and navigation app with sensor fusion, live tracking, and offline maps, no ads or tracking.",
+      "url": "https://github.com/CompassMB/MBCompass",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ShrinkGuard",
+      "summary": "A Gradle plugin that catches R8 shrinking regressions and lints toxic consumer rules for Kotlin/Android libraries.",
+      "url": "https://github.com/iVamsi/ShrinkGuard",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "arkive",
+      "summary": "A Gradle plugin that turns Compose previews and XML views into a browsable web catalogue of your app's UI.",
+      "url": "https://github.com/infinum/arkive",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndrORM",
+      "summary": "A Kotlin ORM using KSP-generated data classes and a SQL builder, preserving direct control over SQLite queries.",
+      "url": "https://github.com/kawanagare-git/AndrORMProject",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "AAOS SDV - Secure by Design",
+      "summary": "Google details AAOS SDV's security architecture: VM isolation, deny-by-default SELinux, APEX signing, Rust, and DICE-based mesh authentication.",
+      "url": "http://android-developers.googleblog.com/2026/08/aaos-sdv-secure-by-design.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin roadmap",
+      "summary": "JetBrains updates the Kotlin roadmap, adding Wasm stabilization, Swift Export beta, and a unified Kotlin Toolchain entry point.",
+      "url": "https://kotlinlang.org/docs/roadmap.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform 1.12.0 Released",
+      "summary": "JetBrains releases Compose Multiplatform 1.12.0 with an MCP server for AI agents, web font fallback, and a new window/dialog API.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/08/compose-multiplatform-1-12-0/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Elevating app quality: Reducing memory usage and improving device migration",
+      "summary": "Google Play introduces new memory usage thresholds and a Zero-Tap Sign-In requirement for device migration.",
+      "url": "http://android-developers.googleblog.com/2026/08/app-quality-memory-optimization-secure-onboarding.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ensuring Safety in the Generative AI Ecosystem: Protecting Users from Non-Consensual Intimate Content",
+      "summary": "Google Play details its multi-layered defenses and best practices for developers to prevent AI-generated non-consensual intimate content.",
+      "url": "http://android-developers.googleblog.com/2026/08/ensuring-safety-genai-preventing-non-consensual-intimate-content.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "How WhatsApp Upgraded to Secure, Seamless Sign-In for 1 Billion Users with Passkeys",
+      "summary": "Google details how WhatsApp adopted passkeys via Credential Manager API, reaching one billion users with phishing-resistant sign-in.",
+      "url": "http://android-developers.googleblog.com/2026/08/whatsapp-passkeys-secure-sign-in.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Is TDD the next big thing for agentic development on Android?",
+      "summary": "Philipp Lackner tests whether test-driven development improves results for AI agent-based Android app development.",
+      "url": "https://www.youtube.com/watch?v=tIleL7dExPo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "10x faster Android feature module scaffolding with AGENTS.md - Android Studio, Kotlin, Gemini AI",
+      "summary": "Dmitri Chernysh demonstrates using an AGENTS.md file to scaffold Android feature modules ten times faster.",
+      "url": "https://www.youtube.com/watch?v=Iaakg8xgU1s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How your Web colleagues can start using Kotlin within their preferred environment? - Denis Ambatenne",
+      "summary": "Denis Ambatenne demonstrates using Kotlin LSP and Hot Reload to build KMP apps from Cursor.",
+      "url": "https://www.youtube.com/watch?v=yzIoilQB02Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Redefining Machine Learning with Kotlin: A Device First Approach to AI - Michal Harakal",
+      "summary": "Michal Harakal presents SKaiNET, an open-source Kotlin framework bringing on-device machine learning to Kotlin developers.",
+      "url": "https://www.youtube.com/watch?v=uTmCE0SlvSM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "No spoilers, Sherlock! Building a book Q&A using on-device AI - Code, Commit, Deploy, Repeat (S2E1)",
+      "summary": "Firebase livestreams building an offline-capable, spoiler-free book Q&A app using on-device AI and Firestore.",
+      "url": "https://www.youtube.com/watch?v=w12tp0NfAfI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Reflection is Evil - Jeffrey van Gogh",
+      "summary": "Jeffrey van Gogh explains why using Reflection can cause problems in JVM and Kotlin applications.",
+      "url": "https://www.youtube.com/watch?v=bxpmPZOWJOQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#100 - 99 episodes, and everything I got wrong",
+      "summary": "The Developers' Bakery marks its 100th episode, reflecting on five years of open source interviews and welcoming two new co-hosts.",
+      "url": "https://thebakery.dev/100/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Beginner's Guide to Continuous Integration (CI) for Android with GitHub Actions",
+      "summary": "Philipp Lackner shows how to set up GitHub Actions CI for Android, from first pipeline to automated code quality checks.",
+      "url": "https://www.youtube.com/watch?v=WOAchfTm1t4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build Tools API: a stable interface for the Kotlin compiler",
+      "summary": "Wojtek Kalicinski demonstrates the Kotlin Build Tools API for reliably integrating the compiler into custom build systems.",
+      "url": "https://www.youtube.com/watch?v=Jpc4xXTuBeU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Developing Music Creation Apps for Web, Desktop and Android",
+      "summary": "Phil Burk explains building cross-platform, low-latency audio for music apps using Kotlin Multiplatform expect/actual classes.",
+      "url": "https://www.youtube.com/watch?v=WbKUf1CC-fg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Learn GraphQL & Apollo Kotlin in Under 30 Minutes",
+      "summary": "Stevdza-San demonstrates using GraphQL with Apollo Kotlin in an Android project.",
+      "url": "https://www.youtube.com/watch?v=YmaG8O9c-0U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Reverse-Engineering the GREATEST Android Timer in Jetpack Compose",
+      "summary": "sinasamaki rebuilds a striking timer's design and animations in Jetpack Compose using his ChromaDial library.",
+      "url": "https://youtu.be/Tn_ZnFsJ9lE?is=06RVLytYjNgWTD2E",
+      "sponsored": false
+    }
+  ]
+}

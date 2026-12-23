@@ -1,0 +1,182 @@
+{
+  "number": 651,
+  "date": "2024-12-01",
+  "href": "/issues/issue-651",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 小技巧：撰寫 Enum 共用的工具程式碼",
+      "summary": "喜愛列舉型別的 P-Y 分享一個有趣的小技巧。",
+      "url": "https://whtwnd.com/p-y.wtf/entries/Kotlin%20trick%3A%20writing%20shared%20Enum%20utility%20code",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 2.1.0：守衛條件讓 when 更靈活",
+      "summary": "Tom Sabel 探討 Kotlin 2.1 為 when 陳述式帶來眾所期待的改進：守衛條件。",
+      "url": "https://tomsabel.com/kotlin-2-1-0-smarter-when-with-guard-conditions-4541160d67a0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配 Jetpack Compose 使用 Paging3 函式庫的 5 個步驟",
+      "summary": "Anitaa Murthy 介紹分頁函式庫的基本概念，並示範如何在任何使用 Jetpack Compose 的 Android 應用程式中整合分頁功能。",
+      "url": "https://blog.kotlin-academy.com/5-steps-to-use-paging3-library-with-jetpack-compose-6ecbceda6ff9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 GraphicsLayer 提升 Jetpack Compose 的 UI 效果",
+      "summary": "Stefano Natali 探討如何運用圖層進行變換並套用特效。",
+      "url": "https://proandroiddev.com/elevating-your-jetpack-compose-ui-with-graphicslayer-2565bb90fef8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Retrofit 與 KAPT 遷移到 Ktor 與 KSP 的指南",
+      "summary": "Siva Ganesh Kantamani 探討為什麼可能需要從 Retrofit 遷移到 Ktor，以及從 KAPT 遷移到 KSP。",
+      "url": "https://proandroiddev.com/migration-guide-from-retrofit-and-kapt-to-ktor-and-ksp-38c8cd5dc16c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中打造曲線底部列",
+      "summary": "Victor Brandalise 示範如何在 Jetpack Compose 中建立曲線造型的底部列。",
+      "url": "https://victorbrandalise.com/curved-bottom-bar-in-jetpack-compose/?utm_source=rss&utm_medium=rss&utm_campaign=curved-bottom-bar-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一步步做最佳化",
+      "summary": "Romain Guy 以 BlurHash 的一個實作為例，逐步示範最佳化過程。",
+      "url": "https://www.romainguy.dev/posts/2024/optimization-step-by-step/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "資料類別中的函式型別屬性是一種程式碼異味",
+      "summary": "Marcello Galhardo 探討為什麼在資料類別的主建構子中將函式作為屬性，是一種程式碼異味。",
+      "url": "https://marcellogalhardo.dev/posts/function-properties-in-data-classes-are-code-smells/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "現代 Android 開發中的 Koin 與 Dagger Hilt 效能評比（2024）",
+      "summary": "Arnaud Giuliani 測試最新版 Koin（4.0.1-Beta1）的效能，並與 Dagger Hilt（2.52）比較。",
+      "url": "https://proandroiddev.com/benchmarking-koin-vs-dagger-hilt-in-modern-android-development-2024-ff7bb40470df",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KHealth",
+      "summary": "KHealth 是 Kotlin Health 的簡稱，以 Kotlin Multiplatform 簡單封裝 Android 的 Health Connect 與 Apple 的 HealthKit API。",
+      "url": "https://github.com/shubhamsinghshubham777/KHealth",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "constraints-explorer",
+      "summary": "這款輕量工具能幫你了解 Compose 的版面限制如何影響可組合函式，並協助除錯。它專為預覽設計，可讓你互動調整限制條件。",
+      "url": "https://github.com/zach-klippenstein/constraints-explorer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "svg-to-compose",
+      "summary": "提供命令列工具與 Gradle 外掛程式，可將 SVG 轉換為 Android Jetpack Compose 圖示。",
+      "url": "https://github.com/rafaeltonholo/svg-to-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "surface-duo-compose-sdk",
+      "summary": "這個程式碼儲存庫收錄以 Jetpack Compose 打造的元件，適用於 Microsoft Surface Duo 及其他大螢幕與摺疊裝置。",
+      "url": "https://github.com/microsoft/surface-duo-compose-sdk",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "認識 Google Developer Program 進階會員方案",
+      "summary": "Google Developer Program 進階會員方案提供量身打造的服務，在學習、建置與部署各階段協助開發者。",
+      "url": "https://developers.googleblog.com/en/introducing-the-google-developer-program-premium/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Kotlin 解 Advent of Code 2024 謎題，贏取獎品",
+      "summary": "不論你是初學者，還是想挑戰好奇已久的 Kotlin 進階功能，Advent of Code 都是磨練 Kotlin 技巧的好機會。",
+      "url": "https://blog.jetbrains.com/kotlin/2024/11/advent-of-code-2024-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 2.1.0 發布",
+      "summary": "Kotlin 2.1.0 已推出，帶來新的語言功能、工具更新、效能改進與重要修正。",
+      "url": "https://blog.jetbrains.com/kotlin/2024/11/kotlin-2-1-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "DevFest Venezia 2024",
+      "summary": "收錄 DevFest Venezia 2024 全部演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PL0bBHyAilexzEp0nhpD4IT12OiPXSlDW4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 打造遊戲（Kotlin Multiplatform）",
+      "summary": "使用 Kotlin Multiplatform 與 Jetpack Compose 打造遊戲。",
+      "url": "https://www.youtube.com/watch?v=LXZw2RyV06s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與語言演進團隊一起看 Kotlin 2.1 直播",
+      "summary": "JetBrains 的 Kotlin 團隊正專注於開發新功能，持續改進語言。這場直播將介紹 Kotlin 2.1 的多項更新。",
+      "url": "https://www.youtube.com/watch?v=jlgRcpVRqEo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "效能工具的使用原則",
+      "summary": "Chet、Romain 與 Tor 訪問 Shai Barack，聊聊 Android 平台團隊如何研究效能、掌握系統健康狀態，以及「系統健康」究竟是什麼。",
+      "url": "https://www.youtube.com/watch?v=bvXWQ2NidmQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 在應用程式中整合 Firebase Realtime Database",
+      "summary": "Daniel Atitienei 示範如何使用 Firebase Realtime Database 讀取、寫入及更新文件。",
+      "url": "https://www.youtube.com/watch?v=9dODKQhGPm0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何監測真正的網際網路連線狀態",
+      "summary": "Philipp Lackner 示範如何在 Android 上監測裝置是否真的能連上網際網路，並在斷線或恢復連線時即時取得狀態變化。",
+      "url": "https://www.youtube.com/watch?v=wvDPG2iQ-OE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "裁切與遮罩",
+      "summary": "裁切或遮蔽部分內容能創造討喜的 UI 效果，也是開發自訂 UI 元件時的常見需求。",
+      "url": "https://www.youtube.com/watch?v=rdS4A2YFBHA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "每個人都需要一份專案起始範本",
+      "summary": "每個人都需要一份專案起始範本！本集也訪問 JetBrains 的 Márton Braun，聊聊他們的新建置與設定工具 Amper。",
+      "url": "https://fragmentedpodcast.com/episodes/252/",
+      "sponsored": false
+    }
+  ]
+}

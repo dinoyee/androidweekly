@@ -1,0 +1,203 @@
+{
+  "number": 474,
+  "date": "2021-07-11",
+  "href": "/issues/issue-474",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation in multi module Compose UI project + Hilt",
+      "summary": "Google released the navigation component for Compose and it has its shortcomings, especially with multi-modular applications, and FunkyMuse shares some solutions.",
+      "url": "https://funkymuse.dev/posts/compose_hilt_mm/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose architecture: MVVM or MVI with Flow?",
+      "summary": "Catalin Ghita considers which MV* patterns to apply to Compose UI implementations.",
+      "url": "https://codingtroops.com/android/compose-architecture-part-1-mvvm-or-mvi-architecture-with-flow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "$500 App Store Optimization MAKEOVER",
+      "summary": "The #1 Most Reviewed App Marketing Agency is offering 65% off their ASO service for Android Weekly readers ONLY. The Apptuitive team will be shipping complete ASO growth audits on a first come first serve basis for ONE week. 🚀",
+      "url": "https://docs.google.com/document/d/1vsEAWVRZhBGauGKkSUHZwF3GK7fgb_Q-qkRxsmLe9Xg/edit?usp=sharing",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NavigationRailView",
+      "summary": "In this article, Nav Singh writes about NavigationRailView which hits the stable channel in Material Design Components version 1.4.0",
+      "url": "https://navczydev.medium.com/navigationrailview-materialdesign-1-4-0-stable-6054ecc46eca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using StateFlow over LiveData for end-to-end operations",
+      "summary": "Tony Kazanjian shows why using StateFlow and Flows can be a flexible and performant solution for observing data in all areas of your application.",
+      "url": "https://bignerdranch.com/blog/using-stateflow-over-livedata-for-end-to-end-operations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Multimedia Operations for Android using FFmpeg",
+      "summary": "Ashwin Vavaliya shows the value of using FFmpeg libraries in your app for a variety of multimedia processing needs.",
+      "url": "https://medium.com/simform-engineering/multimedia-operations-for-android-using-ffmpeg-78f1fb480a83",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Instagram-like particles animation using Jetpack Compose",
+      "summary": "In this article, Andrei Belous develops an Instagram-like emoji reactions animation.",
+      "url": "https://andreytzkt.medium.com/instagram-like-particles-animation-using-jetpack-compose-9cef387884a2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reactive Streams on Kotlin: SharedFlow and StateFlow",
+      "summary": "In this tutorial by Ricardo Costeira, you’ll learn about reactive streams in Kotlin and build an app using two types of streams: SharedFlow and StateFlow.",
+      "url": "https://www.raywenderlich.com/22030171-reactive-streams-on-kotlin-sharedflow-and-stateflow",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How To Securely Build and Sign Your Android App With GitHub Actions",
+      "summary": "Kennay Kermani shows how to implement automated release signing without uploading your KeyStore file to your repository.",
+      "url": "https://proandroiddev.com/how-to-securely-build-and-sign-your-android-app-with-github-actions-ad5323452ce",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin flow: Nesting vs Chaining",
+      "summary": "Vasya Drobushkov demonstrates how reactive streams are not only about chaining but also about nesting. Find out what they are, what are the differences, and why it matters.",
+      "url": "https://krossovochkin.com/posts/2021_07_08_kotlin_flow_nesting_vs_chaining/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Automotive OS on a Tablet",
+      "summary": "Al Sutton announces the availability of a set of build instructions and prebuilt-images which will allow developers to run Android Automotive OS 11 (AAOS), and test their apps, on a Samsung Galaxy Tab S5e.",
+      "url": "https://medium.com/snapp-automotive/android-automotive-os-on-a-tablet-f805beb20f96",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose: UI Screenshot Testing",
+      "summary": "In this post, Mark Allison looks at how we can test animations in Compose using UI screenshots.",
+      "url": "https://blog.stylingandroid.com/compose-ui-snapshot-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TransformationLayout",
+      "summary": "Transform into a different view or activity using morphing animations",
+      "url": "https://github.com/skydoves/transformationlayout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "create-compose-app",
+      "summary": "A tool that gives you a massive head start when building Compose based apps. It saves you from time-consuming setup and configuration",
+      "url": "https://github.com/theapache64/create-compose-app",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "surface-duo-window-manager-samples",
+      "summary": "Android samples built using Jetpack Window Manager for foldable and dual-screen devices like Microsoft Surface Duo.",
+      "url": "https://github.com/microsoft/surface-duo-window-manager-samples",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "BubbleTabBar",
+      "summary": "BubbleTabBar is bottom navigation bar with customizable bubble like tabs",
+      "url": "https://github.com/akshay2211/BubbleTabBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DashedView",
+      "summary": "The easiest way to create a dashed or striped background on Android",
+      "url": "https://github.com/MackHartley/DashedView",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "TensorFlow Hub for Real World Impact",
+      "summary": "TensorFlow Hub is an open repository of pre-trained machine learning models ready for fine-tuning and deployable anywhere, from servers to mobile devices, microcontrollers, and browsers.",
+      "url": "https://blog.tensorflow.org/2021/07/tensorflow-hub-for-real-world-impact.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Optimize your app using the Firebase SDK and Android App Bundles",
+      "summary": "As of the 28.0.0 release of the Firebase BoM, you can now use Firebase SDKs in feature modules of your app, not just your base module!",
+      "url": "https://firebase.googleblog.com/2021/07/android-sdk-feature-modules.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play services discontinuing updates for Jelly Bean",
+      "summary": "Google announces that it's deprecating support for JB in future releases of Google Play services.",
+      "url": "https://android-developers.googleblog.com/2021/07/google-play-services-discontinuing-jelly-bean.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing Android’s updateable, fully integrated ML inference stack",
+      "summary": "To help solve problems with deploying ML stacks in an app, Google has built the Android ML Platform - an updateable, fully integrated ML inference stack.",
+      "url": "https://android-developers.googleblog.com/2021/07/announcing-androids-updateable-fully.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Adopting Jetpack Compose",
+      "summary": "In this talk Joe Birch explores how we can use Jetpack Compose in our existing Android classes, allowing you to incrementally adopt compose into existing applications and start using it in your projects right away!",
+      "url": "https://www.youtube.com/watch?v=HLYGFbm26yo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Lists 2021",
+      "summary": "In this episode of Standard Library Safari, learn all about lists!",
+      "url": "https://www.youtube.com/watch?v=CDWy16UDeLQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin News June 2021",
+      "summary": "This episode is dedicated to the release of Kotlin 1.5.20, the new Java-to-Kotlin migration guide, the IDE Performance blog post series, Jetpack Compose for Desktop, context receivers, and updates to the Kotlin public roadmap.",
+      "url": "https://www.youtube.com/watch?v=Qqd1zGNlMbI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Testing",
+      "summary": "In this episode, Romain and Tor are joined by Adarsh Fernando, Arif Sukoco and Yahan Zhou from the Android Studio team, covering the recent improvements to support for testing.",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-169-testing",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android and Play at Google for Games Developer Summit 2021",
+      "summary": "Playlist of all the videos for the virtual #GoogleforGames Dev Summit 2021",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc_ft4KzJnoWiihgFNvs_prV",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking Kotlin: Kotlin at DoorDash",
+      "summary": "Matt Anger, Senior Staff Engineer at DoorDash, walks us through how they have embraced Kotlin on Android, their server-side backend services, migrating away from their previous monolithic implementation, and going all in with Kotlin as DoorDash’s language of choice.",
+      "url": "https://www.youtube.com/watch?v=XTeEIJ170KE",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "number": 525,
+  "date": "2022-07-03",
+  "href": "/issues/issue-525",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Writing Paparazzi tests for your Kotlin Multiplatform projects",
+      "summary": "Harsh Shandilya shares a workaround for getting Paparazzi UI tests to work with KMP projects.",
+      "url": "https://msfjarvis.dev/posts/writing-paparazzi-tests-for-your-kotlin-multiplatform-projects/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Move Faster With Mobile-First Visibility",
+      "summary": "If you struggle to answer key performance, stability, and health questions about your mobile app, then you have a mobile data problem. Join this webinar to learn how mobile-first visibility can accelerate your feature velocity and significantly reduce your issue remediation timelines.",
+      "url": "https://go.embrace.io/WBNR-The-10-Fundamentals-of-Mobile-First-Visibility_1GET.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-7-3",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to add opt-in compiler argument in build.gradle?",
+      "summary": "Some APIs want you to specify @OptIn() annotation in order to use them. Vincent Tsen shows how to add an opt-in compiler argument in your build.gradle file.",
+      "url": "https://dev.to/vtsen/how-to-add-opt-in-compiler-argument-in-buildgradle-jb3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improving shared architecture for a KMP, Compose and SwiftUI app",
+      "summary": "Marco Gomiero continues updating his Kotlin Multiplatform app by making changes to Use Cases that work cleanly on both iOS & Android.",
+      "url": "https://www.marcogomiero.com/posts/2022/improved-kmm-shared-app-arch/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scalable Apple silicon in the cloud, for iOS CI/CD",
+      "summary": "Accelerate your transition to Apple Silicon through our fully virtualized, scalable M1 compute options, and build and test faster than ever.",
+      "url": "https://www.bitrise.io/why/technologies/virtualized-m1-environment?utm_source=sponsorship&utm_medium=cpc&utm_campaign=androidweekly_m1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rule Based Validation Library in Android",
+      "summary": "Mustafa Yiğit wrote a very flexible and manageable rule-based validation library for all inputs. Here he explains how it's built and how to use it.",
+      "url": "https://blog.kotlin-academy.com/validator-rule-based-validation-library-in-android-2058e8d6c27?gi=91ff2249a8b2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "No emulator needed for screenshot tests of Compose",
+      "summary": "David Vávra shows how to integrate Showkase and Paparazzi libraries to create screenshot tests for all your Compose @Preview-annotated methods, including dark mode & 1.5 font scale.",
+      "url": "https://proandroiddev.com/no-emulator-needed-for-screenshot-tests-of-compose-previews-on-ci-d292fa0eb26e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mock Interview Techniques for Tech Job Searchers",
+      "summary": "Boost your chance of landing a dream job by learning what a coding mock interview is, how to prepare, where to find questions and how to evaluate yourself in this article by Lea Marolt Sonnenschein.",
+      "url": "https://www.raywenderlich.com/34421990-mock-interview-techniques-for-tech-job-searchers",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Stability Explained",
+      "summary": "Ben Trengrove takes a look at what Compose stability actually means, how to debug it and if you even should worry about it.",
+      "url": "https://medium.com/androiddevelopers/jetpack-compose-stability-explained-79c10db270c8?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Customizing AnimatedContent in Jetpack Compose",
+      "summary": "Rebecca Franks teaches how to use AnimatedContent for more custom transitions between different types of content.",
+      "url": "https://medium.com/androiddevelopers/customizing-animatedcontent-in-jetpack-compose-629c67b45894?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Get String resources in Jetpack Compose Tests",
+      "summary": "Alex Zhukovich explores different test rules which allow us to test Jetpack Compose code and how can we get access to string resources in test cases.",
+      "url": "https://alexzh.com/get-string-resources-in-jetpack-compose-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animation in Jetpack Compose",
+      "summary": "James Shvarts provides a foundational overview of Compose Animation APIs to help you choose most suitable API depending on your animation needs.",
+      "url": "https://www.valueof.io/blog/animation-compose-api-summary",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating to the new coroutines 1.6 test APIs",
+      "summary": "Marton Braun writes about migrating to the new Kotlin coroutines 1.6 test APIs from the old ones.",
+      "url": "https://medium.com/androiddevelopers/migrating-to-the-new-coroutines-1-6-test-apis-b99f7fc47774",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a job post & reach over 70k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Mid / Senior Android Developer (United Kingdom)",
+      "summary": "We are looking for passionate Android Developers to build award-winning extraordinary apps.",
+      "url": "https://www.mkodo.com/s/careers/spec/android-developer?assetid=000740",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Orbitary",
+      "summary": "Jetpack Compose animation library that allows you to implement animations such as shared element transition.",
+      "url": "https://github.com/skydoves/Orbitary",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "validator",
+      "summary": "Notify type based validation for input fields.",
+      "url": "https://github.com/mustafayigitt/validator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "permission-flow-android",
+      "summary": "Know about real-time state of a Android app Permissions with Kotlin Flow APIs",
+      "url": "https://github.com/PatilShreyas/permission-flow-android",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Independent versioning of Jetpack Compose libraries",
+      "summary": "Starting now, the various Jetpack Compose libraries will move to independent versioning schemes, allowing library sub-groups to follow their own release cycles.",
+      "url": "https://android-developers.googleblog.com/2022/06/independent-versioning-of-Jetpack-Compose-libraries.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin DataFrame Preview",
+      "summary": "JetBrains introduces Kotlin DataFrame – a modern, typesafe, idiomatic library for working with flat or hierarchical data frames, seamlessly interoperable with Kotlin collections and data structures.",
+      "url": "https://blog.jetbrains.com/kotlin/2022/06/kotlin-dataframe-library-preview/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Benchmarks of new K2 compiler in Kotlin 1.7.0",
+      "summary": "The Kotlin К2 compiler has made it to Alpha on JVM and JetBrains is sharing benchmarks that show a 2x performance boost on internal projects.",
+      "url": "https://kotlinlang.org/docs/whatsnew17.html#new-kotlin-k2-compiler-for-the-jvm-in-alpha",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Animating Vector Drawables with our friend Mark Allison",
+      "summary": "Ivan Morgillo and Sebastiano Poggi hang out with Mark Allison to discuss animating vector drawables on Android.",
+      "url": "https://www.youtube.com/watch?v=RliUV9lk12s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Android by Nav Singh",
+      "summary": "Dive into the new things that Android 13 brings us with Nav Singh",
+      "url": "https://www.youtube.com/watch?v=p983TPxEC8k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Lottie with Gabriel Peal",
+      "summary": "Nicola Corti chats with Gabriel Peal, maintainer of Lottie Android, to talk about this project.",
+      "url": "https://thebakery.dev/37/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "UI Screenshot Testing with Paparazzi and John Rodriguez",
+      "summary": "In this episode, Donn and Kaushik talk to John Rodriguez about the Paparazzi library which allows you to perform UI screenshot testing on Android without emulators or physical devices.",
+      "url": "https://fragmentedpodcast.com/episodes/233/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Turbocharging Kotlin: Arrow Analysis, Optics & Meta",
+      "summary": "Hadi & Seb chat with Raul, Simon, and Alejandro to learn how Arrow adds functional paradigms and safety to Kotlin, and how it aims to influence the future of the language.",
+      "url": "https://www.youtube.com/watch?v=tX4nLqcW2JA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Hide & Protect API Keys in Your Android App",
+      "summary": "To make sure only you can access your app's API keys, you need to follow some guidelines. In this video, Philipp Lackner shows you what these are.",
+      "url": "https://www.youtube.com/watch?v=-2ckvIzs0nU",
+      "sponsored": false
+    }
+  ]
+}

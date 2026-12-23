@@ -1,0 +1,182 @@
+{
+  "number": 723,
+  "date": "2026-04-19",
+  "href": "/issues/issue-723",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform Observability with Kotzilla SDK",
+      "summary": "Miguel Valdes Faura shows how to add unified crash reporting and app vitals across Android, iOS, Desktop and Web in a CMP project using Kotzilla SDK.",
+      "url": "https://medium.com/kotzilla/kotlin-multiplatform-observability-with-kotzilla-sdk-and-the-kotlinconf-app-170fcdc80845",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unlocking Koin Compile Safety",
+      "summary": "Arnaud Giuliani released the new Koin Compiler Plugin and also wrote an article going over in depth all the new possible features.",
+      "url": "https://blog.insert-koin.io/unlocking-koin-compile-safety-6278840ab171",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Practical Guide to Gemini Nano On-Device AI",
+      "summary": "Yassine Beldi walks through integrating Gemini Nano via ML Kit and shows a coordinator pattern for routing between on-device and cloud inference.",
+      "url": "https://medium.com/@Y4583L/supercharge-your-android-app-with-on-device-ai-a-practical-guide-to-gemini-nano-d9f6cccb39e6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scope of ViewModels in Compose Navigation 3",
+      "summary": "Domen Lanišnik explains how ViewModel scoping differs in Navigation 3 vs Navigation 2, and how to restore per-entry scoping with a lifecycle add-on library.",
+      "url": "https://medium.com/@domen.lanisnik/scope-of-viewmodels-in-compose-navigation-3-fb0de3aa84e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile Breaks Differently",
+      "summary": "Anup Cowkur examines how mobile observability fundamentally differs from backend.",
+      "url": "https://blog.measure.sh/p/mobile-breaks-differently",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Made in Compose: Airbnb Month Picker Dial",
+      "summary": "sinasamaki walks through recreating Airbnb's delightful month picker dial using the ChromaDial library in Jetpack Compose.",
+      "url": "https://www.sinasamaki.com/made-in-compose-airbnb-month-picker-dial/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Mobile Engineer - KMP (Remote (Spain/Portugal/Germany/UK))",
+      "summary": "At Yazio, our product squads drive our mission to help people live healthier lives. We’re looking for a product-minded Senior Mobile Engineer to build impactful features for millions. You’ll work closely with Product, Engineering, and Design, using Kotlin Multiplatform to deliver for iOS & Android.",
+      "url": "https://www.yazio.com/de/open-positions?ashby_jid=e73a1b14-08a5-4691-8def-29d2480a0635",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Halogen",
+      "summary": "A Compose Multiplatform library that generates complete Material 3 themes at runtime from natural language prompts.",
+      "url": "https://github.com/himattm/halogen",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Skills MCP",
+      "summary": "An MCP server that wraps Google's android/skills, letting any MCP-capable AI coding assistant access Android development guidance without copy-pasting.",
+      "url": "https://github.com/skydoves/android-skills-mcp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FinalRun Agent",
+      "summary": "An AI-driven CLI that tests Android and iOS apps using plain-English YAML specs, controlling the emulator like an AI agent and producing pass/fail reports with video logs.",
+      "url": "https://github.com/final-run/finalrun-agent",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "holo",
+      "summary": "A terminal UI for Android that lets developers manage app data, browse logs, run SQL queries, record Perfetto traces, and control devices without leaving the terminal.",
+      "url": "https://github.com/measure-sh/holo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "App Screenshot Generator Skill",
+      "summary": "A reusable agent skill that automates creating polished Google Play screenshot sets and feature graphics without manual design work.",
+      "url": "https://github.com/abhishekdubey331/google-play-screenshot-skill",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shader Animation CMP",
+      "summary": "A Compose Multiplatform demo with 24 shader effects across Android, iOS, desktop, and web using a Kotlin expect/actual abstraction.",
+      "url": "https://github.com/Coding-Meet/Shader-Animation-CMP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Skills",
+      "summary": "Official Google repository of AI-optimised, modular Android development instructions and resources for LLM-based agents.",
+      "url": "https://github.com/android/skills",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Material 3 Skill",
+      "summary": "A Claude Code skill for implementing Google's Material Design 3 system, covering 30+ Compose components, theming, and an MD3 compliance audit mode.",
+      "url": "https://github.com/hamen/material-3-skill",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The Fourth Beta of Android 17",
+      "summary": "Google releases Android 17 Beta 4, the last scheduled beta, marking a critical milestone for app compatibility and platform stability testing.",
+      "url": "http://android-developers.googleblog.com/2026/04/the-fourth-beta-of-android-17.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Test Multi-Device Interactions with the Android Emulator",
+      "summary": "Google announces a new Android Emulator networking stack enabling zero-configuration peer-to-peer connectivity between AVDs without complex port forwarding.",
+      "url": "http://android-developers.googleblog.com/2026/04/Test-Multi-Device-Interactions-with-the-Android-Emulator.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Get Ready for Google I/O: Livestream Schedule Revealed",
+      "summary": "Google announces the Google I/O 2026 schedule for May 19–20, with keynotes covering AI, Android, Chrome, and Cloud development.",
+      "url": "http://android-developers.googleblog.com/2026/04/get-ready-for-google-io-livestream-schedule-revealed.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android CLI and Skills: Build Android apps 3x faster using any agent",
+      "summary": "Google introduces Android CLI, Android skills, and the Android Knowledge Base to improve agentic Android development workflows outside of Android Studio.",
+      "url": "http://android-developers.googleblog.com/2026/04/build-android-apps-3x-faster-using-any-agent.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Boosting user privacy and business protection with updated Play policies",
+      "summary": "Google announces new Play policy updates including a privacy-friendly Contact Picker API and location permission changes, with October 2026 enforcement deadlines.",
+      "url": "http://android-developers.googleblog.com/2026/04/giving-users-clearer-choice-and-everyone-a-safer-more-trusted-app-ecosystem.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Experimental hybrid inference and new Gemini models for Android",
+      "summary": "Google announces experimental hybrid inference for Android, routing between on-device Gemini Nano and cloud-hosted Gemini models via a unified Firebase API.",
+      "url": "http://android-developers.googleblog.com/2026/04/Hybrid-inference-and-new-AI-models-are-coming-to-Android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The key tool of 10x developers isn't what you think",
+      "summary": "Marcin Moskała covers the IntelliJ/Android Studio productivity tool that dramatically speeds up development workflows.",
+      "url": "https://www.youtube.com/watch?v=gM9qyerFyhs",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "mDevCamp: Top Android devs coming to Prague",
+      "summary": "KMP, Compose, custom UI, shaders & more. Hear Márton Braun (JetBrains), Arkadii Ivanov (xAI), Sinasamaki & others. June 3 workshops, June 4 conference. Festival vibe all day. Get your limited Community Ticket for June 4 (179 € + VAT).",
+      "url": "https://ti.to/mdevcamp/2026/with/ijb-ms5y83a",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "15 Things to Do at KotlinConf’26",
+      "summary": "Getting ready for KotlinConf’26? Check out this practical guide with 15 tips for before, during, and after the conference to make the most of your experience.",
+      "url": "https://kotl.in/v70u66",
+      "sponsored": false
+    }
+  ]
+}

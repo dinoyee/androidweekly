@@ -1,0 +1,203 @@
+{
+  "number": 413,
+  "date": "2020-05-10",
+  "href": "/issues/issue-413",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 並行框架被高估了",
+      "summary": "Vasiliy Zukanov 在續篇示範如何不靠框架，寫出邏輯複雜卻清晰的並行程式碼，也回應了讀者對複雜情境與這種做法可行性的疑問。",
+      "url": "https://www.techyourchance.com/concurrency-frameworks-overrated-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自訂底部面板的圓角",
+      "summary": "Bryan Herbst 最近為了讓底部面板正確顯示圓角而費了一番工夫，因此整理出這份形狀設定指南。",
+      "url": "https://bryanherbst.com/2020/05/04/bottom-sheet-corners/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Bitrise 加快 Android App 的建置與維運",
+      "summary": "從 Android 專屬方案到完整的跨平台支援，Bitrise 用單一、易用的服務簡化你的開發流程。無論你使用 Kotlin、React Native 或其他框架，都能用上 Bitrise。立即註冊免費試用！",
+      "url": "https://www.bitrise.io/features/android-features?utm_source=sponsorship_newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweeklyQ22020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "還原 RecyclerView 的捲動位置",
+      "summary": "Florina Muntenescu 介紹 RecyclerView 的新 API，讓 Adapter 能等到準備就緒才還原版面配置，並說明其用法與運作原理。",
+      "url": "https://medium.com/androiddevelopers/restore-recyclerview-scroll-position-a8fbdc9a9334",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Stream 在幾小時內部署 Android 聊天功能",
+      "summary": "Stream 的 Android Java 與 Kotlin 聊天 SDK 簡單易用，讓你在幾小時內就能建好 Android 即時聊天功能，無須耗費數月。立即免費試用 Stream 的聊天 API 與 SDK 元件，看看它如何為超過 500 million 名終端使用者提供動態消息與聊天服務。",
+      "url": "https://getstream.io/tutorials/android-chat/?utm_campaign=android_weekly&utm_medium=promoted_newsletter&utm_source=androidweekly_promoted#java",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 中表達可為 null 的參數之間的關係",
+      "summary": "Stuart Kent 介紹當函式中可為 null 的參數彼此相關時，如何確保使用安全。",
+      "url": "https://www.stkent.com/2020/05/07/expressing-relationships-between-nullable-parameters-in-kotlin.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用樣式重構 Android 主題",
+      "summary": "系列第 2 篇中，Ataul Munim 示範如何將樣式宣告移入主題，藉由預設樣式省去多餘設定。",
+      "url": "https://medium.com/monzo-bank/refactoring-android-themes-with-style-default-styles-a25a9e0e4c69",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 條件判斷：when 與 if",
+      "summary": "Dave Leeds 以圖解介紹 Kotlin 的 when 與 if。",
+      "url": "https://typealias.com/start/kotlin-conditionals/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解析 Biometric Prompt：指紋與臉部解鎖",
+      "summary": "Sam Edwards 並排比較 Pixel 4、Pixel 3 與 API 26 模擬器的生物辨識提示畫面，呈現不同裝置、硬體與 builder 設定下的顯示差異。",
+      "url": "https://handstandsam.com/2020/05/07/unlocking-biometric-prompt-fingerprint-face-unlock/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Shape: ShapeAppearance",
+      "summary": "Material Design 2.0 的基礎之一，是透過自訂形狀強化 App 的品牌識別。Mark Allison 在這個短篇系列深入探討 Material Shape 的細部用法。",
+      "url": "https://blog.stylingandroid.com/material-shape-shapeappearance/?utm_source=feedly&utm_medium=rss&utm_campaign=material-shape-shapeappearance",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow 相較於 RxJava 的優點",
+      "summary": "Antoni Castejón García 熟悉用 RxJava 處理反應式資料流，最近也發現改用 Kotlin Coroutines 的 Flow 有哪些好處。",
+      "url": "https://proandroiddev.com/kotlin-flow-benefits-over-rxjava-b220658f1a92",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 GitHub Actions 為 Android 建立持續整合與交付流程",
+      "summary": "Joe Birch 示範如何用當時推出不久的 GitHub Actions，為 GitHub 儲存庫設定持續整合。",
+      "url": "https://overflow.buffer.com/2020/05/07/using-github-actions-for-android-continuous-integration-and-delivery/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines 與執行緒基礎",
+      "summary": "Animesh Roy 透過簡單的 Android 實例，講解執行緒、背景處理與 Kotlin 協程的基礎概念。",
+      "url": "https://proandroiddev.com/kotlin-coroutines-and-threading-fundamentals-9fd0130437ae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "處理 HTTP 回應中的成功資料與失敗資訊",
+      "summary": "Jaewoong Eum 示範如何用新的 Sandwich 函式庫建構網路層，處理成功與失敗回應中的資料。",
+      "url": "https://medium.com/@skydoves/handling-network-http-response-of-success-data-and-failure-for-your-android-project-using-sandwich-36db824bd82d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用最簡單的方式製作 Twitter 啟動畫面",
+      "summary": "Waseef Akhtar 示範如何用最新版 MotionLayout 製作動態啟動畫面。",
+      "url": "https://proandroiddev.com/android-motionlayout-twitter-splash-screen-b5755ed56ee8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握可自訂的 App 發布方式",
+      "summary": "Wojtek Kaliciński 說明如何將 App 模組化，並運用 Android App Bundles 的條件式發布功能。",
+      "url": "https://medium.com/androiddevelopers/navigating-your-way-around-customizable-delivery-e7a882390aa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "何時該用 Google Play 的 Internal App Sharing 或 Firebase App Distribution？",
+      "summary": "Android 開發者有兩種內部發布 App 的選擇。Peter-John Welcome 探討兩者，幫你判斷哪一種更符合需求。",
+      "url": "https://proandroiddev.com/when-to-use-internal-sharing-on-google-play-or-firebase-app-distribution-3b244d4590ca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Clean Dagger",
+      "summary": "Danny Preussler 的 Android 相依性注入實務指南。",
+      "url": "https://proandroiddev.com/clean-dagger-f248eda5790b",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "你對 Android 著迷、熱愛 Kotlin，想透過多種社群功能串連數百萬名使用者，鼓勵他們持續健身嗎？加入我們的國際團隊，一起規劃使用者互動方式，打造最佳 App 體驗。",
+      "url": "https://www.runtastic.com/career/job/?job=341510&no-cache=1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Instant-Weather",
+      "summary": "這款 Android 天氣 App 採用 MVVM 模式，以 Retrofit2、LiveData、ViewModel、Coroutines、Room、Navigation Components、Data Binding 及其他 Android Jetpack 函式庫實作。",
+      "url": "https://github.com/mayokunthefirst/Instant-Weather",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Sandwich",
+      "summary": "輕量級 Android 網路回應 API，提供轉換用的擴充函式，方便處理資料與錯誤回應。",
+      "url": "https://github.com/skydoves/sandwich",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "COVID-19-app-Android-BETA",
+      "summary": "英國 NHS 已釋出 NHS COVID-19 Android App 的 Beta 版原始碼。",
+      "url": "https://github.com/nhsx/COVID-19-app-Android-BETA",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GeckoView",
+      "summary": "Mozilla 推出的 GeckoView 可完整取代 Android 的 WebView。",
+      "url": "https://mozilla.github.io/geckoview/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "根據你的意見改善更新流程",
+      "summary": "Google 聽到了大家的改進建議，也了解到開發者遇到的挫折，並說明正採取哪些措施改善 Google Play 開發者網站與相關流程。",
+      "url": "https://android-developers.googleblog.com/2019/04/improving-update-process-with-your.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 11 Beta 發表會：2020 年 6 月 3 日",
+      "summary": "跟著 Google 一起揭曉下一版 Android 11 的新功能，以及協助開發者充分運用現代 Android 開發方式的最新消息。",
+      "url": "https://developer.android.com/android11",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 程式語言",
+      "summary": "Donn Felker 的 Kotlin 程式語言課程包含超過 9 小時的內容、130 多堂課，100% 免費。感謝 Donn 將課程開放給所有人！",
+      "url": "https://caster.io/courses/kotlin-programming-language",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "行動開發者如何跟上最新動態？",
+      "summary": "談到軟體開發者的職涯建議，如何跟上最新動態一直是最常見的問題之一。Nate Ebel 整理近期問答，分享行動開發者，尤其是 Android 開發者，可以如何掌握新知。",
+      "url": "https://www.youtube.com/watch?v=BvOn4fAIS34",
+      "sponsored": false
+    }
+  ]
+}

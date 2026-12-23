@@ -1,0 +1,203 @@
+{
+  "number": 233,
+  "date": "2016-11-27",
+  "href": "/issues/issue-233",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Mockito 測試非同步 RxJava 程式碼",
+      "summary": "Fabio Collini 示範如何搭配 Mockito 和幾個 RxJava 工具類別，測試非同步程式碼。",
+      "url": "https://medium.com/@fabioCollini/testing-asynchronous-rxjava-code-using-mockito-8ad831a16877#.c0tch3nxw",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Android 開發的終端機操作",
+      "summary": "César Ferreira 分享 Android 開發實用的命令列操作技巧與訣竅。",
+      "url": "https://medium.com/@cesarmcferreira/mastering-the-terminal-side-of-android-development-e7520466c521#.roidfy3ba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android Nougat 7.1 的 App Shortcuts",
+      "summary": "Google 推出 Android Nougat 的第二個版本 7.1（API 25）。本文探討 App Shortcuts 的運作方式與實作方法。",
+      "url": "https://www.novoda.com/blog/exploring-android-nougat-7-1-app-shortcuts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "支援 SDK 25 的眉角",
+      "summary": "Zarah Dominguez 分享為應用程式加入 Nougat 新功能時學到的經驗。",
+      "url": "http://www.zdominguez.com/2016/11/the-quirks-of-supporting-sdk-25.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 繪製自訂 View",
+      "summary": "Roman Danylyk 以 ViewPager 指示器為例，說明如何建立自訂 View。",
+      "url": "https://medium.com/@romandanylyk96/android-draw-a-custom-view-ef79fe2ff54b#.vubs0b4wc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Firebase Remote Config 分階段推出功能",
+      "summary": "Firebase Remote Config 除了能分階段推出整個應用程式，也能讓個別功能分批開放使用。",
+      "url": "https://riggaroo.co.za/stage-rollout-features-firebase-remote-config-ios-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "充分運用 APK Analyzer",
+      "summary": "APK Analyzer 是 GDE Wojtek Kaliciński 最喜歡的 Android Studio 近期新增工具之一，可從上方選單的 Build → Analyze APK 開啟。",
+      "url": "https://medium.com/google-developers/making-the-most-of-the-apk-analyzer-c066cb871ea2#.t3akqc57v",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rxify：破解快取與網路的先後難題",
+      "summary": "使用 RxJava 時，如果資料已快取在本機，又需要從遠端更新，該如何載入？本文介紹一種做法。",
+      "url": "http://www.andevcon.com/news/rxify-the-anti-cache-then-network-or-network-then-cache-problem",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Presenter 不需要那麼多生命週期事件",
+      "summary": "Anup Cowkur 指出一個常見錯誤：開發者在 Presenter 裡加入太多生命週期事件，破壞了檢視層與呈現層之間的分工。",
+      "url": "https://medium.com/@anupcowkur/your-presenters-dont-need-all-those-lifecycle-events-721f500eeef4#.htqrrgfuj",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 Android Firebase 傳送通知",
+      "summary": "本文介紹如何用 Android Firebase 傳送推播通知。",
+      "url": "http://www.survivingwithandroid.com/2016/09/android-firebase-push-notification.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxRecipes：封裝既有 API，接上 Rx",
+      "summary": "Scott Meschke 分享新的 Rx 做法，示範如何用 fromCallable 封裝既有 API。",
+      "url": "https://medium.com/@scottmeschke/rxrecipes-wrap-your-way-to-rx-fd40eb5254b6#.hbtcjp4rm",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Java 的 transient 修飾詞",
+      "summary": "GDE Enrique López Mañas 深入介紹 Java 中較少人使用、也較少人熟悉的 transient 修飾詞。",
+      "url": "https://medium.com/google-developer-experts/diving-deeper-into-the-java-transient-modifier-3b16eff68f42#.e7mmbvt7v",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "免費在實機上測試行動應用程式",
+      "summary": "加入 Kobiton Beta，就能在需要時選用合適的裝置測試應用程式。無論手動測試或執行自動化指令碼，自動產生的活動記錄都能幫你追蹤進度、更快找出問題。立即註冊，幾分鐘內即可開始測試。",
+      "url": "http://www.kobiton.com?utm_source=Android%20Weekly&utm_medium=Newsletter%20Sponsorship&utm_campaign=Android%20Weekly%2010.30%20Placement&utm_content=Beta%20Message",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "在找下一份 Android 工作嗎？試試 Hired",
+      "summary": "你走在技術前端，何必還用 90 年代的方式找工作？試試 Hired，讓 4,000+ 家頂尖企業主動爭取面試你的機會。",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=q4-16-looking-for-next-android-role",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "軟體工程主管／資深軟體工程師",
+      "summary": "Magic Leap 匯集電影、機器人、視覺化、軟體、運算及使用者體驗等領域的創意人才與專家。團隊快速成長中，正招募各類軟體工程人才加入 Application 與 Application Framework 團隊。",
+      "url": "https://www.magicleap.com/#/job-post/482566",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "tinker",
+      "summary": "Tinker 是 Android 熱修補函式庫，可更新 dex、函式庫和資源，無須重新安裝 apk。",
+      "url": "https://github.com/Tencent/tinker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-Debug-Database",
+      "summary": "Android Debug Database 讓你直接在瀏覽器中輕鬆查看資料庫和 SharedPreferences。",
+      "url": "https://github.com/amitshekhariitbhu/Android-Debug-Database",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "blurkit-android",
+      "summary": "BlurKit 是一款操作簡單的工具，可即時產生模糊效果。",
+      "url": "https://github.com/wonderkiln/blurkit-android",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ConstraintLayout beta 4 已推出",
+      "summary": "Google 發布 ConstraintLayout beta 4，修正了參考線定位及使用 include 標籤時的幾個問題，也進一步改善效能。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/constraintlayoutbeta4isnowavailable",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play services 即將停止支援 Gingerbread",
+      "summary": "Google Play services 10.0.x 是最後一個完整支援 Android 2.3.x（Gingerbread）的版本。",
+      "url": "https://developers.google.com/android/guides/releases#november_2016_-_v100",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.3 Canary 2 已推出",
+      "summary": "Google 已在 Canary 和 Dev 頻道發布 Android Studio 2.3 Canary 2。此版本修正了大量錯誤，並加入幾項新功能。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudio23canary2isnowavailable",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Devknox 登場：自動校正程式碼中的資安問題",
+      "summary": "Devknox 是首款這類資安工具，能讓開發者在 Android Studio 撰寫程式碼時偵測並解決資安問題。它會檢查基本問題，即時提供修正建議，就像針對資安問題的自動校正功能。",
+      "url": "https://blog.devknox.io/devknox-autocorrect-for-security-issues/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "ClassyShark 的 APK Dashboard",
+      "summary": "從 ClassyShark 7.2 起，原本的 APK 檢視畫面已全面重寫為 APK Dashboard，集中顯示 APK 及其元件的所有重要資訊。",
+      "url": "https://medium.com/@BorisFarber/apk-dashboard-in-classyshark-9346318bf5c6#.70n5dv3yh",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 的圖片與 GIF 鍵盤及文字編輯器",
+      "summary": "Android 7.1 和 v13 Support Library 25.0.0 都支援透過螢幕鍵盤輸入貼圖、GIF 等多媒體內容。",
+      "url": "https://www.youtube.com/watch?v=JU_mmN9-da0&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "看懂 Dagger 2 產生的程式碼",
+      "summary": "深入剖析 Dagger 產生的程式碼，進一步了解依賴注入，以及 Dagger 2 近期的最佳化。",
+      "url": "https://www.youtube.com/watch?v=wCvXe2LsN5o&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "改用 ExoPlayer，改善 Android 影片播放體驗",
+      "summary": "Effie Barak 分享 Udemy 從 MediaPlayer 遷移到 ExoPlayer 的過程，並介紹轉換所需的基本步驟。",
+      "url": "https://realm.io/news/360andev-effie-barak-switching-exoplayer-better-video-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidconIN 2016 第 2 天",
+      "summary": "Droidcon India 2016 第 2 天的影片播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PL279M8GbNsevznnQcu-cIw89iAD0OkBlX",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidconIN 2016 第 1 天",
+      "summary": "Droidcon India 2016 第 1 天的影片播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PL279M8GbNsevRo-PUq-9UrfJgFAIK6ONd",
+      "sponsored": false
+    }
+  ]
+}

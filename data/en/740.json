@@ -1,0 +1,182 @@
+{
+  "number": 740,
+  "date": "2026-08-16",
+  "href": "/issues/issue-740",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Compose HTML for Server Side Rendering",
+      "summary": "Frederik Pietzko explores adding server-side rendering to Compose HTML, letting JVM developers replace templating languages with type-safe Kotlin components.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/08/exploring-compose-html-for-server-side-rendering/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Two Bugs, One Setting: How DKA Silently Broke Our Fragments",
+      "summary": "Vitaliy Gribko traces two DKA-triggered production bugs to retained ViewModels and shows the lazy-init fix.",
+      "url": "https://proandroiddev.com/two-bugs-one-setting-how-dka-silently-broke-our-fragments-de9567449e6c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AI, Meet App: Testing Android App Functions",
+      "summary": "Katie Barnett demonstrates testing Android's new App Functions API locally via ADB and Google's Testing Agent.",
+      "url": "https://proandroiddev.com/ai-meet-app-testing-android-app-functions-5ba289736c59",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I'm Building for Shipaton 2026: Two Weeks In",
+      "summary": "Darryl Bayliss shares progress building a Kotlin Multiplatform, SwiftUI, and Firebase app for the Shipaton hackathon.",
+      "url": "https://darrylbayliss.net/im-building-for-shipaton-2026-week-two/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pikto",
+      "summary": "A Compose Multiplatform library for browsing, viewing, and deleting device photos and videos on Android and iOS.",
+      "url": "https://github.com/daniatitienei/pikto",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "bridge",
+      "summary": "An Android background-work runtime with journaled resumption, durable coroutines, and platform-backed diagnostics explaining pending work.",
+      "url": "https://github.com/iamjosephmj/bridge",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ZeroDroid",
+      "summary": "An Android app turning your phone into a portable RF lab with 29 tools for wireless, sensor, and security auditing.",
+      "url": "https://github.com/theabhishekchandra/ZeroDroid",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Media3 1.11 - What's new?",
+      "summary": "Google ships Media3 1.11 with expanded Compose UI player slots, PlayerPool preloading, Cast Output Switcher support, and a Ktor data source.",
+      "url": "http://android-developers.googleblog.com/2026/08/media3-1-11-whats-new.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Programming Language Migration 2025: Why Developers Switch",
+      "summary": "JetBrains shares 2025 survey findings on why developers switch languages, highlighting Kotlin's unique experience-driven adoption.",
+      "url": "https://blog.jetbrains.com/research/2026/08/programming-language-migration/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Bring one-handed gestures to your Wear OS app",
+      "summary": "Google introduces a Wear OS 7 gestures framework and Compose API letting apps support touch-free, one-handed interactions.",
+      "url": "http://android-developers.googleblog.com/2026/08/one-handed-gestures-wear-os.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new in the Jetpack Compose August '26 release",
+      "summary": "Google ships Jetpack Compose 1.12 with Mesh Gradients, Wide Color Gamut support, named Grid areas, and Credential Manager integration.",
+      "url": "http://android-developers.googleblog.com/2026/08/jetpack-compose-august-2026-release.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Enhance your app for the new Pixel lineup: Unveiled at Made by Google",
+      "summary": "Google shares adaptive layout, foldable, Wear OS 7, and on-device Gemini Nano guidance following the Pixel 11 launch.",
+      "url": "http://android-developers.googleblog.com/2026/08/pixel-app-experience-made-by-google.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Performance Tracing on Android: From Coroutines to Reality",
+      "summary": "Akniyet Arysbayev shows how to trace Kotlin coroutines and Flow performance on Android using Perfetto.",
+      "url": "https://www.youtube.com/watch?v=hTbErhonN9o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "If you don't type code yourself, you're falling behind.",
+      "summary": "Philipp Lackner builds a cloud file manager with AI while discussing balancing fundamentals with AI-assisted coding.",
+      "url": "https://www.youtube.com/watch?v=8o4sATy63gc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Adventures in Whimsical UX: The Tug of War Between Delight & Performance",
+      "summary": "Lauren and Eric debate balancing rich, delightful UI against startup speed and memory on low-end devices.",
+      "url": "https://www.youtube.com/watch?v=6THz9TGnZiM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Multiple ViewModel Architecture in Jetpack Compose",
+      "summary": "Stevdza-San demonstrates structuring Jetpack Compose apps with multiple ViewModels for cleaner architecture.",
+      "url": "https://www.youtube.com/watch?v=ifA8K3_XziI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin/Wasm: Finally, the missing piece for a full stack Kotlin webapp!",
+      "summary": "Dan Kim demonstrates using Kotlin/Wasm to finally build a full stack Kotlin webapp end to end.",
+      "url": "https://www.youtube.com/watch?v=JThr4fn9OOw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's New in Kotlin 2.4",
+      "summary": "Kotlin by JetBrains covers Kotlin 2.4's collection literals, Swift export, and SPM import support.",
+      "url": "https://www.youtube.com/watch?v=RI4J0C2_FR8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Six Years, Zero Regrets: Sony's Kotlin Multiplatform Success Story",
+      "summary": "Sony's Sergio Carrilho discusses six years of adopting Kotlin Multiplatform and Compose Multiplatform for the Sound Connect app.",
+      "url": "https://talkingkotlin.com/sony-kmp-success-story/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The place where leaking abstraction, data races and security vulnerabilities all meet",
+      "summary": "Kotlin by JetBrains explores how filesystem abstractions leak, causing data races and security vulnerabilities.",
+      "url": "https://www.youtube.com/watch?v=BKsRF6uUVvw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What AI Gets Wrong About Android...",
+      "summary": "Philipp Lackner walks through common pitfalls in AI-generated Android code and how to fix them.",
+      "url": "https://www.youtube.com/watch?v=-3e0-zQILHg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Keeping Tabs on Your Data: AndroidX Storage for the Web",
+      "summary": "Elif Morris and Daniel Rivera demonstrate bringing Room and DataStore storage libraries to Kotlin Multiplatform Web.",
+      "url": "https://www.youtube.com/watch?v=HZziHYZsxQ0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Control how Gemini thinks in Firebase AI Logic",
+      "summary": "Firebase's Rosário demonstrates surfacing Gemini's thought summaries in Firebase AI Logic using the Friendly Meals sample app.",
+      "url": "https://www.youtube.com/watch?v=tu9W63mctnM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "A tale of the Gradle DSLs",
+      "summary": "Paul Merlin traces Gradle's DSL evolution from dynamic Groovy through Kotlin DSL to its new declarative language.",
+      "url": "https://www.youtube.com/watch?v=k8T9IOnXPao",
+      "sponsored": false
+    }
+  ]
+}

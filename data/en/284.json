@@ -1,0 +1,196 @@
+{
+  "number": 284,
+  "date": "2017-11-19",
+  "href": "/issues/issue-284",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "The art of staging a rollout",
+      "summary": "Following Facebooks mantra \"move fast - break things\" might work for the web. But poor quality in the PlayStore leaves to one star ratings and these are never going away. One strategy to move fast nonetheless is a staged rollout and in this post by Sebastiano Gottardo you'll learn everything about it.",
+      "url": "https://medium.com/bleeding-edge/the-art-of-staging-a-rollout-8e203b337b75",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting your Android app ready for Autofill",
+      "summary": "Starting in Oreo, Autofill makes it easy for users to provide credit cards, logins, addresses, and other information to apps. Here are some tips on getting it working in your apps.",
+      "url": "https://android-developers.googleblog.com/2017/11/getting-your-android-app-ready-for.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google's App Development Survey",
+      "summary": "Take Google's mobile app developer satisfaction survey and tell them what you think of platforms and tools you use!",
+      "url": "https://google.qualtrics.com/jfe/form/SV_4IQB8xZikhKRfX7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Live, Online Kotlin Talk with Big Nerd Ranch",
+      "summary": "Join Josh Skeen 12/13 as he provides a forum for you to have a discussion about Kotlin right from the comfort of your computer. Attendees will get a snip it from Josh’s KotlinCon and DroidCon London talks. FREE Event- Seats limited - register today.",
+      "url": "https://attendee.gotowebinar.com/register/3420319377046419715",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Device Farm at Mercari",
+      "summary": "Here's a great article on using OpenSTF to set up an Android device farm for testing.",
+      "url": "https://medium.com/mercari-engineering/android-device-farm-at-mercari-3197237df0e1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Storage Situation: Internal Storage",
+      "summary": "Mark Murphy's updates on the latest meaning of \"internal storage\" on Android.",
+      "url": "https://commonsware.com/blog/2017/11/13/storage-situation-internal-storage.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Free Mobile App Testing on Real Devices with Kobiton",
+      "summary": "Kobiton is a mobile device cloud that lets you test your mobile app on real Android devices. Manual, automation and DevOps testing. Video recordings and automatically generated activity logs help you track progress and resolve issues faster. Sign up for a free trial to start testing!",
+      "url": "http://www.kobiton.com/freetrial?utm_source=Android%20Weekly%2010.8%20Placement&utm_medium=Android%20Weekly%20Newsletter&utm_campaign=Android%20Weekly%2010.8%20Placement&utm_term=Video%20Recording&utm_content=Free%20Mobile%20App%20Testing",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Color Management: What Developers and Designers Need to Know",
+      "summary": "Android gained initial support for color management — which helps match color outputs across devices. Here's Nick Butcher's overview of what this means for Android & apps from Oreo onward.",
+      "url": "https://medium.com/google-design/android-color-management-what-developers-and-designers-need-to-know-4fdd8054557e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Distinguishing between the different ProGuard “-keep” directives",
+      "summary": "Jeb shares some insight into the various keep directives in ProGuard.",
+      "url": "https://jebware.com/blog/?p=418",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a distributed MIDI Controller with Android Things and Nearby API",
+      "summary": "A longer post by Tomasz Rykała on how to build a distributed MIDI Controller with Android Things and Nearby API.",
+      "url": "https://medium.com/@tomaszrykala/building-a-distributed-midi-controller-with-android-things-and-nearby-api-7011f1f3189c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Runtime generics in an erasure world",
+      "summary": "Ahmed looks behind the curtain at the Java compiler's type erasure and how to maintain type information.",
+      "url": "http://helw.net/2017/11/09/runtime-generics-in-an-erasure-world/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing Serial: Improved Data Serialization on Android",
+      "summary": "The Twitter team discovered that serializing and deserializing data to and from the database using standard Android Externalizable classes was taking around 15% of the UI thread time. Here's how the sped it up (and released it as a new open-source library)",
+      "url": "https://blog.twitter.com/engineering/en_us/topics/open-source/2017/introducing-serial.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Place a job posting on Android Weekly",
+      "summary": "Reach more than 60k Android developer around the world with one post in Android Weekly!",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CircleMenu",
+      "summary": "CircleMenu is a simple, elegant UI menu with a circular layout and material design animations.",
+      "url": "https://github.com/Ramotion/circle-menu-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "tivi",
+      "summary": "TV show tracking Android app, which connects to Trakt.tv by Chris Banes.",
+      "url": "https://github.com/chrisbanes/tivi",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AutoAdapter",
+      "summary": "AutoAdapter simplifies working with RecyclerView Adapter",
+      "url": "https://github.com/Zuluft/AutoAdapter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidSDKPoster",
+      "summary": "A wall poster with a detailed changelog of Android SDK versions 14-27, broken down into 30 categories.",
+      "url": "https://github.com/PGSSoft/AndroidSDKPoster",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "idea-gradle-dependencies-formatter",
+      "summary": "IntelliJ IDEA (and Android Studio) plugin for formatting Gradle dependencies.",
+      "url": "https://github.com/platan/idea-gradle-dependencies-formatter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Serial",
+      "summary": "Light-weight, fast framework for object serialization in Java, with Android support.",
+      "url": "https://github.com/twitter/serial",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing TensorFlow Lite",
+      "summary": "Google announced the availability of the developer preview of TensorFlow Lite, TensorFlow’s lightweight solution for mobile and embedded devices!",
+      "url": "https://developers.googleblog.com/2017/11/announcing-tensorflow-lite.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Help users find, interact & re-engage with your voice app",
+      "summary": "Google announced a set of new features to make it easier for users to find, interact and re-engage with your Google Assistant app.",
+      "url": "https://developers.googleblog.com/2017/11/help-users-find-interact-re-engage-with.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Talks at Mobilization 2017",
+      "summary": "Android Developer presentations from Mobilization 2017.",
+      "url": "https://www.youtube.com/playlist?list=PL2F9wFnfMLb2q09XTFNqGl2UUBmjbERta",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "MVI pattern with Hannes Mosby Dorfmann",
+      "summary": "In this episode, Donn & Kaushik talk to Hannes Dorfmann about using the Model View Intent (MVI) pattern for Android",
+      "url": "http://fragmentedpodcast.com/episodes/103/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "SQL on Android: Rise and Shine",
+      "summary": "Let’s take a stroll through the landscape of databases on Android, and see where we’re headed.",
+      "url": "https://www.youtube.com/watch?v=vbHDoiMBbmA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KotlinConf 2017",
+      "summary": "Videos of all the presentations from KotlinConf 2017",
+      "url": "https://www.youtube.com/playlist?list=PLQ176FUIyIUY6UK1cgVsbdPYA3X5WLam5",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ADB 83: The Deal of the ART",
+      "summary": "In which Chet and Tor Romain Guy talk with Nicolas Geoffray from the ART team about runtime performance, including various optimizations in the Oreo release.",
+      "url": "http://androidbackstage.blogspot.com/2017/11/episode-83-deal-of-art.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Animations",
+      "summary": "Android animations can be overwhelming. Get some highlights from Eliza Camberogiannis on physics-based animations, transitions, shared elements and more.",
+      "url": "https://www.youtube.com/watch?v=QQ8f3VpCk9A&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

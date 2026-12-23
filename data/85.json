@@ -1,0 +1,133 @@
+{
+  "number": 85,
+  "date": "2014-01-18",
+  "href": "/issues/issue-85",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升 ListView 效能的技巧",
+      "summary": "Abhishek Birdawade 分享幾個提升 ListView 效能的實用技巧。",
+      "url": "http://optimizationtricks.blogspot.in/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實用的 Android adb 指令",
+      "summary": "Daniel Imms 整理了幾個實用的 adb 指令。我們最喜歡的是用一行指令擷取螢幕畫面。",
+      "url": "http://www.growingwiththeweb.com/2014/01/handy-adb-commands-for-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "製作複雜動畫",
+      "summary": "這篇教學帶你為不同屬性加上動畫，再用 AnimatorSet 將動畫串接起來，做出更複雜的效果。",
+      "url": "http://cogitolearning.co.uk/?p=1404",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "製作像 Facebook Messenger 的浮動聊天頭像",
+      "summary": "本教學示範如何繪製 Facebook 式的浮動聊天頭像，訣竅是搭配使用 SYSTEM_ALERT_WINDOW 和 ChatHeadDrawerService。希望別有太多應用程式把我們珍貴的主畫面塞滿了。",
+      "url": "http://androidtuts.net/how-to-make-a-chathead-like-facebook-messenger/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "BackgroundViewPager",
+      "summary": "BackgroundViewPager 可做出類似 Launcher 桌布的效果。使用者切換 Fragment 時，背景會按特定比例捲動，橫跨所有 Fragment。",
+      "url": "https://github.com/MoshDev/BackgroundViewPager",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TextClock 第 2 版（第 3 篇）",
+      "summary": "Mark Allison 在新版 TextClock 教學第 3 篇中，示範應用程式小工具和鎖定畫面小工具能呈現哪些動畫效果。",
+      "url": "http://blog.stylingandroid.com/archives/2266",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Activity 別名保留啟動入口",
+      "summary": "發布 Android 應用程式時，應把 manifest 中啟動用 Activity 的宣告視為一項約定。Daniel Lew 示範如何在需要更換啟動用 Activity 時，避免造成使用者困擾。",
+      "url": "http://blog.danlew.net/2014/01/16/preserve-your-launchers-use-activity-alias/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Google Drive Android API",
+      "summary": "Google Play Services 4.1 推出 Google Drive Android API 開發者預覽版，讓你輕鬆為應用程式加入 Google Drive 雲端儲存功能。Android 過去就能整合 Drive，新 API 讓體驗更快速流暢，幾分鐘內就能完成應用程式與 Drive 後端的整合。",
+      "url": "http://googledevelopers.blogspot.com/2014/01/introducing-google-drive-android-api.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "WIPJam @ MWC 2014",
+      "summary": "WIPJam @ MWC14 即將邁入第 7 年！WIP 與 GSMA 攜手在 Mobile World Congress 期間舉辦為期 4 天、規模空前的開發者大會與黑客松。更多開發者、更多 T 恤、更多程式碼，還有更多活動贈品！立即查看詳情並報名。",
+      "url": "http://wip.org/wip-event/wipjam-mwc14/",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Scratch 推出免費無線通訊服務",
+      "summary": "購買我們的 Android 智慧型手機，就能一直免費使用通訊服務。瞭解 Wi-Fi First 和免費無線通訊服務，請見 http://www.scratchwireless.com",
+      "url": "http://www.scratchwireless.com/?utm_source=and_weekly_em1",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "行動與網頁應用程式開發專案經理",
+      "summary": "專案經理負責交付 iOS 和 Android 應用程式、行動網站及響應式網頁應用程式專案，並擔任客戶與行動及網頁開發團隊之間的主要聯絡窗口。",
+      "url": "http://www.seguetech.com/careers",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "表單驗證函式庫",
+      "summary": "這個簡單的函式庫可透過註解驗證使用者輸入的表單資料。只要幾行程式碼，就能驗證所有檢視元件並向使用者顯示結果。函式庫也支援即時驗證與擴充，可自行撰寫驗證規則，或為自訂檢視元件撰寫轉接器。",
+      "url": "https://github.com/inmite/android-validation-komensky",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android 上的 OpenStreetMap",
+      "summary": "osmdroid 幾乎可以完整取代 Android 的 MapView（v1 API）類別，而且免費。它的模組化圖磚供應系統支援多種線上與離線圖磚來源，也支援疊加圖層，內建圖層可用來標示圖示、追蹤位置及繪製形狀。",
+      "url": "https://code.google.com/p/osmdroid/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ExtendedCalendarView",
+      "summary": "ExtendedCalendarView 可在月曆上依日期顯示活動。所有活動都儲存在內容供應器中，方便存取，也可視需要讓其他應用程式接入你的月曆。",
+      "url": "https://github.com/tyczj/ExtendedCalendarView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "StackBlur",
+      "summary": "想快速模糊圖片嗎？StackBlur 會運用裝置上可用的機制，例如 RenderScript，快速完成處理。這個函式庫連 Android 1.5 都支援，幾乎所有裝置都能使用。",
+      "url": "https://github.com/kikoso/android-stackblur",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Image Resizer",
+      "summary": "Android Image Resizer 可將 Android 專案的圖片資源（Drawable）調整為適當尺寸。新版也支援 xxxhdpi 和 xxhdpi。",
+      "url": "https://github.com/bearstouch/android_img_resizer",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Gradle 的 android-apt 現已支援函式庫專案",
+      "summary": "Hugo Vissner 將 android-apt 更新至 1.2 版。在 Gradle 建置中套用此外掛程式，就能用註解處理器產生程式碼。它也會確保 Android Studio 能辨識產生的原始碼，並避免把註解處理器本身打包進最終的 APK 或函式庫。",
+      "url": "https://plus.google.com/+HugoVisser/posts/JTeabRH8JK9",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "掌握 Android 觸控系統",
+      "summary": "Android 如何處理觸控？Double Encore 資深 Android 開發者兼 NewCircle 講師 Dave Smith 介紹 Android 觸控框架，說明觸控事件如何在應用程式中傳遞，以及 Android 如何處理這些事件。",
+      "url": "https://www.youtube.com/watch?v=EZAoJU-nUyI",
+      "sponsored": false
+    }
+  ]
+}

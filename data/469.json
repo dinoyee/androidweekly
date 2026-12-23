@@ -1,0 +1,203 @@
+{
+  "number": 469,
+  "date": "2021-06-06",
+  "href": "/issues/issue-469",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "一次誤發通知的教訓",
+      "summary": "Adam Bennett 回顧自己如何在正式環境中意外通知所有 Android 客戶，並分享避免重蹈覆轍的建議。",
+      "url": "https://adambennett.dev/2021/06/a-cautionary-tale/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 清單與詳細資料畫面：摺疊裝置",
+      "summary": "Mark Allison 示範如何用 Compose 輕鬆根據螢幕大小，決定要讓清單與詳細資料並排顯示，還是分成兩頁。",
+      "url": "https://blog.stylingandroid.com/compose-list-detail-foldables/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 SIM 卡實作無密碼驗證",
+      "summary": "透過 tru.ID API 使用行動網路業者的驗證機制，確認手機號碼真實有效，並以新的 SIM 卡驗證方式取代 SMS 2FA。",
+      "url": "https://developer.tru.id/tutorials/passwordless-auth-android?utm_source=android_weekly&utm_medium=newsletter&utm_campaign=20210606",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 Jetpack Compose 建立底部導覽列",
+      "summary": "John Codeos 逐步示範如何用 Jetpack Compose 加入底部導覽列。",
+      "url": "https://johncodeos.com/how-to-create-bottom-navigation-bar-with-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2021 年 Android 模組化入門",
+      "summary": "Christopher Elias 希望透過本文，幫助你更深入理解模組化。",
+      "url": "https://proandroiddev.com/the-abc-of-modularization-for-android-in-2021-e7b3fbe29fca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在插樁測試中用 MockK 與 Dexopener 模擬物件",
+      "summary": "為了保留 UI 測試的優點並提升穩定性，Tim Rijckaert 和團隊改寫了大批測試案例，讓各個 Fragment 可以獨立測試。",
+      "url": "https://proandroiddev.com/how-we-made-our-ui-tests-more-stable-with-mockk-and-dexopener-c78b02a86de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "功能模組中的導覽",
+      "summary": "前文介紹了如何在多模組專案中使用導覽。這次 Murat Yener 更進一步，將 coffee 模組轉為功能模組。",
+      "url": "https://medium.com/androiddevelopers/navigation-in-feature-modules-322ac3d79334",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "跨裝置開發重點回顧",
+      "summary": "今年的 Google I/O 介紹了應用程式如何善用 Android 裝置上大大小小的螢幕，本文整理了開發者該掌握的重點。",
+      "url": "https://android-developers.googleblog.com/2021/05/io-recap-building-across-devices.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 從入門到精通 2：null 安全",
+      "summary": "Gerardo Lopez Falcón 延續 Kotlin 程式設計系列，這次聚焦 Kotlin 的 null 安全機制。",
+      "url": "https://medium.com/google-developer-experts/from-junior-to-master-in-kotlin-2-safe-null-188839da41ab",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 DiffUtil 與 ListAdapter 打造高效率清單",
+      "summary": "Anthony Kiniyalocts 示範如何用 DiffUtil 與 ListAdapter 避開常見問題，減少樣板程式碼，也讓使用者操作清單更順暢。",
+      "url": "https://bignerdranch.com/blog/efficient-lists-with-diffutil-and-listadapter/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "那個看似不該出現的 Kotlin 修飾詞",
+      "summary": "Danny Preussler 帶你探究為什麼有時需要用「final val」宣告屬性。",
+      "url": "https://proandroiddev.com/the-modifier-that-shouldnt-be-there-77ff941f0529",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "再談 Kotlin Coroutines 與 Swift",
+      "summary": "Russell Wolf 分享讓 Kotlin Coroutines 與 RxSwift 互通的最新做法。",
+      "url": "https://dev.to/touchlab/kotlin-coroutines-and-swift-revisited-j5h",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "QA 工程師、功能測試與 UI 測試",
+      "summary": "這是 Mirek Stanek 的 Android 應用程式測試系列第二篇，介紹 QA 工程師、功能測試與 UI 測試。",
+      "url": "https://medium.com/azimolabs/qa-engineers-functional-and-ui-testing-63a6e7ca4e41",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 應用程式開發者",
+      "summary": "你將主導 DeepL Android 應用程式開發，運用過往經驗，為原生應用程式團隊帶來新點子與開發做法。團隊規模小、效率高，分工有序，決策迅速。",
+      "url": "https://jobs.deepl.com/o/android-app-developer-fmd-cologne-paderborn-or-remote?source=Androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "你將依行動產品藍圖，為 Google 的 Android 平台開發軟體產品、功能及服務，參與軟體設計、開發工作估算、單元測試、QA 流程、問題排查與程式碼除錯，並與合作夥伴聯繫。",
+      "url": "https://workforus.theguardian.com/index.php/jobs/kin00022n/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Kotlin 開發主管",
+      "summary": "BAM 自 2015 年以來成長了 +500%，現正招募 Kotlin 開發主管。你將運用最新技術開發行動應用程式，協助客戶解決業務問題。",
+      "url": "https://www.welcometothejungle.com/fr/companies/bam/jobs/tech-lead-react-kotlin_paris",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CompleteKotlin",
+      "summary": "這款 Gradle 外掛為所有 Kotlin/Native 平台提供自動完成與符號解析功能。",
+      "url": "https://github.com/LouisCAD/CompleteKotlin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "報名參加 Google Play 的 Indie Games Festival",
+      "summary": "提交你的遊戲參賽，就有機會登上 Google Play 精選，贏得宣傳機會與其他獎項，讓更多人看見你的作品。",
+      "url": "https://www.youtube.com/watch?v=ORpWYvAGi1Q",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "FlowMarbles",
+      "summary": "以互動圖解呈現 Kotlin Flow 運算子的運作方式。",
+      "url": "https://flowmarbles.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何消化 Google I/O 的資訊",
+      "summary": "Nate Ebel 介紹如何整理吸收 Google I/O 與其他開發者活動的資訊，掌握最新開發動態。",
+      "url": "https://www.youtube.com/watch?v=ciKPVNwkSvk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何決定下一個要學的技術",
+      "summary": "Donn 在本集回答聽眾的提問：如何決定接下來要學哪項技術？",
+      "url": "https://fragmentedpodcast.com/episodes/213/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Material 見證人",
+      "summary": "Chet 與 Romain 在本集邀請到 Material Design 團隊的 Hunter 和 Nick。",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-165-material-witnesses",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 2021 發展藍圖的五大亮點",
+      "summary": "JetBrains 更新了 Kotlin 發展藍圖，公布 2021 年及之後的新計畫。這段影片精選了本次更新最令人期待的五大亮點。",
+      "url": "https://www.youtube.com/watch?v=YnfhFacB2dM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Friends App Android 用戶端第 18 集",
+      "summary": "Jov Mit 接續上集的重構，把資料從正式版程式碼移到測試中，讓抽象介面留在正式版程式碼，資料則留在測試裡。",
+      "url": "https://www.youtube.com/watch?v=LIk2pr0wb2s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "功能模組中的導覽",
+      "summary": "在 MAD Skills 第二個 Navigation 系列的這一集中，Murat 將現場撰寫程式碼，示範如何在功能模組中使用 Navigation 元件。",
+      "url": "https://www.youtube.com/watch?v=iURWvHxTM3k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "我的 Jetpack Compose Modifier 跑哪去了？",
+      "summary": "Adam McNeilly 在影片中解答學習 Jetpack Compose 時的常見疑問：為什麼撰寫自己的 Composable 函式時，有些 Modifier 無法解析？",
+      "url": "https://www.youtube.com/watch?v=_L6G_8RyexM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Louis CAD 聊 refreshVersions",
+      "summary": "Louis CAD 介紹 refreshVersions，這款 Gradle 外掛能協助你讓第三方相依套件保持最新。",
+      "url": "https://thebakery.dev/12/",
+      "sponsored": false
+    }
+  ]
+}

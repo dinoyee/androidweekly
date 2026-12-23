@@ -1,0 +1,147 @@
+{
+  "number": 123,
+  "date": "2014-10-12",
+  "href": "/issues/issue-123",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Gestures",
+      "summary": "Modern Android apps often make use of gesture interaction to provide fluid, natural interaction with the app. There are a few ways to handle these interactions, and in this post Ryan Harter covers some of the basics for easily adding gesture support to your app",
+      "url": "http://ryanharter.com/blog/2014/10/08/using-gestures/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advocating Against Android Fragments",
+      "summary": "Pierre-Yves Ricau, a developer at Square, writes an article about issues they've run into using Fragments, and one possible alternative approach.",
+      "url": "http://corner.squareup.com/2014/10/advocating-against-android-fragments.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Probing with Gradle",
+      "summary": "Up until now, Lucas Rocha's Probe library relied on dynamic view proxies generated at runtime to intercept View calls. It now has a brand new Gradle plugin which seamlessly generates build-time proxies for your app. This means virtually no overhead at runtime!",
+      "url": "http://lucasr.org/2014/10/07/probing-with-gradle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building multiple APKs inside Android Studio",
+      "summary": "Build variants are a huge feature for Android development. The use cases for such a feature are many. It can be as simple as having a free version of your app and a paid version. Mike Wallace shares an overview of how the feature can work for you.",
+      "url": "http://androiddevcorner.blogspot.com/2014/10/building-multiple-apks-inside-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Episode 14: Accessibility",
+      "summary": "New Android Developers Backstage podcast: Tor and Chet are joined in this episode by Alan Viverette from the UI Toolkit team.",
+      "url": "http://androidbackstage.blogspot.com/2014/10/episode-14-accessibility.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Grokking RxJava, Part 4: Reactive Android",
+      "summary": "RxAndroid is an extension to RxJava built just for Android. It includes special bindings that will make your life easier. This final article in the series takes a closer look at how to use it.",
+      "url": "http://blog.danlew.net/2014/10/08/grokking-rxjava-part-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Grow your mobile app with Facebook",
+      "summary": "Looking to grow your mobile startup? Together with some great partners, Facebook is offering up to $60,000 in free tools and services, mentorship from and 1:1 contact with Facebook employees, as well as a global startup community. Apply today to become a member of FbStart!",
+      "url": "https://developers.facebook.com/products/fb-start/?utm_source=android&utm_medium=newsletter&utm_content=fbstart&utm_campaign=weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "LTE Broadcast SDK now available to developers",
+      "summary": "The Qualcomm® LTE Broadcast SDK is designed to allow integration of LTE Broadcast for streaming video and file delivery into Android apps. It defines a common API for consistent app behavior and UX across operators — perfect for multicast of live TV/sporting events with multiple video feeds/data.",
+      "url": "https://developer.qualcomm.com/access-tips-tools-for-mobile-app-development?utm_source=AndroidWeekly&utm_medium=banner&utm_content=Link+85x85&utm_campaign=Phase3+20141012",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Get 5 to 15 Android Job Offers in One Week!",
+      "summary": "Over 1,300 companies compete for the best Android developers on Hired. You'll receive multiple, transparent offers from top tech companies before you interview. You'll decide who you want to talk to.",
+      "url": "https://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-sept_14-androidw&utm_content=5-15",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Paper, Lighting, And How To Get Your Icon Ready",
+      "summary": "In lieu of an official spec, Liam Spradlin thought I might be helpful to post a quick guide to the new style of Google's app icons, compiled from observations on all the icons he's seen so far.",
+      "url": "http://www.androidpolice.com/2014/10/08/googles-new-vision-for-launcher-icons-paper-lighting-and-how-to-get-your-icon-ready/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer at Weebly",
+      "summary": "Have you built a well-designed Android app or two? Can you build a first version and iterate quickly on an idea, with an eye for creating things that look good? If you are willing to work hard for a huge upside and want to contribute to a fun working environment, join the mobile team at Weebly!",
+      "url": "http://jobs.weebly.com/job.html?gh_jid=9319#9319",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "We are looking for experienced Android engineers to join our team in Zurich, as part of Numbrs. Come and help us to revolutionise the banking industry. Zurich is at the technological forefront, much like our cutting edge banking app Numbrs.",
+      "url": "https://www.centralway.com/en/careers/oOgFZfws",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Introducing ActionView for Android",
+      "summary": "Inspired by some fancy Material showcases Markus Hi created a widget which can tween between different actions dynamically. Transitions between drawer navigation, back, close and plus are built-in.",
+      "url": "https://plus.google.com/+MarkusHi/posts/356rDLDfCoy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Picasso and CircularTransform Example",
+      "summary": "A Picasso and CircularTransform example from Donn Felker",
+      "url": "https://gist.github.com/donnfelker/46c56cab8441ecf2ee14",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play Services 6.1",
+      "summary": "Google Play services 6.1 adds Enhanced Ecommerce analytics support from Google Tag Manager and offers new improvements to the Google Drive Android API. With the latest release, we’re also including a refresh of the Google Fit developer preview, so that you can test your fitness apps on any Android device.",
+      "url": "http://android-developers.blogspot.com/2014/09/google-play-services-61.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Updated Cross-Platform Tools in Google Play Game Services",
+      "summary": "Game developers, Google has updated some of their popular developer tools to give you a consistent set of game services across platforms, a refreshed UI based on material design, and new tools to give you better visibility into what users are doing in your games.",
+      "url": "http://android-developers.blogspot.com/2014/10/updated-cross-platform-tools-in-google.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 0.8.12 Released",
+      "summary": "Android Studio 0.8.12 released with several new features, including a brand new AVD manager.",
+      "url": "http://tools.android.com/recent/androidstudio0812released",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "(bitchy) App Clinic",
+      "summary": "The (bitchy) app clinic barcamp session from Droidcon Paris",
+      "url": "https://www.youtube.com/watch?v=6XZP8nnLZ5A&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Scaling Android Development at Twitter",
+      "summary": "In this talk, Jan Chong from Twitter discusses how Twitter moved to develop at scale from a single team-based development model to a project based development model that welcomes contributions from across the company and highlight some of the challenges that they ran into on the way.",
+      "url": "https://www.youtube.com/watch?v=T5qEnillTHc",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Connected Car Hackathon in Berlin",
+      "summary": "October 18-19th will be a hackathon organized by Bosch. The main topic will be around the mySPIN SDK - mySPIN is the smartphone integration for cars like the Range Rover Evoque. There will be great prizes for the best car app or app adaption for the car - that means you can also bring your existing app and use the SDK to enhance it.",
+      "url": "http://www.hack.institute/events/connected-car/",
+      "sponsored": false
+    }
+  ]
+}

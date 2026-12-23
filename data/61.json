@@ -1,0 +1,105 @@
+{
+  "number": 61,
+  "date": "2013-05-13",
+  "href": "/issues/issue-61",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 應用程式整合 Google+",
+      "summary": "Ankit Thakkar 說明整合 Google+ 的必要步驟，包括在 Google 開發人員控制台註冊應用程式，並附上程式碼範例。",
+      "url": "http://ankitthakkar90.blogspot.in/2013/05/google-plus-integration-in-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別把資料存在 Application 物件裡",
+      "summary": "Philippe Breault 撰文說明為什麼不該在 Application 物件中儲存任何資料。",
+      "url": "http://www.developerphil.com/dont-store-data-in-the-application-object/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Map V2 標記分群，第 1 篇",
+      "summary": "本文說明如何使用 Google Maps Extensions Library 將地圖標記分群。",
+      "url": "http://karnshah8890.blogspot.in/2013/04/clustering-on-google-map-v2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "設定 Calabash 進行 Android 自動化測試",
+      "summary": "想自動測試應用程式嗎？本文帶你從設定 Android 版 Calabash 開始。",
+      "url": "http://sriram-iyengar.blogspot.in/2013/04/android-setting-up-calabash-android-for.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "UndoBar",
+      "summary": "實作 Android 進階 UI 模式 undo-bar 的元件，讓使用者可以復原操作。",
+      "url": "https://github.com/soarcn/UndoBar",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Eventbrite 資深 Android 行動應用工程師",
+      "summary": "我們正在招募行動應用工程師，一起為 Eventbrite 打造先進的 Android 應用程式。我們開發的工具讓活動主辦方直接用手機或平板售票、為參加者辦理報到，也讓參加者自行在現場報到。",
+      "url": "https://hire.jobvite.com/j?cj=okVcXfw8&s=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "eBay 行動應用技術主管（Android，男女皆可）",
+      "summary": "eBay 正在招募 Android 開發主管（男女皆可）。eBay Inc. 的應用程式在全球下載量已超過 100,000,000 次。加入充滿創業精神的行動開發團隊，發揮熱情，打造先進的原生 Android 應用程式。",
+      "url": "http://jobs.ebaycareers.com/de/berlin/tech-software-engineers/jobid3057408-lead-engineer-mobile-(android)-(m_f)-ebay-jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Jimdo Android 開發者",
+      "summary": "你熱愛 Android，愛到皮膚都快變綠了嗎？來開啟 Jimdo 的 Android 開發工作，為使用者打造理想的 Android 體驗。",
+      "url": "http://www.jimdo.com/jobs/android-hero/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Maps Extensions",
+      "summary": "這個函式庫擴充了 Google Maps Android API v2 的 GoogleMap 及相關物件。主要功能包括地圖標記分群，以及在標記和其他視覺物件中存放模型資料，供需要時取用。",
+      "url": "https://code.google.com/p/android-maps-extensions/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Java7-on-Android",
+      "summary": "想在 Android 上立刻使用部分 Java7 功能，可以試試這個變通做法。由於只支援部分功能，請仔細閱讀說明。",
+      "url": "https://github.com/yareally/Java7-on-Android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "更好用的 adb Bash 自動補全",
+      "summary": "先前週報介紹過 adb 的 Bash 自動補全功能。Cyanogenmod 的 GitHub 儲存庫提供更好用的版本，只要在 .profile 或 .bash_profile 中用 source 載入該 Bash 檔案即可。",
+      "url": "https://github.com/CyanogenMod/android_sdk/blob/jellybean/bash_completion/adb.bash",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Siminov Android ORM",
+      "summary": "Siminov ORM 是適用於 Android 的開源物件關聯對映工具，可在物件模型與關聯式資料模型之間雙向對映。我們在儲存庫中沒看到測試，因此無法判斷這個函式庫的穩定性與強健性。",
+      "url": "http://siminov.github.io/android-orm/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "值得追蹤的 Android 開發者",
+      "summary": "cleancode 團隊整理了一份 Android 開發者名單。想掌握開發社群動態，可以在 Twitter、Google+ 或 GitHub 上追蹤他們。",
+      "url": "http://cleancode.com.ua/?p=1250",
+      "sponsored": false
+    },
+    {
+      "section": "Android Toolbox",
+      "title": "Android Weekly 工具箱",
+      "summary": "選擇適合手邊工作的函式庫並不容易。我們整理了過去幾年開發 Android 時發現的許多函式庫。",
+      "url": "http://androidweekly.net/toolbox",
+      "sponsored": false
+    }
+  ]
+}

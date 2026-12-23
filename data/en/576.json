@@ -1,0 +1,196 @@
+{
+  "number": 576,
+  "date": "2023-06-25",
+  "href": "/issues/issue-576",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Announcing FoldAwareColumn in Accompanist Adaptive",
+      "summary": "Kristen Halper and Jossi Wolf announce the release of FoldAwareColumn, release as part of Accompanist.",
+      "url": "https://devblogs.microsoft.com/surface-duo/jetpack-compose-foldawarecolumn-accompanist/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Seal the Deal with Kotlin — A Look at Sealed Classes & Interfaces",
+      "summary": "Simon Wirtz takes a look at how Sealed Classes and Interfaces can improve your coding experience.",
+      "url": "https://medium.com/codex/seal-the-deal-with-kotlin-a-look-at-sealed-classes-and-sealed-interfaces-71a22545f26a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A better way to distribute mobile builds",
+      "summary": "Is your team tired of hunting around for the right builds to test? Build Distro by Runway makes it dead simple to get builds to the right people, with automatic grouping of different build flavors and one-click installation.",
+      "url": "https://www.runway.team/features/build-distro?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=june_25_23",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App Size Metrics - Continuous monitoring of App Size, Part 3",
+      "summary": "Akash Khunt continues this series, taking a look at the Ruler Gradle plugin for generating APK size diff reports and then adding it as a comment to a PR.",
+      "url": "https://proandroiddev.com/app-size-metrics-continuous-monitoring-of-app-size-part-3-d9cbd6110b32",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Anchored Draggable",
+      "summary": "Francesc Vilariño looks at how to simplify draggable content with the new anchoredDraggable modifier from Jetpack Compose 1.6.0-alpha01.",
+      "url": "https://www.francescvilarino.com/jetpack-compose-anchored-draggable",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lindy effect in surnames problem",
+      "summary": "Marcin Moskała uses a simulation written in Kotlin to demonstrate the Lindy effect by observing how a population of distinct surnames decreases over time, with longer-surviving surnames having higher expected longevity.",
+      "url": "https://kt.academy/article/surname-survival-simulation",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Simplifying Retrofit API Response Mocking in Android",
+      "summary": "Mustafa Yiğit takes a look at MockResponseInterceptor, an open-source library that simplifies the process of mocking Retrofit API responses in Android applications.",
+      "url": "https://proandroiddev.com/mockresponseinterceptor-simplifying-retrofit-api-response-mocking-in-android-4f248dd023f5?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "User stack animation in Jetpack Compose",
+      "summary": "In this tutorial, Saurabh Pant shows how can you create a stack animation, alternating between a column and an overlapping row of images.",
+      "url": "https://proandroiddev.com/user-stack-animation-in-jetpack-compose-251bd544115f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Developers guide to Pixel Fold and Pixel Tablet: get your app large screen ready",
+      "summary": "This blog covers two topics: what makes Pixel Fold and Pixel Tablet unique, and how you can test your app on these devices before they are generally available.",
+      "url": "https://android-developers.googleblog.com/2023/06/pixel-fold-and-pixel-tablet-developers-guide.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understand Git Hooks & Static Analysis for Android Development",
+      "summary": "Miguel shows how to add automatic static analysis to your git workflow.",
+      "url": "https://molidevwrites.com/understand-git-hooks-static-analysis-for-android-development/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Flow testing with Turbine",
+      "summary": "Jake Wharton announces Turbine 1.0, a library for testing kotlinx.coroutines Flow and more.",
+      "url": "https://code.cash.app/flow-testing-with-turbine",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ruler",
+      "summary": "Gradle plugin which helps you analyze the size of your Android apps.",
+      "url": "https://github.com/spotify/ruler",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "turbine",
+      "summary": "A small testing library for kotlinx.coroutines Flow",
+      "url": "https://github.com/cashapp/turbine",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "chatbot-builder",
+      "summary": "ChatBot Builder is a kotlin compose multiplatform library that you can seamlessly customize the Chat UI to match the look and feel of your application, while also having the ability to define specific instructions for the bot's behavior.",
+      "url": "https://github.com/hexascribe/chatbot-builder",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FilePicker",
+      "summary": "This library is designed to simplify the process of selecting and retrieving media files from an Android device, and supports media capture for images and videos.",
+      "url": "https://github.com/ChochaNaresh/FilePicker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "flagfit",
+      "summary": "A Flexible Feature Flag Library for Android and Kotlin",
+      "url": "https://github.com/abema/flagfit",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "CameraX 1.3 is now in Beta",
+      "summary": "CameraX, the Android Jetpack camera library which helps you create a best-in-class experience that works consistently across Android versions and devices, is becoming even more helpful with its 1.3 release.",
+      "url": "https://android-developers.googleblog.com/2023/06/camerax-13-is-now-in-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Dropbox rebuilt its search experience 40% faster with Jetpack Compose",
+      "summary": "Dropbox has significantly improved its app development efficiency and user experience by adopting Jetpack Compose, Android's modern UI toolkit.",
+      "url": "https://android-developers.googleblog.com/2023/06/dropbox-rebuilt-search-experience-faster-with-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Developer Expert Series: Annyce Davis",
+      "summary": "Meet Annyce Davis, an Android #GDE from the USA. Annyce explains why having a network is so important in life and your career and how the GDE community has helped her.",
+      "url": "https://www.youtube.com/watch?v=Hp9oNDFXCvI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ViewModels & Configuration Changes - Android Basics 2023",
+      "summary": "Philipp Lackner explains what ViewModels are and why they have a special place on Android.",
+      "url": "https://www.youtube.com/watch?v=9sqvBydNJSg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Understanding Disposable Effect - Mastering Side Effects",
+      "summary": "Charfaoui Younes teaches about Compose Side Effects API. Get to know all the options you have to create outstanding compose UIs.",
+      "url": "https://www.youtube.com/watch?v=KtiK0WTCJNk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Delving deep into the Kotlin Compiler with Amanda Hinchman",
+      "summary": "Ivan Morgillo and Sebastiano Poggi venture into the depths of the Kotlin compiler with the phenomenal Amanda Hinchman.",
+      "url": "https://www.youtube.com/watch?v=NtCA0ZPb9HA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dropbox took 40% less time to rebuild search feature using Compose",
+      "summary": "Learn more about how the Android engineering team at Dropbox rebuilt their home screen, file preview, and search experiences using Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=quY2B_6shy0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's up with Android's Back by Nav",
+      "summary": "Nav Singh explores how to support the predictive back gesture in Android apps, as part of Android 13, and 14.",
+      "url": "https://www.youtube.com/watch?v=Lsvv6ZA6Lhc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Koin 3.4? Koin DSL",
+      "summary": "What's new in Koin 3.4? Arnaud Giuliani presents how better to use the Koin DSL with the latest Koin improvements.",
+      "url": "https://www.youtube.com/watch?v=CaanjTlGoLw",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Opportunity Cost and Letting Go: How to Profit from Your Stalled Projects",
+      "summary": "Donn Felker's thoughts on continuing to work on something even though your time could be better spent elsewhere.",
+      "url": "https://www.donnfelker.com/opportunity-cost-and-letting-go-how-to-profit-from-your-stalled-projects/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "How Spotify does DPE with Backstage - July 12th",
+      "summary": "Why did Spotify, a world-famous media streaming company, internally create and release Backstage, a Developer Experience platform? Register here for this July 12th live webinar.",
+      "url": "https://gradle.com/training/dpe-lowdown-how-spotify-does-dpe-with-backstage-2/",
+      "sponsored": false
+    }
+  ]
+}

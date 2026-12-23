@@ -1,0 +1,231 @@
+{
+  "number": 489,
+  "date": "2021-10-24",
+  "href": "/issues/issue-489",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 學習路線圖",
+      "summary": "Victor Brandalise 分享一份路線圖，讓你按圖學習 Compose，也能找出自己還不熟悉的主題。",
+      "url": "https://victorbrandalise.com/roadmap-for-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose：填滿可用寬度或高度",
+      "summary": "Bevan Steele 分享一個小技巧，確保 composable 的高度測量結果符合預期。",
+      "url": "https://www.rockandnull.com/jetpack-compose-fillmaxheight-fillmaxwidth/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一律提供 Modifier 參數",
+      "summary": "Chris Banes 解釋為什麼只要 composable 會產生版面配置，即使只是簡單的 Box，也應提供 Modifier 參數。",
+      "url": "https://chris.banes.dev/always-provide-a-modifier/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2021 年行動購物 App 現況",
+      "summary": "探索購物 App 的最新行動開發趨勢，看看表現最好的 App 如何脫穎而出。下載報告了解詳情。",
+      "url": "https://go.bitrise.io/downloads/state-of-mobile-shopping-apps-2021?utm_source=sponsorship&utm_medium=cpc&utm_campaign=androidweekly_Shopping2021",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 12 對通知間接啟動 Activity 的限制",
+      "summary": "在 Android 12 點選通知後，有時等了幾分鐘畫面才突然跳出來？Nav Singh 說明原因與修正方式。",
+      "url": "https://proandroiddev.com/notification-trampoline-restrictions-android12-7d2a8b15bbe2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 Apollo3 與 GraphQL",
+      "summary": "Eric Donovan 整理 Apollo GraphQL 函式庫第 3 個主要版本的所有新功能。",
+      "url": "https://dev.to/erdo/android-apollo3-and-graphql-1e8m",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 資料序列化教學：使用 Kotlin Serialization 函式庫",
+      "summary": "Kshitij Chauhan 示範如何在 Android App 中使用 Kotlin Serialization，並介紹它與其他資料序列化函式庫的差異。",
+      "url": "https://www.raywenderlich.com/26883403-android-data-serialization-tutorial-with-the-kotlin-serialization-library",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "事故檢討與事後分析的最佳實務",
+      "summary": "服務中斷遲早會發生。Gergely Orosz 整理事故發生時的應對實務。",
+      "url": "https://blog.pragmaticengineer.com/postmortem-best-practices/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Assisted Inject 減少樣板程式碼？",
+      "summary": "FunkyMuse 解釋什麼是輔助注入，以及如何在 Dagger 2 中正確實作。",
+      "url": "https://funkymuse.dev/posts/assisted-inject-on-steroids/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何更新 Android 的 Realm SDK 資料庫結構",
+      "summary": "Mohit Sharma 示範 App 在 Play Store 正式上架後，如何更新資料庫結構，並將使用者資料從舊結構遷移至新結構。",
+      "url": "https://medium.com/realm/how-to-update-realm-sdk-database-schema-for-android-a5c300012b26",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "啟動畫面的最終做法",
+      "summary": "Anthony Kiniyalocts 聚焦 App 啟動畫面即將迎來的變更。",
+      "url": "https://bignerdranch.com/blog/splash-screens-the-final-right-way/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 架構師",
+      "summary": "IMG.LY 正在招募有經驗的 Android 架構師，主導新功能並參與整個開發流程。你將負責 SDK 各層的開發，與客戶交流以了解需求，並與兼具創意和技術實力的設計師及開發者合作。",
+      "url": "https://imgly.jobs.personio.de/job/399317?_pc=517328#apply",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Konrad 歡迎各種資歷的 Android 開發者加入行動團隊，為全球令人期待的企業打造原生 App。團隊有 200+ 名開發者，喜歡一起解難題、學習並享受開發的樂趣！",
+      "url": "https://grnh.se/72f3d9503us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Konrad 歡迎各種資歷的 Android 開發者加入行動團隊，為全球令人期待的企業打造原生 App。團隊有 200+ 名開發者，喜歡一起解難題、學習並享受開發的樂趣！",
+      "url": "https://grnh.se/ac93d1fa3us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（Kotlin）",
+      "summary": "我們打造全原生 Android App，讓醫療專業人員每天都能提升工作效率、改善病患照護。App 以 100% Kotlin 開發，採用最新的 Jetpack 函式庫，目前正轉用 Jetpack Compose。歡迎加入全遠端 Android 團隊！",
+      "url": "https://grnh.se/10c6adfb1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "你將設計並開發全新的 Kotlin Android SDK，讓 The Knot、Lyft、ProfitWell 等客戶嵌入 Android App，以原生行動體驗吸引更多人使用 App、帶動成長。我們目前已在網頁 App 提供 14 億次體驗，Android SDK 有望讓這個數字達到 2 倍！",
+      "url": "https://jobs.lever.co/appcues-2/abadf385-30cb-4f92-a0e2-ddeac95519d5",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android／Kotlin 開發者",
+      "summary": "100% 遠端職缺！我們正在招募資深 Android／Kotlin 開發者。你可以在任何地方為全球頂尖品牌工作，獲得支持，投入更多時間做喜歡的事。歡迎加入充滿活力的遠端開發者社群。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_me",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SplitButton",
+      "summary": "兼具兩種功能的選單按鈕：可直接執行預設動作，也可從選單中選擇其他動作。",
+      "url": "https://github.com/kojofosu/SplitButton",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "simple-stack",
+      "summary": "Simple Stack 是返回堆疊函式庫，也是導覽框架，可簡化 Fragment、View 或其他元件的導覽與狀態管理。",
+      "url": "https://github.com/Zhuinden/simple-stack/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Play Console 推出「資料安全性」專區",
+      "summary": "Google 正逐步推出「資料安全性」專區，讓開發者清楚說明是否及如何蒐集、分享與保護使用者資料，供使用者在安裝 App 前查看。",
+      "url": "https://android-developers.googleblog.com/2021/10/launching-data-safety-in-play-console.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "在 #AndroidDevSummit 幫 Team Jetpack 對抗製造混亂的程式錯誤",
+      "summary": "打造自己的 Team Jetpack 超級英雄，自訂造型與風格，自由搭配 Android 程式設計能力加成，解鎖神奇的超能力。",
+      "url": "https://android-developers.googleblog.com/2021/10/android-devs-assemble.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "調整商業模式，回應開發者需求",
+      "summary": "自 2022 年 1 月 1 日起，Google 將 Google Play 所有訂閱的服務費從 30% 降至 15%。",
+      "url": "https://android-developers.googleblog.com/2021/10/evolving-business-model.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Home 以智慧家庭平台之姿回歸",
+      "summary": "Google 的智慧家庭開發平台與工具有了新名稱：Google Home。",
+      "url": "https://www.androidpolice.com/google-home-returns-as-a-smart-home-platform-thats-actually-exciting/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Smart Home Developer Summit 2021",
+      "summary": "Google 第 2 屆 Smart Home Developer Summit 將從 10 月 21 日起分 3 場向全球播出。請到活動網站查看適合所在時區的場次！",
+      "url": "https://eventsonair.withgoogle.com/events/smarthomesummit2021",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KMM Beta 發展路線圖",
+      "summary": "Kate Petrova 介紹 KMM Beta 預計帶來的重要變更，包括 Kotlin/Native 的新記憶體管理方式、改良的 Apple 平台整合工具，以及預設啟用的階層式專案結構等。",
+      "url": "https://www.youtube.com/watch?v=LE-Dy9XCLxk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Paging：顯示資料與載入狀態",
+      "summary": "TJ Dahunsi 探討分頁讀取已排序的資料集時，如何以資料庫作為唯一可信的資料來源。",
+      "url": "https://www.youtube.com/watch?v=OHH_FPbrjtA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從 Java 到 Kotlin",
+      "summary": "Nat Pryce 和 Duncan McGregor 聊到新書《Java to Kotlin: A Refactoring Guidebook》，並分享協助企業與獨立開發者遷移至 Kotlin 的經驗。",
+      "url": "https://talkingkotlin.com/from-java-to-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 Play Console 全新的「資料安全性」專區",
+      "summary": "Google Play 新增「資料安全性」專區，讓開發者清楚說明是否及如何蒐集、分享與保護使用者資料，供使用者在安裝 App 前查看。",
+      "url": "https://www.youtube.com/watch?v=pNAS_0IcHtM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Sebastian Kaspari 聊 Firefox for Android",
+      "summary": "Sebastian Kaspari 帶你了解開發行動瀏覽器需要做哪些工作，並介紹 Mozilla 生態系中的開放原始碼專案。",
+      "url": "https://thebakery.dev/21/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "珍惜每一顆光子",
+      "summary": "Bart Wronski 帶 Tor、Romain 和 Chet 認識 Pixel 手機的相機影像處理流程，聊相機如何擷取影像，以及讓 Pixel 拍出漂亮照片的演算法如何運作。",
+      "url": "https://adbackstage.libsyn.com/episode-177-honor-every-photon",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 2021 年度線上盛會主題演講",
+      "summary": "Kotlin 年度盛會帶來重大消息，並揭示 Kotlin 的未來規劃！",
+      "url": "https://www.youtube.com/watch?v=3uVUDsoE_5U",
+      "sponsored": false
+    }
+  ]
+}

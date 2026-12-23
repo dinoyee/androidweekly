@@ -1,0 +1,217 @@
+{
+  "number": 198,
+  "date": "2016-03-27",
+  "href": "/issues/issue-198",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Use Bottom Sheets With the Design Support Library",
+      "summary": "The Design support library has improved with time, adding support for bottom sheets with the 23.2 release. In this article, you learn how to easily implement the bottom sheet pattern into your own apps.",
+      "url": "http://code.tutsplus.com/articles/how-to-use-bottom-sheets-with-the-design-support-library--cms-26031",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Shortcomings of Android Thread Annotations",
+      "summary": "When the Android thread annotations such as @UiThread and @WorkerThread were announced, Michael Comella was excited. However, many months later, he felt the annotations didn’t work as well as he had hoped but didn’t know the exact cause. He decided to investigate why.",
+      "url": "http://mcomella.xyz/blog/2016/thread-annotations.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AutoValue Extensions",
+      "summary": "Google’s AutoValue library provides easy value types in Java through code generation and its forthcoming release has a powerful new feature: extensions. This talk introduces the extensions feature, cover useful extensions for Android, and offer tips for building your own.",
+      "url": "http://jakewharton.com/presentation/2016-03-08-ny-android-meetup/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Vectors For All (finally)",
+      "summary": "This is the third post in an occasional series looking at the state of VectorDrawable support for Android. Google released Android Support Library 23.2 which, among other things contains the eagerly anticipated VectorDrawableCompat.",
+      "url": "https://blog.stylingandroid.com/vectors-for-all-finally/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Five Lesser-Known Ways to Hang Your Main Thread",
+      "summary": "In general, any method invocation that causes the main thread to hang for 16*N milliseconds will lead to N dropped frames. We call such methods hung methods. In this blog post, we’ll first look at a hung method example, then look into five lesser-known ways that may hang the main thread.",
+      "url": "http://blog.nimbledroid.com/2016/03/21/ways-to-hang-main-thread.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Open-sourcing LightCycle for Android",
+      "summary": "SoundCloud recently open-sourced LightCycle, an Android library that helps break logic out of Activity and Fragment classes into small, self-contained components called LightCycles.",
+      "url": "https://developers.soundcloud.com/blog/Open-sourcing-LightCycle-for-Android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adopting RxJava on Airbnb Android, with Felipe Lima",
+      "summary": "This talk covers Airbnb’s experience adopting these new paradigms and technologies, including motivations, implementation difficulties, and lessons learned along the way. It also walks through production code examples, comparing imperative versus reactive approaches, and discusses their respective advantages and limitations.",
+      "url": "https://realm.io/news/kau-felipe-lima-adopting-rxjava-airbnb-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The First Five Years",
+      "summary": "Mark Allison has been sharing his knowledge of Android by writing weekly in-depth articles for our benefit. Please be sure to thank him on Twitter, G+ or this post. And hire him while he's still available!",
+      "url": "https://blog.stylingandroid.com/the-first-five-years/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava - The Problem with Subjects",
+      "summary": "Subjects are both an Observable and an Observer. Some features and capabilities may seem convenient but can quickly encourage anti-patterns. Thomas Nield writes about some issues you might run into.",
+      "url": "http://tomstechnicalblog.blogspot.com/2016/03/rxjava-problem-with-subjects.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advanced RxJava: Writing a custom reactive base type",
+      "summary": "From time to time, the question or request comes up that one would really like to have his/her own reactive type. Even though RxJava's Observable has plenty of methods and extension points via lift(), extend() and compose(), one feels the Observable should have the operator xyz() or in some chains, the chain shouldn't allow calling uvw().",
+      "url": "http://akarnokd.blogspot.com/2016/03/writing-custom-reactive-base-type.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild: the world's first mobile iteration platform.",
+      "summary": "Buddybuild is a mobile continuous integration and deployment platform that takes minutes to setup. Our SDK makes it super easy to get feedback and crash reports from users in real-time. Stop cobbling together and maintaining disparate build, deployment, crash reporting and feedback systems. Focus on what you do best: creating apps people love!",
+      "url": "https://www.buddybuild.com/?ref=androidweekly0328",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired - The Marketplace for Android Developer Jobs",
+      "summary": "Android developers are in demand, so shouldn't companies apply to you? On Hired, that's exactly how it works. Get 5+ job offers from companies like Uber, Stripe, and Facebook with 1 application. Join Hired today and get a 1k bonus when you get a job!",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Mobile App Design: Engage Users and Drive Conversions",
+      "summary": "In a crowded market, how does an app attract new customers, gain loyalty, and deliver value? With great design for a delightful app experience.",
+      "url": "https://www.thinkwithgoogle.com/collections/principles-of-mobile-app-design-engage-users-and-drive-conversions.html",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Keyline Pushing app + Layout Bound",
+      "summary": "Taylor Ling often gets asked how do he inspect an app from design perspective, especially on the layout, alignment, keylines etc., so he shares his tools & techniques in this post.",
+      "url": "http://androiduiux.com/2016/03/23/designprotip-keyline-pushing-app-layout-bound/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Motion Design is the Future of UI",
+      "summary": "So what is all the fuss about? And why does it matter? Motion tells stories. Everything in an app is a sequence, and motion is your guide. For every button clicked and screen transition, there is a story that follows.",
+      "url": "https://blog.prototypr.io/motion-design-is-the-future-of-ui-fc83ce55c02f#.j9nd6n6yl",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Bottom Tabs On Android",
+      "summary": "Given that Android already has a pattern of displaying tabs at the top of the app, two obvious reasons to shift those to the bottom stand out: The bottom of the screen is often easier to reach on a large phone, Putting tabs at the bottom gives the design visual balance.",
+      "url": "http://blog.iangclifton.com/2016/03/19/bottom-tabs-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "UX Design for Mobile: Bottom Navigation",
+      "summary": "According to Nick Babich, it’s important to place top-level and frequently-used actions at the bottom of the screen, because they are comfortably reached with one-handed or one-thumb interactions.",
+      "url": "https://uxplanet.org/perfect-bottom-navigation-for-mobile-app-effabbb98c0f#.z9wpqrtwa",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Microinteractions: The Secret of Great App Design",
+      "summary": "The best products do two things well: features and details. Features are what draw people to your product. Details are what keep them there. And details are what actually make our app stand out from our competition.",
+      "url": "https://uxplanet.org/microinteractions-the-secret-to-great-app-design-4cfe70fbaccf#.8ji3xgx27",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Mobile Developer",
+      "summary": "Khan Academy is on a mission to provide a free, world-class education for anyone, anywhere. See the impact you can make at http://khan.co/ka_stories and come help build apps to deliver free high-quality learning content using the latest Android technologies (RxJava, Dagger, Retrofit, etc)",
+      "url": "http://grnh.se/2cmief",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Censio is shaping the future of the connected world, and saving lives in the process. Our data scientists and engineers are using advanced smartphone sensor technology, big data and analytics to improve driver safety, while redefining how insurance is priced and delivered.",
+      "url": "http://grnh.se/xejy3w",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Mobile Engineer - Android",
+      "summary": "Rally Health, Inc., is a digital health company that makes it easy for individuals to take charge of their health and wellness by helping individual & employers reimagine consumer health engagement. We're looking for someone to join our Android Team!",
+      "url": "http://grnh.se/nam4o0",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Yelp connects consumers with great local businesses all across the world. We’re looking for Android developers of all levels who love creating delightful user experiences for millions of people and thrive in taking ownership of the product they work on.",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Lightcycle",
+      "summary": "LightCycle is an Android library that helps break logic out of Activity and Fragment classes into small, self-contained components called LightCycles.",
+      "url": "https://github.com/soundcloud/lightcycle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MaterialColorsApp",
+      "summary": "A handy little Mac app by Roman Nurik that gives you quick access to the standard material design color palette.",
+      "url": "https://github.com/romannurik/MaterialColorsApp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LandscapeVideoCamera",
+      "summary": "Powerful custom Android Camera with granular control over the video quality and filesize, restricting recordings to landscape only.",
+      "url": "https://github.com/JeroenMols/LandscapeVideoCamera",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Experiments I/O Challenge",
+      "summary": "Join Google in a celebration of creativity and code. Enter your Android Experiment between now and April 13th and win a chance for it (and you) to go to Google I/O 2016!",
+      "url": "https://www.androidexperiments.com/challenge",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Fragmented Podcast Update – TSHIRTS!",
+      "summary": "Announcing the Limited Edition Fragmented T-Shirt",
+      "url": "http://fragmentedpodcast.com/misc/sol2/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.1 Preview 4 Available",
+      "summary": "Google has pushed Android Studio 2.1 Preview 4 to the canary channel. This build incorporates more bug fixes for Instant Run",
+      "url": "http://tools.android.com/recent/androidstudio21preview4available",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Google's New Accessibility Scanner",
+      "summary": "The new Accessibility Scanner app allows you to check your apps for potential problems or possible improvements in terms of accessibility. It's a free download in the Play Store, but at the moment it looks like it's limited to Android 6.0 devices.",
+      "url": "http://www.androidpolice.com/2016/03/23/googles-new-accessibility-scanner-helps-developers-check-their-apps-for-accessibility-issues/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Design notes with Max Ignatyev of Sympli",
+      "summary": "This week Liam Spradlin spoke with Max Ignatyev, the founder of Sympli.io, a tool that bridges apps like Photoshop and Sketch with IDEs like Android Studio and X Code to ease collaboration between developers and designers.",
+      "url": "http://www.designnotes.fm/all/with-max-ignatyev-of-sympli",
+      "sponsored": false
+    }
+  ]
+}

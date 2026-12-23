@@ -1,0 +1,210 @@
+{
+  "number": 495,
+  "date": "2021-12-05",
+  "href": "/issues/issue-495",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Victor Brandalise 解說 Crashlytics 的運作原理",
+      "summary": "Victor Brandalise 深入探討 Firebase Crashlytics 函式庫的運作方式。",
+      "url": "https://victorbrandalise.com/under-the-hood-crashlytics/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Emerge 更深入了解你的應用程式",
+      "summary": "Emerge Tools 會在每個 PR 分析應用程式大小，協助團隊在發布給使用者前發現並防止體積回升。Dropbox、Faire、Life360 等全球頂尖行動開發團隊都信賴 Emerge。現在就開始使用，打造更好、更精巧的應用程式！",
+      "url": "https://www.emergetools.com/?utm_source=aw&utm_medium=sponsor",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mac OSX 的 Gradle 即時語音通知腳本",
+      "summary": "Sam Edwards 介紹 Saydle。這個腳本封裝 Gradle Wrapper（gradlew），透過 Mac OSX 的 say 指令，以語音通知你任務成功或失敗。",
+      "url": "https://handstandsam.com/2021/12/03/introducing-saydle-a-real-time-gradle-audio-notification-script-for-mac-osx/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 與 AGP 建置 API：強化你的外掛程式",
+      "summary": "Murat Yener 介紹 Gradle 的 task、provider、property，以及任務輸入與輸出的用法，並示範如何運用新的 Artifact API，在外掛程式中取得各種建置產物。",
+      "url": "https://medium.com/androiddevelopers/gradle-and-agp-build-apis-taking-your-plugin-to-the-next-step-95e7bd1cd4c9?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 打造聊天功能",
+      "summary": "試試 Stream 全新的 Jetpack Compose Chat SDK！教學示範如何用幾行程式碼加入應用程式內訊息功能，並介紹元件的彈性與自訂選項。程式碼全面開源，歡迎提供意見或參與貢獻。",
+      "url": "https://getstream.io/chat/compose/tutorial/?utm_source=AndroidWeekly&utm_medium=new[%E2%80%A6]nt=Developer&utm_campaign=AndroidWeekly_Dec2021_JetpackCompose",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們的第一個開源專案",
+      "summary": "Leland Takamine 發表 dadb。這套 Kotlin/Java 函式庫可直接連線到 Android 裝置，無須 adb 執行檔或 ADB 伺服器。",
+      "url": "https://blog.mobile.dev/our-first-open-source-project-54cd8edc452f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "初探 Material You",
+      "summary": "Igor Escodro 介紹 Material You 的幾個核心概念，以及深入認識這套新設計的方法。",
+      "url": "https://proandroiddev.com/a-first-look-at-material-you-f8daea85b0d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Festina 導入 Kotlin Multiplatform 的經驗",
+      "summary": "Siggi Gunnarsson 和團隊最近開始使用 Kotlin Multiplatform，以加快開發速度並減少程式錯誤。本文分享團隊的導入經驗與目前進展。",
+      "url": "https://www.festinasweden.se/kotlin-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose + Wear OS：半音階調音器",
+      "summary": "Arildo Borges Jr 透過實例展示 Jetpack Compose 在 Wear OS 上的應用。",
+      "url": "https://proandroiddev.com/compose-wear-os-chromatic-tuner-47aa50b44b6?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 應用程式啟動與效能最佳化，第 1 篇",
+      "summary": "Vishu Gupta 在系列首篇說明如何選擇合適的工具來改善應用程式效能。",
+      "url": "https://proandroiddev.com/android-app-startup-and-performance-optimisation-the-right-way-15f663208383?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 建立分段進度列",
+      "summary": "Stephen Vinouze 示範如何在 Android 上透過自訂繪製實作分段進度列。",
+      "url": "https://medium.com/betclic-tech/building-a-segmented-progress-bar-in-android-e3f198db393d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "告別 View ID",
+      "summary": "Saket Narayan 分享 Compose UI 如何改善建構使用者介面的方式。",
+      "url": "https://saket.me/graduating-from-view-ids/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 測試入門",
+      "summary": "本文透過逐步說明與實作技巧，帶你學會測試 Android 上的 Jetpack Compose 版面配置。",
+      "url": "https://blog.bitrise.io/post/getting-started-with-testing-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在現代 Android 開發中以型別安全的方式涵蓋所有異常流程",
+      "summary": "Rafael Costa 分享為新專案研究錯誤處理方案時的發現。",
+      "url": "https://proandroiddev.com/considering-all-unhappy-paths-in-a-type-safe-way-in-modern-android-bc41e9aaa55",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "軟體工程師",
+      "summary": "我們是一群轉做工具開發的前行動端工程師，致力於讓行動開發團隊工作更順手。如果你願意轉換技術棧，與業界優秀的行動開發團隊密切合作，一起打造新一代行動開發工具，歡迎加入！",
+      "url": "https://www.runway.team/careers/software-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Konrad 正在招募各種資歷的 Android 開發者，加入行動開發團隊，為全球備受矚目的企業打造原生應用程式。我們的團隊有 200+ 名開發者，樂於挑戰難題、持續學習，也享受開發的樂趣！",
+      "url": "https://grnh.se/72f3d9503us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們正在招募初階到資深的 Android 軟體開發者，為 GM Infotainment 系統設計及開發世界一流的車載應用程式。你將負責所屬領域的完整軟體開發流程。",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Markham-Ontario-Canada/Intermediate-Android-Developer_JR-000050534",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dadb",
+      "summary": "可直接連線到 Android 裝置的 Kotlin/Java 函式庫，無須 adb 執行檔或 ADB 伺服器。",
+      "url": "https://github.com/mobile-dev-inc/dadb",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-developer-roadmap",
+      "summary": "Android Developer Roadmap 2022 提供建議學習路徑，協助你認識 Android 開發。",
+      "url": "https://github.com/skydoves/android-developer-roadmap",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "saydle",
+      "summary": "Saydle 封裝了 Gradle Wrapper，透過 OSX 的 say 指令，以語音通知你任務成功或失敗。",
+      "url": "https://github.com/handstandsam/saydle",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用簡易工具在 Android 製作裝置端機器學習展示",
+      "summary": "PyTorch 近期推出 PyTorchLive，這套易用的工具函式庫可在 Android 和 iOS 上製作裝置端機器學習展示。使用 Live，幾分鐘內就能完成可執行的行動應用程式展示。",
+      "url": "https://pytorch.org/live/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform 1.0 正式推出",
+      "summary": "JetBrains 的 Kotlin 宣告式 UI 框架 Compose Multiplatform 已推出 1.0 版，可用於正式環境。",
+      "url": "https://www.youtube.com/watch?v=JKjN5mmnSX0",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用穩定版 Jetpack Watch Face 函式庫開發錶面",
+      "summary": "為了讓開發者能更精細地控制自訂錶面，Google 近期推出了從頭以 Kotlin 撰寫的 Jetpack Watch Face 函式庫。",
+      "url": "https://android-developers.googleblog.com/2021/12/develop-watch-faces-with-stable-jetpack.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Chicago Roboto 2021 議程影片",
+      "summary": "收錄 Chicago Roboto 2021 所有場次的影片。",
+      "url": "https://chicagoroboto.com/session-videos/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Flibberty Widget",
+      "summary": "Chet 和 Romain 本集訪問倫敦工程辦公室的 Nicole McWilliams 與 Petr Čermák，聊他們在 App Widgets 與 Digital Wellbeing 的開發工作。",
+      "url": "https://adbackstage.libsyn.com/flibberty-widget",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Kotlin 中使用 Retrofit，你可能不知道的事",
+      "summary": "Retrofit 是目前最受歡迎的 Android 網路函式庫。這場錄自 Chicago Roboto 的演講由 Rahul Pandey 深入解析 Retrofit 的內部運作。",
+      "url": "https://www.youtube.com/watch?v=eomdGn7XGNo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "將 Android 應用程式的建置設定從 Groovy 遷移到 Kotlin",
+      "summary": "這部影片示範如何將 Android 應用程式的建置設定從 Groovy 遷移到 Kotlin Script。",
+      "url": "https://www.youtube.com/watch?v=3xRIx9hVT8c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Gradle 提升 Android 開發效率的歷程",
+      "summary": "這個案例介紹 Cash App 與 Gradle 如何合作找出瓶頸、最佳化 Cash App 的建置流程，並提升開發效率。Square 的 John Rodriguez 與 Gradle 的 Rooz Mohazzabi 將分享合作過程中的成果與發現。",
+      "url": "https://www.youtube.com/watch?v=TnknZvqboJk",
+      "sponsored": false
+    }
+  ]
+}

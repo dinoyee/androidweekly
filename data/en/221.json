@@ -1,0 +1,196 @@
+{
+  "number": 221,
+  "date": "2016-09-04",
+  "href": "/issues/issue-221",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android ImageView ScaleType: A Visual Guide",
+      "summary": "If you're new to the field of layouting Android apps understanding ScaleType of ImageViews is hard. Luckily the guys at Thoughtbot have created a visual guide for a better understanding.",
+      "url": "https://robots.thoughtbot.com/android-imageview-scaletype-a-visual-guide",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "5 steps to creating frustration-free Android test devices",
+      "summary": "Dan Kim from the Basecamp teams explains his testing devices setup so that manual testing doesn’t crush your soul.",
+      "url": "https://m.signalvnoise.com/5-steps-to-creating-frustration-free-android-test-devices-9bb2750edd19#.llmywkn30",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Security issues with Android Accessibility",
+      "summary": "It seems that sensitive information of a password EditText can be leaked using accessibility features. The post also provides some counter measures.",
+      "url": "https://medium.com/@vedprakashrout/android-accessibility-75fdc5810025#.y0kg4zfrn",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to fix horizontal scrolling in your Android app",
+      "summary": "Nice post by Manideep Polireddi on how to scroll right way (and thus how to consume touch events).",
+      "url": "http://nerds.headout.com/fix-horizontal-scrolling-in-your-android-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Update Dependencies. Code. Repeat.",
+      "summary": "Very nice article by Nishant Srivastava about how to stay sane when updating an Android Project. It seems like a current trend if we compare this article to \"Android-gradle extra properties\" from last week but good insights nonetheless.",
+      "url": "http://crushingcode.co/update-dependencies-code-repeat/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DI 101 — Part 2",
+      "summary": "It's the second part by Roberto Orgiu about how to do dependency injection for the Android platform.",
+      "url": "https://medium.com/di-101/di-101-part-2-9f7f4e1dcc81",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Inject interfaces without provide methods on Dagger 2",
+      "summary": "In this blog post you'll learn how to lever the @Bind annotation to get rid of boilerplate code in your dagger module.",
+      "url": "https://medium.com/@ferhatparmak/inject-interfaces-without-providing-in-dagger-2-618cce9b1e29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing ExpandableRecyclerView",
+      "summary": "Expandable RecyclerView by ThoughtBot is an open source library for expanding and collapsing groups using RecyclerView.Adapter.",
+      "url": "https://robots.thoughtbot.com/introducing-expandablerecyclerview",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating Custom Annotations in Android",
+      "summary": "In this blog post by Amit Shekhar you'll learn the arcane art of writing annotations.",
+      "url": "https://medium.com/@amitshekhar/creating-custom-annotations-in-android-a855c5b43ed9#.yrjf6qo3z",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "It’s parfetti time!",
+      "summary": "Ok we can't imagine an immediate use case. But if you're into particles and confetti then this blog post is for you. It explains how they created a view that... well... displays moving confetties.",
+      "url": "https://medium.com/@jinatonic/its-parfetti-time-f40634472608",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Converting callback async calls to RxJava",
+      "summary": "The guys at Yammer are explaining in their blogpost how they migrated some async callback code to RxJava.",
+      "url": "https://medium.com/we-are-yammer/converting-callback-async-calls-to-rxjava-ebc68bde5831",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "How to get your App Rankings over API?",
+      "summary": "Access your daily app rankings in all countries and lists on Google Play™ and on Apple App Store® programmatically. It is easy to integrate your rankings into your own dashboard or report system through our API.",
+      "url": "https://42matters.com/docs/app-market-data/android/apps/ranks?utm_source=androidweekly&utm_medium=email&utm_campaign=RANKS-2016-09-04&utm_term=",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Android has come a long way. So has finding a job.",
+      "summary": "You're on the cutting edge of mobile, so why job hunt like it's 1999? Try Hired today to get in front of 4,000+ top companies simultaneously.",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=longway&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Photo Editor SDK",
+      "summary": "Enhance your app with a photo editor with plenty of features and styles. The SDK is fully customizable - within minutes.",
+      "url": "https://www.photoeditorsdk.com/?utm_source=androidweekly&utm_medium=email&utm_term=newsletter&utm_content=20160904&utm_campaign=aw-20160904",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer – Android",
+      "summary": "Our Mobile Software Engineering Team (Rheinfabrik) works on the cutting edge to produce high-quality mobile apps for both iOS and Android. We are now on the lookout for a Software Engineer to join this dynamic team.",
+      "url": "http://bit.ly/2bQqsJo",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Post a Job in Android Weekly",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ItemTouchHelper Extension",
+      "summary": "Extension for ItemTouchHelper with swipe settling, recover and no conflict with RecyclerView.",
+      "url": "https://github.com/loopeer/itemtouchhelper-extension",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Fresco Image Viewer",
+      "summary": "Simple full screen image viewer for Fresco library that includes \"pinch to zoom\" and \"swipe to dismiss\" gestures.",
+      "url": "https://github.com/stfalcon-studio/FrescoImageViewer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ABTestGen",
+      "summary": "An Android library for generating simple A/B tests that makes writing simple tests simpler by using annotations.",
+      "url": "https://github.com/imperial-crystalline-recursion/abtestgen",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RecyclerViewHelper v24.2.0",
+      "summary": "Nishant Srivastava has released RecyclerViewHelper v24.2.0. Update your projects.",
+      "url": "https://github.com/nisrulz/recyclerviewhelper",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Paginize",
+      "summary": "A light-weight application framework for Android.",
+      "url": "https://github.com/neevek/Paginize",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The Power Of “Early Access”",
+      "summary": "If you have launched a mobile app you know that publishing & pray is not the best process. This is why Google has created a special \"Early Access\" collection where you can attract early adopters to try out new concepts and learn how the users will use your app.",
+      "url": "http://android-developers.blogspot.de/2016/09/the-power-of-early-access.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.2 RC is now available",
+      "summary": "Lot's of bugfixes and almost there for final release. Grab it while it's hot.",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudio22rcisnowavailable",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Activity Lifecycle",
+      "summary": "Kristin Marsicano tells us all about the Android activity lifecycle. What happens to your app when the user switches to play Pokémon go and the system run outs of memory?",
+      "url": "https://www.youtube.com/watch?v=L4gguey2aSY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TheContext Podcast Part 2",
+      "summary": "In the second part you'll learn about Continuous Integration (CI) & Continuous Delivery (CD) with Fernando Cejas from SoundCloud.",
+      "url": "https://github.com/artem-zinnatullin/TheContext-Podcast/blob/master/show_notes/Episode_6_part2.md",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Tips and tricks for Android Development",
+      "summary": "Cheatsheet about tips and tricks for Android Development for Android Studio, Emulator and many more.",
+      "url": "https://github.com/nisrulz/android-tips-tricks",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Upcoming Android Conferences And Events",
+      "summary": "Stay up to date about upcoming Android development events and conferences with our conferences list.",
+      "url": "http://androidweekly.net/conferences",
+      "sponsored": false
+    }
+  ]
+}

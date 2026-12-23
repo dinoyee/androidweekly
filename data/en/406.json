@@ -1,0 +1,210 @@
+{
+  "number": 406,
+  "date": "2020-03-22",
+  "href": "/issues/issue-406",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "A first look at AndroidX Activity Result APIs",
+      "summary": "Milosz Lewandowski a look at the newly introduced Activity Result APIs, which add an ability to handle requests for Activity result in a type-safe way.",
+      "url": "https://medium.com/@miloszlewandowski/a-first-look-at-androidx-activity-result-apis-3dc0f887de09",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons: Archive",
+      "summary": "Mark Allison modifies a flat animation to take on a three-dimensional appearance.",
+      "url": "https://blog.stylingandroid.com/animatedicons-archive/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dynamic Delivery in multi-module projects at Bumble - Part 1",
+      "summary": "In this post you'll learn about how to dynamically deliver parts of your app (e.g. A/B Tests or country specific code for recognising banking card numbers). You'll learn about how SplitInstallManager does the heavy lifting and what for caveats you have to look out for. Be sure to check out the second part as well.",
+      "url": "https://medium.com/p/part-1-dynamic-delivery-in-multi-module-projects-at-bumble-part-1-733748fdcad5?source=email-a44a9a02ef8c--writer.postDistributed&sk=2d7654c81063518aee58015bdcc43ec4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dynamic Delivery in multi-module projects at Bumble - Part 2",
+      "summary": "In this follow up you'll learn a bit about Badoos take on RIB (Router, Interactor & Builder) and how they split up a real world application.",
+      "url": "https://badootech.badoo.com/part-2-dynamic-delivery-in-multi-module-projects-at-bumble-2220ad097ced",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose: State",
+      "summary": "In this post by Alex Zhukovich you'll learn how to put state in your Jetpack architecture. You'll learn about @Model and @Composable functions and how to use them to declaratively create your UI.",
+      "url": "https://alexzh.com/jetpack-compose-state/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Data Privacy for Android",
+      "summary": "In this data privacy tutorial for Android with Kotlin, Kolin Stürt shows how to protect users’ data.",
+      "url": "https://www.raywenderlich.com/6901838-data-privacy-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Subtle Memory Leak - Fragment, RecyclerView and its Adapter",
+      "summary": "Understanding and using framework callbacks correctly can help mitigate common errors. Charles Muchene shows how to employ tools and libraries such as the Android Studio profiler and LeakCanary to assist in uncovering hidden issues within your code.",
+      "url": "https://charlesmuchene.hashnode.dev/a-subtle-memory-leak-fragment-recyclerview-and-its-adapter-ck805s7jd03frzns17uapi3vh",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Make impossible states impossible",
+      "summary": "Pin-Sho Feng shows how to leverage the Kotln compiler to ensure that we can only have valid models so that it's impossible to have incorrect cases.",
+      "url": "https://dev.to/psfeng/make-impossible-states-impossible-kotlin-edition-189e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Speeding up the detekt task in a multi-project Gradle build",
+      "summary": "This article shows you how to significantly speed up the detekt task in a multi-project Gradle build.",
+      "url": "https://madhead.me/posts/detekt-faster/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Random Musings on the R Developer Preview 2",
+      "summary": "Mark Murphy takes a look at Android R Developer Preview 2",
+      "url": "https://commonsware.com/blog/2020/03/19/random-musings-r-dp2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unit Testing Delays, Errors & Retries with Kotlin Flows",
+      "summary": "Mohit shares how to test delays, retries, and errors with Flows. He's also added useful tips and things to watch out for when unit testing.",
+      "url": "https://medium.com/@heyitsmohit/unit-testing-delays-errors-retries-with-kotlin-flows-77ce00d0c2f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building an App with Kotlin Multiplatform: Building our Authentication module",
+      "summary": "In this blog post, Joe Birch builds the first Kotlin Multiplatform module which will be used to handle the networking layer of an authentication feature.",
+      "url": "https://joebirch.co/2020/03/19/building-an-app-with-kotlin-multiplatform-building-our-authentication-module/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Full-Screen Intent Notifications",
+      "summary": "Giorgos Neokleous describes full-screen intents, as well as how and when they should be used.",
+      "url": "https://www.giorgosneokleous.com/2020/03/15/full-screen-intent-notifications-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing the Motion System With Material Components for Android",
+      "summary": "A Deep Dive by Somesh Kumar into Motion Transitions with the new update of the Material Design Component Library.",
+      "url": "https://proandroiddev.com/implementing-the-motion-system-with-material-components-for-android-75bfeef8de9e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android’s CameraX Jetpack Library is now in Beta!",
+      "summary": "Oscar Wahltinez provides a brief overview of CameraX Jetpack Library and shares what’s new in Beta.",
+      "url": "https://medium.com/androiddevelopers/androids-camerax-jetpack-library-is-now-in-beta-bf4cf0cc3ea6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Server-Driven UI using Jetpack Compose",
+      "summary": "Vipul Asri shows how to use the power of Jetpack Compose to build dynamic screens.",
+      "url": "https://proandroiddev.com/server-driven-ui-using-jetpack-compose-8fae9889bb2b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Enum vs Sealed class — which one to choose?",
+      "summary": "Marcin Moskala enumerates the advantages of both enums and sealed classes.",
+      "url": "https://blog.kotlin-academy.com/enum-vs-sealed-class-which-one-to-choose-dc92ce7a4df5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android's Built-in ProGuard Rules: The Missing Guide",
+      "summary": "Android's build tools come with a few ProGuard facets for your release builds. In this post, Zac Sweers covers what they all are, what's inside 'em, and what you can do with this knowledge!",
+      "url": "https://www.zacsweers.dev/android-proguard-rules/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introduction to Dagger DI",
+      "summary": "In this article, Shreyas Patil explains the basic concepts of the popular Dependency Injection framework Dagger by using a simple example.",
+      "url": "https://medium.com/mindorks/introduction-to-dagger-di-by-a-life-way-d34f62540329",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Defending Your In-Background App When Android OS Kills It",
+      "summary": "Android OS will kill your app in the background to reclaim the resources and memory. Wajahat Karim shows how to handle it as a developer.",
+      "url": "https://wajahatkarim.com/2020/03/defending-your-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software Engineer",
+      "summary": "SCRUFF & Jack'd, two of the largest gay social dating apps on Android with more than 20M members worldwide, are looking for experienced Android developers to work on the next generation of their app.",
+      "url": "https://www.scruff.com/en/careers/ase",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Foodium",
+      "summary": "Foodium is a sample food blog Android application built to demonstrate the use of Modern Android development tools - (Kotlin, Coroutines, Flow, Dagger 2, Architecture Components, MVVM, Room, Retrofit, Moshi, Material Components).",
+      "url": "https://github.com/PatilShreyas/Foodium",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RoomExplorer",
+      "summary": "A quick and easy in-app database viewer and manager library for your Room databases.",
+      "url": "https://github.com/wajahatkarim3/RoomExplorer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WhatIf",
+      "summary": "Some fluent Kotlin expressions for a single if-else statement, nullable and boolean.",
+      "url": "https://github.com/skydoves/whatif",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google for Games Developer Summit on March 23rd",
+      "summary": "Join us online for the Google for Games Developer Summit on March 23rd and learn how the new Google Play Asset Delivery can help with: flexible delivery modes, texture compression targeting and automatic updates.",
+      "url": "https://goo.gle/gdc2020-registration",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 11: Developer Preview 2",
+      "summary": "Dave Burke, VP of Engineering at Google, shares the next milestone release of Android 11 for you to try.",
+      "url": "https://android-developers.googleblog.com/2020/03/android-11-developer-preview-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fundamentals of Kotlin",
+      "summary": "This video is about the Introduction fundamentals of Kotlin",
+      "url": "https://www.youtube.com/watch?v=sUe_N65jP70",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Vocabulary: Suspend functions",
+      "summary": "Coroutines in Kotlin simplify asynchronous operations on Android. In this video, we go more in depth about why coroutines are important, how they work under the hood, how a coroutine can suspend without blocking threads, and much more!",
+      "url": "https://www.youtube.com/watch?v=IQf-vtIC-Uc&list=PLWz5rJ2EKKc_T0fSZc9obnmnWcjvmJdw_&index=5",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "number": 443,
+  "date": "2020-12-06",
+  "href": "/issues/issue-443",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Suspending over Views",
+      "summary": "Coroutines can model asynchronous problems on the same thread. Chris Banes writes about one place that really benefits from this: working with the Android view system.",
+      "url": "https://chris.banes.dev/suspending-views/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating Your Design System to Jetpack Compose: Part 1",
+      "summary": "Adam Bennett starts a series of articles on how he and his team are migrating their design system to Jetpack Compose, what they learned, and how you can do the same.",
+      "url": "https://adambennett.dev/2020/12/migrating-your-design-system-to-jetpack-compose-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "20% OFF on Android Testing - Tons of Real Devices",
+      "summary": "Quickly scale real device testing in the cloud with full support for manual gestures, Espresso automation, ADB debugging, and more. Test on the latest Android and iOS devices, all in a highly responsive environment. Get 20% OFF any plan when you use code: ANDROIDWEEKLY before 12/31/2020.",
+      "url": "https://kobiton.com/lp-androidtesting/?utm_campaign=android-weekly-core-q4-promo&utm_source=android-weekly&utm_medium=email&utm_content=tons-of-devices",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing Android Fragment in isolation",
+      "summary": "Alex Zhukovich writes about testing fragments with local and instrumentation tests.",
+      "url": "https://alexzh.com/testing-android-fragment-in-isolation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Custom ItemDecoration",
+      "summary": "Nicolas Duponchel had to build a custom item decorator and wrote up the approaches he took.",
+      "url": "https://medium.com/@nicolas.duponchel/custom-itemdecoration-3b244de437d9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ActivityResult API Android",
+      "summary": "Nav Singh teaches about the ActivityResult API, which makes the life of Android developers a lot easier to manage the permissions, and inter-activity communications.",
+      "url": "https://navczydev.medium.com/activityresult-api-android-87308971c277",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing Your Android App for Accessibility Part 3",
+      "summary": "This article series by Pamela Hill is for developers and designers interested in learning more about accessibility, particularly related to the Android platform. The third article educates developers on a few simple implementation details to consider when coding their Android apps.",
+      "url": "https://proandroiddev.com/android-for-everyone-part-3-implementing-your-android-app-for-accessibility-5d4e513ba1d7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "3 Crucial Concepts of gRPC in Android",
+      "summary": "In this article, Vlad Sonkin explores the basics of the gRPC implementation in Android apps.",
+      "url": "https://vladsonkin.com/3-crucial-concepts-of-grpc-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Running a Hack Day",
+      "summary": "Jossi Wolf writes about running a hack day, a one-day event where you can work on whatever for exploring a new technology or just doing something different once in a while.",
+      "url": "https://medium.com/snapp-mobile/running-a-hack-day-9b682cb970d2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing Never-Ending Flows",
+      "summary": "Dan Lew shares a quick tip on unit testing never-ending Flows.",
+      "url": "https://blog.danlew.net/2020/11/30/testing-never-ending-flows/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Seeing If Your App Has the Play Core Vulnerability",
+      "summary": "Mark Murphy writes about how to check if your app is vulnerable to a massive bug in the Play Core library.",
+      "url": "https://commonsware.com/blog/2020/12/04/seeing-app-play-core-vulnerability.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build sound classification models for mobile apps",
+      "summary": "Khanh LeViet announces that Teachable Machine now allows you to train your own sound classification model and export it in the TensorFlow Lite format. Then you can integrate the TFLite model into your mobile applications or your IoT devices.",
+      "url": "https://blog.tensorflow.org/2020/12/build-sound-classification-models-for-mobile-apps-with-teachable-machine-and-tflite.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Vitals - How adb measures App Startup",
+      "summary": "What does ActivityTaskManager measure exactly? This article by Py is a deep dive to explore the question.",
+      "url": "https://dev.to/pyricau/android-vitals-how-adb-measures-app-startup-5n7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "View Binding: farewell to Kotlin Syntetic",
+      "summary": "Kotlin Android extensions are deprecated, so Bevan Steele goes over the recommended way to replace them: View Bindings.",
+      "url": "https://www.rockandnull.com/kotlin-android-extensions-view-binding/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KTX: Views",
+      "summary": "KTX is a series of Kotlin extension functions for Android. In this post, Mark Allison looks at some that he finds particularly useful.",
+      "url": "https://blog.stylingandroid.com/ktx-views/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Server Driven UI, Part 2: The GraphQL API",
+      "summary": "In this second article, Joe Birch dives into building the GraphQL API for Compose Academy that is being used to serve the UI to its clients.",
+      "url": "https://joebirch.co/typescript/server-driven-ui-part-2-the-graphql-api/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer (multiple openings!)",
+      "summary": "Using the latest Android and mapping technologies, you'll work on a leading off-the-pavement GPS app that affects millions of users. At onX we bring our devotion to the outdoors to work daily with a singular, powerful goal; to awaken the adventurer inside everyone.",
+      "url": "https://onxmaps.bamboohr.com/jobs/view.php?id=252&source=aWQ9MTA%3D",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "speedometer",
+      "summary": "A lightweight circular indicator view library for Android",
+      "url": "https://github.com/ibrahimsn98/speedometer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shade",
+      "summary": "Shade's Kotlin SDK provides simple type-safe access to your Hue lights",
+      "url": "https://shade.lighting/sdk-overview.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "AGP 7.0: Next major release for the Android Gradle plugin",
+      "summary": "In this blog post, the Android team explains the reasons for the version numbering change, as well as give a preview of some important changes in the new, incubating Android Gradle plugin APIs and DSL.",
+      "url": "https://android-developers.googleblog.com/2020/12/announcing-android-gradle-plugin.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Celebrating the Developers Behind the Best Apps and Games of 2020",
+      "summary": "Google announced Google Play’s annual Best of 2020 awards, highlighting the year’s best apps, games, and digital content",
+      "url": "https://android-developers.googleblog.com/2020/11/celebrating-developers-behind-best-apps.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ian Lake on updates to Fragments documentation",
+      "summary": "The fragments of today are not the fragments of even a year ago, much less those of 5+ years ago. This week, the *documentation* for fragments has been effectively rewritten from scratch bringing it up to speed with the best practices of 2020.",
+      "url": "https://twitter.com/ianhlake/status/1331682563547557888?s=03",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing Android Studio 2020.3.1 & Android Gradle plugin 7.0",
+      "summary": "Google announces the release of the first version of Android Studio Arctic Fox (2020.3.1) on the canary channel, together with Android Gradle plugin (AGP) version 7.0.0-alpha01.",
+      "url": "https://android-developers.googleblog.com/2020/12/announcing-android-studio-arctic-fox.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Material Design Components: Dark theme",
+      "summary": "Android Developer Relations Engineer Chris Banes will demonstrate how to add a dark theme to your application",
+      "url": "https://www.youtube.com/watch?v=4OO_Evk0jHI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dissecting Coroutines with Mohit Sarveiya",
+      "summary": "In this talk, Mohit Sarveiya explores basic to advanced features provided by the coroutines library.",
+      "url": "https://www.youtube.com/watch?v=zhh0NGKAwQU&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Material Design Components: Material Motion",
+      "summary": "Material Design Developer Advocate Nick Rout will show you how to implement Material Motion in your Android app",
+      "url": "https://www.youtube.com/watch?v=xiNtXsWRD3g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Microsoft Surface Duo One Dev Question video series",
+      "summary": "Microsoft released a series of short videos answering questions about Microsoft Surface Duo development.",
+      "url": "https://devblogs.microsoft.com/surface-duo/one-dev-question-video-series/",
+      "sponsored": false
+    }
+  ]
+}

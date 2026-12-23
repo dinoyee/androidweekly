@@ -1,0 +1,182 @@
+{
+  "number": 329,
+  "date": "2018-09-30",
+  "href": "/issues/issue-329",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack 的 Paging 函式庫",
+      "summary": "James Shvarts 在探索 Android Jetpack 的過程中，深入了解了 Google I/O 上發表的新 Paging 函式庫能做些什麼。",
+      "url": "https://proandroiddev.com/exploring-paging-library-from-jetpack-c661c7399662",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "什麼是公開金鑰密碼學？",
+      "summary": "安全是每位開發者都該具備的基本功，而密碼學是保護資料與應用程式的基礎。這篇文章雖未直接探討 Android，仍帶你認識現代密碼學的運作原理與日常應用。",
+      "url": "https://www.twilio.com/blog/what-is-public-key-cryptography",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 撰寫自己的註解處理器",
+      "summary": "Hitanshu Dhawan 示範如何撰寫自己的註解處理器。註解常用於在編譯或執行期間進行元程式設計。",
+      "url": "https://medium.com/androidiots/writing-your-own-annotation-processors-in-android-1fa0cd96ef11",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "咦，我的按鈕呢？",
+      "summary": "Mark Allison 最近整理既有版面配置後，發現一個按鈕的行為變得很奇怪。他說明了問題的來龍去脈與解法。",
+      "url": "https://blog.stylingandroid.com/dude-wheres-my-button/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Vettery 尋找 Android 工作",
+      "summary": "Vettery 專門媒合開發職缺，求職者完全免費。有興趣的話，請提交個人資料。通過審核後，你就有機會直接收到正在擴編行動開發團隊的頂尖企業發來的面試邀請。",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搞懂 CoroutineContext",
+      "summary": "CoutineContext 介面是 Kotlin Coroutines 的核心。Martin Devillers 深入說明這個介面的意義，以及如何在 Kotlin 多執行緒程式設計中運用它。",
+      "url": "https://proandroiddev.com/demystifying-coroutinecontext-1ce5b68407ad",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 與 Android Paging 函式庫建立無限捲動清單",
+      "summary": "Alex Sullivan 示範如何製作簡易版 Reddit，搭配 Paging 函式庫與 Room，把資料逐頁載入無限捲動清單。",
+      "url": "https://www.raywenderlich.com/6948-paging-library-for-android-with-kotlin-creating-infinite-lists",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "動手玩 Navigation Architecture Components",
+      "summary": "Joao Alves 透過多個範例探索新的 Navigation Architecture Components，並附上完整的範例專案。",
+      "url": "https://proandroiddev.com/playing-with-navigation-architecture-components-a7296f8d38f2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 FeatureAdapter 建構複雜畫面",
+      "summary": "Alex、Siqi 和 Stéphane 介紹專為高效能繪製複雜畫面而設計的 FeatureAdapter。它以 RecyclerView 為基礎以發揮最佳效能，也重視擴充性、可維護性與業務邏輯的隔離。",
+      "url": "https://medium.com/groupon-eng/building-a-complex-screen-with-featureadapter-a1833b2374a0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 開發 Android App 的實用函式庫",
+      "summary": "Belle 最近開始用 Kotlin 開發 Android App，而且樂在其中。她分享了近期用過且特別喜愛的幾個 Kotlin 函式庫。",
+      "url": "https://larder.io/blog/larder-links-08-kotlin-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "與對話設計師一起開發 Action 的 5 個心得",
+      "summary": "對許多開發者而言，語音使用者介面是個新領域。Jessica Dene Earley-Cha 分享如何為語音 Action 設計好對話。",
+      "url": "https://medium.com/google-developers/5-tips-from-building-an-action-with-a-conversation-designer-ac8ec6bfff6a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造出色 Actions on Google 的關鍵",
+      "summary": "負責推廣對話設計的 Cathy Pearl 向設計師與開發者介紹對話設計的最佳實務，讓 Actions 提供更好的使用者體驗。她從構思 Action 的第一步談起：撰寫對話範例。",
+      "url": "https://developers.googleblog.com/2018/09/sample-dialogs-key-to-creating-great.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio Layout Editor 入門",
+      "summary": "Android Studio 的 Layout Editor 讓你直接把元件拖到畫面上就能建立版面配置，省去手寫 XML 的工夫。Miha Cirman 帶你認識編輯器的各個部分。",
+      "url": "https://www.codebrainer.com/blogs/android_studio_layout_editor_for_beginners",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cloud Firestore、Android RecyclerView 與空白狀態",
+      "summary": "如果沒有設計好無資料時的畫面，App 很容易顯得空洞、不美觀。Juhani Lehtimäki 分享如何用 FirestoreRecyclerAdapter 處理這種情況。",
+      "url": "https://medium.com/snapp-mobile/quick-tip-cloud-firestore-android-recyclerview-and-empty-state-5006c189ebe1",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們正在尋找熟悉 Android 框架、懂得以漂亮的程式碼打造出色 App 體驗的開發者。你將負責主要功能的架構設計，讓全球使用者都能用到你的程式碼。",
+      "url": "https://jobs.lever.co/signal/cc2a16be-b9aa-496e-ba2c-cf8ba3672267",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（不限性別）",
+      "summary": "Stocard 正在招募全心投入的 Android 開發者，一起打造歐洲領先、使用者超過 25 million 的行動錢包。Stocard 曾獲 Apple 選為年度最佳 App 之一，也是少數獲 Google 團隊選入 Android Excellence 的 App。",
+      "url": "https://stocardapp.com/de/de/jobs/6e4021c9-fa98-4d53-83ad-3dcd2b84fbe8#Senior-Android-Entwickler-(mw)",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android / FireTV 開發者",
+      "summary": "厭倦了開發一個又一個 REST App 嗎？加入 Waipu 專案擔任 Android / FireTV 開發者，與團隊運用最新技術，一起打造頂尖的新一代 IPTV 平台。",
+      "url": "https://uploads.strikinglycdn.com/files/cd2af5b4-f22d-454c-91f7-21661c048e44/Stellenausschreibung_Senior%20Android%20Entwickler.pdf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Constant Contact 資深 Android 開發者",
+      "summary": "Constant Contact 的行動開發團隊正在招募資深 Android 開發者，運用 Java、Kotlin 與反應式程式設計，一起開發前沿的手機、平板與語音技術。",
+      "url": "https://grnh.se/509228bf1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dresscode",
+      "summary": "小巧輕量的 Kotlin Android 函式庫，可在執行期間切換佈景主題。",
+      "url": "https://github.com/Daio-io/dresscode",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FeatureAdapter",
+      "summary": "FeatureAdapter（FA）是 Android 函式庫，提供能高效率顯示複雜畫面的做法。",
+      "url": "https://github.com/groupon/FeatureAdapter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kovenant",
+      "summary": "簡單易用的 Kotlin 非同步函式庫，提供適用於 Android、RxJava、JavaFX 等平台與工具的擴充套件。",
+      "url": "https://github.com/mplatvoet/kovenant",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "View Effects",
+      "summary": "為 View 背景套用自訂特效，也可以只加上模糊效果。",
+      "url": "https://github.com/mirrajabi/view-effects",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.2",
+      "summary": "Android Studio 3.2 已開放下載。產品經理 Jamal Eason 介紹 3.2 的所有新功能。",
+      "url": "https://android-developers.googleblog.com/2018/09/android-studio-32.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 擴充函式",
+      "summary": "在這集 fragment 短篇節目中，Donn 聊聊 Kotlin 的擴充函式。",
+      "url": "http://fragmentedpodcast.com/episodes/136/",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "number": 693,
+  "date": "2025-09-21",
+  "href": "/issues/issue-693",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build Real-Time Communication Experiences with Stream",
+      "summary": "Stream’s Android SDK lets you add production-ready chat, voice/video calling, activity feeds, and AI moderation to your app with just a few lines of code. Backed by a global edge network and a generous free Maker plan, you can prototype today and scale to millions.",
+      "url": "https://getstream.io/chat/sdk/android/?utm_source=newsletter&utm_medium=referral&utm_content=&utm_campaign=androidweekly_2025",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Clipping and Masking in Jetpack Compose",
+      "summary": "Victor Brandalise shows how clipping and masking in Jetpack Compose create polished effects like stacked avatars and fading edges.",
+      "url": "https://victorbrandalise.com/clipping-and-masking-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigate back with results in Jetpack Compose Navigation",
+      "summary": "Anil Kumar Beesetti presents a minimal helper for passing results back in Jetpack Compose Navigation without shared ViewModels or contracts.",
+      "url": "https://www.paleblueapps.com/rockandnull/jetpack-compose-navigation-return-results/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile DevEx: Hidden Cost of Releases",
+      "summary": "Mobile teams lose 1/3 of release cycles to busywork and firefighting, draining DevEx and slowing the business. On Oct 9, join leaders from Runway and Sentry for a live discussion on why releases hurt so much and what teams can do to break the cycle. Save your spot.",
+      "url": "https://www.runway.team/webinar/mobile-devex-the-hidden-cost-of-releases?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=sep-20-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mark your models as stable with the Compose runtime annotation library",
+      "summary": "Jaewoong Eum presents the Compose runtime annotation library to mark models stable across modules for better UI performance.",
+      "url": "https://www.revenuecat.com/blog/engineering/compose-runtime-annotation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Card Corners in Jetpack Compose: Convex, Concave, Cut and Sharp",
+      "summary": "Pablo Costa presents CornersShape for Compose, enabling mixed convex, concave, cut, and sharp corners.",
+      "url": "https://medium.com/@sotti/card-corners-in-jetpack-compose-convex-concave-cut-and-sharp-0e55d35c7de4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔒 How We Built a Full-Fledged Soft Kiosk App on Android (Part 1)",
+      "summary": "Subhankar Bag explains creating a soft kiosk app on Android with MVVM, permission orchestration, and fixes for role and compatibility issues.",
+      "url": "https://proandroiddev.com/how-we-built-a-full-fledged-soft-kiosk-app-on-android-part-1-2af189277053",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Stability in Jetpack Compose Explained!",
+      "summary": "Jayant Kumar examines why some composables recompose endlessly while others stay calm — and how Stability helps Compose decide.",
+      "url": "https://proandroiddev.com/stability-in-jetpack-compose-explained-87e78e0ae20e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔐 A Practical Guide to Play Integrity API",
+      "summary": "Kartik Agrawal details implementing Play Integrity API attestation, comparing Classic and Standard modes with guidance on retries and error handling.",
+      "url": "https://proandroiddev.com/a-practical-guide-to-play-integrity-api-everything-you-need-to-implement-attestation-on-android-c010f0fc8f09",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pragmatic KMP for Mobile - Part 4",
+      "summary": "Kiran Rao details integrating KMP navigation with existing Android NavController and iOS FlowStacks setups.",
+      "url": "https://kiranrao.in/blog/pragmatic-kmp-part-04/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Whats new in AndroidX Text",
+      "summary": "Ed Holloway-George details the new AndroidX Text library for vertical text rendering in Compose with Android 16+ support.",
+      "url": "https://www.spght.dev/articles/13-09-2025/androidx-text",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Running a RAG powered language model on Android using MediaPipe",
+      "summary": "Darryl Bayliss details implementing a RAG pipeline in Android apps with MediaPipe, Gemma3-1B, and Gecko embeddings.",
+      "url": "https://darrylbayliss.net/running-a-rag-powered-language-model-on-android-using-mediapipe/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "adb-keep-screen-on",
+      "summary": "A small CLI tool to keep your screen awake while ADB is connected over USB",
+      "url": "https://github.com/nisrulz/adb-keep-screen-on",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 16 QPR2 Beta 2 is Here",
+      "summary": "Google announces Android 16 QPR2 Beta 2 with platform stability, developer verification APIs, SMS OTP delays, custom icon shapes, and improved garbage collection.",
+      "url": "https://android-developers.googleblog.com/2025/09/android-16-qpr2-beta-2-is-here.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Simplifying advanced networking with DHCPv6 Prefix Delegation",
+      "summary": "Google adds DHCPv6 Prefix Delegation to Android, providing scalable IPv6 connectivity without NAT for improved reliability and battery efficiency.",
+      "url": "https://android-developers.googleblog.com/2025/09/simplifying-advanced-networking-with.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "🔥 Master ViewModel + UI Tests in Kotlin (Episode 3)",
+      "summary": "In this tutorial, the kt whisperer takes Test-Driven Development from the backend to the frontend. You’ll learn how to test-drive a Login screen in Compose Multiplatform.",
+      "url": "https://www.youtube.com/watch?v=ctTWMTvab3c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Shadows In Compose | Jetpack Compose Tips",
+      "summary": "Adhithya, a Staff Interaction Designer on Android, guides you through techniques to create everything from subtle highlights to how to layer and animate them.",
+      "url": "https://www.youtube.com/watch?v=TUfcjjYstD4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Multi-Module Architecture in KMP for Beginners (Kotlin Multiplatform)",
+      "summary": "Philipp Lackner gives an introduction to what multi-module architecture is all about and what's special about KMP modules.",
+      "url": "https://www.youtube.com/watch?v=hY09fygeLoY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Change Default Screen Transitions | Jetpack Compose",
+      "summary": "Jov Mit shows how to change the default screen transitions in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=Zlp1nFaxDIo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How Androidify uses Firebase AI Logic to turn you into an Android",
+      "summary": "In this episode of Firebase After Hours, pull back the curtain on the \"Androidify\" app with Rebecca Franks from the Android team!",
+      "url": "https://www.youtube.com/watch?v=F15gKQQwG6M",
+      "sponsored": false
+    }
+  ]
+}

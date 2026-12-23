@@ -1,0 +1,189 @@
+{
+  "number": 646,
+  "date": "2024-10-27",
+  "href": "/issues/issue-646",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用一行程式碼加入付費牆",
+      "summary": "RevenueCat Paywalls 讓 App 付費牆的設定與測試更省力。你可以遠端設定、編輯整個付費牆畫面，無須等待 App Review。",
+      "url": "https://www.revenuecat.com/docs/tools/paywalls?utm_medium=sponsored&utm_source=newsletter&utm_campaign=android_weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gemini 在 Android 上的發展歷程",
+      "summary": "Iury Souza 探討大型語言模型（LLM）如何在不到一年內，從熱門話題成為 Android OS 的核心元件。",
+      "url": "https://iurysouza.dev/gemini-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 效能：找出效能退化",
+      "summary": "theapache64 建立一個 App，刻意讓效能退化，再用 Perfetto 和 Diffetto 比較前後版本。",
+      "url": "https://theapache64.github.io/posts/finding-performance-regressions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "發布流程無法完全自動化",
+      "summary": "軟體開發和行動 App 發布的例行雜務，交給自動化處理得越多，就越能專心打造、改善產品。但自動化並非萬靈丹。即使是最大的語言模型，也無法代勞複雜 App 與系統從擬定策略、規劃、應變到發布的艱鉅工作。AI 和自動化是開發者手中的工具，無法施個魔法就把任何點子做成產品並推出。",
+      "url": "https://www.runway.team/blog/ai-will-never-build-your-app-and-your-releases-will-never-be-fully-automated?utm_source=newsletter&utm_medium=android-weekly&utm_campaign=oct-sponsors",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 製作具視差效果的電影分頁介面",
+      "summary": "逐步學習如何計算偏移量、縮放與平移圖片，以及運用 Bitmap，在 Jetpack Compose 中打造具沉浸感的電影分頁介面。",
+      "url": "https://canopas.com/how-to-create-a-parallax-movie-pager-in-jetpack-compose-ab9c1e19d2cb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 Java 與 Kotlin 版本：何時該升級，何時該跳過",
+      "summary": "Dobri Kostadinov 探討開發 Android App 時，哪些情況適合採用新版 Java 或 Kotlin，哪些情況適合跳過。",
+      "url": "https://blog.kotlin-academy.com/java-and-kotlin-versions-in-android-when-to-upgrade-and-when-to-avoid-cf47edbbac5b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 在 Room 資料庫實作同步機制",
+      "summary": "Karishma Agrawal 示範如何協調多個執行緒對共用資源的存取，維持資料的完整性與一致性。",
+      "url": "https://proandroiddev.com/how-to-implement-synchronization-in-room-database-in-kotlin-a7960bccb51d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Kotlin：建構子與 init 區塊",
+      "summary": "Kotlin 的建構子與 init 區塊在底層如何運作？Abhaysing Bhosale 解析其中的細節。",
+      "url": "https://proandroiddev.com/kotlin-under-the-hood-exploring-constructors-and-init-blocks-869fc1f85a8e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆讀取 OTP 簡訊的技巧",
+      "summary": "Pragnesh Ghoda 介紹在 Android 上用 Kotlin 讀取簡訊的多種方法，並逐步示範如何實作。",
+      "url": "https://proandroiddev.com/crack-the-otp-code-easy-sms-reading-techniques-for-android-developers-34b7b62a7f43",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 SARIF 報告上傳到 GitHub",
+      "summary": "Enrique López-Mañas 為了將 Lint 報告加入 GitHub 儲存庫，研究了靜態分析檔案格式 SARIF 的用法。",
+      "url": "https://enriquelopezmanas.medium.com/uploading-sarif-reports-to-github-91a8001e6794",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin Annotations 1.4 穩定版與首個 2.0 beta 版",
+      "summary": "Arnaud Giuliani 宣布推出 Koin 1.4.0，大幅改善對 ViewModel 和 Kotlin Multiplatform 的支援，並提升編譯器安全性。",
+      "url": "https://blog.insert-koin.io/koin-annotations-1-4-stable-first-2-0-beta1-version-3e7fea803a32",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "支援預測返回手勢",
+      "summary": "Philipp Lackner 深入介紹如何在 App 中使用預測返回手勢。",
+      "url": "https://pl-coding.com/2024/10/26/predictive-back-support/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者都該知道的 7 個 ADB 指令",
+      "summary": "介紹 7 個鮮為人知卻功能強大的 ADB 指令，幫你提升工作效率，讓除錯更輕鬆。",
+      "url": "https://proandroiddev.com/7-adb-commands-every-android-developer-should-know-fbfb419e8827",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Staff 級 Android 軟體工程師（原生 SDK，美國遠端）",
+      "summary": "我們正在招募 Staff 級 Android 工程師，改進可觀測性資料的蒐集與使用方式。你將帶領團隊開發創新的 SDK 與函式庫，打造操作流暢、效能出色的產品。加入我們，一起革新行動端的可觀測性！",
+      "url": "https://bitdrift.io/careers/senior-android-software-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "finch",
+      "summary": "Finch 為 Android App 開發提供可自訂的除錯選單，不影響正式版程式碼。開發者只需幾個簡單步驟，就能加入自己的除錯功能。",
+      "url": "https://github.com/kernel0x/finch",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "記下 Firebase Demo Day 2024 的日期！",
+      "summary": "在行事曆上記下 2024 年 11 月 19 日，一起看看 Firebase 的最新技術展示。",
+      "url": "https://developers.googleblog.com/en/save-the-date-for-firebase-demo-day-2024/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Keras Hub 登場：一站取得預訓練模型",
+      "summary": "Google 宣布 Keras 生態系的一項重大進展。KerasHub 將預訓練模型整合到同一套功能完整的函式庫，讓開發者更容易取得最新的 NLP 與 CV 架構。",
+      "url": "https://developers.googleblog.com/en/introducing-keras-hub-for-pretrained-models/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 Jewel：用 Compose 開發 IDE 外掛程式",
+      "summary": "Jewel 是一套新的函式庫，提供工具與元件，讓開發者輕鬆用 Compose for Desktop 為 Android Studio 和 IntelliJ IDEA 製作外掛程式。",
+      "url": "https://www.youtube.com/watch?v=2H1jMn_SGcA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon Lisbon 2024",
+      "summary": "droidcon Lisbon 2024 的影片播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLPXWhj_QEAWJFjl97aT8oK9k_gDZhAfJf",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "改善 Compose 預覽的實用技巧",
+      "summary": "István Juhos 介紹 Jetpack Compose Preview 如何即時呈現 composable 的繪製結果，甚至能預覽特定條件下的行為與動畫。",
+      "url": "https://www.youtube.com/watch?v=lo7POVL-6VI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "自訂系統 UI 列完整指南",
+      "summary": "Charfaoui Younes 介紹自訂系統 UI 元素的多種方法，包括導覽列與頂端系統列。",
+      "url": "https://www.youtube.com/watch?v=LeSL2FNsmkQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "讓既有 App 支援新的預測返回手勢",
+      "summary": "Philipp Lackner 介紹如何調整既有的 Android App，使其支援新的預測返回手勢。",
+      "url": "https://www.youtube.com/watch?v=WjqRfQu8qO8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用這 5 個函式寫出更簡潔的 Kotlin 程式碼",
+      "summary": "The kt whisperer 深入解析 Kotlin Standard Library 的 5 個實用函式：let、run、repeat、takeIf 和 also。",
+      "url": "https://www.youtube.com/watch?v=ajBXoaqpqZ8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Studio 裡的 Jewel：Android Developers Backstage",
+      "summary": "Chet、Romain 和 Tor 與 Sebastiano 聊 Android Studio 團隊如何打造 UI，包括哪些部分採用 Compose for Desktop，以及 Jewel 函式庫的 Compose Markdown 算繪器如何支援 Studio Bot 運作。",
+      "url": "https://www.youtube.com/watch?v=HmjKmoct3Ws",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KMP 專案如何從 Dagger 2／Hilt 遷移至 Koin",
+      "summary": "Koin 專案負責人 Arnaud Guiliani 詳解從 Dagger2/Hilt 遷移至 Koin 的做法，特別聚焦 Kotlin Multiplatform（KMP）專案。",
+      "url": "https://www.youtube.com/watch?v=CAp0ReI5uyM&t=36s",
+      "sponsored": false
+    }
+  ]
+}

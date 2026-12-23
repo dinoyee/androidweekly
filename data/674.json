@@ -1,0 +1,189 @@
+{
+  "number": 674,
+  "date": "2025-05-11",
+  "href": "/issues/issue-674",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "想更有效地掌握行動 App 的運作狀況嗎？",
+      "summary": "錯誤追蹤工具難以和後端團隊共享資訊，也解決不了複雜問題嗎？這段短片介紹 Embrace 如何協助整個組織隨時掌握 App 效能與使用者體驗。",
+      "url": "https://embrace.io/video/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-5-11-2025",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Junie 能做出無障礙的 Android App 嗎？",
+      "summary": "Eevis Panula 檢視 Junie 產生的 Android App，指出多餘的描述、固定版面配置，以及鍵盤導覽支援不足等無障礙問題。",
+      "url": "https://eevis.codes/blog/2025-05-10/does-junie-create-accessible-android-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 專案中導入 DataStore",
+      "summary": "Ignacio Carrión 詳解如何設定共用與平台專屬程式碼，在 Kotlin Multiplatform 專案中導入 DataStore，搭配協程與 Flow，讓 Android 與 iOS 以一致且型別安全的方式儲存資料。",
+      "url": "https://carrion.dev/en/posts/datastore-in-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "新書《Manifest Android Interview》",
+      "summary": "Jaewoong (skydoves) 推出 Android 面試新書，收錄 108 道精選問題、162 則實務補充與 50+ 則專家訣竅，幫你磨練技巧、加深理解，為下一場面試與實際技術挑戰做好準備。",
+      "url": "https://www.android.skydoves.me/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "更簡潔的 Gradle 外掛載入方式",
+      "summary": "Joshua Brown 示範如何在頂層 build.gradle.kts 以程式從版本目錄載入外掛別名，減少重複宣告，並透過 buildscript 區塊解決初始化問題。",
+      "url": "https://medium.com/@keyboardr/simpler-gradle-plugin-loading-761601bd651f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "給懶人 Android 開發者的 App 極速解除安裝法",
+      "summary": "Nishant Srivastava 分享如何用 ADB 指令快速解除安裝 Android App，簡化開發流程。",
+      "url": "https://crushingcode.nisrulz.com/blog/blazing-fast-app-uninstall-for-lazy-android-devs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 建構函式：更簡潔地建立 List、Map、String 與 Set",
+      "summary": "Domen Lanišnik 介紹 Kotlin 的 buildList、buildSet、buildMap 與 buildString。這些建構函式能減少樣板程式碼，簡化集合與字串的建立，並傳回不可變的結果。",
+      "url": "https://proandroiddev.com/kotlins-builder-functions-a-better-way-to-create-lists-maps-strings-sets-77ddbe706303",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造好用的 Android 相機與影音體驗",
+      "summary": "Google 的 Camera & Media 團隊展示 Jetpack 函式庫 Media3 與 CameraX 的改進，讓影片剪輯更簡單、UI 能適應不同裝置，也能整合 AI 功能。",
+      "url": "https://android-developers.googleblog.com/2025/05/building-delightful-android-camera-media-experiences.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Remote Config 動態管理 AI 模型參數",
+      "summary": "Juan Guillermo Gómez Torres 示範如何使用 Firebase Remote Config，在伺服器端動態調整 AI 模型參數，無須重新部署程式碼。",
+      "url": "https://medium.com/google-developer-experts/how-to-use-firebase-remote-config-in-server-dynamic-control-and-ai-parameter-management-0af49a4cf824",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 movableContentOf 在 Jetpack Compose 實作共用元素轉場",
+      "summary": "Victor Brandalise 示範如何結合 movableContentOf、LookaheadScope 與自訂版面配置修飾器，讓可組合函式的內容在不同 UI 狀態間以動畫轉場。",
+      "url": "https://victorbrandalise.com/using-movablecontentof/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "當 SOLID 不再適用，試試 CLARITY",
+      "summary": "Kirill Knysh 提出 CLARITY，作為嚴格遵循 SOLID 原則的實務替代方案，著重於清楚的抽象設計與易於管理的相依關係。",
+      "url": "https://krossovochkin.com/posts/2025_05_05_when_solid_breaks_choose_clarity/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform for iOS 已穩定，可用於正式環境",
+      "summary": "JetBrains 發布 Compose Multiplatform 1.8.0，Compose for iOS 正式進入穩定階段，可投入正式環境。開發者能在 Android 與 iOS 共用 UI，同時享有原生效能與完整的無障礙支援。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/05/compose-multiplatform-1-8-0-released-compose-multiplatform-for-ios-is-stable-and-production-ready/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 網頁開發的現況與展望",
+      "summary": "本文整理 JetBrains 在 Kotlin Multiplatform 網頁開發上的進展，包括強化 IDE 支援，以及 Kotlin/Wasm 與網頁版 Compose Multiplatform 進入 Beta 階段。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/05/present-and-future-kotlin-for-web/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Meerkat Feature Drop 穩定版發布",
+      "summary": "Google 發布 Android Studio Meerkat Feature Drop，加入 Gemini 驅動的當機分析，並改善 Compose 預覽與 Kotlin Multiplatform 支援。",
+      "url": "https://android-developers.googleblog.com/2025/05/android-studio-meerkat-feature-drop-is-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓 App 符合 Google Play 的 16 KB 記憶體分頁大小相容性要求",
+      "summary": "Google 宣布，以 Android 15+ 為目標的 App 須在 2025 年 11 月 1 日前支援 16 KB 記憶體分頁大小，以確保在新款裝置上的相容性與效能。",
+      "url": "https://android-developers.googleblog.com/2025/05/prepare-play-apps-for-devices-with-16kb-page-size.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "不用 Material 3 色彩系統，從零打造 App",
+      "summary": "這段影片教你在 Jetpack Compose 實作自訂主題，更靈活地控制配色，同時維持設計系統的一致性。",
+      "url": "https://www.youtube.com/watch?v=r39D_qHifOk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Multiplatform：共用程式碼也能魚與熊掌兼得",
+      "summary": "軟體工程師 Dustin Lam 與 Yigit Boyar 和主持人 Tor Norbye 一起暢談 Kotlin Multiplatform。",
+      "url": "https://www.youtube.com/watch?v=DP7O_a8wIwQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從遲緩到飛快：Android 原生程式碼的威力",
+      "summary": "這段影片以套用灰階濾鏡這項簡單實用的影像處理工作，展示 Kotlin 與原生 C++ 在 Android 上執行速度的巨大差距。",
+      "url": "https://www.youtube.com/watch?v=c1u6AyQ0Sns",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何直接在 ViewModel 中取得導覽引數",
+      "summary": "Jov Mit 示範如何直接在 ViewModel 中取得導覽引數。",
+      "url": "https://www.youtube.com/watch?v=OfYC3peNXqc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "可擴充的 Android App 測試工具與模式",
+      "summary": "Jose Alcérreca 介紹螢幕截圖測試、Roboelectric、不同裝置外型的處理方式，以及如何用 Espresso Device 與 Gradle Managed Devices (GMD) 擴大測試規模。",
+      "url": "https://www.youtube.com/watch?v=9SlKPtUtv6o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 測試策略",
+      "summary": "採用可擴充的策略，管理 App 的測試量與裝置設定，提升 Android 測試效率。",
+      "url": "https://www.youtube.com/watch?v=qeFWCYc7u3E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio Meerkat Feature Drop 有哪些新功能？",
+      "summary": "探索 Android Studio Meerkat Feature Drop 的新功能與更新，包括用 Gemini 提升開發效率、更輕鬆地驗證 UI，以及使用 KMP 開發多平台 App。",
+      "url": "https://www.youtube.com/watch?v=uZsFi7OehVU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Studio、Genkit、Gemini live APIs、Interactive Solutions 等更新！",
+      "summary": "4 月的 Firebase Release Notes 整理 Firebase 大大小小的發版消息，包括 Vertex AI、Data Connect 等更新。",
+      "url": "https://www.youtube.com/watch?v=nWaMQsXcn44",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "10 個 UX 小技巧，立即讓 App 更好用",
+      "summary": "Philipp Lackner 分享 10 個能立刻套用到 App 的實用技巧，幫你改善使用者體驗。",
+      "url": "https://www.youtube.com/watch?v=YY7fAbepxfg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Now in Android：Google I/O、Gemini 與 Jetpack Compose 1.8",
+      "summary": "本集介紹 Google I/O 2025 議程、Jetpack Compose 1.8 發布消息、Android 16 Beta 4、Play Console 的新分析資訊，以及更新後的 Android Vitals 指標。",
+      "url": "https://www.youtube.com/watch?v=YOvD5nQe7Bk",
+      "sponsored": false
+    }
+  ]
+}

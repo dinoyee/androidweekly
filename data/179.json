@@ -1,0 +1,154 @@
+{
+  "number": 179,
+  "date": "2015-11-15",
+  "href": "/issues/issue-179",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android App Links 省去選擇應用程式的對話框",
+      "summary": "Google 隨 Android Marshmallow 推出 Android App Links，讓 Android 應用程式能更順暢地與對應網站連結。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/BPyTSdWgLVV",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Intent（第 3 部分）：讓手機開口說話",
+      "summary": "這是應用程式間資訊分享系列的第 3 篇。E John Feig 建立公開 API，讓其他應用程式能呼叫我們的應用程式，把內容唸出來。",
+      "url": "http://ejf.io/android/intents/part3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "找不到焦點？Android 焦點機制入門",
+      "summary": "為非觸控使用者設計介面，必須確保他們能操作介面並收到回饋。先釐清使用者的操作流程，再確認目標使用者能順利走完每個步驟。",
+      "url": "https://www.novoda.com/blog/do-you-even-focus-bro/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實作 Google Voice Actions",
+      "summary": "Google Voice Interactions 讓開發人員能透過應用程式直接與使用者對話。如果還需要使用者操作，應用程式可以透過後續的語音互動告知使用者。",
+      "url": "http://blog.prolificinteractive.com/2015/11/06/implementing-google-voice-actions-into-your-android-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Instance ID 取得專屬識別碼",
+      "summary": "Instance ID 為應用程式的每個執行個體提供專屬識別碼，方便辨識與追蹤分布在全球的執行個體。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/DMshVTyzqcL",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 的副作用方法",
+      "summary": "RxJava 的 Observable 類別提供許多方法，可轉換發出的資料流。另一些方法則完全不會改變資料流的內容。",
+      "url": "http://www.grokkingandroid.com/rxjavas-side-effect-methods/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從網頁觸發 Android 原生分享 Intent",
+      "summary": "Paul Kinlan 示範如何處理編碼在網頁網址中的 Intent。",
+      "url": "https://paul.kinlan.me/sharing-natively-on-android-from-the-web/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AppBar（第 3 部分）",
+      "summary": "在應用程式列系列的這一篇，Mark Allison 為主圖的轉場加入動態效果。",
+      "url": "https://blog.stylingandroid.com/appbar-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Android 音訊延遲",
+      "summary": "Android 的音訊延遲持續改善，在 Nexus 5X 與 6P 上尤其明顯。",
+      "url": "http://www.androidpolice.com/2015/11/13/android-audio-latency-in-depth-its-getting-better-especially-with-the-nexus-5x-and-6p/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Dropbox 誠徵 Android 軟體工程師",
+      "summary": "Dropbox 行動團隊專注於 Dropbox 應用程式的創新，持續改善底層技術與使用者介面。一起打造 Dropbox 的未來！",
+      "url": "https://www.dropbox.com/jobs/listing/109128",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Search-View-Layout",
+      "summary": "類似 Lollipop 撥號器的搜尋介面配置。",
+      "url": "https://github.com/sahildave/Search-View-Layout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FlycoTabLayout",
+      "summary": "大幅修改 TabLayout，加入幾項有趣的新功能。",
+      "url": "https://github.com/H07000223/FlycoTabLayout",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play services 8.3 的登入功能改進",
+      "summary": "Google Play services 8.3 大幅改善登入體驗，適合想讓使用者以 Google 帳戶登入應用程式的開發人員。",
+      "url": "http://android-developers.blogspot.com/2015/11/improvements-to-sign-in-with-google.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Asset File Generator",
+      "summary": "這個 Android 專用的 Gradle 外掛程式可依據 assets 資料夾產生 Assets.java。",
+      "url": "http://guicamest.github.io/assetfilegenerator/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識反應式程式設計",
+      "summary": "Wolfram Rittmeyer 與 Pascal Welsch 透過演講介紹如何在 Android 上使用 RxJava。",
+      "url": "https://www.youtube.com/watch?v=ssC4nX_pP3o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "深入探索 Dagger",
+      "summary": "Fragmented Podcast 深入探討如何在 Android 開發中使用 Dagger。",
+      "url": "http://fragmentedpodcast.com/episodes/021/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 第 38 集",
+      "summary": "Tor 與 Chet 邀請 Android System UI 團隊的 Jim Miller，聊聊 Android 6 Marshmallow 的全新指紋功能「Nexus Imprint」。",
+      "url": "http://androidbackstage.blogspot.com/2015/11/episode-38-fingerprint.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Dave Smith",
+      "summary": "Huyen 前往科羅拉多州 Highlands Ranch，與深諳專家之道的 Google Developer Expert Dave Smith 聊 Android 學習與培訓，以及開發人員想提升實力該懂些什麼、做些什麼。",
+      "url": "https://www.youtube.com/watch?v=GFtoxou13J8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Developer Show 第 002 集",
+      "summary": "收看 The Developer Show，直接聽專家分享 Google 開發者最新消息。",
+      "url": "https://www.youtube.com/watch?v=UHXT00Mc4hw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Øredev 2015 的 Android 演講",
+      "summary": "收錄 Øredev 2015 大會的 7 場演講。",
+      "url": "https://vimeo.com/album/3645585/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Test Automation Conference 第 1 天",
+      "summary": "Google Test Automation Conference（GTAC）是 Google 主辦的年度測試自動化大會。這段影片收錄第 1 天的演講。",
+      "url": "https://www.youtube.com/watch?v=UsNoc6HkR28&t=760",
+      "sponsored": false
+    }
+  ]
+}

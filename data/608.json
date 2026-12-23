@@ -1,0 +1,224 @@
+{
+  "number": 608,
+  "date": "2024-02-04",
+  "href": "/issues/issue-608",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "熟練掌握 Android API 呼叫除錯",
+      "summary": "Reza 比較 Flipper、Chucker、Android Studio 與 ADB，看看哪個工具最適合檢查 API 呼叫。",
+      "url": "https://proandroiddev.com/debug-like-a-boss-cracking-the-code-of-android-api-calls-f804be039c5a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式發布是無聲殺手",
+      "summary": "在工具間來回切換、追著行銷團隊要文案、催相關人員簽核，還得在 Play Console 裡小心翼翼地操作……這些瑣事消磨生產力、好心情和耐心。看看行動應用程式發布為何成為無聲殺手，以及 Runway 能如何幫忙。",
+      "url": "https://www.runway.team/blog/why-mobile-releases-are-a-silent-killer?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=febsponsors",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 效能：穩定性與不可變性",
+      "summary": "Tolga Pirim 說明為什麼 Compose 有時無法略過 composable 函式，以及遇到這種情況時如何改善效能。",
+      "url": "https://proandroiddev.com/performance-in-jetpack-compose-stability-immutability-472ee13bef94",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Room 的資料關聯",
+      "summary": "Michal Ankiersztajn 示範如何在 Android Room 定義及使用一對一、一對多與多對多關聯。",
+      "url": "https://proandroiddev.com/room-database-relationships-explained-729d3c705fd9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式當機回報與最佳實務",
+      "summary": "Android 開發者，一起來學習如何找出並修正應用程式當機的根本原因，讓應用程式評分也受惠。立即報名！",
+      "url": "https://sentry.io/resources/mobile-crash-reporting-and-debugging-best-practices/?utm_source=androidweekly&utm_medium=paid-community&utm_campaign=mobile-fy25q1-mobiledebuggingworkshop&utm_content=newsletter-mobiledebuggingworkshop-saveyourseat",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 KSP 為 Hilt 建立類似 Anvil 的註解",
+      "summary": "Bruno Hensel 探討如何透過 KSP 產生程式碼，簡化使用 @Binds 註解為特定型別建立別名的流程。",
+      "url": "https://www.brunohensel.dev/posts/creating-anvil-like-annotation-for-hilt/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "幾秒內預覽 Jetpack Compose 畫面",
+      "summary": "Vram Voskanyan 介紹 PreviewGenerator，簡化為 Jetpack Compose 預覽建立資料類別預覽資料的流程。",
+      "url": "https://medium.com/picsart-engineering/preview-jetpack-compose-views-in-seconds-previewgenerator-lib-59a7520085dd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用動畫看懂 Kotlin Flow",
+      "summary": "Robert Baricevic-Petrus 透過動畫解說 Kotlin Flow 的運作方式。",
+      "url": "https://medium.com/@robert.baricevicpetrus/kotlin-flows-animated-55640aa48ac9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 試用 Composable Presenter",
+      "summary": "本文示範如何在 iOS 與 Android 搭配 Slack Circuit 風格的 Composable Presenter 和原生檢視（SwiftUI／Jetpack Compose）。",
+      "url": "https://appmilla.com/latest/experimenting-with-composable-presenters-in-kotlin-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 🚀 入門系列",
+      "summary": "Narayan Panthi 分享為初學者撰寫的 Android Jetpack Compose 指南。",
+      "url": "https://blog.kotlin-academy.com/jetpack-compose-android-beginners-series-4cebb66a69eb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Firestore 文件自動產生 PDF",
+      "summary": "Sassan Haradji 示範如何設定 PDFPlum Firebase Extension，在指定的 Firestore 集合新增或更新文件時，自動產生 PDF。",
+      "url": "https://medium.com/firebase-developers/automatically-generate-pdfs-from-firestore-documents-with-pdfplum-firebase-extension-49c2e23e15d8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Timing API 掌握時間",
+      "summary": "Josias Sena 深入探討 Kotlin Timing API，聚焦於 Duration 與 ValueTimeMark。",
+      "url": "https://josiassena.com/mastering-time-with-kotlin-inside-the-new-timing-api/?utm_source=rss&utm_medium=rss&utm_campaign=mastering-time-with-kotlin-inside-the-new-timing-api",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 微幅最佳化（3）",
+      "summary": "Kotlin 標準函式庫提供一系列出色的 API，偶爾也藏著意外之處。Romain Guy 探討看似簡單的 minOf() 與 maxOf() 函式。",
+      "url": "https://www.romainguy.dev/posts/2024/micro-optimizations-in-kotlin-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 分層架構概觀",
+      "summary": "Donovan LaDuke 說明標準分層架構的三個主要層級：顯示層（UI）、領域層（業務邏輯）與資料層（API／持久化），以及各層之間的關係。",
+      "url": "https://dladukedev.com/articles/029_layered_arch_overview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "無障礙設計的字級考量",
+      "summary": "Eevis Panula 從無障礙角度探討字級，以及未針對不同字級測試並調整介面時可能出現的問題。",
+      "url": "https://eevis.codes/blog/2024-02-02/font-size-considerations-for-accessibility/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "權限遭拒：跨設定檔建立應用程式配對為何失敗",
+      "summary": "Thomas Künneth 嘗試擴充 Be Nice 的應用程式配對功能，讓不同設定檔中的應用程式也能配對。",
+      "url": "https://dev.to/tkuenneth/permission-not-granted-on-failing-to-create-cross-profile-app-pairs-1nmo",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "擴充 ADB：跟上潮流 💃",
+      "summary": "Zarah Dominguez 改良封裝 ADB 的指令稿，在連接多部裝置時列出裝置清單。",
+      "url": "https://zarah.dev/2024/02/02/adb-model.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose 的長寬比修飾子",
+      "summary": "Joe Birch 簡介 aspectRatio 修飾子的作用，以及如何在專案中使用。",
+      "url": "https://joebirch.co/android/exploring-jetpack-compose-aspect-ratio-modifier/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Compose Multiplatform 使用資源",
+      "summary": "Kashif Mehmood 介紹 Compose 1.6.0-beta01 在資源處理上的主要變更，並示範如何遷移到新做法。",
+      "url": "https://proandroiddev.com/how-to-use-resources-in-compose-multiplatform-77a6552b505d",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。來這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PrevGen",
+      "summary": "PreviewGenerator 簡化了為 Jetpack Compose 預覽建立資料類別預覽資料的流程。",
+      "url": "https://github.com/Vram-Voskanyan/PrevGen",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "提示使用者將應用程式更新至最新版",
+      "summary": "Google 推出新工具，可提示使用者更新應用程式，讓他們享有更貼近開發者原先構想的體驗。",
+      "url": "https://android-developers.googleblog.com/2024/01/prompt-users-to-update-to-your-latest-app-version-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "新增 Android 與 iOS 模擬器及其他產品更新",
+      "summary": "Google 近期推出實驗性雲端工作區 Project IDX，供開發者進行全端、多平台軟體開發，現在又加入多項改進。",
+      "url": "https://developers.googleblog.com/2024/01/project-idx-product-updates.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 的 reified 關鍵字",
+      "summary": "Amit Shekhar 解說 Kotlin 中 reified 關鍵字的意義。",
+      "url": "https://www.youtube.com/watch?v=kD2T84FnTck",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "讓研討會演講順利成功的策略",
+      "summary": "Garth Gilmour 在這場線上講座中分享研討會演講的實用訣竅，並說明如何為演講當天的突發狀況做好準備。",
+      "url": "https://www.youtube.com/watch?v=i7FBg-yNoaU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "這段導覽邏輯會讓應用程式出現非預期行為",
+      "summary": "Stevdza-San 探討使用 Jetpack Navigation 時應避免的導覽邏輯。",
+      "url": "https://www.youtube.com/watch?v=aV-Yai4zDc0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Ktor 定義 REST 端點，打造全端 Kotlin 應用程式",
+      "summary": "Nate Ebel 延續 Ktor 系列，示範如何用 Ktor 建立 REST 端點的基本骨架、介紹路由基礎，並逐步使用 kotlinx.serialization 設定內容協商。",
+      "url": "https://www.youtube.com/watch?v=FAlCgQvRf4g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio Hedgehog 必知變更總覽",
+      "summary": "Philipp Lackner 介紹新版 Android Studio Hedgehog 所有必知的變更。",
+      "url": "https://www.youtube.com/watch?v=iS_qh-PSTHk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "大量傳送 FCM 訊息的最佳實務",
+      "summary": "Marina 分享大量傳送 FCM 訊息的最佳實務，說明哪些觀念與做法有助於避免大量傳送造成的負面影響。",
+      "url": "https://www.youtube.com/watch?v=FY9_5H39sYQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Alex Vanyo 用 TwoPane composable 改造 Android UI",
+      "summary": "Alex Vanyo 示範如何用可分割畫面的 TwoPane composable 建立動態清單與詳細資料配置。拖曳把手即可流暢切換，單獨顯示清單、詳細資料，或同時顯示兩者。",
+      "url": "https://www.youtube.com/watch?v=4jTRFKsfty8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "發揮 Kotlin 與 WebAssembly 的跨平台能力",
+      "summary": "了解 Kotlin 程式碼如何編譯成 WebAssembly、這樣做的效能優勢，以及如何用 Compose Multiplatform 建立 UI，再透過 Kotlin/Wasm 工具鏈編譯。",
+      "url": "https://www.youtube.com/watch?v=t3FUWfJWrjU",
+      "sponsored": false
+    }
+  ]
+}

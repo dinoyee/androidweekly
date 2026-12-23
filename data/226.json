@@ -1,0 +1,182 @@
+{
+  "number": 226,
+  "date": "2016-10-09",
+  "href": "/issues/issue-226",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Firebase Remote Config 為 App 做 A/B 測試",
+      "summary": "Rebecca Franks 示範如何用 Firebase Remote Config 為 App 做 A/B 測試。",
+      "url": "https://riggaroo.co.za/ab-test-app-firebase-remote-config/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RxJava 串接 Android 動畫",
+      "summary": "在 Android 上讓物件動起來看似容易。加入 RxJava 後，就能把動畫與其他動畫、隨機動作等串在一起。",
+      "url": "https://pspdfkit.com/blog/2016/android-animations-powered-by-rx-java/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 架構模式第 2 篇：MVP",
+      "summary": "Florina Muntenescu 與 Erik Hellman 合作開發了 MVP 與 RxJava 範例，分享他們如何運用良好的架構模式，以及這種做法的優缺點。",
+      "url": "https://upday.github.io/blog/model-view-presenter/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "proguardFiles：重用設定的教訓",
+      "summary": "Stuart Kent 分享重用 Gradle 建置類型的初始化設定時，容易忽略的一個問題。",
+      "url": "https://stkent.github.io/2016/10/07/proguardfiles-a-cautionary-tale.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "精進 Android 程式設計技巧",
+      "summary": "到 Ranch 參加七天密集訓練。先用兩天快速複習 Java，再用五天密集學習 Android，涵蓋 Intent、Activity、View 等主題。",
+      "url": "https://training.bignerdranch.com/classes/android-essentials-with-java",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "結合 RxJava 與 Android Data Binding",
+      "summary": "Radosław Piekarz 示範如何搭配使用 RxJava 與 Android Data Binding。",
+      "url": "https://medium.com/tangoagency/rxjava-meets-android-data-binding-4ca5e1144107#.yg7opm12d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Mockito 模擬 Kotlin 類別",
+      "summary": "Kotlin 類別預設為 final。Hadi Hariri 示範如何用 Mockito 2 輕鬆模擬這些類別。",
+      "url": "http://hadihariri.com/2016/10/04/Mocking-Kotlin-With-Mockito/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Buddybuild：輕鬆實現持續整合與交付",
+      "summary": "Buddybuild 是行動 App 的持續整合與部署平台，幾分鐘就能設定完成。透過 SDK 即可即時取得使用者意見與當機報告，專心打造大家喜愛的 App。",
+      "url": "https://buddybuild.com/?ref=androidweekly0717",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Droidcon NYC 2016 - Victor Nascimento",
+      "summary": "Victor Nascimento 分享今年參加 Droidcon NYC 的心得。",
+      "url": "https://medium.com/@victor.nascimento/droidcon-ny-2016-e037cb81559#.9ci6mwqq5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Droidcon NYC 2016 - Florina Muntenescu",
+      "summary": "Florina Muntenescu 分享參加 Droidcon NYC 2016 的心得。",
+      "url": "https://upday.github.io/blog/droidcon_nyc/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Android 專案的 Gradle configuration",
+      "summary": "幾乎所有 Gradle 專案都會用到 configuration，採用 Gradle 的 Android 專案也全都如此。configuration 在 Gradle 裡代表什麼？",
+      "url": "http://www.thedroidsonroids.com/blog/android/android-gradle-configurations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "投一次履歷，掌握 4,000+ 個工作機會",
+      "summary": "還在用老方法找工作嗎？試試 Hired，讓數千家科技公司一次看到你的個人檔案。",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=oneapp&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Yelp 幫助消費者找到優質在地商家。我們正在開發新產品，也持續投資 Android 基礎架構，誠徵樂於主導產品、為數百萬人打造愉快且有吸引力使用體驗的 Android 開發者。",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "加入 trivago 行動軟體工程團隊，運用最新技術打造高品質的 iOS 與 Android App。我們正在尋找 Android 軟體工程師加入這支充滿活力的團隊。",
+      "url": "http://bit.ly/2dH36Yt",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-data-binding-rxjava",
+      "summary": "這個簡單範例示範如何將 Android Data Binding 的 ObservableField 包裝成 RxJava 的 Observable。",
+      "url": "https://github.com/TangoAgency/android-data-binding-rxjava",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AnimatorDurationTile",
+      "summary": "透過快速設定圖塊，快速調整動畫播放時間的倍率。",
+      "url": "https://github.com/nickbutcher/AnimatorDurationTile",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DateTimeSeer",
+      "summary": "可辨識英文輸入的日期與時間選擇器。",
+      "url": "https://github.com/p-v/DateTimeSeer/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android 權限完整清單",
+      "summary": "雖然不清楚這份清單的由來，但上面列出了所有 Android 權限。",
+      "url": "https://gist.github.com/Arinerron/1bcaadc7b1cbeae77de0263f4e15156f",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Mockito 2 有哪些新功能？",
+      "summary": "Mockito 2 對測試程式碼的精簡度要求更高，可移除多餘的 stub、用改良的引數比對器找出錯誤程式碼，還能使用 Java 8 的 Answer 等功能。",
+      "url": "https://github.com/mockito/mockito/wiki/What%27s-new-in-Mockito-2",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.0.5 EAP",
+      "summary": "JetBrains 發布 Kotlin 1.0.5 的首個 EAP 建置版本。",
+      "url": "https://discuss.kotlinlang.org/t/kotlin-1-0-5-eap/2023",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "android-apt 接下來會如何？",
+      "summary": "android-apt 的功能已整合至 Android Gradle Plugin，Hugo Visser 將停止開發 android-apt。",
+      "url": "http://www.littlerobots.nl/blog/Whats-next-for-android-apt/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "背景處理最佳化",
+      "summary": "多個 App 透過在 manifest 註冊的接收器監聽同一個隱含廣播時，可能造成記憶體頻繁換頁。Android 7.0 Nougat 針對背景處理做了多項最佳化，以減輕這個問題。",
+      "url": "https://www.youtube.com/watch?v=vBjTXKpaFj8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Antonio Zugaldia",
+      "summary": "Huyen 在 DevFest DC 與 DC Android Meetup 主辦人、Mapbox Android 工程師 Antonio Zugaldia 聊 DC Android Meetup 與 Mapbox。",
+      "url": "https://www.youtube.com/watch?v=0C7S39w1XbY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Developer Show 第 043 集",
+      "summary": "在 The Developer Show，你可以直接聽專家分享最新的 Google 開發者消息。",
+      "url": "https://www.youtube.com/watch?v=EI8DpWiT1O8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "AnDevCon 舊金山場，11 月 29 日至 12 月 01 日",
+      "summary": "全球頂尖 Android App 活動 #AnDevCon 將於 11 月 29 日至 12 月 01 日在舊金山舉行，設有 35 個展位。使用優惠碼 ANDROID 可折抵 $200。",
+      "url": "http://www.andevcon.com",
+      "sponsored": false
+    }
+  ]
+}

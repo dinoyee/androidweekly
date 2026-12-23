@@ -1,0 +1,203 @@
+{
+  "number": 724,
+  "date": "2026-04-26",
+  "href": "/issues/issue-724",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "【直播座談】行動 App 發布工具該自建還是採購？",
+      "summary": "該自建行動 App 發布工具嗎？Monzo、Spotify、Etsy 與 Tuist 的工程師將分享決策過程、實際成本，以及 AI 是否改變成本考量。直播由 Runway 主持，時間為 5 月 28 日上午 10 點 PT／下午 1 點 ET。",
+      "url": "https://www.runway.team/webinar/build-vs-buy-mobile-release-tooling?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=apr-26-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Strong Skipping Mode 不會讓型別變得穩定",
+      "summary": "Jaewoong Eum 說明 Compose Strong Skipping Mode 在編譯器層級如何運作，以及哪些情況下型別穩定性仍然重要。",
+      "url": "https://doveletter.dev/articles/strong-skipping-mode-misconceptions#conclusion",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Room 中跨資料表新增資料",
+      "summary": "Adam McNeilly 示範如何透過 Room DAO 介面繼承，讓多個 DAO 共用跨資料表新增資料的邏輯。",
+      "url": "https://androidessence.com/multi-table-inserts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從行動 App 資安事件學到的教訓",
+      "summary": "5 月 12 日，資安研究員暨滲透測試員 Jan Seredynski 將剖析銀行、外送與電商的真實資安事件。從繞過臉部驗證到偽造定位，帶你了解事件如何發生，以及團隊可以如何調整應對方式。",
+      "url": "https://hubs.la/Q049VQS20",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何說服決策者採用 Kotlin Multiplatform（KMP）",
+      "summary": "Touchlab 的 Justin Mancinelli 與 Samuel Hill 用程式碼減量與開發速度指標，說明採用 KMP 的商業效益。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/04/helping-decision-makers-say-yes-to-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Clean Lap：在 Compose Multiplatform 中測試 UI",
+      "summary": "KMP Bits 示範如何在 Compose Multiplatform 1.11 中設定與撰寫跨平台 UI 測試。",
+      "url": "https://medium.com/@kmpbits/clean-lap-ui-testing-in-compose-multiplatform-68820cda1aa4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "哪款 AI 程式開發工具真正適合行動開發者？",
+      "summary": "Paresh Mayani 從 Android 開發者的角度比較 GitHub Copilot、Cursor 與 Claude Code，涵蓋各自的優勢、價格及適合的工作流程。",
+      "url": "https://technotalkative.com/copilot-cursor-claude-code-ai-coding-tools-mobile-developers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我如何用 Perfetto 驗證哪些啟動最佳化真的有效",
+      "summary": "James Cullimore 說明如何透過 Perfetto 追蹤資料，確認哪些最佳化措施確實改善了 Android 啟動效能。",
+      "url": "https://levelup.gitconnected.com/how-i-used-perfetto-to-separate-real-startup-improvements-from-plausible-ones-d5497b25544c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "當 Android CLI 遇上 Gemini CLI",
+      "summary": "Maia Grotepass 探討如何結合 Android CLI 與 Gemini CLI，在 IDE 之外使用 AI 代理開發 Android App。",
+      "url": "https://www.maiatoday.net/p/android-cli-meet-gemini-cli/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將多模態 Gemma 4 E2B 部署到邊緣裝置：LiteRT-LM 與 Qualcomm QNN",
+      "summary": "Kartikey Rawat 示範如何用 LiteRT-LM 將多模態 Gemma 4 部署到 Android，並透過 Qualcomm QNN 啟用 NPU 加速。",
+      "url": "https://medium.com/google-developer-experts/bringing-multimodal-gemma-4-e2b-to-the-edge-a-deep-dive-into-litert-lm-and-qualcomm-qnn-4e1e06f3030c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 中的 Modifier 順序",
+      "summary": "Marcin Moskała 以裝飾者模式說明 Compose 在版面配置與繪製階段如何依序套用 Modifier。",
+      "url": "https://kt.academy/article/compose_modifier_order",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin 遷移技能介紹",
+      "summary": "Arnaud Giuliani 介紹一項 Claude Code 技能，可自動將使用 Hilt、Dagger 或舊版 Koin 的 DI 實作遷移至 Koin 4.x。",
+      "url": "https://blog.insert-koin.io/introducing-the-koin-migration-skills-0b4be9c819cc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose Multiplatform 打造 Ferrari 風格的變形儀表盤",
+      "summary": "Daniele Bonaldo 使用 Compose Multiplatform，為車用儀表板 UI 製作以 Ferrari 為靈感的動態儀表元件。",
+      "url": "https://www.danielebonaldo.com/compose-automotive-dashboard/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KMP 模組化：從按層切分到按功能切分",
+      "summary": "KMP Bits 示範如何將 Kotlin Multiplatform 專案從按架構層切分模組，改為按功能切分。",
+      "url": "https://medium.com/@kmpbits/kmp-modularization-from-layers-to-features-92eb3299d8e0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "現代 Android SDK 開發指南：架構與 API 設計（第 1 篇，共 3 篇）",
+      "summary": "Dmytro Petrenko 整理打造消費級 Android SDK 的七項原則，涵蓋 API 設計、執行緒安全、反應式狀態與相依套件隔離。",
+      "url": "https://proandroiddev.com/the-modern-guide-to-android-sdk-development-architecture-api-design-part-1-of-3-dfa8db19d55b",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發相關服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深行動開發工程師（KMP，西班牙／葡萄牙／德國／英國遠端工作）",
+      "summary": "Yazio 的產品團隊致力於幫助人們活得更健康。我們正在招募具備產品思維的資深行動開發工程師，為數百萬人打造實用功能。你將與產品、工程及設計團隊密切合作，用 Kotlin Multiplatform 為 iOS 與 Android 推出功能。",
+      "url": "https://www.yazio.com/de/open-positions?ashby_jid=e73a1b14-08a5-4691-8def-29d2480a0635",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Pulsar",
+      "summary": "支援 Android、iOS 與 React Native 的觸覺回饋 SDK，提供預設效果、回饋模式編輯器，以及隨手勢即時變化的回饋。",
+      "url": "https://docs.swmansion.com/pulsar/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cw-json 0.2.0",
+      "summary": "用於 JSON Pointer 操作的 KMP 函式庫，在 0.2.0 版新增 URI 片段編碼支援。",
+      "url": "https://commonsware.com/blog/2026/04/25/cw-json-0-2-0.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "JetBrains 的 Kotlin Professional Certificate 登上 LinkedIn Learning",
+      "summary": "JetBrains 在 LinkedIn Learning 推出 Kotlin Professional Certificate，內容從 Kotlin 基礎延伸至多平台開發與 Ktor。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/04/kotlin-professional-certificate-by-jetbrains-now-on-linkedin-learning/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Panda 4：Planning Mode 與 Next Edit Prediction",
+      "summary": "Google 推出 Android Studio Panda 4 穩定版，加入 Planning Mode、Next Edit Prediction，並強化代理功能。",
+      "url": "http://android-developers.googleblog.com/2026/04/android-studio-panda-4-planning-mode-next-edit-prediction.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack Compose 2026 年 4 月更新",
+      "summary": "Google 推出 Compose 1.11 穩定版，更新測試用協程 API，提供共用元素除錯工具，並改善觸控板支援。",
+      "url": "http://android-developers.googleblog.com/2026/04/jetpack-compose-april-2026-updates.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Credential Manager 的電子郵件驗證功能簡化身分驗證",
+      "summary": "Google 宣布 Credential Manager 支援已驗證的電子郵件地址，讓使用者只需輕觸同意，即可取代輸入 OTP 的電子郵件驗證流程。",
+      "url": "http://android-developers.googleblog.com/2026/04/streamline-auth-credential-manager-verified-email.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Flow 的 Buffer、Conflate 與 Debounce",
+      "summary": "Dave Leeds 說明 Buffer、Conflate 與 Debounce 運算子如何影響 Kotlin Flow 的行為。",
+      "url": "https://www.youtube.com/watch?v=rHYlUGC109I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AI 輔助 Android 開發入門課程",
+      "summary": "Philipp Lackner 示範如何在 Claude Code 代理的協助下，開發記錄習慣的 Android App。",
+      "url": "https://www.youtube.com/watch?v=QSELS0H6aMg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何用 Android Studio Panda 加快 App 開發",
+      "summary": "Android Developers 介紹 Android Studio Panda 的 AI 功能，包括專案助理、代理技能與規劃模式。",
+      "url": "https://www.youtube.com/watch?v=ThfXy_Cx4gg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Android Skills 與 Firebender 透過 AI 遷移至 AGP 9",
+      "summary": "Stevdza-San 示範如何使用 Android Skills 與 Firebender 這兩項 AI 工具，將 KMP 專案遷移至 AGP 9。",
+      "url": "https://www.youtube.com/watch?v=i0OMw6yoktI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android Studio 中用 Gemini 重構（第 2 篇）：用檢查點規劃程式碼變更",
+      "summary": "Sergio Sastre 示範如何在 Android Studio 中使用檢查點，規劃由 Gemini 協助的重構工作。",
+      "url": "https://www.youtube.com/watch?v=vC78NGwuzb4",
+      "sponsored": false
+    }
+  ]
+}

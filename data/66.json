@@ -1,0 +1,112 @@
+{
+  "number": 66,
+  "date": "2013-08-20",
+  "href": "/issues/issue-66",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Gradle 產生 Android apklibs",
+      "summary": "Google 工程師 Chris Broadfoot 示範如何用 Android 新的 Gradle 建置系統建立 Maven .apklibs。",
+      "url": "https://plus.google.com/+ChristopherBroadfoot/posts/7uyipf8DTau",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OpenGL ES 教學",
+      "summary": "這套教學共 8 篇，介紹如何在 Android 上使用 OpenGL ES。",
+      "url": "http://www.learnopengles.com/category/android-tutorials/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Icepick 開發記：順利、棘手與難堪之處",
+      "summary": "Novoda Labs 推出 Icepick，提供一組註解與註解處理器，簡化透過 Bundle 儲存及還原執行個體狀態的流程。Frankie Sardo 分享了開發這個函式庫的甘苦。",
+      "url": "http://novoda.com/blog/blog/the-making-of-icepick",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自訂 Android Loader",
+      "summary": "本文示範如何自訂 Android Loader，從 SQLite 資料庫讀取資料，再以 POJO 集合回傳。",
+      "url": "http://www.phloxblog.in/android-custom-loader-load-data-sqlite-database-android-version-1-6/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "還沒有 Loader 的日子（第 1 篇）",
+      "summary": "這是 Alex Lockwood 的 Loader 系列首篇，全系列共 4 篇。",
+      "url": "http://www.androiddesignpatterns.com/2012/07/loaders-and-loadermanager-background.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "模擬器已死，模擬器萬歲！",
+      "summary": "Delyan Kratunov 深入比較 Android SDK 模擬器與較新的 x86 模擬器 Genymotion，探討兩者的異同。",
+      "url": "http://www.delyan.me/08-11-2013/the-emulator-is-dead-long-live-the-emulator/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 關機流程",
+      "summary": "Ketan Parmar 詳細解說 Android 關機時系統如何運作。這篇文章或許對自行製作 ROM 的人最實用，也讓人得以一窺底層機制。",
+      "url": "http://www.kpbird.com/2013/08/in-depth-android-shutdown-sequence.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 ViewOverlay",
+      "summary": "Ignasi Busquets 簡介 Android 4.3（API 18）新增的 ViewOverlay。它是疊在宿主 View 上方的一層，會等 View 的其他內容都繪製完畢後才繪製。若宿主是 ViewGroup，這些內容也包括所有子 View。",
+      "url": "http://www.lafosca.cat/viewoverlay-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "整理資源檔",
+      "summary": "專案愈大，資源資料夾就愈容易變亂。Corey Scott 分享幾個整理技巧，讓各項資源井然有序。",
+      "url": "http://www.sage42.org/2013/08/19/suggestion-for-the-organisation-of-android-resources/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Android 設計工具",
+      "summary": "這個網頁彙整了各式 Android 設計工具與資源。",
+      "url": "http://greghesp.com/android/design-tools/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Model-View-ViewModel 函式庫",
+      "summary": "這個輕量框架可協助你在 Android 專案中實作 Model-View-ViewModel 模式。",
+      "url": "https://github.com/ni3po42/amvvm",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "用註解建立 REST 服務",
+      "summary": "將網路服務接到領域模型往往很繁瑣。Square 開發團隊的 Retrofit 能自動完成大部分工作，你只需定義介面並加上註解。Retrofit 使用 OkHttp 作為 HTTP 用戶端，並用 gson 進行序列化與反序列化。",
+      "url": "http://square.github.io/retrofit/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "OkHttp",
+      "summary": "OkHttp 是好用的 HTTP 用戶端，也是 Retrofit 的基礎。若不使用 maven/gradly/ivy，請下載內含所有相依套件的 jar 檔。",
+      "url": "http://square.github.io/okhttp/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "簡化用 Bundle 儲存與還原狀態的流程",
+      "summary": "Icepick 是 Android 函式庫，可簡化透過 Bundle 儲存與還原執行個體狀態的流程。它透過註解處理，自動產生操作 Bundle 與建立鍵值所需的程式碼，省去大量樣板程式碼。",
+      "url": "https://github.com/frankiesardo/icepick",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "3 項小改進",
+      "summary": "Roman Nurik 為 Android Asset Studio 的 nine-patch 產生器做了 3 項小改進，詳情見他在 Google+ 上的公告。",
+      "url": "https://plus.google.com/+RomanNurik/posts/9y8eh2okASk",
+      "sponsored": false
+    }
+  ]
+}

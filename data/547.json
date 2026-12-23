@@ -1,0 +1,168 @@
+{
+  "number": 547,
+  "date": "2022-12-04",
+  "href": "/issues/issue-547",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly x Mastodon",
+      "summary": "我們跟著數千名 Android 開發者加入 Android 開發者的 Mastodon 伺服器。你也在 Mastodon 上的話，來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "間接依賴與違反 Play 商店政策的問題",
+      "summary": "如果你收過 Google Play 的違規通知信，原因可能是某個意料之外的函式庫依賴項目。Bevan Steele 示範如何找出問題來源。",
+      "url": "https://www.rockandnull.com/android-gradle-dependencies/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 OWASP MASVS 提升行動應用程式安全性",
+      "summary": "下載 Guardsquare 的 OWASP 行動應用程式安全驗證標準（MASVS）指南，學習如何正確解讀 MASVS 的行動應用程式安全模型、了解框架的八大安全類別，並掌握選購安全工具時的評估重點。",
+      "url": "https://www.guardsquare.com/owasp-masvs-better-protection-mobile-app?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=demand",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose：何時該用 derivedStateOf？",
+      "summary": "Ben Trengrove 說明在 Jetpack Compose 中使用 derivedStateOf API 的適當位置與時機。",
+      "url": "https://medium.com/androiddevelopers/jetpack-compose-when-should-i-use-derivedstateof-63ce7954c11b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "幾個重要的 Kotlin 語言結構",
+      "summary": "Kaushik Gopal 撰文提醒大家，別忽略這幾個 Kotlin 語言結構的重要性。",
+      "url": "https://kau.sh/blog/important-kotlin-constructs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "立即試用 Stream 的 Jetpack Compose 聊天 SDK！",
+      "summary": "教學示範如何用幾行程式碼為應用程式加入即時通訊功能，也介紹這套 SDK 的彈性與自訂選項。",
+      "url": "https://getstream.io/chat/sdk/compose/?utm_source=AndroidWeekly&utm_medium=Promoted_Newsletter&utm_content=Developer&utm_campaign=AndroidWeekly_September2022_ComposeChatSDK_klmh22",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines 的應用情境",
+      "summary": "Marcin Moskała 探討 Kotlin Coroutines 在呈現層、API 層與 UI 層的應用情境。",
+      "url": "https://kt.academy/article/cc-use-cases-presentation-layer",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的背景執行限制",
+      "summary": "Kirill Rozov 探討 Android 歷次改版對背景程序執行要求的變化。",
+      "url": "https://medium.com/its-tinkoff/android-background-restrictions-b63e73fe508",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Baseline Profiles 與 GitHub Actions",
+      "summary": "Victor Oliveira 介紹 Macrobenchmark、Baseline Profiles 和 GitHub Actions。",
+      "url": "https://levelup.gitconnected.com/baseline-profiles-github-actions-ce8bc6858bb3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "告別 afterEvaluate {} 之後",
+      "summary": "寫過 Gradle 建置腳本的人，很可能用過 afterEvaluate。Martin Bonnin 說明為什麼它應該是最後才考慮的做法。",
+      "url": "https://blog.mbonnin.net/my-life-after-afterevaluate",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 的「好手氣」按鈕",
+      "summary": "Zac Sweers 分享一則小技巧，解釋為什麼不該按下 Android Studio 裡容易讓人誤解的「Make project」按鈕。",
+      "url": "https://www.zacsweers.dev/android-studios-im-feeling-lucky-button/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 13 中的記憶體安全語言",
+      "summary": "Android 的記憶體安全漏洞已明顯減少，整體漏洞的嚴重程度也隨之下降。本文說明 Android 如何做到這一點。",
+      "url": "https://security.googleblog.com/2022/12/memory-safe-languages-in-android-13.html",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫助 Android 開發者，歡迎與我們聯絡，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "24 小時制時鐘的設計挑戰",
+      "summary": "了解 Material Design 如何透過設計與研究，打造兼顧無障礙與易用性的時間挑選器。",
+      "url": "https://material.io/blog/24-hour-clock-design-research",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Circuit",
+      "summary": "Circuit 是簡單、輕量且可擴充的 Kotlin 應用程式框架，從底層就以 Compose 打造。",
+      "url": "https://slackhq.github.io/circuit/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Room 資料庫：入門與設定",
+      "summary": "Charfaoui Younes 從設定開始，示範 Room 函式庫的基本功能。",
+      "url": "https://www.youtube.com/watch?v=wJWmvBnCszA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Flow 建構器從零建立 Flow",
+      "summary": "Lukas Lechner 在這堂課示範如何從多種 Flow 建構器中選用一種，從零建立新的 Flow。",
+      "url": "https://www.youtube.com/watch?v=72lYbTVlbmI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Android 上進行螢幕截圖測試",
+      "summary": "本集由 CashApp 的 John Rodriguez 示範如何使用 Square 推出的螢幕截圖測試函式庫 Paparazzi。",
+      "url": "https://www.youtube.com/watch?v=pyQqyvz5I84",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Remote Config 與 Google Analytics 管理功能開關",
+      "summary": "Andrea Wu 示範如何搭配 Firebase Remote Config 和 Google Analytics，透過功能開關安心地逐步推出新功能。",
+      "url": "https://www.youtube.com/watch?v=23T9SGLcDsM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 CODEOWNERS 要求審查 PR",
+      "summary": "Donn 在這段短節目中介紹 CODEOWNERS 檔案，說明如何用它確保程式碼在合併前，由負責的團隊審查。",
+      "url": "https://fragmentedpodcast.com/episodes/239/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 挑戰 Advent of Code 2022",
+      "summary": "收錄今年所有 Advent of Code 挑戰的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLlFc5cFwUnmwxQlKf8uWp-la8BVSTH47J",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "古怪又大膽的跨平台嘗試",
+      "summary": "在本集 ATOM（A Touch of Multiplatform）中，聽 Cash App 的 Jake Wharton 和 Jesse Wilson 聊聊「古怪又大膽的跨平台嘗試」。",
+      "url": "https://www.youtube.com/watch?v=R2HAxIYhcBE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Java、Android 與 Spring WebFlux 進行平行函數式程式設計",
+      "summary": "想學習如何在 RxJava 中撰寫能因應背壓的發布者與訂閱者，以及如何套用 RxJava 的背壓策略，可以看看這份播放清單中 Douglas Craig Schmidt 最近推出的影片。",
+      "url": "https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4sVQVC39gwaXByHiV08Zb3",
+      "sponsored": false
+    }
+  ]
+}

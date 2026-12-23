@@ -1,0 +1,252 @@
+{
+  "number": 503,
+  "date": "2022-01-30",
+  "href": "/issues/issue-503",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的深層連結可能已失效：Web Intents 與 Android 12",
+      "summary": "Michael Yotive 探討 Android 12 開始引入的變更，以及這些變更如何影響一般 Web Intent 的解析方式。",
+      "url": "https://doordash.engineering/2022/01/25/your-deep-links-might-be-broken-web-intents-and-android-12/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android App 中實作 TLS 憑證驗證",
+      "summary": "開發者常為了支援憑證釘選等需求而修改 Android App 的 HTTPS 連線設定，但自訂實作容易引入可被攻擊者利用的安全問題。本文說明如何安全地實作 TLS 憑證驗證，避免這些風險。",
+      "url": "https://www.guardsquare.com/blog/how-to-securely-implement-tls-certificate-checking-in-android-apps?utm_source=androidweekly&utm_medium=email&utm_campaign=awareness",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用範例學習 Jetpack Compose 動畫",
+      "summary": "Jimmy S 探索在 Jetpack Compose 中實作動畫的不同方式。",
+      "url": "https://blog.canopas.com/animations-in-jetpack-compose-with-examples-48307ba9dff1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "公開學習：從開源專案得到的啟發",
+      "summary": "Tony Robalik 分享公開開發開源專案的價值，以及多年參與這類專案所學到的事。",
+      "url": "https://dev.to/autonomousapps/learning-in-public-lessons-from-open-source-4g6l",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "下次發布 App 時該監測哪些關鍵指標？",
+      "summary": "【立即觀看】學習如何設定、監測行動 App 的關鍵效能指標，並建立比較基準。Instabug 專家說明，追蹤 Apdex、無當機工作階段、UI 停滯等指標，如何幫助你達成使用者採用與參與目標。",
+      "url": "https://try.instabug.com/apm-series/key-metrics-to-monitor/?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q122-jan&utm_content=spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "給沒把握開口談依賴注入的人的指南",
+      "summary": "Adam McNeilly 循序說明什麼是依賴注入（DI）、為什麼需要它，以及如何在 App 內實作。",
+      "url": "https://dev.to/adammc331/the-imposters-guide-to-dependency-injection-1eak",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Preferences DataStore",
+      "summary": "Simona Stojanovic 介紹 Preferences DataStore，這是 DataStore 的兩種實作之一。",
+      "url": "https://medium.com/androiddevelopers/all-about-preferences-datastore-cc7995679334?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Baseline Profiles 改善 App 效能",
+      "summary": "了解如何將啟動時間最多縮短 40%！",
+      "url": "https://android-developers.googleblog.com/2022/01/improving-app-performance-with-baseline.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Remote Config 最新的個人化功能",
+      "summary": "Jon Mensing 深入介紹 Remote Config 個人化功能、它與 A/B 測試的差異，以及如何立即運用它推動業務成長。",
+      "url": "https://firebase.googleblog.com/2022/01/remote-config-personalization-overview.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose UI 中將語意分組",
+      "summary": "Ataul Munim 示範如何使用語意修飾器，將多個元件組成單一邏輯元素，讓使用者透過 TalkBack 等無障礙服務瀏覽相似項目的清單時更有效率。",
+      "url": "https://medium.com/google-developer-experts/grouping-semantics-in-jetpack-compose-ui-93fa47e615db?source=rss----a67bd6fa7d58---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android 專案建立 monorepo",
+      "summary": "Paul Blundell 說明如何在多個個人專案間共用程式碼，不必複製程式碼，也不需遠端託管或另行管理版本。",
+      "url": "https://blog.blundellapps.co.uk/make-a-monorepo-for-your-android-projects/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Perfetto 中追蹤主執行緒訊息",
+      "summary": "Pierre-Yves Ricau 示範如何運用較少使用的 Looper 日誌 API，在 Perfetto 追蹤紀錄中看出主執行緒正在執行哪些工作。",
+      "url": "https://py.hashnode.dev/tracing-main-thread-messages",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Jetpack Compose 建立設計系統",
+      "summary": "Damian Petla 分享在 View System 中設計與實作的經驗，以及將這些經驗運用到 Jetpack Compose 的成果。",
+      "url": "https://proandroiddev.com/building-design-system-with-jetpack-compose-1208c250ae75",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform：跨平台開發的最佳選擇",
+      "summary": "Joanvi Orenga 與 Sergio Casero Hernández 概覽各種跨平台方案，並從技術與組織角度深入探討 Kotlin Multiplatform。",
+      "url": "https://blog.worldline.tech/2022/01/26/kotlin_multiplatform.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 5 個技巧推出更好的行動 App",
+      "summary": "參加線上講座，了解如何打造使用者喜愛的行動 App。掌握裝置、行為、地點與網路連線差異對使用者體驗的影響，讓團隊在產品與工程上做出更有依據的決策，吸引使用者。",
+      "url": "https://go.embrace.io/WBNR-Ship-Better-Mobile-Apps-With-These-5-Tips_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-503",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助貼文，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（遠端）",
+      "summary": "加入推出高評價健康 App SnoreLab 的獨立發行商，整合動作偵測、聲音辨識等新技術。你將參與公司旗下多款 App 的開發，工作重心是更新 SnoreLab 的 UI 並實作多項新功能。",
+      "url": "https://sleepwave.com/careers/#seniordev",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（美國）",
+      "summary": "你將以 Kotlin 開發 Android App，推動 One Medical 的 Android 平台進入下一階段並擴充其功能。需具備至少 5 年 Android 開發相關經驗，並有整合 REST 與 GraphQL API 的經驗。",
+      "url": "https://grnh.se/4a33fd811us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "原生 Android 開發者（法國尚貝里或里昂）",
+      "summary": "Lunabee Studio 正招募對 Android 開發充滿熱忱、能獨立作業、重視 UX 與團隊合作的開發者。我們專做美觀、高效又實用的原生 App，作品包括 TousAntiCovid。如果你有 2 年 Kotlin 開發經驗，歡迎加入我們，在阿爾卑斯山開發 App！",
+      "url": "https://www.welcometothejungle.com/fr/companies/lunabee-studio",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（美國境內遠端；芝加哥／鹽湖城／美國）",
+      "summary": "我們正在尋找具備 2-3+ 年經驗的 Android 工程師加入產品開發團隊，全程參與 Android App 的開發、維運與後續改進。產品目前廣受好評，Android App 安裝次數已超過 140,000 次。",
+      "url": "https://grnh.se/627fee671us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（遠端，歐洲）",
+      "summary": "你將與四位世界級 Android 工程師合作，共同接手 Android App 的全部工作。你會參與 App 各部分的開發，讓使用者更容易投入戶外探險。",
+      "url": "https://www.komoot.com/jobs/EBFDAAA6FF/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "butterfly",
+      "summary": "Butterfly 協助你使用 Jetpack WindowManager 為 Android 打造自適應與響應式 UI。",
+      "url": "https://github.com/GetStream/butterfly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "monorepo",
+      "summary": "在同一個程式碼庫中收納多款 Android App，讓它們共用函式庫模組。",
+      "url": "https://github.com/blundell/monorepo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "lucilla",
+      "summary": "Lucilla 是在記憶體中運作的 Kotlin 全文檢索函式庫。對於不需永久儲存於資料庫的資料，可建立全文索引，再查詢索引以快速找出相符文件。",
+      "url": "https://github.com/haroldadmin/lucilla",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "stackzy",
+      "summary": "以 Compose Desktop 打造的跨平台桌面應用程式，可辨識 Android App 使用了哪些函式庫。",
+      "url": "https://github.com/theapache64/stackzy",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Glance 登場：輕鬆開發 Wear OS 資訊方塊",
+      "summary": "Glance 函式庫現已整合 Wear OS 的 Tiles API。",
+      "url": "https://android-developers.googleblog.com/2022/01/announcing-glance-tiles-for-wear-os.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Bumblebee (2021.1.1) 穩定版",
+      "summary": "Android Studio 團隊推出 Android Studio Bumblebee (2021.1.1) 🐝 與 Android Gradle plugin (AGP) 7.1.0 穩定版，分別是 Android 官方 IDE 與建置系統的最新版本。",
+      "url": "https://android-developers.googleblog.com/2022/01/android-studio-bumblebee-202111-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "使用 GitHub Search API 找出得獎者！",
+      "summary": "跟著 Sebastian 一起設法從 GitHub API 取得超過 1600 名參加者的名單。",
+      "url": "https://www.youtube.com/watch?v=tukZzLdc_dM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何縮短 Android App 的啟動時間",
+      "summary": "這段影片示範如何使用 AndroidX Jetpack Startup 函式庫改善 Android App 的啟動速度。",
+      "url": "https://www.youtube.com/watch?v=1x5oqddZYKM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Preferences DataStore",
+      "summary": "Simona 介紹 DataStore 的兩種實作之一 Preferences DataStore，說明如何建立、讀寫資料，以及處理例外。",
+      "url": "https://www.youtube.com/watch?v=kp53qL_O5gk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KMP：與 Anna Zharkova 探討新舊記憶體管理方式",
+      "summary": "Anna Zharkova 探討 Kotlin Native 與 Kotline JVM 的差異、可能遇到的問題與可行解法，以及如何使用 Kotlin/Native 1.6.0 的新記憶體管理模型。",
+      "url": "https://www.youtube.com/watch?v=h_3y-SSGsOI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Rashanjyot Arora 一起發揮 SQLite 的最大效能",
+      "summary": "這場演講探討 SQLite 與 Room 的運作細節，尤其著重反應式 Android 開發情境，協助開發者提升資料庫與查詢效能。",
+      "url": "https://www.youtube.com/watch?v=4VmAbLNDaZA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio Bumblebee 的新功能",
+      "summary": "概覽 Android Studio Bumblebee 與 Android Gradle plugin 7.1 提供的工具與功能。",
+      "url": "https://www.youtube.com/watch?v=rIt13HjCRiI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Alex Sullivan：Podcast 第 12 季第 06 集",
+      "summary": "Susannah 與 Dru 邀請第 10 季共同主持人、熟悉多種程式語言的 Alex Sullivan 重返節目，暢談 Android 動畫與其他技術。",
+      "url": "https://www.raywenderlich.com/30657777-alex-sullivan-podcast-s12-e06",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "給沒把握開口談依賴注入的人的指南",
+      "summary": "Adam McNeilly 從核心概念說明什麼是依賴注入，讓你更有信心與人討論這個主題。",
+      "url": "https://www.youtube.com/watch?v=Nr_njiLsjcM",
+      "sponsored": false
+    }
+  ]
+}

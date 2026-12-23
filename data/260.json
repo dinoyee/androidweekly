@@ -1,0 +1,189 @@
+{
+  "number": 260,
+  "date": "2017-06-04",
+  "href": "/issues/issue-260",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture Components 隨筆",
+      "summary": "有了 Room，過去我在 Realm 中習以為常的許多好處，現在大家也能在 SQLite 上享有。",
+      "url": "https://hackernoon.com/musing-on-architectural-components-and-realm-and-room-and-a-look-at-reactive-clean-architecture-880c8df55abf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 中可變的 val",
+      "summary": "Dan Lew 深入解析 Kotlin 中 val 與 var 的細微差異。",
+      "url": "http://blog.danlew.net/2017/05/30/mutable-vals-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索新的 Android Architecture Components 函式庫",
+      "summary": "Architecture Components 在 I/O 發表後，Joe Birch 便開始試用，這篇文章分享他的使用心得。",
+      "url": "https://medium.com/exploring-android/exploring-the-new-android-architecture-components-c33b15d89c23",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 哪些地方讓我不喜歡？",
+      "summary": "Marcin Moskala 喜愛 Kotlin，但對它的某些設計頗有意見。",
+      "url": "http://marcinmoskala.com/kotlin/2017/05/31/what-i-hate-in-kotlin.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "再談字型",
+      "summary": "Google IO 2017 正式發表新的字型支援。Mark Allison 回顧自原系列文章以來有哪些變化。",
+      "url": "https://blog.stylingandroid.com/fonts-revisited/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 專案中使用 Gradle Script Kotlin",
+      "summary": "本文示範如何在一個 Android 專案中使用 Gradle Kotlin Script，以 Kotlin 撰寫 Gradle 建置指令稿。",
+      "url": "https://medium.com/@arturogdg/using-gradle-script-kotlin-for-android-d6cd58c80d60",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Things 教學：用 Raspberry Pi 操作類比 I/O",
+      "summary": "本教學示範如何用 Android Things 操作類比 I/O，幫助初學 IoT 的開發者掌握這項較棘手的任務。內容也涵蓋 SPI、I²C 通訊協定與內建的 PWM 功能。",
+      "url": "https://medium.com/@nickcapurso/android-things-analog-i-o-and-pwm-spi-i%C2%B2c-tutorial-with-the-raspberry-pi-5bbc957099da",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 AutoValue 遷移至 Kotlin data class",
+      "summary": "Miquel Beltran 分享將 Java 程式碼庫遷移至 Kotlin 時遇到的挑戰，特別是從 AutoValue 改用 Kotlin data class 的過程。",
+      "url": "https://medium.com/proandroiddev/from-autovalue-to-kotlin-data-class-2978dfb1ed5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 讓 Android API 再度好用又有趣",
+      "summary": "Jay Ohms 在 Basecamp 善用擴充函式，讓原本冗長的 Android API 寫起來更簡潔、讀起來更清楚。",
+      "url": "https://m.signalvnoise.com/using-kotlin-to-make-android-apis-fun-again-14690975afb6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture Components：認識 ViewModel",
+      "summary": "在系列第 2 篇中，Rebecca Franks 建立上圖所示的 EventListViewModel 和 AddEventViewModel。",
+      "url": "https://riggaroo.co.za/android-architecture-components-looking-viewmodels-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何移除 Kotlin 程式碼中所有的 !!",
+      "summary": "將 Java 程式碼自動轉成 Kotlin 後，常會看到許多 !!。除非只是快速製作原型，否則應避免使用 !!。本文示範如何清理這些程式碼。",
+      "url": "https://android.jlelse.eu/how-to-remove-all-from-your-kotlin-code-87dc2c9767fb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "20 個精選 Kotlin 學習資源",
+      "summary": "這份清單精選目前最值得參考的 Kotlin 學習資源，幫你順利入門。",
+      "url": "https://tutorialzine.com/2017/05/20-excellent-resources-for-learning-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Fabric 上的 Zendesk kit 將客服功能整合進 App",
+      "summary": "試試 Fabric 上新推出的 Zendesk kit。透過 Zendesk 的 Mobile SDK，你也能像 Rovio Games 和 Swiftkey 一樣，快速輕鬆地為 App 加入功能豐富的原生客服體驗。",
+      "url": "https://www.fabric.io/kits/android/zendesk",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "PhotoEditorSDK 4.0",
+      "summary": "Android 版 PhotoEditor SDK 4.0 已推出，體積縮小 40%、記憶體用量減少 50%、速度提升 200%。全新的 OpenGL 預覽算繪器大幅提升效能與速度，新的事件系統則可追蹤並分析使用者操作。現在就為 App 加入可全面自訂、功能與樣式豐富的相片編輯器。",
+      "url": "https://www.photoeditorsdk.com/?utm_campaign=Sponsored_Posts&utm_source=AndroidWeekly&utm_medium=Paid&utm_content=Android_4.0",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Instacart 提供生鮮雜貨配送，每週為每位使用者省下 1 小時。加入我們，享有年度專業進修預算、16 週產假、8 週陪產假、彈性休假等福利。",
+      "url": "http://bit.ly/2qHeze2",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Letgo 是成長最快的在地行動交易平台。我們透過手機推動新的二手經濟，讓每件物品都能物盡其用。自 2015 年上線以來，App 下載量已超過 45M，活躍使用者達 20M。目前在巴塞隆納和紐約設有辦公室。",
+      "url": "http://careers.letgo.com/index.php?m=portal&a=details&jobOrderID=6094667&category=extraField192231&option2=technology",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "eero 徵資深 Android 工程師",
+      "summary": "eero 正在打造未來的連網家庭，尋找重視產品的 Android 工程師加入。你將負責評估新框架與工具、指導工程師夥伴、改善建置流程，並參與規劃 eero 的未來。",
+      "url": "https://boards.greenhouse.io/eero/jobs/79764#.WS31LxPytPM",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Alerter",
+      "summary": "這個函式庫旨在突破 Toast 和 Snackbar 的限制，同時簡化版面配置。",
+      "url": "https://github.com/Tapadoo/Alerter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Grav",
+      "summary": "Grav 是 Android 函式庫，可根據點的位置製作多種動畫。",
+      "url": "https://github.com/glomadrian/Grav",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "OffsetAnimator",
+      "summary": "OffsetAnimator 能依觸控事件驅動物件動畫，讓使用者直接參與動畫過程。",
+      "url": "https://github.com/russelarms/OffsetAnimator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ktlint",
+      "summary": "內建格式化工具的 Kotlin 程式碼檢查器，省去對程式碼風格細節的爭論。",
+      "url": "https://ktlint.github.io/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RuntimePermissionsExtended",
+      "summary": "透過 Kotlin 擴充函式，以更簡單精簡的寫法處理 Android 權限。",
+      "url": "https://github.com/Vuksa/RuntimePermissionsExtended",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "aesthetic",
+      "summary": "以 Rx 驅動的 Android App 動態佈景主題引擎，快速易用、隨插即用。",
+      "url": "https://github.com/afollestad/aesthetic",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs 專訪 Victoria Gonda",
+      "summary": "Huyen 與講者、Collective Idea 的 Android 開發者 Victoria Gonda 聊如何將 Kotlin 反編譯成 Java，了解 Kotlin 的內部運作。",
+      "url": "https://www.youtube.com/watch?v=E_h-6N77qr8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何撰寫研討會演講提案",
+      "summary": "成為研討會講者的 5 個步驟：發想題目、逆向分析、撰寫提案、徵求意見、投稿。",
+      "url": "https://www.youtube.com/watch?v=2ESAV51B9VY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 68：效能分析工具",
+      "summary": "Chet 與 Tor 邀請 Esteban de la Canal 聊 Android Studio 3.0 的新效能分析工具，內容涵蓋 CPU、記憶體和網路分析工具、記憶體配置追蹤、堆積傾印分析，以及 Android O 為降低效能分析額外負擔所做的調整等。",
+      "url": "http://androidbackstage.blogspot.com/2017/06/episode-68-profiler.html",
+      "sponsored": false
+    }
+  ]
+}

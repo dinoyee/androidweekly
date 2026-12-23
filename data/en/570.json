@@ -1,0 +1,238 @@
+{
+  "number": 570,
+  "date": "2023-05-14",
+  "href": "/issues/issue-570",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Run Android UI tests on each PR -- Part II",
+      "summary": "Eugene Matsyuk considers the importance of running UI tests on PRs, this time exploring the various solutions available in the market and evaluating them.",
+      "url": "https://proandroiddev.com/i-want-to-run-any-number-of-android-ui-tests-on-each-pr-cost-part-ii-76e83b393aa1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build Chat App with Stream’s Jetpack Compose SDK",
+      "summary": "Simple integration, flexibility, customization, AND a free plan? Build your own chat app along with Stream’s Compose Chat Messaging Tutorial today!",
+      "url": "https://getstream.io/chat/sdk/compose/?utm_source=AndroidWeekly_newsletter&utm_medium=sponsorship&utm_content=Developer&utm_campaign=AndroidWeekly_2023April_compose_klmh22",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Create Custom Jetpack Compose Animations",
+      "summary": "Jimmy McBride shows how to create custom Compose animations instead of using predefined ones, giving you the flexibility to design a unique experience for your app users",
+      "url": "https://dev.to/jimmymcbride/create-custom-jetpack-compose-animations-make-your-app-experience-truly-unique-526b?signin=true",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Compose for a UI component in a SwiftUI screen",
+      "summary": "John O'Reilly writes a short article about a recent exploration of using Compose for sharing a UI component within a SwiftUI screen.",
+      "url": "https://johnoreilly.dev/posts/swiftui-component-compose-ios/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Dark Side of Accessibility and Overlays",
+      "summary": "Tune into a live webinar this May 24th, 10am EST/16h CET to discover how mobile banking apps can be targeted by malware that exploits Android features like Accessibility and Overlay Services, and how to protect your apps from these attacks.",
+      "url": "https://www.guardsquare.com/webinar/uncovering-the-dark-side-of-accessibility-and-overlays-on-android?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=maywebinar2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating to Jetpack Compose: a step by step journey",
+      "summary": "Marco Gomiero journals converting a simple View-based app to Compose step by step.",
+      "url": "https://www.marcogomiero.com/posts/2023/migration-to-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Budding love for compose animation",
+      "summary": "Kristen Halper digs in to learn more about graphics in Compose, creating a frame-by-frame animation canvas, and building basic animations.",
+      "url": "https://devblogs.microsoft.com/surface-duo/jetpack-compose-animation-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why you need ViewModels and why you don't",
+      "summary": "Alex Styl covers everything you need to know about ViewModels in Jetpack Compose. What they are, why you need them, and why you don't.",
+      "url": "https://www.composables.com/tutorials/viewmodels-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Random Musings on the Android 14 Developer Beta 2",
+      "summary": "Mark Murphy digs through the API differences report, the high-level overviews, and even the release blog post to find out what the second Beta has in store for us.",
+      "url": "https://commonsware.com/blog/2023/05/13/random-musings-android-14-beta-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to create a Color Picker in Android using Kotlin",
+      "summary": "In this tutorial, John Codeos shows you how to make a color picker.",
+      "url": "https://johncodeos.com/how-to-create-a-color-picker-in-android-using-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing the Android UI design hub",
+      "summary": "Adhithya introduces the Android UI design hub, so you can start creating exceptional user interfaces that captivate your audience and leave a lasting impression.",
+      "url": "https://medium.com/androiddevelopers/introducing-the-android-ui-design-hub-31d000186196",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Redesigning the Android Studio Logo",
+      "summary": "Now that the new Android Studio logo is available to most users, Marie Prezner examines the design changes in greater detail and decodes their meaning.",
+      "url": "https://medium.com/androiddevelopers/redesigning-the-android-studio-logo-1e44112e6293",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "UI Design hub",
+      "summary": "Design beautiful and modern Android apps that meet your user where they are, whether browsing their phone, reading on their tablet, glancing at their wrist, or watching TV.",
+      "url": "https://developer.android.com/design/ui",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Ksoup",
+      "summary": "Ksoup is a lightweight Kotlin Multiplatform library for parsing HTML, extracting HTML tags, attributes, and text, and encoding and decoding HTML entities.",
+      "url": "https://github.com/MohamedRejeb/ksoup",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "shady",
+      "summary": "A collection of AGSL shaders rendered in Jetpack Compose",
+      "url": "https://github.com/drinkthestars/shady",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "maps-kt",
+      "summary": "This repository is a work-in-progress implementation of Map-with-markers component for Compose-Multiplatform",
+      "url": "https://github.com/SciProgCentre/maps-kt",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing the Watch Face Format for Wear OS",
+      "summary": "Google announced the launch of the Watch Face Format.",
+      "url": "https://android-developers.googleblog.com/2023/05/introducing-watch-face-format-for-wear-os.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Material Design 3 for Compose gets new components and features",
+      "summary": "Gurupreet Singh explores the 1.1 release of Material Design 3 for Compose.",
+      "url": "https://material.io/blog/material-3-compose-1-1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing Studio Bot, an AI-powered coding assistant",
+      "summary": "Android Studio Hedgehog introduces a key breakthrough: an AI-powered conversational experience designed to make you more productive.",
+      "url": "https://android-developers.googleblog.com/2023/05/android-studio-io-23-announcing-studio-bot.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new in Android Health",
+      "summary": "At I/O 2023, Google announced key updates across both Health Connect and Health Services for app developers and users.",
+      "url": "https://android-developers.googleblog.com/2023/05/whats-new-in-android-health.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "I/O 2023: What’s new in Google Play",
+      "summary": "Google has built exciting new features and made major changes to Play to help you thrive.",
+      "url": "https://android-developers.googleblog.com/2023/05/io-2023-whats-new-in-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Building pixel-perfect living room experiences with Compose for TV",
+      "summary": "Google has launched the Alpha release of Compose for TV, the latest UI framework for developing beautiful and functional apps for Android TV.",
+      "url": "https://android-developers.googleblog.com/2023/05/building-pixel-perfect-living-room-experiences-compose-for-tv.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Watch the Wear OS updates at I/O 2023",
+      "summary": "Highlights of some key updates announced at Google I/O this year in Wear OS.",
+      "url": "https://android-developers.googleblog.com/2023/05/watch-out-wear-os-updates-at-io-2023.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new with Android for Cars: I/O 2023",
+      "summary": "Google shared updates and new ways for developers to reach more users in the car.",
+      "url": "https://android-developers.googleblog.com/2023/05/whats-new-with-android-for-cars.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Second Beta of Android 14",
+      "summary": "Coinciding with Google I/O, Google has released the second Beta of Android 14",
+      "url": "https://android-developers.googleblog.com/2023/05/android-14-beta-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google I/O 2023: What's new in Jetpack",
+      "summary": "The highlights of recent updates in three major areas of Jetpack.",
+      "url": "https://android-developers.googleblog.com/2023/05/whats-new-in-jetpack-io-2023.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new in Jetpack Compose",
+      "summary": "A look at all the new releases and announcements for Jetpack Compose from Google I/O.",
+      "url": "https://android-developers.googleblog.com/2023/05/whats-new-in-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "14 Things to know for Android developers at Google I/O!",
+      "summary": "Read on for our 14 new things to know in the world of Android Developer",
+      "url": "https://android-developers.googleblog.com/2023/05/14-things-to-know-for-android-developers-google-io.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "All Google I/O 2023 Sessions",
+      "summary": "This playlist has all the Keynotes, technical sessions, and workshops from Google I/O 2023",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsIIwZQkAPhJZg8jaNrrHk1DH",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Login Screen Implementation using Jetpack Compose",
+      "summary": "Explore how to implement a login screen using Jetpack Compose, with a particular focus on optimizing keyboard options and actions.",
+      "url": "https://www.youtube.com/watch?v=n9IrkANVGxU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Can't Stop The KMP Train with Josh Shin from Volley",
+      "summary": "Josh Shin talks about his own path into mobile development and about how Volley has approached adopting and scaling Kotlin Multiplatform, especially from the iOS side of things.",
+      "url": "https://www.youtube.com/watch?v=USz0vxCQE9Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dependency Injection with Hilt",
+      "summary": "Eric Ampire shows how to set up Hilt for dependency injection and teaches a little bit about dependency injection.",
+      "url": "https://www.youtube.com/watch?v=jR8LWSox520",
+      "sponsored": false
+    }
+  ]
+}

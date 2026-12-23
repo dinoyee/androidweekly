@@ -1,0 +1,133 @@
+{
+  "number": 59,
+  "date": "2013-04-13",
+  "href": "/issues/issue-59",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "偵測全域觸控事件",
+      "summary": "從手機螢幕左緣或右緣滑動就能開啟全域選單，已是應用程式常見的設計。實作難題之一是在 Android 中偵測全域 onTouch 事件，Ketan Parmar 撰文說明做法。",
+      "url": "http://www.kpbird.com/2013/03/android-detect-global-touch-event.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 應用程式效能挑戰",
+      "summary": "Udi Cohen 透過文章與影片，示範如何將 Android 應用程式的效能調校到極致。",
+      "url": "http://udinic.wordpress.com/2013/03/04/android-app-to-the-challenge/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Prime Guide：開發 Android 應用程式的心得",
+      "summary": "Markus Junginger 在這份投影片中分享為多個 Android 平台開發電視節目表應用程式的經驗。",
+      "url": "http://de.slideshare.net/greenrobot/prime-guide-lessons-learnt-android-app-development-18474518",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adapter，第 1 篇",
+      "summary": "Mark Allison 推出介紹 Adapter 的新系列，適合初學者入門，也方便有經驗的開發者複習。",
+      "url": "http://blog.stylingandroid.com/archives/1679",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adapter，第 2 篇",
+      "summary": "Adapter 系列文章第 2 篇。",
+      "url": "http://blog.stylingandroid.com/archives/1702",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ResultReceiver：接收 Service 傳回的結果",
+      "summary": "撰寫 Service 時，有時需要將資料傳給 Activity。Ronald Ammann 示範如何使用 ResultReceiver 達成這件事。",
+      "url": "http://ramdroid.github.io/androiddev/ResultReceiverDemo.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發 clean RPN，第一篇：切換裝置鍵盤與應用程式內建鍵盤",
+      "summary": "Luke Sleeman 示範如何在裝置鍵盤與自訂鍵盤之間切換。",
+      "url": "http://lukesleeman.com.au/building-clean-rpn-part-one-toggling-the-device-and-built-in-keypad/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android 手機劫持飛機",
+      "summary": "這篇文章與 Android 開發沒有直接關係，內容卻相當驚人：Hugo Teso 展示如何只用一支 Android 手機劫持飛機。",
+      "url": "http://net-security.org/secworld.php?id=14733",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Eventbrite 資深 Android 行動應用工程師",
+      "summary": "我們正在招募行動應用工程師，一起為 Eventbrite 打造先進的 Android 應用程式。我們開發的工具讓活動主辦方直接用手機或平板售票、為參加者辦理報到，也讓參加者自行在現場報到。",
+      "url": "https://hire.jobvite.com/j?cj=okVcXfw8&s=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "SoundCloud Android 開發者",
+      "summary": "你熱衷於 Android SDK 的最新發展，也 100% 投入打造出色的使用者體驗、寫出優雅的程式碼嗎？如果你想為 SoundCloud Android 應用程式開發令人期待的新功能，還有機會參與其他平台的開發，這份工作很適合你。",
+      "url": "http://hire.jobvite.com/j/?cj=oCIeWfwe&s=Android_Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Activity Split Animation",
+      "summary": "Udi Cohen 推出一個元件，可在兩個 Activity 之間切換時呈現分割轉場動畫。",
+      "url": "http://udinic.wordpress.com/2013/03/13/activity-split-animation/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Slide Expandable List View",
+      "summary": "Tjerk Wolterink 推出一個可展開的清單檢視元件，效果類似 Spotify 應用程式裡的清單。",
+      "url": "https://github.com/tjerkw/Android-SlideExpandableListView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Async",
+      "summary": "AndroidAsync 是以 java.nio 為基礎的 Android 函式庫，支援 socket 與 HTTP。",
+      "url": "https://github.com/koush/AndroidAsync",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 換新外觀，也更新購買流程",
+      "summary": "新版 Google Play Store 正陸續推送至全球 Android 手機與平板。使用者介面改善許多，最重要的變化是應用程式內購買改用對話方塊，使用者不必離開應用程式就能完成購買。",
+      "url": "http://android-developers.blogspot.de/2013/04/new-look-new-purchase-flow-in-google.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Facebook Home 評測：人比應用程式更重要嗎？",
+      "summary": "Facebook 發表了全新的主畫面。",
+      "url": "http://www.theverge.com/2013/4/9/4206168/facebook-home-review-android",
+      "sponsored": false
+    },
+    {
+      "section": "Screencasts",
+      "title": "Android 應用程式效能挑戰，Udi Cohen 於 Reversim Summit 2013 的演講",
+      "summary": "",
+      "url": "http://wla.tv/EV36",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "為你的 Android 應用程式打造後端",
+      "summary": "正在為 Android 應用程式找出色的後端開發團隊嗎？看看 9elements，他們專精於開發網頁應用程式。",
+      "url": "http://9elements.com",
+      "sponsored": true
+    }
+  ]
+}

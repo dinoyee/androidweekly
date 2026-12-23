@@ -1,0 +1,182 @@
+{
+  "number": 663,
+  "date": "2025-02-23",
+  "href": "/issues/issue-663",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why mobile releases need to be managed [webinar]",
+      "summary": "The hidden costs of mobile releases—wasted time, rising risks, and developer frustration—add up quickly. Watch our on-demand webinar to learn why mobile releases are challenging—and how teams are cutting release times by 25% to deliver features faster and with confidence.",
+      "url": "https://www.runway.team/webinar/why-mobile-releases-need-to-be-managed?utm_source=newsletter&utm_medium=android-weekly&utm_campaign=jan-26-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Flat approach for tabbed Navigation in Jetpack Compose",
+      "summary": "Anil Kumar Beesetti proposes a flat navigation structure in Jetpack Compose to seamlessly integrate screens with and without bottom tabs, enhancing URL mapping and back navigation consistency.",
+      "url": "https://www.paleblueapps.com/rockandnull/simplifying-tabbed-navigation-in-jetpack-compose-a-flatter-approach/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hints in Compose",
+      "summary": "Viktor Mykhailiv provides a comprehensive guide on creating custom tooltips in Jetpack Compose, detailing steps such as overlaying a dimmed background, calculating anchor coordinates, clipping out anchor shapes, and rendering the hint content.",
+      "url": "https://proandroiddev.com/hints-in-compose-10b6470acc58",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Koin's Plugin Helps You Spot Kotlin App Issues",
+      "summary": "Join Arnaud & Miguel for a technical webinar exploring the new Koin Plugin for IntelliJ & Android Studio. Learn how it detects dependency issues directly in your IDE, highlights potential app issues, and integrates with the Kotzilla Console for advanced debugging and root-cause analysis.",
+      "url": "https://content.kotzilla.io/koin-ide-plugin-webinar?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=kotzilla_platform_lead_gen_february_2025&utm_content=webinar_registration",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle Plugins Best Practices",
+      "summary": "Tim Malseed recommends centralizing Gradle plugin declarations in the top-level build.gradle to ensure consistency and avoid dependency issues in multi-module projects.",
+      "url": "https://programminghard.dev/gradle-plugins-best-practices/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Static App Shortcuts in Android: A Simple Implementation Guide",
+      "summary": "Eknath Dhuri provides a step-by-step guide to implementing static app shortcuts, enhancing user experience by allowing quick access to key features directly from the app icon.",
+      "url": "https://md.eknath.dev/posts/implement-static-app-shortcuts-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Beware of READ_MEDIA_IMAGES: not just a feeling of rejection",
+      "summary": "Alejandra Stamato highlights issues with the READ_MEDIA_IMAGES permission in Android, explaining how its inclusion in the manifest can block deployment to the Alpha channel.",
+      "url": "https://medium.com/@astamato/beware-of-read-media-images-not-just-a-feeling-of-rejection-aa1ddacaff5d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Guards Explained: Boost Code Clarity with when Statements",
+      "summary": "Ioannis Anifantakis introduces Kotlin Guards, an experimental feature in Kotlin 2.1 that enhances the when statement by allowing additional condition checks directly within each branch.",
+      "url": "https://proandroiddev.com/kotlin-guards-explained-boost-code-clarity-with-when-statements-in-kotlin-2-1-776ec4c1b84a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Handling Token Expiration in Retrofit: Automatic Token Refresh with OkHttp",
+      "summary": "Dobri Kostadinov provides a comprehensive guide on managing token expiration in Retrofit by utilizing OkHttp’s Authenticator to automatically refresh tokens.",
+      "url": "https://proandroiddev.com/handling-token-expiration-in-retrofit-automatic-token-refresh-with-okhttp-d5673e4d4c41",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reliable Timekeeping with the TrustedTime API in Android",
+      "summary": "Ignacio Carrión discusses the TrustedTime API, which provides Android developers with a reliable and tamper-resistant time source, independent of device settings, enhancing functionalities like scheduling and security.",
+      "url": "https://carrion.dev/en/posts/trusted-time-api/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unit Testing ViewModels",
+      "summary": "Marcello Galhardo introduces ViewModelScenario, a helper in Lifecycle 2.9.0-alpha01 that simplifies unit testing of ViewModels by facilitating the testing of onCleared() and state restoration.",
+      "url": "https://marcellogalhardo.dev/posts/unit-testing-viewmodels/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Deprecating idling resource libraries",
+      "summary": "Jake Wharton announces the deprecation of two idling condition testing libraries, expressing concerns that idling resources expose application internals to testing frameworks, leading to brittle tests.",
+      "url": "https://jakewharton.com/deprecating-idling-resource-libraries/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How I prototype with colors in Jetpack Compose",
+      "summary": "Sina Samaki shares strategies for efficient color prototyping in Jetpack Compose, implementing a dark-light color chooser using an infix extension function, and utilizing Android Studio’s preview feature for rapid iteration.",
+      "url": "https://www.sinasamaki.com/how-i-prototype-with-colors-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LuckyWheelViewCompose",
+      "summary": "A custom lightweight component that displays a Lucky Wheel developed with Kotlin and Jetpack Compose. Features easy customize of colors, text, icon, arrow, animation, rotation and addition of items and it's very easy to integrate in your application.",
+      "url": "https://github.com/caneryilmaz52/LuckyWheelViewCompose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "OpenAI vs. DeepSeek: Which AI Understands Kotlin Better?",
+      "summary": "Vera Kudrevskaia evaluates AI models’ proficiency with Kotlin, revealing that DeepSeek-R1 outperforms OpenAI’s latest models, including o1 and o3-mini, in understanding and generating Kotlin code",
+      "url": "https://blog.jetbrains.com/kotlin/2025/02/openai-vs-deepseek-which-ai-understands-kotlin-better/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Request And Display User's Current Location",
+      "summary": "Daniel Atitienei shows how to request user location permissions and retrieve their current location.",
+      "url": "https://www.youtube.com/watch?v=42WGGS2EDZQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "3 Ways How Attackers Can Reverse Engineer Your Android App",
+      "summary": "Philipp Lackner's deep dive into different approaches to reverse engineering on Android to better understand how an attacker could get to secrets in your app - and finally to understand how we can protect against that.",
+      "url": "https://www.youtube.com/watch?v=DZHn17qg5_Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Data Oriented Programming",
+      "summary": "Dive into the programming paradigm of Data Oriented Programming (DOP) and why making data the star can simplify your code.",
+      "url": "https://fragmentedpodcast.com/episodes/255/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What Are The Different Kinds of Test Doubles",
+      "summary": "Jov Mit explains the different kinds of test doubles.",
+      "url": "https://www.youtube.com/watch?v=ndv-Zuphr6I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Community has spoken! Android Studio is the Winner 🏆",
+      "summary": "Community has spoken! Android Studio is the winner and Fleet loses out.",
+      "url": "https://www.youtube.com/watch?v=l9gGKSuT98A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose for TV | Jetpack Compose Tips",
+      "summary": "Compose for TV is the modern approach for building Android TV user interfaces",
+      "url": "https://www.youtube.com/watch?v=ruJj-wXE3aE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building KMP Libraries: The RevenueCat Story",
+      "summary": "Sebastian and Márton discuss building KMP libraries with Jay Shortway, the author of RevenueCat’s Kotlin Multiplatform SDK for in-app purchases.",
+      "url": "https://www.youtube.com/watch?v=zWNAjU-UpSY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Multi Platform RSS Feeds parser: Debugging Madness",
+      "summary": "Code With The Italians, where they dive into the wild world of RSS feeds and environment variables with special guest Marco Gomiero!",
+      "url": "https://www.youtube.com/watch?v=JD3W3d-uIs8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gradle Build Tool 8.12.1 - What's new and team demos",
+      "summary": "What's new in Gradle Build Tool 8.12.x",
+      "url": "https://www.youtube.com/watch?v=eAfhNePv664",
+      "sponsored": false
+    }
+  ]
+}

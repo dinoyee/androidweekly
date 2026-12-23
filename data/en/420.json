@@ -1,0 +1,161 @@
+{
+  "number": 420,
+  "date": "2020-06-28",
+  "href": "/issues/issue-420",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "The forgotten art of construction",
+      "summary": "Danny Preussler tries to bring some sanity to the wild world of excessive constructor parameters due to our tools, like Dagger.",
+      "url": "https://proandroiddev.com/the-forgotten-art-of-construction-cfedc368e67f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack App Startup: keep your startup logic organized",
+      "summary": "Bevan Steele takes a look at the new Jetpack App Startup library, which helps you better control all the startup initialization in your app.",
+      "url": "https://www.rockandnull.com/app-startup-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Hilt: Application Level Code Generation",
+      "summary": "Joe Birch starts taking deeper dives into how Hilt is working under the hood. In this post, he examines the @HiltAndroidApp annotation.",
+      "url": "http://joebirch.co/android/exploring-dagger-hilt-application-level-code-generation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Going deep on Flows & Channels — Part 2",
+      "summary": "In this series of articles, Julián Ezequiel Picó dives deeper into the Channel’s and Flow’s API. In part 2, he continues with Flows.",
+      "url": "https://medium.com/swlh/going-deep-on-flows-channels-part-2-flows-c30fee00c2a4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Going deep on Flows & Channels - Part 1",
+      "summary": "In this series of articles, Julián Ezequiel Picó dives deeper into the Channel’s and Flow’s API. In part 1, he starts with Cold & Hot Streams.",
+      "url": "https://proandroiddev.com/going-deep-on-flows-channels-part-1-streams-5ae8b8491ac4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Surface Duo testing tips & tricks",
+      "summary": "Cesar's post contains some tips to help automate the Surface Duo emulator for testing",
+      "url": "https://devblogs.microsoft.com/surface-duo/surface-duo-testing-tips-tricks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing Luch — a New Library for BLE Beacon Scans on Android",
+      "summary": "Artem Gapchenko introduces a new library for BLE beacon scans on Android.",
+      "url": "https://proandroiddev.com/introducing-luch-a-new-library-for-ble-beacon-scans-on-android-50c1cb1623c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NumberPicker",
+      "summary": "Recently Mark Allison needed to use a NumberPicker, and the experience was quite a frustrating one and in this post, he looks at some of the issues with it, and some workarounds.",
+      "url": "https://blog.stylingandroid.com/numberpicker/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Never Use Foo, Bar, Baz, etc. in Software Documentation",
+      "summary": "Vasiliy Zukanov shares a convincing argument to avoid nonsense placeholder names in documentation & code samples, and instead use more meaningful ones!",
+      "url": "https://www.techyourchance.com/never-use-foo-bar-baz/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Analyze Stack Traces in Android Studio",
+      "summary": "Segun Famisa shows a quick way we can use Android Studio to make it easier to debug errors using the built-in “stack trace analysis” tool.",
+      "url": "https://segunfamisa.com/posts/analyze-stack-trace-in-android-studio",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Generics in Kotlin",
+      "summary": "Magda Miu's detailed overview of Kotlin Generics.",
+      "url": "https://magdamiu.com/2020/06/21/generics-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making The Most of a Rewrite",
+      "summary": "If you find yourself at the foot of a major app rewrite, it’s worth spending meaningful time designing and building your core architecture before onboarding features. The Snap Android team describes their approach.",
+      "url": "https://eng.snap.com/making-the-most-of-a-rewrite",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing Hephaestus",
+      "summary": "The team at Square wanted to make working with Dagger easier and the cycle from above shorter. Enter Hephaestus, a Kotlin compiler plugin that automatically adds Dagger modules and component interfaces to the required Dagger components.",
+      "url": "https://developer.squareup.com/blog/introducing-hephaestus/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fueled Reactive apps with Asynchronous Flow — Part 5",
+      "summary": "Raul Hernandez Lopez truly believes moving logic away from the view would make our code more testable. In this 5th part, he walks us through a View Delegate Implementation.",
+      "url": "https://proandroiddev.com/fueled-reactive-apps-with-asynchronous-flow-part-5-view-delegate-implementation-61a47a727e95",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "luch",
+      "summary": "A somewhat simplistic library built with only one purpose in mind - monitor nearby beacons when the app's in the foreground mode.",
+      "url": "https://github.com/agap/luch",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "hephaestus",
+      "summary": "Hephaestus is a Kotlin compiler plugin to make dependency injection with Dagger easier by automatically merging Dagger modules and component interfaces.",
+      "url": "https://github.com/square/hephaestus",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing the winners of the #AndroidDevChallenge",
+      "summary": "As developers continue to help shape new frontiers on Android, Google revived the Android Developers Challenge in 2019, with a focus on “Helpful Innovation,” powered by on-device machine learning. Here are the winners!",
+      "url": "https://android-developers.googleblog.com/2020/06/dev-challenge-winners.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Productive Server-Side Development with Kotlin Programming Language",
+      "summary": "The Kotlin team has just launched a new Kotlin Server page with info about frameworks, tools, use cases, tutorials, and more!",
+      "url": "https://kotlinlang.org/lp/server-side/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Actions Builder & Actions SDK",
+      "summary": "Actions Builder and Actions SDK enable you to develop, test and deploy conversational Actions",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsIJ5qQKAYt45zZNMU9h1Grpm",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Machine Learning Learning",
+      "summary": "In this episode, Chet and Tor talk with Hoi Lam and Matej Pfajfar about machine learning on Android",
+      "url": "http://androidbackstage.blogspot.com/2020/06/episode-142-machine-learning-learning.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Makers 2020",
+      "summary": "All the videos from Android Makers 2020",
+      "url": "https://www.youtube.com/playlist?list=PLn7H9CUCuXAsILGb3mNo654e2G-d9K_I1",
+      "sponsored": false
+    }
+  ]
+}

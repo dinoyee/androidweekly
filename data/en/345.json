@@ -1,0 +1,196 @@
+{
+  "number": 345,
+  "date": "2019-01-20",
+  "href": "/issues/issue-345",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android App Bundles: Getting Started",
+      "summary": "Arturo Mejia shows how to use App Bundles to reduce the size of the app your user downloads to their device, saving them precious data and storage.",
+      "url": "https://www.raywenderlich.com/9043-android-app-bundles-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Predictive Keyboard",
+      "summary": "Jose Corbacho introduces how to build your own predictive keyboard using Machine Learning.",
+      "url": "https://proandroiddev.com/android-predictive-keyboard-e6c9df01e527",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Inside Big Nerd Ranch Bootcamp",
+      "summary": "Interested in a Big Nerd Ranch boot camp? Get your questions answered in our online info session. Register for free today.",
+      "url": "https://hub.bignerdranch.com/inside-big-nerd-ranch-bootcamp?utm_source=android%2Bweekly&utm_medium=email&utm_campaign=inside%2Bbig%2Bnerd%2Branch%2Bbootcamp%2Binfo%2Bsession",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing LiveData in JUnit 4 and JUnit 5",
+      "summary": "Architecture components are one of the most exciting things that happened to Android in the past years. But how do you effectively go about and testing this? Jeroen Mols shows you how.",
+      "url": "https://jeroenmols.com/blog/2019/01/17/livedatajunit5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Find An Android Job Through Vettery",
+      "summary": "Vettery specializes in developer roles and is completely free for job seekers. Interested? Submit your profile, and if accepted, you can receive interview requests directly from top companies growing their dev teams.",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Better Code Review: Part 3",
+      "summary": "Molly King continues her series of articles on successful code reviews, sharing a few tips and tricks that she's learned and (tried to) put into practice.",
+      "url": "https://medium.com/retailmenot-engineering/better-code-review-part-3-4efb568885",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Muselee 4: Gradle Kotlin DSL",
+      "summary": "Mark Allison dives into the relatively new Gradle Kotlin DSL for this series on a greenfield project.",
+      "url": "https://blog.stylingandroid.com/muselee-4-gradle-kotlin-dsl/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Android Lifecycle cheat sheet — part IV",
+      "summary": "Jose Alcérreca continues publishing a series of articles diagramming the lifecycles of various parts of the Android framework.",
+      "url": "https://medium.com/androiddevelopers/the-android-lifecycle-cheat-sheet-part-iv-49946659b094",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Data classes aren't (that) magical",
+      "summary": "Many people don't know what the Kotlin data keyword actually does to a class. So Márton Braun helps clear that up.",
+      "url": "https://zsmb.co/data-classes-arent-that-magical",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 Optimization: Null Data Flow Analysis (Part 2)",
+      "summary": "Jake Wharton demonstrates a part of the data-flow analysis that R8 is doing with regard to nullability and null checking.",
+      "url": "https://jakewharton.com/r8-optimization-null-data-flow-analysis-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Unreasonable Effectiveness of Test Retries",
+      "summary": "To create confidence in application releases, Alejandro Rodriguez Salamanca has extensive test suites that include integration tests, unit tests, screenshot tests, instrumentation tests, and linting. But every large test suite has an enemy: flakiness.",
+      "url": "https://engineering.shopify.com/blogs/engineering/unreasonable-effectiveness-test-retries-android-monorepo-case-study",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Poor man’s API monitoring",
+      "summary": "When you think about API monitoring, you think about complex tools and fancy dashboards. But sometimes you don’t need to start that big. Danny Preussler shows how you can build a simple solution.",
+      "url": "https://medium.com/streamteam/poor-mans-api-monitoring-82828868b82c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advanced UI testing",
+      "summary": "Piotr Mądry shares some advanced tips on using Espresso for testing.",
+      "url": "https://proandroiddev.com/advanced-ui-testing-a1fba4f45894",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Pie and the future of Dependency Injection",
+      "summary": "According to Jamie Sanson, recent changes in Android 9 Pie have meant that we now have more options when it comes to DI, specifically with the new AppComponentFactory class.",
+      "url": "https://medium.com/default-to-open/android-pie-and-the-future-of-dependency-injection-2fdbc65cb79b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating an Android project to Gradle Kotlin DSL",
+      "summary": "Recently Miłosz Lewandowski decided to try to migrate a project to Gradle Kotlin DSL. Here are all the ups & downs he ran into while making the changes.",
+      "url": "https://medium.com/@miloszlewandowski/takeaways-from-migrating-a-complex-android-project-to-gradle-kotlin-dsl-eaeb5ccd8c84",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a job post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Material Design Palette Generator",
+      "summary": "Get perfect Material Design palettes from any hex color!",
+      "url": "https://materialpalettes.com/?ref=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "You're an enthusiastic app developer looking to take your skills to the next level at Lyft. We build apps used by millions of people, and we take great pride in our work. This means excellent development practices, careful code architecture, and an organization built around rapid releases.",
+      "url": "https://boards.greenhouse.io/lyft/jobs/4015202002?gh_jid=4015202002",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "actions-on-google-java",
+      "summary": "Java/Kotlin library for Actions on Google",
+      "url": "https://github.com/actions-on-google/actions-on-google-java",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "buildSrcVersions",
+      "summary": "Gradle dependencies with IDE integration and lookup for available updates",
+      "url": "https://github.com/jmfayard/buildSrcVersions",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing the Java & Kotlin client library for Actions",
+      "summary": "Google announces the Java client library for Actions on Google.",
+      "url": "https://medium.com/google-developers/announcing-the-java-kotlin-client-library-for-actions-on-google-217828dead",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Get your apps ready for the 64-bit requirement",
+      "summary": "Google provides more detailed information and timelines to make it as easy as possible to transition to 64-bit native code in 2019.",
+      "url": "https://android-developers.googleblog.com/2019/01/get-your-apps-ready-for-64-bit.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.3",
+      "summary": "Google kicks off the new year with a stable release of Android Studio 3.3 focused on refinement and quality.",
+      "url": "https://android-developers.googleblog.com/2019/01/android-studio-33.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Automate Everything: From Review to Release",
+      "summary": "Joe Birch gave the engineering team a look into how Code Review and Releases can be automated during the CI process.",
+      "url": "https://www.youtube.com/watch?v=1xZHZa1ngo4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Learning Kotlin: inline classes and Type driven design",
+      "summary": "In this quick fragment, Kaushik talks about the new Kotlin 1.3 experimental feature “inline classes” and how it helps with Type driven design.",
+      "url": "https://fragmentedpodcast.com/episodes/149/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What’s new in Android Studio 3.3",
+      "summary": "Android Studio 3.3 release introduces numerous new features.",
+      "url": "https://www.youtube.com/watch?v=DdWWsruUXTo&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Inside Facebook Mobile: Android Bytecode Optimisation",
+      "summary": "In this episode, Pascal and Mihaela chat with Emma about Redex, an open-source bytecode optimiser for Android apps.",
+      "url": "https://pca.st/J3cn",
+      "sponsored": false
+    }
+  ]
+}

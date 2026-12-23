@@ -1,0 +1,210 @@
+{
+  "number": 438,
+  "date": "2020-11-01",
+  "href": "/issues/issue-438",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式內更新：為重大錯誤預作準備",
+      "summary": "Bevan Steele 示範如何建立緊急更新機制，在需要時透過 In-app Update 函式庫觸發更新。",
+      "url": "https://www.rockandnull.com/in-app-updates/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DayNight：不必重建應用程式就能套用深色模式",
+      "summary": "Jamshid Mamatkulov 以範例示範如何讓應用程式在淺色與深色模式之間切換，無須重新啟動。",
+      "url": "https://proandroiddev.com/daynight-applying-dark-mode-without-recreating-your-app-c8a62d51092d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆入門 Android 上的 Coroutines",
+      "summary": "Federico Puy 用淺顯易懂的方式，帶你入門最新的並行設計模式 Kotlin Coroutines。",
+      "url": "https://proandroiddev.com/coroutines-on-android-made-simple-32274132fc7e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 減少當機、提升穩定性",
+      "summary": "Florina Muntenescu 分享 Kotlin 提升部分應用程式穩定性的幾種方式，並檢視 Google Play 商店的統計資料，探討使用 Kotlin 與當機次數是否相關。",
+      "url": "https://medium.com/androiddevelopers/fewer-crashes-and-more-stability-with-kotlin-b606c6a6ac04",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 動態多模組專案中使用 Dagger 2",
+      "summary": "Lukáš Sztefek 介紹以 dynamic-feature 模組為基礎的做法，讓功能模組依賴主應用程式模組，依賴方向不會反過來。",
+      "url": "https://blog.thefuntasty.com/dagger-2-in-android-dynamic-multimodule-project-c90954630615",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Releases Hub 自動升級依賴套件",
+      "summary": "Maxi Rosson 分享如何讓 Gradle 專案的依賴套件自動保持最新。",
+      "url": "https://medium.com/swlh/automate-dependencies-upgrades-with-releases-hub-8eac6d7f43d6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android UI 測試更輕鬆愉快",
+      "summary": "Rafa Vázquez 分享他為減輕 UI 測試負擔所做的幾項改進。",
+      "url": "https://dev.to/adevintaspain/making-android-ui-testing-enjoyable-3a1n",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose 的 @Preview 註解",
+      "summary": "在 Android Studio 直接預覽 Jetpack Compose 的 Composable 函式，可能是 Joe Birch 最喜歡這種新開發方式的原因之一。",
+      "url": "https://joebirch.co/android/exploring-jetpack-compose-preview-annotation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Motion：容器轉換",
+      "summary": "最新版 Material Design Components 引入了 Material Transitions 與 Motion。Mark Allison 在這個系列介紹各種轉場效果的用法，也探討或許更重要的問題：何時該用哪一種。",
+      "url": "https://blog.stylingandroid.com/material-motion-container/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines 例外處理速查表",
+      "summary": "Lukas Lechner 製作了一份速查表，幫助你在使用 Coroutines 的程式碼中妥善處理例外。",
+      "url": "https://www.lukaslechner.com/coroutines-exception-handling-cheat-sheet/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 函式庫開發入門",
+      "summary": "Jeroen Mols 推出短篇系列，介紹 SDK 與應用程式開發的差異，並探討 SDK 模組化與間接依賴帶來的挑戰。",
+      "url": "https://jeroenmols.com/blog/2020/10/28/library-gettingstarted/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上使用 Proto DataStore 值得嗎？",
+      "summary": "Jetpack DataStore 是 Android 儲存資料的新方式。Vlad Sonkin 以一個典型範例介紹 Proto DataStore。",
+      "url": "https://vladsonkin.com/proto-datastore-android-is-it-worth-it/?utm_source=feedly&utm_medium=rss&utm_campaign=proto-datastore-android-is-it-worth-it",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從已淘汰的 Kotlin Android Extensions 編譯器外掛遷移",
+      "summary": "JetBrains 已將 Kotlin Android Extensions 編譯器外掛標示為棄用，Ahmad El-Melegy 因此介紹適合的替代方案 Android View Binding。",
+      "url": "https://proandroiddev.com/migrating-the-deprecated-kotlin-android-extensions-compiler-plugin-to-viewbinding-d234c691dec7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "記憶體洩漏偵測：Android Studio 與 LeakCanary 比較",
+      "summary": "Py 深入研究程式碼，找出為什麼 LeakCanary 有時能偵測到 Android Studio 沒發現的記憶體洩漏。",
+      "url": "https://dev.to/pyricau/leak-detection-android-studio-vs-leakcanary-35j5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 KMM",
+      "summary": "Jamie McDonald 分享使用 KMM 的實驗，讓同一份 Kotlin 程式碼在 Android 與 iOS 上執行。",
+      "url": "https://jdam.cd/kmm-exploration/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 開發 Netflix 的 Android 與 iOS Studio 應用程式",
+      "summary": "David Henry 與 Mel Yahya 分享如何透過 Kotlin Multiplatform，以 Kotlin 撰寫與平台無關的商業邏輯，再分別編譯成 Android 的 Kotlin 函式庫，以及透過 Kotlin/Native 產生的 iOS 原生 Universal Framework。",
+      "url": "https://netflixtechblog.com/netflix-android-and-ios-studio-apps-kotlin-multiplatform-d6d4d8d25d23",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "onX 徵資深 Android 工程師",
+      "summary": "你將加入跨平台團隊，運用最新的地圖與 Android 技術，開發使用者直接操作的功能。onX 團隊把對戶外活動的熱愛帶進日常工作，目標是喚醒每個人心中的冒險家。",
+      "url": "https://onxmaps.bamboohr.com/jobs/view.php?id=234&source=aWQ9MTA%3D",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "releases-hub-gradle-plugin",
+      "summary": "這款 Gradle 外掛會自動升級 Gradle 專案的依賴套件，並在 GitHub 提交包含這些變更的 pull request。",
+      "url": "https://github.com/releaseshub/releases-hub-gradle-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Firebase Summit 2020 實用產品更新",
+      "summary": "Francis Ma 分享 Firebase 即將推出的幾項新功能。",
+      "url": "https://firebase.googleblog.com/2020/10/whats-new-at-Firebase-Summit-2020.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "kotlinx.coroutines 1.4.0：認識 StateFlow 與 SharedFlow",
+      "summary": "JetBrains 宣布推出 Kotlin Coroutines 函式庫 1.4.0。這次更新的重點是 StateFlow 與 SharedFlow 正式成為穩定版 API。",
+      "url": "https://blog.jetbrains.com/kotlin/2020/10/kotlinx-coroutines-1-4-0-introducing-stateflow-and-sharedflow/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Hilt 快速上手依賴注入",
+      "summary": "Moyinoluwa Adeyemi 先在不使用函式庫的情況下講解依賴注入，再示範 Hilt 的做法。你將學會如何在新應用程式中導入 Hilt，以及如何遷移既有應用程式。",
+      "url": "https://www.youtube.com/watch?v=l4mclUMaEr8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從 LiveData 遷移到 Coroutines 與 Flow",
+      "summary": "Jossi Wolf 的演講帶你從 LiveData 遷移到 Coroutines 與 Flow，並改善既有程式碼。",
+      "url": "https://www.youtube.com/watch?v=j91fz33v_iM&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "DevFest South Africa：沒有 Play Services 也沒問題！",
+      "summary": "如果目標裝置沒有 Play Services，該怎麼開發應用程式？Julien Salvi 簡介 OpenStreetMap、OpenPush 等可用工具，以及部署 APK 的其他方式。",
+      "url": "https://www.youtube.com/watch?v=Y1n5nl15174&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "依賴注入：比較 Dagger、Koin 與 Hilt",
+      "summary": "新加入依賴注入行列的 Hilt，和 Dagger、手動依賴注入及 Koin 有何差異？Maia Grotepass 的演講幫你做選擇。",
+      "url": "https://www.youtube.com/watch?v=-MJm4UGoh5I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "拆解 Kotlin 的解構宣告",
+      "summary": "Florina 在影片中介紹 Kotlin 解構宣告的用法，以及如何讓自己的類別支援解構宣告等主題。",
+      "url": "https://www.youtube.com/watch?v=VIrIl03kn44",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：Paging3",
+      "summary": "Romain 與 Chet 邀請 Toolkit 團隊的 Dustin Lam 和 Chris Craik 聊 Paging3。",
+      "url": "http://androidbackstage.blogspot.com/2020/10/episode-151-paging3.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Assistant on Air 遊戲季",
+      "summary": "本季聚焦遊戲開發，邀請近期為智慧螢幕打造趣味創意 Assistant 遊戲的開發者，分享新遊戲平台的機會、遊戲設計流程，以及在這個快速成長的市場中讓玩家玩得盡興的技術實務。",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsIKhzT-8-78KerqzhBfVhMyI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Summit 2020",
+      "summary": "Firebase Summit 2020 的播放清單，收錄這場為期兩天的線上活動中的產品更新、技術演講、示範等內容。",
+      "url": "https://www.youtube.com/playlist?list=PLl-K7zZEsYLlRjj-mSComCq3Vd4IJese1",
+      "sponsored": false
+    }
+  ]
+}

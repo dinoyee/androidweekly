@@ -1,0 +1,196 @@
+{
+  "number": 246,
+  "date": "2017-02-26",
+  "href": "/issues/issue-246",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 RecyclerView 中實作共用元素轉場",
+      "summary": "Mike Scamell 在第 4 篇介紹如何在 RecyclerView 中實作共用元素轉場。",
+      "url": "http://mikescamell.com/shared-element-transitions-part-4-recyclerview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Intent 分享檔案（第 2 篇）",
+      "summary": "Lorenzo Quiroli 先前撰文介紹如何用 FileProvider 支援 Nougat，後來發現這個做法在舊版 Android 上會遇到一些問題，這次分享解法。",
+      "url": "https://medium.com/@quiro91/sharing-files-through-intents-part-2-fixing-the-permissions-before-lollipop-ceb9bb0eec3a#.ci4hqoauq",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "單元測試告訴我們哪些關於 Activity 的事？（第 1 篇）",
+      "summary": "本系列探討以 Android 為核心的架構有多容易測試，以及這跟其他促使 Android 開發者放棄這種架構的問題有何關聯。",
+      "url": "https://www.philosophicalhacker.com/post/what-unit-tests-are-trying-to-tell-us-about-activities-pt1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 I²C API：撰寫電容式感測器驅動程式",
+      "summary": "實體按鈕很好用，但有時你會想在 Android Things 專案中改用電容式按鈕。",
+      "url": "http://nilhcem.com/android-things/discovering-the-I2C-api-creating-a-capacitive-sensor-driver",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 FlexboxLayout 建立彈性版面配置",
+      "summary": "Google 將 FlexboxLayout 開源，把 CSS Flexible Layout 模組的功能帶到 Android。本文列舉幾個特別適合使用 FlexboxLayout 的情境。",
+      "url": "https://android-developers.googleblog.com/2017/02/build-flexible-layouts-with.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 doOnSubscribe 和 doFinally 讓 RxJava 程式碼更簡潔",
+      "summary": "Valentin Hinov 越熟悉 Rx，越常發現許多 RxJava 用法的初始化與收尾邏輯都遵循相同模式。他分享了重用這些共通邏輯的技巧。",
+      "url": "https://medium.com/@ValCanBuild/making-rxjava-code-tidier-with-doonsubscribe-and-dofinally-3748f223d32d#.vmx5qzxn7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 實作 In-App Billing",
+      "summary": "Sergey Solovyev 介紹在 Android 應用程式中實作 In-App Billing 的幾種替代做法。",
+      "url": "https://hackernoon.com/implementing-in-app-billing-in-android-4896232c7d6b#.scggjiasz",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 複合 View：優先使用組合而非繼承",
+      "summary": "Manuel Vicente Vivo 示範如何使用新的 CompositeAndroid 函式庫，以可擴充的物件組合出 Activity。",
+      "url": "https://medium.com/@manuelvicnt/composite-views-in-android-composition-over-inheritance-4a7114609560#.ya6a0kk70",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild：為 Android 開發者打造的 CI/CD 平台",
+      "summary": "Slack、Meetup、Firefox 等團隊信賴 Buddybuild 的持續整合與部署平台，用它穩定地建置、測試及部署行動應用程式。省下架設與維運 CI/CD 系統的時間，專心打造使用者喜愛的應用程式。立即免費試用。",
+      "url": "https://www.buddybuild.com/?androidweekly0217",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Dashlane 徵 Android 開發者",
+      "summary": "Dashlane 為數百萬名使用者解決密碼問題，邀請你一起做得更好。加入我們精實的 Android 團隊，與優秀的設計師、產品團隊及工程師合作，為獲選 Google Editor’s Choice 的應用程式帶來改變。立即加入！",
+      "url": "http://grnh.se/47p1rc1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "想參與開發全球領先的玩家影音平台與社群嗎？加入 Twitch！",
+      "url": "https://jobs.lever.co/twitch/8957b377-85c7-49a1-9329-282f04aab78b?lever-source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Agoda 是亞洲規模最大、成長最快的線上訂房平台，隸屬全球最大的線上旅遊公司 Priceline Group。Android 應用程式是我們的核心業務，你將參與開發一款已大幅演進、仍有成長空間的產品。",
+      "url": "http://grnh.se/gpxu2b1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ShapeShifter",
+      "summary": "Shape Shifter 是一款網頁應用程式，可簡化 SVG 路徑變形動畫的製作流程。",
+      "url": "https://github.com/alexjlockwood/ShapeShifter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shuttle",
+      "summary": "Shuttle 是一款可播放本機音樂的 Android 開源播放器。",
+      "url": "https://github.com/timusus/Shuttle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cortado",
+      "summary": "為 Android Espresso 提供鏈式呼叫的 Fluent API 封裝 ☕️",
+      "url": "https://github.com/blipinsk/cortado",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "fragment-navigation-2.0",
+      "summary": "Fragment navigator 讓你輕鬆在 Fragment 之間切換。",
+      "url": "https://github.com/gyorgygabor/fragment-navigation-2.0",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "flexbox-layout",
+      "summary": "FlexboxLayout 是一個 Android 函式庫，提供類似 CSS Flexible Box Layout Module 的版面配置功能。",
+      "url": "https://github.com/google/flexbox-layout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-coroutines-retrofit",
+      "summary": "這個小型函式庫為 Retrofit 2 提供 Kotlin Coroutines 的可暫停擴充函式 Call.await()。",
+      "url": "https://github.com/gildor/kotlin-coroutines-retrofit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "StatefulLayout",
+      "summary": "Gökhan Türedi 開發的 StatefulLayout 提供載入中、無資料、錯誤等常見狀態的版面範本。只要用 StatefulLayout 包住目標 View 即可。",
+      "url": "https://github.com/gturedi/StatefulLayout",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ConstraintLayout 1.0 正式推出",
+      "summary": "經過數月密集開發，Google 宣布推出 ConstraintLayout 函式庫 1.0 版。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/constraintlayout10isnowavailable",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Support Library 近期更新",
+      "summary": "Support Library v25.2.0 已推出，修正了多項錯誤。",
+      "url": "https://developer.android.com/topic/libraries/support-library/revisions.html#25-2-0",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Gradle Plugin 2.5 早期預覽版",
+      "summary": "Android Tools 團隊推出 Android Gradle Plugin 2.5 早期預覽版，目標是改善大型 Android 專案的效能問題。",
+      "url": "http://tools.android.com/tech-docs/new-build-system/2-5-alpha-gradle-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Dagger 2.10-rc1 發布",
+      "summary": "Dagger 2.10-rc1 新增 dagger.android 類別，簡化 Android 核心型別的依賴注入。",
+      "url": "https://github.com/google/dagger/releases/tag/dagger-2.10-rc1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 上實踐函數式程式設計",
+      "summary": "如何在 Android 上有效運用 lambda、stream 和 Rx？遇到螢幕方向變更和背景工作又該怎麼辦？善用快取，就能少為生命週期操心，讓使用者體驗更順暢。",
+      "url": "https://realm.io/news/mobilization-eric-kok-functional-android-lambdas-rx-streams-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jono Poltrack 談 Android Wear 2.0",
+      "summary": "Jono Poltrack 分享將錶面更新至 Android Wear 2.0 的經驗。",
+      "url": "https://www.youtube.com/watch?v=hul2KkPEjsc&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Ben Oberkfell 談 Fingerprint API",
+      "summary": "如今，多數手機支援 Fingerprint API 已幾乎是理所當然的事。來聽 Ben Oberkfell 詳細解說。",
+      "url": "http://fragmentedpodcast.com/episodes/74/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 第 63 集：Dagger",
+      "summary": "Chet 和 Tor 邀請 Google Java Core Libraries 團隊的 Gregory Kick 聊 Dagger，也談到 Auto、AutoValue 和 Guava。",
+      "url": "http://androidbackstage.blogspot.com/2017/02/episode-63-dagger.html",
+      "sponsored": false
+    }
+  ]
+}

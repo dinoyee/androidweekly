@@ -1,0 +1,182 @@
+{
+  "number": 574,
+  "date": "2023-06-11",
+  "href": "/issues/issue-574",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 重現 WhatsApp 的圓形展開動畫",
+      "summary": "Victor Brandalise 示範如何用 Jetpack Compose 製作 WhatsApp 的圓形展開動畫。",
+      "url": "https://proandroiddev.com/whatsapps-circular-reveal-with-jetpack-compose-5fa52b0feec9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "找出並修補 Android 應用程式的安全漏洞",
+      "summary": "Guardsquare 的 AppSweep 提供快速、免費的掃描，協助開發者自動化行動應用程式的安全測試。開發者可依據 AppSweep 的具體建議，按照 OWASP 等安全標準提升應用程式的安全性。立即開始使用。",
+      "url": "https://appsweep.guardsquare.com/?utm_source=androidweekly&utm_medium=newsletter",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Kotlin Multiplatform 應用程式撰寫單元測試與 UI 測試",
+      "summary": "Anmol Verma 示範如何為 Kotlin Multiplatform 應用程式撰寫不同類型的測試。",
+      "url": "https://medium.com/@oianmol/write-unit-tests-and-ui-tests-in-your-kotlin-multiplatform-app-472c27625b5a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Koin 更有效率地注入依賴",
+      "summary": "本文介紹 Koin 3.4.1 與 Koin Annotations 1.2.1 的主要新功能與改進。",
+      "url": "https://blog.kotzilla.io/koin-3-4-koin-annotations-1-2-new-features-fixes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "準備好提升應用程式的使用體驗了嗎？",
+      "summary": "全面掌握應用程式卡住、使用者主動終止執行等情況與事件細節，深入了解行動裝置上的使用體驗。全新的火焰圖引擎可呈現發生「應用程式沒有回應」（ANR）前的堆疊追蹤，讓錯誤更容易重現，還有更多功能。",
+      "url": "https://www.instabug.com/blog/spring-2023-product-updates?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q223-june",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動函式庫與應用程式開發有何不同？",
+      "summary": "Baruch Nurilov 整理應用程式開發者著手開發函式庫時，最需要注意的事項。",
+      "url": "https://proandroiddev.com/mobile-library-development-its-not-another-application-82a74875ded3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Turbine 測試 Android ViewModel 中的 Flow",
+      "summary": "Tomáš Repčík 介紹如何輕鬆測試以 Flow 建構的 MVI/MVVM 架構。",
+      "url": "https://proandroiddev.com/testing-android-flows-in-viewmodel-with-turbine-ea9bae7e811a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TwoPaneLayout 改善導覽支援",
+      "summary": "Kristen Halper 宣布 TwoPaneLayout 函式庫更新，現在可搭配 TwoPaneLayoutNav 使用接受導覽引數的目的地。",
+      "url": "https://devblogs.microsoft.com/surface-duo/twopanelayout-navigation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 建立可多選的相片格狀檢視",
+      "summary": "Jolanda Verhoef 示範如何在 Jetpack Compose 中實作類似 Google Photos 的多選功能。",
+      "url": "https://medium.com/androiddevelopers/create-a-photo-grid-with-multiselect-behavior-using-jetpack-compose-9a8d588a9b63",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Health Services 提升 Wear OS 居家運動體驗",
+      "summary": "Garan Jenkin 探討如何運用已連線 Wear OS 裝置提供的運動指標，改善運動體驗。",
+      "url": "https://medium.com/androiddevelopers/wear-os-home-workouts-with-health-services-b9951fa9e0dc",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報和社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫助 Android 開發者，歡迎與我們聯絡，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Timeline",
+      "summary": "Timeline 是開放原始碼的 Android 應用程式，讓使用者追蹤與管理事件、加上標籤分類，並依查詢條件與標籤篩選事件。",
+      "url": "https://github.com/5AbhishekSaxena/Timeline",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Compose Hammer Plugin",
+      "summary": "Compose Hammer 是 Jetpack Compose Material3 的 UI 建構外掛，支援 58+ 種 Material3 元件及 30+ 種 Jetpack Compose 程式碼模式，包括 remember、mutableStateOf、LaunchedEffects、動畫與版面配置等。",
+      "url": "https://plugins.jetbrains.com/plugin/21912-compose-hammer",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 14 Beta 3 進入平台穩定階段",
+      "summary": "Google 將 Android 開發週期推進到下一階段。Android 14 在 Beta 3 達到平台穩定里程碑（Platform Stability），開發者 API 及所有影響應用程式的行為均已定案。",
+      "url": "https://android-developers.googleblog.com/2023/06/android-14-beta-3-and-platform-stability.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google I/O '23 的 Android 平台與品質重點",
+      "summary": "Dan Galpin 整理 Google I/O 2023 關於 Android 與應用程式品質的三大消息。",
+      "url": "https://android-developers.googleblog.com/2023/06/android-platform-and-quality-at-google-io.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 的 Canvas 上繪圖",
+      "summary": "Daniel Atitienei 示範如何在 Jetpack Compose 中使用 Canvas 繪圖。",
+      "url": "https://www.youtube.com/watch?v=xdebBD47wTY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 KMM 中共用字串、圖片等資源",
+      "summary": "Philipp Lackner 示範如何在 KMM 專案的共用模組中使用資源。",
+      "url": "https://www.youtube.com/watch?v=xtWzpLtCuY0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Developer Expert 系列專訪 Madona Wambua",
+      "summary": "認識來自美國的 Android #GDE Madona Wambua。她運用 Java 知識開發第一個應用程式，也因此走進 Women Techmakers Academy。",
+      "url": "https://www.youtube.com/watch?v=P6A7hLk4l1c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "逐步撰寫第一個 Jetpack Compose 測試",
+      "summary": "跟著 Charfaoui Younes 掌握 Jetpack Compose 測試要領，運用有效的測試策略，確保應用程式品質。",
+      "url": "https://www.youtube.com/watch?v=kxOwAIdTT9A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 上的 Google Pay 整合直播：用 Google Pay 與 Stripe 收款（YouTube）",
+      "summary": "加入 Domi 和 Jose 的直播，聽他們與 Paul Asjes 聊聊如何在 Android 上使用 Google Pay 與 Stripe 收款。",
+      "url": "https://www.youtube.com/watch?v=fbkfB-FAaMg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Roberto Orgiu 一起測試 Android 摺疊裝置與平板",
+      "summary": "Coding with Italians 團隊與 Roberto Orgiu 深入探討摺疊裝置、平板與大螢幕裝置。",
+      "url": "https://www.youtube.com/watch?v=9aNWWQF-KB0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "RePlay 2：「資料安全性」專區新增資料刪除控制項",
+      "summary": "本影片說明如何在 2023 年 12 月 7 日期限前，完成「資料安全性」專區新增資料刪除控制項所需的調整。",
+      "url": "https://www.youtube.com/watch?v=A7Pxy2OlDVU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 支援 WebAssembly 了！",
+      "summary": "Kotlin 1.8.20 新增 WebAssembly 作為多平台編譯目標。",
+      "url": "https://www.youtube.com/watch?v=oIbX7nrSTPQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Makers by droidcon",
+      "summary": "收錄 Android Makers by droidcon 所有演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLn7H9CUCuXAuvugRvohWSSGKXpwB0GPxf",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly 登上 LinkedIn",
+      "summary": "我們也在 LinkedIn 上線了！來打聲招呼吧 👋",
+      "url": "https://www.linkedin.com/company/androidweekly/",
+      "sponsored": false
+    }
+  ]
+}

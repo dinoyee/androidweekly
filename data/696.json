@@ -1,0 +1,182 @@
+{
+  "number": 696,
+  "date": "2025-10-12",
+  "href": "/issues/issue-696",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "2025 行動應用程式發布管理現況",
+      "summary": "Runway 的最新報告指出，單靠自動化仍難以解決行動應用程式發布的核心問題。即使大力投資自動化，團隊每次發布仍耗費 6–10 小時處理人工雜務與協調，和自動化程度較低的團隊相差無幾。閱讀完整報告。",
+      "url": "https://www.runway.team/state-of-mobile-release-management-report?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=oct-12-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用對 key，讓 Jetpack Compose 的 LazyList 更順暢",
+      "summary": "Shreyas Patil 示範如何為 LazyList 項目指定適當的 key，避免不必要的重組並提升效能。",
+      "url": "https://blog.shreyaspatil.dev/a-simple-key-to-a-better-lazylist-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 製作故障特效",
+      "summary": "sinasamaki 詳解如何搭配 graphicsLayer 與依緩動曲線產生的隨機變化，在 Jetpack Compose 製作故障風格動畫。",
+      "url": "https://www.sinasamaki.com/glitch-effect-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Android Studio 最強 AI 👊",
+      "summary": "寫程式快 10 倍。只要告訴 Firebender 要建立什麼完整畫面、推出什麼功能或修正哪個錯誤，就能看它幫你完成。Tinder、Adobe、Instacart 等公司的頂尖 Android 團隊都已在實務中驗證過它。",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "結構化並行是當前程式設計界最大的變革嗎？",
+      "summary": "Marcin Moskala 認為結構化並行是 Kotlin 的一大優勢，能讓協程管理更安全、更清楚。",
+      "url": "https://blog.kotlin-academy.com/is-structured-concurrency-the-greatest-revolution-in-programming-going-on-right-now-6c87452bb57e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的 3 個實用最佳化技巧",
+      "summary": "Yunho Lee 詳解三種減少 Compose 重組的技巧：限縮狀態讀取範圍、使用衍生狀態，以及延後讀取狀態。",
+      "url": "https://proandroiddev.com/recomposition-all-in-one-5bd1f4aedf8b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "傳統 Android Lifecycle 與 AndroidX Lifecycle (KTX) 的內部差異",
+      "summary": "Tung Doan 詳解 AndroidX Lifecycle 如何以支援協程、由狀態驅動的 API 取代回呼管理，讓 Flow 收集與生命週期處理更安全。",
+      "url": "https://proandroiddev.com/classic-android-lifecycle-vs-androidx-lifecycle-ktx-under-the-hood-f2030bada86e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose Multiplatform 打造跨平台計步器",
+      "summary": "Omar Altamimi 詳解如何用 Compose Multiplatform 共用介面，搭配 SensorManager、CMPedometer 和 RevenueCat KMP 建立跨平台計步器。",
+      "url": "https://proandroiddev.com/my-experience-building-with-compose-multiplatfom-4403f266843a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 應用程式啟動流程：從系統啟動到應用程式初始化",
+      "summary": "Viineet Nigam 梳理 Android 的啟動流程，說明 Jetpack App Startup 如何最佳化依賴項目的初始化，加快應用程式啟動。",
+      "url": "https://proandroiddev.com/app-startup-in-android-system-bootstrapping-to-app-level-initialization-715cc9f81368",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 CompositionLocal 避免在 Jetpack Compose 逐層傳遞事件回呼",
+      "summary": "Ioannis Anifantakis 示範如何用 staticCompositionLocalOf 統一接收事件，省去逐層傳遞回呼的做法，簡化 Jetpack Compose 架構。",
+      "url": "https://proandroiddev.com/stop-event-drilling-in-jetpack-compose-with-composition-locals-e15004258ec5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造你的第一個 Compose Multiplatform 網頁應用程式",
+      "summary": "Philipp Lackner 介紹網頁版 Compose Multiplatform，並比較 Kotlin/JS 與 Kotlin/Wasm 的差異。",
+      "url": "https://www.youtube.com/watch?v=amyl4nCH3Cc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AutoCloseable 自動清理 Jetpack ViewModel 的資源",
+      "summary": "Anil Kumar Beesetti 示範如何在 ViewModel 使用 AutoCloseable 自動清理資源，省去手寫 onCleared() 清理邏輯的工作。",
+      "url": "https://www.paleblueapps.com/rockandnull/automatic-resource-cleanup-android-viewmodel-autocloseable/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-stability-inference",
+      "summary": "📚 深入解析 Compose 編譯器如何判斷型別穩定性，以最佳化重組。",
+      "url": "https://github.com/skydoves/compose-stability-inference",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack WindowManager 1.5 穩定版登場",
+      "summary": "Google 推出 WindowManager 1.5，新增大螢幕尺寸類別，並加強對 Activity 嵌入功能的支援。",
+      "url": "https://android-developers.googleblog.com/2025/10/jetpack-windowmanager-15-is-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "撰寫 KotlinConf 議程提案：讓投稿脫穎而出的專家建議",
+      "summary": "JetBrains 建議以 Kotlin 為核心，用清楚的敘述、生動的故事和聽眾能帶走的具體收穫，寫出吸引人的 KotlinConf 提案。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/10/crafting-your-kotlinconf-proposal-expert-tips/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "打造 Kotlin Multiplatform 專案，贏得 KotlinConf 2026 之旅",
+      "summary": "JetBrains 推出 2026 Kotlin Multiplatform Contest，優秀 KMP 專案的開發者可贏得 KotlinConf 之旅。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/10/kotlin-multiplatform-contest-2026/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Narwhal 4 Feature Drop：支援錶面開發，穩定性再提升",
+      "summary": "Google 推出 Android Studio Narwhal 4，提供 Wear OS 錶面工具與穩定版 Gemini Agent Mode。",
+      "url": "https://android-developers.googleblog.com/2025/09/android-studio-narwhal-4-feature-drop.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Koin Annotations 2.2",
+      "summary": "Arnaud Giuliani 介紹 Koin 2.2 如何透過 JSR-330 支援、新的作用域原型與智慧設定功能，簡化 Kotlin 依賴注入。",
+      "url": "https://blog.insert-koin.io/koin-annotations-2-2-jsr-330-compatibility-smart-configurations-and-scope-archetypes-5b2f4c8536c1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon Berlin 2025",
+      "summary": "收錄 Droidcon Berlin 2025 所有演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PL9Pfzam3fFdfpxt3ehau9WgCH36QXnY1_",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase AI Logic、Data Connect、App Check 等更新登場！",
+      "summary": "本片介紹 Firebase AI Logic 的新功能，包括更廣泛的 Gemini Developer API 支援，以及運用 Imagen 模型進行進階圖像編輯。",
+      "url": "https://www.youtube.com/watch?v=21IRwyf7108",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Koin 不只做依賴注入，也為 Kotlin 應用程式提供 AI 效能監控",
+      "summary": "這場訪談介紹一項 AI 效能監控新嘗試，專為廣泛使用的 Koin 依賴注入函式庫設計。",
+      "url": "https://www.youtube.com/watch?v=4fFOQZVlsjA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Jetpack Compose 建立溢位選單",
+      "summary": "Jov Mit 示範如何在 Jetpack Compose 製作溢位選單。",
+      "url": "https://www.youtube.com/watch?v=eNgivsZnXno",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Zac Sweers 深入探討 Metro",
+      "summary": "本集 Code with the Italians 邀請 Zac Sweers 深入介紹 Metro，這是專為 Kotlin Multiplatform 從零打造的全新依賴注入函式庫。",
+      "url": "https://www.youtube.com/watch?v=c9r8H1DobaI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "比較 derivedStateOf() 與 remember(key)，讓重組更有效率",
+      "summary": "Stevdza-San 深入探討 derivedStateOf 與 remember(key) 在用法上的細微差異。",
+      "url": "https://www.youtube.com/watch?v=RnrS-oGlzKo",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "number": 369,
+  "date": "2019-07-07",
+  "href": "/issues/issue-369",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Motion Layout 做出右滑互動",
+      "summary": "Cedric 示範如何使用 Beta 版 Motion Layout 實作滑動互動。",
+      "url": "https://badootech.badoo.com/swipe-right-on-motion-layout-641c1452d6a5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewPager2",
+      "summary": "Mark Allison 比較 ViewPager2 與 ViewPager 的差異，並示範如何使用 ViewPager2。",
+      "url": "https://blog.stylingandroid.com/viewpager2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "《Reactive Programming with Kotlin》限時特價",
+      "summary": "全書 450+ 頁，以教學帶你精進反應式程式設計技巧。學習用 RxJava 開發複雜的 Android 反應式應用程式，並用 RxJava、RxAndroid 和 RxKotlin 解決常見的設計問題。優惠僅限接下來 24 小時！",
+      "url": "https://store.raywenderlich.com/products/reactive-programming-with-kotlin",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實務上如何遷移至 Room，第 3 篇",
+      "summary": "在系列最終篇，Sebastiano Gottardo 和 David Lázaro 讓既有的資料庫遷移程式相容於 Room，處理好初始資料庫，再正式切換至 Room。",
+      "url": "https://proandroiddev.com/migrating-to-room-in-the-real-world-part-3-152e2307c934",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "想讓頂尖企業搶著錄用你嗎？💰",
+      "summary": "去年行動開發工程師的需求增加了 15%。加入 Hired，省下找工作的時間，讓 Wag!、Box、Grubhub 等公司一開始就亮出薪資條件，爭取你的加入。點一下，離下一份理想工作更近一步 ☝️☝️☝",
+      "url": "https://hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Dagger2、Retrofit2 與 MockWebServer 撰寫儀器測試",
+      "summary": "Mohammed Audhil 撰寫測試案例時，決定採用相依性注入並模擬伺服器回應，花了一段時間才讓整個流程順利運作。他在文中逐步分享做法。",
+      "url": "https://android.jlelse.eu/instrumentation-testing-with-dagger2-retrofit2-mockwebserver-android-4cca7cb7373c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Databind (KDB)",
+      "summary": "Android Data Binding 很好用，但程式碼產生機制也帶來一些問題。Paulo Sato 為此開發了一個函式庫，只需幾個使用擴充函式的檔案，無須產生程式碼，也不用在 XML 裡寫程式碼。",
+      "url": "https://proandroiddev.com/kotlin-databind-kdb-a97507f4fd1c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 可變集合之謎",
+      "summary": "Uberto Barbini 探討 Kotlin 如何讓你把 Java 集合當成實作了 Kotlin 介面的集合來使用。",
+      "url": "https://proandroiddev.com/the-mystery-of-mutable-kotlin-collections-e82cbf5d781",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "裝置端除錯第 III 篇：檢查、重設、再試一次",
+      "summary": "Zarah Dominguez 延續裝置端除錯系列，說明如何在應用程式內建的開發人員選項中加入一組操作。",
+      "url": "https://zdominguez.com/2019/07/01/debug-options-info.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Philips Hue 的自動調整圖示",
+      "summary": "圖示是應用程式最重要的素材之一。Jeroen Mols 示範如何運用 Android O+ 支援的自動調整圖示。",
+      "url": "https://jeroenmols.com/blog/2019/07/03/adaptiveicon/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Canvas 繪圖入門",
+      "summary": "Rebecca Franks 帶你深入使用 Android 的 Canvas 類別，發掘自己意想不到的繪圖本領。",
+      "url": "https://medium.com/over-engineering/getting-started-with-drawing-on-the-android-canvas-621cf512f4c7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 使用技巧",
+      "summary": "Nishant Srivastava 分享 Android 開發技巧，帶你掌握 Android Studio 中容易錯過的實用功能，提升整體開發效率。",
+      "url": "https://www.raywenderlich.com/2807578-android-studio-tips-and-tricks",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Q 記憶體洩漏追查記：失控的 attachment！",
+      "summary": "Py 分享在 Android Q 上為 Square POS 追查記憶體洩漏的一段曲折經歷。",
+      "url": "https://developer.squareup.com/blog/story-of-an-android-q-leak-attachment-crazy-town/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 使用 Lottie，第 3 篇：動態屬性",
+      "summary": "Connie Reinholdsson 示範如何透過 Lottie 的動態屬性指定特定動畫屬性，在執行期間依事件更新屬性值。",
+      "url": "https://medium.com/comparethemarket/lottie-on-android-part-3-dynamic-properties-8aa566ba4fbf?",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 使用 Lottie，第 2 篇：動畫監聽器",
+      "summary": "Matt Carron 探討 Lottie 的動畫監聽器，以及它能實現哪些效果。",
+      "url": "https://medium.com/comparethemarket/lottie-on-android-part-2-animation-listeners-59f54d702285",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 Picasso 入門教學",
+      "summary": "Aldo Olivares 示範如何用 Picasso 載入不同來源的圖片，並套用濾鏡與影像轉換。",
+      "url": "https://www.raywenderlich.com/3658341-picasso-tutorial-for-android-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "讓無障礙與包容性設計成為優先考量",
+      "summary": "Jesse Prehodick 描述產品設計社群如何逐漸成熟，開始更用心確保每個人都能使用產品並享受其中，包括身心障礙者及有特殊健康狀況的人。",
+      "url": "https://willowtreeapps.com/ideas/make-accessible-and-inclusive-design-a-priority-not-an-afterthought",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "DuckDuckGo 資深行動開發工程師 🦆",
+      "summary": "加入 DuckDuckGo 擔任資深行動開發工程師，一起打造支撐搜尋體驗的技術。需同時具備 Android 與 iOS 開發專長。",
+      "url": "https://duckduckgo.applytojob.com/apply/1y7fWivxjn/Senior-Mobile-Engineer-Remote?source=AW",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin 開發者",
+      "summary": "為全球領先品牌開發精彩的 Android 專案，加入全球最有活力的開發者社群，無論身在何處都能工作。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "MOIA Android 開發者",
+      "summary": "我們的營運團隊希望以全球最高效、最環保的方式營運車隊，正在尋找經驗豐富的開發者，打造與自家車輛深度整合的 Android 解決方案。帶上你的 Jetpack，馬上來塊 Pie 吧！",
+      "url": "https://moia.softgarden.io/job/4022332",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kdb",
+      "summary": "Kotlin Databind 是 Android Databind Library 的替代方案，設計上可搭配 LiveData 使用，無須更動既有的 ViewModel 或 Presenter。",
+      "url": "https://github.com/paulocns/kdb",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "delect",
+      "summary": "Delect 會自動以 Dagger Reflect 取代 Dagger，加快本機建置速度。",
+      "url": "https://github.com/soundcloud/delect",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "深入 Kotlin 進階功能",
+      "summary": "Simon Wirtz 在演講中介紹 Kotlin 的具現化泛型型別、帶接收者的函式常值、內部 DSL、內建委派、中綴函式、運算子多載、行內類別等概念。",
+      "url": "https://www.youtube.com/watch?v=zmqhe7fDEHI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Joe Birch 談 Clean Architecture",
+      "summary": "Donn 與 Buffer 的 Android 團隊主管 Joe Birch 對談，以初學者也能理解的方式解說 Clean Architecture。",
+      "url": "https://fragmentedpodcast.com/episodes/167/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android Studio 和 IntelliJ 快速驗證與格式化 JSON",
+      "summary": "Nate Ebel 示範如何在 Android Studio 和 IntelliJ 使用 Json Viewer Plugin，快速驗證 JSON 並調整格式。",
+      "url": "https://www.youtube.com/watch?v=vFoLKo_mMJQ&feature=youtu.be&app=desktop",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "number": 257,
+  "date": "2017-05-14",
+  "href": "/issues/issue-257",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Uber 工程團隊的程式碼庫組織沿革",
+      "summary": "Aimee Lucido 在 Uber's Technology Day 回顧 Uber 工程團隊的 Android 程式碼庫沿革。本文進一步說明 Uber 為何決定建立 monorepo，以支應持續擴大的 Android 開發規模。",
+      "url": "https://eng.uber.com/android-monorepo/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Gradle 把關程式碼品質",
+      "summary": "Tancho Markovik 分享幾個 Gradle 技巧，將軟體開發中例行卻重要的程式碼品質工作自動化。",
+      "url": "https://medium.com/contentsquare-engineering-blog/make-or-break-with-gradle-dac2e858868d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何識別 Android 裝置",
+      "summary": "Sam Edwards 整理了可在 Android 上透過程式取得的各種 ID，用來識別裝置或個別安裝實例。",
+      "url": "http://handstandsam.com/2017/05/04/identifying-an-android-device/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewPagerAnimator 進階應用",
+      "summary": "Mark Allison 推出 ViewPagerAnimator，這是一套輕量且功能強大的 ViewPager 動畫函式庫。",
+      "url": "https://blog.stylingandroid.com/viewpageranimator-the-advanced-stuff/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 裡的 Nothing 大有學問",
+      "summary": "Kotlin 裡的一切都有型別，從物件、函式，到「什麼都沒有」都有自己的型別，名字正是 Nothing。",
+      "url": "https://medium.com/@quiro91/nothing-else-matters-in-kotlin-994a9ef106fc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆實作 Android Parcelable",
+      "summary": "Caren Chang 完整介紹實作 Parcelable 所需的各個環節。",
+      "url": "https://medium.com/@calren24/android-parcelables-made-easy-acb742bcf96b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我為什麼籌辦研討會",
+      "summary": "Chiu-Ki Chan 是 360|AnDev 的主辦人之一。籌辦研討會如此費工，她為什麼還願意做？",
+      "url": "http://blog.sqisland.com/2017/05/why-i-run-conference.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升開發效率的 Android 快捷鍵與技巧",
+      "summary": "14 個實用的 Android Studio 快捷鍵，幫你加快開發速度。",
+      "url": "https://tech.fleka.me/android-shortcuts-and-tricks-to-boost-up-your-productivity-944548174582",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google AIY Voice",
+      "summary": "這個專案示範如何啟動自然語言辨識器並連接 Google Assistant。除了 Google Assistant 既有的功能，也能加入自訂問答。整套裝置由 Raspberry Pi 驅動，裝在一個小巧的立方紙盒裡。",
+      "url": "https://aiyprojects.withgoogle.com/voice/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Square 開源團隊愛用 Kotlin",
+      "summary": "Jake Wharton 與 Square 團隊將推出系列文章，介紹 Kotlin，以及他們如何開始在 Square 內部使用它。",
+      "url": "https://medium.com/square-corner-blog/square-open-source-loves-kotlin-c57c21710a17",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "精進 Android 與 Java 開發技巧",
+      "summary": "參加 Ranch 的 7 天密集訓練，開啟新職涯。前 2 天快速掌握 Java，接下來 5 天密集學習 Android，內容涵蓋 Intent、Activity、View 等主題。只需 1 週，就能開始打造自己的 Android App。",
+      "url": "http://www2.bignerdranch.com/l/299472/2017-05-01/63g4",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Kobiton：在實機上測試行動 App",
+      "summary": "Kobiton 是全新的行動裝置雲端平台，讓你隨時取用所需的 Android 裝置進行測試。註冊免費試用，幾分鐘內就能開始測試。",
+      "url": "https://kobiton.com/?utm_source=Android%20Weekly%205.14&utm_medium=Android%20Newsletter%20Placement&utm_campaign=Android%20Weekly%205.14.17&utm_term=Free%20Trial&utm_content=Testing",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "更快發布零缺陷的 Android App",
+      "summary": "Nevercode 是易於使用的 CI/CD 平台，可自動設定專案，讓你立即開始建置，並透過程式碼分析、單元測試與 UI 測試為每次提交把關。將零缺陷的 App 部署到 Google Play、HockeyApp 和 Slack。",
+      "url": "https://nevercode.io/?utm_source=android-weekly&utm_medium=newsletter&utm_campaign=android-weekly-257",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Revl 誠徵資深 Android 工程師",
+      "summary": "Revl 正為旗下搭載多種感測器、同級領先的運動相機打造具備 AI 功能的 App。我們正在尋找重視 Android 獨有功能、想善用這些功能打造出色產品的工程師。你從 Cupcake 時代就開始開發了嗎？熟悉 Rx、Kotlin、Dagger 2？喜歡 Material Design？想帶領團隊？歡迎加入。",
+      "url": "https://stackoverflow.com/jobs/142039/senior-android-engineer-fte-or-contract-revl",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "litho-glide",
+      "summary": "Litho Glide 是相容於 Litho 的函式庫，提供可搭配 Glide 使用的圖片元件。Litho-Glide 支援 Glide 的多項功能。",
+      "url": "https://github.com/pavlospt/litho-glide",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sample-googleassistant",
+      "summary": "適用於 Android Things 的 Google Assistant API 範例。",
+      "url": "https://github.com/androidthings/sample-googleassistant",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 版本更新",
+      "summary": "Android Studio 2.3.2 已在穩定版管道推出。",
+      "url": "https://androidstudio.googleblog.com/2017/05/android-studio-232-is-now-available-in.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用新版 Advanced Android 課程精進 Android 開發技巧",
+      "summary": "Advanced Android App Development 線上課程已更新、改良並擴充內容，帶你實作多款範例 App，學習 App 開發的各項進階技巧。",
+      "url": "https://android-developers.googleblog.com/2017/05/build-portfolio-of-apps-as-you-improve.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kate Catlin：單元測試（共 4 篇，第 3 篇）",
+      "summary": "Kate 為處理邏輯的純 Java 類別撰寫 JVM 測試，並將資源檔加入測試原始碼目錄，以測試解析邏輯。",
+      "url": "https://www.youtube.com/watch?v=xW8As-Hj5DQ&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "進階 RxJava 與 Conductor",
+      "summary": "NYC Android Meetup 的兩場演講：Stephen D'Amico 談 RxJava 網路實務，Yousuf Haque 示範如何用 Conductor 建構可重複使用的 View。",
+      "url": "https://www.youtube.com/watch?v=0XSf7sX2rCQ&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從 monorepo 到 multirepo，再回到 monorepo",
+      "summary": "Uber Driver Signups 團隊的行動開發工程師 Aimee Lucido 分享 Uber 從 monorepo 轉為 multirepo 又轉回來的歷程，以及團隊如何隨著 Android App 規模成長調整專案結構。",
+      "url": "https://www.youtube.com/watch?v=lV8-1S28ycM&index=3&list=PLLEUtp5eGr7DcknAkGa62w4LmyAfz37Au",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Christina Lee 談 Pinterest 如何採用 Kotlin",
+      "summary": "Talking Kotlin 與 Christina Lee 聊她跑步橫越全國的經歷、Pinterest 採用 Kotlin 的過程、她對 Kotlin 的看法，以及她對花生醬配果醬的喜愛。",
+      "url": "http://talkingkotlin.com/kotlin-at-pinterest-with-christina-lee/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Developer Economics 2017 年第 3 季調查",
+      "summary": "這份調查由開發者設計，問題 100% 切合開發者的實務。填完後，你將有機會比較自己與同國其他開發者的回答，並在 7 月免費收到整理主要發現的報告。",
+      "url": "https://s.developereconomics.com/en/?campaign=DE3Q17AndroidWeekly",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "number": 551,
+  "date": "2023-01-01",
+  "href": "/issues/issue-551",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Be careful when converting Flow to LiveData",
+      "summary": "Arkadiusz Chmura shows a potential problem we might encounter when interoperating between Flows and LiveData.",
+      "url": "https://arkadiuszchmura.com/posts/be-careful-when-converting-flow-to-livedata/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android app shrinking beyond R8",
+      "summary": "Aleksandr Pilgun introduces ACV tools - instruction coverage and shrinking for Android apps.",
+      "url": "https://proandroiddev.com/android-app-shrinking-beyond-r8-ad41934727dc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Migration: Best Practices and Strategies",
+      "summary": "Abhishek Saxena writes about the experiences and challenges he faced, the thought process behind the migration, and the design decisions he made.",
+      "url": "https://proandroiddev.com/migration-to-jetpack-compose-for-a-legacy-application-3bf256df2ebe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Measuring JDK updates for local builds in Android projects",
+      "summary": "Iñaki Villar shows the potential improvements of updating your Android project with newer Java versions.",
+      "url": "https://dev.to/cdsap/measuring-jdk-updates-for-local-builds-in-android-projects-3m4g",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation as state",
+      "summary": "TJ Dahunsi implements animated navigation transitions for large screens with moveableContentOf in Jetpack Compose.",
+      "url": "https://www.tunjid.com/articles/navigation-as-state-implementing-animated-navigation-transitions-for-large-screens-with-moveablecontentof-in-jetpack-compose-63ae8f1b0936b5c68974fb54",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Demystifying Kotlin sealed classes",
+      "summary": "Tomas Michalkevic has a quick overview of Kotlin sealed classes and several examples of how to use them.",
+      "url": "https://blog.kotlin-academy.com/demystifying-kotlin-sealed-classes-e90f52610d78",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Manual Implementation of Multiple Back Stacks",
+      "summary": "Hakob Vardanyan examines how to manually implement the navigation component and support multiple back stacks using a custom toolbar and bottom navigation.",
+      "url": "https://proandroiddev.com/jetpack-navigation-component-manual-implementation-of-multiple-back-stacks-62b33e95795c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to handle deep links with complex paths?",
+      "summary": "Valery Petrov examines handling complex paths in deep links using new attributes: pathAdvancedPattern, pathSuffix available from Android 12.0, and nuances of its use.",
+      "url": "https://proandroiddev.com/how-to-handle-deep-link-with-complex-path-like-this-811216a0c802",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Connecting Android Apps with Server using gRPC",
+      "summary": "Shaik Ahron shows how to implement gRPC, a very high-performing way to communicate with servers, in your app.",
+      "url": "https://proandroiddev.com/connecting-android-apps-with-server-using-grpc-919719bd9a97",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "StateFlow and SharedFlow in ViewModels",
+      "summary": "James Shvarts provides a few ideas on choosing the right hot flow and a couple of examples of using them in a lifecycle-aware manner, unit testing them in ViewModels.",
+      "url": "https://www.valueof.io/blog/stateflow-sharedflow-flow-viewmodel-lifecycle",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Desktop in Production",
+      "summary": "Alex Styl shares his experiences using Jetpack Compose Desktop to build a file-sharing app and gives you an idea of whether this technology is a good fit for your business.",
+      "url": "https://www.composables.co/blog/compose-desktop",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SlackComposeMultiplatform",
+      "summary": "A Multiplatform Slack Client using gRPC",
+      "url": "https://github.com/oianmol/SlackComposeMultiplatform",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new in Kotlin 1.8.0",
+      "summary": "The Kotlin 1.8.0 release is out and here are some of its biggest highlights.",
+      "url": "https://kotlinlang.org/docs/whatsnew18.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Developer Experience at Scale",
+      "summary": "Watch developer experience experts give their perspectives on when and why changes to developer needs will occur. They will also talk about how to get ahead of these changes and how to react to them when they are necessary",
+      "url": "https://www.youtube.com/watch?v=0hQ-6cJv1R8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TOP 3 Mistakes With Jetpack Compose",
+      "summary": "Philipp Lackner shows you the 3 most common mistakes he sees people make when it comes to Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=dGu9m4LhYNM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Room Database - Testing Your Room",
+      "summary": "Charfaoui Younes shows how we can test our Room Implementation, alongside some best practices and notes on how to use it in E2E and integration tests.",
+      "url": "https://www.youtube.com/watch?v=7s69Ma8UmrE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Optimize paywall conversion",
+      "summary": "If you are ready to explore paywall opportunities for your app, this short video from Google will explain five simple steps!",
+      "url": "https://www.youtube.com/watch?v=4OrzjJ4dTMw",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "We followed thousands of Android developers to the Android dev Mastodon server. So if you are on Mastodon, say hello 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

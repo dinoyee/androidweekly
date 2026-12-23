@@ -1,0 +1,210 @@
+{
+  "number": 735,
+  "date": "2026-07-12",
+  "href": "/issues/issue-735",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile observability shouldn't suck",
+      "summary": "Mobile reflects reality, and it’s messy: Intermittent connections, mid-onboarding drop-offs, force quits, and more. bitdrift captures 100% of real-time data, unsampled across 1B+ installs, so you and your agents can query reality. Try bitdrift: mobile observability for the real world.",
+      "url": "https://bitdrift.io/signup?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation 3 in Jetpack Compose: The Back Stack Is Just State",
+      "summary": "Victor Brandalise explores Navigation 3's Compose-first model, where the back stack becomes plain app state you own.",
+      "url": "https://victorbrandalise.com/navigation-3-in-jetpack-compose-the-back-stack-is-just-state/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Same System: Advanced expect/actual in KMP",
+      "summary": "KMP Bits explores advanced expect/actual usage in KMP, covering classes, constructors, typealiases, and compiler rules.",
+      "url": "https://medium.com/@kmpbits/the-same-system-advanced-expect-actual-in-kmp-kmp-bits-353f3a592f39",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What’s your mobile release maturity score?",
+      "summary": "42% of mobile releases slip off their planned timeline, and no EM can tell if that puts them ahead of the curve or behind it. The 2026 Decision Guide scores your team across 5 decisions, then names your single next move on the maturity curve. Built on data from 300 mobile EMs. Find your score, free.",
+      "url": "https://www.runway.team/whitepapers/2026-decision-guide-modern-mrm-for-em?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=july-12-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How we rewrote Reddit's video player on Android",
+      "summary": "Alexey Bykov explains how Reddit rebuilt its ExoPlayer abstraction for a simpler API and better playback performance.",
+      "url": "https://www.reddit.com/r/RedditEng/comments/1urq7f6/how_we_rewrote_reddits_video_player_on_android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Practical Kotlin Multiplatform: Setting up the Kotlin Multiplatform Networking Module with Ktor",
+      "summary": "Joe Birch walks through setting up a shared Kotlin Multiplatform networking module with Ktor.",
+      "url": "https://joebirch.co/android/practical-kotlin-multiplatform-setting-up-the-kotlin-multiplatform-networking-module-with-ktor/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mirage: Cloudy Grows from a Blur Library into a Graphics Effect Library",
+      "summary": "HyunWoo Lee explores Mirage, which grows the Cloudy blur library into a cross-platform shader effect toolkit for Compose.",
+      "url": "https://medium.com/@l2hyunwoo/mirage-cloudy-grows-from-a-blur-library-into-a-graphics-effect-library-3b8eaf9cc7ca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Inside SubcomposeLayout: Jetpack Compose's Most Misunderstood API",
+      "summary": "Shreyas Patil digs into how SubcomposeLayout works under the hood, why it's expensive, and when to reach for it.",
+      "url": "https://blog.shreyaspatil.dev/inside-subcomposelayout-jetpack-composes-most-misunderstood-api/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Antigravity TagSpotter - Share data with Firebase",
+      "summary": "Maia Grotepass walks through adding Firebase auth and cloud sync to her Kotlin Multiplatform app with Antigravity.",
+      "url": "https://www.maiatoday.net/p/antigravity-tagspotter-share-data-with-firebase/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Choose the Right AI Coding Assistant for Android Development",
+      "summary": "Akshay Nandwana breaks down Google's Android Bench leaderboard and how to use it when picking an AI coding assistant.",
+      "url": "https://androidengineers.substack.com/p/the-complete-guide-to-android-bench",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Another Way to KMP: Shared Renderers",
+      "summary": "Gabor Berenyi shows how a custom 3D renderer can live in shared Kotlin behind a thin graphics façade.",
+      "url": "https://proandroiddev.com/another-way-to-kmp-shared-renderers-0d1b66a733d7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How an AI Agent Builds Android UI It Has Never Seen: A First Look at a2ui",
+      "summary": "Jaewoong Eum explores a2ui, an in-progress AndroidX module letting server-side agents build native Android UI.",
+      "url": "https://doveletter.dev/articles/a2ui-agent-driven-ui",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Smaller, Slower, Wrong: What Aggressive Quantization Costs On-Device Inference",
+      "summary": "Chris Merrick benchmarks quantized models on a Pixel, showing why the smallest INT4 model ran slower and misclassified images.",
+      "url": "https://medium.com/@merrickcr/smaller-slower-wrong-what-aggressive-quantization-costs-on-device-inference-85e7f8f0a170",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Beyond Crash-Free App: The Senior Engineer's Guide to Memory Health",
+      "summary": "Vikas Soni argues crash-free rates hide memory leaks and introduces LeakLens, an IDE plugin for proactive detection.",
+      "url": "https://medium.com/@vikasacsoni9211/beyond-crash-free-app-the-senior-engineers-guide-to-memory-health-c27d76626247",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Inside Compose Side Effects: RememberObserver and the Composition Lifecycle",
+      "summary": "Jaewoong Eum explores how Compose effect handlers work internally through remember and the RememberObserver lifecycle.",
+      "url": "https://doveletter.dev/articles/compose-effect-handlers-internals",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DrawBox Goes Multiplatform",
+      "summary": "Akshay Sharma walks through porting the DrawBox drawing library from Android-only to Compose Multiplatform, including a full MVI rewrite.",
+      "url": "https://ak1.io/blog/2026/06/23/drawbox-goes-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Renetik Android",
+      "summary": "A pragmatic Kotlin framework for reactive MVC-style Android apps with observable properties, stores, and a view-controller UI layer.",
+      "url": "https://github.com/renetik/renetik-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Introducing the Composables CLI and MCP server",
+      "summary": "A command-line tool that scaffolds Compose Multiplatform apps and modules with Composables UI wired in from the start.",
+      "url": "https://composables.com/blog/introducing-composables-cli",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Evolving how LLMs are measured for Android: the next era of Android Bench",
+      "summary": "Google updates Android Bench with the Harbor framework, eight new models, and community task contributions.",
+      "url": "http://android-developers.googleblog.com/2026/07/android-bench-llm-measurement.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play launches the first Indie Games Fund in Africa",
+      "summary": "Google Play launches a $1 million Indie Games Fund for indie studios across Sub-Saharan Africa.",
+      "url": "http://android-developers.googleblog.com/2026/07/Indie-Games-Fund-Africa.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The History of Kodee, Kotlin's Mascot",
+      "summary": "Katie Fraser shares how community research and design iteration shaped Kodee, Kotlin's mascot.",
+      "url": "https://blog.jetbrains.com/research/2026/07/the-history-of-kodee/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing the Kotlin Benchmark for AI Coding Agents",
+      "summary": "JetBrains releases the Kotlin Benchmark and public leaderboard for evaluating AI coding agents on real-world Kotlin tasks.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/07/introducing-the-kotlin-benchmark-evaluate-ai-coding-agents-on-real-world-kotlin-tasks/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Effective Kotlin Item 5 - Specify your expectations for arguments and state",
+      "summary": "Marcin Moskała covers specifying expectations for arguments and state with require, check, and assert.",
+      "url": "https://youtu.be/ThkUjfCJTus",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Eval-Driven Development: The Fine Line Between Agentic Success and Failure - Urs Peter",
+      "summary": "Urs Peter shows how eval-driven development tames hallucinations and drift in agentic AI systems.",
+      "url": "https://www.youtube.com/watch?v=L2bZzPXfmyE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Metro Under the Hood - Zac Sweers",
+      "summary": "Zac Sweers goes under the hood of Metro's Kotlin compiler plugin and the code it generates.",
+      "url": "https://www.youtube.com/watch?v=KVmogsSbic8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building Enterprise Ready AI with Koog - Vadim Briliantov",
+      "summary": "Vadim Briliantov shows how JetBrains' Koog framework builds production-grade AI agents in Kotlin.",
+      "url": "https://www.youtube.com/watch?v=9XL0r5lJNDs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TestBalloon: Kotlin testing is easier (and more fun) than you think",
+      "summary": "Oliver Okrongli and Bernd Prünster introduce TestBalloon, a lightweight multiplatform Kotlin test framework with an extensible DSL.",
+      "url": "https://www.youtube.com/watch?v=80ASd_Kt2tw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "We don't need ViewModels anymore. So shall we get rid off them?",
+      "summary": "Philipp Lackner questions whether ViewModels are still needed, demonstrating a custom state holder alternative for Compose.",
+      "url": "https://www.youtube.com/watch?v=DeVanKeIXag",
+      "sponsored": false
+    }
+  ]
+}

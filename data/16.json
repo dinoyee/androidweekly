@@ -1,0 +1,63 @@
+{
+  "number": 16,
+  "date": "2012-02-24",
+  "href": "/issues/issue-16",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Replica Island",
+      "summary": "Replica Island 是一款免費開源的 Android 遊戲。想了解遊戲是怎麼做出來的，可以參考這個專案。專案已有一段時間，新版 Android 的做法可能有所不同。",
+      "url": "http://www.replicaisland.net/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ActionBarSherlock",
+      "summary": "這個 Android 函式庫透過單一 API 和佈景主題實作動作列設計模式，在 Android 3.0+ 使用原生 ActionBar，在 3.0 之前的版本則採用自訂實作。",
+      "url": "https://github.com/JakeWharton/ActionBarSherlock/tree/4.0-wip",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "adb 工具的 Bash 自動補全",
+      "summary": "Roman Nurik 為 adb 工具寫了實用的 Bash 自動補全功能。",
+      "url": "http://code.google.com/p/romannurik-code/source/browse/misc/bash_completion/adb",
+      "sponsored": false
+    },
+    {
+      "section": "Headlines",
+      "title": "Android 開發工具第 17 版",
+      "summary": "Android Development Tool 17（Preview）昨天釋出，帶來許多實用的新功能。",
+      "url": "http://tools.android.com/download/adt-17-preview",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Screen Monitor",
+      "summary": "想擷取剛開發好的 Android 應用程式畫面嗎？Android Screen Monitor 可以將裝置畫面鏡像顯示在電腦桌面上。",
+      "url": "http://code.google.com/p/android-screen-monitor/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "m2e Android Configurator",
+      "summary": "m2e Android Configurator 將 Maven 的相依套件管理功能整合進 ADT。",
+      "url": "http://rgladwell.github.com/m2e-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Screencasts",
+      "title": "AndoidStudio",
+      "summary": "這段影片示範如何在 Visual Studio 中使用 AndoidStudio 增益集開發 Android 應用程式。",
+      "url": "http://watchlaterapp.com/a3Ny",
+      "sponsored": false
+    },
+    {
+      "section": "App of the Week",
+      "title": "Schooltraq",
+      "summary": "Schooltraq 是一款免費的課業規劃工具，方便學生安排課業。",
+      "url": "http://beta.schooltraq.com/beta/android/",
+      "sponsored": false
+    }
+  ]
+}

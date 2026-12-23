@@ -1,0 +1,203 @@
+{
+  "number": 579,
+  "date": "2023-07-16",
+  "href": "/issues/issue-579",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly x Threads",
+      "summary": "Android Weekly 現在也在 Threads 上，讓你能用自己喜歡的方式接收每週 Android 開發消息。",
+      "url": "https://www.threads.net/@androidweeklynet",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 反模式：Also this is Null",
+      "summary": "Paul Blundell 探討稱為「Also this is null」的 Kotlin 反模式。",
+      "url": "https://blog.blundellapps.co.uk/kotlin-anti-patterns-also-this-is-null/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Koin 與 Kotlin KMP 開發多平台應用程式",
+      "summary": "這份速查表整理多平台應用程式的設定方式，示範如何透過 Koin 將依賴項目注入共用程式碼與各平台專屬程式碼。",
+      "url": "https://blog.kotzilla.io/kotlin-multiplatform-koin-cheat-sheet/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Module Maker 外掛程式簡化 Android 模組建立流程",
+      "summary": "Joe Roskopf 介紹 Module Maker 外掛程式，讓建立模組的流程更簡便。",
+      "url": "https://blog.joetr.com/simplifying-android-module-creation-enter-the-module-maker-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 的 Modifier 改善 Android 無障礙體驗",
+      "summary": "Eevis Panula 逐一介紹可套用在 Composable 元件上的 Modifier，說明如何改善應用程式的無障礙體驗。",
+      "url": "https://eevis.codes/blog/2023-07-11/improving-android-accessibility-with-modifiers-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "以函數式反應式程式設計實作 UDF：案例研究",
+      "summary": "TJ Dahunsi 分享實務案例，運用 Kotlin 協程與 Flow，以函數式反應式寫法實作單向資料流。",
+      "url": "https://www.tunjid.com/articles/udf-with-functional-reactive-programming-a-case-study-64ac4dae2b279ad9693daabc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android 上使用 Firebase Firestore 與 ChatGPT 建立聊天機器人",
+      "summary": "Alex Mamo 示範一種簡單做法，在 Android 上使用 Jetpack Compose 整合 Cloud Firestore 與 OpenAI ChatGPT。",
+      "url": "https://medium.com/firebase-developers/how-to-create-a-chatbot-with-firebase-firestore-and-chatgpt-on-android-910dd40f11d9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "以優先顯示首屏內容的技巧縮短啟動時間",
+      "summary": "Thibaut Gilbert 示範如何運用 Android Studio 的監控與效能工具，縮短 Android 應用程式的啟動時間。",
+      "url": "https://www.bam.tech/article/android-app-performance-optimize-startup-time-with-above-the-fold-technique",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在正式環境追蹤 Android 應用程式啟動",
+      "summary": "Pierre-Yves Ricau 整理數年來深入研究 Android 應用程式啟動流程的心得，希望這些準則能幫助開發者正確追蹤啟動過程。",
+      "url": "https://blog.p-y.wtf/tracking-android-app-launch-in-production",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "多平台圖片載入：Coil 3.0",
+      "summary": "Colin White 分享 Coil 邁向下一個主要版本 3.0 的歷程，這一版的重點是加入 Kotlin Multiplatform 支援。",
+      "url": "https://code.cash.app/multiplatform-image-loading",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫上 Android 開發者，歡迎與我們聯絡，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 團隊主管（EMEA 遠端）",
+      "summary": "加入 komoot 擔任 Android 團隊主管，帶領、培育並擴編一支目前由五位積極投入的 Android 開發者組成的團隊，共同規劃 Android 應用程式的未來方向。",
+      "url": "https://www.komoot.de/jobs/5E0934A98B/android-team-lead",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（歐洲）",
+      "summary": "你將扮演關鍵角色，運用前沿技術打造加密貨幣與金融科技領域頂尖的行動產品。你將負責完整開發週期，打造一流的使用者體驗，並在敏捷開發環境中快速推出新功能。",
+      "url": "https://grnh.se/aa672892teu",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "wavy-slider",
+      "summary": "多平台波浪形滑桿與進度列，樣式類似 Android 13。",
+      "url": "https://github.com/mahozad/wavy-slider",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "marathon",
+      "summary": "專為 Android 與 iOS 專案開發的跨平台測試執行器。",
+      "url": "https://github.com/MarathonLabs/marathon",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "向 Google Dev Library 的 AI/ML 女性貢獻者致敬",
+      "summary": "Google Dev Library 收錄了世界各地開發者的傑出成果，一起來認識這些女性貢獻者的專案與見解。",
+      "url": "https://developers.googleblog.com/2023/07/celebrating-google-dev-library-women-contributions-in-ai-ml.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 14 Beta 4",
+      "summary": "Google 已推出 Android 14 Beta 4。隨著 Android 14 正式版即將推出，團隊持續改善細節與效能。",
+      "url": "https://android-developers.googleblog.com/2023/07/android-14-beta-4.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 更新政策，提升信任與透明度",
+      "summary": "Google 宣布擴大 Play Console Requirements 政策中的開發者身分驗證要求。",
+      "url": "https://android-developers.googleblog.com/2023/07/boosting-trust-and-transparency-in-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Module Maker：IntelliJ IDE 外掛程式",
+      "summary": "這個外掛程式讓你直接建立新模組，省去複製、貼上再修改既有模組的步驟。",
+      "url": "https://plugins.jetbrains.com/plugin/21724-module-maker",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Anton Malinskiy 聊 Marathon",
+      "summary": "Anton Malinskiy 與 Nicola Corti 討論多數行動開發者都會遇到的問題：同一項測試有時通過、有時失敗。兩人也聊到行動 UI 測試執行器 Marathon。",
+      "url": "https://thebakery.dev/62/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 MVI 與 Compose Multiplatform 打造含相片的聯絡人清單應用程式",
+      "summary": "Philipp Lackner 示範如何在 KMM 專案中使用全新的 Compose Multiplatform，打造可在 iOS 與 Android 上完整運作的聯絡人清單應用程式。",
+      "url": "https://www.youtube.com/watch?v=XWSzbMnpAgI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play PolicyBytes：2023 年 7 月政策更新",
+      "summary": "Android 與 Google Play 產品行銷經理 Theresa 分享 2023 年 7 月 Google Play 政策公告中的重要更新。",
+      "url": "https://www.youtube.com/watch?v=seRJVjSq8w8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Michael Bailey 聊 Java 與 JDK 如何支撐 Android 生態系",
+      "summary": "跟著來賓 Michael Bailey 探索 Android 生態系中使用的各種 Java 版本。",
+      "url": "https://fragmentedpodcast.com/episodes/249-java-and-the-jdk-powering-the-android-landscape-with-michael-bailey/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Developer Expert 系列：Dinorah Tovar",
+      "summary": "認識來自墨西哥的 Android #GDE Dinorah Tovar。她分享 GDE 計畫如何一路演進，更有效地支援學生社團，並鼓勵新一代開發者。",
+      "url": "https://www.youtube.com/watch?v=e3vgx_1yJQA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "掌握副作用：rememberUpdatedState",
+      "summary": "Charfaoui Younes 介紹 Compose Side Effects API 的各種用法，幫助你打造出色的 Compose UI。",
+      "url": "https://www.youtube.com/watch?v=JVNDQ7UxAKA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Unity 踏出 Android 開發的第一步",
+      "summary": "了解如何使用熱門遊戲開發工具 Unity，為 Android 平台開發遊戲。",
+      "url": "https://www.youtube.com/watch?v=6srYfC-GWsM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Allie Ogden 聊如何成為「iOS-lite」開發者",
+      "summary": "了解獨立行動開發者如何精進技能、Android 開發者與 iOS 同事合作時有哪些訣竅，以及 Allie 為何稱自己為「iOS-lite」開發者。",
+      "url": "https://www.youtube.com/watch?v=NdJ7sr2MCfk",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly 進駐 LinkedIn",
+      "summary": "我們現在也在 LinkedIn 上了，來打聲招呼吧 👋",
+      "url": "https://www.linkedin.com/company/androidweekly/",
+      "sponsored": false
+    }
+  ]
+}

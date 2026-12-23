@@ -1,0 +1,266 @@
+{
+  "number": 557,
+  "date": "2023-02-12",
+  "href": "/issues/issue-557",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 泛型的變異修飾詞",
+      "summary": "Marcin Moskała 深入探討 Kotlin 的變異修飾詞，幫助你理解它們的作用。",
+      "url": "https://kt.academy/article/ak-variance",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆實作 Android App 內訂閱",
+      "summary": "RevenueCat 提供後端服務，並封裝 Apple 的 StoreKit 與 Google Play Billing，讓你輕鬆實作及管理 App 內購買與訂閱。幾分鐘即可整合，歡迎免費試用。",
+      "url": "https://www.revenuecat.com?utm_source=android_weekly&utm_medium=paid&utm_campaign=feb_2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "間距該由誰設定？該用 padding 修飾器還是 Spacer？",
+      "summary": "Vinay Gaba 探討 Jetpack Compose 中 padding 修飾器與 Spacer composable 函式的用法。",
+      "url": "https://www.jetpackcompose.app/articles/space-hoisting-should-I-use-the-padding-modifier-or-the-spacer-composable",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 的執行階段",
+      "summary": "Jolanda Verhoef 幫你建立心智模型，理解 Compose API 如何將資料轉換為 UI。",
+      "url": "https://medium.com/androiddevelopers/compose-phases-7fe6630ea037",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用系統分享面板分享 Android App Links",
+      "summary": "分享指向 App 內特定內容的連結，是 Android 上的重要操作。Summers Pittman 示範如何在自己的 Android App 中實作。",
+      "url": "https://medium.com/androiddevelopers/share-android-app-links-with-the-sharesheet-d04605df3f3a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "類別委派入門",
+      "summary": "Dave Leeds 全面介紹 Kotlin 的強大功能：委派。",
+      "url": "https://typealias.com/start/kotlin-delegation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 Azure 為 Android 實作持續部署（CD）",
+      "summary": "Miguel 延續系列文章，示範如何自動將 Android App 上傳到 Firebase App Distribution 供 QA 團隊測試，或上傳到 Play Store 供使用者下載。",
+      "url": "https://molidevwrites.com/how-to-implement-continuous-deployment-cd-for-android-with-azure/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "介面命名慣例",
+      "summary": "Adam McNeilly 探討命名慣例中的一個特例：替介面命名時，也得決定各個實作該怎麼命名。",
+      "url": "https://androiddev.blog/interface-naming-conventions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 動畫計數器",
+      "summary": "sinasamaki 製作了一個會在數值變動時播放動畫的計數器。數值增加時，數字從上方滑入，減少時則從下方滑入。",
+      "url": "https://www.sinasamaki.com/animated-counter/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 遷移案例：與 View 互通",
+      "summary": "Jigar Brahmbhatt 分享實際案例，說明如何將已上線 App 的一個畫面遷移至 Jetpack Compose。",
+      "url": "https://touchlab.co/jetpack-compose-a-use-case-for-view-interop-migration-strategy/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "避免 App 在僅支援 64 位元的 Android 手機上執行失敗",
+      "summary": "隨著僅支援 64 位元的裝置日漸普及，Ivan Memruk 提醒開發者留意可能遇到的問題。",
+      "url": "https://mindtherobot.com/blog/862/keep-your-app-from-failing-in-a-64-bit-only-android-phone/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 14 Developer Preview 1 隨筆",
+      "summary": "Mark Murphy 翻閱 API 差異報告、功能概覽，甚至連發布公告也仔細讀過，找出值得開發者多加留意的細節。",
+      "url": "https://commonsware.com/blog/2023/02/11/random-musings-android-14-dp1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "成為工程經理後的 3 大挑戰",
+      "summary": "Magda Miu 分享接任工程經理後會面臨哪些挑戰，並提供克服這些挑戰的觀點與建議。",
+      "url": "https://magdamiu.com/2023/02/11/top-3-challenges-after-becoming-an-engineering-manager/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "全面了解 Compose 的副作用",
+      "summary": "Alex Styl 說明用來處理副作用的 composable 為何重要、沒有使用時會發生什麼事，以及各種情境有哪些合適的選擇。",
+      "url": "https://www.composables.co/blog/side-effects",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 函式庫相容性與公開 API 管理",
+      "summary": "Pooja Shaji 向函式庫開發者介紹一項工具，協助在版本更新時維持函式庫的相容性。",
+      "url": "https://proandroiddev.com/android-library-compatibility-and-public-api-management-with-binary-compatibility-validator-971762957594",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫助 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Londroid 品牌改版",
+      "summary": "Londroid 是倫敦歷史最悠久的 Android 社群聚會，15 年來持續活躍。Ollie Strang 分享這次設計與品牌形象的更新過程。",
+      "url": "https://novoda.com/blog/2023/02/02/rebranding-londroid/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 自動化測試工程師（遠端）",
+      "summary": "我們正在尋找優秀的工程師，協助擴大測試規模，將現有的手動測試套件自動化，讓開發團隊更有信心地加快發布速度。你也需要具備扎實的 QA 思維，能清楚判斷哪些使用者流程……",
+      "url": "https://www.komoot.com/jobs/523F75CD5C/android-test-automation-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kommute",
+      "summary": "監控 Android App 的網路流量，協助偵錯。",
+      "url": "https://github.com/snappdevelopment/Kommute",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-lints",
+      "summary": "這個程式碼儲存庫收錄了多項適用於 Jetpack Compose 的自訂 Android lint 檢查，大多移植自原本的 twitter/compose-rules 專案。",
+      "url": "https://slackhq.github.io/compose-lints/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-rules",
+      "summary": "這套自訂 ktlint 規則由 Twitter Jetpack Compose Rules 的原維護者從原專案分支而來，可協助 composable 避開程式碼審查時容易忽略的常見問題。",
+      "url": "https://github.com/mrmans0n/compose-rules",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "K2 編譯器將在 Kotlin 2.0 進入穩定版",
+      "summary": "JetBrains 開發代號為「K2」的 Kotlin 編譯器新前端已有一段時間。Roman Elizarov 公布了新編譯器進入穩定版的時程。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/02/k2-kotlin-2-0/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin/Native 支援目標平台近況",
+      "summary": "Ekaterina Petrova 進一步說明 Kotlin/Native 如何藉由 LLVM 後端支援多個目標平台。到了 1.8.0 版，確切數量是 27 個！",
+      "url": "https://blog.jetbrains.com/kotlin/2023/02/update-regarding-kotlin-native-targets/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Android 全新 Credential Manager 整合登入方式與通行金鑰",
+      "summary": "Google 公布 Credential Manager 的 alpha 版。這個全新 Jetpack API 可簡化使用者的身分驗證流程，並支援通行金鑰以提升安全性。",
+      "url": "https://android-developers.googleblog.com/2023/02/bringing-together-sign-in-solutions-and-passkeys-android-new-credential-manager.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "數十萬名開發者正在學習 Jetpack Compose",
+      "summary": "Google 的 Android 系列聚會 Compose Camp 大受歡迎。開發者在活動中學習 Jetpack Compose、與同儕交流，並一起動手寫程式做專案。",
+      "url": "https://android-developers.googleblog.com/2023/02/hundreds-of-thousands-of-developers-are-learning-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 14 首個開發者預覽版",
+      "summary": "Google 推出 Android 14 首個開發者預覽版，持續提升開發效率，並改善效能、隱私、安全性與使用者自訂功能。",
+      "url": "https://android-developers.googleblog.com/2023/02/first-developer-preview-android14.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 入門體驗問卷",
+      "summary": "JetBrains 邀請 Kotlin 新手填寫這份 15 分鐘的簡短問卷，分享使用學習資源的經驗與滿意度。",
+      "url": "https://surveys.jetbrains.com/s3/kotlin-onboarding-tw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Worldwide January 2023",
+      "summary": "Android Worldwide January 2023 所有演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLjQD4n5Df70EaU9HRznSmV9CuT4bx1_VV",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從資料到 UI：Compose 的執行階段",
+      "summary": "在 Compose Layouts and Modifiers MAD Skills 系列第二集中，了解 Jetpack Compose 如何將資料轉換為 UI。",
+      "url": "https://www.youtube.com/watch?v=0yK7KoruhSM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#WeArePlay | Valentin | Gronda | 奧地利",
+      "summary": "來認識來自奧地利因斯布魯克的 Valentin。他共同創辦了 Gronda，讓廚師分享食譜，也讓各地美食愛好者隨手就能查閱世界各地的烹飪知識。",
+      "url": "https://www.youtube.com/watch?v=cQ-8zxORYHo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "永久性、暫時性與情境性障礙",
+      "summary": "打造人人都能使用的無障礙 App，兼顧面臨永久性、暫時性或情境性障礙的使用者。",
+      "url": "https://www.youtube.com/watch?v=QcJhQnRyysM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Perfetto 分析 Android App 效能",
+      "summary": "Ivan Morgillo 與 Sebastiano Poggi 在本集認識 Perfetto 函式庫，和 Rahul Ravikumar 討論效能，並在 Mastodon 用戶端 Tusky 上試用 Perfetto。",
+      "url": "https://www.youtube.com/watch?v=YEX26m89fco",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play 自訂商店資訊",
+      "summary": "Robert 在影片中示範運用自訂商店資訊的各種方法，幫助 App 提升轉換率並觸及更多使用者。",
+      "url": "https://www.youtube.com/watch?v=cdMwZF5b1kg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 開發者的 Kotlin Flow 速成課",
+      "summary": "Lukas Lechner 在這門速成課中，介紹在 Android App 使用 Kotlin Flow 的基礎知識。",
+      "url": "https://www.youtube.com/watch?v=3GFOWrlrivA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 SqlDelight 儲存電競統計數據",
+      "summary": "Adam McNeilly 在直播中為 KMM App 加入儲存功能，將比賽統計數據寫入本機 SqlDelight 資料庫。",
+      "url": "https://www.youtube.com/watch?v=NBRNa1rtRSA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose：實作 LazyColumn / RecyclerView（I）",
+      "summary": "Waseef Akhtar 在這系列影片中，透過製作簡單的小狗認養 App，示範如何用 LazyColumn 輕鬆建立項目清單。",
+      "url": "https://www.youtube.com/watch?v=_G0ndJLbaJI",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "我們跟著數千名 Android 開發者來到 Android dev Mastodon 伺服器。如果你也在 Mastodon，來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "number": 734,
+  "date": "2026-07-05",
+  "href": "/issues/issue-734",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Publish agent artifacts behind company login",
+      "summary": "Your coding agents produce HTML and Markdown. Display.dev gives each a permanent URL behind company auth – Google/Microsoft SSO or OTP. Teammates collaborate with inline comments, which agents read and republish. Version history and audit logs included. Any agent, no lock-in, no per-seat license.",
+      "url": "https://display.dev/?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=sponsorship",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to use Koin Compiler in a Multimodule Project?",
+      "summary": "Gabriel Bronzatti Moro walks through adopting the Koin Compiler in a multimodule Compose Multiplatform project.",
+      "url": "https://blog.insert-koin.io/how-to-use-koin-compiler-in-a-multimodule-project-6bd8e57d5e4b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Safety Car — Coroutine Exception Handling in KMP",
+      "summary": "KMP Bits explains how to contain coroutine failures using SupervisorJob, supervisorScope, and CoroutineExceptionHandler.",
+      "url": "https://medium.com/@kmpbits/safety-car-coroutine-exception-handling-in-kmp-kmp-bits-e824f6f2253d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rethinking the Data Layer: Advanced Android Repositories You Aren't Using",
+      "summary": "Siarhei Krupenich explores advanced Android repository patterns for orchestrating multi-source concurrent data with priority-aware conflict resolution.",
+      "url": "https://medium.com/@siarhei.krupenich/rethinking-the-data-layer-advanced-android-repositories-you-arent-using-0195f87250a1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Going Beyond Firebase: Performance Monitoring for Android and Kotlin Multiplatform with Kotzilla",
+      "summary": "Miguel Valdes Faura tests Firebase Performance Monitoring against the Kotzilla Platform on NowInAndroid, revealing where each tool falls short.",
+      "url": "https://medium.com/kotzilla/going-beyond-firebase-performance-monitoring-for-android-and-kotlin-multiplatform-with-kotzilla-c12bebc0593b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Switching a Million Lines of Code from Java Threads to Kotlin Coroutines by Rewriting Three Files",
+      "summary": "Adrian Blanco explains how rewriting three core files migrated a million-line Android codebase from Java threads to coroutines overnight.",
+      "url": "https://medium.com/proandroiddev/switching-a-million-lines-of-code-from-java-threads-to-kotlin-coroutines-by-rewriting-three-files-6ba428bf8566",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understand Compose in 3 minutes",
+      "summary": "Marcin Moskała explains how Jetpack Compose renders UI under the hood, tracing everything through modifier nodes, layout phases, and recomposition.",
+      "url": "https://kt.academy/article/compose_understand",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Screenshot Detection Works on Android",
+      "summary": "Edward Harker explains how Android screenshot detection works, comparing the Android 14 callback API with the legacy MediaStore approach.",
+      "url": "https://edwardharker.com/2026/07/01/how-screenshot-detection-works-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ShizuCallRecorder",
+      "summary": "A non-root FOSS call recorder for Android that uses Shizuku to record both sides of phone calls.",
+      "url": "https://github.com/kitsumed/ShizuCallRecorder",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "OpenHearing",
+      "summary": "An open-source Android app that provides real-time hearing assistance and personalized amplification profiles, working with any earbuds, no root required.",
+      "url": "https://github.com/HMAKT99/OpenHearing",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Eclipsa Video: HDR Review",
+      "summary": "Google announces Eclipsa Video, a new open HDR standard built into Android 17 for consistent video rendering across all displays.",
+      "url": "http://android-developers.googleblog.com/2026/06/eclipsa-video-hdr-review.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Notebook Sunset",
+      "summary": "JetBrains announces Kotlin Notebook will be sunset in IntelliJ IDEA 2026.2, moving to open-source community maintenance.",
+      "url": "https://blog.jetbrains.com/idea/2026/06/kotlin-notebook-sunset/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Comes to BlueJ",
+      "summary": "JetBrains announces Kotlin support in BlueJ, a popular introductory OOP teaching environment used by over 25 million learners.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/07/kotlin-comes-to-bluej/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kodee's Kotlin Roundup: Kotlin Turns 15, Kotlin 2.4.0, and the Kotlin Toolchain",
+      "summary": "JetBrains rounds up Kotlin's 15th anniversary, the Kotlin 2.4.0 release, Kotlin Toolchain 0.11, and Koog 1.0.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/06/kodees-kotlin-roundup-kotlin-turns-15-kotlin-2-4-0-and-the-kotlin-toolchain/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "In Conversation With the Golden Kodee Winners",
+      "summary": "JetBrains interviews the five Golden Kodee Community Award winners from KotlinConf 2026 on their contributions to the Kotlin ecosystem.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/07/in-conversation-with-the-golden-kodee-winners/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Develop faster with Android Studio, AI and skills",
+      "summary": "Simona Milanovic demonstrates Android Studio's new AI features and Skills for faster app development, migration, and maintenance.",
+      "url": "https://www.youtube.com/watch?v=SpiSeSzfNW4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What EXCEPTIONAL Onboarding Actually Does - Building Successful Apps",
+      "summary": "Philipp Lackner covers how to design effective onboarding flows, from welcome screens to tutorial-style experiences.",
+      "url": "https://www.youtube.com/watch?v=kouFJkcLKAQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Say Goodbye to Callbacks",
+      "summary": "Dave Leeds shows how to convert callback-based libraries into coroutines using a thin adapter layer.",
+      "url": "https://www.youtube.com/watch?v=Ii3wItuz1Po",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building Robust Applications with Testing - Android Developers Office Hours",
+      "summary": "Android Developers Office Hours covers how testing can improve app robustness and reliability.",
+      "url": "https://www.youtube.com/watch?v=k3IldXfcDKc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's New in Compose Multiplatform",
+      "summary": "Kotlin by JetBrains covers what's new in Compose Multiplatform, including iOS rendering, Web features, and developer experience improvements.",
+      "url": "https://www.youtube.com/watch?v=djrt5zsATtM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Sony's KMP Journey: Scaling BLE & Hardware with Kotlin Multiplatform",
+      "summary": "Sergio Carrilho recounts Sony's 6-year journey using KMP and Compose Multiplatform to ship a BLE-driven app for millions of devices.",
+      "url": "https://www.youtube.com/watch?v=VVf6txPZk3Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build intelligent experience: Deep dive into AppFunctions (I/O Connect '26)",
+      "summary": "Ben Weiss and Jolanda Verhoef deep dive into AppFunctions for building agentic Android experiences with AI assistants.",
+      "url": "https://www.youtube.com/watch?v=qtQMH8RBYIo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Creative video editing with Jetpack Media3 and Gemini",
+      "summary": "Kristina Simakova and Shahd AbuDaghash demonstrate combining Gemini API and Jetpack Media3 to automate creative video editing on Android.",
+      "url": "https://www.youtube.com/watch?v=UnDvXh7l85Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build 3D Experiences Using Jetpack XR (I/O Connect '26)",
+      "summary": "Dereck Bridié covers the basics of Android XR development, including spatial layouts, 3D models, and spatial video.",
+      "url": "https://www.youtube.com/watch?v=OfgKsdp84hs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Optimize your app performance for the next generation of Android (I/O Connect '26)",
+      "summary": "Android Developers covers memory management, app footprint optimization, and startup improvements ahead of Android 17's stricter memory limits.",
+      "url": "https://www.youtube.com/watch?v=4BlGtrTeCMU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build adaptive apps with Compose's new APIs (I/O Connect '26)",
+      "summary": "Rob Orgiu covers Compose's new Grid, FlexBox, and MediaQuery APIs for building adaptive UIs across form factors.",
+      "url": "https://www.youtube.com/watch?v=RyO2H1VbqdM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build for the wrist, the road, and the remote with Jetpack Compose and Gemini",
+      "summary": "Android Developers covers building tailored experiences for Wear OS, Android TV, and Auto using Jetpack Compose and Gemini.",
+      "url": "https://www.youtube.com/watch?v=ZtVQGkUKNAk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "A First Look at the Kotlin Ecosystem Plugin for Declarative Gradle",
+      "summary": "Kotlin by JetBrains previews the Kotlin Ecosystem Plugin for Declarative Gradle, showing how it simplifies Kotlin Multiplatform builds.",
+      "url": "https://www.youtube.com/watch?v=25Ngfn9Bhqc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Effective Kotlin Item 2 — Eliminate critical sections",
+      "summary": "Marcin Moskała covers why eliminating critical sections leads to safer, more maintainable concurrent Kotlin code.",
+      "url": "https://youtu.be/aK_UjKLW6dQ",
+      "sponsored": false
+    }
+  ]
+}

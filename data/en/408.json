@@ -1,0 +1,189 @@
+{
+  "number": 408,
+  "date": "2020-04-05",
+  "href": "/issues/issue-408",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons: Mail",
+      "summary": "The animation that Mark Allison works on this time is a mail icon where the flap of the envelope opens, and a page inside the envelope appears.",
+      "url": "https://blog.stylingandroid.com/animatedicons-mail/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App Standby Buckets In Android",
+      "summary": "Deepanshu describes a new feature introduced in Android 9 for better battery(power) management called App Standby Buckets.",
+      "url": "https://medium.com/mindorks/app-standby-buckets-in-android-ada2d2929350",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Deploy Android Chat In Hours With Stream",
+      "summary": "Learn how easy it is to use Stream's Android Java & Kotlin chat SDK. Build real-time chat for Android in hours not months. Start a free trial now and try out Stream's chat API and SDK Components. See why Stream powers the feeds and chat for over 500 million end-users.",
+      "url": "https://getstream.io/tutorials/android-chat/?utm_campaign=android_weekly&utm_medium=promoted_newsletter&utm_source=androidweekly_promoted#java",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Kotlin/Native - Part 1",
+      "summary": "In this blog series, Jamie Lee explores Kotlin/Native in-depth: What it is, what it can do, and what it can’t.",
+      "url": "https://www.bignerdranch.com/blog/exploring-kotlin-native-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Road-Snapped GPS Accuracy for your Android App",
+      "summary": "PathSense TruePath snaps GPS locations to the curvature of the roads, on the phone, in real time. Privacy: No data leaves the phone. No need for Google Roads API. Try the SDK for FREE in your own app today!",
+      "url": "https://pathsense.com/android-truepath.html?utm_source=androidweekly&utm_medium=email&utm_content=android_truepath",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Orientation, Spanning and Insets",
+      "summary": "Meir Ben Itay discusses how your Android application will behave on the Surface Duo.",
+      "url": "https://devblogs.microsoft.com/surface-duo/orientation-spanning-and-insets/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack ViewModel initialization",
+      "summary": "Bevan Steele shows how using ViewModels in Android Jetpack is an awesome approach for decoupling business logic from Activities/Fragments, and is extremely easy to get started with.",
+      "url": "https://www.rockandnull.com/jetpack-viewmodel-initialization/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Multi-Module & Dagger: a real use case",
+      "summary": "Julián Ezequiel Picó explains, step by step, how to use Dagger to integrate different modules dependencies in your project.",
+      "url": "https://proandroiddev.com/android-multi-module-dagger-a-real-use-case-step-by-step-bbc03500f2f9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android: Error handling in Clean Architecture",
+      "summary": "When you're building an app using Clean Architecture patterns, how do you propagate errors between the layers? Duy Phạm shares an example of how to do this.",
+      "url": "https://proandroiddev.com/android-error-handling-in-clean-architecture-844a7fc0dc03",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How To Write Use Cases (Interactors) in Kotlin",
+      "summary": "Use case classes, also known as interactors, are probably the most recognizable aspect of “Clean Architecture” school of thought. Vasiliy describes how you can implement use cases in Kotlin.",
+      "url": "https://www.techyourchance.com/how-to-use-case-interactor-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Surviving Configuration Change with ViewModel",
+      "summary": "In this article, Charles Muchene traces how the ViewModel is created and survives configuration change.",
+      "url": "https://charlesmuchene.hashnode.dev/surviving-configuration-change-viewmodel-ck8cyte8u00nfxes1o6s76r1m",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Layout Inspector",
+      "summary": "Android Studio 4.0 comes with an updated Layout Inspector that lets you debug your Android app UI. Murat Yener walks through all its features and how it can be useful.",
+      "url": "https://medium.com/androiddevelopers/layout-inspector-1f8d446d048",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger code generation cheat sheets",
+      "summary": "Have you ever wondered what Dagger does under the hood? Manuel Vivo shares a set of cheat sheets that describe what all that generated Dagger code means.",
+      "url": "https://medium.com/androiddevelopers/dagger-code-generation-cheat-sheets-6b4fa2da4e7a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Taming File Storage on Android — Part 2",
+      "summary": "Luka Kordić wraps up this series describing the intricacies of file storage on more current versions of Android.",
+      "url": "https://cobe.tech/blog/post/taming-file-storage-on-android-part2?fbclid=IwAR0NsfEiMuY4X-rNJUj0cEr7JQvp9xlEDBayF_tzUazjKRo6J4SoFlWoqyA",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Merge adapters sequentially with MergeAdapter",
+      "summary": "Florina Muntenescu introduces MergeAdapter, a new class which enables you to sequentially combine multiple adapters to be displayed in a single RecyclerView.",
+      "url": "https://medium.com/androiddevelopers/merge-adapters-sequentially-with-mergeadapter-294d2942127a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fixing serialization of Kotlin objects once and for all",
+      "summary": "This article by Andrei Shikov goes through the implementation of a compiler plugin to auto-generate \"readResolve\" method to each object implementing java.io.Serializable.",
+      "url": "https://badootech.badoo.com/fixing-serialization-of-kotlin-objects-once-and-for-all-95886fddba7a",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "The Bosch eBike / COBI.Bike Software Team is looking for a passionate & experienced Android Developer who is enthusiastic about connected mobility and hungry to take on development responsibilities on a new app at our rapidly growing start-up.",
+      "url": "https://cobibike.recruitee.com/o/senior-android-developer-fmx-frankfurt-am-main",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android at Fabulous, Material Design Winner",
+      "summary": "Join Fabulous, Best App Finalist in Google Play Awards, and contribute to positively impact people lives through behavioral change techniques.",
+      "url": "https://blog.thefabulous.co/jobs-opening/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FloorPlan",
+      "summary": "Translate Room schemas to Database Markup Language (DBML).",
+      "url": "https://github.com/julioz/FloorPlan",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "chip-navigation-bar",
+      "summary": "A navigation bar widget inspired on Google Bottom Navigation mixed with Chips component.",
+      "url": "https://github.com/ismaeldivita/chip-navigation-bar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PowerPermission",
+      "summary": "PowerPermission is a library to simplify process of demanding RuntimePermission.",
+      "url": "https://github.com/underwindfall/PowerPermission",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Meet the finalists of the Google Play Indie Games Festival",
+      "summary": "Check out the list of finalists in 2020’s Google Play Indie Games Festival",
+      "url": "https://android-developers.googleblog.com/2020/03/meet-finalists-of-google-play-indie.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AoG Pro Tips: Share your Action",
+      "summary": "On this episode of AoG Pro Tips, we will learn about how you can leverage action links to increase discoverability of your action to more users with Jessica Dene Earley-Cha",
+      "url": "https://www.youtube.com/watch?v=489HeFLy8D0&list=PLOU2XLYxmsIJaFhu4mKg3LgUpsrxnr1Y-&index=8&linkId=85525075",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Extend your Android app to the Google Assistant",
+      "summary": "Meet Eliza Camberogiannis, a GDE for the Google Assistant. Eliza is a passionate Android developer who just recently joined the Google Developer Experts team. In this episode, we’ll learn how to extend your Android app to the Google Assistant.",
+      "url": "http://actionsongoogle.googledevelopers.libsynpro.com/extend-your-android-app-to-the-google-assistant?linkId=85540480",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Audio Podcast",
+      "summary": "In this first ever full-remote episode, Tor and Chet discuss audio programming with Don Turner from the Android DevRel team, and Phil Burk from the Android Audio Framework team",
+      "url": "https://androidbackstage.blogspot.com/2020/04/episode-135-audio-podcast.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Inline functions - Kotlin Vocabulary",
+      "summary": "See what happens when you pass lambda functions as parameters, what inline does under the hood, and what you should be aware of when working with inline functions",
+      "url": "https://www.youtube.com/watch?v=wAQCs8-a6mg&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

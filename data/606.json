@@ -1,0 +1,196 @@
+{
+  "number": 606,
+  "date": "2024-01-21",
+  "href": "/issues/issue-606",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升單元測試效能",
+      "summary": "本文介紹如何檢視現有測試設定，設計出停用多餘 Gradle 任務的「精簡版」設定，縮短單元測試的編譯時間。",
+      "url": "https://medium.com/@mega-blog/improving-unit-test-performance-in-mega-android-bc9bb650d907",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "【新書】電子書：判定 ANR 優先順序並解決問題的 5 種方法",
+      "summary": "行動開發工程師需要更好的方法來處理 ANR。下載這本電子書，了解如何精準偵測 ANR，在影響使用者前迅速解決問題。",
+      "url": "https://get.embrace.io/prioritize-resolve-anrs/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-01-21-2024",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "更有效率的雜湊表：第 1 部分",
+      "summary": "Romain Guy 探討如何針對 Jetpack Compose 這類講求效能與效率的函式庫，進一步最佳化 HashMap。",
+      "url": "https://www.romainguy.dev/posts/2024/a-better-hashmap/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Gradle 8.5 與 JDK 21 建置 nowinandroid",
+      "summary": "Iñaki Villar 檢視 Gradle 8.5 帶來的建置速度提升。這個版本完整支援在 Java 21 上編譯、測試與執行程式。",
+      "url": "https://dev.to/cdsap/nowinandroid-builds-with-gradle-85-and-jdk-21-7fp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升日常開發效率：Android Studio 中 4 個較少人知道的工具",
+      "summary": "Hadi Dortaj 介紹 Android Studio 與 IntelliJ IDEA 編輯器中 4 個實用卻較少人知道的工具。",
+      "url": "https://proandroiddev.com/level-up-your-daily-coding-unveiling-four-lesser-known-tools-in-android-studio-df58f152de62",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose：在 Composable 畫面中隱式傳遞資料",
+      "summary": "Saqib 示範如何用 CompositionLocal 在 Composable 之間隱式傳遞資料。",
+      "url": "https://proandroiddev.com/jetpack-compose-passing-data-implicitly-in-ui-tree-73d88b7559c3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Cast 有哪些新功能？",
+      "summary": "Google 宣布推出新功能，讓 Android 上的投放體驗更順暢。",
+      "url": "https://android-developers.googleblog.com/2024/01/whats-new-with-google-cast.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Gemini 為應用程式加入生成式 AI",
+      "summary": "Jay Whitsitt 示範如何在應用程式中整合針對特定用途設計的機器學習功能，過程比以往更簡單。",
+      "url": "https://medium.com/firebase-developers/unlock-the-power-of-generative-ai-in-your-applications-with-gemini-3117a64fbd5e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 CI 上將 Baseline Profile 流程端到端自動化",
+      "summary": "持續更新 Baseline Profile 只完成了一半，還得確認它能如預期運作。Sagar Viradiya 示範如何將整個流程自動化。",
+      "url": "https://medium.com/google-developer-experts/automating-baseline-profile-end-to-end-on-ci-fc11f8389c0b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 A/B 測試讓應用程式收益最大化",
+      "summary": "Annyce Davis 說明為什麼每次調整應用程式的使用體驗時，都應透過 A/B 測試檢驗原先的假設是否成立。",
+      "url": "https://annycedavis.com/2024/01/how-to-use-a-b-tests-to-maximize-your-apps-revenue.html?utm_source=rss&utm_medium=rss&utm_campaign=how-to-use-a-b-tests-to-maximize-your-apps-revenue",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Health Connect 第 2 部分：讀寫資料",
+      "summary": "Eevis Panula 延續本系列，這次探討如何透過 Health Connect 讀寫資料。",
+      "url": "https://eevis.codes/blog/2024-01-19/exploring-health-connect-pt-2-reading-and-writing-data/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 14 的分享面板加入自訂動作",
+      "summary": "Joe Birch 介紹自訂動作，並示範如何將這些動作加入自己的分享面板。",
+      "url": "https://joebirch.co/android/adding-custom-actions-to-share-sheets-in-android-14/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Maestro 除了自動化測試還能做什麼？",
+      "summary": "Dennis Bordet 示範如何在開發過程中，用 Maestro 檢查應用程式最深層的畫面。",
+      "url": "https://www.bam.tech/article/unlocking-new-possibilities-with-maestro-beyond-automated-testing",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "布林中綴函式與短路求值",
+      "summary": "Donovan LaDuke 比較 Kotlin 中兩種布林運算方式，說明兩者的相似之處與一項關鍵差異。",
+      "url": "https://dladukedev.com/articles/028_boolean_infix_ops/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "密封型別",
+      "summary": "Dave Leeds 在《Kotlin: An Illustrated Guide》第 16 章介紹密封型別，說明密封類別與密封介面的核心概念。",
+      "url": "https://typealias.com/start/kotlin-sealed-types/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose：Android 開發者學習路線圖第 5 部分",
+      "summary": "Jaewoong 探討 Compose UI、State、Side-effects、CompositionLocal 等 Jetpack Compose 核心要素，以及遷移至 Compose 的策略。",
+      "url": "https://getstream.io/blog/android-developer-roadmap-part-5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "動手寫自己的依賴注入函式庫",
+      "summary": "Pierre-Yves Ricau 解析 DI 函式庫的內部運作原理。",
+      "url": "https://blog.p-y.wtf/diy-your-own-dependency-injection-library",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Google Play 支援現金遊戲的新做法",
+      "summary": "根據試辦經驗及使用者與開發者的正面回饋，Google Play 今年將開始支援更多現金遊戲（RMG）應用程式，涵蓋現行發照制度尚未納入的遊戲類型與業者。",
+      "url": "https://android-developers.googleblog.com/2024/01/a-new-approach-to-real-money-games-on-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "這家獨立遊戲工作室如何在 Google Play 推出首款遊戲",
+      "summary": "認識獨立遊戲開發者 Geoffrey Mugford 與 Samuli Pietikainen。",
+      "url": "https://android-developers.googleblog.com/2024/01/how-this-indie-game-studio-launched-their-first-game-on-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "設定 Gradle Version Catalog 與 Ktor 路由入門",
+      "summary": "Nate Ebel 示範如何設定 Gradle Version Catalog 來管理 Gradle 依賴項目，再帶你認識 Ktor 路由的基礎用法。",
+      "url": "https://www.youtube.com/watch?v=RNq0z7kald8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 中的 lateinit 與 lazy",
+      "summary": "Amit Shekhar 探討 Kotlin 中 lateinit 與 lazy 在屬性上的用法。",
+      "url": "https://www.youtube.com/watch?v=IU2ZktdM-fo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firestore 的時間點復原功能",
+      "summary": "Firestore 的時間點復原功能現已正式推出，可保護資料免受資料庫誤刪或誤寫的影響。",
+      "url": "https://www.youtube.com/watch?v=ViEnpfM19nQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "使用 Android Studio Profiler 分析應用程式效能",
+      "summary": "Philipp Lackner 示範如何使用 Android Studio Profiler 分析應用程式效能。",
+      "url": "https://www.youtube.com/watch?v=CQc-QDTmCoQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "給 Firebase 開發者的 3 個 Google Cloud 實用技巧",
+      "summary": "Frank van Puffelen 與 Martin Omander 分享最值得 Firebase 開發者掌握的 Google Cloud 技巧。",
+      "url": "https://www.youtube.com/watch?v=AX_JInDfhc0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 的 internal 可見性修飾詞",
+      "summary": "Amit Shekhar 透過範例說明 Kotlin 的 internal 可見性修飾詞。",
+      "url": "https://www.youtube.com/watch?v=wOHpuf74-cI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 的清單與詳細資料版面配置",
+      "summary": "Daniel Atitienei 簡介 Jetpack Compose 中幾種新的自適應版面配置。",
+      "url": "https://www.youtube.com/watch?v=4UCZbxyCGi0",
+      "sponsored": false
+    }
+  ]
+}

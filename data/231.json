@@ -1,0 +1,196 @@
+{
+  "number": 231,
+  "date": "2016-11-13",
+  "href": "/issues/issue-231",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "反應式 View：發生錯誤時重試",
+      "summary": "這篇短文示範如何用 RxBinding 讓 MVP 架構中的 View 完全被動。",
+      "url": "https://medium.com/xing-engineering/reactive-views-retrying-errors-a59fffbd827f#.45didaaig",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "50 個 Android Studio 技巧、訣竅與資源",
+      "summary": "這份清單彙整實用的 Android Studio 操作訣竅、快捷鍵與資源，幫你提升整體開發效率與工作表現。",
+      "url": "https://medium.com/@mmbialas/50-android-studio-tips-tricks-resources-you-should-be-familiar-with-as-an-android-developer-af86e7cf56d2#.m1avg1bsm",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "BottomNavigationView",
+      "summary": "新版本加入了 BottomNavigationView 元件，讓開發者輕鬆實作 Material Design Guidelines 新增的底部導覽列模式。Mark Allison 帶你認識這個新元件。",
+      "url": "https://blog.stylingandroid.com/bottomnavigationview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發者必知的應用程式追蹤概念",
+      "summary": "無論已經推出行動應用程式，還是正準備開發，都別忽略行動分析，以及背後的應用程式追蹤流程。",
+      "url": "https://medium.com/@sergii/the-key-concepts-of-app-tracking-for-developers-a11bebf1e65e#.mhdpwt9x9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼開發 Android 一定要試試 Kotlin？",
+      "summary": "快速介紹 Kotlin 的幾項特色，看看它為什麼比 Java 更好用。",
+      "url": "https://medium.com/@amitshekhar/why-you-must-try-kotlin-for-android-development-e14d00c8084b#.i677kd5qs",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 實作篩選動畫",
+      "summary": "這個搜尋介面概念融合了 Quora 與 LinkedIn 的特色。本文概述如何用 Kotlin 實作其中的篩選動畫。",
+      "url": "https://yalantis.com/blog/develop-filter-animation-kotlin-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "依賴注入 101：第 3 部分",
+      "summary": "Roberto Orgiu 深入探討 Dagger 2 的 Scopes、Components 與 Subcomponents。",
+      "url": "https://medium.com/di-101/di-101-part-3-f0136e67db8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 2 如何協助撰寫 Android Espresso 測試",
+      "summary": "本文說明如何在 Android 測試中使用 Dagger 2，以及它如何協助撰寫 Espresso 測試。",
+      "url": "http://www.ottodroid.net/?p=514",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搞懂參照在 Android 和 Java 中如何運作",
+      "summary": "如果你從未在 Android 應用程式用過 WeakReference，可以看看 GDE Enrique López Mañas 的這篇文章。",
+      "url": "https://medium.com/google-developer-experts/finally-understanding-how-references-work-in-android-and-java-26a0d9c92f83#.g3gl6o7r7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MVVM + RxJava 實作心得",
+      "summary": "MVVM 搭配 RxJava 很適合用來設計應用程式架構。Lucia Payo 以親身遇到的情境，分享兩個具體問題及其解法。",
+      "url": "https://medium.com/upday-devs/mvvm-rxjava-learnings-1819423f9592",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 TIF Companion Library 為應用程式加入電視頻道",
+      "summary": "Android TV 的 TV Input Framework（TIF）讓第三方應用程式開發者能用各種類型的線性媒體，輕鬆建立自己的電視頻道。",
+      "url": "http://android-developers.blogspot.com/2016/11/adding-tv-channels-to-your-app-with-the-tif-companion-library.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MediaSessionCompat 在 Android 實作背景音訊",
+      "summary": "認識 Android 支援函式庫中的 MediaSessionCompat，並學習如何用它為使用者建立能在背景正常播放音訊的服務。",
+      "url": "https://code.tutsplus.com/tutorials/background-audio-in-android-with-mediasessioncompat--cms-27030",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild：輕鬆實現持續整合與交付",
+      "summary": "Buddybuild 是行動應用程式的持續整合與部署平台，幾分鐘就能完成設定。透過我們的 SDK，你可以輕鬆即時取得使用者意見與當機報告，專心打造大家喜愛的應用程式。",
+      "url": "https://buddybuild.com/?ref=androidweekly1023",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "一份申請，4,000+ 個機會：試試 Hired",
+      "summary": "正在找下一份理想的 Android 工作嗎？透過 Hired 接觸 4,000+ 家創新企業，它們都在尋找下一位 Android 好手。",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=q4-16-one-app-thousands",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Photo Editor SDK",
+      "summary": "為應用程式加入功能與風格豐富的相片編輯器，只需幾分鐘就能依需求完整自訂這套 SDK。",
+      "url": "https://www.photoeditorsdk.com",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "加入 Circle，一起打造未來的金流服務。我們讓朋友間的轉帳變得有趣、簡單又免費。Circle 正快速拓展全球業務，邀請你一起開發並改進我們獲得 Google 獎項的 Android 應用程式。",
+      "url": "https://www.circle.com/en/careers/job_20160608184006_JMIN4LRVVEKJJFIK",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FirebaseUI-Android",
+      "summary": "FirebaseUI 是 Android 開源函式庫，可將常用 UI 元件快速連接到 Realtime Database、Firebase Authentication 等 Firebase API。",
+      "url": "https://github.com/firebase/FirebaseUI-Android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "\\ChipsLayoutManager",
+      "summary": "這個自訂 RecyclerView 版面配置管理器可模擬 TextView 的 span 行為與流式版面配置，同時支援 RecyclerView 的各項功能。",
+      "url": "https://github.com/BelooS/ChipsLayoutManager",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "MOVR – Mobile Overview Report",
+      "summary": "MOVR（Mobile Overview Report）提供最新的裝置使用趨勢資料，聚焦智慧型手機、平板與功能型手機。資料取樣自內部來源，每月平均超過 10 億次點擊。",
+      "url": "https://www.scientiamobile.com/page/movr-mobile-overview-report",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.3 Canary 版已推出",
+      "summary": "Google 已在 Canary 頻道發布 Android Studio 2.3。這是 Android Studio 下一個主要版本的早期預覽版，修正了大量錯誤，並加入幾項新功能。",
+      "url": "http://tools.android.com/recent/androidstudio23canaryavailable",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "RemoDB",
+      "summary": "RemoDB 免費支援 MySQL、Microsoft SQL、PostgreSQL 和 Sybase AES 資料庫伺服器，並提供多種工具和快捷操作。",
+      "url": "https://play.google.com/store/apps/details?id=com.kriskast.remotedb",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "約 10 分鐘學會 10 個 Kotlin 技巧",
+      "summary": "Kotlin 的主要優點和功能很吸引人，也容易上手，但不少貼心的小細節較難發現。這場演講以實際案例介紹講者最喜歡的 10 個技巧。",
+      "url": "https://www.youtube.com/watch?v=YKzUbeUtTak",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 58：快速設定",
+      "summary": "本集 Chet 和 Tor 訪問 System UI 團隊的 Jason Monk，聊聊他參與開發的 Quick Settings、Quick Settings 圖塊和 System UI Tuner 等功能。",
+      "url": "http://androidbackstage.blogspot.com/2016/11/episode-58-quick-settings.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Mockito 讓測試更輕鬆",
+      "summary": "Jeroen Mols 的演講介紹如何用 Mockito 撰寫測試。",
+      "url": "https://www.youtube.com/watch?v=DJDBl0vURD4&t=6s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Linty Fresh：如何建立自訂 Lint 檢查",
+      "summary": "想撰寫專用的 Lint 檢查，或好奇 Lint 檢查如何運作嗎？這場演講將深入介紹 Lint，解答這些問題。",
+      "url": "https://realm.io/news/360andev-matthew-compton-linty-fresh-java-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Amanda Hill",
+      "summary": "Huyen 訪問 Thoughbot 開發者 Amanda Hill，聊聊她的開源專案 Expandable RecyclerView。",
+      "url": "https://www.youtube.com/watch?v=trVw4S6f5to",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "你是程式設計騎士嗎？",
+      "summary": "還是編譯器教團的巫師？填寫 State of the Developer Nation 問卷，看看哪個角色最像你。",
+      "url": "http://vmob.me/DE1Q17AndroidWeekly",
+      "sponsored": false
+    }
+  ]
+}

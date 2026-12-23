@@ -1,0 +1,168 @@
+{
+  "number": 547,
+  "date": "2022-12-04",
+  "href": "/issues/issue-547",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly x Mastodon",
+      "summary": "We followed thousands of Android developers to the Android dev Mastodon server. So if you are on Mastodon, say hello 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Transitive dependencies and Play Store violations",
+      "summary": "If you've ever received a Google Play policy violation email, it might be due to some unexpected library dependencies. Bevan Steele shows how to track down these issues.",
+      "url": "https://www.rockandnull.com/android-gradle-dependencies/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How To Use OWASP MASVS For Better Mobile AppSec",
+      "summary": "Download Guardsquare’s guide to the OWASP Mobile Application Security Verification Standard (MASVS). You’ll learn how to correctly read MASVS’s Mobile AppSec Model, get a breakdown of the framework’s eight security categories, and know what to look for when buying security tools.",
+      "url": "https://www.guardsquare.com/owasp-masvs-better-protection-mobile-app?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=demand",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose — When should I use derivedStateOf?",
+      "summary": "Ben Trengrove answers the question of where and when is the correct place to use the derivedStateOf API in Jetpack Compose.",
+      "url": "https://medium.com/androiddevelopers/jetpack-compose-when-should-i-use-derivedstateof-63ce7954c11b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A few Kotlin constructs",
+      "summary": "Kaushik Gopal wrote this post as a public service advisory to remind us of the significance of several important Kotlin language constructs.",
+      "url": "https://kau.sh/blog/important-kotlin-constructs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Try Stream's Chat SDK for JetpackCompose today!",
+      "summary": "The tutorial shows you how to add an in-app messaging feature with just a few lines of code, as well as the flexibility and customization options of SDK.",
+      "url": "https://getstream.io/chat/sdk/compose/?utm_source=AndroidWeekly&utm_medium=Promoted_Newsletter&utm_content=Developer&utm_campaign=AndroidWeekly_September2022_ComposeChatSDK_klmh22",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines use cases",
+      "summary": "Marcin Moskała discusses Kotlin Coroutines use cases for Presentation/API/UI Layer",
+      "url": "https://kt.academy/article/cc-use-cases-presentation-layer",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Background restrictions in Android",
+      "summary": "Kirill Rozov examines how the requirements for background processes changed with each new version of Android.",
+      "url": "https://medium.com/its-tinkoff/android-background-restrictions-b63e73fe508",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Baseline Profiles & GitHub Actions",
+      "summary": "Victor Oliveira writes about Macrobenchmark, Baseline Profiles, and GitHub Actions.",
+      "url": "https://levelup.gitconnected.com/baseline-profiles-github-actions-ce8bc6858bb3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "My life after `afterEvaluate {}`",
+      "summary": "If you're writing Gradle build scripts, chances are you have already used afterEvaluate. Martin Bonnin shares why this should be the last resort solution",
+      "url": "https://blog.mbonnin.net/my-life-after-afterevaluate",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio's \"I'm Feeling Lucky\" Button",
+      "summary": "Zac Sweers' quick tip on why you shouldn't click Android Studio's misleading \"Make project\" button.",
+      "url": "https://www.zacsweers.dev/android-studios-im-feeling-lucky-button/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Memory Safe Languages in Android 13",
+      "summary": "On Android, we’re now seeing a significant drop in memory safety vulnerabilities and an associated drop in the severity of our vulnerabilities. Read on to find out how this was achieved.",
+      "url": "https://security.googleblog.com/2022/12/memory-safe-languages-in-android-13.html",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "The 24-hour Clock Design Challenge",
+      "summary": "Here's some insight into design and research to create an accessible and user-friendly time picker for Material Design.",
+      "url": "https://material.io/blog/24-hour-clock-design-research",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Circuit",
+      "summary": "Circuit is a simple, lightweight, and extensible framework for building Kotlin applications that’s Compose from the ground up.",
+      "url": "https://slackhq.github.io/circuit/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Room Database - Introduction and Setup",
+      "summary": "Charfaoui Younes demonstrates the basic features of Room Library, starting with the setup.",
+      "url": "https://www.youtube.com/watch?v=wJWmvBnCszA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Creating Flows from Scratch with Flow Builders",
+      "summary": "In this lecture, Lukas Lechner shows how to create new flows from scratch by using one of the many available flow builders",
+      "url": "https://www.youtube.com/watch?v=72lYbTVlbmI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to do screenshot tests on Android",
+      "summary": "In this episode, John Rodriguez from CashApp shows how to use Paparazzi, the new screenshot testing lib by Square",
+      "url": "https://www.youtube.com/watch?v=pyQqyvz5I84",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Feature flagging with Remote Config and Google Analytics",
+      "summary": "Andrea Wu shows you how to use Firebase Remote Config and Google Analytics to confidently roll out features using feature flagging.",
+      "url": "https://www.youtube.com/watch?v=23T9SGLcDsM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Require PR Reviews with CODEOWNERS",
+      "summary": "In this short episode, Donn talks about the CODEOWNERS file and how it can help you ensure teams review the code that they are responsible for before merging.",
+      "url": "https://fragmentedpodcast.com/episodes/239/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Advent of Code 2022 in Kotlin",
+      "summary": "Playlist of all the Advent of Code challenges for this year.",
+      "url": "https://www.youtube.com/playlist?list=PLlFc5cFwUnmwxQlKf8uWp-la8BVSTH47J",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Weird and Ambitious Multiplatform Things",
+      "summary": "In this episode of ATOM (A Touch of Multiplatform), listen to Jake Wharton and Jesse Wilson from Cash App discuss “weird and ambitious multiplatform things.”",
+      "url": "https://www.youtube.com/watch?v=R2HAxIYhcBE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Parallel Functional Programming with Java, Android, and Spring WebFlux",
+      "summary": "If you'd like to how to program backpressure-aware publishers and subscribers in RxJava, as well as how to apply RxJava backpressure strategies check out Douglas Craig Schmidt's recent videos in this playlist.",
+      "url": "https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4sVQVC39gwaXByHiV08Zb3",
+      "sponsored": false
+    }
+  ]
+}

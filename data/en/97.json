@@ -1,0 +1,182 @@
+{
+  "number": 97,
+  "date": "2014-04-13",
+  "href": "/issues/issue-97",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bluetooth LE – Part 1",
+      "summary": "Mark Allison is starting a new series on how to program Bluetooth LE on Android. This article has just a little code but gives you a great overview and background about the technology.",
+      "url": "http://blog.stylingandroid.com/archives/2394",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Handling bundles in activities and fragments",
+      "summary": "This article explains how bundles are used with activities or fragments.",
+      "url": "http://blog.petrnohejl.cz/handling-bundles-in-activities-and-fragments",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Wait for It…a Deep Dive in Espresso's Idling Resources",
+      "summary": "Here's anarticle on how you can tell Espresso to wait for an async computation to finish before performing any actions on a View.",
+      "url": "http://stefanodacchille.github.io/blog/2014/04/05/wait-for-it/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Generating preloaded sqlite data",
+      "summary": "This article shows how to prepare a pre-built sqlite file, ship it along with your app and load it the first time the db is opened",
+      "url": "http://mytechaddiction.blogspot.com/2014/04/preloading-localized-data-in-sqllte.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Integrating an Android Github repo with Travis CI",
+      "summary": "Gabriele Mariotti shows how you can build your Android library on GitHub using Travis continuous integration services.",
+      "url": "http://gmariotti.blogspot.com/2014/04/integrating-android-github-repo-with.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Better VideoView loading indicator",
+      "summary": "Arne Stockmans shows a better way to show a loading indicator while waiting for a video to start streaming from a remote server.",
+      "url": "https://plus.google.com/+ArneStockmans/posts/FFE8PrWiPyq",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Handling bundles in activities and fragments",
+      "summary": "Here are some nice techniques for passing initialization data among activities and fragments.",
+      "url": "http://blog.petrnohejl.cz/handling-bundles-in-activities-and-fragments",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Protip: Syntax highlighting everyw",
+      "summary": "Here's a tip from Lisa Wray to help copy code with syntax highlighting.",
+      "url": "https://plus.google.com/106183159594179737258/posts/3qnJm8fYFVP",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Defining Custom Pre/Post-Processing Tasks in Gradle",
+      "summary": "At Crashlytics, we're passionate about building the most powerful crash reporting solution. With Ant & Maven, our build tools automatically manage ProGuard mapping files -- telling you the exact line of code that causes your app to crash. See how we integrated Gradle & made it just as easy to use!",
+      "url": "http://www.crashlytics.com/blog/defining-custom-pre-and-post-processing-tasks-in-gradle/?utm_source=sponsor&utm_medium=androidweekly&utm_campaign=androidweekly_4.13.2014&utm_content=article_link",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Android Popup & Dialog UI",
+      "summary": "Here's an article with a collection of screenshots which examining the various approaches to popup dialogs in Android.",
+      "url": "https://medium.com/thoughts-and-words/4a172c2c5428",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "A Look at Avatars in Google Play App",
+      "summary": "Kirill Grouchnikov from the Google Play team dissects the decisions and development that went into the new Google Play social sharing.",
+      "url": "https://plus.google.com/+KirillGrouchnikov/posts/NXtHdD39Dhj",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Sr. Android Engineer @ Etsy",
+      "summary": "Etsy is seeking Senior Android Engineers to join a small, collaborative team that’s responsible for the end-to-end development of our Android apps for smartphones and tablets — supporting our long-term vision of bringing Etsy to every mobile device. This full-time position is based in Brooklyn, NY.",
+      "url": "http://etsy.me/1kK223n",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Infinite ListView",
+      "summary": "DobLis is an Open Source Android library that provides to ListView adding ProgressBar (or any view) to the footer of ListView to be shown in loading more, and callback that is called when reaching last item in ListView.",
+      "url": "https://github.com/bilalsammour/DobList",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Bluetooth SPP Library",
+      "summary": "This library includes all important methods for serial port profile on bluetooth communication. It has built-in bluetooth device list.",
+      "url": "https://github.com/akexorcist/Android-BluetoothSPPLibrary",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ChromaHashView",
+      "summary": "Chroma-Hash is a concept for visualizing secure text input using ambient color bars. Password entry can be frustrating, especially with long or difficult passwords.",
+      "url": "https://github.com/MichaelEvans/ChromaHashView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GmailLikePullToRefresh",
+      "summary": "What can we say more: It's a Gmail like pull to refresh implementation.",
+      "url": "https://github.com/learnNcode/GmailLikePullToRefresh",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RefreshMenuItem",
+      "summary": "Menu item to show an indeterminate progress in the Android ActionBar.",
+      "url": "https://github.com/nicolasjafelle/RefreshMenuItem",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "StartPointSeekBar",
+      "summary": "StartPointSeekBar is a custom view for the Android platform that makes it possible to have a SeekBar to have custom start point.",
+      "url": "https://github.com/vashisthg/StartPointSeekBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "UpdateChecker",
+      "summary": "Increase your app's updates by showing a modal dialog when an update is available.",
+      "url": "https://github.com/rampo/UpdateChecker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidStudioTemplate",
+      "summary": "A small collection of Android Studio templates for Android development.",
+      "url": "https://github.com/gabrielemariotti/AndroidStudioTemplate",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Droidcon Berlin 2014",
+      "summary": "The call for papers for droidcon Berlin 2014 is out. The motto: \"Android everywhere\". Buy a ticket and be part of this awesome event! Sebastian and Martin from Android Weekly will also be there on saturday.",
+      "url": "http://de.droidcon.com/2014/tickets",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "The Fallacy Of Android-First",
+      "summary": "A failstory on how a developer did Android first with their app. Lots of the problems are specific to their use case (SMS / MMS integration) - but nonetheless it's an interesting read if you're deciding Android or iOS first.",
+      "url": "http://techcrunch.com/2014/04/06/the-fallacy-of-android-first/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Learn how to performance tune an Android application",
+      "summary": "This presentation gives a hands on lesson on how to use all the android tools available in order to performance optimize a badly performing application.",
+      "url": "http://youtu.be/rjSwjYSBma4",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "AnDevCon Boston",
+      "summary": "AnDevCon, May 27-30 in Boston, is the world's top Android apps event. Free expo. Use code ANDROID for $200 discount",
+      "url": "http://andevcon.com",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Developer Economics 10-minute survey",
+      "summary": "VisionMobile has launched a new app developer survey and is looking into opportunities and challenges in the app market. The results of the survey will be available as a free research report in July, while respondents can win great prizes, including an iPhone 5s, a Galaxy S5, a Sphero, a Lego Mindstorm robot, a Raspberry Pi Ultimate Starter Ki, a Das Keyboard - and more!",
+      "url": "http://www.vmob.me/DE3Q14AndroidWeekly",
+      "sponsored": false
+    }
+  ]
+}

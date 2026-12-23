@@ -1,0 +1,189 @@
+{
+  "number": 632,
+  "date": "2024-07-21",
+  "href": "/issues/issue-632",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Solve Mobile Bugs Faster",
+      "summary": "Crashes, jank, and unresponsiveness in your Android app? Join us on Wednesday, July 31st to learn how to reproduce mobile issues and troubleshoot faster with a walkthrough of Session Replay for mobile.",
+      "url": "https://sentry.io/resources/solve-mobile-bugs-with-session-replay/?utm_source=androidweekly&utm_medium=paid-community&utm_campaign=replay-fy25q2-mobilereplayworkshop&utm_content=newsletter-workshop-rsvp",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Architecture related decisions in Android - Mapping",
+      "summary": "Zsolt Bertalan continues this series on Android app architecture, looking at mapping data between app layers.",
+      "url": "https://herrbert74.github.io/posts/architecture-related-decisions-mapping/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I DECLARE….DEPENDENCIESSSS!!!",
+      "summary": "Kerry Bisset writes about injecting dependencies with Koin in runtime scenarios.",
+      "url": "https://medium.com/@kerry.bisset/i-declare-dependenciessss-4dea5b396d11",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Should you set up a release manager rotation?",
+      "summary": "Mobile releases don’t have to be shouldered by a single person or small group of SMEs using hidden know-how to make the whole thing run. With adequate preparation and support, any mobile engineer (or even a PM or QA) should be able to tackle a release with the right resources in hand. Learn how and why to set up a release rotation for your own team.",
+      "url": "https://www.runway.team/blog/the-whys-and-hows-of-setting-up-a-release-manager-rotation?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=junesponsors",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Variance (in & out) in Kotlin Explained",
+      "summary": "Michal Ankiersztajn takes a look at how in and out keywords work in Kotlin.",
+      "url": "https://medium.com/@michalankiersztajn/variance-in-out-in-kotlin-explained-5adcd9308954",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutine Cancellation and Timeouts",
+      "summary": "Tanya Arora takes a look at how cancellation is a crucial feature of Kotlin coroutines for managing resources.",
+      "url": "https://proandroiddev.com/coroutine-cancellation-and-timeouts-5ad1f6c43805",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Convert Your Native Project to Kotlin Multiplatform: Why, When and How",
+      "summary": "This guide by Marcin Piekielny gives you all the information you need to move to Kotlin Multiplatform.",
+      "url": "https://proandroiddev.com/convert-your-native-project-to-kotlin-multiplatform-why-when-and-how-d1722bcaa027",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Android Jetpack Datastore in Jetpack Compose",
+      "summary": "Raheem Hameed writes about Jetpack Datastore, a new data storage solution in Android, and how to use it in a Compose application.",
+      "url": "https://proandroiddev.com/using-android-jetpack-datastore-with-jetpack-compose-6184338cf9c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How derivedStateOf works: a deep d(er)ive",
+      "summary": "Zach Klippenstein explains derivedStateOf, focusing on code, including examples from the actual Compose source.",
+      "url": "https://blog.zachklipp.com/how-derivedstateof-works-a-deep-d-er-ive/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Don't Lock the Screen Orientation! Handling Orientation in Compose",
+      "summary": "Eevis Panula covers the topic of locked orientation.",
+      "url": "https://eevis.codes/blog/2024-07-18/dont-lock-the-screen-orientation-handling-orientation-in-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Cloudy",
+      "summary": "Jetpack Compose blur effect library, which falls back onto a CPU-based implementation to support older API levels.",
+      "url": "https://github.com/skydoves/Cloudy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "composables-core",
+      "summary": "Unstyled, fully accessible Compose Multiplatform UI components that you can customize to your heart's desire.",
+      "url": "https://github.com/composablehorizons/composables-core/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KMPNotifier",
+      "summary": "Kotlin Multiplatform Push Notification Library targetting android, iOS, Desktop and Web (JS and Wasm)",
+      "url": "https://github.com/mirzemehdi/KMPNotifier",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The I/O journey continues in Bengaluru",
+      "summary": "The next stop on Google's I/O Connect tour is Bengaluru, India.",
+      "url": "https://developers.googleblog.com/en/the-io-journey-continues-in-bengaluru/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Prepare your app for the new Samsung Galaxy foldables and watches!",
+      "summary": "Google shares how you can prepare your app for Wear OS 5 and how to build adaptive apps that scale across mobile, tablets, foldables and more!",
+      "url": "https://android-developers.googleblog.com/2024/07/updates-samsung-galaxy-unpacked.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "DON'T HAVE These UseCases in your Android Code!",
+      "summary": "Charfaoui Younes explores the incorrect use of the use case pattern in your Android app.",
+      "url": "https://www.youtube.com/watch?v=6vKqt0HvngM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Micro optimizations",
+      "summary": "Tor and Romain find themselves without a guest and decide to chat about micro-optimizations and writing custom tools.",
+      "url": "https://www.youtube.com/watch?v=Z9-Z16glXRU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ViewModel + Koin in a commonMain - Compose Multiplatform",
+      "summary": "Learn more about ViewModel + Koin in KMP commonMain",
+      "url": "https://www.youtube.com/watch?v=RlctqGVYESk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Generate Executables in KMP (apk, iab, msi, dmg, deb)",
+      "summary": "Philipp Lackner shows you how to generate the relevant files to distribute your Kotlin Multiplatform app to Google Play, App Store, Windows, MacOS, and Linux.",
+      "url": "https://www.youtube.com/watch?v=rB92bASjjwg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Image Carousel In Jetpack Compose",
+      "summary": "Daniel Atitienei shows how to create an image carousel in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=TTgWyzXI0EY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to Compose Tips for Delightful UI",
+      "summary": "Intro to a new series of quick and easy Compose tips that'll make your UIs shine",
+      "url": "https://www.youtube.com/watch?v=PFdiTzd6CbI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Edge-to-edge and insets",
+      "summary": "This video will show you the three simple steps to safely handle insets to prevent content from overlapping system UI elements.",
+      "url": "https://www.youtube.com/watch?v=QRzepC9gHj4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon San Francisco 2024",
+      "summary": "Videos of all the presentations from droidcon San Francisco 2024",
+      "url": "https://www.droidcon.com/content/?filter_postyear=2024&filter_post_event_tag=droidcon_san_francisco",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Campground Pull Request",
+      "summary": "Before diving into a new feature, Kaushik Gopal asks the team to scout the parts of the codebase that will need to change. As we explore, refactor for clarity.",
+      "url": "https://kau.sh/blog/campground-pull-request/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Ktor vs. Spring Boot: 5 Key Differences for Kotlin Devs",
+      "summary": "A thorough comparison of JetBrains' Ktor with Spring Boot.",
+      "url": "https://digma.ai/ktor-vs-spring-boot-5-key-differences-for-kotlin-devs/",
+      "sponsored": false
+    }
+  ]
+}

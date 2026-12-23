@@ -1,0 +1,126 @@
+{
+  "number": 67,
+  "date": "2013-09-03",
+  "href": "/issues/issue-67",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "FragmentTransactions 與 Activity 狀態遺失",
+      "summary": "Alex Lockwood 最近發表文章，釐清 FragmentTransactions 與 Activity 狀態遺失這個長久以來讓人困惑的主題。",
+      "url": "http://www.androiddesignpatterns.com/2013/08/fragment-transaction-commit-state-loss.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "登上 Google Play 精選後會發生什麼事？",
+      "summary": "Hashnote 在 8 月初獲選登上 Google Play 的 Play Picks 專區，作者 Ryan Harter 分享了這段經歷。",
+      "url": "http://ryanharter.com/blog/2013/08/20/what-to-expect-when-being-featured-on-google-play/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "妥善處理音訊焦點",
+      "summary": "Google 開發者關係團隊的 Kristan Uccello 提醒開發者，多個應用程式都可能播放音訊，設計時應考慮它們如何彼此協調。",
+      "url": "http://android-developers.blogspot.com/2013/08/respecting-audio-focus.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讀程式碼：IntentService",
+      "summary": "Android Zeitgeist 介紹 Android 的 IntentService 類別。若背景服務需要像佇列一樣依序處理工作，繼承 IntentService 是最合適的做法。",
+      "url": "http://www.androidzeitgeist.com/2013/08/read-code-intentservice.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android Gradle 建置各自獨立的應用程式變體",
+      "summary": "Brad McManus 分享如何解決用 Gradle 建置多個應用程式變體時遇到的 ContentProvider 問題。",
+      "url": "http://brad-android.blogspot.com/2013/08/android-gradle-building-unique-build.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 遊戲開發入門第 4 篇",
+      "summary": "這是 libgdx 教學的第 4 篇，作者以 Star Guard 為藍本，製作一款 2D 平台遊戲原型。",
+      "url": "http://obviam.net/index.php/getting-started-in-android-game-development-with-libgdx-tutorial-part-4-collision-detection/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Parceler",
+      "summary": "與傳統序列化相比，Parcelable 的序列化與反序列化耗時都約為前者的 1/10。Parceler 是程式碼產生函式庫，能快速產生 Android Parcelable 所需的樣板程式碼。",
+      "url": "https://github.com/johncarl81/parceler",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MonthCalendarWidget",
+      "summary": "Roman Nurik 為 Android 4.1+ 設計了一款漂亮的月曆小工具，版面可隨尺寸調整。",
+      "url": "https://github.com/romannurik/Android-MonthCalendarWidget",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "顏色選擇器",
+      "summary": "Gabriele Mariotti 整理了一份完整的 Android 顏色選擇器函式庫清單。",
+      "url": "http://gmariotti.blogspot.de/2013/08/color-pickers-from-google.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "StyledDialogs for Android",
+      "summary": "我們曾在第 64 期介紹這個函式庫。這次它迎來重大更新，所以再次介紹。它讓對話方塊的樣式設定與使用都變得很簡單。",
+      "url": "https://github.com/inmite/android-styled-dialogs",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 的 Markdown Viewer 外掛程式",
+      "summary": "這款 Android Studio 外掛程式可編輯及預覽 Markdown 文件。由 Gabriele Mariotti 提供。",
+      "url": "http://plugins.jetbrains.com/plugin?id=5970",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "AppThwack 推出整合測試功能",
+      "summary": "AppThwack 將 Android 應用程式測試整合至 Android Studio 和 Gradle，讓你直接從 Android Studio 或 Gradle 建置流程，在 AppThwack 提供的行動裝置上執行單元測試。",
+      "url": "https://plus.google.com/113900368693663829761/posts/6o94jAGCyPh",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 外掛程式",
+      "summary": "SelectorChapek 是 Android Studio 外掛程式，可根據依規則命名的 Android 資源，自動產生 drawable 選擇器。",
+      "url": "https://github.com/inmite/android-selector-chapek",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Droid Inspector",
+      "summary": "這個工具以 3D 呈現應用程式中的 View，讓你更容易找出過度繪製問題。",
+      "url": "http://www.sriramramani.com/droidinspector/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "想知道常用函式庫的 Gradle 相依性宣告怎麼寫？試試「Gradle, please」",
+      "summary": "想用 Gradle 引入常用的函式庫？在「Gradle, please」輸入套件名稱，就能複製並貼上引用最新版套件的建置設定。",
+      "url": "http://gradleplease.appspot.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Beautiful Design Summer 2013 設計亮點",
+      "summary": "Nick Butcher、Adam Koch 和 Roman Nurik 一起探討 Android 設計。本週從 Google Play 的 Beautiful Design Summer 2013 合輯中，精選 11 款應用程式的設計亮點。",
+      "url": "http://www.youtube.com/watch?v=2WsHmjSH2Jo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Dagger Hour",
+      "summary": "Square 的 Jesse Wilson 用一小時介紹 Square 的相依性注入框架 Dagger。精彩片段從……開始。",
+      "url": "http://www.youtube.com/watch?v=3mGf6b6JF00&t=5m29s",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "number": 597,
+  "date": "2023-11-19",
+  "href": "/issues/issue-597",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "BasicTextField2: A TextField of Dreams [2/2]",
+      "summary": "Alejandra Stamato's 2 part series covers a dive into the past, present, and future of text fields in Jetpack Compose with the brand new BasicTextField2.",
+      "url": "https://medium.com/@astamato/basictextfield2-a-textfield-of-dreams-2-2-fdc7fbbf9ffb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Forbes Mobile App Shifts To Kotlin Multiplatform",
+      "summary": "Caleb King shares how Kotlin Multiplatform simplifies shipping both Android and iOS apps from a single codebase.",
+      "url": "https://www.forbes.com/sites/forbes-engineering/2023/11/13/forbes-mobile-app-shifts-to-kotlin-multiplatform/?sh=1237857d53ca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bug Shake is the most intuitive bug reporting tool",
+      "summary": "Bug reporting should be as simple as shaking your device to get the complete user experience that led up to the issue. And now it is! Bug Shake is 100% free, so try it out in your next prerelease build to solve bugs and crashes faster than you ever thought possible.",
+      "url": "https://embrace.io/product/bug-shake-reporting/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-11-19",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making my concurrent algorithm 6000% better 🚀",
+      "summary": "The data structure is known as LeftRight and it's here to give you an alternative to those pesky locks that everyone wraps around shared mutable state.",
+      "url": "https://dev.to/charlietap/making-my-concurrent-algorithm-6000-better-24oo?signin=true",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Embracing the Future: Koin is Ready for Kotlin 2.0",
+      "summary": "Learn how Koin's readiness for Kotlin 2.0 and the K2 compiler is a testament to their commitment to the Kotlin ecosystem.",
+      "url": "https://blog.cloud-inject.io/koin-ready-for-kotlin-2.0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "New APIs for adaptive layouts in Jetpack Compose",
+      "summary": "Ian G. Clifton announces new composables for large-screen optimizations.",
+      "url": "https://medium.com/androiddevelopers/new-apis-for-adaptive-layouts-in-jetpack-compose-f27cace48bcd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The secret to Android's improved memory on 1B+ Devices",
+      "summary": "A look at the Android Runtime and optimizations that reduce code size without impacting performance.",
+      "url": "https://android-developers.googleblog.com/2023/11/the-secret-to-androids-improved-memory-latest-android-runtime-update.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Add Content Descriptions in Compose",
+      "summary": "Eevis Panula covers content descriptions, what they are, how to write them, and how you can set them in Jetpack Compose.",
+      "url": "https://eevis.codes/blog/2023-11-15/how-to-add-content-descriptions-in-compose-a-guide-for-android-devs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reactive Programming in Kotlin - SharedFlow",
+      "summary": "Donovan LaDuke continues the series, taking a look at SharedFlow which has several key differences when compared to Flows.",
+      "url": "https://dladukedev.com/articles/020_kotlin_sharedflows/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Not all UI tests are the same",
+      "summary": "Alex Zhukovich examines several different types of UI tests, and how they can be applied.",
+      "url": "https://alexzh.com/not-all-ui-tests-are-the-same/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose + Material Components for Android TV: Cards",
+      "summary": "When it comes to displaying content in Android TV, Joe Birch shows how we can use Card components to display items within a collection of content.",
+      "url": "https://joebirch.co/android/jetpack-compose-material-components-for-android-tv-cards/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Setting JDK level in Android Gradle builds",
+      "summary": "Paul Blundell's correct & complete settings to configure the Java version in Gradle for Android.",
+      "url": "https://blog.blundellapps.co.uk/setting-jdk-level-in-android-gradle-builds/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Evolution of Android Development: a short summary",
+      "summary": "Mike Yerou examines the evolution of Android development which has been a journey from a chaotic, unstructured landscape to a more organized and standardized environment.",
+      "url": "https://www.rockandnull.com/evolution-android-development-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Diagnose and fix ANRs",
+      "summary": "One of the least understood issues for developers is ANR errors. To remedy this Google just published a detailed and comprehensive guide to help you diagnose and fix ANR.",
+      "url": "https://developer.android.com/topic/performance/anrs/diagnose-and-fix-anrs",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migration from Kapt to KSP",
+      "summary": "Saqib takes a look at the steps to perform migration from Kapt to KSP.",
+      "url": "https://proandroiddev.com/migration-from-kapt-to-ksp-685715de214a",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Capturable",
+      "summary": "Jetpack Compose utility library for capturing Composable content and transforming it into Bitmap Image",
+      "url": "https://github.com/PatilShreyas/Capturable",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cachemap",
+      "summary": "A read optimised concurrent map for Kotlin Multiplatform",
+      "url": "https://github.com/CharlieTap/cachemap",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Orbital",
+      "summary": "Jetpack Compose Multiplatform library that allows you to implement dynamic transition animations such as shared element transitions.",
+      "url": "https://github.com/skydoves/Orbital",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The latest updates to power your growth on Google Play",
+      "summary": "Here’s a sneak preview of the product news we’ll be sharing to help you grow successful, long-term businesses on Google Play.",
+      "url": "https://android-developers.googleblog.com/2023/11/power-your-growth-on-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play Games on PC brings new features to accelerate growth",
+      "summary": "Since Google launched Play Games on PC beta last year, the product has seen a tremendous amount of growth.",
+      "url": "https://android-developers.googleblog.com/2023/11/google-play-games-on-pc-brings-new-features-accelerate-growth.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Bringing New Input Support to Desktop AVD",
+      "summary": "The Android 13 release of the Desktop AVD is now available within Android Studio. To test using this emulator, create a new virtual device.",
+      "url": "https://android-developers.googleblog.com/2023/11/bringing-new-input-support-to-desktop-avd.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Developer Survey #2",
+      "summary": "The Kotlin Developer Survey #2 is open! Share your opinions about the language itself, IDEs, libraries, and build tools. Your answers will help us to prioritize our efforts in making the language and tools even better and more convenient for you to use.",
+      "url": "https://surveys.jetbrains.com/s3/Kotlin-Developer-Survey-2",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Multiplatform Development Roadmap for 2024",
+      "summary": "JetBrains aims to deliver a host of further improvements to the core Kotlin Multiplatform technology, Compose Multiplatform, KMP tooling, and KMP libraries in 2024. Read on to learn what they’re planning and our priorities in these areas.",
+      "url": "https://blog.jetbrains.com/kotlin/2023/11/kotlin-multiplatform-development-roadmap-for-2024/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon London 2023",
+      "summary": "VIdeos of the presentations from droidcon London 2023",
+      "url": "https://www.droidcon.com/content/?filter_postyear=2023&filter_post_event_tag=droidcon-london",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "http4k Chronicles",
+      "summary": "Dive into the intricate world of microservices with the latest episode of Talking Kotlin, hosted by Sebastian and Hadi.",
+      "url": "https://www.youtube.com/watch?v=1BzdLtgZHcI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Custom Savers",
+      "summary": "Learn how to create and use custom savers in Jetpack Compose with Charfaoui Younes.",
+      "url": "https://www.youtube.com/watch?v=EjD5TQxHM5A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The educator’s path with Marcin Moskała",
+      "summary": "Marcin Moskała walks us through the path to becoming an educator, what are the skills required, and how to make it profitable.",
+      "url": "https://thebakery.dev/70/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Build an Animated Splash Screen on Android - The Full Guide",
+      "summary": "Philipp Lackner teaches how you can animate your app's logo on the splash screen with the official Splash Screen API.",
+      "url": "https://www.youtube.com/watch?v=eFZmMSm1G1c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "5 must-know Google Play updates",
+      "summary": "5 big updates in 5 minutes. Learn how Google is helping you grow & engage your audience, create best-in-class experiences, and level-up monetization & safety on Google Play.",
+      "url": "https://www.youtube.com/watch?v=rIFShToilkQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Circuit - Android App Architecture Masterclass",
+      "summary": "Delve into the intricacies of Android app architecture with our special guests, Zac and Josh. Get ready to explore the frameworks and strategies that will transform the way you build and design Android apps.",
+      "url": "https://www.youtube.com/watch?v=08rqvVHjeBo",
+      "sponsored": false
+    }
+  ]
+}

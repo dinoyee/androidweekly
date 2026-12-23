@@ -1,0 +1,203 @@
+{
+  "number": 698,
+  "date": "2025-10-26",
+  "href": "/issues/issue-698",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sweep is the best autocomplete for Android Studio",
+      "summary": "Sweep is like Cursor Tab for Android Studio. Sweep Tab uses your recent edits and Kotlin types to suggest context-aware code changes. Sweep is trusted by engineers at companies like Ramp and Amplitude.",
+      "url": "https://sweep.dev/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetliner XR: Spatial development on Android",
+      "summary": "Charles Muchene shows how to prototype spatial Android XR apps using a 3D jetliner demo.",
+      "url": "https://charlesmuchene.com/jetliner-xr",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Google Play subscription proration: a developer's guide",
+      "summary": "Jaewoong Eum outlines Google Play’s five proration modes and their practical effects on subscription billing and implementation.",
+      "url": "https://www.revenuecat.com/blog/engineering/google-proration/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The LeakCanary Method",
+      "summary": "Pierre-Yves Ricau explains a systematic approach to identifying the single faulty reference in Android memory leaks using LeakCanary.",
+      "url": "https://engineering.block.xyz/blog/the-leakcanary-method",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Set Custom Duration for Material3 Snackbar in Jetpack Compose",
+      "summary": "Vamsi Vaddavalli helps you master Kotlin’s select expression for precise Snackbar timing beyond Short and Long durations.",
+      "url": "https://proandroiddev.com/how-to-set-custom-duration-for-material3-snackbar-in-jetpack-compose-497fbc491f8b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Assisted Injection in Hilt: A Complete Guide",
+      "summary": "Vamsi Vaddavalli demonstrates assisted injection for when your injected ViewModel needs runtime data.",
+      "url": "https://proandroiddev.com/mastering-assisted-injection-in-hilt-a-complete-guide-d95037dd38b1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔔 KMP Notifications: Handling Native Notifications in Shared Kotlin",
+      "summary": "KMP Bits shows how to manage Android and iOS notifications fully in shared Kotlin with minimal native code.",
+      "url": "https://medium.com/@kmpbits/kmp-notifications-handling-native-notifications-in-shared-kotlin-f06fcb780d7a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose-Native CameraX Is Now Stable: End-to-End Guide for Jetpack Compose",
+      "summary": "Ioannis Anifantakis examines the new CameraX to build camera UIs with CameraXViewfinder and camera-compose.",
+      "url": "https://proandroiddev.com/goodbye-androidview-camerax-goes-full-compose-4d21ca234c4e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "3 Practical Techniques for Smooth Jetpack Compose UI",
+      "summary": "Yunho Lee shows how to eliminate Compose jank by moving heavy work off the main thread, favoring ViewModel coroutines or produceState and LaunchedEffect.",
+      "url": "https://proandroiddev.com/eliminating-jank-in-composables-3-practical-techniques-for-smooth-jetpack-compose-ui-6c66d4f7c4f4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin JUnit: useful updates in JUnit 6 and late JUnit 5 for Kotlin Unit Testing",
+      "summary": "Elena van Engelen - Maslova highlights JUnit 6’s stronger Kotlin support, especially around coroutines and nullability.",
+      "url": "https://proandroiddev.com/recent-junit-updates-for-kotlin-6e1161aaea7f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dynamic App Links: Elevating your Android deep linking",
+      "summary": "Ran Mor presents Dynamic App Links for Android 15, adding configurable deep linking with exclusions, parameters, and dynamic updates.",
+      "url": "https://android-developers.googleblog.com/2025/10/dynamic-app-links-elevating-your.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bringing Androidify to XR with the Jetpack XR SDK",
+      "summary": "Dereck Bridie explains how Androidify was reimagined for Android XR using Jetpack XR SDK and adaptive spatial design.",
+      "url": "https://android-developers.googleblog.com/2025/10/bringing-androidify-to-xr-with-jetpack.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting started with Unity and Android XR",
+      "summary": "Luke Hopkins explains how to set up Unity 6 for Android XR using Vulkan and official OpenXR packages.",
+      "url": "https://android-developers.googleblog.com/2025/10/getting-started-with-unity-and-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Optimizing Performance for Android XR with Unity",
+      "summary": "Luke Hopkins details Unity techniques like foveated rendering and Vulkan subsampling to sustain high performance in Android XR apps.",
+      "url": "https://android-developers.googleblog.com/2025/10/optimizing-performance-for-android-xr.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dynamic Configuration in Java with Server-Side Firebase Remote Config",
+      "summary": "Athira M demonstrates using Firebase Remote Config to dynamically manage Java server logic without redeployment.",
+      "url": "https://medium.com/firebase-developers/dynamic-configuration-in-java-using-server-side-firebase-remote-config-9d30a3c2e1a1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "5 things you need to know about publishing your app for Android XR",
+      "summary": "Google outlines essential publishing steps for Android XR apps to ensure quality, compatibility, and effective Play Store distribution.",
+      "url": "https://android-developers.googleblog.com/2025/10/5-things-you-need-to-know-about.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Zero-Cost Abstractions in Kotlin: Inline Functions and Value Classes",
+      "summary": "Ignacio Carrión details how Kotlin’s inline functions and value classes achieve safer, faster code with minimal runtime overhead.",
+      "url": "https://carrion.dev/en/posts/kotlin-inline-functions-value-classes/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Grow your app with the Google Play Apps Accelerator - apply now",
+      "summary": "Google announces a 12-week Google Play accelerator program to help early-stage apps grow and monetize effectively.",
+      "url": "https://android-developers.googleblog.com/2025/10/grow-your-app-with-google-play-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Kotlin 2.2.21 (and 2.2.20!)",
+      "summary": "Kotlin 2.2.20 and its patch release 2.2.21 come with a lot of new features. Dive in and take a closer look of what the highlight features look like!",
+      "url": "https://www.youtube.com/watch?v=QWpp5-LlTqA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building Android apps in Meta’s monorepository with Buck2",
+      "summary": "In this episode, Pascal talks with Iveta, Navid, and Joshua from Meta’s Android Developer Experience team about the technical strategies that help Meta’s engineers stay productive at scale.",
+      "url": "https://www.youtube.com/watch?v=LtPj9AxqHXc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Create Dynamic Clickable Spans | Jetpack Compose",
+      "summary": "Jov Mit shows how to create dynamic clickable Spans in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=j-ClFEWams8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "A Common Mistake when working with Kotlin Flows 🥶",
+      "summary": "Learn more about a common mistake when working with Kotlin Flows.",
+      "url": "https://www.youtube.com/watch?v=6V1whcH_T3Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "State vs. Actions vs. Events On Android & KMP",
+      "summary": "Philipp Lackner explains the differences between a state wrapper, as well as action and event sealed interface.",
+      "url": "https://www.youtube.com/watch?v=kzfVub-AJPs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android XR | Spotlight Week",
+      "summary": "Get a jump on how to build for Android XR devices in this week's spotlight.",
+      "url": "https://www.youtube.com/watch?v=rdhPfrj9vgU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android XR #AskAndroid",
+      "summary": "Watch this Android XR live Q&A from Friday, October 24",
+      "url": "https://www.youtube.com/watch?v=VcP8Zz4J714",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Bringing Androidify to XR",
+      "summary": "Learn how to bring spatial layouts to your app with this Androidify XR demo.",
+      "url": "https://www.youtube.com/watch?v=Yo_vSI0HgOs",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "number": 43,
+  "date": "2012-10-28",
+  "href": "/issues/issue-43-birthday-issue",
+  "items": [
+    {
+      "section": "Birthday",
+      "title": "Android Weekly 一週年",
+      "summary": "天啊，我們今天滿 1 歲了！為了慶生，我們重新設計了網站，現在全面採用 halo 風格。Android Weekly 怎麼少得了可愛的讀者？謝謝大家，你們最棒了！想送生日禮物的話，就把這封信轉寄給一位還不認識我們的 Android 開發夥伴吧。",
+      "url": "http://androidweekly.net",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上使用 Mockito",
+      "summary": "Jesse Wilson 說明如何在應用程式的單元測試中模擬物件和類別。",
+      "url": "http://corner.squareup.com/2012/10/mockito-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆處理 Android 相容性",
+      "summary": "支援不同版本的 Android 很讓人頭痛。Trevor Johns 在這篇短文中介紹幾種做法，讓你不必為各版本各自維護一套程式碼。",
+      "url": "http://sparkledog.net/2012/10/15/backwards-compatibility.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android Annotations 提升開發效率",
+      "summary": "這篇 Android Annotations 函式庫入門教學示範如何加快 Android 開發速度。",
+      "url": "http://aerilys.fr/blog/?p=1136",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用者為什麼解除安裝應用程式？",
+      "summary": "Marko Kaasila 分析使用者解除安裝的幾個原因，並說明開發者可以如何避免這種情況。",
+      "url": "http://testdroid.com/testdroid/3040/why-do-users-uninstall-apps",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 通知教學",
+      "summary": "Lars Vogel 更新了教學，介紹如何在 Android 應用程式中使用通知管理員。",
+      "url": "http://www.vogella.com/articles/AndroidNotifications/article.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自訂 ActionBar 樣式，第 6 篇",
+      "summary": "Mark Allison 的經典系列「自訂 ActionBar 樣式」來到第 6 篇。",
+      "url": "http://blog.stylingandroid.com/archives/1329",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Sliding Menu",
+      "summary": "Jeremy Feinstein 更新了 Sliding Menu 元件，做了幾項最佳化，也新增了範例程式碼。",
+      "url": "https://github.com/jfeinstein10/SlidingMenu",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Roboboost",
+      "summary": "Roboboost 是一套讓開發少些猜測的函式庫，例如可透過註解注入 View。它和 Roboguice 類似，作者 Mecid Djabrayilov 表示 Roboboost 的做法更有效率。",
+      "url": "https://github.com/mecid/roboboost",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FinAppsParty",
+      "summary": "Xavi Rigau 在 Google Code 公開了一款應用程式原型的原始碼。這是他在 FinAppParty 2012 期間製作的購物助手。",
+      "url": "http://code.google.com/p/finapps-personal-shopper/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Pull To Refresh 1.4.2",
+      "summary": "AndroidPullToRefresh 1.4.2 已發布，舊版的翻轉動畫也回來了。這一版還加入 PullToRefreshWebView2，這是 PullToRefreshWebView 的新版，會將呼叫交由 WebView 的 JavaScript 處理。其他更新請見變更紀錄。",
+      "url": "https://github.com/chrisbanes/Android-PullToRefresh/wiki/Changelog",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ORMAN Framework",
+      "summary": "ORMAN 昨天在 HackerNews 上引發熱議。這是用於 SQLite 的物件關聯對映框架。我們對它抱持疑慮，因為介紹文章寫於 2011 年，GitHub 儲存庫似乎無人維護，測試涵蓋率也是零。想找更可靠的選擇，可以看看 Greenrobot 的 GreenDAO。",
+      "url": "http://ahmetalpbalkan.com/blog/introducing-orman-framework/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Skinkers",
+      "summary": "需要把 dp 換算成 px 時，可以用這個小計算機。",
+      "url": "http://labs.skinkers.com/content/android_dp_px_calculator/",
+      "sponsored": false
+    }
+  ]
+}

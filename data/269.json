@@ -1,0 +1,175 @@
+{
+  "number": 269,
+  "date": "2017-08-06",
+  "href": "/issues/issue-269",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Actions on Google 快速入門",
+      "summary": "Wolfram Rittmeyer 簡介為 Home 與 Assistant 開發 Actions on Google 所需的入門知識。",
+      "url": "http://www.grokkingandroid.com/actions-on-google-quick-intro/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 的錯誤處理",
+      "summary": "開始寫 RxJava 程式碼後，你會發現同一件事往往有好幾種做法，一時很難判斷哪種最合適。錯誤處理就是一例。",
+      "url": "https://rongi.github.io/kotlin-blog/rxjava/rx/2017/08/01/error-handling-in-rxjava.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Firebase Cloud Functions 掌控後端回應",
+      "summary": "Luis G. Valle 示範如何用 Firebase Cloud Functions 整理、轉換不適合行動裝置的 API 回應，再將結果送到 App。",
+      "url": "https://www.novoda.com/blog/take-control-of-your-backend-with-firebase-cloud-functions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 物理動畫入門",
+      "summary": "Google 最近推出以物理原理為基礎的動畫函式庫。Richa Khanna 介紹這類動畫的概念與用法。",
+      "url": "https://medium.com/@richa.khanna/introduction-to-physics-based-animations-in-android-1be27e468835",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android 動畫轉場更流暢",
+      "summary": "David Ganster 開發的 Android 函式庫 AdditiveAnimation，讓他的 App 不必大幅修改程式碼就能改善操作感受，也讓動畫程式碼更精簡、好讀，執行效率更高。",
+      "url": "https://medium.com/@david.gansterd/bringing-smooth-animation-transitions-to-android-88786347e512",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Bodymovin 將動畫匯出到 Android",
+      "summary": "After Effects 外掛 Bodymovin 4.10 支援將 AE 合成直接匯出為 Android AnimatedVectorDrawables。Nick Butcher 示範這項功能的實際用途。",
+      "url": "https://medium.com/@crafty/bodymovin-to-android-6e53e5f7a96",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android CardView 101：使用前該知道的事",
+      "summary": "認識 CardView 元件，學習如何用它打造符合 Material 設計指南的 App。",
+      "url": "https://www.whatsthatlambda.com/android/android-cardview-101-everything-you-should-know",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "告別模擬器，直接用實機測試",
+      "summary": "Kobiton 提供雲端 Android 實機，可手動或自動測試行動、Web 與混合式 App。平台會自動產生活動紀錄，方便追蹤進度，並支援 Appium 1.6.4。免費試用，無須承諾訂閱。",
+      "url": "http://www.kobiton.com/freetrial?utm_source=Android%20Weekly%20Newsletter&utm_medium=Newsletter&utm_campaign=Android%20Weekly%208.6%20Newsletter&utm_term=Emulators&utm_content=Stop%20using%20emulators",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mockito 2 與 Kotlin，最佳拍檔！",
+      "summary": "Android 專案轉用 Kotlin 已有進展，接下來要移轉單元測試了嗎？Moyinoluwa Adeyemi 示範如何克服過程中的幾個難關。",
+      "url": "https://medium.com/@moyinoluwa/mockito-2-and-kotlin-bff-9a9a76e1436d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Java 與 Android 應用程式的 RxJava 速查表",
+      "summary": "整理撰寫 RxJava 程式碼時經常需要查閱的內容，方便快速翻查。",
+      "url": "https://zeroturnaround.com/rebellabs/rxjava-cheat-sheet-with-a-pinch-of-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼不用 RxLifecycle？",
+      "summary": "Dan Lew 是 RxLifecycle 的作者。他分享自己為何開始減少使用這個親手開發的函式庫。",
+      "url": "http://blog.danlew.net/2017/08/02/why-not-rxlifecycle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture Components 入門",
+      "summary": "Tin Megali 介紹全新的 Android Architecture Components，並說明 Google 如何在開發這套元件的同時，保有大家熟悉且喜愛的 Android 開放性。",
+      "url": "https://code.tutsplus.com/tutorials/introduction-to-android-architecture--cms-28749?_ga=2.12071028.1998131091.1501205919-2091102857.1500428525",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ClickableSpan 的難題",
+      "summary": "Mark Allison 深入探討 ClickableSpan 這種容易帶來問題的 Span。癥結往往在於一開始為何需要用到它，而非 ClickableSpan 本身。",
+      "url": "https://blog.stylingandroid.com/the-trouble-with-clickablespan/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "刊登你的 Android 開發職缺",
+      "summary": "在 Android Weekly 刊登職缺，讓全球超過 57000 位 Android 開發者看見你的招募資訊。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android_additive_animations",
+      "summary": "為 Android 提供加法動畫，讓你輕鬆對大量屬性疊加動畫效果。",
+      "url": "https://github.com/wirecube/android_additive_animations",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxJava2Debug",
+      "summary": "讓涉及 RxJava2 的堆疊追蹤更有用，每次都能指向你自己的程式碼。",
+      "url": "https://github.com/akaita/RxJava2Debug",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Slate Kit",
+      "summary": "以 Kotlin 撰寫的開源行動應用後端與伺服器框架。",
+      "url": "http://www.slatekit.com/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Nearby Connections 2.0 發布",
+      "summary": "Google 發布新版 Nearby Connections，支援裝置在完全離線的環境下進行高頻寬的點對點通訊。",
+      "url": "https://android-developers.googleblog.com/2017/07/announcing-nearby-connections-20-fully.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "平台無關架構",
+      "summary": "Dan Leonardis 分享如何用 Rx 設計平台無關架構。Android 與 iOS 共用一套架構設計，再分別實作。",
+      "url": "https://www.youtube.com/watch?v=aEa7kg4rmIA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：WebSockets",
+      "summary": "Huyen 趁 Chris Guzman 到當地參加 Chicago Roboto 時，與這位 Nexmo 開發者大使暢談 WebSockets 的魅力，對話生動、內容豐富。",
+      "url": "https://www.youtube.com/watch?v=Eeq9O0PMw8Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 74：圖形系統",
+      "summary": "Chet 與 Tor Romain 訪問 Mathias Agopian。他在 Android 1.0 之前就已加入 Android 圖形團隊，甚至一度獨自扛起整個團隊的工作。",
+      "url": "http://androidbackstage.blogspot.com/2017/08/episode-74-graphics.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Context Podcast 13 - Eric Kick",
+      "summary": "Artur 與 Hannes 訪問 Eric Kuck，聊聊他為取代 Fragments 而開發的 Conductor 框架。",
+      "url": "https://github.com/artem-zinnatullin/TheContext-Podcast/blob/master/show_notes/Episode_13.md",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "MCE 2017 的 Android 演講",
+      "summary": "收錄 MCE 2017 所有演講影片。",
+      "url": "https://www.youtube.com/playlist?list=PL2F9wFnfMLb22BPMreuGX7lGCi3tRDWZQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "學習路徑：深入 Kotlin",
+      "summary": "Kotlin 在過去一年人氣大增。這系列影片從建置範例 App 講到 Kotlin 如何與 JVM 互動，帶你認識 Android 開發的未來。",
+      "url": "https://academy.realm.io/posts/learning-path-kotlin-in-depth/",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "number": 340,
+  "date": "2018-12-16",
+  "href": "/issues/issue-340",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Geometric Android Animations using the Canvas",
+      "summary": "Alexio Mota describes how he and his team achieved a very pleasing animation in the S23NYC SNKRS app.",
+      "url": "https://medium.com/s23nyc-tech/geometric-android-animations-using-the-canvas-dd687c43f3f4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin for Android Developers: Visibility Modifiers",
+      "summary": "In thist post by Pablo Costa you'll learn about how visibility modifiers like public, private and friends work and what are the differences compared to Java.",
+      "url": "https://medium.com/@sotti/kotlin-for-android-developers-visibility-modifiers-8d8a3b84d298",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Dagger in a multi-module project",
+      "summary": "In this post Marcos Holgado explains how to use dagger in a multi-module project.",
+      "url": "https://medium.com/@marcosholgado/using-dagger-in-a-multi-module-project-1e6af8f06ffc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Notifications from the Twitter app are easier on your battery",
+      "summary": "Push notifications are an important way to keep Twitter users informed about what's happening. Twitter developers explain how they made to transition to Firebase Cloud Messaging.",
+      "url": "https://android-developers.googleblog.com/2018/12/notifications-from-twitter-app.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Integrate Square payments into your Flutter apps",
+      "summary": "Square has developed 2 plugins that let you quickly and easily integrate payments into a Flutter app. Whether you need to take payment directly from your mobile app, or use Square hardware to take in-person payment, we have you covered.",
+      "url": "https://squareup.com/t/f_content/d_paid/p_cooperpress/c_brand/o_flutter/l_us/dt_alldevice/pr_ecommerce_api/?route=/flutter",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "10 things every Android app developer should know about Architecture",
+      "summary": "Architecture can be simply described as the placement of classes in a system and how they communicate. Ashesh Bharadwaj lists 10 important aspects.",
+      "url": "https://proandroiddev.com/10-things-every-android-app-developer-should-know-about-architecture-75ffc37df556",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Confusing Dependency",
+      "summary": "Márton Braun ran into a troubling issue with dependencies and open source; the risk is there to unexpectedly pull down a dependency with an extra payload!",
+      "url": "https://blog.autsoft.hu/a-confusing-dependency/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to integrate a Photo Editor into your Android app",
+      "summary": "Need a top-notch photo editor for your Android app (also iOS & web)? Here's a demonstration of how easy it is to embed the PhotoEditor SDK into your own app.",
+      "url": "https://blog.photoeditorsdk.com/how-to-integrate-a-photo-editor-into-your-android-app-ee4148816e25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "New Keystore features keep your slice of Android Pie a little safer",
+      "summary": "The Android Keystore provides application developers with a set of cryptographic tools that are designed to secure their users' data. Android Pie introduces new capabilities to Keystore.",
+      "url": "https://security.googleblog.com/2018/12/new-keystore-features-keep-your-slice.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using vector assets in Android apps",
+      "summary": "In this post, Nick Butcher demonstrates how to use VectorDrawables in your apps",
+      "url": "https://medium.com/androiddevelopers/using-vector-assets-in-android-apps-4318fd662eb9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "First Aid Kit for Git",
+      "summary": "Learn how to undo and recover from mistakes in Git with these super-fast, super-easy videos and a handy cheat sheet.",
+      "url": "https://www.git-tower.com/learn/git/first-aid-kit",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Night Mode ++",
+      "summary": "Wojciech Dziemianczyk introduces the first steps to take to make your app pleasing to the eyes even on in low light situations.",
+      "url": "https://medium.com/@wdziemia/night-mode-79723ced5d14",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Detecting Blurriness with Renderscript",
+      "summary": "Zac Sweers shares a neat technique for determining the blurriness of an image using RenderScript.",
+      "url": "https://medium.com/@sweers/detecting-blurriness-with-renderscript-26960caff404",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Draw a Path: Rendering Android VectorDrawables",
+      "summary": "In this post, Nick Butcher does a deep dive on these techniques with VectorDrawables: using color resources, theme colors, color state lists and gradients.",
+      "url": "https://medium.com/androiddevelopers/draw-a-path-rendering-android-vectordrawables-89a33b5e5ebf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OkHttp & OAuth: Token Refreshes",
+      "summary": "Warren Smith describes how to refresh OAuth tokens when using OkHttp for API calls.",
+      "url": "https://blog.coinbase.com/okhttp-oauth-token-refreshes-b598f55dd3b2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 Optimization: Staticization",
+      "summary": "In this post (and a bunch of future posts) Jake Wharton explores some of the individual optimizations that R8 performs. He starts with an optimization called staticization which means the act of making something static.",
+      "url": "https://jakewharton.com/r8-optimization-staticization/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Geometric Android Animations using the Canvas",
+      "summary": "In this tutorial by Alexio Mota you'll learn how to create a smooth wave animation by directly drawing on the canvas.",
+      "url": "https://medium.com/s23nyc-tech/geometric-android-animations-using-the-canvas-dd687c43f3f4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Annotated text spans with Rialto",
+      "summary": "In this post Mark Allisons explains how to create rich text spans using the Rialto library. Be also sure to check out the library in the section \"Libraries & Code\".",
+      "url": "https://blog.stylingandroid.com/rialto-v1-1-0/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 65k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MaterialPopupMenu",
+      "summary": "This library allows to create simple popup menus programmatically with a nice type-safe builder syntax in Kotlin. Menus can be divided into separate sections with optional headers and contain icons",
+      "url": "https://github.com/zawadz88/MaterialPopupMenu",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Valigator",
+      "summary": "Slick validation library for EditText fields written in Kotlin.",
+      "url": "https://github.com/RadoslavYankov/valigator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxAnime",
+      "summary": "An android app that visually helps to understand the effect of RxJava operators on a stream of data.",
+      "url": "https://github.com/amanjeetsingh150/RxAnime",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rialto",
+      "summary": "Rialto is an Android text styling library based upon Annotation Spans. Rialto enables you to provide consistent text formatting throughout your app by using annotations in your string resources.",
+      "url": "https://github.com/StylingAndroid/Rialto",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "More visibility into the Android Open Source Project",
+      "summary": "AOSP has been around for more than 10 years and visibility into the project has often been restricted to the Android Team and Partners. Google is now announcing more visibility into the process with a view of the AOSP CI builds.",
+      "url": "https://android-developers.googleblog.com/2018/12/more-visibility-into-android-open-source-project.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Sync Google Drive files to apps using the Drive REST API",
+      "summary": "Google is bidding farewell to the Drive Android API, replaced by the Drive REST API.",
+      "url": "https://cloud.google.com/blog/products/application-development/sync-google-drive-files-to-apps-using-the-drive-rest-api-bidding-farewell-to-the-drive-android-api",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Recent Trends in Mobile Gaming",
+      "summary": "Yuanzhe Cai presents a few data points on the state of mobile gaming.",
+      "url": "https://www.youtube.com/watch?v=uM99W_FNzwY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Perf at Instagram with Mona",
+      "summary": "In this episode, Mihaela and Pascal chat with Mona from Instagram New York. They talk about scroll performance at Instagram and how performance overall is approached from measuring, tackling regressions and establishing a company-wide performance culture.",
+      "url": "https://pca.st/PB2y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin, Beyond the Basics + Functional Programming",
+      "summary": "Huyen speaks with speaker and GDE, Segun Famisa, about going beyond the basics with Kotlin with Functional Programming.",
+      "url": "https://www.youtube.com/watch?v=cCv-276MWzk&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "View Function Call Hierarchy",
+      "summary": "Nate Ebel demonstrates the call hierarchy tool window, which enables you to visualize traces of a function's call hierarchy and see how and where functions are called",
+      "url": "https://www.youtube.com/watch?v=WTAVWN_37kg&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "PhotoEditor SDK Integration Tutorial for Android",
+      "summary": "Today we're going to show you how to integrate the PhotoEditor SDK into your Android app.",
+      "url": "https://www.youtube.com/watch?v=FpmASFvgUdM",
+      "sponsored": false
+    }
+  ]
+}

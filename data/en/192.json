@@ -1,0 +1,175 @@
+{
+  "number": 192,
+  "date": "2016-02-14",
+  "href": "/issues/issue-192",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Optimizing Layouts in Android - Reducing Overdraw",
+      "summary": "One step to improve the rendering time of your application is to have a look at the GPU Overdraw tool.",
+      "url": "http://riggaroo.co.za/optimizing-layouts-in-android-reducing-overdraw/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The curious case of Android premultiplied alpha",
+      "summary": "Some time ago the author found a case of a really curious behaviour - PDF pages rendered to a Bitmap with transparent background showed strange artifacts around text. Here's what it was.",
+      "url": "https://pspdfkit.com/blog/2016/a-curious-case-of-android-alpha/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava- Understanding observeOn() and subscribeOn()",
+      "summary": "Thomas Nield takes a hand-on approach to understand observeOn() and subscribeOn().",
+      "url": "http://tomstechnicalblog.blogspot.com/2016/02/rxjava-understanding-observeon-and.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What's under the hood of the OkHttp's cache?",
+      "summary": "One of the nicest features of OkHttp is its caching mechanism. In this post Damian Petla goes through all relevant steps in caching and explain how it works",
+      "url": "http://www.schibsted.pl/2016/02/hood-okhttps-cache/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Activity Revival and the case of the Rotating Device",
+      "summary": "You never know what might kill your Activity, which is why you need to be prepared!",
+      "url": "https://medium.com/google-developers/activity-revival-and-the-case-of-the-rotating-device-167e34f9a30d#.6ti6t1mtp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Example of Realm with MVP and Dagger",
+      "summary": "In this example the author shows how to use Realm database in app with MVP architecture and Dagger library.",
+      "url": "http://www.thedroidsonroids.com/blog/android/example-realm-mvp-dagger/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AdapterCommands",
+      "summary": "Hannes Dorfmann highlights how important an presentation model in MVP is by giving an example how to deal with RecyclerView Adapters dataset changes, how to apply animated dataset changes and why a presentation model is helpful in this case.",
+      "url": "http://hannesdorfmann.com/android/adapter-commands",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A MVP Approach to Lifecycle Safe Requests with RxJava",
+      "summary": "This post sheds some light on a networking architecture that can fit easily into the MVP pattern while also allowing our network requests to live beyond the life of an activity/fragment with very little effort",
+      "url": "http://www.captechconsulting.com/blogs/a-mvp-approach-to-lifecycle-safe-requests-with-retrofit-20-and-rxjava",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Automating Screenshots: Simplifying Internationalization",
+      "summary": "Donn Felker describes a novel way to use Fabric's new screengrab tool to simplify validation of your internationalized application.",
+      "url": "http://www.donnfelker.com/simplifying-internationalization-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Indeterminate – Part 1",
+      "summary": "In this series Mark Allison will create an approximation of the material circular indeterminate ProgressBar which will be backwardly compatible to API 11.",
+      "url": "https://blog.stylingandroid.com/indeterminate-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Kotlin Extensions for Rx-ifying",
+      "summary": "One of the main features of Kotlin that Vishnu Rajeevan fallen in love with is class extensions. This feature comes in handy quite often when working with APIs that are not yet RxJava compatible in a project that is using RxJava extensively.",
+      "url": "http://vishnurajeevan.com/2016/02/13/Using-Kotlin-Extensions-for-Rx-ifying/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improving Startup Time in the NYTimes Android App",
+      "summary": "Improving application startup and load time has been a priority for The New York Times Android development team. Here's some of the work they did.",
+      "url": "http://open.blogs.nytimes.com/2016/02/11/improving-startup-time-in-the-nytimes-android-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "How a Top 40 App Increased Its Ad Revenue by 53%",
+      "summary": "The brains behind Weather and Clock Widget, a Top 40 app with 50M+ downloads, grappled with challenges all too common to large publishers. After dealing with an in-house solution and numerous ad networks, they turned to Appodeal's programmatic ad mediation. The result? A 53% increase in ad revenue.",
+      "url": "https://medium.com/@Appodeal/how-a-top-40-app-50m-downloads-increased-their-ad-revenue-by-53-6bf2805a5a34#.rortkwpxu",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired - The Marketplace for Android Developer Jobs",
+      "summary": "Android developers are in demand, so shouldn't companies apply to you? On Hired, that's exactly how it works. Get 5+ job offers from companies like Uber, Stripe, and Facebook with 1 application. Join Hired today and get a 1k bonus when you get a job!",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "MJD Interactive is busy building the future, and we’re looking for a Senior Mobile Engineers that want to help us make sure it works.",
+      "url": "http://www.mjdinteractive.com/job/senior-software-engineer-android-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Mobile Developer / Android / 100% remote",
+      "summary": "We are looking for someone with serious Android Software Development skills, strong interests in all things mobile, and a passion for delivering high quality, rock-solid apps Bachelor’s degree in computer science, engineering or related technical field 1 or more apps in the Google Play Store",
+      "url": "https://washpost.wd5.myworkdayjobs.com/en-US/washingtonpostcareers//job/DC-Washington-TWP-Headquarters/Senior-Mobile-Developer---Android---100--remote----VA---DC---MD_JR-90268268",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "screengrab",
+      "summary": "Automated localized screenshots of your Android app on every device",
+      "url": "https://github.com/fastlane/screengrab",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.0 Beta 4 Available",
+      "summary": "The Android tools team just pushed Android Studio 2.0 Beta 4 to the canary channel, as well as 2.0.0-beta4 of the Gradle plugin to jcenter.",
+      "url": "http://tools.android.com/recent/androidstudio20beta4availableincanarychannel",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "OkHttp Certificate Pinning Vulnerability!",
+      "summary": "Square fixed a certificate pinning vulnerability in OkHttp 3.1.2, and backported that to OkHttp 2.7.4.",
+      "url": "https://publicobject.com/2016/02/11/okhttp-certificate-pinning-vulnerability/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Developer Show 013",
+      "summary": "This week on The Developer Show, join Timothy Jordan for a beefy TL;DR with a bunch of great links.",
+      "url": "https://www.youtube.com/watch?v=arp755dZmtk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to RxAndroid by Example",
+      "summary": "This video dives into an RxAndroid tutorial and tries out all the basics and explain most of the ins and outs of how these examples work!",
+      "url": "https://www.youtube.com/watch?v=vfjgQabgjOg&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Q & A Intro",
+      "summary": "In this video the team introduces the upcoming Q&A segment and talk about the kinds of questions that they'll answer on the show. Hint: they'd love focused questions that we can answer in 5-10 minutes. Please start posting us your questions!",
+      "url": "https://www.youtube.com/watch?v=HwLK1gEgwh8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Designing a new premium flow for Focus",
+      "summary": "Liam Spradlin designs a new premium flow/screen and a new illustration for Focus, an Android app he designed with developer Francisco Franco.",
+      "url": "https://www.youtube.com/watch?v=8_fxFarQfzU",
+      "sponsored": false
+    },
+    {
+      "section": "Books",
+      "title": "Agile Android Software Development book",
+      "summary": "The only free book about Android programming using Agile tools & techniques. Help us to complete the writing: become a backer, rewards start at only 5$! This book is released under a Creative Commons Attribution-NonCommercial 4.0 International License. Which makes it free to download and share.",
+      "url": "https://www.kickstarter.com/projects/agiledroid/agile-android-software-development-book",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "number": 550,
+  "date": "2022-12-25",
+  "href": "/issues/issue-550",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly 貼紙",
+      "summary": "Android Weekly 官方貼紙有套組和單張可選，由共同創辦人之一親手製作。",
+      "url": "https://www.etsy.com/shop/androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly x Mastodon",
+      "summary": "我們跟著數千名 Android 開發者加入 Android 開發者的 Mastodon 伺服器。你也在 Mastodon 上的話，來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為搭配 ViewModel 的 Android Fragment 撰寫單元測試",
+      "summary": "Tanay Tandon 示範如何為具有三種狀態的 Fragment 撰寫單元測試。",
+      "url": "https://medium.com/@tanaytandon/unit-testing-a-fragment-with-view-model-in-android-172fcd7807aa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 KMM 函式庫共用 ViewModel",
+      "summary": "John O'Reilly 示範如何透過 KMM-ViewModel 函式庫，在 iOS 和 Android 之間共用 ViewModel。",
+      "url": "https://johnoreilly.dev/posts/kmm-viewmodel/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "測什麼、何時測、為何測、怎麼測（第 3 篇）",
+      "summary": "Corey Scott 在測試系列的完結篇探討哪些項目該測、哪些不該測。",
+      "url": "https://coreyscott.dev/2022/12/22/the-what-when-why-and-how-of-testing-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的 OTP 輸入欄位",
+      "summary": "Ban Markovic 示範如何在 Jetpack Compose 中自訂 OTP 輸入欄位。",
+      "url": "https://medium.com/@banmarkovic/jetpack-compose-otp-input-field-bcfa22c85e5f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "測試 Compose 的狀態還原",
+      "summary": "Nav Singh 示範如何測試 Composable 函式能否還原狀態。",
+      "url": "https://navczydev.medium.com/testing-state-restoration-compose-c80c18344f94",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別再抓頭苦想，用 Scratch Files 試寫程式碼",
+      "summary": "Akash Khunt 示範如何在 Android Studio 或 IntelliJ 中使用 Scratch Files，快速試寫程式碼。",
+      "url": "https://akashkhunt.medium.com/dont-scratch-your-head-scratch-the-files-instead-3a00743fdded",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "低延遲觸控筆體驗",
+      "summary": "Cedric Ferry 介紹如何運用低延遲繪圖與動作預測 API，讓觸控筆的書寫體驗更自然。",
+      "url": "https://medium.com/androiddevelopers/stylus-low-latency-d4a140a9c982",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "測試你的 UI",
+      "summary": "Thomas Künneth 延續摺疊裝置系列，介紹如何在這類裝置上測試應用程式。",
+      "url": "https://dev.to/tkuenneth/test-your-ui-54ed",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModel 該處理 UI 的業務邏輯，不該執行 UI 操作",
+      "summary": "Shreyas Patil 根據近期經驗，以及觀察到的常見錯誤與反模式，分享他對 ViewModel 職責的看法。",
+      "url": "https://blog.shreyaspatil.dev/viewmodel-for-ui-business-not-ui-operations",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MockK 測試接受 Lambda 的函式",
+      "summary": "測試函式時，總會遇到參數是回呼或 Lambda 的情況。James Shvarts 示範如何用 MockK 測試這類函式。",
+      "url": "https://www.valueof.io/blog/testing-listener-lambda-mockk",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "關閉建置檔自動重新載入，改善 Gradle 工作流程",
+      "summary": "IntelliJ 和 Android Studio 預設會頻繁嘗試重新載入 Gradle 專案。Zac Sweers 說明關閉這項行為如何改善工作流程。",
+      "url": "https://www.zacsweers.dev/improving-your-workflow-by-not-auto-reloading-build-files/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Jetpack Compose 中為複雜畫面建模",
+      "summary": "Alex Styl 示範如何在 Jetpack Compose 中為複雜畫面建模。",
+      "url": "https://www.composables.co/blog/modelling",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "留意你的 Handler 與佇列",
+      "summary": "Paparazzi 的測試分片在 CI 上時好時壞，Luis Cortes 著手追查原因。",
+      "url": "https://code.cash.app/minding-your-handlers-and-queues",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫助 Android 開發者，歡迎與我們聯絡，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "parcelize-darwin",
+      "summary": "實驗性的 Kotlin/Native 編譯器外掛，可為 Darwin（Apple）目標平台產生 Parcelable 實作。如同 Android 的 kotlin-parcelize 外掛，它讓你能為所有 Darwin 目標平台撰寫 Parcelable 類別。",
+      "url": "https://github.com/arkivanov/parcelize-darwin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DodoForMastodon",
+      "summary": "以 Kotlin 撰寫的跨平台 Mastodon 用戶端，獻給精彩的 androiddev.social 社群，以及所有喜愛 #Fediverse 的人。",
+      "url": "https://github.com/AndroidDev-social/DodoForMastodon",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PriceTagScanner",
+      "summary": "使用 Kotlin、Jetpack Compose、MLKit 和 OpenCV4 SDK 打造的價籤掃描應用程式。",
+      "url": "https://github.com/itshedimisawi/PriceTagScanner",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "感謝 Android 開發者，一起走過精彩的 2022 年！",
+      "summary": "Google 整理了年度亮點，並製作紀念海報，一同慶祝 2022 年！",
+      "url": "https://android-developers.googleblog.com/2022/12/android-2022-recap.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 手記：邁向下一個十年",
+      "summary": "Google Play 回顧過去一年的發展。",
+      "url": "https://android-developers.googleblog.com/2022/12/notes-from-google-play-growing-for-next-decade.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ktor 2023 路線圖",
+      "summary": "Jetbrains 公布 Ktor 的 2023 年路線圖，列出未來一年的發展重點。",
+      "url": "https://blog.jetbrains.com/ktor/2022/12/16/ktor-2023-roadmap/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Kotlin",
+      "summary": "本集 James Ward 與 Chet、Tor 和 Romain 暢談 Kotlin，話題涵蓋 Kotlin Multiplatform（KMP 與 KMM）及 Kotlin 在 2023 年的新動向，尤其是全新的 K2 編譯器前端。",
+      "url": "https://adbackstage.libsyn.com/episode-193-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Attribution Reporting API 入門",
+      "summary": "Attribution Reporting API 不再依賴跨方共用的使用者識別碼，以提升隱私保護，並支援歸因與轉換成效衡量的主要應用情境。影片帶你逐步了解這項 API 在 Android 上的實作範例。",
+      "url": "https://www.youtube.com/watch?v=7DfLO5ez5bo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Glance 打造電競小工具（第二部分）",
+      "summary": "Adam McNeilly 正在用 Jetpack Glance 打造小工具！這一部分示範如何建立小工具，並用測試資料將它顯示在畫面上。",
+      "url": "https://www.youtube.com/watch?v=vaf7uIqJZs0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin DateTime API 完整指南（YouTube）",
+      "summary": "Philipp Lackner 在影片中示範如何在 Kotlin 專案裡使用 LocalDate、LocalTime、LocalDateTime 和 ZonedDateTime。",
+      "url": "https://www.youtube.com/watch?v=gzHy6wKAJh8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "FLEDGE 入門",
+      "summary": "深入導覽使用 FLEDGE API 的範例應用程式。這項 API 是 Android 版 Privacy Sandbox 的一部分。",
+      "url": "https://www.youtube.com/watch?v=NoNxJidJSnk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Room 資料庫：用 Hilt 注入依賴項目",
+      "summary": "Charfaoui Younes 示範如何透過 Hilt 注入 Room 的依賴項目，減少設定 ViewModel、Repository 和 Database 執行個體所需的樣板程式碼。",
+      "url": "https://www.youtube.com/watch?v=JOfGnXp4NgA",
+      "sponsored": false
+    }
+  ]
+}

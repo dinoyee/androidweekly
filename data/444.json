@@ -1,0 +1,224 @@
+{
+  "number": 444,
+  "date": "2020-12-13",
+  "href": "/issues/issue-444",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 JUnit 5 寫出更好的測試",
+      "summary": "相較於標準的 JUnit4，JUnit5 為 Android 帶來幾項新功能。Vlad Sonkin 示範如何在專案中導入 JUnit 5，寫出更好的測試。",
+      "url": "https://vladsonkin.com/how-to-write-better-tests-with-junit-5-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 OkHttp 實作憑證釘選",
+      "summary": "憑證釘選要求伺服器出示指定的憑證，僅持有其他有效憑證仍無法讓應用程式連線。Bevan Steele 示範如何用 OkHttp 實作。",
+      "url": "https://www.rockandnull.com/certificate-pinning-android/amp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "GamesBoost42：為應用程式取得合適的資金",
+      "summary": "想擴大規模、進軍其他國家，或自行發行應用程式？有了 GamesBoost42，就不必四處找投資人或拜託發行商。前往 GamesBoost42.com，即可為現有的應用程式和遊戲申請最高 $2M 的資金。",
+      "url": "https://gamesboost42.com/?utm_source=newsletter&utm_medium=article&utm_campaign=adnrweekly&utm_content=ad",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin MultiPlatform 打造宣告式 UI",
+      "summary": "Daniele Baroncelli 透過 3 篇文章介紹全新的 D-KMP 架構，說明它如何結合宣告式 UI、Kotlin MultiPlatform 與 MVI 模式。",
+      "url": "https://danielebaroncelli.medium.com/the-future-of-apps-declarative-uis-with-kotlin-multiplatform-d-kmp-part-1-3-c0e1530a5343",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "全新 Kotlin 聊天功能教學上線",
+      "summary": "使用 Stream 的 Kotlin Chat SDK，只要幾個小時就能為應用程式打造功能完整的聊天體驗。了解 Stream 為何能為超過十億名使用者提供動態消息與聊天功能。這份 Kotlin 教學將帶你建立支援訊息表情回應、討論串、離線使用、輸入中提示與已讀狀態的訊息介面。",
+      "url": "https://getstream.io/tutorials/android-chat/#kotlin?utm=android_weekly_promoted",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在採用 Clean Architecture 的多模組應用程式中使用 Dagger",
+      "summary": "Pablo L. Sordo Martinez 示範如何將 Dagger 整合至採用 Clean Architecture 的 Android 多模組專案。",
+      "url": "https://www.raywenderlich.com/12275430-dagger-in-multi-module-clean-applications",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Jetpack Compose 中做出 RecyclerView",
+      "summary": "使用 RecyclerView 時，即使只是加入標頭、項目回呼或多種項目類型，也得處理大量樣板程式碼與複雜細節。Ian Alexander 示範 Jetpack Compose 如何簡化清單實作。",
+      "url": "https://proandroiddev.com/how-to-make-a-recyclerview-in-jetpack-compose-bf4751abee80",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Apollo Android 的 GraphQL Flow 綁定",
+      "summary": "Mohit 探討如何透過 Apollo-Android 函式庫，在執行查詢時使用 Flow。",
+      "url": "https://codingwithmohit.com/coroutines/graphql/apollo-graphql-flow-bindings/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 RxJava 2 中處理背壓",
+      "summary": "Ninad MG 解釋什麼是背壓，並介紹在 RxJava 2 中處理背壓的方法。",
+      "url": "https://ninadmg.medium.com/handling-backpressue-in-rxjava-4d6383113688",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 11 機器學習新功能",
+      "summary": "Rishit Dagli 示範如何使用專為 Android 11 推出的工具或外掛程式，開始在裝置上執行機器學習。",
+      "url": "https://proandroiddev.com/machine-learning-with-android-11-whats-new-1a8d084c7398",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App Startup，第 1 篇",
+      "summary": "Chet Haase 說明 AndroidX App Startup 函式庫如何將 Content Provider 觸發自動初始化時造成的影響降到最低。",
+      "url": "https://medium.com/androiddevelopers/app-startup-part-1-34f57b65cacd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "改用 ListAdapter",
+      "summary": "Meghan Mehta 示範如何透過幾個步驟讓 RecyclerView 改用 ListAdapter，讓應用程式自動獲得更好的效能與使用者體驗。",
+      "url": "https://medium.com/androiddevelopers/adapting-to-listadapter-341da4218f5b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 KMP 中搭配 Kotlin Serialization 使用 Retrofit 與 Alamofire",
+      "summary": "Marco Gomiero 示範如何實作 Kotlin Multiplatform Mobile 應用程式，在 Android 與 iOS 原生端分別用 Retrofit 和 Alamofire 發出網路請求，並在 KMP 端定義 DTO 與反序列化所需資訊。",
+      "url": "https://www.marcogomiero.com/posts/2020/kotlin-serialization-alamofire/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Firebase API 回呼轉成 Kotlin Flow",
+      "summary": "Nick Skelton 以簡短指南說明在 Android 中使用 callbackFlow 建構函式的時機與原因。",
+      "url": "https://nickskelton.medium.com/converting-firebase-api-callbacks-to-kotlin-flows-3eea87429ee9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KTX：圖形繪製",
+      "summary": "Mark Allison 介紹幾個適用於 Android 圖形 API 的 KTX 擴充函式。搭配使用能大幅減少複雜繪圖操作所需的程式碼，提升可讀性。",
+      "url": "https://blog.stylingandroid.com/ktx-graphics/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android View 成為狀態的函式：ViewBinding 案例研究",
+      "summary": "TJ 在系列文章中示範如何搭配 ViewBinding，讓 Android View 完全由狀態決定，且不產生副作用，藉此打造穩健、易於擴充與維護的應用程式。",
+      "url": "https://proandroiddev.com/android-views-as-a-function-of-state-with-viewbinding-case-study-1-the-live-game-stream-c8367ac13ace",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將設計系統移轉至 Jetpack Compose，第 2 篇",
+      "summary": "Adam Bennett 在第 2 篇探討自訂主題、以現有 API 為基礎開發，以及如何降低依賴快速變動的函式庫所帶來的風險，並提出一個關於 API 設計的問題。",
+      "url": "https://adambennett.dev/2020/12/migrating-your-design-system-to-jetpack-compose-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式特有的 10 項工程挑戰",
+      "summary": "Gergely Orosz 在這系列文章中整理了工程師大規模開發原生 iOS 與 Android 應用程式時面臨的挑戰。",
+      "url": "https://blog.pragmaticengineer.com/10-engineering-challenges-due-to-the-nature-of-mobile-applications/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "把 Swift 的 guard 陳述式帶進 Kotlin",
+      "summary": "Swift 開發者有個方便的工具：guard 陳述式。Kotlin 少了這個關鍵字，能把它帶進來嗎？Danny Preussler 提出問題，也給出答案。",
+      "url": "https://medium.com/swlh/swifts-guard-statement-for-kotlin-967ba580443f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升工作效率的 Android ADB shell 技巧",
+      "summary": "Mike Penz 介紹他日常工作中使用的各種指令稿。",
+      "url": "https://blog.mikepenz.dev/a/adb-tricks",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "ioki 設計日",
+      "summary": "行動應用程式開發者和設計師可能會發現，上架版本逐漸偏離設計稿。Stefan 分享一個讓開發者與設計師攜手縮小落差的做法。",
+      "url": "https://medium.com/@StefMa/the-ioki-design-days-580f040847b6",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "我們正在尋找熱衷挑戰行動技術極限的資深 Android 工程師。你將與工程團隊一起設計、開發下一代行動應用程式。詳情請見職缺說明。",
+      "url": "https://chip.teamtailor.com/jobs/997685-senior-android-engineer-remote-within-the-uk",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Gradle Doctor",
+      "summary": "Gradle Doctor 可協助修正 Gradle 建置過程中的效能問題與錯誤。",
+      "url": "https://runningcode.github.io/gradle-doctor/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "雙螢幕函式庫更新，整合 Jetpack Window Manager",
+      "summary": "Andrei 宣布，Microsoft 為 Microsoft Surface Duo 推出的雙螢幕函式庫已更新至 1.0.0-beta1，整合 Google 的 Jetpack Window Manager 支援。",
+      "url": "https://devblogs.microsoft.com/surface-duo/dual-screen-jetpack-window-manager-update/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "提升應用程式在都會區的 GPS 定位精準度",
+      "summary": "除了採用 3D 地圖輔助校正，Google 也持續改善定位的精準度與實用性。",
+      "url": "https://android-developers.googleblog.com/2020/12/improving-urban-gps-accuracy-for-your.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Material Design Components：社群小技巧",
+      "summary": "Android 領域的 Google Developer Expert（GDE）Zarah Dominguez 分享如何用 MDC 元件目錄應用程式探索 Material Components 的功能，以及如何自建元件目錄，一覽設計系統全貌。",
+      "url": "https://www.youtube.com/watch?v=qd_qN-QHRas",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：Ok, Ok, Ok",
+      "summary": "Romain、Tor 和 Chet 與來自 Square 的 Jesse Wilson 對談。",
+      "url": "http://androidbackstage.blogspot.com/2020/12/episode-153-ok-ok-ok.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識持續整合",
+      "summary": "Nate Ebel 在本週節目聊起他格外重視的主題：持續整合，也就是常說的 CI。",
+      "url": "https://www.youtube.com/watch?v=l8nqNkNXBj4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Mark Alison 談自由接案",
+      "summary": "本集 Talking with Apples 中，Peter-John Welcome 訪問資深接案工程師 Mark Alison，聊行動開發接案的經驗、社群貢獻如何帶來工作機會、接案的利弊，以及為何接案收入可能比正職高一些。",
+      "url": "https://anchor.fm/talkingwithapples/episodes/Talking-Freelancing-with-Mark-Alison-eng4et",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Nelson Osacky 聊 Gradle Doctor",
+      "summary": "本集 The Developers' Bakery 邀請作者 Nelson Osacky 介紹 Gradle Doctor。這個 Gradle 外掛程式會針對發現的每個問題開出「處方」，協助你修正建置過程中的效能問題與錯誤。",
+      "url": "https://thebakery.dev/01/",
+      "sponsored": false
+    }
+  ]
+}

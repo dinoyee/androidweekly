@@ -1,0 +1,168 @@
+{
+  "number": 685,
+  "date": "2025-07-27",
+  "href": "/issues/issue-685",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🚨 Firebase Dynamic Links 即將停止服務",
+      "summary": "深層連結支撐關鍵的使用者流程，但 Firebase Dynamic Links 將於今年 8 月停止服務。Airbridge DeepLink Plan 以 SDK 為基礎，完整支援 Android 與 iOS，每月活躍使用者數在 10K 以內免費。無論要遷移現有連結或從頭建立，現在就能更輕鬆、更有效率地完成。整合簡單，文件齊全。",
+      "url": "https://abr.ge/@ab180themodel/paid.partnership?campaign=androidweekly&content=250727_newsletter&og_tag_id=189406938&routing_short_id=y4kyhm&tracking_template_id=905eec5fcf05696fb6489514005db228&ad_type=click",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解決 Android USB 導致的應用程式凍結",
+      "summary": "Tom Mulcahy 說明 AOSP 的 USB 堆疊發生阻塞時，為何會讓 Android 應用程式凍結，以及 Block 如何透過提交至 Android 16 上游的修補程式解決問題，讓效能提升約 40%。",
+      "url": "https://engineering.block.xyz/blog/ending-android-usb-freezes",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android 上使用 SQLCipher 加密 Room 資料庫",
+      "summary": "Pouya Heydari 示範如何產生 SQLCipher 通關片語並以 EncryptedSharedPreferences 儲存，再用 SupportFactory 設定 Room，啟用透明加密。",
+      "url": "https://medium.com/@pouyaheydari/how-to-encrypt-your-room-database-in-android-using-sqlcipher-0bce78328bd6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Purchases SDK v9.0.0 支援 Play Billing Library 8",
+      "summary": "Jaewoong Eum 整理 Billing Library 8 的主要變更，包括更彈性的一次性購買、無到期日的訂閱、改良的錯誤回應，以及移除已棄用的查詢。RevenueCat SDK v9.0.0 可無縫支援這些變更。",
+      "url": "https://www.revenuecat.com/blog/engineering/google-play-billing-v8/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "StyledString：在 Jetpack Compose 中處理豐富文字格式的更簡潔做法",
+      "summary": "Eury Pérez Beltré 介紹 StyledString，透過更簡潔的抽象層封裝 AnnotatedString，免去索引計算與樣板程式碼，也能設定豐富的文字樣式與互動效果。",
+      "url": "https://proandroiddev.com/styledstring-a-better-pattern-for-rich-text-in-jetpack-compose-5930bde981b1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dotify：在 Compose 中用點陣圖繪製復古文字",
+      "summary": "Nikhil Mandlik 示範如何在 Compose 中先將文字繪製成點陣圖，再縮小成點矩陣，並將可見像素畫成彩色圓點，呈現復古文字效果。",
+      "url": "https://proandroiddev.com/dotify-rendering-retro-style-text-in-compose-with-bitmaps-3035bffacebe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Fragment 導覽遷移至 Navigation 3 與 Compose",
+      "summary": "Iago Fucolo 示範如何將以 Fragment 為基礎的導覽流程遷移至 Navigation 3，改用 Compose 畫面、NavDisplay 與可變的返回堆疊，並透過導覽項目裝飾器處理狀態與轉場。",
+      "url": "https://proandroiddev.com/fragment-navigation-to-navigation-3-compose-e2ce7a5754b4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Flow 取消技巧完整指南",
+      "summary": "Sahil Thakar 說明如何透過協作式取消、Flow 運算子與感知生命週期的作用域，可靠地取消 Kotlin Flow，避免資源洩漏並改善效能。",
+      "url": "https://proandroiddev.com/cancellable-flows-in-kotlin-coroutines-the-complete-guide-to-flow-cancellation-techniques-8988a85fc158",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 製作底部面板標頭的流暢動畫",
+      "summary": "Asha Mishra 示範如何在 Jetpack Compose 中依滑動進度調整底部面板標頭的陰影高度、縮放比例與圓角半徑，呈現連續動畫。",
+      "url": "https://proandroiddev.com/smooth-animated-bottom-sheet-header-with-jetpack-compose-96e5495cafd4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 inline、crossinline 與 reified 有哪些陷阱？",
+      "summary": "Dmitry Glazunov 說明誤用 Kotlin 的 inline、crossinline 與 reified 修飾詞，如何讓程式碼更難偵錯、意外暴露 API，或產生非預期的效能表現。",
+      "url": "https://proandroiddev.com/the-dark-corners-of-inline-crossinline-and-reified-in-kotlin-d244eaa07bb1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 實作搜尋對話方塊元件",
+      "summary": "Davies Adedayo AbdulGafar 介紹快速、精簡的自訂 Compose 搜尋對話方塊，使用後綴陣列、輸入防抖機制，並醒目標示相符文字。",
+      "url": "https://proandroiddev.com/search-dialog-component-a-compose-implementation-2b198fdb13a7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "理解 Jetpack Compose 的副作用：從記錄日誌談起",
+      "summary": "Richa Sharma 說明 Compose 的 SideEffect API 如何讓你在每次成功重組後安全執行非暫停操作，使 UI 與狀態之間的互動維持可預期。",
+      "url": "https://proandroiddev.com/sideeffects-in-jetpack-compose-logging-and-beyond-in-jetpack-compose-d0a09f5531c9",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向全球超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端）",
+      "summary": "DuckDuckGo 以遠端工作為主，致力於提升網路信任標準。團隊重視信任與包容，讓成員有充分自主權，全權負責自己的專案。現正招募具備 7+ 年原生應用程式開發經驗的 Android 工程師。",
+      "url": "https://jobs.ashbyhq.com/duck-duck-go/57eea673-2519-4afc-a9af-6b9ae9276b38",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TimelineView",
+      "summary": "Android 時間軸視覺化元件，提供兩個同步檢視畫面，並原生支援 Compose。",
+      "url": "https://github.com/ferPrieto/TimelineView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Deepr",
+      "summary": "Deepr 是簡化深層連結管理與測試的原生 Android 應用程式，讓開發與測試人員能輕鬆儲存、整理及開啟深層連結。",
+      "url": "https://github.com/yogeshpaliyal/Deepr",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Compose UI 中顯示 DateTime 的 2 種方式",
+      "summary": "Jov Mit 示範在 Compose UI 中顯示 DateTime 的 2 種方式。",
+      "url": "https://www.youtube.com/watch?v=uxsNq4YSyHY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Compose Multiplatform（KMP）中實作分頁",
+      "summary": "Philipp Lackner 分享通用的資料分頁做法，適用於遠端 API 與本機資料庫。",
+      "url": "https://www.youtube.com/watch?v=SCEiPchkvJo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "7 月 31 日前提交你的函式庫，申請 Kotlin Foundation Grants Program！",
+      "summary": "Kotlin Foundation 為出色的函式庫提供資金與推廣支援。如果你維護 Kotlin Multiplatform 或 AI 工具等領域的函式庫，可至 https://kotl.in/grants 申請！",
+      "url": "https://www.youtube.com/shorts/R7e0EU9MotE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "讓你的 Play 應用程式支援 16 KB 記憶體分頁裝置",
+      "summary": "Android Systems Team 的 Steven Moreland 為 Android 開發者帶來最新消息。",
+      "url": "https://www.youtube.com/watch?v=MnMGJhuChRI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用即時更新與小工具豐富應用程式體驗（YouTube）",
+      "summary": "學習如何運用 Android 即時更新與小工具改善使用者體驗。影片介紹通知的進度樣式範本與即時更新，以及小工具的標準版面配置與預覽產生功能。",
+      "url": "https://www.youtube.com/watch?v=_Akf_u08p7U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 David Herman 暢談 Kobweb、Kotlin 與跨平台開發",
+      "summary": "David Herman 介紹 Kobweb，這是以 Compose HTML 為基礎的 Kotlin 網頁框架。",
+      "url": "https://www.youtube.com/watch?v=x5fxE9XEn3s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Junie 直播：用 AI 工具實戰開發 Spring Boot",
+      "summary": "Anton Arhipov 在直播中示範使用 Jetbrains Junie 撰寫程式碼。",
+      "url": "https://www.youtube.com/watch?v=M2JKE5F6TDM",
+      "sponsored": false
+    }
+  ]
+}

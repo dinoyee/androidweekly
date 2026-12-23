@@ -1,0 +1,266 @@
+{
+  "number": 487,
+  "date": "2021-10-10",
+  "href": "/issues/issue-487",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "成為 Android 開發者的 5 步驟指南",
+      "summary": "Aida Issayeva 整理成為 Android 開發者的 5 個步驟，每一步都附有具體的練習與行動項目。",
+      "url": "https://cupsofcode.com/post/the_five_step_guide_to_become_android_developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "維持 App 效能，讓使用者用得開心",
+      "summary": "App 速度慢會讓使用者失去耐心，留下負評或轉向競品。本文介紹每位行動開發者都該關注的 4 項指標。點閱了解詳情，新使用者輸入優惠碼 ANDROIDWEEKLY 即可免費使用 1 個月。",
+      "url": "https://blog.sentry.io/2021/08/23/mobile-vitals-four-metrics-every-mobile-developer-should-care-about?utm_medium=paid-newsletter&utm_source=android-weekly&utm_campaign=mobile-oct-10&utm_content=blog",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "測試 Kotlin/Native 記憶體模型",
+      "summary": "Kevin Galligan 鼓勵大家在 Kotlin/Native 的新記憶體模型正式推出前就開始測試，並示範具體做法。",
+      "url": "https://medium.com/@kpgalligan/testing-the-kotlin-native-memory-model-d3ccd2c2810f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握效能數據，打造優質 App",
+      "summary": "App 啟動或載入太慢？網路請求逾時？畫面繪製異常或 UI 卡住？Instabug 提供排除效能問題所需的數據，幫你衡量並追蹤使用者實際感受到的 App 品質。立即開始，推出使用者喜愛的 App。",
+      "url": "https://try.instabug.com/appquality?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q421-oct&utm_content=spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2021 年 Q1–Q2 Kotlin Multiplatform 調查結果",
+      "summary": "Ekaterina Petrova 分享最新一期 Kotlin Multiplatform 調查的結果摘要。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/10/multiplatform-survey-q1-q2-2021/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 使用 Robot Testing Pattern",
+      "summary": "Marco Cattaneo 探討如何將 Robot Testing Pattern 與 Compose 語意測試整合。",
+      "url": "https://proandroiddev.com/jetpack-compose-with-robot-testing-pattern-ad6293335a20",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "同步 RecyclerView 與 TabLayout",
+      "summary": "如何讓 Android 的 RecyclerView 和 TabLayout 保持同步？Ahmad Hamwi 介紹適用情境與實作方式。",
+      "url": "https://proandroiddev.com/synchronize-recyclerview-with-tablayout-3c5da4f3b18b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 使用 Android Parcelable",
+      "summary": "Hossein Amini 最近遇到一項 Kotlin Multiplatform 難題：如何在共用模組中為 Android 平台建立 Parcelable 物件？這篇教學示範他的解法。",
+      "url": "https://proandroiddev.com/android-parcelable-in-kotlin-multiplatform-bce42ea5ceb7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Jetpack Compose 打造完全自訂的主題",
+      "summary": "Dmytro Shuba 示範如何依循自己的設計系統，跳脫 Material Design，打造完全自訂的主題。",
+      "url": "https://dmytroshuba.com/blog/how-to-create-a-custom-theme-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在雲端進行 QA 測試",
+      "summary": "Adrian 在分享多年 Android App 測試經驗的系列第 5 篇文章中，詳述雲端測試的最佳實務。",
+      "url": "https://medium.com/azimolabs/qa-testing-in-the-cloud-34bce00ccfe0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 CameraX Extensions API 為影像加上特效",
+      "summary": "Charcoal Chen 介紹如何在 App 中使用 CameraX Extensions API。",
+      "url": "https://medium.com/androiddevelopers/apply-special-effects-to-images-with-the-camerax-extensions-api-d1a169b803d3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "callback-ktx 函式庫登場",
+      "summary": "Sagar Viradiya 介紹 callback-ktx。這個函式庫嘗試將 Android 框架和 Jetpack 中適合的回呼式 API 封裝成可暫停的擴充函式。",
+      "url": "https://medium.com/google-developer-experts/callback-ktx-64f57b9fc6cc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Kotlin Multiplatform Mobile 專案模組化",
+      "summary": "Aleksander Jaworski 示範一種 Kotlin Multiplatform Mobile 專案的模組化策略，也談到模組化與 iOS 平台相關的問題。",
+      "url": "https://akjaw.com/modularizing-a-kotlin-multiplatform-mobile-project/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "跨模組 Lint 規則",
+      "summary": "Zarah Dominguez 探討如何撰寫需要檢視多個模組分析結果的 Lint 規則。",
+      "url": "https://zarah.dev/2021/10/04/multi-module-lint.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Ktor 測試中使用記憶體內資料庫",
+      "summary": "Marco Gomiero 示範如何為正式環境使用 MySQL 的 Ktor 專案設定 H2 記憶體內資料庫，供測試使用。",
+      "url": "https://www.marcogomiero.com/posts/2021/ktor-in-memory-db-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為摺疊裝置撰寫 composable",
+      "summary": "Thomas Künneth 探討如何撰寫能在摺疊裝置上順暢運作的 composable。",
+      "url": "https://dev.to/tkuenneth/folding-composables-12go",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2021 年不容錯過的 25 個精選 Android 函式庫",
+      "summary": "Michal Bialas 帶來全新清單，精選 2021 年推出或大幅更新的 Android 專案、函式庫與工具，當中不乏值得探索、能帶來開發靈感的作品。",
+      "url": "https://dev.to/mmbialas/25-best-android-libraries-projects-and-tools-you-won-t-want-to-miss-out-in-2021-3kik",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "邁向 K2 編譯器之路",
+      "summary": "Svetlana Isakova 介紹 K2 編譯器，其目標包括加快新語言功能的開發、統一 Kotlin 在所有支援平台上的編譯方式，以及提升效能。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/10/the-road-to-the-k2-compiler/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Rx 到 Coroutines 的觀念轉換，第 2.1 篇：例外",
+      "summary": "Bill Phillips 從基礎概念出發，說明結構化並行的控制流程如何建構於這些概念之上，最後整理實務建議。",
+      "url": "https://code.cash.app/rx-to-coroutines-concepts-exceptions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines 的作用域函式",
+      "summary": "Marcin Moskała 探討如何利用 Coroutines 的作用域函式改善程式碼的執行方式，尤其是涉及並行處理時。",
+      "url": "https://kt.academy/article/cc-scoping-functions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Jetpack Compose 前該知道的 7 件事",
+      "summary": "Bloco 整理了深入學習 Jetpack Compose 前應先掌握的重點。",
+      "url": "https://www.bloco.io/blog/7-things-about-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 全端工程師",
+      "summary": "Nurx 是專注於女性健康及敏感健康議題的新創公司，服務涵蓋避孕、性傳染病篩檢、PrEP 等。你將改造以 Kotlin 封裝的舊版網頁 App、引領產品方向、為 Android 使用體驗發聲，每天幫助數千名病患改善健康狀況！",
+      "url": "https://grnh.se/e40aee282us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "你將設計並開發全新的 Kotlin Android SDK，讓 The Knot、Lyft、ProfitWell 等客戶嵌入 Android App，以原生行動體驗吸引更多人使用 App、帶動成長。我們目前已在網頁 App 提供 14 億次體驗，Android SDK 有望讓這個數字達到 2 倍！",
+      "url": "https://jobs.lever.co/appcues-2/abadf385-30cb-4f92-a0e2-ddeac95519d5",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android／Kotlin 開發者",
+      "summary": "100% 遠端職缺！我們正在招募資深 Android／Kotlin 開發者。你可以在任何地方為全球頂尖品牌工作，獲得支持，投入更多時間做喜歡的事。歡迎加入充滿活力的遠端開發者社群。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_me",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "我們是 Memory，開發了 AI 輔助時間追蹤工具 Timely。你將與跨職能團隊一起規劃、實作並推出 Android App 新功能。我們的程式碼全以 Kotlin 撰寫，UI 大多採用 Jetpack Compose。歡迎加入！",
+      "url": "https://memory.ai/jobs/android-engineer-eu-eea-switzerland-uk-remote",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TypedNavigation",
+      "summary": "輕量函式庫，讓你用型別明確的函式在 Compose 中進行導覽。",
+      "url": "https://github.com/xmartlabs/TypedNavigation",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "callback-ktx",
+      "summary": "為 Android 回呼式 API 提供擴充函式，讓你在協同程式中以循序方式撰寫程式碼，或透過 Kotlin Flow 觀察多個回呼。",
+      "url": "https://github.com/sagar-viradiya/callback-ktx",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "#AndroidDevSummit：10 月 27–28 日鎖定直播！",
+      "summary": "#AndroidDevSummit 回來了！10 月 27–28 日，聽 Android 團隊親自分享最新開發動態，並與世界各地的 Android 開發者交流。",
+      "url": "https://www.youtube.com/watch?v=-bcBMQSxOqc",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "立即報名 Firebase Summit 2021",
+      "summary": "Firebase Summit 將於 2021 年 11 月 10 日上午 9:30（PST）以線上活動形式回歸。",
+      "url": "https://firebase.googleblog.com/2021/10/FirebaseSummit.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 12 原始碼已在 AOSP 上線！",
+      "summary": "Google 已將原始碼提交至 Android Open Source Project（AOSP），正式發布最新版 Android。",
+      "url": "https://android-developers.googleblog.com/2021/10/android-12-is-live-in-aosp.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從電影院糖果聊到 Android 設計",
+      "summary": "Yasmine Evjen 與 Android GDE Rebecca Franks 聊如何成為 GDE，以及開發者在 Android 設計中扮演的角色等話題。",
+      "url": "https://www.youtube.com/watch?v=Du6AdFUjy1A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "改善 Git commit 與 pull request 的 10 個技巧",
+      "summary": "建立 Git commit、提交 pull request，是參與專案開發的方式。這部影片分享讓 commit 與 pull request 更完善的 10 個技巧。",
+      "url": "https://www.youtube.com/watch?v=Bfkam768UdY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "慣用 Kotlin 寫法：密封類別、序列與不可變性",
+      "summary": "這一集將模擬一台虛構的小型遊戲主機、診斷問題並加以修復。過程中會用到 Kotlin 的密封類別、序列與不可變性等特性。",
+      "url": "https://www.youtube.com/watch?v=0GWTTSMatO8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "技術面試時先「構想 API」，省下寫程式的時間",
+      "summary": "Rahul Pandey 說明時間管理為何是面試成功的關鍵，並分享一個寫程式時節省時間的技巧：先構想出自己需要的 API。",
+      "url": "https://www.youtube.com/watch?v=XuOXRBYlidg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "WorkManager 實作入門",
+      "summary": "概覽 Android Basics in Kotlin 的 WorkManager 學習單元，並逐步解說你將實作的程式碼。",
+      "url": "https://www.youtube.com/watch?v=UOoDt1El1f4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "邁向新一代 Kotlin 編譯器之路",
+      "summary": "Svetlana Isakova 介紹 K2 編譯器，其目標包括加快新語言功能的開發、統一 Kotlin 在所有支援平台上的編譯方式，以及提升效能。",
+      "url": "https://www.youtube.com/watch?v=iTdJJq_LyoY",
+      "sponsored": false
+    }
+  ]
+}

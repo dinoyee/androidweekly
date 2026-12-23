@@ -1,0 +1,182 @@
+{
+  "number": 684,
+  "date": "2025-07-20",
+  "href": "/issues/issue-684",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "快速、穩定且可全面平行執行的應用程式自動化測試",
+      "summary": "QA Wolf 能在數週內達到 80% 自動化測試涵蓋率，透過高擬真 Android 模擬器執行測試，完整支援手勢、感測器與視覺測試。團隊使用開放原始碼的 Appium 與 WebdriverIO 建立並維護測試套件，避免供應商綁定。測試次數不限，可 100% 平行執行，沒有偶發性失敗。無需裝置農場、Grid 或 TestNG，幾分鐘內就能完成數千項測試。將 Android 應用程式測試納入你的 QA 流程，瞭解更多。",
+      "url": "https://www.qawolf.com/solutions/android-testing?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=ACQ_All_Demo_Conversions__NewsletterAudience_-_Newsletter_FasterAndroidAppReleases_20250720-None_Experiment-FALSE&utm_term=cta-learnmore&utm_content=FasterAndroidAppReleases_LearnMore_None_Headline%3AFasterAndroidAppReleasesWithAutomatedQA_3B3BEF_0DF2CC%2CFFFFFF_1200x1200_Newsletter-PrimaryPlacement_20250720_v2_QAWolfIllustration",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose 中 PausableComposition 的運作原理",
+      "summary": "Shreyas Patil 深入解析 Compose 實驗性功能 PausableComposition 的內部機制，以及啟用後如何提升 UI 流暢度。",
+      "url": "https://blog.shreyaspatil.dev/exploring-pausablecomposition-internals-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 的 Live Templates",
+      "summary": "Segun Famisa 示範如何在 Android Studio 使用 Live Template 快速產生 Kotlin 測試函式，自動加上反引號並將游標移至指定位置。",
+      "url": "https://segunfamisa.com/posts/android-studio-live-templates",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "向全球超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 穩定性實用技巧",
+      "summary": "Jakub Ledwoń 分享如何運用穩定性診斷、註解、不可變集合、編譯器設定與強式略過模式，改善 Compose 效能。",
+      "url": "https://leedwon.github.io/posts/Compose-stability-tips-and-tricks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Media3 為 Android 影片加入變速效果",
+      "summary": "Kubra Harmankaya 示範如何使用 Media3 的實驗性變速效果，在 Android 應用程式中預覽與匯出變速影片。",
+      "url": "https://kubraharmankaya.medium.com/add-speed-effects-to-your-android-videos-using-media3-08e25029b924",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "理解 Jetpack Compose 的 derivedStateOf，改善重組效率",
+      "summary": "Richa Sharma 說明如何用 derivedStateOf 快取衍生狀態的相依計算，減少 Jetpack Compose 中不必要的重新計算。",
+      "url": "https://sharmaricha7724.medium.com/understanding-derivedstateof-in-jetpack-compose-optimize-your-recompositions-1c8cdbe9a7d5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 KSP 與 KotlinPoet 產生測試資料",
+      "summary": "Muhammad Sarim Mehdi 介紹 Kombinator，這項工具結合 KSP 與 KotlinPoet，能列舉 data class 建構子參數的所有組合，用於測試與示範。",
+      "url": "https://medium.com/@sarim.mehdi.550/a-journey-with-ksp-and-kotlinpoet-9eb8dd1333ac",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造你的第一個 Kotlin Multiplatform 應用程式",
+      "summary": "Faisal Ahmed 示範如何結合 Compose Multiplatform、SQLDelight 與 Clean Architecture，開發 Android 和 iOS 共用程式碼的訂閱應用程式。",
+      "url": "https://blog.kotlin-academy.com/building-your-first-kotlin-multiplatform-app-from-setup-to-ios-app-store-with-compose-e4d3f4c6767c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從找錯到修正：對 Kotlin 編譯器進行模糊測試",
+      "summary": "Katie Fraser 分享與 TU Delft 合作的經驗，說明如何運用模糊測試找出並修正 Kotlin 的 K1 與 K2 編譯器中深藏的錯誤。",
+      "url": "https://blog.jetbrains.com/research/2025/07/fuzzing-the-kotlin-compiler/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "像 Java／Kotlin 專家一樣回答雜湊問題",
+      "summary": "Shakarim Bazhenov 說明 equals/hashCode 的核心行為、雜湊桶索引與碰撞處理，以及如何調校 Kotlin／Java 的雜湊集合以提升效率。",
+      "url": "https://proandroiddev.com/how-to-answer-hashing-like-a-java-kotlin-expert-fc934ffabf02",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端）",
+      "summary": "DuckDuckGo 以遠端工作為主，致力於提升網路信任標準。團隊重視信任與包容，讓成員有充分自主權，全權負責自己的專案。現正招募具備 7+ 年原生應用程式開發經驗的 Android 工程師。",
+      "url": "https://jobs.ashbyhq.com/duck-duck-go/57eea673-2519-4afc-a9af-6b9ae9276b38",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "loremgibson",
+      "summary": "Lorem Gibson 是以 Compose Multiplatform 開發的佔位文字產生器。",
+      "url": "https://github.com/terrakok/loremgibson",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "play-store-mcp",
+      "summary": "可連接 Play Store Console 的 MCP 伺服器，讓你從 MCP 用戶端發布新版應用程式。",
+      "url": "https://github.com/devexpert-io/play-store-mcp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kombinator",
+      "summary": "開放原始碼的 Kotlin 函式庫，可為 data class 產生所有可能且不重複的物件。",
+      "url": "https://github.com/sarimmehdi/Kombinator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-floating-tab-bar",
+      "summary": "以 Jetpack Compose 實作的浮動分頁列，模擬 iOS 26 Liquid Glass 分頁列的互動行為。",
+      "url": "https://github.com/elyesmansour/compose-floating-tab-bar",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用新工具拓展一次性商品的銷售方式",
+      "summary": "Google Play 正在改良一次性商品的管理方式，讓開發者能更彈性地管理商品，並採用新的銷售方式。",
+      "url": "https://android-developers.googleblog.com/2025/07/new-tools-to-help-drive-success-for-one-time-products.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 的 Agent mode",
+      "summary": "Gemini 全新的 Agent mode 可在 Android Studio 中規劃跨檔案修改並反覆修正，讓你在審查過程中將複雜的開發工作自動化。",
+      "url": "https://developer.android.com/studio/preview/gemini/agent-mode?s=03",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "免費線上講座：掌握 Kotlin Flow",
+      "summary": "Marcin Moskala 將於 7 月 22 日舉辦免費講座，解析 Flow 的內部機制、並行運作與必備運算子，並開放即時問答。",
+      "url": "https://blog.kotlin-academy.com/free-webinar-mastering-kotlin-flow-8517ceb71fde",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "什麼是 Firebase AI Logic？",
+      "summary": "Firebase AI Logic 可協助你將生成式 AI 功能整合至行動與網頁應用程式。",
+      "url": "https://www.youtube.com/watch?v=EpRSIFVtMng",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 學 Spring Boot 4 基礎：建立專案與第一個 Hello World 應用程式",
+      "summary": "Philipp Lackner 介紹 Spring Boot 與後端的概念、Kotlin 適合後端開發的原因，並示範如何建立第一個 Hello World URL 端點。",
+      "url": "https://www.youtube.com/watch?v=eRej0b_Bm7A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 上開始使用 Firebase AI Logic",
+      "summary": "Marina 示範如何設定專案、管理相依套件與產生文字，帶你開始使用 Firebase AI Logic，為 Android 應用程式加入 AI 功能。",
+      "url": "https://www.youtube.com/watch?v=0UoReIOwC-Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "打造支援 SDK Runtime 的 SDK",
+      "summary": "本影片逐步示範如何建置相容於 SDK Runtime 的 SDK。SDK Runtime 是 Android 14 的架構，透過隔離 SDK 保護使用者資料並提升信任。",
+      "url": "https://www.youtube.com/watch?v=UYp_uJxuN9Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用新屬性讓 Compose 文字隨版面自動縮放",
+      "summary": "Philipp Lackner 示範如何使用 Compose 文字的新屬性 autoTextSize，讓字級在最小值與最大值之間自動調整，以適應版面。",
+      "url": "https://www.youtube.com/watch?v=Ja1h0-UsyBI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何用 Jetpack Compose 製作堆疊頭像",
+      "summary": "Jov Mit 在這段直播錄影中示範如何製作彼此重疊的頭像。",
+      "url": "https://www.youtube.com/watch?v=o7nTukiKLMw",
+      "sponsored": false
+    }
+  ]
+}

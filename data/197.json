@@ -1,0 +1,210 @@
+{
+  "number": 197,
+  "date": "2016-03-20",
+  "href": "/issues/issue-197",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Live Templates 少打字、多寫程式碼",
+      "summary": "Reto Meier 示範如何避開常見的程式碼錯誤，同時減少按鍵次數。",
+      "url": "https://medium.com/google-developers/writing-more-code-by-writing-less-code-with-android-studio-live-templates-244f648d17c7#.q008wh75d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 與 RxReplayingShare：資料只發送一次",
+      "summary": "前文探討如何讓多個 Subscriber 共用一個 Observable，而只接收一次發送的資料。這次 Pavlos-Petros Tournaris 進一步分析 Jake Wharton 的 ReplayingShare 函式庫。",
+      "url": "https://medium.com/@p.tournaris/rxjava-rxreplayingshare-emit-only-once-b19acd61b469#.10vj9kki2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不用除錯器也能分析資料流向",
+      "summary": "追查資料時，最常想知道的是某組資料如何進入特定程式碼區塊。Sebastiano Poggi 示範如何在不啟動除錯器的情況下追蹤資料流向。",
+      "url": "https://medium.com/sebs-top-tips/analyse-data-flows-without-the-debugger-android-studio-protips-3-ef2885aaffd9#.xmr5ez55o",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "邊開發 Android App 邊學 Kotlin",
+      "summary": "Juan Ignacio Saravia 推出系列文章，帶你用 Kotlin 開發 Reddit 的 Android App。",
+      "url": "https://medium.com/@juanchosaravia/learn-kotlin-while-developing-an-android-app-introduction-567e21ff9664#.wri71frtl",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava：讓多個訂閱者從同一個 Observable 取得相同資料",
+      "summary": "問題很單純：如何將 Retrofit 回應以 Observable 的形式分享給多個訂閱者，又不會重複執行該 Observable 綁定的網路請求？本文提供解法。",
+      "url": "https://medium.com/@p.tournaris/rxjava-one-observable-multiple-subscribers-7bf497646675#.ct29kwx28",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 寫 Android 測試",
+      "summary": "許多開發者看好 Kotlin 在 Android 上的發展，但並非人人都願意冒險。如果先只用 Kotlin 寫測試呢？",
+      "url": "https://medium.com/@sergii/using-kotlin-for-tests-in-android-6d4a0c818776#.iijrhirgt",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "並行處理與記憶體管理的進階技巧",
+      "summary": "Nabil Hachicha 在 Droidcon SF 2016 的演講投影片。",
+      "url": "https://speakerdeck.com/nhachicha/droidcon-sf-advanced-techniques-for-concurrency-and-memory-management",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 Kotlin 實作技巧（I）：OnGlobalLayoutListener",
+      "summary": "有位朋友問 Antonio Leiva，如何正確實作 OnGlobalLayoutListener，又不用寫太多樣板程式碼。這個問題有幾個棘手之處，本文逐一探討。",
+      "url": "http://antonioleiva.com/kotlin-ongloballayoutlistener/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RxBinding 撰寫反應式 Android UI",
+      "summary": "對多數開發者來說，自行串接反應式回呼既耗時又容易出錯。簡單易用的 RxBinding 函式庫能幫上忙。",
+      "url": "https://realm.io/news/donn-felker-reactive-android-ui-programming-with-rxbinding/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AndroidDevLikeAProDroidconSF",
+      "summary": "Israel Camacho 在 Droidcon SF 2016 的演講投影片。",
+      "url": "https://speakerdeck.com/rallat/androiddevlikeaprodroidconsf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "常見的 RxJava 錯誤",
+      "summary": "Daniel Lew 在 Droidcon SF 2016 的演講投影片。",
+      "url": "https://speakerdeck.com/dlew/common-rxjava-mistakes",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 版 Google Fit：History API",
+      "summary": "上一個教學介紹如何使用 Google Fit Recording API，透過 Google Play Services 儲存健身資料。本篇接著說明如何用 History API 存取及更新 Google Fit 裡的資料。",
+      "url": "http://code.tutsplus.com/tutorials/google-fit-for-android-history-api--cms-25856",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android N：認識 Android TV 的子母畫面",
+      "summary": "子母畫面（Picture-in-Picture）是 Android N 的新功能之一，運用了新版的多視窗 API。Joe Birch 介紹這項功能，並示範如何在 Android TV App 中實作。",
+      "url": "https://medium.com/@hitherejoe/android-n-introducing-picture-in-picture-for-android-tv-35f2392fb609#.og5eqy650",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild：全球首個行動 App 迭代開發平台",
+      "summary": "Buddybuild 讓你輕鬆自動建置與部署 App，並收集原本無從得知的使用者意見。用 buddybuild 將回饋融入整個開發週期，依照使用者需求持續改進。省下拼湊各種開發系統的工夫，專心打造讓人用得愉快的 App！",
+      "url": "https://buddybuild.com/?ref=androidweekly0320",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired：Android 開發者求職平台",
+      "summary": "Android 開發者正搶手，何不讓公司主動找你？在 Hired，只要申請 1 次，就能收到 Uber、Stripe、Facebook 等公司提供的 5+ 份工作邀約。現在加入 Hired，找到工作還可獲得 1k 獎金！",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Project Phoebe：隨情境變化的設計構想",
+      "summary": "設計除了適應螢幕尺寸，還能有更多變化。考量使用情境，也不只是增加資訊。這兩個想法促成了一場大膽的設計探索，作者希望藉此啟發更多人研究隨情境變化的設計。",
+      "url": "https://medium.com/project-phoebe/meet-project-phoebe-a-moonshot-concept-for-mutative-design-88d997f7ff14#.vus38yi2j",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 行動工程師",
+      "summary": "我們正準備在行動平台推出一整套 App，希望找到能立即加入、發揮影響力的夥伴。如果你對行動技術與它的無限可能著迷，歡迎加入！",
+      "url": "http://grnh.se/nam4o0",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Yelp 幫助全球消費者找到各地的優質商家。我們招募各種資歷的 Android 開發者，歡迎樂於為數百萬人打造愉快使用體驗、主動為產品負責的你加入。",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxEither",
+      "summary": "RxEither 將 Scala 的 Either 移植到 RxJava。",
+      "url": "https://github.com/eleventigers/rxeither",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Passwordview",
+      "summary": "採用 Material Design 的 Android 密碼輸入元件，可點選眼睛圖示顯示或隱藏密碼。",
+      "url": "https://github.com/lisawray/passwordview",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxWear",
+      "summary": "這個函式庫將 Wearable API 封裝成 RxJava 的 Observable 與 Single。",
+      "url": "https://github.com/patloew/RxWear",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxSealedUnions",
+      "summary": "將 Java 8 的 JavaSealedUnions 函式庫向後移植到 RxJava 的版本。",
+      "url": "https://github.com/pakoito/RxSealedUnions",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 StrictMode 在執行時落實最佳實務",
+      "summary": "StrictMode 就像在執行時進行 lint 檢查，能在使用者遇到問題前找出潛在錯誤。除了效能檢查，它也會偵測 File URI 外洩及明文網路流量，協助落實檔案分享等最佳實務。",
+      "url": "https://www.youtube.com/watch?v=BxTfwT7mkB4&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "和 Ty Smith 聊 Android N",
+      "summary": "Ty Smith 與 Chris Lacy 深入探討所有剛公布的新功能，分享試用 N Preview 的心得，也聊到原本期待卻未在這個版本亮相的功能等話題。",
+      "url": "http://theblerg.net/podcast/22",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "看懂 Android Support Library 的版本號",
+      "summary": "Android Support Library 為 Android 開發者帶來許多便利，但該如何分辨各個版本與修訂版？這段節目試著解答這個問題。",
+      "url": "http://fragmentedpodcast.com/episodes/32/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TheContext 第 3 集（第 2 部分）",
+      "summary": "本集繼續解答 RxJava 技術問題，涵蓋 Schedulers.computation()、RxJava 的排程器、subscribeOn() 與 observeOn()、如何測試使用 RxJava 的程式碼，以及如何擴充 Observable。",
+      "url": "https://github.com/artem-zinnatullin/TheContext-Podcast/blob/master/show_notes/Episode_3_Part_2.md",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "整合 Robolectric 3 與 Android Studio 2",
+      "summary": "Corey Latislaw 示範如何將 Robolectric 納入測試流程。",
+      "url": "https://caster.io/episodes/integrating-robolectric-3-with-android-studio-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android Studio 使用與建立 Live Templates",
+      "summary": "學習在 Android Studio 使用及自訂 Live Templates，把常用程式碼片段做成範本，以更少的按鍵輸入更多程式碼。",
+      "url": "https://www.youtube.com/watch?v=4rI4tTd7-J8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Keishin Yokomaku",
+      "summary": "Huyen 在 DroidKaigi 訪問了 Drivemode 的 Android 開發者、也是大會工作人員的 Keishin Yokomaku。兩人聊到他踏入 Android 開發的經過，帶大家認識 Drivemode，也討論為駕駛人設計 App 時的考量。",
+      "url": "https://www.youtube.com/watch?v=w-cNexhyDmo&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

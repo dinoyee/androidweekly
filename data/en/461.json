@@ -1,0 +1,203 @@
+{
+  "number": 461,
+  "date": "2021-04-11",
+  "href": "/issues/issue-461",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "SlidingPaneLayout",
+      "summary": "Android supports different form factors by design, so foldables are quite easy to deal with. However, Mark Allison examines the new Jetpack library that makes things easier still: SlidingPaneLayout.",
+      "url": "https://blog.stylingandroid.com/slidingpanelayout/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "39 Challenges of Building Android Apps at Scale",
+      "summary": "How are some of the largest Android apps built? The book Building Mobile Apps at Scale helps you overcome the most common challenges. Written by former Uber Android engineer Gergely Orosz, the book is free for a limited time. Grab your copy now.",
+      "url": "https://go.mobileatscale.com/android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "start(\"Your Career in Tech\"); 🚀",
+      "summary": "Getting starting in the tech industry is a daunting experience. Rebecca Franks shares a few tips that may help you navigate through your new career in tech.",
+      "url": "https://riggaroo.dev/startyour-career-in-tech/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Free Chat & Activity Feed APIs for Qualifying Teams",
+      "summary": "The Stream Maker Account provides qualifying teams with full and free access to Stream's Chat and Activity Feed APIs, making them accessible to side projects and new startups. No credit card is required.",
+      "url": "https://getstream.io/blog/maker-account/?utm_medium=promoted_newsletter&utm_source=android_weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coordinating multiple view visibility with Flow and the combine operator",
+      "summary": "Aidan Low discusses how to use Flow and the combine operator to cleanly coordinate user interface elements whose visibilities are each dependent on multiple pieces of view model state",
+      "url": "https://proandroiddev.com/coordinating-multiple-view-visibility-with-flow-and-the-combine-operator-6ecceaadd37c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improving Android DataBinding with Bindables library",
+      "summary": "In this post, Jaewoong Eum looks at how to improve usages of DataBinding using the Bindables library.",
+      "url": "https://proandroiddev.com/improving-android-databinding-with-bindables-library-cf4b0874d56b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scheduling Tasks With Android WorkManager",
+      "summary": "In this WorkManager tutorial, Harun Wangereka shows how to schedule different kinds of tasks, test the tasks, as well as debug different tasks.",
+      "url": "https://www.raywenderlich.com/20689637-scheduling-tasks-with-android-workmanager",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Noisy Code 🗣 With Kotlin Scopes",
+      "summary": "You are going to encounter these scope functions namely let, run, apply, also, within every Kotlin codebase. Chetan Gupta examines how using these often ends up just as a code noise.",
+      "url": "https://proandroiddev.com/noisy-code-with-kotlin-scopes-331c632739de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ADB commands: Accessibility",
+      "summary": "This article by Alex Zhukovich contains information about a few ADB commands that allow us to change accessibility settings on Android devices and test applications more efficiently.",
+      "url": "https://alexzh.com/adb-commands-accessibility/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Integration verbosity and good layering",
+      "summary": "Jake Wharton convinces library writers to try and package integrations with a changing system into an integration library that’s easy to evolve or throw away.",
+      "url": "https://jakewharton.com/integration-verbosity-and-good-layering/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "remember { mutableStateOf() } – A cheat sheet",
+      "summary": "The goal of this post by Zach Klippenstein is to pull the pieces of Compose's view state functions apart, show how which parts do what, and how they all fit together.",
+      "url": "https://dev.to/zachklipp/remember-mutablestateof-a-cheat-sheet-10ma",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "IntelliJ Live Template that makes my life little easier",
+      "summary": "IntelliJ is a great tool for developer productivity. Jarosław Michalik shows how to create custom live templates for an extra speed gain when writing tests.",
+      "url": "https://kotlintesting.com/intellij-live-template-that-makes-my-life-little-easier/#",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Kiva is a 501(c)3 non-profit on a mission to expand financial access to help underserved communities thrive. You’ll be a key member of an established team during an exciting time of growth and innovation.",
+      "url": "https://boards.greenhouse.io/kivaorg/jobs/2937723?gh_jid=2937723",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Humbly Confident Senior Android Developer",
+      "summary": "We build You Need A Budget (\"YNAB\"), software that genuinely changes people's lives. We are a forgiving and friendly place to work that runs on integrity, fairness, and respect. And we've always been 100% remote. If you're ready for a positive change, we have some big plans for our Android app!",
+      "url": "https://ynab.recruiterbox.com/jobs/fk0urrx?source=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Bindables",
+      "summary": "Android DataBinding kit for notifying data changes from Model layers to UI layers on MVVM architecture.",
+      "url": "https://github.com/skydoves/bindables",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CompoSnake",
+      "summary": "A simple Snake game implemented using Compose for Desktop",
+      "url": "https://github.com/arkivanov/composnake",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EitherNet",
+      "summary": "A pluggable sealed API result type for modeling Retrofit responses.",
+      "url": "https://github.com/slackhq/EitherNet",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Scriptum",
+      "summary": "A super clean notes app with features like categories, trash, list or text input, notification reminder, color tag, autosave. Uses Dagger, Coroutines, Mockk, ViewModel, Room",
+      "url": "https://github.com/SerjantArbuz/Scriptum",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Launch New Android Auto Apps to Production!",
+      "summary": "Google announced that you can publish your Android Auto navigation, parking, and charging apps to production",
+      "url": "https://android-developers.googleblog.com/2021/04/start-your-engines-launch-new-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Tools to help developers provide a positive user experience",
+      "summary": "Google highlights a few free tools that developers can consider to help make user experiences safer for everyone.",
+      "url": "https://android-developers.googleblog.com/2021/04/tools-to-help-developers-provide.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How Dalvik and ART work",
+      "summary": "In this video, Paulina teaches how Android Runtime works, what is ART, DALVIK, JIT, and AOT and how Android Runtime evolved over the years to make our apps faster.",
+      "url": "https://www.youtube.com/watch?v=0J1bm585UCc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "MVIKotlin and Decompose with Arkadii Ivanov",
+      "summary": "Find out about the Model-View-Intent architecture pattern, learn how Decompose helps write better declarative multiplatform user interfaces with Kotlin, and discover that time travel is possible – at least for debugging.",
+      "url": "https://www.youtube.com/watch?v=pjcUBQwcdfo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Learn New Technologies",
+      "summary": "In this episode, Donn talks about the best way to learn a new technology from the ground up. Want to learn something new? This episode is for you.",
+      "url": "https://fragmentedpodcast.com/episodes/205/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android On Demand Modules",
+      "summary": "This course by Amr Yousef walks viewers through adding dynamic feature modules to their application. It starts with the basic setup and evolves to more advanced topics such as navigation and injecting dependencies",
+      "url": "https://www.youtube.com/playlist?list=PLQ-kWxQHnfyxLosF2Lc9wVJNFvCe8V2rc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Reactive State Management with Jetpack",
+      "summary": "Gábor Váradi shows what cases to consider when working with state on Android, how to use state for loading data asynchronously, how we can cut down on potential edge cases to consider, and how a combination of Jetpack components can be used to help us with that.",
+      "url": "https://www.youtube.com/watch?v=PH9_FjiiZvo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Complexity",
+      "summary": "Android development can often feel overwhelming – there’s so, so many things to take care of around a single app. Here’s a brief look by Márton Braun at all the things* that an Android developer would have to consider, do, and test for.",
+      "url": "https://www.youtube.com/watch?v=oviKxLOkFlU",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Mobile Apps at Scale: 39 Engineering Challenges",
+      "summary": "Gergely Orosz announced the launch of \"Building Mobile Apps at Scale: 39 Engineering Challenges.\" The book is free as a PDF, thanks to fantastic sponsors.",
+      "url": "https://www.mobileatscale.com/",
+      "sponsored": false
+    }
+  ]
+}

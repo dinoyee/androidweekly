@@ -1,0 +1,182 @@
+{
+  "number": 582,
+  "date": "2023-08-06",
+  "href": "/issues/issue-582",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Permissions 快速入門",
+      "summary": "Bevan Steele 示範如何將 Jetpack Compose Permissions 加入應用程式。",
+      "url": "https://www.rockandnull.com/how-to-request-permissions-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "想改善應用程式的使用體驗嗎？",
+      "summary": "透過應用程式當機、使用者主動終止應用程式的紀錄，以及各起事件的詳細資料，深入了解行動裝置上的使用體驗。全新的火焰圖引擎可呈現「應用程式沒有回應」（ANR）發生前的堆疊追蹤，讓錯誤更容易重現，另有更多功能。",
+      "url": "https://www.instabug.com/blog/spring-2023-product-updates?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q223-june",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一起改善 Compose Multiplatform 應用程式的效能",
+      "summary": "Ekaterina Volodko 分享 JetBrains 如何提升 Compose Multiplatform 的算繪效能，讓動畫流暢播放，避免畫面異常或卡頓。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/08/help-improve-compose-multiplatform-apps-performance/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 GitHub Actions 建立 Android Lint 工作流程",
+      "summary": "SaqibM 示範如何使用 GitHub Actions 建立 Android Lint 工作流程。",
+      "url": "https://proandroiddev.com/android-lint-workflow-using-github-actions-327b56cb6535",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "撰寫方便 Swift 呼叫的 Kotlin Multiplatform API，第 V 篇：例外處理",
+      "summary": "André Oriani 示範如何撰寫讓 iOS 團隊成員也樂於使用的函式庫，本篇聚焦例外處理。",
+      "url": "https://proandroiddev.com/writing-swift-friendly-kotlin-multiplatform-apis-part-v-exceptions-425998f579e1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "改寫 UseCase：採用流暢介面與函數式寫法",
+      "summary": "Stephen Siapno 探討如何依照「Fluent and Fun Clean Architecture」系列的原則實作 Use Case。",
+      "url": "https://proandroiddev.com/transforming-usecase-embracing-fluent-and-functional-approach-2023-eba69d2117d6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 專案試用 K2 編譯器",
+      "summary": "Google 鼓勵開發者使用新的 Kotlin K2 編譯器編譯專案，協助提升編譯器的穩定性，也為 Kotlin 2.0 做好準備。",
+      "url": "https://android-developers.googleblog.com/2023/07/try-k2-compiler-in-your-android-projects.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "怎麼還看得到 LiveData？Flow 呢？",
+      "summary": "Maia Grotepass 說明為何應以 StateFlow 取代 LiveData，並以 MutableStateFlow 取代 MutableLiveData。",
+      "url": "https://www.maiatoday.net/p/i-still-see-livedata-where-are-the-flows/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "並行處理一定要睡嗎？比較 delay() 與 Thread.sleep()",
+      "summary": "Shreyas Patil 比較 sleep() 與 delay()，說明在不同情境下該用哪一個。",
+      "url": "https://blog.shreyaspatil.dev/sleepless-concurrency-delay-vs-threadsleep",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "FeedFlow 登場：有自己設計主張的極簡 RSS 閱讀器",
+      "summary": "Marco Gomiero 宣布推出 FeedFlow。這款極簡 RSS 閱讀器有明確的設計主張，採用 Kotlin 與 Compose Multiplatform 開發，支援 Android、iOS 和 macOS。",
+      "url": "https://www.marcogomiero.com/posts/2023/introducing-feed-flow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Turbine 與 combine 運算子",
+      "summary": "Donovan LaDuke 分享一個小技巧，處理使用 Turbine 函式庫測試 combine 運算子產生的 Flow 時遇到的問題。",
+      "url": "https://dladukedev.com/articles/005_turbine_combine/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google 將關閉 Firebase Dynamic Links",
+      "summary": "Gergely Orosz 分析 Firebase Dynamic Links 停止服務對開發者的影響。",
+      "url": "https://blog.pragmaticengineer.com/google-shutting-down-firebase-dynamic-links/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫上 Android 開發者，歡迎與我們聯絡，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 團隊主管（EMEA 遠端）",
+      "summary": "加入 komoot 擔任 Android 團隊主管，帶領、培育並擴編一支目前由五位積極投入的 Android 開發者組成的團隊，共同規劃 Android 應用程式的未來方向。",
+      "url": "https://www.komoot.de/jobs/5E0934A98B/android-team-lead",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "feed-flow",
+      "summary": "FeedFlow 是一款有自己設計主張的極簡 RSS 閱讀器，支援 Android、iOS 和 macOS。",
+      "url": "https://github.com/prof18/feed-flow",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "申請 Google Play 拉丁美洲 $2M 基金補助",
+      "summary": "Google 在 2023 年再次推出 Indie Games Fund，資助獲選的拉丁美洲小型遊戲工作室。",
+      "url": "https://developers.googleblog.com/2023/08/indie-games-fund-apply-for-support-from-google-play-fund-in-latin-america.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "從擷取、編輯到播放、分享，Media Developer Center 一應俱全",
+      "summary": "Google 推出 Media Developer Center，集中收錄 Android 各種媒體應用情境的文件，方便開發者找到打造優質跨裝置應用程式所需的資訊。",
+      "url": "https://medium.com/androiddevelopers/capture-edit-play-and-share-the-media-developer-center-has-it-all-1223ca07ea9c",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "透過 Health Connect 深入了解健康與健身狀況",
+      "summary": "Google 分享開發者如何運用新的 Health Connect API。",
+      "url": "https://android-developers.googleblog.com/2023/08/health-connect-brings-together-peloton-oura-lifesum-for-deeper-health-and-fitness-insights.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Test Builder 模式提升測試技巧",
+      "summary": "Charfaoui Younes 解說 Test Builder 模式的概念，並以實際案例示範如何運用，幫助你提升測試技巧。",
+      "url": "https://www.youtube.com/watch?v=wWz4NXqwLYw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Android 上使用 Firebase Firestore 與 PaLM 建立聊天機器人",
+      "summary": "Alex Mamo 介紹一種簡單做法，在 Android 上使用 Jetpack Compose 整合 Cloud Firestore 與 PaLM API。",
+      "url": "https://www.youtube.com/watch?v=1K8PKXM8FVw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Top App Bar（工具列）：Material3 使用者體驗",
+      "summary": "Philipp Lackner 示範如何在 Material3 工具列套用各種建議的捲動動畫，讓操作更直覺。",
+      "url": "https://www.youtube.com/watch?v=EqCvUETekjk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 的 Live Edit",
+      "summary": "Live Edit 提供編輯 Compose UI 的新方式，可將程式碼變更即時部署到實體裝置或模擬器上執行中的應用程式。",
+      "url": "https://www.youtube.com/watch?v=j1Db1J0c3s4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "整合 Google ML Kit、CameraX 與 Jetpack Compose",
+      "summary": "Yanneck Reiß 將 Text Recognition API 與 CameraX、Jetpack Compose 整合，實作即時辨識並顯示相機畫面文字的功能。",
+      "url": "https://www.youtube.com/watch?v=wCADCaeS8-A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "修正 PLR 回報的觸控目標尺寸問題",
+      "summary": "簡介 Google Play 推出前測試報告如何回報應用程式的無障礙問題。",
+      "url": "https://www.youtube.com/watch?v=2ae-5TlKL8U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon Berlin 2023",
+      "summary": "Droidcon Berlin 2023 所有議程的演講影片。",
+      "url": "https://www.droidcon.com/content/?filter_postyear=2023&filter_post_event_tag=droidcon-berlin",
+      "sponsored": false
+    }
+  ]
+}

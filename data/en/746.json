@@ -1,0 +1,196 @@
+{
+  "number": 746,
+  "date": "2026-09-27",
+  "href": "/issues/issue-746",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile debugging: full context, no sampling",
+      "summary": "Debugging mobile apps is weird: intermittent connections, mid-onboarding drop-offs, edge cases on devices you've never tested. bitdrift captures 100% of data, unsampled and in real time, so it’s immediately queryable by engineers and agents. Try bitdrift: mobile observability for the real world.",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Securing Android SDKs: A Defense-in-Depth",
+      "summary": "Enrique López-Mañas examines layered defenses against SDK tampering: obfuscation, request signing, device attestation, and replay protection.",
+      "url": "https://lopez-manas.com/articles/2026-09-02_securing-android-sdks-a-defense-in-depth/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin Compiler 1.2: Compile-Time Safety for ALL Koin DSL",
+      "summary": "Arnaud Giuliani explains how Koin Compiler 1.2 extends compile-time dependency validation to all Koin DSL styles.",
+      "url": "https://blog.insert-koin.io/koin-compiler-1-2-compile-time-safety-for-all-koin-dsl-4603787b9921",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scan your APK before attackers do",
+      "summary": "Android apps face over 14 million attacks annually, and most vulnerabilities are found too late. DerScanner brings enterprise-grade SAST to your APK: false positives cleared, context-aware fixes ready to apply. 14-day community edition access.",
+      "url": "https://derscanner.com/scan-your-apk/?utm_source=AW&utm_medium=email&utm_campaign=APK",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to represent a fetching state: FetchingState",
+      "summary": "Marcin Moskala explains why a data class beats a sealed class for representing loading, refresh, and error states.",
+      "url": "https://kt.academy/article/FetchingState",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin on Android, iPhone and the web: the mobile apps' Kotlin code is powering our JavaScript website",
+      "summary": "Nirmal Jeffrey explains how sharing Kotlin logic across Android, iOS, and web kept his app's rules in sync.",
+      "url": "https://dev.to/nirmal_jeffrey_03424ad8d7/kotlin-on-android-iphone-and-the-web-the-mobile-apps-kotlin-code-is-powering-our-javascript-3759",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Custom Layout: Libby's Book Arrangement",
+      "summary": "Kevin Desai builds a custom Compose layout recreating Libby's herringbone book arrangement using geometry and placeWithLayer.",
+      "url": "https://androidadventures.dev/jetpack-compose-custom-layout-libbys-book-arrangement-5d1a26284395",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "From a prompt to native Compose UI: building PocketCommunity with A2UI",
+      "summary": "Akshay Nandwana explains how PocketCommunity turns Gemini-generated component trees into native Compose UI via A2UI.",
+      "url": "https://androidengineers.substack.com/p/from-a-prompt-to-native-compose-ui",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Proxy your Android emulator and iOS simulator to your local Docker stack",
+      "summary": "Jan Rabe explains routing emulator HTTPS traffic through a local proxy to reach a Dockerized dev stack.",
+      "url": "https://medium.com/@kibotu/proxy-your-android-emulator-and-ios-simulator-to-your-local-docker-stack-d251321d8017",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How a Forgotten Feature Flag Took Down a Critical Feature",
+      "summary": "Nav Singh recounts how a forgotten feature flag left production on a legacy path, exposing monitoring gaps.",
+      "url": "https://navczydev.medium.com/how-a-forgotten-feature-flag-took-down-a-critical-feature-e9e0a1515772",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OCR as a Document, Not Just a String",
+      "summary": "Andrew Malitchuk builds a Kotlin Multiplatform OCR SDK unifying Tesseract and Vision into one structured document model.",
+      "url": "https://medium.com/gitconnected/ocr-as-a-document-not-just-a-string-c434660fef86",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rendering AI agent generated UI using Jetpack Compose A2UI and Koog",
+      "summary": "John O'Reilly demonstrates rendering AI agent generated UI via Google's new A2UI Compose library alongside a Koog-based agent.",
+      "url": "https://johnoreilly.dev/posts/a2ui-compose-koog/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tracking execution events for your WorkManager Workers",
+      "summary": "Harsh Shandilya explores WorkManager 2.12.0's new ExecutionEventListener API for tracking worker execution metrics.",
+      "url": "https://msfjarvis.dev/posts/tracking-execution-events-for-your-workmanager-workers/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Focora",
+      "summary": "A zero-dependency Android library that adds shape-morphing, animated spotlight tutorials for feature discovery.",
+      "url": "https://github.com/cocodestudio/Focora",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TrendingAI",
+      "summary": "A Kotlin Multiplatform app that aggregates GitHub Trending, Hacker News, and Product Hunt with AI-powered summaries.",
+      "url": "https://github.com/HarlonWang/TrendingAI",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-bridge",
+      "summary": "A real-time on-device visual editor for Jetpack Compose with zero-rebuild live UI tuning and AST-guided source splicing.",
+      "url": "https://github.com/JALAL591/compose-bridge",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "uncial-kmp",
+      "summary": "An on-device OCR SDK for Kotlin Multiplatform that extracts structured documents from PDFs and images, supporting Ukrainian.",
+      "url": "https://github.com/andrew-malitchuk/uncial-kmp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Haze 2.0",
+      "summary": "Haze 2.0 adds a Glass effect API, a shared effects foundation for custom effects, and better blur performance.",
+      "url": "https://chrisbanes.me/posts/haze-2.0.0/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KtorMonitor",
+      "summary": "A Kotlin Multiplatform library that monitors and inspects Ktor Client, OkHttp, and http4k network traffic.",
+      "url": "https://github.com/CosminMihuMDC/KtorMonitor",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Bring your Android game to the car screen today",
+      "summary": "Google announces the Android Auto and Automotive OS games category is now generally available for publishing.",
+      "url": "https://android-developers.googleblog.com/2026/09/bring-android-game-to-car-screen.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Land your apps on Googlebook with adaptive development",
+      "summary": "Google unveils Googlebook, Android-based laptops, and shows how adaptive layouts help apps scale to desktop.",
+      "url": "https://android-developers.googleblog.com/2026/09/adaptive-development-scale-app-googlebook.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Build your way: Use any AI agent of your choice in Android Studio",
+      "summary": "Android Studio adds Bring Your Own Agent support, letting developers use Claude Agent, Codex, or Antigravity with IDE-native tooling.",
+      "url": "https://android-developers.googleblog.com/2026/09/build-your-way-use-any-ai-agent-in-android-studio.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building AI-Powered Web Apps in Kotlin/Wasm",
+      "summary": "Zalim Bashorov demonstrates building client-side AI-powered web apps using Kotlin/Wasm and native browser AI APIs.",
+      "url": "https://www.youtube.com/watch?v=QqTdGg2wYxY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin's Name-Based Destructuring",
+      "summary": "Kotlin by JetBrains demonstrates the new experimental name-based destructuring feature for data classes.",
+      "url": "https://www.youtube.com/watch?v=He8J34KHEY4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Swift Export: Where We Stand",
+      "summary": "Pamela Hill-Galloway shows the current state of Kotlin's Swift Export for calling shared code from Swift.",
+      "url": "https://www.youtube.com/watch?v=gHxvCWA5mtY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Difftray and the agentic code review loop",
+      "summary": "The Developers' Bakery podcast discusses Difftray, a tool for reviewing AI coding agents' changes faster than they can produce them.",
+      "url": "https://thebakery.dev/102/",
+      "sponsored": false
+    }
+  ]
+}

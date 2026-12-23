@@ -1,0 +1,189 @@
+{
+  "number": 196,
+  "date": "2016-03-13",
+  "href": "/issues/issue-196",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Model View Presenter in Android, part 2",
+      "summary": "In the second part of this series Tin Megali implements his own version of MVP, using canonical form without any libraries from outside Android SDK/Java.",
+      "url": "http://www.tinmegali.com/en/model-view-presenter-mvp-in-android-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advanced RxJava: RxJava design retrospect",
+      "summary": "RxJava is now out more than 3 years and lived through several significant version changes. In this blog post, Dávid Karnok points out design and implementation decisions that he personally thinks wasn't such a good idea.",
+      "url": "http://akarnokd.blogspot.it/2016/03/rxjava-design-retrospect.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dependency injection with Dagger 2 - Producers",
+      "summary": "Miroslaw Stanek takes a look at Dagger Producers - an extension to Dagger 2 that implements asynchronous dependency injection in Java.",
+      "url": "http://frogermcs.github.io/dependency-injection-with-dagger-2-producers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Random Musings on the N Developer Preview",
+      "summary": "Each time Google releases a new developer preview, Mark Murphy rummages through the API differences report and the high-level overviews. What you see in the overviews is interesting, but there appears to be a lot more changing under the covers than may be obvious from those overviews.",
+      "url": "https://commonsware.com/blog/2016/03/09/random-musings-n-developer-preview.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Indeterminate – Part 5",
+      "summary": "Mark Allison is creating an approximation of the material circular indeterminate ProgressBar which is backward compatible to API 11. In this part he fine tunes the Interpolators to get closer to what the Lollipop+ implementation is doing.",
+      "url": "https://blog.stylingandroid.com/indeterminate-part-5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fragment transitions with shared elements",
+      "summary": "One of the cornerstones of Material design is meaningful motion between screens. Bryan Herbst hasn't seen many articles on how to use these transitions with Fragments, so he wrote this.",
+      "url": "https://medium.com/@bherbst/fragment-transitions-with-shared-elements-7c7d71d31cbb#.lgy5ki9si",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why I don't want to use Kotlin for Android Development yet",
+      "summary": "Even though Kotlin is better than Java in many points, according to Artem Zin it still has significant drawbacks. Here's a list of these issues.",
+      "url": "http://artemzin.com/blog/why-i-dont-want-to-use-kotlin-for-android-development-yet/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Analyse a stack trace (Android Studio protips #2)",
+      "summary": "Sebastiano Poggi shares his second Android Studio tip, this time about debugging and how stack traces can be used to quickly navigate to code.",
+      "url": "https://medium.com/@seebrock3r/analyse-a-stack-trace-android-studio-protips-2-7d452056223a#.uz1faqy82",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Comparing the Performance of Dependency Injection Libraries",
+      "summary": "Dependency injection (DI) has become an increasingly popular tool in Android development. While it may be tempting to toss in dependencies to a variety of libraries, it’s also important to keep in mind the potential toll that dependency injections can have on your application’s performance.",
+      "url": "http://blog.nimbledroid.com/2016/03/07/performance-of-dependency-injection-libraries.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Ship better apps faster with buddybuild",
+      "summary": "Buddybuild is the easiest way to automate building, deploying and gathering feedback for your Android apps. Instantly send app builds to users with buddybuild’s built-in email and Slack based deployment system. Then, with a simple screenshot, users can easily send feedback along with important device metadata giving you perfect insight into any bugs they experience. Ship better apps, faster with buddybuild - no sign-in required to try the demo!",
+      "url": "https://buddybuild.com/?ref=androidweekly0307",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired - The Marketplace for Android Developer Jobs",
+      "summary": "Android developers are in demand, so shouldn't companies apply to you? On Hired, that's exactly how it works. Get 5+ job offers from companies like Uber, Stripe, and Facebook with 1 application. Join Hired today and get a 1k bonus when you get a job!",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Yelp connects consumers with great local businesses all across the world. We’re looking for Android developers of all levels who love creating delightful user experiences for millions of people and thrive in taking ownership of the product they work on.",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ MileIQ (Microsoft)",
+      "summary": "Reinvent the future of personal productivity. At MileIQ, we’re delivering mobile productivity tools for the modern workforce. Our solutions remove administrative hassles and give users back their time and money, freeing them to focus on the things they care about most.",
+      "url": "http://aka.ms/Nz0n5e",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dart: Extras \"injection\" library for Android, new version 2.0",
+      "summary": "Dart let’s you annotate activity fields with @InjectExtra and an annotation processor will map them to values from the intent’s bundle (or any other bundle). Dart 2 now features Henson a new annotation processor that generates a small DSL to build intents.",
+      "url": "https://github.com/f2prateek/dart/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "First Preview of Android N: Developer APIs & Tools",
+      "summary": "Google has announced a Developer Preview of the N release of Android! They're doing something a little different this year by releasing the preview early… really early.",
+      "url": "http://android-developers.blogspot.com/2016/03/first-preview-of-android-n-developer.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Support Library 23.2.1 available now",
+      "summary": "This release of the Android Support Library fixes a number of bugs in Support v4, AppCompat, CardView, RecyclerView, MediaRouter, Leanback, Design, and Vector Drawable Compat.",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/BZgzpAqkd8G",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "teshi: DroidKaigi + Apps",
+      "summary": "Chiu-ki's first interview in Japanese! She chats with teshi about her apps.",
+      "url": "https://www.youtube.com/watch?v=ASS1sjypG_o&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Breaking Down the build.gradle File",
+      "summary": "Annyce Davis teaches you more about gradle build files. In this episode you will learn more about the structure of the build.gradle file, the purpose of the buildScript block and how plugins are added to your build process.",
+      "url": "https://caster.io/episodes/breaking-down-the-build-gradle-file/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What’s New in Android N",
+      "summary": "And learn more about how you can build your apps for Doze, multi-window, picture-in-picture, Data Saver, newly-redesigned notifications (with Direct Reply and grouping), Direct Boot, Scoped Directory Access, background optimizations and JobScheduler. And more!",
+      "url": "https://www.youtube.com/watch?v=CsulIu3UaUM&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Better Android Development with Kotlin and Gradle",
+      "summary": "Ty Smith & Yohan Hartanto's presentation from the Bay Area Gradle Users meetup.",
+      "url": "https://www.youtube.com/watch?v=Hm37rWYdfv4&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Effective Java for Android Developers – Item #8",
+      "summary": "This mini Fragment introduces Joshua’s eighth Item. This one is a doozy, probably one of the longest items in the group of the effective Java series, but most definitely quite important.",
+      "url": "http://fragmentedpodcast.com/episodes/31/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Performance Testing Tools in Android",
+      "summary": "Rebecca Franks discusses various tools (and how to use them) to ensure your app isn’t slow or dropping frames. Enabling your app to run smoothly across a larger set of devices.",
+      "url": "https://www.youtube.com/watch?v=gk2D7A8MjDo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TheContext Episode 3, Part 1: RxJava with its core developer David Karnok",
+      "summary": "Guest is David Karnok, one of the core developers of RxJava! David is most active developer of RxJava for last ~8 month (or more), also, he started development of RxJava 2 and works on some other Reactive libraries.",
+      "url": "https://github.com/artem-zinnatullin/TheContext-Podcast/releases/tag/Episode_3_Part_1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TheContext Episode 2 - Testing with Mike Evans",
+      "summary": "Artem Zinnatullin and Mike Evans discuss a wide range of topics covering testing on Android.",
+      "url": "https://github.com/artem-zinnatullin/TheContext-Podcast/releases/tag/Episode_2",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Episode 44: Power On",
+      "summary": "",
+      "url": "http://androidbackstage.blogspot.com/2016/03/episode-44-power-on.html",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Last chance for Droidcon SF!",
+      "summary": "The very first Droidcon SF is already next week! Don’t miss out on the chance to meet top Android speakers and all the Android community! Check out our awesome lineup and schedule and get a ticket with 25% with the promo code DROIDCON4AW20. Hope to see you at Droidcon SF soon!",
+      "url": "http://sf.droidcon.com",
+      "sponsored": false
+    }
+  ]
+}

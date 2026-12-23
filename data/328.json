@@ -1,0 +1,182 @@
+{
+  "number": 328,
+  "date": "2018-09-23",
+  "href": "/issues/issue-328",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "那些習以為常卻做錯的事",
+      "summary": "Gabor Varadi 反思日常 Android 開發中容易踩到的陷阱，並提出一種可能的解法。",
+      "url": "https://proandroiddev.com/all-the-things-were-doing-wrong-but-take-for-granted-a-retrospective-glance-at-android-ad7e942d09cf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "製作高度動畫的實用小工具",
+      "summary": "Juhani Lehtimäki 說明如何用 StateListAnimator 為採用 Material Design 的 App 增添一點趣味。",
+      "url": "https://proandroiddev.com/statelistanimator-a-powerful-little-tool-for-elevation-animation-4b31781e98a0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "排解 Actions on Google 常見錯誤",
+      "summary": "Leon Nicholls 整理 Actions on Google 的常見錯誤，並分享如何提升開發效率，讓 Actions 運作更穩定。",
+      "url": "https://medium.com/google-developers/debugging-common-actions-on-google-errors-7c8527378d27",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Hired 尋找下一份 Android 工作",
+      "summary": "Hired 是職涯媒合平台，運用智慧配對，為科技人才牽線全球最具創新力的企業。我們結合先進技術與公正的職涯輔導，讓人才和雇主更快找到合適的對象，目標是讓每個人都能找到喜愛的工作。",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "重新打造下載管理器",
+      "summary": "Android 讓開發者能在 App 中加入下載功能，但要擴充或自訂下載行為並不容易。因此，Novoda 團隊打造了改良版的 Download Manager。",
+      "url": "https://blog.novoda.com/download-manager-v2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從型別認識 Kotlin",
+      "summary": "Márton Braun 帶你探索 Kotlin 的型別系統，了解日常寫程式時習以為常的語言結構如何運作。",
+      "url": "https://www.kotlindevelopment.com/typical-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 測試驅動開發教學",
+      "summary": "Victoria Gonda 介紹測試驅動開發（TDD）的基礎，帶你在開發 Android App 時有效運用 TDD。",
+      "url": "https://www.raywenderlich.com/7109-test-driven-development-tutorial-for-android-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 FCM 傳送通知給使用者",
+      "summary": "本文說明何時該產生遠端通知、該如何產生，才能即時告知使用者最新消息，同時盡量減少耗電。",
+      "url": "https://android-developers.googleblog.com/2018/09/notifying-your-users-with-fcm.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Multiplatform 開發 Android 與 iOS App",
+      "summary": "Adrian Bukros 帶你理清 Kotlin Multiplatform 的用法，並示範如何建立簡單的範例 App，實際測試這項技術的能力。",
+      "url": "https://www.kotlindevelopment.com/kotlin-multiplatform-in-action/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google 助理正式支援 Google Sign-In",
+      "summary": "Silvano Luciani 介紹 Actions on Google 目前提供的各種帳戶連結方式，以及使用各種方式時應注意的事項。",
+      "url": "https://medium.com/google-developers/general-availability-of-google-sign-in-for-the-assistant-9bda9cb0179c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "原來 Kotlin 宣告類別這麼簡潔！",
+      "summary": "Lara Martín 分享一個小技巧，示範 Kotlin 建構子能寫得多簡潔。",
+      "url": "https://medium.com/@laramartin/wow-declaring-classes-in-kotlin-dbcb56388443",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 加入影片播放：用 Exoplayer2 實作子母畫面",
+      "summary": "本文示範如何用 Exoplayer2 以子母畫面播放影片。",
+      "url": "https://medium.com/s23nyc-tech/drop-in-android-video-exoplayer2-with-picture-in-picture-e2d4f8c1eb30",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的機器學習入門：第 3 篇",
+      "summary": "系列最終篇中，Mark Allison 串接 MLKit 模型，完成數字辨識 App。",
+      "url": "https://blog.stylingandroid.com/ml-for-android-developers-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "The Fabulous App 背後的故事",
+      "summary": "Taylor Ling 分享打造這款 App 時遇到的設計挑戰，以及如何透過設計鼓勵使用者學習、養成好習慣並提升自我。",
+      "url": "https://phase.com/magazine/story-behind-the-fabulous-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們正在尋找熟悉 Android 框架、懂得以漂亮的程式碼打造出色 App 體驗的開發者。你將負責主要功能的架構設計，讓全球使用者都能用到你的程式碼。",
+      "url": "https://jobs.lever.co/signal/cc2a16be-b9aa-496e-ba2c-cf8ba3672267",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（不限性別）",
+      "summary": "Stocard 正在招募全心投入的 Android 開發者，一起打造歐洲領先、使用者超過 25 million 的行動錢包。Stocard 曾獲 Apple 選為年度最佳 App 之一，也是少數獲 Google 團隊選入 Android Excellence 的 App。",
+      "url": "https://stocardapp.com/de/de/jobs/6e4021c9-fa98-4d53-83ad-3dcd2b84fbe8#Senior-Android-Entwickler-(mw)",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android / FireTV 開發者",
+      "summary": "厭倦了開發一個又一個 REST App 嗎？加入 Waipu 專案擔任 Android / FireTV 開發者，與團隊運用最新技術，一起打造頂尖的新一代 IPTV 平台。",
+      "url": "https://uploads.strikinglycdn.com/files/cd2af5b4-f22d-454c-91f7-21661c048e44/Stellenausschreibung_Senior%20Android%20Entwickler.pdf",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Cockpit",
+      "summary": "輕鬆定義一組參數，讓開發者能在執行期間透過內建的精簡介面查看與修改。",
+      "url": "https://github.com/Polidea/Cockpit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "download-manager",
+      "summary": "以 AOSP DM 為基礎的下載管理器，支援將檔案下載到內部私有儲存空間。",
+      "url": "https://github.com/novoda/download-manager",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "github-multiplatform-example",
+      "summary": "適用於 iOS 與 Android 的 Kotlin Multiplatform 範例 App。",
+      "url": "https://github.com/adrianbukros/github-multiplatform-example",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "AndroidX 1.0.0 正式發布",
+      "summary": "AndroidX 1.0.0 穩定版已可用於正式環境。",
+      "url": "https://developer.android.com/topic/libraries/support-library/androidx-rn",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：從開發者的角度做設計",
+      "summary": "Huyen 邀請 GDE、同時也是 99 開發者的 Walmyr Carvalho，聊聊開發者如何做設計。",
+      "url": "https://www.youtube.com/watch?v=3uaRqkaLiQc&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "你不可能學會所有事",
+      "summary": "Android 生態系快速成長，無論是新手或資深開發者，想跟上所有變化都難免感到吃力。Donn 分享了他的看法。",
+      "url": "http://fragmentedpodcast.com/episodes/135/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Filament",
+      "summary": "本集 Chet 和 Tor 與 Romain 聊聊 Filament。這套採用物理式算繪的即時引擎支援 Android、Windows、Linux 與 macOS。",
+      "url": "https://androidbackstage.blogspot.com/2018/09/episode-98-filament.html",
+      "sponsored": false
+    }
+  ]
+}

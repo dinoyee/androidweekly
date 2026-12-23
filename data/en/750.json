@@ -1,0 +1,196 @@
+{
+  "number": 750,
+  "date": "2026-10-25",
+  "href": "/issues/issue-750",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Who reviews all the mobile code AI writes?",
+      "summary": "75% of mobile EMs surveyed require an extra review of AI code before it ships. As AI writes more of each release, reviewers either become the bottleneck or turn into a rubber stamp. Leaders from Thomson Reuters, Mercado Libre, and Salesforce discuss how they’re handling it. Live Nov 12, 1pm ET.",
+      "url": "https://www.runway.team/webinar/the-new-mobile-bottleneck-shipping-ai-written-code?utm_source=android-weekly&utm_medium=newsletter&utm_campaign=bottleneck-webinar&utm_content=2026-10-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improving the Smoothness of Android Compose Screens",
+      "summary": "rayford examines how to monitor Compose recomposition triggers by injecting instrumentation at compile time with ASM.",
+      "url": "https://medium.com/@ruyouwei/improving-the-smoothness-of-android-compose-screens-47607da631c8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AI, Meet App: Android AppFunctions",
+      "summary": "Katie Barnett shows how to implement Android AppFunctions, letting apps act as on-device MCP servers.",
+      "url": "https://proandroiddev.com/ai-meet-app-android-appfunctions-30bb845a4787",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Stop scaling Android testing with more hardware",
+      "summary": "Anbox Cloud 1.30 adds fully virtualized Android. Bring AOSP, AAOS, or Cuttlefish images, scale GPU-accelerated instances on demand, and run CTS/VTS with 24/7 support. No physical devices or emulators needed. To stream and test apps, run containerized Android on Anbox Cloud across Arm and x86.",
+      "url": "https://canonical.com/anbox-cloud?utm_source=newsletter&utm_medium=social",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Front Wing, Not Small Wing: Design Tokens for Native UI in KMP",
+      "summary": "KMP Bits argues shape tokens should be named by role, generating matching Compose and SwiftUI shapes from one file.",
+      "url": "https://medium.com/@kmpbits/front-wing-not-small-wing-design-tokens-for-native-ui-in-kmp-kmp-bits-3595b281d1b4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Grab Reduces ANRs by 32% and improves startup time by 35% with R8 and Profile guided optimization",
+      "summary": "Ajesh Pai, Nguyen Van Minh and Tracy Agyemang outline how Grab cut ANRs with R8 and Baseline Profiles.",
+      "url": "https://developer.android.com/blog/posts/grab-r8-profile-guided-optimization-anr-startup-time",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building On-Device AI Agents on Android with Google ADK — Part 6: Advanced Agent Architectures",
+      "summary": "Pankaj Rai explores multi-agent teams for on-device Android AI, adding supervisor routing and approval safety gates.",
+      "url": "https://medium.com/google-developer-experts/building-on-device-ai-agents-on-android-with-google-adk-part-6-advanced-agent-architectures-b4b2bffbf1ba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mitigating CVE-2026-111943 in OkHttp",
+      "summary": "Jesse Wilson shares a workaround for leaked certificate authority keys affecting OkHttp users until patched releases arrive.",
+      "url": "https://publicobject.com/2026/10/20/mitigating-bad-roots-in-okhttp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What I learned shipping a running app with Kotlin Multiplatform",
+      "summary": "Steven Rogers shares lessons from shipping a running app with Kotlin Multiplatform, Compose, and native watch code.",
+      "url": "https://fluxrunai.com/blog/kotlin-multiplatform-running-app",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Flake-Free Flow Tests in Kotlin - Hardening Coroutine Tests",
+      "summary": "Kevin Schildhorn explains how to avoid flaky Kotlin flow tests by controlling coroutine dispatchers and schedulers.",
+      "url": "https://touchlab.co/flake-free-flow-tests-pt1-coroutines",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DTO → Domain → UI Model: When Is the Mapping Worth It?",
+      "summary": "Ravi Rawal examines whether DTO, domain, and UI model mapping layers in Clean Architecture are worth their cost.",
+      "url": "https://ravirawal13.medium.com/dto-domain-ui-model-mapping-clean-architecture-2603f0010fcf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gemini Nano Prompt Budget: 4,000-Token Input Limit",
+      "summary": "Sai Ram Kotha examines how Gemini Nano's 4,000-token input limit shapes on-device Android prompt budgets.",
+      "url": "https://sairamkotha.hashnode.dev/gemini-nano-4-is-in-preview-your-prompt-budget-still-has-to-fit",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Shipping a 584 MB Gemma model through Google Play",
+      "summary": "Kevin Desai walks through shipping a 584 MB Gemma model via Play for On-Device AI.",
+      "url": "https://androidadventures.dev/shipping-a-584-mb-gemma-model-through-google-play-b4df1825c6b8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Push notifications not showing on Xiaomi, Oppo, Vivo and Realme",
+      "summary": "Rushi Patel explains how Xiaomi, Oppo, Vivo and Realme battery savers block pushes and what developers can change.",
+      "url": "https://signops.dev/blog/push-notifications-xiaomi-oppo-vivo/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Morphing a Floating Action Button into a Dialog in Compose Multiplatform",
+      "summary": "Joe Birch shows how to morph a floating action button into a dialog in Compose Multiplatform.",
+      "url": "https://joebirch.co/uncategorized/morphing-a-floating-action-button-into-a-dialog-in-compose-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hacktoberfest: 13 small, well-described issues in a Kotlin library for AI agents",
+      "summary": "Manuel Alejandro Hermoso outlines 13 small, well-described Hacktoberfest contribution issues for Telar, a Kotlin AI-agent library.",
+      "url": "https://dev.to/cuento3yllevo2/hacktoberfest-13-small-well-described-issues-in-a-kotlin-library-for-ai-agents-3b8c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AI Can Write My Kotlin. Who's Going to Debug It at 2 AM?",
+      "summary": "Mayank Kumar examines why passing AI-generated Android tests does not prove an app works on real devices.",
+      "url": "https://imayankkumar.com/blog/ai-can-write-my-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Event Box",
+      "summary": "A floating on-screen log that shows Android analytics events live on the device, so testers need no logcat.",
+      "url": "https://github.com/JpOriginDev/event-box",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeStateMonitor",
+      "summary": "A Compose compiler plugin that logs why composables recomposed, naming each changed parameter or state value.",
+      "url": "https://github.com/hellsong/ComposeStateMonitor",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CmpDevicePreview - Compose Multiplatform Device Preview Library",
+      "summary": "A Compose Multiplatform library that renders your app inside simulated device frames for web previews.",
+      "url": "https://github.com/Apadmi-Engineering/CMPDevicePreview",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MorphingFab",
+      "summary": "A Compose Multiplatform library that morphs a floating action button into an alert dialog.",
+      "url": "https://github.com/hitherejoe/MorphingFab",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Tellyscope",
+      "summary": "A Kotlin app that debloats Android TVs and transfers files from your phone, with no root or PC.",
+      "url": "https://github.com/man15h/tellyscope",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "A more reliable way to add and edit contacts on Android",
+      "summary": "Google announces apps must use contact intents instead of WRITE_CONTACTS, with MANAGE_CONTACTS arriving in Android 17 QPR2.",
+      "url": "https://developer.android.com/blog/posts/reliable-way-to-add-and-edit-contacts-android",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Inside Airbnb's UI Motion Architecture",
+      "summary": "Learn how Airbnb engineers build fluid, battery-friendly UI motion and text animation.",
+      "url": "https://www.youtube.com/watch?v=jXpGFIt7AgQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Can an agent port our Android app to iOS? - Code, Commit, Deploy, Repeat (S2E4)",
+      "summary": "Firebase shows an agent porting an Android book-Q&A app to iOS, testing whether it succeeds.",
+      "url": "https://www.youtube.com/watch?v=xRryePAlo9w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How this skill helps me to understand AI code",
+      "summary": "Philipp Lackner shows how AI-generated quizzes in pull requests help reviewers understand AI-written code, integrated into CI.",
+      "url": "https://www.youtube.com/watch?v=5sz5YywkMcE",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "number": 666,
+  "date": "2025-03-16",
+  "href": "/issues/issue-666",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why mobile releases need to be managed [webinar]",
+      "summary": "The hidden costs of mobile releases—wasted time, rising risks, and developer frustration—add up quickly. Watch our on-demand webinar to learn why mobile releases are challenging—and how teams are cutting release times by 25% to deliver features faster and with confidence.",
+      "url": "https://www.runway.team/webinar/why-mobile-releases-need-to-be-managed?utm_source=newsletter&utm_medium=android-weekly&utm_campaign=jan-26-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Centering top-level dialog windows in Compose Multiplatform",
+      "summary": "Thomas Künneth provides a method to center top-level dialog windows within their parent windows in Compose Multiplatform applications, enhancing user experience on desktop platforms.",
+      "url": "https://dev.to/tkuenneth/centering-top-level-dialog-windows-in-compose-multiplatform-1nmk",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Man-in-the-Middle (MITM) Attacks in Android Development",
+      "summary": "Dobri Kostadinov explains MITM attacks in Android and recommends using TLS, certificate pinning, and security libraries to protect app communications.",
+      "url": "https://proandroiddev.com/man-in-the-middle-mitm-attacks-in-android-development-how-to-secure-your-app-062d1fdb3a7e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "New: Secure In-Person Payments for Mobile Apps",
+      "summary": "Highlights of Square’s Mobile Payments SDK: *PCI-compliant, embedded payment system *Supports diverse hardware for in-person payments *Reliable on the move, over the counter, & at a kiosk *Free to integrate and no API usage costs. Try Square Mobile Payments now",
+      "url": "https://fnf.dev/4kNHQPs",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating a Logo with Frosted Glass Effect in Jetpack Compose",
+      "summary": "Roman Khrupa demonstrates creating a frosted glass effect for logos in Jetpack Compose using the Haze library and custom composables.",
+      "url": "https://proandroiddev.com/creating-a-logo-with-frosted-glass-effect-in-jetpack-compose-bad2453b8512",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Swipeable Image Carousel with Smooth Animations in Jetpack Compose",
+      "summary": "Sahil Thakar demonstrates creating a swipeable image carousel in Jetpack Compose using the HorizontalPager component, incorporating contentPadding and pageSpacing to ensure smooth animations and partial visibility of adjacent images.",
+      "url": "https://proandroiddev.com/swipeable-image-carousel-with-smooth-animations-in-jetpack-compose-76eacdc89bfb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Enhancing Dropdown Menus with Searchable Selection",
+      "summary": "Kerry Bisset demonstrates enhancing Jetpack Compose dropdown menus by introducing a dedicated search field within the dropdown, improving usability for extensive lists.",
+      "url": "https://proandroiddev.com/enhancing-dropdown-menus-in-jetpack-compose-implementing-searchable-selection-f9ee040b08fc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Developers Blog: Jetpack WindowManager 1.4 is stable",
+      "summary": "Xiaodao Wu announces the stable release of Jetpack WindowManager 1.4, introducing features like activity stack pinning, pane expansion, and dialog full-screen dimming to enhance multi-window experiences on large-screen devices",
+      "url": "https://android-developers.googleblog.com/2025/03/jetpack-windowmanager-14-is-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unit Testing Lifecycle and State in ViewModels",
+      "summary": "Marcello Galhardo introduces ViewModelScenario, a helper in Lifecycle 2.9.0-alpha01, to facilitate unit testing of ViewModels by simulating lifecycle events and state restoration.",
+      "url": "https://medium.com/androiddevelopers/unit-testing-lifecycle-and-state-in-viewmodels-9d406c08cbd7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Develop Firebase Genkit Flows",
+      "summary": "Nozomi Koborinai provides a guide on enhancing local testing environments for Firebase Genkit functions by integrating the Firebase Local Emulator Suite.",
+      "url": "https://medium.com/firebase-developers/how-to-develop-firebase-genkit-functions-2677b386a227",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Automating Hoax Classification with Vertex AI and Cloud Functions",
+      "summary": "Esther Irawati demonstrates using Google’s Vertex AI and Vertex AI Endpoints to automate the classification of hoax content, aiming to combat the rapid spread of misinformation online.",
+      "url": "https://medium.com/google-developer-experts/hoax-classification-with-vertex-ai-and-vertex-ai-endpoints-420a2bb441ed",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fastlane in Kotlin Multiplatform projects",
+      "summary": "Gustavo Fão Valvassori demonstrates how to integrate Fastlane into Kotlin Multiplatform projects, detailing the creation of platform-specific lanes in the Fastfile to automate build, test, and deployment processes for both Android and iOS applications.",
+      "url": "https://touchlab.co/fastlane-kmp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Flow Operators: Buffer, Conflate, Debounce, and Sample",
+      "summary": "Ignacio Carrión delves into Kotlin Flow operators—buffer, conflate, debounce, and sample—explaining their roles in managing data emission and collection, especially when dealing with fast producers and slow consumers.",
+      "url": "https://carrion.dev/en/posts/flow-operators-buffer-conflate/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "OpenNote-Compose",
+      "summary": "Markdown Editor & Notebook for Android entirely based on Jetpack Compose.",
+      "url": "https://github.com/YangDai2003/OpenNote-Compose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developers Blog: The Third Beta of Android 16",
+      "summary": "Android 16 has officially reached Platform Stability today with Beta 3!",
+      "url": "https://android-developers.googleblog.com/2025/03/the-third-beta-of-android-16.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Health Connect Jetpack SDK is now in beta and new feature updates",
+      "summary": "Google announced significant Health Connect updates like the Jetpack SDK Beta, new datatypes and new permissions that will enable richer, more insightful app functionalities.",
+      "url": "https://android-developers.googleblog.com/2025/03/health-connect-jetpack-sdk-now-in-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Building excellent games with better graphics and performance",
+      "summary": "Vulkan is now Android’s official graphics API and find more updates to the Android Dynamic Performance Framework (ADPF) for improved game graphics and stability.",
+      "url": "https://android-developers.googleblog.com/2025/03/building-excellent-games-with-better-graphics-and-performance.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Multimodal image attachment is now available for Gemini in Android Studio",
+      "summary": "Paris Hsu announces that Gemini in Android Studio now supports multimodal inputs, allowing developers to attach images directly to prompts, enabling features like converting wireframes into Jetpack Compose code, explaining diagrams, and troubleshooting UI issues.",
+      "url": "https://android-developers.googleblog.com/2025/03/multimodal-image-attachment-now-available-gemini-android-studio.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "http4k with David Denton",
+      "summary": "Dive into the world of http4k with David Denton, exploring how you can treat your server as a function!",
+      "url": "https://thebakery.dev/95/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Top 4 Security Best Practices for Your Android App",
+      "summary": "Philipp Lackner shares 4 best practices with you that you should stick to in order to make your Android app very secure.",
+      "url": "https://www.youtube.com/watch?v=VQvfvXD3ec4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Debug Your Kotlin Apps Right in Your IDE with the Koin IDE Plugin",
+      "summary": "Kotzilla introduces the Koin IDE Plugin v1.0.0, a powerful tool designed to help developers debug and optimize their Kotlin apps directly within Android Studio.",
+      "url": "https://www.youtube.com/watch?v=keLLug6GrEo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Can Junie generate Kotlin code from UML?",
+      "summary": "Dave Leeds tasks Junie - JetBrains' new AI coding agent - with writing Kotlin code for some UML diagrams. Let's see if it can implement functions and properties based on context, notes, and other clues!",
+      "url": "https://www.youtube.com/watch?v=J_DFKIVJVE0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fix Kotlin App Issues in Minutes - Stop Debugging the Hard Way!",
+      "summary": "Fix Kotlin App Issues in Minutes - Stop Debugging the Hard Way!",
+      "url": "https://www.youtube.com/watch?v=952-vl05eHk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Multimodal for Gemini in Android Studio, the latest devices at MWC, XR and more!",
+      "summary": "Here's the winter episode of #TheAndroidShow from Barcelona, to give you the latest from Mobile World Congress and across the Android Developer world.",
+      "url": "https://www.youtube.com/watch?v=-Drt3YeIMuc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "XR Unlocked '24",
+      "summary": "Google announced Android XR at XR Unlocked. Get a firsthand look at the new platform for headsets and glasses. Build the future of XR!",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc-QmKJwwkfSvuJP_uSwQSjE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2025, Android Studio at 10, Android 16 Betas, and more!",
+      "summary": "Learn about the return of Google I/O, Android Studio Turning 10, the Android 16 Betas, Imagen in Firebase, the latest in AndroidX, and more!",
+      "url": "https://www.youtube.com/watch?v=i4cAnqEqBng",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Port your Android App to the Web - Part 2",
+      "summary": "In this episode, convert Android specific code to common code and refactor, the UI, business logic and unit tests.",
+      "url": "https://www.youtube.com/watch?v=szla7j29XlY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose Navigation: Scalable & Maintainable Setup",
+      "summary": "Jov Mit teaches about a scalable & maintainable setup of Compose Navigation.",
+      "url": "https://www.youtube.com/watch?v=to8mU012CG4",
+      "sponsored": false
+    }
+  ]
+}

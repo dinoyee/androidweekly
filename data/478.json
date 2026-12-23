@@ -1,0 +1,182 @@
+{
+  "number": 478,
+  "date": "2021-08-08",
+  "href": "/issues/issue-478",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Navigation-Material",
+      "summary": "Jossi Wolf 過去近 6 個月與 Navigation 團隊合作開發函式庫，讓 Navigation Compose 支援 Modal Bottom Sheets。",
+      "url": "https://jossiwolf.medium.com/introducing-navigation-material-%EF%B8%8F-a19ed5cc33fd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Waldo，省去撰寫測試腳本的工夫",
+      "summary": "文字與連結：Waldo 是首款完全免寫程式碼的行動應用程式測試方案。團隊中任何人都能建立可靠的自動化測試，協助你在使用者發現錯誤前修正問題。立即免費試用 Waldo。",
+      "url": "https://www.waldo.io/?utm_campaign=iOS%2BDev%2BWeekly&utm_medium=web&utm_source=iOS%2BDev%2BWeekly%2BIssue%2B516",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "試用 Kotlin/Native 的實驗性新記憶體模型",
+      "summary": "Russell Wolf 深入探討 Kotlin/Native 1.5.30-M1 搶先體驗版重新設計的記憶體模型。",
+      "url": "https://dev.to/touchlab/trying-out-the-experimental-new-kotlin-native-memory-model-235k",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "全球首款 Jetpack Compose 聊天 SDK！",
+      "summary": "Stream 新成立的 Jetpack Compose 團隊歷時數月，打造出首款 Compose 聊天 SDK。歡迎試用並分享心得。",
+      "url": "https://getstream.io/chat/compose/tutorial/?utm_source=android_weekly&utm_medium=promoted_newsletter&utm_content=developer&utm_campaign=08_01_2021&utm_term=jetpack",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 detekt 整合到開發流程",
+      "summary": "Harun Wangereka 示範如何將 detekt 整合到 Android 應用程式開發流程，協助偵測並預防程式碼異味。",
+      "url": "https://www.raywenderlich.com/24470020-integrating-detekt-in-the-workflow",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "以有限狀態機作為 Jetpack Compose 畫面的 ViewModel",
+      "summary": "Sergey Nes 逐步示範如何使用有限狀態機，為複雜的 UI 畫面建立模型。",
+      "url": "https://proandroiddev.com/finite-state-machine-as-a-viewmodel-for-jetpack-compose-screens-3c523db740b0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中使用 Glide、Coil 和 Fresco 載入圖片",
+      "summary": "Jaewoong Eum 介紹 Landscapist，這個函式庫能將多種圖片載入函式庫整合到 Compose UI。",
+      "url": "https://proandroiddev.com/loading-images-for-jetpack-compose-using-glide-coil-and-fresco-1211261a296e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Camera2：你想知道的一切",
+      "summary": "tomerpacific 在這篇文章中完整介紹如何使用 Camera2 API。",
+      "url": "https://proandroiddev.com/camera2-everything-you-wanted-to-know-2501f9fd846a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 重寫 AOSP Calendar 應用程式",
+      "summary": "Damian Patel 和 Mahi Kolla 分享將 AOSP Calendar 應用程式從 Java 改寫為 Kotlin 的過程。",
+      "url": "https://medium.com/androiddevelopers/re-writing-the-aosp-calendar-app-in-kotlin-48ceb0e3a65c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google I/O 應用程式的大螢幕 UI",
+      "summary": "Jonathan Koren 分享 Google I/O 應用程式改善大螢幕使用體驗的幾項技巧。",
+      "url": "https://medium.com/androiddevelopers/large-screen-ui-in-the-google-i-o-app-c4d3ddd98bd0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OkCredit 如何將 Android 應用程式的冷啟動時間縮短 70%",
+      "summary": "Anjal Saneen 分享他與團隊如何將應用程式的啟動時間縮短 70%。",
+      "url": "https://medium.com/okcredit/how-okcredit-android-app-improved-cold-startup-by-70-e02bda4836a8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Accompanist 在 Navigation Compose 中加入動畫",
+      "summary": "Ian Lake 說明接下來將如何為 Compose 的導覽功能加入更多動畫。",
+      "url": "https://medium.com/androiddevelopers/animations-in-navigation-compose-36d48870776b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "部署應用程式時自動解鎖 Android 裝置",
+      "summary": "Shabaz Ahmed 示範如何撰寫 bash 腳本，在部署應用程式時自動解鎖裝置。",
+      "url": "https://build3r.github.io/2021/08/01/auto_unlock_on_app_run.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 開發無障礙應用程式的最佳實務",
+      "summary": "Fanny Demey 整理多項最佳實務，讓盲人使用者也能順利操作 Jetpack Compose 應用程式。",
+      "url": "https://dev.to/fannydemey/best-practice-to-build-accessible-apps-with-jetpack-compose-1l5n",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發主管",
+      "summary": "Eimy 是消費性電子領域的科技新創公司。我們正在招募有才華、思慮周全的夥伴，一起打造能改變逾十億名使用者生活的創新產品。",
+      "url": "https://www.geteimy.com/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "NYTimes-Compose",
+      "summary": "這款離線優先的應用程式以 Jetpack Compose 和 MVVM 架構建置，提供 Top Stories API 的極簡實作。採用的元件包括 DataStore、Coroutines、ViewModel、LiveData、Room、Navigation-Compose、Coil-Accompanist 和 koin 等。",
+      "url": "https://github.com/akshay2211/NYTimes-Compose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "App Check Beta 版的新功能",
+      "summary": "Google 公布 App Check Beta 版的三項新功能：支援 iOS 的 App Attest、可設定權杖的存活時間（TTLs），以及可用 App Check 保護非 Firebase 後端。",
+      "url": "https://firebase.googleblog.com/2021/08/new-features-in-app-check-beta.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform 進入 Alpha 階段，統一桌面、Web 與 Android UI",
+      "summary": "Compose for Desktop 和 Compose for Web 雙雙進入 Alpha 階段！",
+      "url": "https://blog.jetbrains.com/kotlin/2021/08/compose-multiplatform-goes-alpha/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "遷移至 Compose：比較 ComposeView 的整合方式",
+      "summary": "Joe Birch 在影片中比較將 Jetpack Compose 加入既有 Android UI 版面的做法，並整理使用 ComposeView 與 AbstractComposeView 的心得。",
+      "url": "https://www.youtube.com/watch?v=X5o79Mvr7vo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "3 分鐘看懂 Android 應用程式架構指南",
+      "summary": "本篇介紹 Google 官方應用程式架構指南，說明如何依循最佳實務，打造現代、穩健且易於測試的 Android 應用程式。",
+      "url": "https://www.youtube.com/watch?v=4L3-DW-z7iI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Jay Ohms 談 Turbo Native for Android 和 Hotwire",
+      "summary": "Donn 與 Jay Ohms 聊 Turbo Native for Android、Hotwire，以及如何運用 Hotwire、Turbo、Stimulus 和 Strata 加快應用程式開發。",
+      "url": "https://fragmentedpodcast.com/episodes/220/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "效能分析：搭配 Systrace 使用取樣分析",
+      "summary": "Carmen Jackson 說明如何將取樣分析與 Systrace 的追蹤資料搭配使用，輕鬆掌握應用程式執行時的細節。",
+      "url": "https://www.youtube.com/watch?v=21lY_MMiD2g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：Compose 測試",
+      "summary": "本集 Nick 和 Romain 邀請 Filip Pavlis、Jelle Fresen 與 Jose Alcérreca，一起聊 Compose 測試。",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-171-compose-testing",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 十週年：這門程式語言的故事",
+      "summary": "一起慶祝 Kotlin 誕生 10 週年！",
+      "url": "https://www.youtube.com/watch?v=uE-1oF9PyiY",
+      "sponsored": false
+    }
+  ]
+}

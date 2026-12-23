@@ -1,0 +1,161 @@
+{
+  "number": 160,
+  "date": "2015-07-05",
+  "href": "/issues/issue-160",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 colorPrimary 設定 App Bar 顏色",
+      "summary": "AppCompat 讓你透過應用程式的調色盤，輕鬆維持 UI 配色一致。這項技術最早出現在 Android 5.0 新增的 Material 主題，透過 AppCompat，所有 Android 2.1+ 裝置都能使用。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/AV2ooBWY1iy",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "再次深入探討 Android Binder Framework（第 1 篇）",
+      "summary": "本系列仔細探討構成 Android Binder Framework 的主要類別。這些使用者空間類別是實作 Java 服務的基礎，也是系統原生服務的骨幹。",
+      "url": "http://pierrchen.blogspot.com/2015/06/yet-another-deep-dive-of-android-binder.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 行動裝置的新權限機制",
+      "summary": "下載應用程式時，還沒開啟就得同意一長串權限要求，難免讓人卻步。好消息是，Android M 將改變權限政策。",
+      "url": "http://www.phunware.com/blog/micro-moments-make-a-difference-new-permissions-in-android-mobile/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆宣告深層連結並設定路由",
+      "summary": "DeepLinkDispatch 讓開發者無須撰寫大量樣板程式碼，就能輕鬆處理深層連結，也能提供更複雜的解析邏輯，決定如何處理連結。",
+      "url": "http://nerds.airbnb.com/deeplinkdispatch/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "歡迎 Snackbar，再見 Toast（第 2 篇）",
+      "summary": "Paresh Mayani 在第 2 篇介紹 Design Support Library 的另一個元件 Snackbar，可用來顯示簡短訊息，通常出現在螢幕底部。",
+      "url": "http://www.technotalkative.com/part-2-welcome-snackbar-goodbye-toast/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Palette 為 Android 應用程式配色",
+      "summary": "Paul Trebilcox-Ruiz 示範如何從點陣圖建立 Palette 物件。每個 Palette 都包含一組 Swatch 物件，方便你依特定色彩特徵選色，並取得圖片中可見的顏色清單。",
+      "url": "http://code.tutsplus.com/tutorials/coloring-android-apps-with-palette--cms-24096",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實用技巧：Android Test + Espresso + JaCoCo",
+      "summary": "在裝置上執行 Espresso 測試時，若同時蒐集程式碼涵蓋率資料，可能會遇到問題。本文提供變通做法。",
+      "url": "https://plus.google.com/+OleksandrKucherenko/posts/VvykyMrkDMT",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android 原生共用函式庫偵錯",
+      "summary": "本文介紹透過 NDK 為 Android 撰寫 C/C++ 程式碼所需的知識，以及如何偵錯。",
+      "url": "http://blog.dornea.nu/2015/07/01/debugging-android-native-shared-libraries/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Dagger 2 注入依賴：自訂範圍",
+      "summary": "本系列這篇文章介紹自訂範圍及其在 Dagger 2 中的實作方式。這項功能常讓依賴注入的初學者感到棘手。",
+      "url": "http://frogermcs.github.io/dependency-injection-with-dagger-2-custom-scopes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 RxJava Observable 撰寫單元測試",
+      "summary": "架構導入 Rx 的第一步，是將資料層的方法改為回傳 Observable。接下來要如何為這些方法撰寫單元測試？",
+      "url": "https://medium.com/ribot-labs/unit-testing-rxjava-6e9540d4a329",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "為色盲使用者設計，也從色盲者的角度設計",
+      "summary": "如果每 10 位使用者中就有 1 位覺得應用程式很難用，甚至無法使用，評分與評價都會大幅下滑。該如何測試、修正問題，又該如何在設計之初就避免問題？",
+      "url": "https://medium.com/@aaron10buuren/designing-for-and-with-color-blindness-48392aab3d87",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Slack 徵 Android 工程師",
+      "summary": "Slack 正在尋找熱衷打造優質 Android 應用程式的夥伴。你既擅長設計能適應各種螢幕尺寸與密度的高效率版面配置，也擅長排查持久層的效能問題嗎？我們需要你！",
+      "url": "https://slack.com/jobs/d21e35c9/android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "The Guardian 徵 Android 開發者",
+      "summary": "Guardian News & Media Ltd 正在尋找經驗豐富、深入了解行動開發的 Android 開發者。你將有機會加入全球最成功、最具創新力的媒體機構之一。",
+      "url": "https://gnm.taleo.net/careersection/ex/jobdetail.ftl?job=KIN0000EM",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工匠",
+      "summary": "Novoda 是充滿活力的應用程式開發公司，在倫敦、利物浦、柏林與紐約市都有據點。如果你對 Android 裝置互連的未來充滿熱情，歡迎聯絡我們。",
+      "url": "http://surl.novoda.com/hiring",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "行動攝影標竿 VSCO 正在打造世界級 Android 應用程式，提供工具與靈感，讓任何人都能隨時隨地創作、探索並與他人交流。你追求出色的 UX/UI、嚮往將行動裝置效能最佳化，也把乾淨的程式碼視為最高準則嗎？加入我們！",
+      "url": "http://vsco.co/careers",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Deeplinkdispatch",
+      "summary": "DeepLinkDispatch 提供以註解為基礎的宣告式 API，用來宣告應用程式的深層連結。",
+      "url": "https://github.com/airbnb/DeepLinkDispatch",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Storio",
+      "summary": "StorIO 為 SQLiteDatabase 與 ContentResolver 提供現代化 API。它支援 Put、Get、Delete，操作簡潔且功能強大，兼具型別安全、不可變性與執行緒安全，也支援 RxJava。",
+      "url": "https://github.com/pushtorefresh/storio",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CatKit",
+      "summary": "提供貓咪預留圖片的 Android 函式庫。",
+      "url": "https://github.com/cesarferreira/CatKit",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android DPI Calculator：IDEA/Android Studio 外掛程式",
+      "summary": "這款 Android DPI 計算機可換算 Android 平台所有預設螢幕密度下的尺寸，涵蓋 xxxhdpi、xxhdpi、xhdpi、hdpi、mdpi、ldpi 與 tvdpi。",
+      "url": "https://plugins.jetbrains.com/plugin/7832",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "#droidconDE 2015：Android 如何走訪版面配置",
+      "summary": "呼叫 requestLayout() 時，背後發生了什麼事？Android 對版面配置做了哪些最佳化？Lucas Rocha 從版面配置的角度，說明 Android UI 框架將介面呈現在螢幕上的幾個關鍵步驟。",
+      "url": "https://www.youtube.com/watch?v=sdkcuvZCh1U&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Huyen Tue Dao 談 Android Camera2 API",
+      "summary": "Huyen Tue Dao 在 GDG Boulder 聚會上介紹 Camera2 API。",
+      "url": "https://www.youtube.com/watch?v=KhqGphh6KPE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "從範例學習在 Android 上使用 RxJava",
+      "summary": "這場演講適合聽過 RxJava、想了解它為何備受關注的初學者。Fragmented Podcast 共同主持人 Kaushik Gopal 先介紹 RxJava 與 RxAndroid，再示範如何在 Android 上用 RxJava 實作真實應用情境。",
+      "url": "https://www.youtube.com/watch?v=k3D0cWyNno4&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "number": 693,
+  "date": "2025-09-21",
+  "href": "/issues/issue-693",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Stream 打造即時通訊體驗",
+      "summary": "只要幾行程式碼，Stream 的 Android SDK 就能為應用程式加入可上線使用的聊天、語音與視訊通話、動態消息及 AI 內容審核功能。全球邊緣網路與額度充裕的免費 Maker 方案，讓你今天就能做出原型，日後擴充至數百萬名使用者。",
+      "url": "https://getstream.io/chat/sdk/android/?utm_source=newsletter&utm_medium=referral&utm_content=&utm_campaign=androidweekly_2025",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的裁切與遮罩",
+      "summary": "Victor Brandalise 示範如何運用 Jetpack Compose 的裁切與遮罩，做出頭像堆疊、邊緣淡出等細緻效果。",
+      "url": "https://victorbrandalise.com/clipping-and-masking-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose Navigation 返回上一頁時傳回結果",
+      "summary": "Anil Kumar Beesetti 介紹一個精簡的輔助工具，無須共用 ViewModel 或定義契約，就能在 Jetpack Compose Navigation 返回上一頁時傳回結果。",
+      "url": "https://www.paleblueapps.com/rockandnull/jetpack-compose-navigation-return-results/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動開發者體驗：發版的隱形成本",
+      "summary": "行動開發團隊有 1/3 的發版時間花在瑣事與救火上，既損害開發者體驗，也拖慢業務進展。10 月 9 日與 Runway、Sentry 的主管一起參與線上座談，探討發版為何如此辛苦，以及團隊如何打破循環。立即報名。",
+      "url": "https://www.runway.team/webinar/mobile-devex-the-hidden-cost-of-releases?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=sep-20-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 執行階段註解函式庫將模型標記為穩定",
+      "summary": "Jaewoong Eum 介紹如何用 Compose 執行階段註解函式庫跨模組標記穩定模型，以提升 UI 效能。",
+      "url": "https://www.revenuecat.com/blog/engineering/compose-runtime-annotation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 卡片邊角：外凸、內凹、切角與尖角",
+      "summary": "Pablo Costa 介紹 Compose 的 CornersShape，讓同一張卡片能混搭外凸、內凹、切角與尖角。",
+      "url": "https://medium.com/@sotti/card-corners-in-jetpack-compose-convex-concave-cut-and-sharp-0e55d35c7de4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔒 我們如何在 Android 打造功能完整的軟體式自助終端應用程式（第 1 篇）",
+      "summary": "Subhankar Bag 說明如何以 MVVM 在 Android 打造軟體式自助終端應用程式，協調權限流程，並解決角色與相容性問題。",
+      "url": "https://proandroiddev.com/how-we-built-a-full-fledged-soft-kiosk-app-on-android-part-1-2af189277053",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搞懂 Jetpack Compose 的穩定性",
+      "summary": "Jayant Kumar 探討為何有些 Composable 會不斷重組，有些卻維持原狀，以及 Compose 如何根據穩定性決定是否重組。",
+      "url": "https://proandroiddev.com/stability-in-jetpack-compose-explained-87e78e0ae20e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔐 Play Integrity API 實務指南",
+      "summary": "Kartik Agrawal 詳解如何實作 Play Integrity API 完整性驗證，比較 Classic 與 Standard 模式，並提供重試與錯誤處理建議。",
+      "url": "https://proandroiddev.com/a-practical-guide-to-play-integrity-api-everything-you-need-to-implement-attestation-on-android-c010f0fc8f09",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動開發的 KMP 實務（第 4 篇）",
+      "summary": "Kiran Rao 詳解如何將 KMP 導覽整合至既有的 Android NavController 與 iOS FlowStacks 架構。",
+      "url": "https://kiranrao.in/blog/pragmatic-kmp-part-04/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AndroidX Text 有哪些新功能？",
+      "summary": "Ed Holloway-George 詳介新的 AndroidX Text 函式庫，可在 Android 16+ 上用 Compose 顯示直排文字。",
+      "url": "https://www.spght.dev/articles/13-09-2025/androidx-text",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MediaPipe 在 Android 執行結合 RAG 的語言模型",
+      "summary": "Darryl Bayliss 詳解如何搭配 MediaPipe、Gemma3-1B 與 Gecko 嵌入向量，在 Android 應用程式中實作 RAG 流程。",
+      "url": "https://darrylbayliss.net/running-a-rag-powered-language-model-on-android-using-mediapipe/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "adb-keep-screen-on",
+      "summary": "一款小型 CLI 工具，在 ADB 透過 USB 連線時讓螢幕保持亮起。",
+      "url": "https://github.com/nisrulz/adb-keep-screen-on",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 16 QPR2 Beta 2 登場",
+      "summary": "Google 宣布 Android 16 QPR2 Beta 2 已達平台穩定階段，帶來開發者驗證 API、SMS OTP 延遲機制、自訂圖示形狀，以及改良的垃圾回收機制。",
+      "url": "https://android-developers.googleblog.com/2025/09/android-16-qpr2-beta-2-is-here.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 DHCPv6 Prefix Delegation 簡化進階網路設定",
+      "summary": "Google 為 Android 加入 DHCPv6 Prefix Delegation，提供無須 NAT 且可擴充的 IPv6 連線，提升可靠性與電池使用效率。",
+      "url": "https://android-developers.googleblog.com/2025/09/simplifying-advanced-networking-with.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "🔥 掌握 Kotlin 的 ViewModel 與 UI 測試（第 3 集）",
+      "summary": "kt whisperer 將測試驅動開發從後端帶到前端，示範如何以測試驅動方式開發 Compose Multiplatform 登入畫面。",
+      "url": "https://www.youtube.com/watch?v=ctTWMTvab3c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 的陰影效果：Jetpack Compose 技巧",
+      "summary": "Android 資深互動設計師 Adhithya 示範如何製作細微的亮部效果，以及如何堆疊效果並加入動畫。",
+      "url": "https://www.youtube.com/watch?v=TUfcjjYstD4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KMP 多模組架構入門（Kotlin Multiplatform）",
+      "summary": "Philipp Lackner 介紹什麼是多模組架構，以及 KMP 模組有哪些特別之處。",
+      "url": "https://www.youtube.com/watch?v=hY09fygeLoY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何更改 Jetpack Compose 的預設畫面轉場",
+      "summary": "Jov Mit 示範如何更改 Jetpack Compose 的預設畫面轉場效果。",
+      "url": "https://www.youtube.com/watch?v=Zlp1nFaxDIo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Androidify 如何用 Firebase AI Logic 把你變成 Android 機器人",
+      "summary": "本集 Firebase After Hours 邀請 Android 團隊的 Rebecca Franks，帶你一探 Androidify 應用程式的幕後實作。",
+      "url": "https://www.youtube.com/watch?v=F15gKQQwG6M",
+      "sponsored": false
+    }
+  ]
+}

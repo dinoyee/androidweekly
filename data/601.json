@@ -1,0 +1,175 @@
+{
+  "number": 601,
+  "date": "2023-12-17",
+  "href": "/issues/issue-601",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 在 Box 內外製作動畫",
+      "summary": "Nirbhay Pherwani 分享多個範例，示範如何在 Android 上用 Compose 製作創意動畫。",
+      "url": "https://proandroiddev.com/animating-inside-and-outside-the-box-with-jetpack-compose-a56eba1b6af6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2023 年行動應用程式穩定性基準報告",
+      "summary": "我們彙整分析全球頂尖應用程式的穩定性資料，呈現行動應用程式的穩定性現況，並提供基準，協助行動開發團隊設定合適的改善目標。這些資料讓我們得以前所未有的深度，了解全球規模最大、表現最佳的應用程式具備哪些成功特質。下載《行動應用程式穩定性展望基準報告》，看看你的應用程式與業界基準相比表現如何。",
+      "url": "https://www.instabug.com/mobile-app-stability-outlook-2023?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q423-december",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModel 中的 Flow 收集器洩漏問題",
+      "summary": "Juan Mengual 說明使用 Flow 時容易忽略的一項風險：收集器可能洩漏。",
+      "url": "https://medium.com/adidoescode/the-viewmodels-leaked-flow-collectors-problem-239a327f4b56",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中打造毛玻璃風格的底部導覽列",
+      "summary": "Sinasmaki 使用 Chris Banes 推出的新函式庫 Haze，製作毛玻璃風格的底部導覽列。",
+      "url": "https://www.sinasamaki.com/glassmorphic-bottom-navigation-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中建構被動式 UI",
+      "summary": "Donovan LaDuke 探討將狀態變更的追蹤獨立出來，採用被動式 UI 是否能改善 Composable 的設計。",
+      "url": "https://dladukedev.com/articles/024_creating_dumb_ui_in_compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android UI 層速成課程第 1 篇",
+      "summary": "Manuel Vivo 整理 Android 開發者指南對 UI 層的建議，逐一說明其組成部分與各自的角色，並探討最佳實務。",
+      "url": "https://medium.com/bumble-tech/crash-course-on-the-android-ui-layer-part-1-2094221a9be3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kandy：JetBrains 推出的 Kotlin 繪圖函式庫",
+      "summary": "Pavel Gorgulov 介紹 JetBrains 推出的 Kotlin 繪圖函式庫 Kandy。它提供功能強大的全新 DSL，可用來製作各式圖表。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/12/kandy-the-new-kotlin-plotting-library-by-jetbrains/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動開發中的定期發布機制",
+      "summary": "Max Kach 分享導入定期發布機制（release train）的經驗，以及促使團隊採用這項機制的問題。",
+      "url": "https://proandroiddev.com/release-train-in-mobile-development-4c67954ab1b3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin Wrapped",
+      "summary": "Koin 團隊回顧這套 Kotlin 整合框架在 2023 年的里程碑。",
+      "url": "https://blog.cloud-inject.io/koin-2023-highlights",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 中使用 Jetpack Preferences DataStore",
+      "summary": "FunkyMuse 示範如何使用 KMP DataStore 函式庫，在多個平台上讀寫偏好設定。",
+      "url": "https://funkymuse.dev/posts/create-data-store-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 實作導覽第 1 篇：基本元件",
+      "summary": "Mike Yerou 介紹 Jetpack Compose 的幾個基本元件，並透過實例說明開發時的用法。",
+      "url": "https://www.rockandnull.com/jetpack-compose-ui-fundamentals-guide-android-developers/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。在這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ClimateTraceKMP",
+      "summary": "這個 Kotlin/Compose Multiplatform 專案用來顯示氣候相關排放資料，資料來源為 https://climatetrace.org/data。",
+      "url": "https://github.com/joreilly/ClimateTraceKMP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "peekaboo",
+      "summary": "這個 Kotlin Multiplatform 函式庫專為 Compose Multiplatform 設計，讓 iOS 和 Android 應用程式能輕鬆整合圖片選擇器。",
+      "url": "https://github.com/TEAM-PREAT/peekaboo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-PiP",
+      "summary": "協助實作 Android 子母畫面（Picture-in-Picture）功能的函式庫。",
+      "url": "https://github.com/mohsenoid/Android-PiP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "material3-windowsizeclass-multiplatform",
+      "summary": "Jetpack Compose 可使用 androidx.compose.material3:material3-window-size-class，但 Compose Multiplatform 目前尚未支援。這個函式庫補上這項功能，讓 Compose Multiplatform 支援的多個平台都能使用 WindowSizeClass。",
+      "url": "https://github.com/chrisbanes/material3-windowsizeclass-multiplatform",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KotlinConf Global 2024：串連全球 Kotlin 愛好者！",
+      "summary": "KotlinConf Global 將於明年 5 月回歸。無論身在何處，都能一起參與這場 Kotlin 盛會。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/12/kotlinconf-global-2024-uniting-kotlin-enthusiasts-worldwide/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "在 Android 應用程式中運用 Gemini",
+      "summary": "Google 推出新方式，讓 Android 開發者存取 Gemini Pro 模型。模型在裝置外的 Google 資料中心執行。",
+      "url": "https://android-developers.googleblog.com/2023/12/leverage-generative-ai-in-your-android-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "掌握像素著色器（AGSL）",
+      "summary": "Timo Drick 解說像素著色器的寫法，從 AGSL 語法細節、重要功能到進階技巧，帶你製作吸睛的圖形效果與動畫。",
+      "url": "https://www.youtube.com/watch?v=k7_kX2yc83g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio Hedgehog 的 5 大新功能",
+      "summary": "了解 Android Studio Hedgehog 如何幫你提升開發效率。",
+      "url": "https://www.youtube.com/watch?v=9hSygJTvii8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中該用導覽函式庫嗎？",
+      "summary": "Philipp Lackner 探討在 Jetpack Compose 中使用 Navigation 函式庫是否合適。",
+      "url": "https://www.youtube.com/watch?v=JAGLOaWztBc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Store5 打造能因應網路不穩的應用程式",
+      "summary": "與 Mike Nakhimovich、Yigit Boyar 和 Matthew Ramotar 一起深入 Kotlin Multiplatform。三位來賓共同打造了熱門的 Kotlin Multiplatform 函式庫 Store，可用來開發能因應網路不穩的應用程式。",
+      "url": "https://www.youtube.com/watch?v=a32Otwx7c0w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Now in Android：Gemini、AICore、ML Kit、Android Studio Hedgehog",
+      "summary": "本期帶來迄今能力最強的 AI 模型 Gemini、ML Kit Subject Segmentation API 和 Android Studio Hedgehog 的最新消息，以及相關文章與影片。",
+      "url": "https://www.youtube.com/watch?v=kD-noc33FKw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Cloud Functions 入門",
+      "summary": "Cloud Functions 讓你撰寫可回應事件的伺服器程式碼，處理 HTTP 請求與 Firebase 生態系中的事件。",
+      "url": "https://www.youtube.com/watch?v=2u6Zb36OQjM",
+      "sponsored": false
+    }
+  ]
+}

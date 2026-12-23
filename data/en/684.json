@@ -1,0 +1,182 @@
+{
+  "number": 684,
+  "date": "2025-07-20",
+  "href": "/issues/issue-684",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fast, flake-free, and fully parallel automated testing for Apps",
+      "summary": "QA Wolf delivers 80% automated coverage in weeks, running tests on high-fidelity Android emulators with full gesture, sensor, and visual support. They create and maintain your test suite in open-source Appium and WebdriverIO, so no vendor lock-in. Also, they provide unlimited, 100% parallel test runs with zero flakes—so you can execute thousands of tests in minutes without a device farm, Grid, or TestNG. Add Android app testing to your QA process. Learn more.",
+      "url": "https://www.qawolf.com/solutions/android-testing?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=ACQ_All_Demo_Conversions__NewsletterAudience_-_Newsletter_FasterAndroidAppReleases_20250720-None_Experiment-FALSE&utm_term=cta-learnmore&utm_content=FasterAndroidAppReleases_LearnMore_None_Headline%3AFasterAndroidAppReleasesWithAutomatedQA_3B3BEF_0DF2CC%2CFFFFFF_1200x1200_Newsletter-PrimaryPlacement_20250720_v2_QAWolfIllustration",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring PausableComposition internals in Jetpack Compose",
+      "summary": "Shreyas Patil dives into Compose’s experimental PausableComposition feature, explaining internals and how enabling it can improve UI smoothness.",
+      "url": "https://blog.shreyaspatil.dev/exploring-pausablecomposition-internals-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Live Templates in Android Studio",
+      "summary": "Segun Famisa demonstrates a live template to quickly generate Kotlin test functions with backticks and cursor positioning in Android Studio.",
+      "url": "https://segunfamisa.com/posts/android-studio-live-templates",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose stability tips and tricks",
+      "summary": "Jakub Ledwoń offers actionable tips for improving Compose performance through stability diagnostics, annotations, immutable collections, compiler config, and strong skipping mode.",
+      "url": "https://leedwon.github.io/posts/Compose-stability-tips-and-tricks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "​​Add Speed Effects to Your Android Videos Using Media3",
+      "summary": "Kubra Harmankaya shows how to use Media3’s experimental speed-change effect for previewing and exporting variable-speed videos in Android apps.",
+      "url": "https://kubraharmankaya.medium.com/add-speed-effects-to-your-android-videos-using-media3-08e25029b924",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding derivedStateOf in Jetpack Compose : Optimize your recompositions",
+      "summary": "Richa Sharma highlights using derivedStateOf to cache derived state dependencies and reduce unnecessary recalculations in Jetpack Compose.",
+      "url": "https://sharmaricha7724.medium.com/understanding-derivedstateof-in-jetpack-compose-optimize-your-recompositions-1c8cdbe9a7d5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Journey with KSP and KotlinPoet",
+      "summary": "Muhammad Sarim Mehdi showcases Kombinator, a KSP + KotlinPoet tool for generating exhaustive combinations of data-class constructor parameters for testing and demos.",
+      "url": "https://medium.com/@sarim.mehdi.550/a-journey-with-ksp-and-kotlinpoet-9eb8dd1333ac",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building Your First Kotlin Multiplatform App",
+      "summary": "Faisal Ahmed shows how to build a shared-code subscription app for Android and iOS using Compose Multiplatform, SQLDelight, and Clean Architecture.",
+      "url": "https://blog.kotlin-academy.com/building-your-first-kotlin-multiplatform-app-from-setup-to-ios-app-store-with-compose-e4d3f4c6767c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Breaking to Build: Fuzzing the Kotlin Compiler",
+      "summary": "Katie Fraser highlights using fuzzing techniques to uncover and fix deep-seated bugs in Kotlin’s K1 and K2 compilers via collaboration with TU Delft.",
+      "url": "https://blog.jetbrains.com/research/2025/07/fuzzing-the-kotlin-compiler/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Answer Hashing Like a Java/Kotlin Expert",
+      "summary": "Shakarim Bazhenov outlines core equals/hashCode behavior, bucket indexing, collision handling, and tuning hash-based collections for efficiency in Kotlin/Java.",
+      "url": "https://proandroiddev.com/how-to-answer-hashing-like-a-java-kotlin-expert-fc934ffabf02",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (Remote)",
+      "summary": "Join DuckDuckGo, a remote-first company dedicated to raising online trust standards, where a culture of trust, inclusivity, and empowered project management allows team members to take full ownership of their projects. We're looking for an experienced Android engineer with 7+ years in native apps, s",
+      "url": "https://jobs.ashbyhq.com/duck-duck-go/57eea673-2519-4afc-a9af-6b9ae9276b38",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "loremgibson",
+      "summary": "Lorem Gibson is placeholder text generator built using Compose Multiplatform.",
+      "url": "https://github.com/terrakok/loremgibson",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "play-store-mcp",
+      "summary": "An MCP server that connects to Play Store Console and release new App versions from an MCP Client.",
+      "url": "https://github.com/devexpert-io/play-store-mcp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kombinator",
+      "summary": "Open-source Kotlin library to generate all possible distinct objects of a data class",
+      "url": "https://github.com/sarimmehdi/Kombinator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-floating-tab-bar",
+      "summary": "A Jetpack Compose floating tab bar that mimics the iOS 26 Liquid Glass tab bar behavior.",
+      "url": "https://github.com/elyesmansour/compose-floating-tab-bar",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "New tools to help drive success for one-time products",
+      "summary": "Google Play is revamping the way developers can manage one time products, providing greater flexibility and new ways to sell",
+      "url": "https://android-developers.googleblog.com/2025/07/new-tools-to-help-drive-success-for-one-time-products.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Agent mode in Android Studio",
+      "summary": "Gemini’s new Agent mode automates complex development tasks in Android Studio through planned multi-file edits and iterative fixes under your review.",
+      "url": "https://developer.android.com/studio/preview/gemini/agent-mode?s=03",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Free webinar — Mastering Kotlin Flow",
+      "summary": "Marcin Moskala hosts a free July 22 session unraveling Flow’s internal mechanics, concurrency, essential operators, and live Q&A.",
+      "url": "https://blog.kotlin-academy.com/free-webinar-mastering-kotlin-flow-8517ceb71fde",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What is Firebase AI Logic?",
+      "summary": "Firebase AI Logic helps you to bring the power of generative AI to your mobile and web apps.",
+      "url": "https://www.youtube.com/watch?v=EpRSIFVtMng",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Project Creation & First Hello World App - Spring Boot 4 Basics With Kotlin",
+      "summary": "Philipp Lackner shows what Spring Boot and a backend is, why Kotlin is a great language for it and how you can build your very first hello world URL endpoint for it.",
+      "url": "https://www.youtube.com/watch?v=eRej0b_Bm7A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Get Started with Firebase AI Logic on Android",
+      "summary": "Add AI-powered features to your Android apps with Firebase AI Logic. Marina covers project setup, dependency management, and generating text. Learn how to begin building with Firebase AI Logic.",
+      "url": "https://www.youtube.com/watch?v=0UoReIOwC-Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build a Runtime-Enabled SDK",
+      "summary": "This video provides a step by step guide on how to build an SDK that's compatible with the SDK Runtime, an Android 14 architecture designed to safeguard user data and increase trust by isolating SDKs",
+      "url": "https://www.youtube.com/watch?v=UYp_uJxuN9Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "THIS Brand New Attribute Makes Compose Texts Fully Responsive (Auto-Scaling!)",
+      "summary": "Philipp Lackner shows how you can use the new autoTextSize attribute from Compose texts to build responsive texts that automatically scale between a minimum and maximum font size.",
+      "url": "https://www.youtube.com/watch?v=Ja1h0-UsyBI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Create Stacked Avatars | Jetpack Compose",
+      "summary": "Jov Mit shows how to create overlapping avatars in the live-stream recording.",
+      "url": "https://www.youtube.com/watch?v=o7nTukiKLMw",
+      "sponsored": false
+    }
+  ]
+}

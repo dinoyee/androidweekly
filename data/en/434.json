@@ -1,0 +1,203 @@
+{
+  "number": 434,
+  "date": "2020-10-04",
+  "href": "/issues/issue-434",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Busting Android performance myths",
+      "summary": "In the spirit of MythBusters, Calin Juravle test several myths have emerged about performance on Android. For this myth-busting, he uses real-world examples and tools that you can use.",
+      "url": "https://medium.com/androiddevelopers/busting-android-performance-myths-d85ae1d87f22",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose ViewPager",
+      "summary": "Jorge Castillo closely examines the custom Pager implementation from the Compose JetCaster official sample.",
+      "url": "https://jorgecastillo.dev/compose-viewpager",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Debug on tons of real devices from within your IDE",
+      "summary": "Kobiton’s ADB debugging allows you to access and debug cloud and local devices without ever leaving your favorite IDE. Optimize code quality for Android 11 and previous OS versions with the flexibility and efficiency of the Kobiton cloud. Start your free trial today!",
+      "url": "https://kobiton.com/lp-androidtesting/?utm_campaign=android-weekly-core&utm_source=android-weekly&utm_medium=email&utm_content=adb-debugging",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Package Visibility And Horse Blinkers",
+      "summary": "Package Visibility is the new feature of Android 11, and it changes how apps interact with each other. Vlad Sonkin describes what it is, what benefits it brings, and what do horse blinkers have to do with it.",
+      "url": "https://vladsonkin.com/android-package-visibility-and-horse-blinkers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Track your users’ experience in the wild with APM",
+      "summary": "Instabug’s new Application Performance Monitoring measures the quality of the app as perceived by your users. Whether it’s a crash, slow screen transition, slow network call, or UI hangs, utilize performance patterns to trace the issue. Get started now and ship apps users love",
+      "url": "https://try.instabug.com/androidweekly-apm?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-oct&utm_content=Spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DataStore: Models",
+      "summary": "Mark Allison has looked at various aspects of Jetpack DataStore during this series of articles, and now examines the benefits of Protobuf.",
+      "url": "https://blog.stylingandroid.com/datastore-models",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Working with Google Play Billing — Part 2",
+      "summary": "This is the second post in a series by Caren Chang, where she takes a closer look at the lifecycle of a one-time purchase, namely the process of selling and granting users the digital item they purchased in your app.",
+      "url": "https://medium.com/androiddevelopers/working-with-google-play-billing-part-2-b859b55426d2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Working with Google Play Billing — Part 1",
+      "summary": "This blog post by Caren Chang is the first in a new series on Google Play Billing 3, starting by exploring the basics.",
+      "url": "https://medium.com/androiddevelopers/working-with-google-play-billing-part-1-83fa255fe3f2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Emulator in a CI environment",
+      "summary": "Discover how to create a Docker image and remotely access the debugging information",
+      "url": "https://medium.com/androiddevelopers/android-emulator-in-a-ci-environment-dd65f63cdcd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Effective Class Delegation",
+      "summary": "Márton Braun examines how composition of classes can be simple using Kotlin's implementation by delegation.",
+      "url": "https://zsmb.co/effective-class-delegation/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer @ PSPDFKit",
+      "summary": "PSPDFKit is a remote-first company building modern document editing and collaboration solutions used by Dropbox, Disney, Lufthansa, IBM, and more. We're looking for an experienced developer who wants to help us building Android libraries from design to delivery (UI, Kotlin APIs, tooling, and NDK).",
+      "url": "https://jobs.lever.co/pspdfkit/f9ee0387-55be-4a1d-9ca7-19b7e7047147",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlingrad",
+      "summary": "Shape-Safe Differentiable Programming with Algebraic Data Types",
+      "url": "https://github.com/breandan/kotlingrad",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "JetQuotes",
+      "summary": "A Quotes Application built to Demonstrate the use of Jetpack Compose for building declarative UI in Android",
+      "url": "https://github.com/Spikeysanju/JetQuotes",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MoshiX",
+      "summary": "Extensions for Moshi: moshi-ksp, moshi-ktx, moshi-metadata-reflect, and moshi-sealed.",
+      "url": "https://github.com/ZacSweers/MoshiX",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Konfetti",
+      "summary": "Celebrate more with this lightweight confetti particle system",
+      "url": "https://github.com/DanielMartinus/Konfetti",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.4 Online Event, October 12–15, 2020",
+      "summary": "Join JetBrains for a deep dive into the latest Kotlin release, and mingle with the JetBrains Kotlin team!",
+      "url": "https://kotlinlang.org/lp/event-14/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing the launch of the Android Partner Vulnerability Initiative",
+      "summary": "Google’s Android Security & Privacy team has launched the Android Partner Vulnerability Initiative (APVI) to manage security issues specific to Android OEMs.",
+      "url": "https://android-developers.googleblog.com/2020/10/announcing-launch-of-android-partner.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Listening to Developer Feedback to Improve Google Play",
+      "summary": "Google wanted to share some additional insights they’ve gained from developer feedback and how they’re taking that input to improve Google Play and Android.",
+      "url": "https://android-developers.googleblog.com/2020/09/listening-to-developer-feedback-to.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Firebase Summit 2020: A Two Day Virtual Event",
+      "summary": "This year’s Firebase Summit is a virtual event, happening 27-28 October at 9:30AM PST each day.",
+      "url": "https://firebase.googleblog.com/2020/09/FirebaseSummit.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Answering your FAQs about Google Play billing",
+      "summary": "Google answers some common questions regarding in-app purchases and using Google Play billing.",
+      "url": "https://android-developers.googleblog.com/2020/09/commerce-update-faqs.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Actors - No Drama Concurrency",
+      "summary": "Sam Edwards' presentation from Android Stream Day 2020",
+      "url": "https://www.youtube.com/watch?v=PjtgvOtHWiw&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking Kotlin: Maths and Kotlin",
+      "summary": "Hadi chats with Breandan about Differentials and Derivatives, and Maths in general. They look at where and how they can be applied to programming, as well as the Kotlingrad library.",
+      "url": "https://talkingkotlin.com/maths-and-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking AR with Julien Salvi by Talking with Apples",
+      "summary": "In this episode, Peter-John Welcome talks with Julien Salvi about AR. They took a deep dive into ARCore and all its features especially the new ones like depth API and light estimation and spoke about alternative platforms such as Unity and Vuforia.",
+      "url": "https://anchor.fm/talkingwithapples/episodes/Talking-AR-with-Julien-Salvi-ekd4vo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: ADB over WiFi on ADB",
+      "summary": "In this episode, Chet, Romain and Tor talk with Renaud Paquay and Joshua Duong from the Android Studio and Android Emulator teams.",
+      "url": "http://androidbackstage.blogspot.com/2020/09/adb-over-wifi.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building an Android CI Pipeline with GitHub Actions",
+      "summary": "Nate Ebel teaches how to build a multi-functional continuous integration pipeline for Android using GitHub Actions.",
+      "url": "https://www.youtube.com/watch?v=f3_bkhQRrtU&feature=emb_title",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Stream Day - Day 2",
+      "summary": "Android Stream Day, two days online event that will take you from Zero to Android Hero.",
+      "url": "https://www.youtube.com/watch?v=LHPn-GUXUzQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Stream Day - Day 1",
+      "summary": "Android Stream Day, two days online event that will take you from Zero to Android Hero.",
+      "url": "https://www.youtube.com/watch?v=EaW-27DRRwQ&feature=emb_title",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "number": 97,
+  "date": "2014-04-13",
+  "href": "/issues/issue-97",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bluetooth LE 系列第 1 篇",
+      "summary": "Mark Allison 開始撰寫新系列，介紹如何在 Android 上開發 Bluetooth LE 功能。首篇只用少量程式碼，帶你認識這項技術的全貌與背景。",
+      "url": "http://blog.stylingandroid.com/archives/2394",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Activity 與 Fragment 中處理 Bundle",
+      "summary": "本文說明如何在 Activity 或 Fragment 中使用 Bundle。",
+      "url": "http://blog.petrnohejl.cz/handling-bundles-in-activities-and-fragments",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "等一下再操作：深入了解 Espresso 的 Idling Resources",
+      "summary": "本文說明如何讓 Espresso 等待非同步運算完成，再對 View 執行操作。",
+      "url": "http://stefanodacchille.github.io/blog/2014/04/05/wait-for-it/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "產生可預先載入的 SQLite 資料",
+      "summary": "本文示範如何預先建立 SQLite 資料庫檔案，隨 App 一併發布，並在首次開啟資料庫時載入。",
+      "url": "http://mytechaddiction.blogspot.com/2014/04/preloading-localized-data-in-sqllte.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 GitHub 上的 Android 專案整合至 Travis CI",
+      "summary": "Gabriele Mariotti 示範如何使用 Travis CI 持續整合服務，建置託管在 GitHub 上的 Android 函式庫。",
+      "url": "http://gmariotti.blogspot.com/2014/04/integrating-android-github-repo-with.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "改善 VideoView 的載入指示器",
+      "summary": "Arne Stockmans 示範如何在等待遠端伺服器開始串流影片時，更妥善地顯示載入指示器。",
+      "url": "https://plus.google.com/+ArneStockmans/posts/FFE8PrWiPyq",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Activity 與 Fragment 中處理 Bundle",
+      "summary": "這裡介紹幾個在 Activity 與 Fragment 之間傳遞初始化資料的技巧。",
+      "url": "http://blog.petrnohejl.cz/handling-bundles-in-activities-and-fragments",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實用技巧：到哪都能保留語法醒目提示",
+      "summary": "Lisa Wray 分享複製程式碼時保留語法醒目提示的小技巧。",
+      "url": "https://plus.google.com/106183159594179737258/posts/3qnJm8fYFVP",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "在 Gradle 中自訂前置與後置處理工作",
+      "summary": "Crashlytics 致力於打造最強大的當機回報方案。我們的建置工具在 Ant 與 Maven 中會自動管理 ProGuard 對應檔，精確指出哪一行程式碼導致 App 當機。來看看我們如何整合 Gradle，讓它用起來一樣簡單！",
+      "url": "http://www.crashlytics.com/blog/defining-custom-pre-and-post-processing-tasks-in-gradle/?utm_source=sponsor&utm_medium=androidweekly&utm_campaign=androidweekly_4.13.2014&utm_content=article_link",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Android 彈出視窗與對話框介面",
+      "summary": "本文透過一系列螢幕截圖，探討 Android 上呈現彈出式對話框的各種做法。",
+      "url": "https://medium.com/thoughts-and-words/4a172c2c5428",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "看 Google Play App 如何呈現使用者頭像",
+      "summary": "Google Play 團隊的 Kirill Grouchnikov 解析新版社群分享功能背後的設計決策與開發過程。",
+      "url": "https://plus.google.com/+KirillGrouchnikov/posts/NXtHdD39Dhj",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Etsy 徵資深 Android 工程師",
+      "summary": "Etsy 誠徵資深 Android 工程師，加入分工合作的小團隊，全程參與手機與平板 Android App 的開發，朝讓每台行動裝置都能使用 Etsy 的長期目標邁進。這是位於紐約州布魯克林的全職職缺。",
+      "url": "http://etsy.me/1kK223n",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "可無限載入的 ListView",
+      "summary": "DobLis 是開放原始碼的 Android 函式庫，可在 ListView 捲到最後一個項目時觸發回呼，並在載入更多項目時，於清單底部顯示 ProgressBar 或任何 View。",
+      "url": "https://github.com/bilalsammour/DobList",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Bluetooth SPP Library",
+      "summary": "這個函式庫涵蓋 Bluetooth 序列埠設定檔（SPP）通訊所需的主要方法，並內建 Bluetooth 裝置清單。",
+      "url": "https://github.com/akexorcist/Android-BluetoothSPPLibrary",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ChromaHashView",
+      "summary": "Chroma-Hash 用色條將安全文字欄位的輸入內容視覺化。輸入密碼有時令人挫折，尤其是密碼很長或難以輸入時。",
+      "url": "https://github.com/MichaelEvans/ChromaHashView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GmailLikePullToRefresh",
+      "summary": "這是一個仿照 Gmail 的下拉重新整理實作。",
+      "url": "https://github.com/learnNcode/GmailLikePullToRefresh",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RefreshMenuItem",
+      "summary": "這個選單項目可在 Android ActionBar 中顯示不定進度指示器。",
+      "url": "https://github.com/nicolasjafelle/RefreshMenuItem",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "StartPointSeekBar",
+      "summary": "StartPointSeekBar 是 Android 自訂 View，可讓你自行設定 SeekBar 的起點。",
+      "url": "https://github.com/vashisthg/StartPointSeekBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "UpdateChecker",
+      "summary": "有新版可用時顯示強制回應對話框，提高使用者更新 App 的比率。",
+      "url": "https://github.com/rampo/UpdateChecker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidStudioTemplate",
+      "summary": "一小套用於 Android 開發的 Android Studio 範本。",
+      "url": "https://github.com/gabrielemariotti/AndroidStudioTemplate",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Droidcon Berlin 2014",
+      "summary": "droidcon Berlin 2014 已開始徵稿，主題是「Android 無所不在」。歡迎購票參加！Android Weekly 的 Sebastian 和 Martin 週六也會到場。",
+      "url": "http://de.droidcon.com/2014/tickets",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "Android 優先的迷思",
+      "summary": "一位開發者分享優先推出 Android 版 App 的失敗經驗。許多問題源自特定需求，例如整合 SMS 與 MMS。如果你正在考慮該先做 Android 還是 iOS，這段經驗值得一讀。",
+      "url": "http://techcrunch.com/2014/04/06/the-fallacy-of-android-first/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "學習調校 Android App 效能",
+      "summary": "這份簡報透過實作，教你運用各種 Android 工具，改善執行效能不佳的 App。",
+      "url": "http://youtu.be/rjSwjYSBma4",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "AnDevCon Boston",
+      "summary": "AnDevCon 將於 5 月 27–30 日在波士頓舉行，是全球頂尖的 Android App 盛會。展覽免費入場，購票使用優惠碼 ANDROID 可折抵 $200。",
+      "url": "http://andevcon.com",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Developer Economics 10 分鐘問卷",
+      "summary": "VisionMobile 推出新的 App 開發者問卷，探討 App 市場的機會與挑戰。調查結果將於 7 月以免費研究報告公開。填答者有機會獲得 iPhone 5s、Galaxy S5、Sphero、Lego Mindstorm 機器人、Raspberry Pi Ultimate Starter Ki、Das Keyboard 等獎品！",
+      "url": "http://www.vmob.me/DE3Q14AndroidWeekly",
+      "sponsored": false
+    }
+  ]
+}

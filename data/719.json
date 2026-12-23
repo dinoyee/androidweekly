@@ -1,0 +1,140 @@
+{
+  "number": 719,
+  "date": "2026-03-22",
+  "href": "/issues/issue-719",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "向全球超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣 Android 開發相關服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Preview 的底層運作原理",
+      "summary": "Jaewoong Eum 追蹤 Android Studio 從讀取 @Preview 註解到將預覽畫面繪製成像素的完整流程。",
+      "url": "https://doveletter.dev/preview/articles/compose-preview-internals",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我如何讓現代 Compose 應用程式的啟動效能提升 34%",
+      "summary": "James Cullimore 分享提升應用程式啟動速度的方法。",
+      "url": "https://medium.com/gitconnected/how-i-found-a-34-startup-win-in-a-modern-compose-app-84953f77ae52",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不再受位置限制：Kotlin 新增依名稱解構",
+      "summary": "Nav Singh 快速介紹依名稱解構的宣告語法。",
+      "url": "https://medium.com/proandroiddev/beyond-positions-kotlins-new-name-based-destructuring-eee347d1bb5c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 中的 CompositionLocal",
+      "summary": "Stefan 探討 CompositionLocal 的用法。",
+      "url": "https://stefma.medium.com/compositionlocal-in-jetpack-compose-96c4052874eb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Play Developer Reporting API 監控 Android Vitals",
+      "summary": "Julien Salvi 示範如何搭配 Play Developer Reporting API 與 Gradle 任務，自動監控 Android Vitals。",
+      "url": "https://juliensalvi.medium.com/monitoring-android-vitals-with-the-play-developer-reporting-api-85edabb772a9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "學協同程式測試，別急著用 Turbine",
+      "summary": "Tim Malseed 主張先掌握協同程式測試的基本功，再使用 Turbine，以免測試結果時好時壞，或對行為細節設下過多限制。",
+      "url": "https://programminghard.dev/dont-learn-coroutine-testing-with-turbine/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓各個工作流程的 AI 指引保持同步",
+      "summary": "Saurabh Arora 示範如何用 git pre-commit hook，讓 Android Studio、CLI 工具與 CI 機器人採用一致的 AI 程式設計指引。",
+      "url": "https://saurabharora.dev/posts/syncing-your-ai-guidelines-across-workflows/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Tracey",
+      "summary": "這款適用於 Compose 應用程式的 Kotlin Multiplatform 執行歷程記錄器可擷取手勢、畫面瀏覽紀錄、事件軌跡與當機資訊，供重播及產生報告。",
+      "url": "https://github.com/hi-manshu/tracey/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kompass",
+      "summary": "這個 Compose Multiplatform 導覽函式庫以純 reducer 與不可變狀態為核心，讓 Android、iOS 與桌面平台的導覽行為可預測且易於測試。",
+      "url": "https://github.com/3xcool/Kompass",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Source Explorer MCP Server",
+      "summary": "這個 MCP 伺服器讓 AI 工具能按需存取 AOSP 與 AndroidX 原始碼，準確掌握框架的運作方式。",
+      "url": "https://github.com/mrmike/android-source-explorer-mcp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-agent-skills",
+      "summary": "這套供 Kotlin 專案使用的 AI 代理技能可依 Agent Skills 標準安裝。",
+      "url": "https://github.com/Kotlin/kotlin-agent-skills",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "從設計範例汲取靈感，讓應用程式登上桌面平台",
+      "summary": "Google 推出桌面體驗設計指南與 Android Design Gallery，協助開發自適應應用程式。",
+      "url": "https://android-developers.googleblog.com/2026/03/Get-inspired-and-take-your-apps-to-desktop.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 2.3.20 發布",
+      "summary": "JetBrains 發布 Kotlin 2.3.20，相容於 Gradle 9.3，支援依名稱解構，並新增 C/Objective-C 互通功能。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/03/kotlin-2-3-20-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Summer of Code 2026 登場：一起為 Kotlin 貢獻程式碼",
+      "summary": "Kotlin Foundation 宣布參與 GSoC 2026，開放四個專案供貢獻者申請，期限為 3 月 31 日。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/03/gsoc-2026-contribute-to-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 開發者驗證：兼顧開放性、選擇權與安全",
+      "summary": "Google 公布進階側載流程與免費的有限發布帳戶，兩者都是即將上路的 Android 開發者驗證制度的一環。",
+      "url": "https://android-developers.googleblog.com/2026/03/android-developer-verification.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KotlinConf 2026 精選演講，助你安排行程",
+      "summary": "JetBrains 從 KotlinConf 2026 完整議程中精選多場演講，主題涵蓋語言設計、跨平台、伺服器端與 AI。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/03/kotlinconf-2026-talks-schedule/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "讓 Gradle 建置大幅加速的 6 種方法",
+      "summary": "Philipp Lackner 介紹六項實用技巧，幫 Android 專案加快 Gradle 建置速度。",
+      "url": "https://www.youtube.com/watch?v=u6zVotJ4m-0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "我們再也不需要設計師了",
+      "summary": "Philipp Lackner 測試 Figma MCP 伺服器，試著用自然語言引導 Claude Code 寫出 Android UI 設計。",
+      "url": "https://www.youtube.com/watch?v=El-aCoFSqcQ",
+      "sponsored": false
+    }
+  ]
+}

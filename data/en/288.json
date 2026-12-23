@@ -1,0 +1,161 @@
+{
+  "number": 288,
+  "date": "2017-12-17",
+  "href": "/issues/issue-288",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to develop image gallery app in Android using Kotlin",
+      "summary": "Hammad Tariq develops a complete Android Photo Gallery application in Kotlin, with full source code available. It covers numerous topics on using Kotlin for Android development.",
+      "url": "http://developine.com/develop-android-image-gallery-app-kotlin-with-source-code/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Power of Gradle Kotlin DSL",
+      "summary": "Simon Wirtz started migrating most of his Groovy-based gradle.build scripts to Kotlin-backed gradle.build.kts scripts using the Kotlin DSL. Here's how he did it.",
+      "url": "https://blog.simon-wirtz.de/the-power-of-gradle-kotlin-dsl/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to host a conference within your team",
+      "summary": "Christian Dehning was quite busy and couldn't attend conferences this year, so he organized a mini-conference at work. The result was pretty awesome; here's how he did it.",
+      "url": "https://medium.com/car2godevs/how-to-host-a-conference-within-your-team-2540f8df10d7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Training by Big Nerd Ranch - few seats remain",
+      "summary": "Students receive training from instructors who are also authors and developers. Gain new skills, meet other developers and even get help with a specific project. Android Weekly readers get a $100 discount by using code “BNR_AndWkly_100off” before Jan 1 - Some registration closes end of this month!",
+      "url": "https://www.bignerdranch.com/training/courses/advanced-android/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Architecture Components with Firebase (part 1)",
+      "summary": "In this blog series, Doug Stevenson explores how Android Architecture Components can work together with the Firebase Realtime Database SDK to help architect your app.",
+      "url": "https://firebase.googleblog.com/2017/12/using-android-architecture-components.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Task Stack",
+      "summary": "In this article, Mark Allison looks at task stack navigation behaviors, and also some strategies that we can adopt to control it, and how we can tailor it to be more natural.",
+      "url": "https://blog.stylingandroid.com/task-stack/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Out-of-the-box CI/CD - Just the way you want it!",
+      "summary": "Instant setup. No repetitive tasks, update issues or build server maintenance. Get started with just a few clicks and see why companies like Toyota & Sainsbury’s trust Nevercode - A tool every Android developer should have on his Christmas wish list.",
+      "url": "https://nevercode.io/?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-17-dec",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MVP & Lifecycles & Dispatchers Oh My!",
+      "summary": "Mike Nakhimovich helped build a single Activity architecture backed by MVP with lifecycle-aware presenters and a reactive dispatcher of state changes, completely in Kotlin.",
+      "url": "https://medium.com/s23nyc-tech/mvp-lifecycles-dispatchers-oh-my-19eda37a1a52",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Listeners with several functions in Kotlin",
+      "summary": "Antonio Leiva shows how to simplify the interaction with listeners that have several functions on Kotlin.",
+      "url": "https://antonioleiva.com/listeners-several-functions-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Architecture for Multiplatform native development in Kotlin",
+      "summary": "Marcin Moskala shows how you could build for Android, web & desktop, all written in Kotlin and using common architectures.",
+      "url": "https://blog.kotlin-academy.com/architecture-for-multiplatform-development-in-kotlin-cc770f4abdfd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing RxJava code made easy",
+      "summary": "Niklas Baudy demonstrates a nice hidden treasure in RxJava 2 that was also backported to RxJava 1. It’s the test() function that allows you to easily test RxJava 2 streams.",
+      "url": "https://medium.com/@vanniktech/testing-rxjava-code-made-easy-4cc32450fc9a",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Place a job post and reach more than 60k Android devs",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "daggraph",
+      "summary": "Dagger dependency graph generator for Android Developers",
+      "url": "https://github.com/dvdciri/daggraph",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Cipher.so",
+      "summary": "A simple way to encrypt your secure data into a native .so library.",
+      "url": "https://github.com/MEiDIK/Cipher.so",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Barista",
+      "summary": "Barista makes developing UI test faster, easier and more predictable. Built on top of Espresso, it provides a simple an discoverable API, removing most of the boilerplate and verbosity of common Espresso tasks. You",
+      "url": "https://github.com/SchibstedSpain/Barista",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "artist",
+      "summary": "Artist is a Gradle plugin that codegens a base set of Android Views.",
+      "url": "https://github.com/uber/artist",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TimeLineView",
+      "summary": "A simple Timeline View that demonstrates the power of ConstraintLayout and RecyclerView. No drawing, just plug in and play.",
+      "url": "https://github.com/po10cio/TimeLineView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kotshi",
+      "summary": "An annotations processor that generates Moshi adapters from Kotlin data classes.",
+      "url": "https://github.com/ansman/kotshi",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ARCore Developer Preview 2",
+      "summary": "Google released an update to the ARCore Developer Preview with several technical improvements to the SDK.",
+      "url": "https://www.blog.google/products/google-vr/arcore-developer-preview-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "Banner Ads Dos and Don’ts",
+      "summary": "This article elaborates on some good practices that publishers should follow when working with banner ads, as well as some common mistakes that should be avoided.",
+      "url": "https://hackernoon.com/mobile-ad-formats-lab-3-banner-ads-dos-and-donts-cdb63cd831de",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Keyframe Animations with ConstraintLayout & ConstraintSet",
+      "summary": "Sean McQuillan covers building complex animations using ConstraintLayout and ConstraintSet.",
+      "url": "https://www.youtube.com/watch?v=OHcfs6rStRo&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Reactive Workflow Pattern with Ray Ryan",
+      "summary": "In this episode, Kaushik & Donn sit down and talk to Ray Ryan from Square about the Reactive Workflow pattern.",
+      "url": "http://fragmentedpodcast.com/episodes/106/",
+      "sponsored": false
+    }
+  ]
+}

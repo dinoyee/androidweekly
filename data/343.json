@@ -1,0 +1,126 @@
+{
+  "number": 343,
+  "date": "2019-01-06",
+  "href": "/issues/issue-343",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 應用程式測試指南",
+      "summary": "Alin 介紹如何撰寫健全的單元測試套件，提高應用程式的測試涵蓋率，讓測試結果更可靠。",
+      "url": "https://proandroiddev.com/writing-integration-tests-in-android-b0436978ed7b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "擔任 Android 開發者兩年的心得",
+      "summary": "在成為 Android 開發者滿兩年之際，Jakub Anioła 寫下心得，分享給剛踏入原生行動應用程式開發的人。",
+      "url": "https://medium.com/@bards95/thoughts-after-two-years-as-an-android-developer-d90a27ed00a7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在多個建置目標間共用 Dagger 2 @Modules",
+      "summary": "想為同一款應用程式建置兩個版本，讓它們共用大部分程式碼，其中一版又能提供額外功能？Lukas Vyletel 分享他的做法。",
+      "url": "https://medium.com/@vyletel/sharing-dagger-2-modules-across-multiple-build-targets-in-android-apps-84012cd5a570",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Hired 找到下一份 Android 工作",
+      "summary": "Hired 是排名第 1 的 Android 開發者求職平台，運用先進技術，為你媒合全球最具創新力的公司。只要建立 1 份個人檔案，就能探索數千個工作機會。",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google 剛終止了我們新創公司的 Google Play 發布者帳戶",
+      "summary": "Pablo A. Martínez 寫給 Android 社群的公開信，特別致意的對象是 Google 的 Google Play 應用程式與遊戲總監 Purnima Kochikar。",
+      "url": "https://android.jlelse.eu/google-just-terminated-our-start-up-google-play-publisher-account-on-christmas-day-5cb69a454da0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上整合 Google Pay 的 8 個步驟",
+      "summary": "為了讓使用者操作起來更簡單、更順手，Joe Birch 示範如何分 8 個步驟，將 Google Pay 整合到 Android 應用程式。",
+      "url": "https://medium.com/@hitherejoe/8-steps-to-google-pay-on-android-9fb899bfbfcb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "害怕上台演講？還是投稿吧！",
+      "summary": "對 Anita Singh 來說，上台分享所學是難得的體驗，雖然也讓她 100% 害怕。她分享了哪些方法幫助自己踏出第一步。",
+      "url": "https://hackernoon.com/terrified-of-speaking-at-a-conference-submit-anyway-41dfc8deae86",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Muselee 2：基礎模組",
+      "summary": "Mark Allison 繼續示範如何從零打造架構良好的應用程式。前篇介紹如何拆分模組，本篇說明為什麼要限制放入核心模組的內容。",
+      "url": "https://blog.stylingandroid.com/muselee-basic-modules/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓不同方向的 RecyclerView 滑動更順暢",
+      "summary": "混用水平與垂直捲動的 RecyclerView 時，要讓滑動保持順暢，需要一點技巧。Elye 分享一個簡單的做法。",
+      "url": "https://medium.com/@elye.project/smooth-cross-recyclingviews-swipe-cc2810e13e0a?sk=eee448ba230f0a764512f0142f8674e1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何發布重寫的應用程式，又不讓整個事業冒險",
+      "summary": "系列第 5 篇介紹 Uber 行動工程團隊如何開發代號 Carbon 的新版駕駛端應用程式。這款應用程式是 Uber 共乘業務的核心。",
+      "url": "https://eng.uber.com/carbon-dual-binary-mobile-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升 Android UI 重用性：5 個常見錯誤",
+      "summary": "Carlos Rubio 檢視降低 UI 重用性的常見錯誤，並說明可重用的 UI 如何讓程式碼更易讀、更容易測試。",
+      "url": "https://proandroiddev.com/how-to-maximize-androids-ui-reusability-5-common-mistakes-cb2571216a9f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "撰寫 Android Studio 外掛（第 4 篇）：整合 Jira",
+      "summary": "Marcos Holgado 在第 4 篇運用先前已儲存的設定資料，快速將 Jira 整合到外掛中。",
+      "url": "https://proandroiddev.com/write-an-android-studio-plugin-part-4-jira-integration-cd54df01cff6",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "如何避免使用者在應用程式的新手引導階段流失（第 1 篇）",
+      "summary": "Annemarie Bufe 說明為什麼應用程式需要為新使用者設計引導流程。第 2 篇則更深入探討新手引導的細節。",
+      "url": "https://uxcam.com/blog/app-onboarding-part1/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "flowzard",
+      "summary": "提供簡單的導覽機制，將導覽與 UI、業務邏輯分開。",
+      "url": "https://github.com/hakobast/flowzard",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "syndication",
+      "summary": "用於讀取 RSS 2.0 與 ATOM 1.0 訂閱來源的 Kotlin 函式庫。",
+      "url": "https://github.com/ouattararomuald/syndication",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GradleKotlinConverter",
+      "summary": "將 Gradle 建置指令碼從 Groovy 轉換為 Kotlin DSL，著重 Android 專案。",
+      "url": "https://github.com/bernaferrari/GradleKotlinConverter",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "number": 145,
+  "date": "2015-03-22",
+  "href": "/issues/issue-145",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tips and Tricks for Android Material Support Library",
+      "summary": "The focus of this post is to help you put some polish on your design, and move closer to the Google Material design guidelines. The best part: none of these tips will require a designer or new assets.",
+      "url": "http://code.hootsuite.com/tips-and-tricks-for-android-material-support-library-2-electric-boogaloo/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android UI Automated Testing",
+      "summary": "This post reviews four strategies for Android UI testing with the goal of creating UI tests that are fast, reliable, and easy to debug",
+      "url": "http://googletesting.blogspot.com/2015/03/android-ui-automated-testing.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RecyclerView FastScroll – Part 2",
+      "summary": "This concluding article in this series shows how to add touch and scrolling behaviours.",
+      "url": "https://blog.stylingandroid.com/recyclerview-fastscroll-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation Drawer styling according to Material Design",
+      "summary": "In this article the author discusses styling the navigation drawer control similar to Google apps.",
+      "url": "https://medium.com/@sotti/navigation-drawer-styling-according-material-design-5306190da08f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Blurring View for Android",
+      "summary": "Blur effect can be used to vividly convey a sense of layering of content. It allows the user to maintain the context, while focused on the currently featured content, even if what’s under the blurring surface shifts in a parallax fashion or changes dynamically",
+      "url": "http://developers.500px.com/2015/03/17/a-blurring-view-for-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Archive additional Android artifacts with Gradle",
+      "summary": "When building Android applications or libraries common practice is to save your artifacts to a local file storage or repo. Wiebe Elsinga shows you how to do this with Gradle.",
+      "url": "http://wiebe-elsinga.com/blog/archive-addition-android-artifacts-with-gradle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The mysterious case of the Bundle and the Map",
+      "summary": "Because putting Maps in a Bundle is harder than it looks.",
+      "url": "https://medium.com/the-wtf-files/the-mysterious-case-of-the-bundle-and-the-map-7b15279a794e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The introduction to Reactive Programming you've been missing",
+      "summary": "So you're curious about this new thing called Reactive Programming, particularly its variant comprising of Rx, Bacon.js, RAC, and others.",
+      "url": "https://gist.github.com/staltz/868e7e9bc2a7b8c1f754",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Postponed Shared Element Transitions (part 3b)",
+      "summary": "This post continues Alex Lockwood's in-depth analysis of shared element transitions by discussing an important feature of the Lollipop Transition API: postponed shared element transitions.",
+      "url": "http://www.androiddesignpatterns.com/2015/03/activity-postponed-shared-element-transitions-part3b.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Parameterized testing with Robolectric",
+      "summary": "Recently the author needed to write a test case that performed an operation several times, but with different test data. It turns out Robolectric has a ParameterizedRobolectricTestRunner,",
+      "url": "http://www.jayway.com/2015/03/19/parameterized-testing-with-robolectric/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hello Places API for Android",
+      "summary": "The Places APIs for Android (and iOS) bridge the gap between simple geographic locations expressed as latitude and longitude, and how people associate location with a known place.",
+      "url": "http://android-developers.blogspot.com/2015/03/hello-places-api-for-android-and-ios.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Free App Testing + Optimization for Android",
+      "summary": "Discover FREE app testing services available to test your apps created for Intel-based Android devices. Help your app perform its best. Click for details.",
+      "url": "https://software.intel.com/en-us/android/app-testing",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer - Storehouse",
+      "summary": "Storehouse is looking for a sharp, creative engineer to pioneer our Android efforts. You will lay the foundation for the project and decide how our app works in fundamental ways. Our team is small and you’ll play a key role in shaping our company, our product, and our culture.",
+      "url": "https://www.storehouse.co/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Jackdaw",
+      "summary": "Jackdaw is a Java Annotation Processor which allows to simplify Java/Android development and prevents writing of tedious code. Jackdaw was inspired by Lombok project, but in comparison with Lombok: it does not need to have an extra plugin in IDE and it does not modify the existing source code.",
+      "url": "https://github.com/vbauer/jackdaw",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Open-Source-Android-Apps",
+      "summary": "This is a collection of Android Apps with Open Source.",
+      "url": "https://github.com/pcqpcq/open-source-android-apps",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Creating Better User Experiences on Google Play",
+      "summary": "Google is introducing a new age-based rating system for apps and games on Google Play. They have also begun reviewing apps before they are published on Google Play to better protect the community and improve the app catalog.",
+      "url": "http://android-developers.blogspot.com/2015/03/creating-better-user-experiences-on.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Victor",
+      "summary": "With this Gradle plugin, you can define source folders for SVGs and they will automatically be rasterized/included in your build without messing with your source code.",
+      "url": "https://github.com/trello/victor",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Introduction to Groovy and Gradle",
+      "summary": "An introduction to Groovy, Gradle and the Android plugin by Daniel Lew.",
+      "url": "https://www.youtube.com/watch?v=fHhf1xG0pIA&feature=autoshare",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "AnDevCon, July 29-31, Boston",
+      "summary": "AnDevCon is the leading technical conference for software developers building Android apps. Choose from more than 75 classes and tutorials and visit with more than 40 top exhibitors, all 100% focused on Android development. Use code ANDROID for a $200 discount off the prevailing rate.",
+      "url": "http://www.andevcon.com",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "number": 363,
+  "date": "2019-05-26",
+  "href": "/issues/issue-363",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring CameraX on Android: Use Cases",
+      "summary": "In this article Joe Birch dives into the second part of the CameraX API – the core library to learn what it is and how we can make use of the functionality that it provides for our applications.",
+      "url": "https://joebirch.co/2019/05/22/exploring-camerax-on-android-use-cases/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "19 tips for Gradle in Android projects",
+      "summary": "This article by iñaki villar is a summary of one example from a Google I/O presentation which contained 19 great Gradle optimization tips in the presentation.",
+      "url": "https://medium.com/google-developer-experts/19-tips-for-gradle-in-android-projects-2019-edition-11af704eb06e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Railway Oriented Programming in Kotlin",
+      "summary": "Antony Harfield jumps straight into a Kotlin example and try to show how to implement the concepts behind Railway Oriented Programming, which is a way of chaining together Result types.",
+      "url": "https://proandroiddev.com/railway-oriented-programming-in-kotlin-f1bceed399e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ready for your next Android challenge? 💪",
+      "summary": "Only want to work with Android, SQL, and XML? Only want to work at startups? Let Hired know what you love to do and we'll match you with your next dream job. Work in the industry you want. Build the products you love. Own your career. Join Hired.",
+      "url": "https://hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Escaping Callback Hell with Generic Infix Extension Functions",
+      "summary": "Callback hell happens all the time in Android. Luckily, with coroutines and this article by Jacques Smuts, there’s an easy way out.",
+      "url": "https://jacquessmuts.github.io/post/callback_hell/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Eliminating Coroutine leaks in tests",
+      "summary": "Writing tests for coroutines can be difficult, not only because of concurrency concerns, but because it is very easy to create leaks which live on past the lifecycle of an individual test. Rick Busarow shares some ways to avoid this.",
+      "url": "https://medium.com/@rickbusarow/eliminating-coroutine-leaks-in-tests-3af825e7cde2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines On Android (part III): Real work",
+      "summary": "In this post third post in a series, Sean McQuillan focuses on solving practical problems using coroutines by implementing one shot requests.",
+      "url": "https://medium.com/androiddevelopers/coroutines-on-android-part-iii-real-work-2ba8a2ec2f45",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose From First Principles",
+      "summary": "Google developer Leland Richardson writes this post to give people a solid mental model around what the upcoming Compose library does, and eliminate anything one might think of as “magic”.",
+      "url": "http://intelligiblebabble.com/compose-from-first-principles/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Kotlin Coroutines and Lifecycle Components on Android",
+      "summary": "Paolo Rotolo demonstrates the new Coroutine Scopes for every object that has a LifecycleOwner attached. You can use those to write UI related coroutines and eventually specify in which state of lifecycle run them.",
+      "url": "https://medium.com/corouteam/exploring-kotlin-coroutines-and-lifecycle-architectural-components-integration-on-android-c63bb8a9156f?sk=591d3d7c1abbf9bb6dfec0ba1973e48e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Jetpack Compose Review",
+      "summary": "Jetpack Compose aims to be a declarative framework to build Android user interfaces easily using Kotlin. Pedro Vicente Gómez Sánchez takes a look at what this may mean for creating UIs.",
+      "url": "https://blog.karumi.com/android-jetpack-compose-review/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating to Gradle Kotlin DSL - Extensions and buildSrc",
+      "summary": "While migrating a real-life project’s Gradle build from Groovy to Kotlin, Eugene Petrenko collected some useful recommendations, code snippets, and explanations",
+      "url": "https://jonnyzzz.com/blog/2019/05/20/gradle-kotlin-migration-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Developer Roadmap 2019",
+      "summary": "Ana Coimbra and Diogo Cabral have created this chart demonstrating the paths that you can take as you progress through your Android development career.",
+      "url": "https://github.com/anacoimbrag/android-developer-roadmap",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Seamless Android app launch animations using Intent Source Bounds",
+      "summary": "In this article, Arunkumar Sampathkumar shows how the Intent field sourceBounds can be explored in context of animations.",
+      "url": "https://arunkumar.dev/seamless-android-app-launch-animations-using-intent-sourcebounds/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "MYPINPAD develops industry changing payment and authentication solutions. We are looking for highly skilled Android developers to join our small experienced team developing & supporting existing MPP products. 100% Kotlin. International candidates considered (potentially as long term consultants)",
+      "url": "https://mypinpad.com/careers/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Sr. Android Engineer",
+      "summary": "Do you want to make the world a better place while working with the latest in mobile technologies? Are you looking for a job that is challenging but also allows a work-life balance? Join PBS and our small but nimble team responsible for streaming content to millions of viewers.",
+      "url": "https://jobapply.page.link/H21G",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Software Engineer, Mobile",
+      "summary": "Dataminr uses AI to find breaking news in real time. We're looking for a Senior Mobile Engineer to help shape our technical architecture, tooling and team delivery practices. You'll have the opportunity to work across products and tech stacks beyond mobile.",
+      "url": "https://grnh.se/94fed5a11",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Ctrl Group is looking for an Android engineer to join our team in London, or work remotely. You will be a part of an engineering team that values collaboration and shared ownership of the codebase. With our designers, you will work on features that help patients and clinicians work together.",
+      "url": "https://www.ctrl-group.com/careers/android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TestCoroutineExtension.kt",
+      "summary": "A JUnit 4 Rule and JUnit 5 Extension for utilizing TestCoroutineDispatcher and TestCoroutineScope from kotlinx.coroutines-test",
+      "url": "https://gist.github.com/RBusarow/70256d782e2d789cfa167a0163b2e22e",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "gradle-static-analysis-plugin",
+      "summary": "A Gradle plugin to easily apply the same setup of static analysis tools across different Android, Java or Kotlin projects. Supports Task Configuration Avoidance so that you have zero overhead in build speeds when you use this plugin!",
+      "url": "https://github.com/novoda/gradle-static-analysis-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Wide Color Photos Are Coming to Android",
+      "summary": "Android is now at the point where sRGB color gamut with 8 bits per color channel is not enough to take advantage of the display and camera technology. Now with Android Q, it's starting to get really close to reality: wide color photography is coming to Android!",
+      "url": "https://android-developers.googleblog.com/2019/05/wide-color-photos-are-coming-to-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Heroes Programming Contest by JetBrains",
+      "summary": "Take risks. Learn from mistakes. Be fearless. Challenge your limits with competitive programming. Face a series of tasks, created to test your thinking and coding abilities to the edge and compete against some of the best coders in the world.",
+      "url": "https://www.jetbrains.com/promo/kotlin-heroes/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's New In Kotlin",
+      "summary": "Nate Ebel's talk from GDG Seattle I/O'19 Extended event. In this quick lightning talk, he shared about some of the recent updates to Kotlin from 2019.",
+      "url": "https://www.youtube.com/watch?v=k_805P_fqmA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Machine Learning on Android with ML Kit and TensorFlow",
+      "summary": "In this show, Donn talks with Dan Jarvis about Machine Learning on Android with ML Kit and Tensor flow.",
+      "url": "https://fragmentedpodcast.com/episodes/162/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Q Beta 3",
+      "summary": "Android Q Beta 3 is here! New updates in this version include Dark theme, Gestural Navigation, and smart actions.",
+      "url": "https://www.youtube.com/watch?v=jbY9YlNVRLw&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Conference for Kotliners - 7th of June, 2019",
+      "summary": "Don't miss the Kotlin event of the summer in the heart of Europe! Kotliners offers a whole day of Kotlin, with two keynotes (by JetBrains and Google), followed by two tracks focusing on the cutting edge, and on practical Android development. Tickets are available in limited numbers, secure your spot now - use the ANDROIDWEEKLY-KOTLINERS voucher for 15% off!",
+      "url": "https://conferenceforkotliners.com",
+      "sponsored": false
+    }
+  ]
+}

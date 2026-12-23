@@ -1,0 +1,189 @@
+{
+  "number": 599,
+  "date": "2023-12-03",
+  "href": "/issues/issue-599",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 實作帶動畫的直欄區段標題",
+      "summary": "Thomas Künneth 示範如何在 Jetpack Compose 中製作暫時顯示、帶有動畫的直欄區段標題。",
+      "url": "https://dev.to/tkuenneth/implementing-an-animated-column-section-header-using-jetpack-compose-3mhd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 訂閱服務基礎架構",
+      "summary": "RevenueCat 提供後端服務，並封裝 Play Billing Library 和 Apple 的 StoreKit，讓你輕鬆實作及管理應用程式內購買與訂閱。只需幾分鐘即可完成整合，可免費試用。",
+      "url": "https://www.revenuecat.com/?utm_source=android_weekly&utm_medium=paid&utm_campaign=nov_2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose Compiler 外掛程式改善 NordVPN 的 Android 效能",
+      "summary": "本文說明 Compose Compiler 外掛程式的用途、運作原理，以及 NordVPN 如何使用它。",
+      "url": "https://nordsecurity.com/blog/improving-nordvpn-android-compose-compiler",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Symbol Processing",
+      "summary": "Marcin Moskała 深入介紹 KSP。函式庫可運用這項工具，根據註解或自訂定義產生程式碼。",
+      "url": "https://kt.academy/article/ak-ksp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 KMM 中使用 Koin、Ktor 與 Paging",
+      "summary": "Prashant 示範如何以跨平台方式為應用程式設定依賴注入（DI）、網路連線及資料分頁功能。",
+      "url": "https://proandroiddev.com/koin-ktor-paging-in-kmm-1800b9fad7f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Kotlin Multiplatform 中實作推播通知",
+      "summary": "Mirzamehdi Karimov 分享如何在以 iOS 與 Android 為目標平台的 Kotlin Multiplatform 專案中，使用 Firebase 實作推播通知。",
+      "url": "https://proandroiddev.com/how-to-implement-push-notification-in-kotlin-multiplatform-5006ff20f76c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Developer Experts 分享愛用工具與開發建議",
+      "summary": "聽來自 Firebase、Women Techmakers 等領域與社群的 Google Developer Experts 分享他們最喜歡的 Google 工具。",
+      "url": "https://developers.googleblog.com/2023/11/global-google-developer-experts-share-their-favorite-tools-advice-for-new-developers.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中自訂下拉重新整理效果",
+      "summary": "Sinasamaki 在 Jetpack Compose 中製作色彩繽紛、帶有動畫的下拉重新整理指示器。",
+      "url": "https://www.sinasamaki.com/custom-pull-to-refresh-in-jetpack-compose-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose for Web 入門",
+      "summary": "Gustavo Fão Valvassori 示範如何從 HTML 版本開始使用 Compose for Web。",
+      "url": "https://touchlab.co/compose-html-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 14：部分媒體存取權限",
+      "summary": "如果你在應用程式中自行維護媒體選擇器，Joe Birch 示範如何讓它支援 Android 新的媒體授權方式。",
+      "url": "https://joebirch.co/android/exploring-android-14-partial-media-access/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解開 Kotlin 難題：從辨識反模式到精進開發技巧",
+      "summary": "Nirbhay Pherwani 分享如何避開 Kotlin 常見陷阱，並寫出簡潔、符合 Kotlin 慣用寫法的程式碼。",
+      "url": "https://proandroiddev.com/kotlin-unknotting-from-realizing-anti-patterns-to-becoming-a-better-developer-c1dfa6c3bab6",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。在這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FlexibleBottomSheet",
+      "summary": "進階 Jetpack Compose 底部面板，支援分段調整大小與非模態顯示，效果類似 Google Maps。",
+      "url": "https://github.com/skydoves/FlexibleBottomSheet",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Women in ML Symposium 2023：認識本屆講者",
+      "summary": "Google 將於 2023 年 12 月 7 日舉辦第三屆 Women in Machine Learning Symposium！",
+      "url": "https://developers.googleblog.com/2023/11/women-in-ml-symposium-2023-meet-the-presenters.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "NordVPN 用 Baseline Profiles 將登入流程加快 60%",
+      "summary": "了解開發團隊近期如何整合 Baseline Profiles。這項以效能剖析資料引導的最佳化技術，可協助 Android 開發者提升應用程式的啟動與執行效能。",
+      "url": "https://android-developers.googleblog.com/2023/11/nordvpn-boosted-speed-of-login-user-flow-using-baseline-profiles.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Hedgehog 穩定版登場 🦔",
+      "summary": "Google 宣布推出 Android Studio Hedgehog 穩定版，這是開發 Android 應用程式的官方 IDE。",
+      "url": "https://android-developers.googleblog.com/2023/11/android-studio-hedgehog-is-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Vector Drawable 轉 SVG 工具",
+      "summary": "將任何 Android Vector Drawable XML 轉換為 SVG。",
+      "url": "https://www.composables.com/vector-drawable-to-svg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 參加 Advent of Code 2023",
+      "summary": "🌲 用 Kotlin 挑戰 Advent of Code 2023，贏得獎品！🌲",
+      "url": "https://www.youtube.com/playlist?list=PLlFc5cFwUnmzk0wvYW4aTl57F2VNkFisU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何設定 Android 子母畫面模式",
+      "summary": "了解如何讓 Android 應用程式切換到子母畫面（PiP）模式，以及進一步改善使用者體驗的小技巧。",
+      "url": "https://www.youtube.com/watch?v=bvCKd_XctNg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Colin White 聊 Coil 如何走向跨平台",
+      "summary": "跟著廣受好評的 Coil 函式庫作者 Colin White 深入 Android 開發，聽他分享 Coil 的最新進展、開發心得與未來藍圖。",
+      "url": "https://www.youtube.com/watch?v=apiVJfLvUBE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 Voyager：Kotlin Compose Multiplatform 的導覽方案",
+      "summary": "Yanneck Reiß 探討如何運用功能強大且靈活的 Voyager 函式庫，在 Kotlin Multiplatform／Compose Multiplatform 中實作導覽系統的基本使用情境。",
+      "url": "https://www.youtube.com/watch?v=Aww-h7ygo2k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "使用 Decompose 在 Kotlin Multiplatform（KMP）中共用導覽邏輯－YouTube",
+      "summary": "Philipp Lackner 示範如何使用 Decompose 函式庫，讓 Kotlin Multiplatform 專案的 iOS 與 Android 版本共用導覽邏輯。",
+      "url": "https://www.youtube.com/watch?v=g4XSWQ7QT8g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 上用 MockWebServer 測試 API！",
+      "summary": "Charfaoui Younes 介紹 Square 團隊開發的 MockWebServer 函式庫，示範如何用它有效率地測試 Retrofit 的實作。",
+      "url": "https://www.youtube.com/watch?v=c9leA895cNc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Pierre-Yves Ricau 的 LeakCanary 大師課",
+      "summary": "本集邀請 Pierre-Yves Ricau 深入解說 LeakCanary 的運作細節，介紹這項工具如何偵測 Android 應用程式中的記憶體洩漏，進而提升效能與可靠性。",
+      "url": "https://www.youtube.com/watch?v=ZdZSGnJw3mY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Emilio Coppola 聊 Godot",
+      "summary": "Nicola Corti 訪問 Godot Foundation 執行長 Emilio Coppola，請他介紹近來在開發界引起關注的開源遊戲引擎 Godot。",
+      "url": "https://thebakery.dev/71/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio Hedgehog 有哪些新功能？",
+      "summary": "了解 Android Studio Hedgehog 如何幫你提升開發效率。",
+      "url": "https://www.youtube.com/watch?v=ZNX-kqjnjmM",
+      "sponsored": false
+    }
+  ]
+}

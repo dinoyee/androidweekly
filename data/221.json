@@ -1,0 +1,196 @@
+{
+  "number": 221,
+  "date": "2016-09-04",
+  "href": "/issues/issue-221",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android ImageView ScaleType 圖解",
+      "summary": "剛開始設計 Android 應用程式版面配置時，ImageView 的 ScaleType 並不容易理解。Thoughtbot 團隊製作了圖解指南，幫你看懂各種縮放方式。",
+      "url": "https://robots.thoughtbot.com/android-imageview-scaletype-a-visual-guide",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "5 個步驟，讓 Android 測試裝置更好用",
+      "summary": "Basecamp 團隊的 Dan Kim 分享他的測試裝置設定方式，讓手動測試不再令人心累。",
+      "url": "https://m.signalvnoise.com/5-steps-to-creating-frustration-free-android-test-devices-9bb2750edd19#.llmywkn30",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 無障礙功能的安全性問題",
+      "summary": "Android 無障礙功能可能導致密碼 EditText 洩漏敏感資訊。本文也提出一些防範措施。",
+      "url": "https://medium.com/@vedprakashrout/android-accessibility-75fdc5810025#.y0kg4zfrn",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何修正 Android 應用程式的水平捲動問題",
+      "summary": "Manideep Polireddi 說明如何正確處理水平捲動，以及該如何消耗觸控事件。",
+      "url": "http://nerds.headout.com/fix-horizontal-scrolling-in-your-android-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "更新依賴套件，寫程式，再來一次",
+      "summary": "Nishant Srivastava 分享更新 Android 專案時如何保持條理。從上週的〈Android-gradle extra properties〉看來，這似乎是近期熱門話題，本文也有值得參考的見解。",
+      "url": "http://crushingcode.co/update-dependencies-code-repeat/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DI 101：第 2 篇",
+      "summary": "Roberto Orgiu 在系列第 2 篇繼續介紹如何在 Android 平台實作依賴注入。",
+      "url": "https://medium.com/di-101/di-101-part-2-9f7f4e1dcc81",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Dagger 2 注入介面，省去 provide 方法",
+      "summary": "本文示範如何使用 @Bind 註解，省去 Dagger 模組中的樣板程式碼。",
+      "url": "https://medium.com/@ferhatparmak/inject-interfaces-without-providing-in-dagger-2-618cce9b1e29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 ExpandableRecyclerView",
+      "summary": "ThoughtBot 的 Expandable RecyclerView 是開放原始碼函式庫，可透過 RecyclerView.Adapter 展開或收合群組。",
+      "url": "https://robots.thoughtbot.com/introducing-expandablerecyclerview",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 建立自訂註解",
+      "summary": "Amit Shekhar 帶你一窺撰寫註解的訣竅。",
+      "url": "https://medium.com/@amitshekhar/creating-custom-annotations-in-android-a855c5b43ed9#.yrjf6qo3z",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "來撒點 parfetti！",
+      "summary": "一時想不到能用在哪裡？如果你喜歡粒子效果和彩紙，這篇文章就適合你。作者分享如何製作一個能顯示飄動彩紙的 View。",
+      "url": "https://medium.com/@jinatonic/its-parfetti-time-f40634472608",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將使用回呼的非同步呼叫改寫為 RxJava",
+      "summary": "Yammer 團隊分享如何將部分使用非同步回呼的程式碼遷移至 RxJava。",
+      "url": "https://medium.com/we-are-yammer/converting-callback-async-calls-to-rxjava-ebc68bde5831",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "如何透過 API 取得應用程式排名？",
+      "summary": "透過程式即可取得你的應用程式在 Google Play™ 和 Apple App Store® 各國、各榜單的每日排名。我們的 API 讓你輕鬆將排名整合到自己的儀表板或報表系統。",
+      "url": "https://42matters.com/docs/app-market-data/android/apps/ranks?utm_source=androidweekly&utm_medium=email&utm_campaign=RANKS-2016-09-04&utm_term=",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Android 進步了，求職方式也是",
+      "summary": "你走在行動開發的最前線，何必還用 1999 年的方式找工作？試試 Hired，一次讓 4,000+ 家頂尖公司看見你。",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=longway&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Photo Editor SDK",
+      "summary": "為你的應用程式加入功能與風格豐富的相片編輯器。只要幾分鐘，就能依需求完整自訂 SDK。",
+      "url": "https://www.photoeditorsdk.com/?utm_source=androidweekly&utm_medium=email&utm_term=newsletter&utm_content=20160904&utm_campaign=aw-20160904",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "Rheinfabrik 行動軟體工程團隊運用前沿技術，為 iOS 和 Android 打造高品質應用程式。我們正在尋找軟體工程師加入這個充滿活力的團隊。",
+      "url": "http://bit.ly/2bQqsJo",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ItemTouchHelper Extension",
+      "summary": "ItemTouchHelper 擴充套件支援滑動後定位與復原，也能和 RecyclerView 搭配使用，不會發生衝突。",
+      "url": "https://github.com/loopeer/itemtouchhelper-extension",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Fresco Image Viewer",
+      "summary": "為 Fresco 函式庫打造的簡易全螢幕圖片檢視器，支援雙指縮放與滑動關閉手勢。",
+      "url": "https://github.com/stfalcon-studio/FrescoImageViewer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ABTestGen",
+      "summary": "這個 Android 函式庫可透過註解產生簡單的 A/B 測試，讓測試更容易撰寫。",
+      "url": "https://github.com/imperial-crystalline-recursion/abtestgen",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RecyclerViewHelper v24.2.0",
+      "summary": "Nishant Srivastava 已發布 RecyclerViewHelper v24.2.0，記得更新專案。",
+      "url": "https://github.com/nisrulz/recyclerviewhelper",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Paginize",
+      "summary": "輕量級 Android 應用程式框架。",
+      "url": "https://github.com/neevek/Paginize",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "「搶先體驗」的力量",
+      "summary": "推出過行動應用程式的人都知道，上架後光靠祈禱效果有限。Google 因此設立「Early Access」專區，讓你吸引願意嘗鮮的使用者試用新構想，並了解他們實際如何使用你的應用程式。",
+      "url": "http://android-developers.blogspot.de/2016/09/the-power-of-early-access.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.2 RC 已推出",
+      "summary": "這個版本修正了許多錯誤，距離正式版只差一步。趁現在下載試試。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudio22rcisnowavailable",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Activity 生命週期",
+      "summary": "Kristin Marsicano 詳解 Android 的 Activity 生命週期。當使用者切換去玩 Pokémon Go，系統又耗盡記憶體時，你的應用程式會怎麼樣？",
+      "url": "https://www.youtube.com/watch?v=L4gguey2aSY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TheContext Podcast 第 2 部分",
+      "summary": "在第 2 部分，來自 SoundCloud 的 Fernando Cejas 帶你認識持續整合（CI）與持續交付（CD）。",
+      "url": "https://github.com/artem-zinnatullin/TheContext-Podcast/blob/master/show_notes/Episode_6_part2.md",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android 開發技巧與訣竅",
+      "summary": "這份 Android 開發速查表收錄 Android Studio、Emulator 等工具的使用技巧。",
+      "url": "https://github.com/nisrulz/android-tips-tricks",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "即將登場的 Android 研討會與活動",
+      "summary": "查看研討會清單，掌握近期 Android 開發活動與研討會的最新消息。",
+      "url": "http://androidweekly.net/conferences",
+      "sponsored": false
+    }
+  ]
+}

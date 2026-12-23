@@ -1,0 +1,168 @@
+{
+  "number": 177,
+  "date": "2015-11-01",
+  "href": "/issues/issue-177",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Weekly 四週年，謝謝大家！",
+      "summary": "四年前的 2011 年 10 月 28 日，我們把第一期 Android Weekly 寄給了 16 位訂閱者。現在電子報訂閱人數已超過 32000 人，社群平台也有約 10000 位追蹤者。Android Weekly 能走到今天，全靠大家！我們 Sebastian、Gyuri 和 Martin 想向部落客、作者、Podcast 主持人、設計師，以及所有為 Android 開發社群創作並分享精彩內容的朋友道謝。期待你們的更多作品！也謝謝每一位訂閱者和讀者一直以來提供的寶貴意見。你們太棒了！",
+      "url": "http://androidweekly.net",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "規劃 Android 應用程式畫面",
+      "summary": "Dmytro Danylyk 分享設計師與開發者如何合作設計新的應用程式。",
+      "url": "http://slides.com/dmytrodanylyk/planning-android-screens#/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我的 Droidcon London 見聞",
+      "summary": "Joe Birch 回顧參加 Droidcon London 的經歷。",
+      "url": "https://medium.com/@hitherejoe/things-i-did-at-droidcon-london-3fa45d093f0a#.go5ofk566",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 CoordinatorLayout",
+      "summary": "Saúl Molinero 介紹 Material 支援函式庫中的 CoordinatorLayout，並示範如何用它實作各種捲動效果。",
+      "url": "http://saulmm.github.io/mastering-coordinator/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "建立與發布 Android 函式庫",
+      "summary": "Etienne Lawlor 讀了多篇發布 Android 函式庫的教學，發現資訊分散各處，也遺漏了一些細節，於是寫下完整流程。",
+      "url": "https://medium.com/@etiennelawlor/the-complete-guide-to-creating-an-android-library-46628b7fc879#.fpcy9pvc7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用共用元素實作 Fragment 轉場",
+      "summary": "Material Design 的核心原則之一，是透過動態效果傳達畫面之間的關係。Android 的轉場框架支援這類動畫，可用於 Activity 與 Fragment 的畫面切換。",
+      "url": "https://medium.com/@bherbst/fragment-transitions-with-shared-elements-7c7d71d31cbb#.4saqhbqoc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上開始使用 RxJava",
+      "summary": "ReactiveX 是一套 API，結合觀察者模式、迭代器模式與函數式程式設計的特性，以非同步方式組合及處理可觀察的資料流或事件流。",
+      "url": "http://www.captechconsulting.com/blogs/getting-started-with-rxjava-and-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的相依性注入",
+      "summary": "相依性注入（DI）是行之有年的設計模式，近來在 Android 應用程式開發中愈來愈常見。DI 能降低程式碼的耦合度，讓測試更容易。",
+      "url": "http://tech.just-eat.com/2015/10/26/dependency-injection-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "誰才是真正的 Android？",
+      "summary": "Donn Felker 探討 Android 平台的優勢與弱點。",
+      "url": "https://realm.io/news/will-the-real-android-please-stand-up/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AppBar，第 1 篇",
+      "summary": "Mark Allison 將在這個系列探討如何整合 AppBar 的各個元素並加上動畫，以 Material Design 風格的動畫與轉場，打造流暢的介面與使用體驗。",
+      "url": "https://blog.stylingandroid.com/appbar-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Google Play Services 的 Place Picker 與 Autocomplete",
+      "summary": "Place Picker Widget 與 Autocomplete 是 Google Play Services 的兩項強大功能。本文介紹這兩個元件，以及如何在應用程式中使用它們。",
+      "url": "https://medium.com/@hitherejoe/exploring-play-services-place-picker-autocomplete-150809f739fe#.9ns7yi4oq",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "動手學反應式程式設計",
+      "summary": "這份投影片介紹 RxJava 的概念與 Android 用法，並示範如何搭配 RxAndroid 與 MVP，從 Retrofit2 的網路存取到採用新函式庫 RxBinding 和 RxLifecycle 的 UI，打造易於維護的 Android 應用程式。",
+      "url": "https://speakerdeck.com/passsy/get-reactive",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何打造 Instagram 的影片功能",
+      "summary": "深入說明如何在應用程式中實作進階錄影功能。",
+      "url": "https://yalantis.com/blog/video-recording-app-development-how-we-built-instagram-for-videos/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發小技巧，第 3 篇",
+      "summary": "帶給開發者七個新技巧。",
+      "url": "http://willowtreeapps.com/blog/android-development-tidbits-no-3/?utm_source=social&utm_medium=social&utm_campaign=android-tidbits-no3_CF",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Dropbox 徵 Android 軟體工程師",
+      "summary": "Dropbox 行動團隊持續為 Dropbox 應用程式開發新功能，改進底層技術與使用者介面。加入我們，一起打造 Dropbox 的未來！",
+      "url": "https://www.dropbox.com/jobs/listing/109128",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Plaid",
+      "summary": "Plaid 是一款希望你會一直留在裝置上的 Material Design 示範應用程式。它彙整 Designer News、Dribbble 與 Product Hunt 的新聞和設計靈感，展示如何運用 Material Design 原則，做出有觸感、風格鮮明且容易理解的介面。",
+      "url": "https://github.com/nickbutcher/plaid",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MPAndroidChart",
+      "summary": "功能豐富的 Android 圖表函式庫，支援折線圖、長條圖、圓餅圖、雷達圖、泡泡圖與 K 線圖，也支援縮放、拖曳及動畫。",
+      "url": "https://github.com/PhilJay/MPAndroidChart",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Favor",
+      "summary": "讓 Android 的 SharedPreferences 更容易使用。",
+      "url": "https://github.com/soarcn/Favor",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Brillo 與 Weave 打造連網裝置",
+      "summary": "Google 在今年稍早預覽了打造連網裝置的完整方案 Brillo 與 Weave，現在要透過邀請計畫開放給更多開發者使用。",
+      "url": "http://googledevelopers.blogspot.com/2015/10/building-brillo-iant-devices-with-weave_27.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "為 Android Auto 開發應用程式的新課程",
+      "summary": "Google 與 Udacity 合作推出以 Android Auto 為主題的普及運算課程，教你擴充現有的媒體與通訊應用程式，讓它們也能在車上使用。",
+      "url": "http://android-developers.blogspot.com/2015/10/introducing-new-course-on-developing.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 與 Android Studio 入門",
+      "summary": "這篇簡短教學示範如何安裝 Android Studio 並建立你的第一個 Android 應用程式。",
+      "url": "https://www.youtube.com/watch?v=Z98hXV9GmzY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs 專訪 Virginia Poltrack",
+      "summary": "Chiu-Ki 與 Virginia 聊她們合作開發 Fit Cat 的經驗，以及開發者與設計師之間的溝通方式。",
+      "url": "https://www.youtube.com/watch?v=4kCwhnAZjwI",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Developer Economics 開發者現況報告",
+      "summary": "哪些雲端 API 最受歡迎？行動、IoT 與雲端開發，哪一種收入較高？這些都是 VisionMobile 最新一期 Developer Economics 研究探討的問題。花 10 分鐘填寫 National Trends 問卷，一起勾勒 2015 年最熱門的開發趨勢。",
+      "url": "http://vmob.me/DE1Q16AndroidWeekly",
+      "sponsored": false
+    }
+  ]
+}

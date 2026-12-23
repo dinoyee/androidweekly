@@ -1,0 +1,224 @@
+{
+  "number": 466,
+  "date": "2021-05-16",
+  "href": "/issues/issue-466",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 靜態分析工具",
+      "summary": "Cristopher Oyarzun 介紹幾款熱門的靜態程式碼分析工具，讓你能在 Android 專案中實作自訂規則，並強制程式碼遵守這些規則。",
+      "url": "https://coyarzun.medium.com/static-analysis-tools-for-android-9531334954f6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何改善 Android 工程團隊的程式碼審查流程",
+      "summary": "將 Android 應用程式的交付時間從 7 天縮短到 1 天，需要調整整個開發流程。本文聚焦於程式碼審查。",
+      "url": "https://medium.com/azimolabs/how-we-improved-code-review-process-in-android-engineering-team-a637dd68cfaa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "聽 Jenkins 專家分享改用雲端 CI 後的心得",
+      "summary": "「最難改的是習慣。同一件事做久了，自然就會熟悉，卻也可能帶來意想不到的後果，例如明明用不到 Jenkins，還是照用。別怕改變做法。」—— Android 開發者 Artur Dymorov",
+      "url": "https://www.bitrise.io/downloads/mobile-ci-after-jenkins?utm_source=android_weekly&utm_medium=sponsorhsip&utm_campaign=Jenkins2021",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation 的巢狀導覽圖與 include 標籤",
+      "summary": "Murat Yener 示範如何用巢狀導覽圖整理導覽結構，以及如何用 include 標籤匯入其他導覽圖。",
+      "url": "https://medium.com/androiddevelopers/navigation-nested-graphs-and-include-tag-92fd62739b73",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式效能測試指南",
+      "summary": "行動應用程式已成為重要的營收管道，說明效能測試的必要性也格外重要。這份電子指南介紹從負載測試到前端 UI/UX 測試的各種測試方式，以及各自的重要性。",
+      "url": "https://info.kobiton.com/eguide-mobile-performance-testing?utm_campaign=android-weekly-may-21&utm_source=android-weekly&utm_medium=email&utm_content=performance-testing-eguide",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 SlidingPaneLayout 支援摺疊裝置",
+      "summary": "Cesar 示範如何運用 SlidingPaneLayout 的最新改進，輕鬆打造或改良應用程式，讓版面能適應摺疊螢幕、雙螢幕等新型裝置。",
+      "url": "https://devblogs.microsoft.com/surface-duo/foldable-slidingpanelayout-preview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "避免受限於單一 CI/CD 系統，讓建置流程更容易移植",
+      "summary": "Mark Ng 分享幾個策略，讓建置流程更容易在不同的 CI/CD 系統間移植。",
+      "url": "https://medium.com/geekculture/avoid-ci-cd-lock-in-make-your-builds-more-portable-2d616e349185",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Dagger 和 Hilt 中使用輔助注入",
+      "summary": "Massimo Carli 說明輔助注入的用途與運作方式，並示範如何透過 Dagger 新增的內建支援，在應用程式中使用這項功能。",
+      "url": "https://www.raywenderlich.com/21395558-assisted-injection-with-dagger-and-hilt",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "整合 Dagger 2 與 Jetpack Compose",
+      "summary": "Alexey Glukharev 先探討 Hilt 搭配 Jetpack Compose 導覽時的底層運作方式，再深入介紹 Dagger 2 的解法。",
+      "url": "https://proandroiddev.com/dagger-2-and-jetpack-compose-integration-8a8d424ffdb4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RecyclerView 與 Compose 的 LazyLists 打造無限自動捲動清單",
+      "summary": "Rahul Sainani 探討在 Android 上實作無限自動捲動清單的不同做法。",
+      "url": "https://proandroiddev.com/infinite-auto-scrolling-lists-with-recyclerview-lazylists-in-compose-1c3b44448c8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我如何告別 RxJava，愛上 Flow",
+      "summary": "Aleksandra Krzemień 探討最新版 Kotlin Coroutines 如何涵蓋取代 RxJava 所需的幾乎所有功能。",
+      "url": "https://proandroiddev.com/kotlin-sharedflow-or-how-i-learned-to-stop-using-rxjava-and-love-the-flow-e1b59d211715",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 從入門到精通：基本語法",
+      "summary": "想成為出色的 Android/Kotlin 開發者嗎？跟著 Gerardo Lopez Falcón 的系列文章，從 Kotlin 新手一路進階。",
+      "url": "https://medium.com/google-developer-experts/from-junior-to-master-in-kotlin-1-basic-syntax-7b77e012b47f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 IntelliJ IDEA Live Templates 減少測試樣板程式碼",
+      "summary": "撰寫測試時，經常需要重複相同的程式碼模式。Aleksander Jaworski 示範如何用 IntelliJ IDEA 的 Live Templates 加快撰寫測試的速度。",
+      "url": "https://kotlintesting.com/fighting-testing-boilerplate-with-intellij-idea-live-templates/#",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 與 Compose for Desktop：氣球歲月",
+      "summary": "Ewald Horn 示範如何用 Kotlin 與 Compose for Desktop 打造原生應用程式。",
+      "url": "https://www.nofuss.co.za/blog/kotlin_compose_desktop_balloons/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Background Task Inspector",
+      "summary": "Murat Yener 介紹隨 Android Studio Arctic Fox 推出的新檢查工具，可監控及偵錯應用程式透過 WorkManager 2.5.0 以上版本排程的背景工作。",
+      "url": "https://medium.com/androiddevelopers/background-task-inspector-30c8706f0380",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "MealPrepPro 徵 Flutter 開發者",
+      "summary": "我們打造了 MealPrepPro，全球最受喜愛的健康應用程式之一。現正招募全職 Flutter 開發者，協助推出 Android 版 MealPrepPro。",
+      "url": "https://nibbleapps.com/flutterdev/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Kotlin 開發主管",
+      "summary": "BAM 自 2015 年起成長 +500%，現正招募 Kotlin 開發主管，一起推動公司成長。你將運用最新技術開發行動應用程式，協助客戶解決業務問題。",
+      "url": "https://www.welcometothejungle.com/fr/companies/bam/jobs/tech-lead-react-kotlin_paris",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Komoot 提供簡單易用的路線規劃工具，讓人探索、規劃和分享冒險行程。我們希望讓人人都能踏上精彩的冒險旅程。你將全面負責 Android 應用程式，與我們世界級的 Android 團隊合作。",
+      "url": "https://apply.workable.com/komoot/j/EBFDAAA6FF/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "modernstorage",
+      "summary": "ModernStorage 是一組函式庫，為 Android 儲存功能提供抽象層，簡化儲存操作。",
+      "url": "https://github.com/google/modernstorage",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "DevProdEng ShowdownGradle Enterprise",
+      "summary": "2021 年 5 月 26 日星期三，來自知名科技公司與全球品牌的 Android 專家將分享他們支持的技術選擇與推薦做法，探討如何改善程式碼架構，並將提升開發效率的流程推廣到更大規模。",
+      "url": "https://gradle.com/devprodeng-showdown-s1e4/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "#AndroidDevChallenge 圓滿落幕！",
+      "summary": "Google 已完成 Jetpack Compose 應用程式最終挑戰的評選。一起回顧這段精彩旅程，看看誰是贏家！",
+      "url": "https://android-developers.googleblog.com/2021/05/androiddevchallenge-its-wrap.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Friends App Android 用戶端第 15 集",
+      "summary": "Jov Mit 讓耗時操作執行期間顯示載入畫面，暫時阻擋使用者操作，並為載入畫面的 composable 加上流暢的進場與退場動畫。",
+      "url": "https://www.youtube.com/watch?v=mHm4JpeTtKE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "行動應用程式開發者如何跟上新技術",
+      "summary": "Natig 在影片中分享行動應用程式開發者持續掌握技術新知的方法。",
+      "url": "https://www.youtube.com/watch?v=A3cT4m02Vqw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Roberto Orgiu 一起用 Room 建立資料庫",
+      "summary": "兩位義大利開發者直播寫程式，一邊爆粗口，一邊嘗試各種做法，大多以失敗收場。",
+      "url": "https://www.youtube.com/watch?v=QbL-RncdXbo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "參與 Kotlin 編譯器開發",
+      "summary": "Android Studio 工程經理 Jeffrey Van Gogh 與 Google 軟體工程師兼技術主管 Mads Ager 暢談開發 D8 dexer、R8 shrinker 與 Kotlin 編譯器的點滴。",
+      "url": "https://www.youtube.com/watch?v=UryyHq45Y_8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Mitch Tabian 聊 Kotlin Multiplatform Mobile（KMM）",
+      "summary": "Donn 與 Mitch Tabian 聊 Kotlin Multiplatform Mobile，也就是 KMM。",
+      "url": "https://fragmentedpodcast.com/episodes/210/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "透過 KMP 走進其他平台的世界",
+      "summary": "Seyed Jafari 將於 5 月 27 日發表演講〈透過 KMP 走進其他平台的世界〉。",
+      "url": "https://www.youtube.com/watch?v=-VZjpSw3r5Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Nishant Srivistava",
+      "summary": "錄完一季 Podcast、讀完《Living By The Code》後，這回換 Nishant 坐上受訪席，聊聊 GDG、開放原始碼、陶藝拉坯與書籍裝訂。",
+      "url": "https://www.raywenderlich.com/23575428-nishant-srivistava-podcast-s11-e12",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為 Kotlin Channels 與 Flow 撰寫單元測試",
+      "summary": "Mohit Sarveiya 以實例示範如何實作及測試 Kotlin Channels 與 Flow。",
+      "url": "https://www.youtube.com/watch?v=pkNdkrn6ECk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigation：跨模組導覽",
+      "summary": "Murat 示範如何用巢狀導覽圖整理 Navigation 的導覽結構，並用 include 標籤匯入其他導覽圖。",
+      "url": "https://www.youtube.com/watch?v=IvFSJVTGDb4",
+      "sponsored": false
+    }
+  ]
+}

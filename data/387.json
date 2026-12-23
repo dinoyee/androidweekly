@@ -1,0 +1,203 @@
+{
+  "number": 387,
+  "date": "2019-11-10",
+  "href": "/issues/issue-387",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 小技巧：延後初始化 OkHttp",
+      "summary": "Zac Sweers 示範如何用 Dagger 將 OkHttp 的初始化延後至背景執行緒執行，縮短寶貴的啟動時間。",
+      "url": "https://www.zacsweers.dev/dagger-party-tricks-deferred-okhttp-init/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為涉及 Cloud Firestore 操作的 ViewModel 邏輯撰寫單元測試",
+      "summary": "Gaëlle Minisini 分享如何為包含 Firestore 操作的 ViewModel 進行單元測試。",
+      "url": "https://proandroiddev.com/unit-test-a-viewmodel-logic-with-cloud-firestore-operations-6f6325bed61d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "看看我們在 YouTube 為開發者推出的新節目",
+      "summary": "Square 的 Android SDK 可讓你在自己的應用程式中加入付款功能，也能整合至自助服務機以接受現場付款。我們還提供 API，協助你追蹤庫存、接受預訂等，處理收款以外的業務。歡迎收看 Square 全新的開發者 YouTube 頻道。",
+      "url": "https://www.youtube.com/channel/UC1N2X6PEMGo2xjJY1Pm0vng",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 TestCoroutineDispatcher 為 Coroutines 的暫停函式撰寫單元測試",
+      "summary": "Coroutines 讓非同步程式碼寫起來更簡潔，有時卻讓單元測試更難寫。Craig Russell 說明如何用 TestCoroutineDispatcher 為採用 Coroutines 的程式碼撰寫高效率且穩定的單元測試。",
+      "url": "https://craigrussell.io/2019/11/unit-testing-coroutine-suspend-functions-using-testcoroutinedispatcher/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bitrise：Android 應用程式的 CI / CD 平台",
+      "summary": "從 Android 專用方案到完整的跨平台支援，Bitrise 用一個好上手的平台簡化 Android 開發流程。連結你的程式碼儲存庫，建置、測試與部署都交給我們。立即註冊免費試用！",
+      "url": "https://www.bitrise.io/features/android-features/?utm_source=newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweekly10112019",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Android 應用程式模組化，拆解單體架構（第 1 篇）",
+      "summary": "Stavro Xhardha 展開系列文章，嘗試運用不同技巧，將一個簡單的 Android 應用程式拆成多個模組。",
+      "url": "https://www.coroutinedispatcher.com/2019/11/modularizing-your-android-app-breaking.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 中使用 RxJava Disposables",
+      "summary": "Lawrence Tan 介紹 RxJava Disposables 的基礎用法，帶你從零打造能取得即時加密貨幣資料的應用程式。",
+      "url": "https://www.raywenderlich.com/3983802-working-with-rxjava-disposables-in-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nearby Connection API",
+      "summary": "Suchi Bansal 介紹鄰近連線的點對點網路 API，讓應用程式無論網路連線狀態如何，都能輕鬆發現附近裝置、建立連線並即時交換資料。",
+      "url": "https://proandroiddev.com/nearby-connection-api-b235529e6643",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android CameraX：輕點對焦、雙指縮放與縮放滑桿",
+      "summary": "CameraX 備受矚目。隨著下一個 Alpha 版即將推出，Beta 版也預計下個月登場，Husayn Hakeem 帶大家看看已加入的新 API 與功能。",
+      "url": "https://proandroiddev.com/android-camerax-tap-to-focus-pinch-to-zoom-zoom-slider-eb88f3aa6fc6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout Flow：不必巢狀配置也能輕鬆建立網格",
+      "summary": "ConstraintLayout 的鏈很好用，但一條鏈只能排列一列項目。Andrew Marshall 示範如何用 ConstraintLayout Flow 讓一長串項目自動換列或換欄。",
+      "url": "https://www.bignerdranch.com/blog/constraintlayout-flow-simple-grid-building-without-nested-layouts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過單元測試學 Kotlin",
+      "summary": "開始撰寫 Kotlin 程式碼可能讓人卻步，尤其是團隊裡沒有人熟悉這門語言時。David Herman 建議從單元測試開始。",
+      "url": "https://medium.com/androiddevelopers/learn-kotlin-through-unit-tests-914106d2d8c5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ProGuard 與 R8（第 1 篇）",
+      "summary": "Dustin Summers 揭開 ProGuard 與 R8 的運作原理，教開發者如何正確檢查這些建置工具處理前後的程式碼。他也解釋為什麼這件事值得關心，以及為什麼應在發布程式碼前優先使用這些工具。",
+      "url": "https://dustn.dev/post/2019-11-6-understanding-the-android-build-pipeline/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons：載入動畫 V3",
+      "summary": "Mark Allison 示範如何將 Lottie 載入指示動畫改用 AnimatedVectorDrawable 實作。",
+      "url": "https://blog.stylingandroid.com/animatedicons-loading-v3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 擴充函式不只是語法糖",
+      "summary": "Kotlin 的擴充函式已問世一段時間。Patrick Cousins 重新審視並深入探討這項語言核心功能。",
+      "url": "https://medium.com/@patrickcousins/kotlin-extension-functions-more-than-sugar-1f04ca7189ff",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Material Design 文字欄位的演變",
+      "summary": "Susanna Zaraysky 介紹使用者研究如何改變 Google 開源文字欄位的設計。",
+      "url": "https://medium.com/google-design/the-evolution-of-material-designs-text-fields-603688b3fe03",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "加入 State Farm 出色的 Android 開發團隊！我們喜愛 Kotlin 和 Jetpack，也致力維持 💯 的無當機率。團隊自主性高、氣氛輕鬆，工作與生活平衡良好。我們每三週就會在 Play Store 推出新功能，公司也支持我們持續創新。",
+      "url": "https://findjobs.statefarm.com/ShowJob/JobId/383227/SoftwareDeveloperMobileDevelopment",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "你重視高品質程式碼，也認為產品開發應以實際的使用者需求與體驗為依據嗎？Daresay 就是適合你的公司！",
+      "url": "https://daresay.co/job/android-developer-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin 開發者",
+      "summary": "加入充滿活力的 X-Team 開發者社群，無論身在何處，都能以長期全職團隊成員的身分，與全球頂尖品牌合作。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ChiliPhotoPicker",
+      "summary": "Android 相片選取器函式庫，可直接從檔案選取相片，也可開啟相機或相簿。",
+      "url": "https://github.com/ChiliLabs/ChiliPhotoPicker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxRequester",
+      "summary": "簡潔易用的 Android RxJava 請求工具。",
+      "url": "https://github.com/ShabanKamell/RxRequester",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FlipTabs",
+      "summary": "FlipTabs 是輕量級函式庫，提供含 2 個分頁的檢視元件，切換時會播放翻轉動畫。",
+      "url": "https://github.com/Chrisvin/FlipTabs",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "recycleradapter-generator",
+      "summary": "透過簡單的註解產生 Adapter，讓 RecyclerView 更容易顯示資料。",
+      "url": "https://github.com/PsHegger/recycleradapter-generator",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 速查表與快速參考指南",
+      "summary": "下載方便查閱的 2 頁 PDF 版 Kotlin 速查表與快速參考指南。",
+      "url": "https://www.raywenderlich.com/6362971-kotlin-cheat-sheet-and-quick-reference",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developers Blog：在 Google Play 發布應用程式與遊戲的新方式",
+      "summary": "Google Play 團隊正著重改進應用程式與遊戲的發布方式，提供一系列強大且可自訂的發布功能與工具，搭配使用可幫助你在 Google Play 取得成功。",
+      "url": "https://android-developers.googleblog.com/2019/11/modern-app-and-game-distribution-on.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Florina Muntenescu 聊 Android Dev Summit 2019",
+      "summary": "Android Dev Summit 2019 公布了許多消息與更新。Denis 和 Ash 邀請 Florina Muntenescu，一起回顧這場為期兩天的年度 Android 開發者盛會有哪些亮點。",
+      "url": "https://devpodcast.app/android-dev-podcast-6/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "程式碼註解",
+      "summary": "本集 Fragmented 中，Donn 討論什麼時候適合為程式碼加上註解。",
+      "url": "https://fragmentedpodcast.com/episodes/180/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin/Everywhere Twin Cities 2019",
+      "summary": "收錄 Kotlin/Everywhere Twin Cities 所有演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLRIsvmiLqpX3_cCqrLszKXmW9IdtnFl75&app=desktop",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "number": 703,
+  "date": "2025-11-30",
+  "href": "/issues/issue-703",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android SDK lifecycle management with Hilt dependency injection",
+      "summary": "Jaewoong Eum shows how Hilt’s component scopes and cleanup hooks enable safe SDK lifecycle management and prevent resource leaks.",
+      "url": "https://www.revenuecat.com/blog/engineering/hilt-sdk-lifecycle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Orchestrating our UI test suite with Maestro",
+      "summary": "Prateek Prasad shows that migrating from Espresso to Maestro dramatically improved test reliability, cost, and speed at Doist.",
+      "url": "https://www.doist.dev/orchestrating-ui-tests-with-maestro/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reverse Proxy in Ktor",
+      "summary": "Eugene Petrenko shows how to use Ktor as an HTTP proxy to intercept and manipulate requests and responses.",
+      "url": "https://jonnyzzz.com/blog/2025/07/25/ktor-proxy/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building AI Agents in Kotlin – Part 2: A Deeper Dive Into Tools",
+      "summary": "Bruno Lannoo shows how to extend Koog agents with custom tools (like shell-command execution) to enable real execution and feedback.",
+      "url": "https://blog.jetbrains.com/ai/2025/11/building-ai-agents-in-kotlin-part-2-a-deeper-dive-into-tools/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🧩 Koin Injection on iOS Without Reified Crashes: A Clean KMM Pattern",
+      "summary": "KMP Bits demonstrates a KMM pattern where Kotlin exposes helper APIs for DI so Swift can get dependencies safely without using reified generics.",
+      "url": "https://medium.com/@kmpbits/koin-injection-on-ios-without-reified-crashes-a-clean-kmm-pattern-cfad00a931ec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pragmatic Modularization: The Case for Wiring Modules",
+      "summary": "Alex Krafts recommends a wiring module to decouple the app module from feature implementations and improve build performance.",
+      "url": "https://proandroiddev.com/pragmatic-modularization-the-case-for-wiring-modules-c936d3af3611",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RemoteCompose: Another Paradigm for Server-Driven UI in Jetpack Compose",
+      "summary": "Jaewoong Eum describes RemoteCompose as a way to serialize Compose UI into a binary document for server-driven, runtime rendering on Android.",
+      "url": "https://proandroiddev.com/remotecompose-another-paradigm-for-server-driven-ui-in-jetpack-compose-92186619ba8f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "From File to Fetch: Mastering Lottie Animation Sources in Jetpack Compose",
+      "summary": "Katie Barnett shows how to integrate Lottie animations in Compose with flexible sources (file, remote fetch), including proper loading, retry and error handling.",
+      "url": "https://proandroiddev.com/from-file-to-fetch-ed6dca1122c8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fine-Tuning Gemma with LoRA for On-Device Inference (Android, iOS, Web)",
+      "summary": "Sasha Denisov demonstrates LoRA fine-tuning of Gemma for on-device use by updating only adapter weights and deploying via MediaPipe for mobile and web.",
+      "url": "https://medium.com/google-developer-experts/fine-tuning-gemma-with-lora-for-on-device-inference-android-ios-web-with-separate-lora-weights-f05d1db30d86",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Yes, Gemini can do object detection",
+      "summary": "Nitin Tiwari shows Gemini can produce bounding boxes and labels for objects in images, supporting zero-shot object detection.",
+      "url": "https://medium.com/google-developer-experts/yes-gemini-can-do-object-detection-7ffc5a25b896",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Does AI Generate Accessible Android Apps?",
+      "summary": "Eevis Panula finds AI-generated Android apps fraught with accessibility issues and concludes AI can’t yet replace human developers for accessible UI.",
+      "url": "https://eevis.codes/blog/2025-11-25/does-ai-generate-accessible-android-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Seamless KMP on iOS: Enhancing the Experience with SKIE",
+      "summary": "Ignacio Carrión explains how SKIE provides Swift-native Kotlin Multiplatform APIs for sealed classes, suspend coroutines, and flows to improve iOS interop.",
+      "url": "https://carrion.dev/en/posts/kmp-ios-skie-integration/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RemoteCompose: Cute or Crucial?",
+      "summary": "Mark Murphy recommends cautious experimentation with RemoteCompose, which serializes Compose UIs into binary documents for cross-process or cross-device playback.",
+      "url": "https://commonsware.com/blog/2025/11/28/remotecompose-cute-crucial.html",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Amper Update, November 2025 – Extensibility Preview",
+      "summary": "JetBrains outlines November Amper updates focused on faster builds, better KMP support and improved Gradle interoperability.",
+      "url": "https://blog.jetbrains.com/amper/2025/11/amper-update-november-2025/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Explore how to automate testing across alpha, beta, and RC tracks",
+      "summary": "How do you automatically test alpha/beta/RC versions without losing your mind? Jake Wharton joins the Coding with the Italians team live.",
+      "url": "https://www.youtube.com/watch?v=0KUulfGG2eg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "My Top 3 Koin Dependency Injection Hacks",
+      "summary": "Philipp Lackner shares 3 helpful tips you can use to improve your Koin setup and app performance.",
+      "url": "https://www.youtube.com/watch?v=ORg3ZYQNuJg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Prevent Race Conditions in Kotlin Coroutines",
+      "summary": "Dave Leeds shows several tools to choose from to prevent race conditions, including atomics, confinement, mutexes, and more.",
+      "url": "https://www.youtube.com/watch?v=Ap-cVIM5ORY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Responsive Layouts with Navigation 3 out of the box 📦",
+      "summary": "Learn more about responsive layouts with Navigation 3 out of the box.",
+      "url": "https://www.youtube.com/watch?v=tYttz59gKMY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Suspend Functions vs. Flows In Kotlin & Android",
+      "summary": "Philipp Lackner clarifies the confusion between suspend functions and Flows once and for all.",
+      "url": "https://www.youtube.com/watch?v=9NdhsnZPM1k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Advent of Code 2025 in Kotlin",
+      "summary": "Day-by-day playlist of Advent of Code 2025 solutions in Kotlin",
+      "url": "https://www.youtube.com/playlist?list=PLlFc5cFwUnmx9-VIcfxqhjHrwD3Lab4o4",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "KotlinConf is heading to Munich!",
+      "summary": "The world's largest Kotlin event is coming to Munich in 2026, gathering 2,500+ developers from all platforms. The Call for Papers (closing next week!) and volunteer applications are now open.",
+      "url": "https://pretix.eu/jetbrains/kotlinconf2026/c/lvoF83iVB/",
+      "sponsored": false
+    }
+  ]
+}

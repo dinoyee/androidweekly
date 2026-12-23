@@ -1,0 +1,175 @@
+{
+  "number": 499,
+  "date": "2022-01-02",
+  "href": "/issues/issue-499",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 SplashScreen Compat 打造一致的啟動畫面",
+      "summary": "啟動畫面並非必要。如果你的應用程式需要啟動畫面，新的 SplashScreen Compat API 能讓它在不同作業系統版本上保持一致的外觀。Bevan Steele 示範如何使用這個 API。",
+      "url": "https://www.rockandnull.com/splash-screen-android-example/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Desktop 的漸層與 Skia 著色器",
+      "summary": "Kirill Grouchnikov 探討 Compose Desktop 的漸層與 Skia 著色器。",
+      "url": "https://www.pushing-pixels.org/2021/12/29/compose-desktop-gradients-and-skia-shaders.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "現代 Android 開發中的 Bluetooth LE：第 3 篇",
+      "summary": "Erik Hellman 在第 3 篇介紹如何使用 API 連線至 BLE 周邊裝置，並與裝置通訊。",
+      "url": "https://www.hellsoft.se/bluetooth-le-for-modern-android-development-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在函式庫中使用 WorkManager 多程序功能",
+      "summary": "Pierre-Yves Ricau 說明 Leakcanary 如何運用 WorkManager 的多程序功能。",
+      "url": "https://py.hashnode.dev/workmanager-multi-process-for-libraries",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 實作滑動關閉",
+      "summary": "Pankaj Rai 示範如何只呼叫一個 Composable，就在 Jetpack Compose 中實作滑動關閉。",
+      "url": "https://proandroiddev.com/swipe-to-dismiss-jetpack-compose-f874c65cfd95",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "條件判斷：容易採用，卻未必是好的設計選擇",
+      "summary": "Abhishek Saxena 深入說明為什麼要用多型取代條件判斷、這樣做有什麼好處，以及開發者如何運用多型寫出更好的程式碼。",
+      "url": "https://proandroiddev.com/conditionals-an-easier-design-decision-but-a-poor-choice-16a8d65c9de1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解決 Kotlin Multiplatform 與 Xcode 搭配使用時的問題",
+      "summary": "Marco Gomiero 說明如何修正在 Xcode 中使用 Kotlin Multiplatform 時出現的「Unable to locate a Java Runtime」錯誤。",
+      "url": "https://www.marcogomiero.com/posts/2021/kmp-no-java-runtime-error-xcode/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "建立 Android 平台團隊",
+      "summary": "Mohit Sarveiya 說明平台團隊的目的、職責與組建方式，並分享他在平台團隊工作的經驗，以及你可能遇到的挑戰。",
+      "url": "https://codingwithmohit.com/android/building-android-platform-teams/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "Scruff 和 Jack'd 是全球規模最大的 LGBTQ+ Android 交友應用程式之二。我們正在南美洲、北美洲與歐洲招募經驗豐富的 Android 開發者，一同打造新一代 Scruff 和 Jack’d。",
+      "url": "https://jobs.smartrecruiters.com/PerryStreetSoftware/743999769227537-remote-android-software-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發主管",
+      "summary": "你能做出亮眼成果，解決許多人嘗試過卻沒能解決的難題嗎？Robots and Pencils 正在尋找具備 7+ 年經驗、勇於開創並帶領團隊的 Android 開發者。如果這就是你，歡迎與我們聯絡！",
+      "url": "https://smrtr.io/7qQ7c",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "軟體工程師（Android）",
+      "summary": "Driver 致力於讓每個人都能使用可挽救生命的駕駛技術。我們運用電腦視覺與大數據分析，讓一般行動裝置也能提供碰撞警示與駕駛輔助功能。",
+      "url": "https://driverdashcam.com/careers/#jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "你將參與 Android 應用程式各部分的開發，讓使用者更容易展開戶外探險。從導覽、路線規劃到社群互動與內容視覺化，多樣的功能讓工作兼具挑戰與樂趣。準備好迎接下一場冒險了嗎？",
+      "url": "https://www.komoot.de/jobs/EBFDAAA6FF/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeActionMenu",
+      "summary": "適用於 Jetpack Compose 的操作與溢位選單，使用簡便。",
+      "url": "https://github.com/jacobras/ComposeActionMenu",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何寫出出色的技術規格書",
+      "summary": "Onyx Mueller 分享如何撰寫出色的技術規格書。",
+      "url": "https://www.youtube.com/watch?v=1HeOX-0O8jk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Florian Walther 一起開發 IncentiveTimer",
+      "summary": "在這份播放清單中，跟著 Florian Walther 開發遊戲化番茄鐘應用程式 IncentiveTimer。",
+      "url": "https://www.youtube.com/playlist?list=PL45wnq8vDsJJaIDBvnzT5pQjceENvwe9s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 的 Hilt 依賴注入教學",
+      "summary": "Bhavna Thacker 逐步示範如何將 Hilt 加入採用 MVVM 架構的現有 Kotlin Android 專案。",
+      "url": "https://www.youtube.com/watch?v=-nNExkXWGyc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Kotlin 中用 inline class 確保型別安全？",
+      "summary": "這部影片示範如何使用 Kotlin 的 inline class（也稱為 value class），打造易於維護且具備型別安全的 API。",
+      "url": "https://www.youtube.com/watch?v=uwGPfe04gh0",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "再見 2021，2022 萬歲",
+      "summary": "Raul Hernandez Lopez 的 2021 年度回顧。",
+      "url": "https://raul-h82.medium.com/bye-2021-long-live-2022-49fad78b6360",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "2021 雙螢幕年度回顧",
+      "summary": "Microsoft 回顧 2021 年雙螢幕領域的各項動態。",
+      "url": "https://devblogs.microsoft.com/surface-duo/2021-year-in-review/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "2021 年度總結",
+      "summary": "Márton Braun 的 2021 年度回顧。",
+      "url": "https://zsmb.co/wrap-up-2021/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "2021 年度回顧",
+      "summary": "Dan Lew 的 2021 年度回顧。",
+      "url": "https://blog.danlew.net/2021/12/31/year-in-review-2021/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "關於 2021",
+      "summary": "Magda Miu 回顧她在 2021 年投入的各項工作。",
+      "url": "https://magdamiu.com/2021/12/31/about-2021/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Kotlin 2021 年度總結",
+      "summary": "Sebastian 在年終特輯中回顧 2021 年最值得關注的 Kotlin 動態！",
+      "url": "https://www.youtube.com/watch?v=wYoo4dkwZwM",
+      "sponsored": false
+    }
+  ]
+}

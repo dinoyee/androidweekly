@@ -1,0 +1,189 @@
+{
+  "number": 362,
+  "date": "2019-05-19",
+  "href": "/issues/issue-362",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring CameraX on Android: Camera View",
+      "summary": "Implementing a camera view was never easy. There was the Camera API which was deprecated for Camera2 API. Camera2 was better but complicated - but now CameraX seems to solve these issues. Check out this post on CameraX.",
+      "url": "https://joebirch.co/2019/05/15/exploring-camerax-on-android-camera-view/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Preserving Grox State with Dependency Injection",
+      "summary": "In this article Pratyush Kshirsagar explains how he is using the toothpick dependency injection to preserve Grox state in certain activities.",
+      "url": "https://medium.com/groupon-eng/preserving-grox-state-with-dependency-injection-9b891a66fb68",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Code with confidence: Kotlin and Android Classes",
+      "summary": "Intensive training from the authors you’ve grown to trust. See why Fortune 500 companies trust Big Nerd Ranch with their engineers and designers. We can get it done in about a week!",
+      "url": "https://www.bignerdranch.com/bootcamps/platforms/android/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to improve the build speed of your Android projects",
+      "summary": "Nice article by Prateek Phoenix about speeding up the build times for your project. He's going through identifying bottlenecks, updating tooling and tweaking the configuration to achieve that goal.",
+      "url": "https://medium.freecodecamp.org/how-to-improve-the-build-speed-of-your-android-projects-bd49029d8602",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Find An Android Job Through Vettery",
+      "summary": "Vettery specializes in developer roles and is completely free for job seekers. Interested? Submit your profile, and if accepted, you can receive interview requests directly from top companies growing their dev teams.",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gesture Navigation – Overview",
+      "summary": "One of the big Android announcements at Google I/O 2019 was the introduction of gesture navigation on Android Q. Mark Allison takes a look at how this will affect some apps.",
+      "url": "https://blog.stylingandroid.com/gesture-navigation-overview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Content on Declarative UI",
+      "summary": "Leland Richardson was hired to work on Jetpack Compose in February of 2018. A few people have asked him what kind of things they can read or watch to better understand the programming model of Compose, which he lists here.",
+      "url": "http://intelligiblebabble.com/content-on-declarative-ui/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A problem like destructuring declarations",
+      "summary": "Maria Neumayer is a huge fan of Kotlin . But even our biggest heroes aren’t perfect and there’s one thing she don’t like about Kotlin: destructuring declarations. Let’s see why, and what they do!",
+      "url": "https://medium.com/a-problem-like-maria/a-problem-like-destructuring-declarations-95f10375ea8a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Migration @ Pepperfry: Part Two — Process",
+      "summary": "Karan Trehan discusses the process behind an app migration from Java to Kotlin: setup, modular approach, inclusion of test cases & weekly knowledge sharing sessions.",
+      "url": "https://medium.com/pepperfry-tech/kotlin-migration-pepperfry-part-two-process-addf40890c1d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Leveling Up as an Android Dev 2",
+      "summary": "Here’s the last article in the series of Leveling Up as an Android Dev by Moyinoluwa. This article covers more about the other levels, what to expect and stories from experts in the Android Dev community",
+      "url": "https://moyinoluwa.dev/leveling-up-as-an-android-dev-part-two",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coordinator Pattern in Android with Kotlin Coroutines",
+      "summary": "This article by Mayank Mehta focuses on an approach to solve dynamic navigation (returned from a server response) using Kotlin coroutines.",
+      "url": "https://medium.com/capital-one-tech/coordinator-pattern-in-android-with-kotlin-coroutines-fcdf79a089de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Q–The breaking changes",
+      "summary": "In this blog post Sebastian Lobato Genco explores real examples of what happens to some of our his apps — already in production — once Android Q is released.",
+      "url": "https://medium.com/q42-engineering/android-q-changes-17e4c68a4d31",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hands-on with Material Components for Android: Chips",
+      "summary": "Nick Rout provides some insight into the Chips Material component and how they can be used in your Android app.",
+      "url": "https://medium.com/over-engineering/hands-on-with-material-components-for-android-chips-21dc67c8b956",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "HTTP requests on Android using Ktor",
+      "summary": "Amr Yousef describes Ktor, a new framework for building asynchronous servers and clients. It’s 100% Kotlin and runs on Coroutines and supports multiplatform projects.",
+      "url": "https://www.amryousef.me/android-ktor",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Railway Oriented Programming in Kotlin",
+      "summary": "Antony Harfield uses the Result type regularly . Here he shows how railway junctions give some theoretical foundation to the use of the Result type and explains why it is a great solution to handling errors.",
+      "url": "https://medium.com/@antonyharfield/railway-oriented-programming-in-kotlin-f1bceed399e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bringing Android app build times down by 95% at Zomato",
+      "summary": "Keeping builds times low is important for developer happiness and also for user satisfaction. Arnav Gupta walks you through a couple steps to help speed up your Gradle builds.",
+      "url": "https://medium.com/@championswimmer/bringing-android-app-build-times-down-by-95-at-zomato-a505d938e9b8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Metrics for OkHttp’s Kotlin Upgrade",
+      "summary": "Jesse Wilson is helping upgrade OkHttp’s implementation language from Java to Kotlin, without any changes to the API. This provides a great opportunity to compare a Java implementation to a Kotlin one, as Jesse does here.",
+      "url": "https://publicobject.com/2019/05/13/metrics-for-okhttps-kotlin-upgrade/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building custom switch devices for Android",
+      "summary": "If you're into hardware hacking this one is for you. In this post you'll learn how to build a hardware knob interacting with your Android device.",
+      "url": "https://ataulm.wordpress.com/2019/05/16/building-custom-switch-devices-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Dialpad's product suite covers the full range of modern business communications needs with Dialpad Talk, Support, Sell, and UberConference. All products are powered by VoiceAI, Dialpad's proprietary technology that helps companies unlock conversation insights, improve productivity.",
+      "url": "https://careers.jobscore.com/careers/dialpad/jobs/senior-android-engineer-dHfMJUuxKr6y08aICoXfFy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ColorPickerView",
+      "summary": "🎨 The most standard and powerful colorpicker library.",
+      "url": "https://github.com/skydoves/ColorPickerView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxDogTag",
+      "summary": "Automatic tagging of RxJava 2 originating subscribe points for onError() investigation",
+      "url": "https://github.com/uber/RxDogTag",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "How to Build Android Apps with Android Jetpack and Kotlin",
+      "summary": "Developing Android Apps with Kotlin, developed by Google together with Udacity, is a newly-released, free, self-paced online course. You'll learn how to build Android apps using industry-standard tools and libraries in the Kotlin programming language.",
+      "url": "https://android-developers.googleblog.com/2019/05/new-learn-how-to-build-android-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "SQL Delight",
+      "summary": "Hadi chats with Alec Strong about SQL Delight, the multiplatform data access library that was written from the ground up using Kotlin. They discuss some of the differences with other data access frameworks as well as the benefits that Kotlin has provided them.",
+      "url": "http://talkingkotlin.com/sql-delight/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Increase App Engagement with Android Q",
+      "summary": "With the release of Android Q we now have the settings panel and all its glory. This panel, while most likely overlooked as a minor feature, is actually a diamond in the rough",
+      "url": "https://fragmentedpodcast.com/episodes/161/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Start with Public Speaking",
+      "summary": "There are so many reasons to engage with public speaking! But how to start? How to get into your first conference? Britt Barak hosts Rebecca Franks to share some tips from their own experiences.",
+      "url": "https://pca.st/Bt08",
+      "sponsored": false
+    }
+  ]
+}

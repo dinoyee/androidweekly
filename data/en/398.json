@@ -1,0 +1,196 @@
+{
+  "number": 398,
+  "date": "2020-01-26",
+  "href": "/issues/issue-398",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bringing an old Android library back to life with Kotlin",
+      "summary": "In this article, Christopher Keenan provides some insights into the Java to Kotlin conversion process for a library.",
+      "url": "https://chrynan.codes/converting-an-old-java-library-to-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Butterfly Effects",
+      "summary": "Zac Sweers maps out how almost every single interesting project, blog post, or conference talk he's done in the past few years can be traced back to a very specific set of rabbit holes he decided to go down.",
+      "url": "https://www.zacsweers.dev/butterfly-effects/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "O(1) Android build time at Tiki",
+      "summary": "Tuan Kiet has a modularized project with the “per feature” approach, which means each feature will sit in its own module. Here's how he optimized build times while working on a single feature.",
+      "url": "https://medium.com/@nlg.tuan.kiet/o-1-android-build-time-at-tiki-1a27a804bb6a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Test, build and deploy your apps with Bitrise",
+      "summary": "Automate your entire Android build process with Bitrise: run any Gradle task you wish on our virtual machine, perform virtual device testing with our Firebase integration, and deploy to Google Play as often as you want, with a single automatic trigger. Sign up for a free trial!",
+      "url": "https://www.bitrise.io/features/android-features/?utm_source=sponsorship_newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweekly26012020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Documenting your XML attributes for a Custom View",
+      "summary": "Giorgos Neokleous shows how documenting XML attributes for your custom views is as simple as attaching an XML comment.",
+      "url": "https://www.giorgosneokleous.com/2020/01/19/documenting-your-xml-attributes-custom-view/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How fast are your Android CI builds? And why it matters.",
+      "summary": "Mark Ng describes a scenario for tracking down slow builds on a CI/CD system.",
+      "url": "https://proandroiddev.com/how-fast-are-your-android-ci-builds-and-why-it-matters-a4309e40981f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What’s In Your Toolbox?",
+      "summary": "Nate Ebel shares a handful of the tools that he uses and finds helpful during his day to day work as an Android developer, as well as some related/alternative tools to help provide some additional choices to you.",
+      "url": "https://goobar.io/2020/01/20/android-development-tools-whats-in-your-toolbox/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What I learned from Kotlin Flow API",
+      "summary": "Stavro Xhardha shares an overview of what he learned about the Kotlin Flow API.",
+      "url": "https://www.coroutinedispatcher.com/2020/01/what-i-learned-from-kotlin-flow-api.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "From RxJava 2 to Kotlin Flow: Threading",
+      "summary": "In this article, Vasya Drobushkov gives a short recap on threading in RxJava 2 (with some basic caveats on its usage) and then takes a look at how threading works in Kotlin Flow.",
+      "url": "https://proandroiddev.com/from-rxjava-2-to-kotlin-flow-threading-8618867e1955",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating A (Basic) Custom Rule For Testing",
+      "summary": "Carlos Daniel describes how to write a custom testing Rule to prevent from repeating setup code in all of your tests.",
+      "url": "https://proandroiddev.com/creating-a-basic-custom-rule-for-testing-8b24ca9bebe5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using LiveData & Flow in MVVM — Part I",
+      "summary": "In this post, Süleyman Fatih Giriş explains how to use Flow with LiveData in the MVVM pattern.",
+      "url": "https://proandroiddev.com/using-livedata-flow-in-mvvm-part-i-a98fe06077a0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Story of Our Big Android App Rewrite",
+      "summary": "This is the story of Aritra Roy and his team's app rewrite, in which he shares why they took this initiative, how they planned and executed it, the challenges they faced, the mistakes they made, and everything they learned in the process.",
+      "url": "https://blog.gojekengineering.com/the-story-of-our-big-android-app-rewrite-6ede1cc3ad9a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Enabling dark theme in Android WebViews",
+      "summary": "You've implemented a dark theme for your app, but what happens when the user runs into a WebView? Joe Birch shows how the WebKit package has recently worked on adding support for dark theming within WebViews.",
+      "url": "https://joebirch.co/2020/01/24/enabling-dark-theme-in-android-webviews/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Integrating Github Actions for Kotlin Multiplatform",
+      "summary": "With Kotlin Multiplatform (KMP) it’s possible to build artifacts for multiple platforms using the same toolchain, but you need to build platform artifacts on their respective platforms. Alec Strong shows how this is possible using Github Actions.",
+      "url": "https://www.alecstrong.com/2020/01/github-actions-mpp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Blogging Ideation",
+      "summary": "Since writing more than 450 posts since 2011, Mark Allison has found a process and rhythm for writing blog posts. Here he shares them so that it might help others to find their own blogging voice.",
+      "url": "https://blog.stylingandroid.com/blogging-ideation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Storing scoped Dagger Components in Android apps",
+      "summary": "There’s a lot of articles explaining how to use scopes and create scoped components in Dagger 2, but hardly ever it is mentioned where to store those scoped components. Alexander Sitnikov shares some examples.",
+      "url": "https://proandroiddev.com/how-to-store-scoped-dagger-components-in-android-applications-4f3e86a5e957",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Zero-cost* abstractions in Kotlin",
+      "summary": "Type safety helps us to write more robust code but historically could have performance implications. Florina Muntenescu describes Kotlin's inline classes, which offer the best of both worlds, type safety without the costs.",
+      "url": "https://medium.com/androiddevelopers/zero-cost-abstractions-in-kotlin-19b953f3a936",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Action Links for Discoverability",
+      "summary": "Jessica Earley-Cha describes Action Links, which lets you send users from their mobile web browser directly into the Google Assistant and your Action!",
+      "url": "https://medium.com/amp/p/63a9728c74d4",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer @ COBI.Bike",
+      "summary": "The Bosch eBike / COBI.Bike Software Team is looking for a passionate & experienced Android Developer who is enthusiastic about connected mobility and hungry to take on development responsibilities on a new app at our rapidly growing start-up.",
+      "url": "https://cobibike.recruitee.com/o/android-developer-fmx-1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin Developer",
+      "summary": "Work with the world's leading brands on Android/Kotlin projects. From anywhere.",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (Kotlin) @ Mobimeo GmbH",
+      "summary": "Mobimeo is changing the way cities move. We are a technology company working on simplifying everyday mobility in urban centers. Our Android team develops digital mobility applications using Kotlin involving mapping, routing and live navigation topics.",
+      "url": "https://mobimeo.com/jobs/Senior_Android_Engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rainbow",
+      "summary": "A fluent way to apply gradations and tinting for Android.",
+      "url": "https://github.com/skydoves/Rainbow",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "fcm-push-plugin",
+      "summary": "IntelliJ IDEA plugin to send pushes using Firebase Cloud Messaging (FCM)",
+      "url": "https://github.com/abeade/fcm-push-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxCentralBle",
+      "summary": "A reactive, interface-driven central role Bluetooth LE library for Android",
+      "url": "https://github.com/uber/RxCentralBle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dagger-browser",
+      "summary": "Simple tool for browsing Dagger graphs generated via an SPI plugin",
+      "url": "https://github.com/snapchat/dagger-browser/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Playtime 2019",
+      "summary": "Playtime is a global series of events where Googlers and top developers share the latest news and best practices about how to grow your app or game business and innovate on Android and Google Play.",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc_i9rV2WE-GhWLm4JmsraRM",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "number": 644,
+  "date": "2024-10-13",
+  "href": "/issues/issue-644",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "IMG.LY 推出功能強大的 TikTok 風格影片編輯器",
+      "summary": "IMG.LY 推出跨平台影片編輯工具組的 Android 版，支援時間軸編輯、音訊疊加、多片段編輯與範本，適合讓使用者在社群媒體或行銷科技 App 中創作短影音。",
+      "url": "https://img.ly/docs/cesdk/mobile-editor/solutions/video-editor/android/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 CameraK 與 Compose Multiplatform 打造跨平台相機 App",
+      "summary": "Kashif Mehmood 發表一套函式庫，以簡單的 API 簡化相機 App 開發，底層在 iOS 使用 AVCamera，在 Android 使用 CameraX。",
+      "url": "https://proandroiddev.com/building-a-cross-platform-camera-app-with-camerak-and-compose-multiplatform-ec92cb944ec5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 中簡潔地處理字串",
+      "summary": "Michal Ankiersztajn 示範如何在 ViewModel 或其他任何地方使用字串資源，不受字串來源限制。",
+      "url": "https://proandroiddev.com/clean-strings-handling-in-android-483aa9aa0e94",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Inspektify 推出新功能",
+      "summary": "Blaž Vantur 發表 Inspektify 更新，新增多項功能，讓 Kotlin Multiplatform 專案團隊更容易檢查網路活動與除錯。",
+      "url": "https://blog.kotlin-academy.com/new-features-just-dropped-in-inspektify-1dbea71d8708",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Firestore 為 LLM 建立 RAG 流程",
+      "summary": "Mete Atamel 介紹文字嵌入向量，以及如何透過 Firestore 與 LangChain 儲存向量並執行相似度搜尋。",
+      "url": "https://medium.com/firebase-developers/firestore-for-text-embedding-and-similarity-search-d74acbc8d6f5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Google Gemini 打造生成式 AI 驅動的 Android 聊天 App",
+      "summary": "Monika Kumar Jethani 示範如何使用 Google AI Client SDK，打造具備生成式 AI 功能的聊天 App。",
+      "url": "https://medium.com/google-developer-experts/building-generative-ai-powered-chat-android-apps-with-googles-gemini-27bb5f947ba6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 YOLOv10 到 LiteRT：用 Google AI Edge 在 Android 上偵測物件",
+      "summary": "Nitin Tiwari 完整示範如何將 Ultralytics 最新的 YOLOv10 物件偵測模型轉換為 LiteRT（前身為 TensorFlow Lite）格式，並進行量化。",
+      "url": "https://medium.com/google-developer-experts/yolov10-to-litert-object-detection-on-android-with-google-ai-edge-2d0de5619e71",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "漂浮太空：用 Compose 和 Canvas 製作動畫",
+      "summary": "Eevis Panula 分享如何用 Compose 讓 Canvas 上的插畫動起來，呈現行星與繁星。",
+      "url": "https://eevis.codes/blog/2024-10-06/floating-in-space-animations-with-compose-and-canvas/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼該用 Compose 開發行動 App",
+      "summary": "Kevin Galligan 說明採用 Compose 開發行動 App 的理由。",
+      "url": "https://touchlab.co/build-mobile-with-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin RPC, Koin, Ktor, and WASM",
+      "summary": "Kerry Bisset 展示現代開發工具如何用來打造高效率、可擴充的跨平台應用程式。",
+      "url": "https://medium.com/@kerry.bisset/trying-to-start-a-multiplatform-company-store-with-kotlin-rpc-koin-ktor-and-wasm-57d60a356e01",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Compose Multiplatform App 保有各平台的原生體驗",
+      "summary": "Anil Kumar Beesetti 示範如何依平台決定是否顯示漣漪動畫，在 Android 顯示、在 iOS 隱藏，讓 App 在兩個平台都保有原生操作感。",
+      "url": "https://www.paleblueapps.com/rockandnull/compose-multiplatform-removing-ripple-animation-on-ios/?s=03",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ktor 3.0 推出新功能並提升效能",
+      "summary": "Anton Arhipov 概覽 Ktor 3.0 的新功能與改進之處。",
+      "url": "https://blog.jetbrains.com/kotlin/2024/10/ktor-3-0/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "行動應用程式開發者（Android，美國）",
+      "summary": "Planning Center 正在招募技術純熟、經驗豐富的 Android 開發者。你將為 Android 裝置開發並維護高品質 App，讓客戶享有流暢的使用體驗。",
+      "url": "https://ats.rippling.com/planning-center-careers/jobs/ce4c7ab8-b293-48c8-9374-83dcc53b521a",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CameraK",
+      "summary": "CameraK 是專為 Compose Multiplatform 設計的相機函式庫，目前支援 Android 和 iOS。",
+      "url": "https://github.com/Kashif-E/CameraK",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ink",
+      "summary": "讓開發者更容易打造一流的觸控筆 App，提供流暢、美觀的數位書寫體驗。",
+      "url": "https://developer.android.com/jetpack/androidx/releases/ink#1.0.0-alpha01",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kmp-developer-roadmap",
+      "summary": "Kotlin Multiplatform Developer Roadmap 提供完整的學習路徑，幫助你了解 KMP 生態系。",
+      "url": "https://github.com/skydoves/kmp-developer-roadmap",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ink API 登場：為觸控筆 App 打造的全新 Jetpack 函式庫",
+      "summary": "Google 介紹目前處於 alpha 階段的 Jetpack 函式庫 Ink API，讓開發者輕鬆建立、繪製及調整精美筆跡，並以這些 API 開發更多功能。",
+      "url": "https://android-developers.googleblog.com/2024/10/introducing-ink-api-jetpack-library.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gilded Rose 重構（4/4）",
+      "summary": "在 Refactoring GildedRose 迷你系列的最後一集，Charfaoui Younes 運用抽象化、將可變屬性改為不可變屬性等手法，完成這項程式設計練習的收尾工作。",
+      "url": "https://www.youtube.com/watch?v=R4pUfo35Q98",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "將 Java Swing 元件加入 Compose 階層",
+      "summary": "Thomas Künneth 在短片中示範如何將 Java Swing 元件加入 Compose Desktop App 的 Compose 階層。",
+      "url": "https://www.youtube.com/watch?v=lL4Nh63KzEc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 行內關鍵字完整指南：inline、crossinline 與 noinline",
+      "summary": "Philipp Lackner 詳解 Kotlin 的 inline、crossinline 和 noinline 關鍵字，以及如何將行內機制用於函式、類別與變數。",
+      "url": "https://www.youtube.com/watch?v=Itb5fu4UVt4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "小型開源專案：從興趣到發布",
+      "summary": "Ivan Shafran 探討如何將個人興趣專案、函式庫或應用程式發布到開源社群。",
+      "url": "https://www.youtube.com/watch?v=HBLdkXFa4-A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "John Rodriguez 談用 Paparazzi 進行螢幕截圖測試",
+      "summary": "Code with the Italians 與 John Rodriguez 深入介紹 CashApp 推出的 Android 函式庫 Paparazzi，開發者無須實體裝置或模擬器就能繪製 App 畫面。",
+      "url": "https://www.youtube.com/watch?v=ydY8InpmnuU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 15、Credential Manager、Android Studio Koala、Compose for TV 等最新動態",
+      "summary": "了解 Android 15 的主要功能與改進、Pixel 的最新更新、Android Studio 的新工具，以及鼓舞人心的開發者故事等內容。",
+      "url": "https://www.youtube.com/watch?v=r_BQZnlrTZY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Firebase Genkit 進行多模態生成",
+      "summary": "跟著 Pavel 深入探索如何用 Genkit 和 Gemini 進行多模態生成。",
+      "url": "https://www.youtube.com/watch?v=yDFd5AZhsIk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Compose Multiplatform 中使用原生 iOS 元件［Cupertino］",
+      "summary": "學習如何在 Compose Multiplatform 中顯示原生 iOS 元件。",
+      "url": "https://www.youtube.com/watch?v=Uea9BF9--u8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 material3 在 Jetpack Compose 實作下拉重新整理",
+      "summary": "Daniel Atitienei 示範如何用 material3 和 Jetpack Compose，建立支援下拉重新整理的簡易 LazyColumn。",
+      "url": "https://www.youtube.com/watch?v=rD-oFp63a-U",
+      "sponsored": false
+    }
+  ]
+}

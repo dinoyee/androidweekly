@@ -1,0 +1,154 @@
+{
+  "number": 124,
+  "date": "2014-10-19",
+  "href": "/issues/issue-124",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 APK 檔名和應用程式標籤加入 Jenkins CI 建置編號",
+      "summary": "這段簡短的程式碼可將建置編號加入 Android APK。許多流程都自動化後，回答問題時能直接查到建置編號特別方便。",
+      "url": "http://blog.jensdriller.com/how-to-include-jenkins-ci-build-number-in-android-apk-name/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Retrofit 實作 Android REST 用戶端",
+      "summary": "本文示範如何用 Retrofit 函式庫實作 REST 用戶端。",
+      "url": "http://inaka.net/blog/2014/10/10/android-retrofit-rest-client/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Wear Message API 入門指南",
+      "summary": "介紹 Android Wear Message API 的初學者教學。",
+      "url": "http://ptrprograms.blogspot.com/2014/10/a-guide-to-android-wear-message-api.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Intel HAXM 在 OS X Yosemite 上正常運作",
+      "summary": "Mac 升級到 Yosemite 後，Android Emulator 就無法正常運作嗎？這段程式碼能讓模擬器恢復順暢。",
+      "url": "http://anupcowkur.com/posts/get_haxm_working_in_osx_yosemite/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "及早測試，經常測試",
+      "summary": "本文介紹如何將測試融入應用程式開發流程，並說明哪些測試可以自動化、哪些需要手動執行。",
+      "url": "http://testdroid.com/testdroid/5876/test-early-test-often-testing-as-part-of-your-app-development",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "反應式 SoundCloud：如何處理大型應用程式的複雜度",
+      "summary": "Matthias Käppler 分享他如何從頭思考應用程式架構，指出複雜度的來源，並示範如何用 Reactive Extensions（Rx）簡化非同步資料流的表示與組合。他也介紹了適合反應式架構的儲存函式庫 propeller。",
+      "url": "https://speakerdeck.com/mttkay/reactive-soundcloud-tackling-complexity-in-large-applications",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Drawer Arrow Drawable",
+      "summary": "Chris Renke 看到 Google Photos 裡會翻轉變形的圖示，第一個念頭就是「我也做得到」。他在文中詳細說明如何重現這段轉場動畫。",
+      "url": "http://chrisrenke.com/drawerarrowdrawable/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Facebook 行動版讚按鈕登上 Android！",
+      "summary": "讚按鈕是讓使用者與好友分享內容最快的方式。只要點一下，就能為應用程式中的內容按讚並分享到 Facebook。今天就把讚按鈕加入你的 Android 應用程式！",
+      "url": "https://developers.facebook.com/docs/android/like-button?utm_source=dev&utm_medium=email&utm_content=androidLIke&utm_campaign=androidLikebutton",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "一週內獲得 5 到 15 個 Android 工作邀約！",
+      "summary": "超過 1,300 家公司在 Hired 上爭取頂尖 Android 開發者。面試前，你就會收到多家頂尖科技公司開出的邀約，條件清楚透明，由你決定想和誰談。",
+      "url": "https://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-sept_14-androidw&utm_content=5-15",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "讓跨品牌媒體串流更容易",
+      "summary": "Qualcomm® AllPlay™ Click SDK 提供 API 文件、範例原始碼與二進位函式庫，協助開發者打造在相容裝置、品牌和平台上運作一致的行動應用程式，提供更一致的音訊串流體驗。",
+      "url": "https://developer.qualcomm.com/access-tips-tools-for-mobile-app-development?utm_source=AndroidWeekly&utm_medium=banner&utm_content=Link+85x85&utm_campaign=Phase3+20141019",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "導覽抽屜應放在 View 階層的哪裡？",
+      "summary": "Juhani Lehtimäki 探討 Google 應用程式的導覽抽屜如何演變，逐漸符合 Material Design 規範。",
+      "url": "http://www.androiduipatterns.com/2014/10/navigation-drawer-where-does-it-belong.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Numbrs 誠徵有經驗的 Android 工程師加入蘇黎世團隊，一起改變銀行業。蘇黎世和我們的銀行應用程式 Numbrs 一樣，都走在科技前端。",
+      "url": "https://www.centralway.com/en/careers/oOgFZfws",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "喜歡開發 Android 應用程式嗎？加入團隊，為 Capital One 打造下一代金融應用程式。如果聽到 Jelly Bean 和 KitKat，你先想到的是 ViewPagers 和 Fragments，甜點反而排在後面，就來認識我們！我們正在尋找具備 2+ 年 Android 開發經驗的夥伴。",
+      "url": "http://jobs.capitalone.com/washington-dc/technology/jobid6132014-sr.-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RippleEffect",
+      "summary": "為 Android API 14+ 實作 Material Design 的漣漪效果。",
+      "url": "https://github.com/traex/RippleEffect",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FlipCheckBox",
+      "summary": "替集合中的項目加入更有特色的勾選效果，任何 View 都能套用。",
+      "url": "https://github.com/franlopjur/FlipCheckBox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LDrawer",
+      "summary": "另一款帶有 Material Design 動畫的 Android 導覽抽屜圖示。",
+      "url": "https://github.com/ikimuhendis/LDrawer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DrawerArrowDrawable",
+      "summary": "這個簡單的 drawable 將即將推出的 Android L 旋轉圖示移植到舊版，讓圖示能在導覽抽屜指示符與返回箭頭之間切換。",
+      "url": "https://github.com/ChrisRenke/DrawerArrowDrawable",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RoboBinding",
+      "summary": "Android 平台的資料繫結 Presentation Model（MVVM）框架。RoboBinding 透過程式碼產生取代 Java 反射，讓介面程式碼更容易閱讀、測試與維護，同時兼顧效能。",
+      "url": "http://robobinding.github.io/RoboBinding/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android - 5.0 Lollipop",
+      "summary": "概覽 Lollipop 為 Android 帶來的變化。",
+      "url": "http://www.android.com/versions/lollipop-5-0/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Material 支援函式庫確定會推出",
+      "summary": "Google 開發者推廣工程師 Chris Banes 證實，即將推出的支援函式庫將讓舊版 Android 也能使用 Material 主題和控制項。",
+      "url": "https://plus.google.com/+ChrisBanes/posts/gmAV3n2wmXs",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "DevFest Berlin 2014 徵求講者",
+      "summary": "DevFest Berlin 2014 主辦單位邀請講者報名，活動將於 2014 年 11 月 21 日至 23 日舉行。",
+      "url": "https://docs.google.com/forms/d/1aUZqI4tNBXP79zn5yi1XeNiUh4hTMh4jplfM7RPooss/viewform",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "number": 43,
+  "date": "2012-10-28",
+  "href": "/issues/issue-43-birthday-issue",
+  "items": [
+    {
+      "section": "Birthday",
+      "title": "One year of Android Weekly",
+      "summary": "OMG we turn 1 today!!! To celebrate our birthday we've renewed the design of our website - it's all halo now. But what would be Android Weekly without our lovely audience? Big thanks to all of you, you're the best! If you want to make us a birthday present, forward this email to a fellow Android developer who does not know about us yet.",
+      "url": "http://androidweekly.net",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mockito on Android",
+      "summary": "In this blog post Jesse Wilson explains how to mock objects and classes when you're unit testing you're app.",
+      "url": "http://corner.squareup.com/2012/10/mockito-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android compatibility made easy",
+      "summary": "Supporting different versions of Android can be a pain in the ass. This short blog post by Trevor Johns explains some options how to avoid a complete separate code base.",
+      "url": "http://sparkledog.net/2012/10/15/backwards-compatibility.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Speed up your productivity: Android Annotations",
+      "summary": "This is an introductory to the Android Annotations library. It shows you how to speed up your Android Development.",
+      "url": "http://aerilys.fr/blog/?p=1136",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why do users uninstall apps?",
+      "summary": "In this article Marko Kaasila explains some of the why and what to do to avoid it.",
+      "url": "http://testdroid.com/testdroid/3040/why-do-users-uninstall-apps",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Notifications - Tutorial",
+      "summary": "Lars Vogel has updated his tutorial on how to use the notification manager in Android apps.",
+      "url": "http://www.vogella.com/articles/AndroidNotifications/article.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Styling the ActionBar part 6",
+      "summary": "A classic: Styling the ActionBar – Part 6, by Mark Allison",
+      "url": "http://blog.stylingandroid.com/archives/1329",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Post a job on Android Weekly",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Sliding Menu",
+      "summary": "Jeremy Feinstein just updated his Sliding Menu component. Some optimizations and more example code.",
+      "url": "https://github.com/jfeinstein10/SlidingMenu",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Roboboost",
+      "summary": "Roboboost is a library that takes the guesswork out of development. For example it let's you inject views via annotations. The library can be compared to Roboguice but the author Mecid Djabrayilov says that things are done more efficient.",
+      "url": "https://github.com/mecid/roboboost",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FinAppsParty",
+      "summary": "Xavi Rigau released a prototype app open source at google code. The app is shopping assistant that was created during FinAppParty 2012",
+      "url": "http://code.google.com/p/finapps-personal-shopper/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Pull To Refresh 1.4.2",
+      "summary": "AndroidPullToRefresh 1.4.2 has been released. The old style flip animation is back. He also introduces PullToRefreshWebView2, which is a new version of PullToRefreshWebView that delegates calls to the WebView's Javascript. For more updates check the changelog.",
+      "url": "https://github.com/chrisbanes/Android-PullToRefresh/wiki/Changelog",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ORMAN Framework",
+      "summary": "The ORMAN framework was hyped on HackerNews yesterday. It's an object relational mapper for SQLite. We're pretty sceptical about this library since the blogpost is from 2011, the Github repository seems to be unmaintained and it also has zero test coverage. If you're looking for something more solid you better check out GreenDAO from Greenrobot.",
+      "url": "http://ahmetalpbalkan.com/blog/introducing-orman-framework/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Skinkers",
+      "summary": "Here comes a little dp to px calculator in case you need it.",
+      "url": "http://labs.skinkers.com/content/android_dp_px_calculator/",
+      "sponsored": false
+    }
+  ]
+}

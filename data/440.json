@@ -1,0 +1,245 @@
+{
+  "number": 440,
+  "date": "2020-11-15",
+  "href": "/issues/issue-440",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "MediaPlayer：簡化 Android 影片播放",
+      "summary": "播放影片是 Android 應用程式的常見需求。Bhavesh Misri 示範如何透過 Android 的 MediaPlayer API 處理影片播放。",
+      "url": "https://www.raywenderlich.com/14273655-mediaplayer-simplified-video-playback-on-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Gradle-Profiler 為 Gradle 建置進行基準測試",
+      "summary": "Nate Ebel 介紹如何使用 gradle-profiler 工具，對 Gradle 建置效能進行基準測試。",
+      "url": "https://goobar.io/benchmarking-gradle-builds-using-gradle-profiler/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 4.4 Chat SDK - Stream Chat",
+      "summary": "使用 Stream 的 Kotlin Chat SDK，幾小時內就能為應用程式打造功能完整的聊天體驗。了解為何超過十億名使用者的動態消息與聊天服務採用 Stream。Kotlin Chat Tutorial 示範如何打造支援表情回應、討論串、離線使用、輸入中提示與已讀狀態的訊息介面。",
+      "url": "https://getstream.io/tutorials/android-chat/#kotlin/?utm__https://getstream.io/tutorials/android-chat/%23kotlin",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 React Native 遷移到 Kotlin Multiplatform",
+      "summary": "Malvin Sutanto 分享將行動應用程式從 React Native 遷移到 Kotlin Multiplatform 的經驗。",
+      "url": "https://medium.com/wantedly-engineering/moving-from-react-native-to-kotlin-multiplatform-292c7569692",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 APM 追蹤使用者的實際體驗",
+      "summary": "Instabug 新推出的應用程式效能監控功能，可衡量使用者實際感受到的品質。無論是應用程式當機、畫面切換緩慢、網路呼叫耗時或 UI 停滯，都能從效能表現的規律追查問題。立即開始，推出使用者喜愛的應用程式。",
+      "url": "http://try.instabug.com/androidweekly-apm?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-oct&utm_content=Spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "IntelliJ IDEA／Android Studio 技巧：Save Actions 外掛程式",
+      "summary": "Save Actions 是 Ivan Morgillo 最喜歡的 IntelliJ／Android Studio 外掛程式之一，也是他經常推薦安裝的工具。",
+      "url": "https://ivanmorgillo.com/2020/11/13/intellij-idea-android-studio-tricks-save-actions-plugin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的作品不等於你",
+      "summary": "Donn Felker 探討我們如何對自己寫的程式碼產生依戀，以及這份感情可能帶來的影響。",
+      "url": "https://www.donnfelker.com/you-are-not-your-creations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Trello Android 團隊的 Git 分支策略",
+      "summary": "Dan Lew 分享團隊如何決定以 Three-Flow 為基礎，制定行動應用程式的分支策略。",
+      "url": "https://blog.danlew.net/2020/11/11/trello-androids-git-branching-strategy/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "建置你的第一個 App Bundle",
+      "summary": "Ben Weiss 說明為什麼 Android App Bundle 成為 Android 應用程式新的官方發布格式。",
+      "url": "https://medium.com/androiddevelopers/building-your-first-app-bundle-bbcd228bf631",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入認識 Bubbles API",
+      "summary": "Filipe Batista 介紹新的 Bubbles API，並以範例示範如何在應用程式中實作。",
+      "url": "https://proandroiddev.com/uncovering-the-bubbles-api-c28ce69ec457",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ShapedBottomNavigationView（第 1 篇）",
+      "summary": "有些設計無法直接用 Framework 或 Material Components 的現成元件實作。Mark Allison 以實例說明他如何克服實作上的困難。",
+      "url": "https://blog.stylingandroid.com/shapedbottomnavigationview-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "採用主幹開發的行動應用程式工作流程",
+      "summary": "Jamie McDonald 概述如何採用以主幹為基礎的工作流程來開發行動應用程式。",
+      "url": "https://jdam.cd/trunk-based-mobile/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "設定應用程式以支援 Play Feature Delivery",
+      "summary": "Android App Bundle 是現代 Android 開發採用的應用程式發布格式。Ben Weiss 示範如何使用 Play Feature Delivery，主動將應用程式模組化並進一步最佳化安裝流程。",
+      "url": "https://medium.com/androiddevelopers/configuring-your-app-for-play-feature-delivery-f15a93856a0d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 函式庫開發：相依性",
+      "summary": "Jeroen Mols 延續函式庫開發系列，這篇探討 Android 函式庫的遞移相依性如何影響整合該函式庫的應用程式。",
+      "url": "https://jeroenmols.com/blog/2020/11/11/library-dependencies/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓伺服器決定 Jetpack Compose 的主題",
+      "summary": "Adam Bennett 與團隊探討，在應用程式中為 Jetpack Compose 建立由伺服器控制的主題究竟有多容易。",
+      "url": "https://adambennett.dev/2020/11/server-driven-theming-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Coroutine 作用域：如何管理 Coroutine",
+      "summary": "Coroutine 會在 CoroutineScope 的執行環境中啟動。該如何選擇適當的作用域並避免記憶體洩漏？Vlad Sonkin 帶你掌握基本概念。",
+      "url": "https://vladsonkin.com/android-coroutine-scopes-how-to-handle-a-coroutine/?utm_source=feedly&utm_medium=rss&utm_campaign=android-coroutine-scopes-how-to-handle-a-coroutine",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 入門與基本版面配置",
+      "summary": "Bevan Steele 展開系列文章，探索新的 Jetpack Compose 工具套件。",
+      "url": "https://www.rockandnull.com/jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在儀器化測試中替換 Dagger 注入的相依物件",
+      "summary": "Amr Yousef 以範例示範如何為儀器化測試設定 Dagger 的相依性注入。",
+      "url": "https://amryousef.me/dagger-android-instrumentation",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配 Kotlin 使用 Hilt 的實務指南",
+      "summary": "Hilt 是建構於 Dagger 之上的新相依性注入函式庫，可簡化 Dagger 在 Android 應用程式中的用法。Filip Stanis 用幾段程式碼展示核心功能，幫助你在專案中開始使用 Hilt。",
+      "url": "https://medium.com/androiddevelopers/a-pragmatic-guide-to-hilt-with-kotlin-a76859c324a1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的內建委派",
+      "summary": "Murat Yener 介紹 Kotlin 的內建委派及其底層運作方式。",
+      "url": "https://medium.com/androiddevelopers/built-in-delegates-4811947e781f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform 如何節省開發時間",
+      "summary": "IceRock 的 Alex Pogrebnyak 分享使用 Kotlin Multiplatform 開發應用程式 2 年來的經驗。",
+      "url": "https://dev.to/alexpogrebnyak/how-the-kotlin-multiplatform-saves-development-time-personal-experience-of-creating-a-quest-application-for-kotlinconf-2019-18np",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "參與帶領 Well（https://www.well.co/）的 Android 應用程式開發，為其使用者參與及行為改變平台打造世界級、高擴充性的應用程式。你將推出新的 UI 功能，並指導團隊維護以 Kotlin 撰寫的原生 Android 應用程式碼。",
+      "url": "https://boards.greenhouse.io/well/jobs/4944164002",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "加入 DuckDuckGo，參與打造支援搜尋體驗的技術。你將與成長中團隊的各層級成員合作，找出並補足產品的重大缺口。",
+      "url": "https://duckduckgo.applytojob.com/apply/kRBTdGBZXp",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深軟體工程師（Android）",
+      "summary": "Squarespace 招募資深 Android 軟體工程師，加入協作緊密的小型團隊，負責 Android 應用程式從頭到尾的開發，並規劃 Squarespace 在行動裝置上的長期發展方向。此職位向紐約市的工程經理報告。",
+      "url": "https://grnh.se/18dd5d7a1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程團隊主管",
+      "summary": "Unfold 招募 Android 團隊主管。你將加入協作緊密的小型團隊，負責 Android 應用程式從頭到尾的開發，並規劃 Unfold 在行動裝置上的長期發展方向。你將向愛爾蘭都柏林的工程經理報告。",
+      "url": "https://grnh.se/a419611e1us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "gradle refreshVersions",
+      "summary": "gradle refreshVersions 將所有版本集中記錄在同一份 Java Properties 檔案中，方便更新至最新版本。",
+      "url": "https://jmfayard.github.io/refreshVersions/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "exhaustive",
+      "summary": "提供註解與 Kotlin 編譯器外掛程式，強制要求 when 陳述式涵蓋所有情況。",
+      "url": "https://github.com/cashapp/exhaustive",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "App Distribution 自 Beta 版推出以來的改進",
+      "summary": "Firebase 為推出後的 App Distribution 帶來幾項更新。",
+      "url": "https://firebase.googleblog.com/2020/11/new-improvements-to-app-distribution-since-beta-launch.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 相依性管理改進",
+      "summary": "Firebase 開始利用 Gradle 對 Android BoM（Bill of Materials）的支援。只要為應用程式指定一個 BoM 版本，就能統一管理所用函式庫的版本。",
+      "url": "https://firebase.googleblog.com/2020/11/dependency-management-ios-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "AOSP 加入 Bazel 生態系",
+      "summary": "Google 宣布 Android Open Source Project（AOSP）正從現有的建置系統遷移到 Bazel。",
+      "url": "https://blog.bazel.build/2020/11/12/aosp_migrating_to_bazel.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "App Bundles：設定應用程式以支援 Play Feature Delivery",
+      "summary": "Android App Bundle 是現代 Android 開發採用的應用程式發行格式。Ben Weiss 介紹支援 Play Feature Delivery 的 Android App Bundle 進階功能等內容。",
+      "url": "https://www.youtube.com/watch?v=5HriGkqNqwk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "App Bundles：使用 bundletool 與 Play Console 測試 App Bundle",
+      "summary": "Android 開發者倡議者 Wojtek Kaliciński 帶你認識處理 Android App Bundle 時應使用的幾項工具。",
+      "url": "https://www.youtube.com/watch?v=vAEAZPU7w-I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：使用 Coil 載入圖片",
+      "summary": "本週 Tor、Romain 與 Chet 邀請到 Instacart 的 Colin White。他是熱門圖片載入函式庫 Coil 的作者，Coil 以 Kotlin 與 Kotlin Coroutines 為基礎。",
+      "url": "http://androidbackstage.blogspot.com/2020/11/episode-151-image-loading-with-coil.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    }
+  ]
+}

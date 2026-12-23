@@ -1,0 +1,175 @@
+{
+  "number": 680,
+  "date": "2025-06-22",
+  "href": "/issues/issue-680",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Runway 2025 行動應用程式發布調查",
+      "summary": "300+ 個行動開發團隊的回覆顯示，單靠自動化仍無法解決發布的核心問題。即使大幅投資自動化，每次發布仍要花 6–10 小時處理手動雜務與協調工作，和自動化程度較低的團隊差不多！了解原因 →",
+      "url": "https://www.runway.team/whitepapers/2025-state-of-mobile-release-management-report?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=jun-20-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 runCatching 與 Result 簡化 Kotlin 錯誤處理",
+      "summary": "Ignacio Carrión 示範如何結合 Kotlin 的 runCatching 與 Result 型別，以清楚的函數式風格串接操作、從錯誤中復原及處理例外，省去冗長的 try/catch 區塊。",
+      "url": "https://carrion.dev/en/posts/runcatching-result-pattern/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 1.8.0 的自動填入功能",
+      "summary": "Bryan Herbst 說明 Compose 1.8.0 的新自動填入 API 如何讓開發者用更少的程式碼實現更多功能。",
+      "url": "https://bryanherbst.com/2025/06/12/compose-autofill-update/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🚀 用自動化 QA 加快 Android 應用程式發布",
+      "summary": "Android 手動測試耗時、零散，結果也不穩定。測試裝置不夠多樣，重大錯誤就容易漏網。QA Wolf 在幾週內即可達到 80% 的自動化測試覆蓋率，採用高擬真 Android 模擬器，完整支援手勢、感測器與視覺測試。測試 100% 平行執行，沒有偶發性失敗，讓你更快、更有信心地發布。立即預約展示。",
+      "url": "https://www.qawolf.com/?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=ACQ_All_Demo_Conversions__NewsletterAudience_-_Newsletter_FasterAndroidAppReleases_20250622-None_Experiment-FALSE&utm_term=cta-ScheduleADemo&utm_content=FasterAndroidAppReleases_ScheduleADemo_None_Headline%3AFasterAndroidAppReleasesWithAutomatedQA____Newsletter-PrimaryPlacement_20250622_v1_",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose 中測試 LottieAnimation",
+      "summary": "Jordi Coll Marin 介紹幾種策略，讓 Jetpack Compose UI 測試能可靠地驗證 Lottie 動畫。",
+      "url": "https://medium.com/justeattakeaway-tech/testing-a-lottieanimation-in-compose-2f94329a3079",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從基礎到進階，掌握 Jetpack Compose 的 ConstraintLayout",
+      "summary": "Karishma Agrawal 帶你在 Jetpack Compose 中使用 ConstraintLayout，打造精準、層級扁平且效能良好的版面配置，適合複雜的 UI。",
+      "url": "https://proandroiddev.com/mastering-constraintlayout-in-jetpack-compose-from-basics-to-advanced-cbe1cb1a4b2b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 導覽的未來：Navigation 3 改變了什麼？",
+      "summary": "Ashiq 指出，Navigation 3 讓 Compose 支援由狀態驅動的彈性導覽，使導覽行為更容易預測，也更符合現代 Android 應用程式架構。",
+      "url": "https://proandroiddev.com/future-of-android-why-navigation-3-is-a-game-changer-f835f841c17f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google I/O ‘25 的 Android AI：必知的 3 大重點",
+      "summary": "Google 介紹用於裝置端機器學習的 Gemini Nano、AI Edge 與 Play for On-Device AI 對自訂模型的強化支援，以及透過 Firebase AI Logic 整合雲端 AI 的新方式。",
+      "url": "https://android-developers.googleblog.com/2025/06/top-3-updates-for-ai-on-android-google-io.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cursor 能產生符合無障礙需求的 Android 應用程式嗎？",
+      "summary": "Eevis Panula 發現，Cursor 用 AI 產生的 Android 應用程式常缺乏適當的無障礙支援，表現也落後 Gemini 或 Junie 等工具。",
+      "url": "https://eevis.codes/blog/2025-06-16/does-cursor-generate-accessible-android-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中讓文字沿路徑移動",
+      "summary": "sinasamaki 示範如何運用 Path API 旋轉與量測文字、呈現彎曲效果，讓文字在 Jetpack Compose 中沿任意路徑定位與移動。",
+      "url": "https://www.sinasamaki.com/animating-text-along-a-path-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 的 Material 3 Expressive：載入指示器",
+      "summary": "Joe Birch 解析 Compose 中全新的 Material 3 Expressive LoadingIndicator，看它如何用多邊形動畫讓載入狀態更生動。",
+      "url": "https://joebirch.co/android/material-3-expressive-for-compose-loading-indicator/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "debugln",
+      "summary": "簡單易用的 Kotlin Multiplatform 應用程式日誌工具，支援 Android、iOS、JVM、Browser (JS/WASM) 與 NodeJS 目標平台。",
+      "url": "https://github.com/alexstyl/debugln",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ktor 3.2.0 正式推出",
+      "summary": "Jetbrains 推出 Ktor 3.2.0，新增具型別的設定反序列化、可選用的 DI 與 HTMX 模組，以及 Gradle 版本目錄支援。CIO 也支援 Unix domain socket，並改善效能。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/06/ktor-3-2-0-is-now-available/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 開發者直播：重組與動畫",
+      "summary": "Jov Mit 的直播錄影示範如何最佳化重組與動畫。",
+      "url": "https://www.youtube.com/watch?v=HNKz07wMKpY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "我在接案初期犯下的 $4000 錯誤",
+      "summary": "Daniel Atitienei 分享剛開始接案時的一段經歷。",
+      "url": "https://www.youtube.com/watch?v=jLokcaKkZDQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "和 Rebecca Frank、Roberto Orgiu 一起認識 Androidify！",
+      "summary": "Seb、Roberto 與 Rebecca 暢談在 Google I/O 推出的新版 Androidify 範例應用程式，分享幕後趣聞、各種自適應版面配置技巧，以及應用程式裡討喜的動畫。",
+      "url": "https://www.youtube.com/watch?v=Irc6moPhows",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Vulkan 與 ADPF 發揮遊戲的完整潛力",
+      "summary": "Vulkan 讓現代行動裝置的繪圖硬體充分發揮實力，帶來新功能並提升效能。",
+      "url": "https://www.youtube.com/watch?v=vxtX5ul6aL8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "觸及數十億人：Android 的多平台策略與效能工具",
+      "summary": "了解 Google Play Games on PC 的重大更新如何讓遊戲輕鬆觸及更多玩家，充分發揮潛力。",
+      "url": "https://www.youtube.com/watch?v=oNU8Zl-_ez8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "找出 Kotlin 應用程式的效能問題根源",
+      "summary": "Miguel 帶你使用 Kotzilla Platform 的 Timeline User Session View，找出並追查效能問題的根本原因。",
+      "url": "https://www.youtube.com/watch?v=onLYPlvOzJE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Navigation 3 探索導覽的未來：核心概念",
+      "summary": "認識 Jetpack Navigation 3 的核心概念，以及它如何簡化 Compose 應用程式的導覽。",
+      "url": "https://www.youtube.com/watch?v=opLYavQHBB8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose Multiplatform 的 Material3 主題設定完整指南",
+      "summary": "Philipp Lackner 示範如何在 Compose Multiplatform 中用色彩、字型與形狀設定 Material3 主題。",
+      "url": "https://www.youtube.com/watch?v=SH7HzLUjyBs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2025 的 Android 開發新消息（第 2 篇）",
+      "summary": "Dan Galpin 繼續介紹 Google I/O 2025 的重大發表，涵蓋 Jetpack Compose、相機與媒體、無障礙、Kotlin Multiplatform、Android 開發工具與 Google Play 等主題。",
+      "url": "https://www.youtube.com/watch?v=iB6lYZ_9VxI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Makers by droidcon 2025",
+      "summary": "收錄 Android Makers by droidcon 2025 全部演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLn7H9CUCuXAuEvoiAbUMD-Z2dw51BTrMT",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "number": 250,
+  "date": "2017-03-26",
+  "href": "/issues/issue-250",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "O 耶！我們最期待的 Android O 功能",
+      "summary": "Novoda 團隊仔細研讀 Android O 文件，挑出各自最期待的新功能。",
+      "url": "https://www.novoda.com/blog/o-h-yeah-what-we-look-forward-to-in-android-o/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "JUnit 5：動態測試",
+      "summary": "Mark Allison 延續 JUnit 5 系列，示範如何進一步簡化測試、減少樣板程式碼。",
+      "url": "https://blog.stylingandroid.com/junit-5-dynamic-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一個人做 Android 開發",
+      "summary": "你也是獨立開發者嗎？這些技巧能幫你避免孤軍奮戰，與開發者社群保持聯繫。",
+      "url": "https://hackernoon.com/flying-solo-with-android-development-c52d911b62bf#.bdab0pxgy",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ok Google，幫我收 $2 咖啡錢",
+      "summary": "本文示範如何用 Google Home 啟動 Square Contactless Reader，實際收取一筆透過 Apple Pay 以 Square Cash 虛擬卡支付的款項。",
+      "url": "https://medium.com/square-corner-blog/ok-google-charge-2-dollars-for-coffee-4d7fdbacd6ef#.gcc2t67r2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用範例認識 SpringAnimation",
+      "summary": "Dynamic-animation 是 Android Support Library 25.3.0 新增的模組，提供一小組類別，可用物理模型為 View 製作逼真的動畫。",
+      "url": "https://www.thedroidsonroids.com/blog/android/springanimation-examples/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Uber 工程團隊以多層作用域重寫乘客端 App",
+      "summary": "Uber 重寫乘客端 App，將依賴注入的作用域細分為多個層級，讓更多功能得以獨立開發，無須了解彼此的實作。",
+      "url": "https://eng.uber.com/deep-scope-hierarchies/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 OkHttp、Etags 與 If-Modified-Since 減少網路用量",
+      "summary": "Android App 有許多方式可以減少網路用量，最容易著手的是使用 If-Modified-Since 或 Etags 標頭。OkHttp3 已內建支援，只需啟用即可。",
+      "url": "https://android.jlelse.eu/reducing-your-networking-footprint-with-okhttp-etags-and-if-modified-since-b598b8dd81a1#.q7tyqszec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "該和你的隱式 BroadcastReceiver 說再見了",
+      "summary": "如果你打算以 Android O 為目標並採用新功能，而且已在 AndroidManifest 註冊接收隱式廣播的 BroadcastReceiver，就來看看這篇文章。",
+      "url": "https://medium.com/@iiro.krankka/its-time-to-kiss-goodbye-to-your-implicit-broadcastreceivers-eefafd9f4f8a#.67j4153n6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "O Developer Preview 1 隨筆",
+      "summary": "每次 Google 推出新版開發者預覽，Mark Murphy 都會翻閱 API 差異報告與版本概覽，找出值得開發者多留意的變動。",
+      "url": "https://commonsware.com/blog/2017/03/22/random-musings-o-developer-preview-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 與 RxJava 寫出精簡的程式碼",
+      "summary": "Ribeira dos Caldeirões 示範如何搭配 Kotlin 使用 RxJava，讓程式碼比用 Java 撰寫時更精簡易讀。",
+      "url": "https://pspdfkit.com/blog/2017/writing-concise-code-with-kotlin-and-rxjava/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Nevercode：為行動開發者打造的持續整合服務",
+      "summary": "點幾下就能建置 Android App，節省開發時間。每次提交程式碼都能自動執行 UI 測試、單元測試與 Instrumentation 測試，並將 App 發布到 Slack、HockeyApp、TestFairy 或 Google Play。Sainsbury's、Toyota 與 Pearson 都採用 Nevercode，現在即可免費開始使用。",
+      "url": "https://nevercode.io/?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-250",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Zendesk 在 App 內提供客服",
+      "summary": "Android Weekly 讀者專屬優惠，使用優惠碼「DEV238」可省下 $177。透過 Zendesk 的 Mobile SDK，你也能像 Rovio Games 和 Swiftkey 一樣，輕鬆快速地在 App 內提供功能豐富的原生客服服務。立即試用。",
+      "url": "https://www.zendesk.com/in-app-customer-service/?utm_medium=email&utm_source=Android_Weekly_Issue_238&utm_campaign=Android%2BWeekly",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Scalable Capital 徵 Android 工程師",
+      "summary": "Scalable Capital 是重視技術與量化分析的金融科技新創公司，在慕尼黑與倫敦設有辦公室。我們希望革新投資管理，正在招募新夥伴。加入我們擔任 Android 工程師，負責 App 的完整生命週期。",
+      "url": "https://de.scalable.capital/careers/positions/android-engineering-Oct16",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "行動軟體開發工程師",
+      "summary": "如果你熱愛音樂、喜歡解決棘手的軟體問題，也堅持每次都把事情做好，我們想和你聊聊。加入團隊後，你將負責改善 Sonos App，讓聽眾無論想在哪裡聽，都能順暢播放喜愛的內容。",
+      "url": "https://careers.sonos.com/jobs/JobDetail/Software-Development-Engineer-Mobile/4354",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Clue 徵資深 Android 開發者",
+      "summary": "想用 Android 開發專長幫助數百萬名使用者，擴大科技在女性健康領域的應用嗎？加入 Clue，一款全球成長最快的經期與生育力追蹤 App。我們是位於柏林、獲創投支持的 45 人新創團隊。",
+      "url": "https://clue.workable.com/jobs/26729",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Fakeit",
+      "summary": "用 Kotlin 產生假資料的函式庫。",
+      "url": "https://github.com/moove-it/fakeit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Cicerone",
+      "summary": "Cicerone 是輕量級函式庫，讓 Android App 的畫面導覽更容易實作。",
+      "url": "https://github.com/terrakok/Cicerone",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "data-binding-validator",
+      "summary": "以資料繫結轉接器實作的 Android 欄位驗證函式庫。",
+      "url": "https://github.com/Ilhasoft/data-binding-validator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LabCoat",
+      "summary": "Android 版 GitLab 用戶端。",
+      "url": "https://github.com/Commit451/LabCoat",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "O，天啊！Android O 開發者預覽版來了！",
+      "summary": "Google 推出下一版作業系統 Android O 的首個開發者預覽版。",
+      "url": "https://android-developers.googleblog.com/2017/03/first-preview-of-android-o.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "在 Android Studio 串接 Slack",
+      "summary": "一鍵將 Android APK 分享給測試人員與專案相關人員。",
+      "url": "https://instapk.com/",
+      "sponsored": false
+    }
+  ]
+}

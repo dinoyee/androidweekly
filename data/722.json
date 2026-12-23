@@ -1,0 +1,105 @@
+{
+  "number": 722,
+  "date": "2026-04-12",
+  "href": "/issues/issue-722",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "唯一以 YAML 撰寫測試的行動應用程式測試框架",
+      "summary": "Microsoft、Meta、Amazon 和 DoorDash 都信賴 Maestro，數百個受夠了 UI 測試時好時壞又難維護的 Android 團隊也是。用 Maestro Studio 就能透過視覺化介面找出元素、建立並執行測試，而且免費。",
+      "url": "https://maestro.dev/?utm_source=android_weekly#maestro-studio",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Hot Reload",
+      "summary": "Jaewoong Eum 說明 Compose 熱重載在實機上的運作方式，涵蓋處理流程、支援的變更，以及如何即時套用字面值變更。",
+      "url": "https://hotswan.dev/blog/compose-hot-reload",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 2.4.0 的新擴充函式簡化排序檢查",
+      "summary": "Nav Singh 介紹 Kotlin 2.4.0 新增的集合擴充函式，不必重新排序，就能有效率地檢查元素是否已按順序排列。",
+      "url": "https://navczydev.medium.com/simplify-sorted-order-validation-with-kotlin-2-4-0s-new-extensions-b48b1ac10521",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一鍵發布白牌應用程式",
+      "summary": "過去每次發布白牌應用程式，都得重複相同步驟，還要登入、登出 Google Play Console 數十次。現在用 Runway，在同一處操作一次就能全部發布。",
+      "url": "https://www.runway.team/use-case/white-label?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=feb-8-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "有了 Koin Annotations，KMP 就用不到 expect/actual",
+      "summary": "Tezov 示範如何搭配 Koin 註解與 Koin 編譯器，完全省去 expect/actual。",
+      "url": "https://medium.com/@tezov.app/koin-annotations-make-expect-actual-obsolete-in-kmp-5f1445e2055e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AppFunctions 讓 AI 代理與應用程式互動",
+      "summary": "Thomas Künneth 探討 Android 的 AppFunctions API 如何讓 AI 代理探索並執行應用程式的功能。",
+      "url": "https://dev.to/tkuenneth/agentic-interaction-using-appfunctions-m8k",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向全球超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣 Android 開發相關服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cw-json",
+      "summary": "這個 Kotlin Multiplatform 函式庫實作了 JSON Pointer，並可與 Kotlin Serialization JSON 整合。",
+      "url": "https://commonsware.com/blog/2026/04/07/announcing-cw-json.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Gemini Nano Playground",
+      "summary": "這個 Android 範例應用程式可讓你透過 ML Kit Prompt API，在裝置上試用 Gemini Nano。",
+      "url": "https://github.com/dinoy-raj/gemini-nano-playground",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在網頁使用本機資料庫：Kotlin Multiplatform 教學",
+      "summary": "Stevdza-San 示範如何為 Kotlin Multiplatform 的網頁目標平台設定並使用本機資料庫。",
+      "url": "https://www.youtube.com/watch?v=aCG2qrjs2eo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為什麼你的應用程式內購買機制可能遭破解，以及如何防範",
+      "summary": "Philipp Lackner 示範攻擊者如何破解 Android 應用程式內購買機制，以及開發者可以如何防範。",
+      "url": "https://www.youtube.com/watch?v=WHfmXHqEmnM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "2026 年 3 月焦點：Firebase 整合 AI Studio、Android 應用程式的混合式 AI 推論等",
+      "summary": "Firebase 回顧 3 月重點，包括與 AI Studio 整合，以及 Android 的混合式 AI 推論。",
+      "url": "https://www.youtube.com/watch?v=OL5zbI1Ctyc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android Studio 用 Gemini 重構程式碼（第 1 部分）：用行為測試把關",
+      "summary": "Sergio Sastre 示範在 Android Studio 用 Gemini 重構 Android 程式碼時，如何透過測試確認程式行為維持一致。",
+      "url": "https://www.youtube.com/watch?v=3v2l796e80M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在多個協同程式間保留 Flow 的執行上下文",
+      "summary": "Dave Leeds 探討 Kotlin 的 Flow 橫跨多個協同程式時，如何保留協同程式的執行上下文。",
+      "url": "https://www.youtube.com/watch?v=9d8vTHzOvxE",
+      "sponsored": false
+    }
+  ]
+}

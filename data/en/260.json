@@ -1,0 +1,189 @@
+{
+  "number": 260,
+  "date": "2017-06-04",
+  "href": "/issues/issue-260",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Musing on Architectural Components",
+      "summary": "With the introduction of Room, a lot of benefits that I took for granted with Realm are now available for everyone else — but on top of SQLite.",
+      "url": "https://hackernoon.com/musing-on-architectural-components-and-realm-and-room-and-a-look-at-reactive-clean-architecture-880c8df55abf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mutable vals in Kotlin",
+      "summary": "Dan Lew digs into the nuances of val and var in Kotlin.",
+      "url": "http://blog.danlew.net/2017/05/30/mutable-vals-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring the new Android Architecture Components library",
+      "summary": "Architecture Components were announced at I/O, and after playing with them since, Joe Birch is taking this time to share his experiences with them.",
+      "url": "https://medium.com/exploring-android/exploring-the-new-android-architecture-components-c33b15d89c23",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What do I hate in Kotlin",
+      "summary": "Marcin Moskala loves Kotlin, but has issues with certain aspects.",
+      "url": "http://marcinmoskala.com/kotlin/2017/05/31/what-i-hate-in-kotlin.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fonts (revisited)",
+      "summary": "At Google IO 2017 the new font support was formally announced, and in this article Mark Allison takes a look at what has changed since the original series.",
+      "url": "https://blog.stylingandroid.com/fonts-revisited/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Gradle Script Kotlin for Android",
+      "summary": "This article shows you how to use Gradle Kotlin Script to create Gradle build scripts written in Kotlin in one Android project.",
+      "url": "https://medium.com/@arturogdg/using-gradle-script-kotlin-for-android-d6cd58c80d60",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Things: Analog I/O Tutorial with the Raspberry Pi",
+      "summary": "This article serves as a tutorial for performing analog I/O using Android Things, which can be a tricky task for new IoT developers. It also covers the SPI and I²C communication protocols as well as the built-in PWM functionality.",
+      "url": "https://medium.com/@nickcapurso/android-things-analog-i-o-and-pwm-spi-i%C2%B2c-tutorial-with-the-raspberry-pi-5bbc957099da",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "From AutoValue to Kotlin data class",
+      "summary": "Miquel Beltran describes some challenges with porting a Java codebase to Kotlin, specifically with AutoValue and Kotlin data classes.",
+      "url": "https://medium.com/proandroiddev/from-autovalue-to-kotlin-data-class-2978dfb1ed5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Kotlin to make Android APIs fun again",
+      "summary": "Jay Ohms makes great use of extension functions at Basecamp to simplify and add clarity to Android APIs that are verbose.",
+      "url": "https://m.signalvnoise.com/using-kotlin-to-make-android-apis-fun-again-14690975afb6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture Components - Looking at ViewModels",
+      "summary": "In this second post in the series, Rebecca Franks creates the EventListViewModel and AddEventViewModel shown in the diagram above.",
+      "url": "https://riggaroo.co.za/android-architecture-components-looking-viewmodels-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to remove all !! from your Kotlin code",
+      "summary": "When you automatically convert your Java code into Kotlin, you can see a lot of !! symbols there. You should not have any !! in your code unless it’s a quick prototype, so here's how to clean it up.",
+      "url": "https://android.jlelse.eu/how-to-remove-all-from-your-kotlin-code-87dc2c9767fb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "20 Excellent Resources for Learning Kotlin",
+      "summary": "To help you get started with your Kotlin journey, here's a curated a list of some of the best Kotlin learning resources available right now.",
+      "url": "https://tutorialzine.com/2017/05/20-excellent-resources-for-learning-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Embed in-app support with the Zendesk kit on Fabric",
+      "summary": "Get started with in-app support by using the new Zendesk kit on Fabric. With Zendesk's Mobile SDK, you can join Rovio Games and Swiftkey in bringing rich, native, in-app support to your app quickly and easily. Try it out.",
+      "url": "https://www.fabric.io/kits/android/zendesk",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "PhotoEditorSDK 4.0",
+      "summary": "The PhotoEditor SDK 4.0 for Android was released, it is 40% smaller, uses 50% less memory and is an astounding 200% faster. The new blazing fast OpenGL preview renderer boosts performance and speed to skyrocketing levels and the new event system enables you to track and analyse your user's actions. Start today and enhance your app with a fully customizable photo editor with a multitude of features and styles.",
+      "url": "https://www.photoeditorsdk.com/?utm_campaign=Sponsored_Posts&utm_source=AndroidWeekly&utm_medium=Paid&utm_content=Android_4.0",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android engineer",
+      "summary": "Instacart saves every user an hour a week by delivering groceries. Join us! Perks: yearly professional development budget; 16 week maternity & 8 paternity leave; flexible vacation policy and more.",
+      "url": "http://bit.ly/2qHeze2",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "Letgo is the fastest growing mobile marketplace to buy and sell locally. We’re powering a new, mobile, secondhand economy so that nothing goes unused. Since we launched in 2015, we’ve had over 45M downloads with 20M active users on our app. We currently have offices in Barcelona and New York.",
+      "url": "http://careers.letgo.com/index.php?m=portal&a=details&jobOrderID=6094667&category=extraField192231&option2=technology",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer @ eero",
+      "summary": "At eero, we’re building the connected home of the future and looking for a product-focused Android engineer to help make that happen. In this role, you will be responsible for evaluating new frameworks and tools, mentoring fellow engineers, improving our build process, and shaping eero’s future.",
+      "url": "https://boards.greenhouse.io/eero/jobs/79764#.WS31LxPytPM",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Alerter",
+      "summary": "This library aims to overcome the limitations of Toasts and Snackbars, while reducing the complexity of your layouts",
+      "url": "https://github.com/Tapadoo/Alerter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Grav",
+      "summary": "Grav is a library for android which allow you to make multiple animations based on points.",
+      "url": "https://github.com/glomadrian/Grav",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "OffsetAnimator",
+      "summary": "OffsetAnimator lets animate objects basing on touchevents, so users can be engaged in an animation process.",
+      "url": "https://github.com/russelarms/OffsetAnimator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ktlint",
+      "summary": "An anti-bikeshedding Kotlin linter with built-in formatter",
+      "url": "https://ktlint.github.io/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RuntimePermissionsExtended",
+      "summary": "Kotlin extension functions for easier and more concise Android permission handling.",
+      "url": "https://github.com/Vuksa/RuntimePermissionsExtended",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "aesthetic",
+      "summary": "A fast and easy to use plug-and-play dynamic theme engine. Powered by Rx, for Android apps.",
+      "url": "https://github.com/afollestad/aesthetic",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Victoria Gonda",
+      "summary": "Huyen chats with Victoria Gonda, speaker and Android developer for Collective Idea, about how to uncover the inner workings of Kotlin by decompiling it to Java.",
+      "url": "https://www.youtube.com/watch?v=E_h-6N77qr8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Write a Conference Proposal",
+      "summary": "Follow these 5 steps to becoming a conference speaker: Brainstorm, Reverse Engineer, Write, Feedback, Submit.",
+      "url": "https://www.youtube.com/watch?v=2ESAV51B9VY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 68: Profiler",
+      "summary": "In this episode, Chet and Tor talk with Esteban de la Canal about the new profiling tools in Android Studio 3.0. Join us to hear about the CPU profiler, the memory profiler, the network profiler, allocation tracking, heap dump analysis, changes to Android O to support low overhead profiling and more.",
+      "url": "http://androidbackstage.blogspot.com/2017/06/episode-68-profiler.html",
+      "sponsored": false
+    }
+  ]
+}

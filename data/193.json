@@ -1,0 +1,196 @@
+{
+  "number": 193,
+  "date": "2016-02-21",
+  "href": "/issues/issue-193",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用轉場與圓形揭露動畫傳達動態效果的意義",
+      "summary": "Mariusz Brona 示範如何結合圓形揭露動畫、淡入淡出動畫與共用元素轉場，做出吸睛的轉場效果。",
+      "url": "http://www.thedroidsonroids.com/blog/android/meaningful-motion-with-shared-element-transition-and-circular-reveal-animation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配使用 Dagger 1 與 Kotlin",
+      "summary": "Michael Evans 示範如何讓 Dagger 1 與 Kotlin 搭配運作。",
+      "url": "http://michaelevans.org/blog/2016/02/17/using-dagger-1-and-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Java 與 Android 使用 Optional 值",
+      "summary": "Fernando Cejas 說明 Optional 的概念，列舉使用情境、比較替代方案，最後示範如何在 Android 有效運用 Optional API。",
+      "url": "http://fernandocejas.com/2016/02/20/how-to-use-optional-on-android-and-java/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "避免 Android 冷啟動的等待感",
+      "summary": "Saúl Molinero 探討載入畫面與啟動畫面的幾種做法，讓應用程式的冷啟動過程更流暢。",
+      "url": "http://saulmm.github.io/avoding-android-cold-starts",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "想知道使用者如何找到並安裝你的應用程式嗎？",
+      "summary": "透過安裝推薦來源追蹤，現在更容易了解使用者是從哪些管道安裝應用程式。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/E54ae9beKLB",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "加快 Gradle 建置的 6 個技巧",
+      "summary": "Oleg Šelajev 分享讓 Gradle 建置更快的技巧。",
+      "url": "https://medium.com/@shelajev/6-tips-to-speed-up-your-gradle-build-3d98791d3df9#.sdruhloee",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "了解 Android 的 LayoutInflater.inflate()",
+      "summary": "寫慣了樣板程式碼，很容易忽略其中的細節。Sean Farrell 以自身經驗，探討 LayoutInflater 如何在 Fragment 的 onCreateView() 方法中建立 View。",
+      "url": "https://www.bignerdranch.com/blog/understanding-androids-layoutinflater-inflate/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "製作像 YouTube 一樣帶有時間戳記的留言",
+      "summary": "本教學示範如何仿照 YouTube 留言區，在訊息旁顯示「2 小時前」這類相對時間。",
+      "url": "http://blog.blundellapps.co.uk/creating-comments-with-timestamps-like-youtube/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用模擬物件取代 Android 應用程式的依賴項目",
+      "summary": "介紹搭配 Espresso 與 Dagger 時，如何用簡單的方式撰寫測試。",
+      "url": "https://medium.com/@yammereng/mock-away-android-application-dependencies-a18c5ba3c041#.yhksxvzqo",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我如何為呈現層建模",
+      "summary": "Christian Panadero 分享他在實作 Model-View-Presenter 時如何設計呈現層。",
+      "url": "http://panavtec.me/modeling-presentation-layer/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SQLBrite DAO",
+      "summary": "Hannes Dorfmann 示範如何用 SQLBrite 函式庫製作一款特別的情人節應用程式。",
+      "url": "http://hannesdorfmann.com/android/sqlbrite-dao",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "吃過苦頭才學會的 30 件事",
+      "summary": "César Ferreira 分享他在 Android 開發過程中學到的實用技巧。",
+      "url": "https://medium.com/@cesarmcferreira/building-android-apps-30-things-that-experience-made-me-learn-the-hard-way-313680430bf9#.4s4gegwk7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 3 個單元測試避免 Android 應用程式出狀況",
+      "summary": "Jeremie Martinez 介紹 3 個單元測試，分別檢查權限、SharedPreferences 與 SQLite 資料庫，避免這些關鍵環節出現意外。",
+      "url": "http://jeremie-martinez.com/2016/02/16/unit-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造一流的 Android 測試開發流程，第 4 篇",
+      "summary": "本文介紹測試開發流程的第 3 個環節，說明如何測試應用程式的使用者介面。",
+      "url": "http://blog.karumi.com/world-class-testing-development-pipeline-for-android-part-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 CoordinatorLayout 的 Behavior 攔截各種事件",
+      "summary": "在 CoordinatorLayout 的直屬子 View 加上 Behavior，即可攔截觸控事件、視窗內距、測量、版面配置與巢狀捲動。",
+      "url": "https://medium.com/google-developers/intercepting-everything-with-coordinatorlayout-behaviors-8c6adc140c26#.6w544992r",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不定進度指示器，第 2 篇",
+      "summary": "Mark Allison 探討如何用 Interpolator 控制不定進度指示器的弧線，讓起點與終點的位置隨時間變化。",
+      "url": "https://blog.stylingandroid.com/indeterminate-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "PSPDFKit：讓 PDF 在 Android 上更好看！",
+      "summary": "這套業界領先的行動 PDF 框架深受 Atlassian、Box、IBM 等企業信賴，支援流暢檢視、編輯註記與快速索引搜尋。SDK 可依需求自訂，輕鬆整合至各種使用情境。已有超過 1000 家企業採用，觸及數百萬名使用者。",
+      "url": "https://pspdfkit.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired：Android 開發者求職平台",
+      "summary": "Android 開發者正搶手，何不讓企業主動找你？在 Hired 只要投遞 1 次，就有機會收到 Uber、Stripe、Facebook 等企業的 5+ 份工作邀約。現在加入 Hired，錄取後還可獲得 1k 獎金！",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "為 Android TV 設計應用程式",
+      "summary": "Joe Birch 列出設計 Android TV 應用程式時應留意的事項。",
+      "url": "https://medium.com/front-end-dev/designing-for-android-tv-9fecd5cd0c8c#.8slewzhxb",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Lifesum Android 行動軟體工程師",
+      "summary": "Lifesum 正在尋找了解產品、喜歡動手實作且富有創意的工程師。如果你熱愛打造優質 Android 應用程式，我們很想和你聊聊。",
+      "url": "http://jobs.lifesum.com/jobs/343-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "MJD Interactive 正忙著打造未來的產品，歡迎資深行動軟體工程師加入，確保產品如預期運作。",
+      "url": "http://www.mjdinteractive.com/job/senior-software-engineer-android-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 行動應用程式開發者（100% 遠端）",
+      "summary": "徵求 Android 軟體開發能力扎實、熱愛行動技術，並致力於交付高品質、穩定應用程式的開發者。需具備資訊科學、工程或相關技術領域學士學位，且至少有 1 款應用程式在 Google Play Store 上架。",
+      "url": "https://washpost.wd5.myworkdayjobs.com/en-US/washingtonpostcareers//job/DC-Washington-TWP-Headquarters/Senior-Mobile-Developer---Android---100--remote----VA---DC---MD_JR-90268268",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kickmaterial",
+      "summary": "Android 群眾募資應用程式概念作品，以 Material Design 為重點，展示 Android 開發的新趨勢。",
+      "url": "https://github.com/byoutline/kickmaterial",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-ViewModelBinding",
+      "summary": "輕量函式庫，結合新的 Android Data Binding 與 Model-View-ViewModel 設計模式，加快 Android 應用程式開發。",
+      "url": "https://github.com/jakubkinst/Android-ViewModelBinding",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "anvil",
+      "summary": "Anvil 是深受 React 啟發的精簡函式庫，可在 Android 建立反應式 UI 元件。",
+      "url": "https://github.com/zserge/anvil",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "設定 RenderScript Support Library 並模糊化圖片",
+      "summary": "本影片示範如何將 RenderScript Support Library 加入 Android 專案，並用它有效率地模糊化圖片。",
+      "url": "https://www.youtube.com/watch?v=BRYqVIkCxkQ",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "準備好了嗎？MobileCamp 2016 即將登場",
+      "summary": "德國最大的行動技術 BarCamp 將在薩克森邦首府德勒斯登舉辦第 8 屆活動。5 月 21 至 22 日，最多將有 300 位開發者、創新者、早期採用者及使用者齊聚一堂交流知識。免費票券即將開放登記。",
+      "url": "http://mobilecamp.de",
+      "sponsored": false
+    }
+  ]
+}

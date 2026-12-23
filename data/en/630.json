@@ -1,0 +1,196 @@
+{
+  "number": 630,
+  "date": "2024-07-07",
+  "href": "/issues/issue-630",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Genius Scan SDK: a document scanner in your app",
+      "summary": "Embed a reliable document scanner with OCR in your app, enabling your customers to capture high-quality, legible documents that you can process effortlessly. Hundreds of companies and millions of users trust the Genius Scan technology. Supports Android, iOS, and cross-platform frameworks.",
+      "url": "https://geniusscansdk.com/?utm_source=android_weekly&utm_medium=referral&utm_campaign=android_weekly_2024_07_07",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Architecture related decisions in Android - Error handling and Monads",
+      "summary": "Zsolt Bertalan examines error handling and how it relates to monads.",
+      "url": "https://herrbert74.github.io/posts/architecture-related-decisions-error-handling-and-monads/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Date and Time Management in iOS with Kotlinx DateTime",
+      "summary": "Tom Sabel explores how to manage date and time functionalities using Kotlinx DateTime in iOS, offering clear, step-by-step instructions to ensure a smooth transition.",
+      "url": "https://medium.com/@tom.sabel/mastering-date-and-time-management-in-ios-with-kotlinx-datetime-a-step-by-step-guide-ba1fe3bc32fe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutine Essentials",
+      "summary": "Dave Leeds focuses on the most essential coroutine concepts you need to be productive with them in your day-to-day coding.",
+      "url": "https://typealias.com/start/kotlin-coroutines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines dispatchers",
+      "summary": "Kotlin Coroutines library offers an important functionality that lets us decide which thread (or pool of threads) a coroutine should be running on (starting and resuming). Marcin Moskała shows how this is done using dispatchers.",
+      "url": "https://kt.academy/article/cc-dispatchers",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin’s @Keep Annotation: Keeping Your Code Safe and Sound",
+      "summary": "Sandeep Kella looks into the magical world of Kotlin annotations, specifically the @Keep annotation.",
+      "url": "https://proandroiddev.com/kotlins-keep-annotation-keeping-your-code-safe-and-sound-cfbf4a4e9659",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Text in Jetpack Compose",
+      "summary": "Stefano Natali dives deep into exploring how HTML strings support empowers developers in Jetpack Compose.",
+      "url": "https://proandroiddev.com/mastering-text-in-jetpack-compose-e99dbf031aed",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Destructuring Declarations in Kotlin",
+      "summary": "Sandeep Kella dives into one of Kotlin’s coolest features: destructuring declarations.",
+      "url": "https://proandroiddev.com/destructuring-declarations-in-kotlin-b0dfc04b737a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improving video playback with ExoPlayer",
+      "summary": "Alexey Bykov shares practical tips, supported by production data, on how to improve playback from different perspectives and effectively use ExoPlayer in your Android app.",
+      "url": "https://proandroiddev.com/improving-video-playback-with-exoplayer-7ac55e9bd0af",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Security Rules Basics for Cloud Firestore",
+      "summary": "Aravind Chowdary shows how security rules allow you to write policies to define who has access to what in your database using an easy-to-learn language called CEL.",
+      "url": "https://medium.com/firebase-developers/firebase-firestore-security-rules-basics-cloud-firestore-978702628df6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Let's clarify some misconceptions around Android development",
+      "summary": "Yves Kalume debunks some myths around Android development and clears the air!",
+      "url": "https://yveskalume.dev/lets-clarify-some-misconceptions-around-android-development-these-days",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Which Map Transformation Should I Use?",
+      "summary": "Darryl Bayliss examines some map transformation functions available in Kotlin.",
+      "url": "https://darrylbayliss.net/which-map-transformation-should-i-use/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Declarative Gradle",
+      "summary": "Piotr Jagielski describes the vision for Gradle Build Tool to deliver an elegant and extensible declarative build language that allows developers to describe any kind of software in a clear and understandable way.",
+      "url": "https://blog.gradle.org/declarative-gradle",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring New Worlds of UI sharing using Compose Multiplatform",
+      "summary": "John O'Reilly updates the PeopleInSpace app to demonstrate the use of Compose Multiplatform.",
+      "url": "https://johnoreilly.dev/posts/exploring-compose_multiplatform_sharing_ios/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "fig",
+      "summary": "Use a Google sheet as remote config",
+      "url": "https://github.com/theapache64/fig",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dependency-guard",
+      "summary": "A Gradle plugin that guards against unintentional dependency changes.",
+      "url": "https://github.com/dropbox/dependency-guard",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "ImageVector Wizard Plugin for Android Studio",
+      "summary": "Supports creating Compose ImageVector files from SVG files, with an optional optimization feature",
+      "url": "https://plugins.jetbrains.com/plugin/24723-imagevector-wizard",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Unit & UI Testing With Compose Multiplatform",
+      "summary": "Philipp Lackner shows you how to Unit & UI Test With Compose Multiplatform!",
+      "url": "https://www.youtube.com/watch?v=tAMu-RPqkok",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fancy Test 'Todo' in Kotlin & Junit5",
+      "summary": "Sebastian Sellmair shows how to implementing a custom '@Todo' annotation for Junit5 in Kotlin.",
+      "url": "https://www.youtube.com/watch?v=o4g6vtosH4w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Set Up CI CD for Android Using GitHub Actions",
+      "summary": "Jov Mit's detailed tutorial for setting CI/CD for Android projects by using GitHub Actions.",
+      "url": "https://www.youtube.com/watch?v=Fh4UyfqeB4Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Remote Config with Google Sheets is Crazy!",
+      "summary": "Stevdza-San shows how to use the \"fig\" library along with a Google Sheet for a simple remote config setup.",
+      "url": "https://www.youtube.com/watch?v=E8X94pCJ2zs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Reinventing Ticket Sales with Pretix",
+      "summary": "Hadi Hariri and Sebastian Aigner chat with Raphael Michel, the founder of pretix, an open-source ticketing system.",
+      "url": "https://www.youtube.com/watch?v=uTV0wA_8Rdw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "A Singleton Twist Interview Question with Kotlin!",
+      "summary": "Charfaoui Younes solves an interview question about Singleton with Kotlin. He provides both the solution and common tips to communicate in the interview.",
+      "url": "https://www.youtube.com/watch?v=fdW2tc3dFu0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "I messed up: Repairing a bad 'initial commit' on your new GitHub repository",
+      "summary": "Sebastian Sellmair shows how one can use 'git commit-tree' to fixup a repository, producing a new 'initial commit'",
+      "url": "https://www.youtube.com/watch?v=YooS0QazlrQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Texts, dates, numbers, currencies, plurals, etc.",
+      "summary": "Karol Wrótniak dives into texts, plurals, dates, numbers, currencies, legal stuff and more aspects of internationalization.",
+      "url": "https://www.youtube.com/watch?v=TyxyLTtsc7Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Exploring Material3 Adaptive Layout",
+      "summary": "Code with the Italians as they sit down with Alex Vanyo and Ian Clifton, Android Developer Relations Engineers at Google, to explore the exciting capabilities of Material3 Adaptive Layout.",
+      "url": "https://www.youtube.com/watch?v=v6PuClhFfTc",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "number": 157,
+  "date": "2015-06-14",
+  "href": "/issues/issue-157",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Kiosk Mode：如何設定限制",
+      "summary": "作者分享為 Android 裝置開發 Kiosk Mode 應用程式的經驗，說明開發時容易踩的坑，以及常見問題的解法。",
+      "url": "http://cases.azoft.com/android-kiosk-mode-rules-restrictions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 技巧 #2：看懂語法",
+      "summary": "本文帶你讀懂 Gradle 的 Groovy 語法，看到複雜的 build.gradle 指令碼也能從容應對。",
+      "url": "http://trickyandroid.com/gradle-tip-2-understanding-syntax/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Dagger 2 實作相依性注入：API 篇",
+      "summary": "本系列介紹如何在 Android 上使用 Dagger 2 實作相依性注入。本篇深入說明 Dagger 2 的基礎概念，逐一介紹這套框架的完整 API。",
+      "url": "http://frogermcs.github.io/dependency-injection-with-dagger-2-the-api/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RxJava 簡化 Android 的 SQLite 操作",
+      "summary": "Cédric Beust 開始採用一個以 Rx 為基礎的簡單設計模式，讓開發者能用 RxJava 輕鬆管理資料庫存取。",
+      "url": "http://beust.com/weblog/2015/06/01/easy-sqlite-on-android-with-rxjava/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你可能不知道的 onResumeFragments",
+      "summary": "如果你使用 FragmentActivity 的任何子類別，原本打算在 onResume 執行 Fragment 交易，請改在 onResumeFragments 執行。",
+      "url": "http://www.randomlytyping.com/blog/2015/6/5/things-you-may-not-know-about-onresumefragments",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的 RxJava 入門（第 1 篇）",
+      "summary": "本文簡單介紹 RxJava，帶你了解它是什麼，以及它好用在哪裡。",
+      "url": "http://www.philosophicalhacker.com/2015/06/12/an-introduction-to-rxjava-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發第 III 篇：效能",
+      "summary": "Android 的效能與記憶體息息相關。整個系統的記憶體用量會影響所有處理程序的效能，而垃圾回收器也可能大幅影響執行時的效能。",
+      "url": "https://medium.com/google-developers/developing-for-android-iii-2efc140167fd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android GDE 評析 Design Support Library",
+      "summary": "Google IO 結束後，Android GDE 團隊聚在一起，交流對大會重要發表的看法。本文整理了討論重點。",
+      "url": "https://plus.google.com/+MichaelWolfson/posts/9HPGatnbtE4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "組合優於繼承：對 Activity 開發有何影響？",
+      "summary": "Josh Brown 分享如何運用沒有版面配置的 Fragment，組合出 UI 的實作。",
+      "url": "https://plus.google.com/+JoshBrown42/posts/FzNghPbKk2s",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Facebook Infer 開放原始碼：在發布前找出錯誤",
+      "summary": "靜態分析工具無須執行程式，就能自動掃描原始碼找出錯誤。Facebook 將自家的靜態分析工具 Infer 開放原始碼，這也是 Facebook 在發布行動應用程式前用來找出錯誤的工具。",
+      "url": "https://code.facebook.com/posts/1648953042007882",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Design Library 第 1 篇",
+      "summary": "Mark Allison 將在本系列重寫先前 Material 系列使用的 RSS Reader 應用程式，充分運用全新的 Design Support Library。",
+      "url": "http://blog.stylingandroid.com/design-library-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發提醒：修正 MultiDex 建置崩潰問題",
+      "summary": "Sebastiano Poggi 分享如何避免在建置時因使用 multidex 而耗盡記憶體。",
+      "url": "https://medium.com/sebs-top-tips/psa-fix-multidex-build-crashes-ae2b81bcf711",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "想找新的 Android 開發機會嗎？",
+      "summary": "在 Hired Marketplace 上，1 週內就能收到來自美國與英國各地頂尖科技公司的 5+ 份工作邀約。想了解更多？今天就上 Hired 看看！",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-q2_15-androidweeklyspons",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Floating Action Button 並不是糟糕的 UX 設計",
+      "summary": "上週的文章認為 FAB 是糟糕的 UX 設計，本篇提出不同看法。",
+      "url": "https://plus.google.com/+FaizM/posts/Qoa3uNCjx3i",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Flipboard 徵 Android 開發者",
+      "summary": "在 Flipboard，你會挑戰複雜問題、嘗試開源解決方案，並在鼓勵持續創新的環境中工作。你將與才華洋溢又風趣的團隊合作，發揮經驗，共同打造一款獨特又精美的應用程式。",
+      "url": "https://hire.jobvite.com/j?cj=osoZ0fwz&s=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-design-support-lib-sample",
+      "summary": "這個範例應用程式示範如何使用新的 Material 支援函式庫，實作多種 Material Design 模式。",
+      "url": "https://github.com/swissonid/android-design-support-lib-sample",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "掌握 Recycler View",
+      "summary": "Dave Smith 在 Droidcon Montreal 分享了 Recycler View 的運用技巧，這裡收錄演講影片與投影片。",
+      "url": "https://www.youtube.com/watch?v=-C5I1DAviJ8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "用 LINT 找出效能問題",
+      "summary": "如果有工具能掃描程式碼，在使用者發現之前就提醒你有什麼效能問題，該有多好？Android Studio 內建的 LINT 就能做到，還能幫你找出各種其他問題。",
+      "url": "https://www.youtube.com/watch?v=Z_huaXCsYyw&index=9&list=PLOU2XLYxmsIJDPXCTt5TLDu67271PruEk&linkId=14809723",
+      "sponsored": false
+    }
+  ]
+}

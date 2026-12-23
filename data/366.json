@@ -1,0 +1,182 @@
+{
+  "number": 366,
+  "date": "2019-06-16",
+  "href": "/issues/issue-366",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "加快 Android 專案的 Gradle 建置速度",
+      "summary": "專案建置時間過長可能降低生產力。Joshua de Guzman 整理了可直接套用的設定與技巧，幫你加快 Android 專案的 Gradle 建置速度。",
+      "url": "https://dev.to/joshuadeguzman/speed-up-your-android-project-s-gradle-builds-1366",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼你的類別多半不該實作 CoroutineScope",
+      "summary": "Rick Busarow 說明，除非類別本身就是 CoroutineScope 的新實作，而且設計上就打算讓人當作 CoroutineScope 使用，否則多半不該實作這個介面。",
+      "url": "https://proandroiddev.com/why-your-class-probably-shouldnt-implement-coroutinescope-eb34f722e510",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "值物件、服務物件與膠合程式碼",
+      "summary": "Jesse Wilson 學習物件導向程式設計時，曾苦於劃分類別的職責。他分享一個自己用來界定職責、成效不錯的方法。",
+      "url": "https://publicobject.com/2019/06/10/value-objects-service-objects-and-glue/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "想讓頂尖企業爭取你加入嗎？💰",
+      "summary": "去年行動工程師的需求成長了 15%。加入 Hired，省下找工作的時間。Wag!、Box、Grubhub 等公司會在一開始就列出薪資，爭取你加入。點一下就有機會找到下一份理想工作 ☝️☝️☝",
+      "url": "https://hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 的 Anko Layouts",
+      "summary": "用 XML 建立 UI 有些不便，而專為應用程式特定面向設計的語言又很吸引人，因此 Milivoje Kojadinovic 和團隊決定試用 Anko Layouts。",
+      "url": "https://tech.wayfair.com/2019/06/getting-the-most-out-of-xml-and-exploring-anko-layouts-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實作應用程式捷徑的捷徑",
+      "summary": "Zarah Dominguez 分享她在實作靜態應用程式捷徑時的一些有趣發現。",
+      "url": "https://zdominguez.com/2019/06/08/static-shortcuts.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AndroidX 的生物辨識",
+      "summary": "Mark Allison 發現 AndroidX 也提供 BiometricPrompt 的實作。他介紹這個版本，並將範例應用程式改為使用 AndroidX 版本。",
+      "url": "https://blog.stylingandroid.com/biometrics-androidx/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "有新版本可供更新",
+      "summary": "推出緊急修正時，你是否也希望能要求所有使用者更新？David González 示範如何用 Play Core 函式庫的 In-App Updates 做到這件事。",
+      "url": "https://medium.com/@malmstein/theres-a-new-update-available-75a2c5bda76e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式模組化的實戰心得",
+      "summary": "Jeron Mols 在系列第 5 篇分享多項應用程式模組化的實用技巧與訣竅。",
+      "url": "https://jeroenmols.com/blog/2019/06/12/modularizationtips/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "介紹 Kotlin 的 Helios 函式庫",
+      "summary": "Adrian Ramirez 介紹用來處理 JSON 的 Helios。它支援 Kotlin 的所有型別，包括可為 null 的型別與資料類別，也支援 UUID、BigDecimal 等少數 Java 型別，以及部分 Arrow 資料型別。",
+      "url": "https://www.47deg.com/blog/introducing-helios-for-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "軟體工程師給開發新手的 25 個建議",
+      "summary": "Ali Spittel 最常收到部落格讀者的提問是「你會給程式設計新手什麼建議？」於是她把自己的想法寫了下來。",
+      "url": "https://dev.to/aspittel/25-tips-for-new-developers-advice-from-a-mostly-self-taught-software-engineer-1ff1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 擴充函式維持鏈式呼叫",
+      "summary": "Kotlin 的擴充函式讓你能安全地為既有型別「新增」函式。因此在 Kotlin 中，即使不用 compose() 也能串接呼叫。",
+      "url": "https://blog.danlew.net/2019/06/10/never-break-the-chain/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 建立自訂 View",
+      "summary": "Mustafa Zukic 先說明什麼是自訂 View，再進入有趣的實作環節。",
+      "url": "https://www.rubicon-world.com/blog/2019/05/creating-custom-views-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何建立與測試應用程式更新監聽器",
+      "summary": "Jake Lee 說明如何註冊更新監聽器，並著重介紹如何測試自己的實作。",
+      "url": "https://blog.jakelee.co.uk/how-to-create-and-test-an-app-update-listener/#more-2546",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reactive Streams 與 Kotlin Flow",
+      "summary": "從頭設計 Kotlin Flow 時，團隊也趁機減少了 Reactive Streams 程式設計常見的樣板程式碼。Roman Elizarov 說明其實作方式。",
+      "url": "https://medium.com/@elizarov/reactive-streams-and-kotlin-flows-bfd12772cda4",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "Quora 的行動應用程式是數百萬名使用者分享與累積全球知識的重要平台。我們正在招募 Android 工程師，期待你既熱衷於打造使用者直接接觸的產品，也喜歡設計與實作抽象層，協助公司擴大行動開發規模。",
+      "url": "https://www.quora.com/careers/software_engineer_android?lever-origin=applied&lever-source%5B%5D=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "busuu 是全球最大的語言學習社群，使用者超過 9,000 萬。我們正快速擴張，尋找思路敏捷、能獨立作業的工程師，一起改進 Android 應用程式，讓使用者有更多互動方式，提升學習成效。",
+      "url": "https://grnh.se/93b627091",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發工程師",
+      "summary": "MYPINPAD 開發改變業界的支付與身分驗證解決方案。我們正在招募技術純熟的 Android 開發者，加入經驗豐富的小型團隊，開發並支援現有 MPP 產品。100% 使用 Kotlin。歡迎海外人才應徵，可考慮以長期顧問形式合作。",
+      "url": "https://mypinpad.com/careers/#android-developers",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "{Helios}",
+      "summary": "{Helios} 是以 Arrow 為基礎、專為 Kotlin 打造的純函數式 JSON 函式庫。",
+      "url": "https://47deg.github.io/helios/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "獨立研討會計畫",
+      "summary": "這項計畫希望提供籌辦與執行獨立研討會所需的一切。",
+      "url": "https://medium.com/independent-conferences-project",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-inline-logger",
+      "summary": "這個日誌工具運用 Kotlin 的 inline 類別與函式，讓日誌呼叫能延遲求值。",
+      "url": "https://github.com/michaelbull/kotlin-inline-logger",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 與 Emulator 轉向 64 位元版本",
+      "summary": "在 Project Marble 中，Android Studio 團隊致力於讓核心功能與操作流程更穩定。為了集中開發資源，未來將只支援 64 位元作業系統。",
+      "url": "https://android-developers.googleblog.com/2019/06/moving-android-studio-and-android.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 上用 Koin 實作依賴注入",
+      "summary": "Antonio Leiva 介紹可替代 Dagger 的 Koin，說明它如何運用 Kotlin 特性簡化依賴注入。",
+      "url": "https://youtu.be/fizzD_vCbIw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 談 Jetpack Compose",
+      "summary": "本集由 Tor 和 Romain 與 Chuck、Leland 一起聊聊 Jetpack Compose 的運作方式，以及背後的設計目標與構想。",
+      "url": "http://androidbackstage.blogspot.com/2019/06/episode-115-jetpack-compose.html",
+      "sponsored": false
+    }
+  ]
+}

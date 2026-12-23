@@ -1,0 +1,133 @@
+{
+  "number": 100,
+  "date": "2014-05-04",
+  "href": "/issues/issue-100",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "撰寫 adb 指令稿",
+      "summary": "meetme 團隊寫了一篇短文，介紹如何為 Android Debug Bridge（adb）撰寫指令稿。總有新東西可學。",
+      "url": "http://engineering.meetme.com/2014/04/android-debug-bridge-adb-command-scripting/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android 製作摺紙動畫",
+      "summary": "Alex Vasilkov 以 Facebook Paper 的 iOS 摺紙動畫為靈感，寫了一篇短文介紹如何實作這種效果。也別錯過 GitHub 上的程式碼儲存庫。",
+      "url": "http://cases.azoft.com/creating-paper-folding-animation-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Android 系統層級的圖形架構",
+      "summary": "想知道 SurfaceTexture 是什麼嗎？Andy McFadden 深入介紹 Android 系統層級的圖形架構，從底層細節說明 SurfaceView、TextureView 等 UI 元件的實作與行為，以及它們和 Canvas、OpenGL ES 的關係。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/2iETZVQwRdt",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bluetooth LE 系列第 4 篇",
+      "summary": "上一篇介紹了如何找到 SensorTag，這篇 Mark Allison 接著示範如何與它建立連線。",
+      "url": "http://blog.stylingandroid.com/archives/2436",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 android:ssp 有效率地篩選 Android Intent",
+      "summary": "Christopher Orr 發現，Android 4.4（API level 19）為篩選 Intent 的標籤新增了一組尚未列入文件的 XML 屬性。",
+      "url": "https://chris.orr.me.uk/android-ssp-data-intent-filter/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "正確使用 LayoutInflater",
+      "summary": "如果你曾在 Android 應用程式中這樣使用 LayoutInflater：inflater.inflate(R.layout.my_layout, null); 請務必讀下去。Dave Smith 會解釋這種寫法錯在哪裡。",
+      "url": "http://www.doubleencore.com/2013/05/layout-inflation-as-intended/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Android 線框圖套件（.sketch）",
+      "summary": "Rodrigo Soares 為 Android 設計的 Sketch 線框圖套件。很高興看到越來越多人採用 Sketch。",
+      "url": "https://dribbble.com/shots/1077766-Android-Wireframe-Kit-sketch",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Mirego 徵 Android 開發者",
+      "summary": "Mirego 打造世界級的行動解決方案，協助各行各業運用科技轉型。我們正在尋找熱情、真誠的 Android 開發者，一起打造出色的產品與使用者體驗。我們也供應午餐，還有啤酒時光 ;)",
+      "url": "http://life.mirego.com/en/available-positions",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Eventbase 徵 Android 行動開發者",
+      "summary": "Eventbase 成立於 2009 年，透過自家活動應用程式平台，為大小活動打造官方應用程式，包括 2010 年溫哥華奧運與 2012 年倫敦奧運。我們正在尋找具備 2+ 年 Android 與 3+ 年 Java 經驗的優秀 Android 開發者加入團隊。",
+      "url": "http://www.eventbase.com/about/jobs/290-android-mobile-application-developer-2",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Insteon 徵 Android 開發者",
+      "summary": "居家控制與物聯網已走進日常生活，不再是 DIY 玩家或富豪名流的專屬領域，而 INSTEON 正走在最前線。加入這支精實高效的跨領域團隊，把 INSTEON 體驗帶到 Android，一起讓業界眼前一亮！",
+      "url": "http://www.insteon.com/careers-android-developer.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android 非同步網路通訊與圖片載入",
+      "summary": "Koushik Dutta 更新了他開發的非同步圖片載入器，新版重構了不少程式碼。",
+      "url": "https://github.com/koush/ion",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "適用於 Java 的現代 I/O API",
+      "summary": "Okio 是新的函式庫，可補足 java.io 和 java.nio 的功能，讓資料的存取、儲存與處理更容易。",
+      "url": "https://github.com/square/okio",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ImageLayout",
+      "summary": "ManuelPeinado 更新了 ImageLayout。這個版面配置會依背景圖片排列子元件：以圖片座標指定各子元件的位置，再自動換算為螢幕座標。背景圖片會自動調整以填滿可用空間。",
+      "url": "https://github.com/ManuelPeinado/ImageLayout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FoldableLayout",
+      "summary": "用來實作摺疊動畫的 Android 元件。",
+      "url": "https://github.com/alexvasilkov/FoldableLayout",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Process Explorer for Android",
+      "summary": "Karim Yaghmour 介紹 Process Explorer for Android，可透過網頁查看 Android 的程序與 logcat 記錄。整個專案採用 Apache 授權。",
+      "url": "https://plus.google.com/+KarimYaghmour/posts/AiRhy3NuuYi",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 技巧：同時預覽多種裝置",
+      "summary": "想確認應用程式在各種螢幕尺寸上都好看嗎？Android Studio 的視覺化版面配置編輯器可同時預覽版面在不同尺寸裝置上的呈現效果。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/FJv7Pym2HtZ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Donn Felker 談 Android 開發實戰經驗",
+      "summary": "Donn Felker 分享兩款應用程式在免費排行榜上名列前茅超過三年的經驗。",
+      "url": "http://vimeo.com/92773940",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "謝謝大家！",
+      "summary": "哇，這是我們的第 100 期！2011 年創辦 Android Weekly 時，從沒想過能有今天的規模，而且我們還在成長。這一切都多虧了每一位訂戶，謝謝你們 :)",
+      "url": "http://androidweekly.net",
+      "sponsored": false
+    }
+  ]
+}

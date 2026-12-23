@@ -1,0 +1,217 @@
+{
+  "number": 213,
+  "date": "2016-07-10",
+  "href": "/issues/issue-213",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "簡化 Android 建置流程",
+      "summary": "好的建置流程讓每個人都更省力。執行測試與靜態程式碼分析，讓開發者更有信心也更安心。自動分享建置版本並清楚標示變更，也方便產品經理與 QA 掌握進度。",
+      "url": "https://medium.com/@jordanjoz/streamlining-eeros-android-build-process-6a870ef40a89#.hlqqstmnr",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 轉場動畫",
+      "summary": "Andrey Kulikov 分享幾種為應用程式加入有意義動畫的方法。",
+      "url": "https://medium.com/@andkulikov/animate-all-the-things-transitions-in-android-914af5477d50#.jlctdpkq0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "談談 Android 新推出的 ConstraintLayout",
+      "summary": "Wolfram Rittmeyer 分享他喜歡新版面配置 ConstraintLayout 與新編輯器的哪些地方。",
+      "url": "http://www.grokkingandroid.com/thoughts-on-constraintlayout-and-design-editor/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "最後的 HttpURLConnection",
+      "summary": "OkHttp 1.0 最初是 HttpURLConnection 的最佳化實作。最新的 OkHttp 3.4.0-RC1 解決了許多舊版本遺留的實作問題。",
+      "url": "https://publicobject.com/2016/07/03/the-last-httpurlconnection/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 自動化測試入門：第 2 篇",
+      "summary": "Rebecca Franks 在第 2 篇說明 Android 應用程式通常如何安排結構與設定，以便執行測試。",
+      "url": "https://riggaroo.co.za/automated-android-testing-part-2-setup/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入解析 Espresso Test Recorder",
+      "summary": "Philosophical Hacker 深入閱讀 Espresso Test Recorder 的原始碼，並在本文分享他的發現。",
+      "url": "http://www.philosophicalhacker.com/post/an-espresso-test-recorder-deep-dive/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "React Native 會終結原生開發嗎？",
+      "summary": "許多人認為 React Native 能讓程式碼寫一次就部署到各平台，有望加快應用程式開發。但它是你下一個專案的最佳選擇嗎？",
+      "url": "https://www.novoda.com/blog/is-it-the-end-of-native-development/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 動態消息的記憶體最佳化",
+      "summary": "Udi Cohen 介紹 Facebook 應用程式用來改善清單與資料載入的工具和技巧。",
+      "url": "https://code.facebook.com/posts/857070764436276/memory-optimization-for-feeds-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為物聯網開發的五個理由",
+      "summary": "物聯網（IoT）的概念很簡單：讓日常物品具備網路連線與感測器，能收集、傳送及接收資訊。這些無所不在的功能為何會影響 Android 開發者？",
+      "url": "https://www.novoda.com/blog/five-reasons-why-android-developers-should-start-developing-for-the-internet-of-things/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Data Binding：讓程式碼更有彈性",
+      "summary": "省去 findViewById 或許是很好的第一步，但樣板程式碼還是太多。Android Data Binding 能讓這些工作輕鬆許多。",
+      "url": "https://medium.com/google-developers/android-data-binding-adding-some-variability-1fe001b3abcc#.usmabanjv",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "圖片檔案裡藏了哪些資料？",
+      "summary": "Colt McAnlis 發現 Photoshop 匯出的一張 16x16 像素 PNG 圖片，檔案竟然大得不合理，於是決定一探究竟。",
+      "url": "https://medium.com/@duhroach/hidden-data-in-your-image-files-a68ad61081b8#.ur5y8bqn0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Nougat 對受信任憑證授權單位的調整",
+      "summary": "Google 在 Android Nougat 調整了處理受信任憑證授權單位（CA）的方式，以更安全的預設設定保護應用程式的網路流量。",
+      "url": "http://android-developers.blogspot.com/2016/07/changes-to-trusted-certificate.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "何時不適合使用 RxJava",
+      "summary": "經過一年，Thomas Nield 發現有幾種情況不一定適合採用反應式程式設計。",
+      "url": "http://tomstechnicalblog.blogspot.com/2016/07/when-not-to-use-rxjava.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout 系列第 6 篇",
+      "summary": "Mark Allison 在前幾篇說明了 ConstraintLayout 的基本原理，這次示範如何實際運用它，模擬 LinearLayout 的權重配置效果。",
+      "url": "https://blog.stylingandroid.com/constraintlayout-part-6/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "在 Google Play 拓展業務",
+      "summary": "下載開發者專用的 Playbook 應用程式，掌握最新功能與最佳實務，在 Google Play 上拓展應用程式或遊戲業務。",
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.secrets&utm_source=newsletter&utm_medium=email&utm_content=ad3&utm_campaign=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "PSPDFKit：知名企業信賴的 PDF SDK",
+      "summary": "這款業界領先的行動 PDF 函式庫提供流暢的 PDF 閱讀、註記與快速索引搜尋。把 PDF 需求交給我們，專心做好應用程式的特色。函式庫可依各種使用情境客製化，幾分鐘就能完成整合。來看看 Atlassian、Box、IBM 等企業為何信賴我們。",
+      "url": "https://pspdfkit.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "最輕鬆的求職方式",
+      "summary": "在 Hired，工作邀約會主動找上門。填妥個人資料，即可向平台上的 3,500+ 家公司應徵。有意聘用你的公司會主動聯絡，一開始就列明薪資與股權條件。今天就來試試。",
+      "url": "https://hired.com/?utm_source=newsletter&utm_medium=androidweekly&utm_term=cat-tech-android&utm_campaign=q2-16&utm_location=us&utm_content=easiest",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "什麼樣的轉場才好？",
+      "summary": "功能性動畫細膩且有明確、合理的用途。它能減輕認知負擔，避免使用者忽略畫面的變化，也讓人更容易記住元素之間的空間關係。動畫還能讓使用者介面活起來。",
+      "url": "https://uxplanet.org/functional-animation-in-ux-design-what-makes-a-good-transition-d6e7b4344e5e#.3aiqmq2at",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Microsoft 徵 Android 工程師",
+      "summary": "我們正在尋找有經驗的 Android 工程師，為數百萬人重新設計手機上的電子郵件與行事曆體驗。你將在舊金山或紐約加入 Outlook for Android 團隊，與伺服器及設計團隊一起打造最佳使用者體驗。",
+      "url": "https://aka.ms/d9nqhi",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FocusResize",
+      "summary": "透過捲動監聽器為 RecyclerView 加入自訂動畫。",
+      "url": "https://github.com/borjabravo10/FocusResize",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "featured",
+      "summary": "簡單而強大的 Android 組合式函式庫。Featured 能把 Activity 或 Fragment 的程式碼拆成彼此獨立、可測試且易於維護的功能。",
+      "url": "https://github.com/beworker/featured",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.2 Preview 5 開放下載",
+      "summary": "Android Tools 團隊剛在 Canary 頻道發布 Android Studio 2.2 Preview 5，修正了大量錯誤。",
+      "url": "http://tools.android.com/recent/androidstudio22preview5available?pli=1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Romain Guy 談最新的 ConstraintLayout alpha4",
+      "summary": "ConstraintLayout alpha4 隨 Studio 2.2 preview 5 推出，包含多項效能改善。",
+      "url": "https://twitter.com/romainguy/status/751509952431206400?s=03",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "擴大適用範圍的 Doze 模式",
+      "summary": "Marshmallow 引進的 Doze 模式在 Android Nougat 擴大了適用範圍。現在螢幕關閉不久後就會啟動，將網路存取與工作集中到定期維護時段處理。",
+      "url": "https://www.youtube.com/watch?v=HBPQZEU_ofg&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Medellín Android",
+      "summary": "Huyen 與 Android 開發者 Juan Felipe Alvarez 聊 Medellín 當地的 Android 社群，以及他如何與夥伴共同創辦 Medellín Android 聚會。",
+      "url": "https://www.youtube.com/watch?v=qzllyoCbF9w&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用機器人模式撰寫 Android 儀器測試",
+      "summary": "Jake 在這場演講說明如何運用 Kotlin 的語言特性，搭配所謂的機器人模式，寫出穩定、易讀又好維護的測試。",
+      "url": "https://realm.io/news/kau-jake-wharton-testing-robots/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gradle 3.0 搶先看",
+      "summary": "Hans Dockter 示範 Gradle 3.0 的各項新功能，包括預設啟用 Daemon、複合建置與效能改善。",
+      "url": "https://www.youtube.com/watch?v=mvBoIro4go4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Huyen Tue Dao 談自訂 View 與 ViewGroup",
+      "summary": "本集邀請 Trello 工程師、GDE、YouTuber、Caster IO 講師，也是 View 魔法師的 Huyen，暢談自訂 View 與 ViewGroup 的大小事。",
+      "url": "http://fragmentedpodcast.com/episodes/047/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 上打造簡單又安全的帳號系統",
+      "summary": "掌握幾個驗證流程的使用者體驗設計原則，就能讓操作輕鬆許多。Steven Soneff 從有效的 UI 設計技巧談到如何以開放標準實作安全的無密碼驗證。",
+      "url": "https://www.youtube.com/watch?v=4Dbko7ebrZA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "工業用 Android：即時資料視覺化",
+      "summary": "處理高取樣頻率的感測器資料時，傳統的程式設計方式很快就會碰到效能瓶頸。如何避免頻繁觸發垃圾回收？又能如何盡量將工作移出 UI 執行緒？",
+      "url": "https://www.youtube.com/watch?v=QGqzJjJAhBU&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

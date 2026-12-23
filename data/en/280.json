@@ -1,0 +1,210 @@
+{
+  "number": 280,
+  "date": "2017-10-22",
+  "href": "/issues/issue-280",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Smooth your migration to Kotlin",
+      "summary": "In this article, Fernando Cejas will bring up insights (and opinions) on how to introduce Kotlin into your existing Android Java codebase. All this material comes from his experiences and real facts.",
+      "url": "https://fernandocejas.com/2017/10/20/smooth-your-migration-to-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Thoughts on Clean Architecture",
+      "summary": "Mihaly Nagy introduces you to some of the concepts and practices that will help you achieve a clean architecture, from an Android developer’s perspective.",
+      "url": "https://android.jlelse.eu/thoughts-on-clean-architecture-b8449d9d02df",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why we are not cross-platform developers",
+      "summary": "Releasing your app for each and every platform sounds expensive— surely there must be a solution that cuts the cost of developing multiple apps, right?",
+      "url": "https://medium.com/@pixplicity/why-we-are-not-cross-platform-developers-fd7ef70e976d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Engineering NullAway",
+      "summary": "Uber’s Open Source tool for detecting NullPointerExceptions on Android.",
+      "url": "http://eng.uber.com/nullaway/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Free Mobile App Testing on Real Devices with Kobiton",
+      "summary": "Kobiton is a mobile device cloud that lets you test your mobile app on real Android devices. Manual, automation and DevOps testing. Video recordings and automatically generated activity logs help you track progress and resolve issues faster. Sign up for a free trial to start testing!",
+      "url": "http://www.kobiton.com/freetrial?utm_source=Android%20Weekly%2010.8%20Placement&utm_medium=Android%20Weekly%20Newsletter&utm_campaign=Android%20Weekly%2010.8%20Placement&utm_term=Video%20Recording&utm_content=Free%20Mobile%20App%20Testing",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing Concurrency in RxJava",
+      "summary": "Nick Cruz implements concurrent streams every now and then using RxJava. Here he dives into an example and tests whether or not it’s actually running concurrently.",
+      "url": "https://proandroiddev.com/testing-concurrency-in-rxjava-831804a9e526",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Kotlin’s “@Deprecated” Relieves Pain of Colossal Refactoring?",
+      "summary": "Kotlin's @Deprecated is far more powerful than Java's. Let Oleksii Fedorov show you why.",
+      "url": "https://hackernoon.com/how-kotlins-deprecated-relieves-pain-of-colossal-refactoring-8577545aaed",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Removing Logic from Your Views with BindingAdapters",
+      "summary": "One of the things that’s great about MVVM is the lack of the boilerplate that you have to deal with. Donn Felker shares some examples.",
+      "url": "http://www.donnfelker.com/android-mvvm-with-databinding-removing-logic-from-your-views-with-bindingadapters/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing your Room DAO classes",
+      "summary": "Joe Birch talks about how we can write tests for our DAO classes when we’re using Room for our Database layer in our application.",
+      "url": "https://medium.com/exploring-android/android-architecture-components-testing-your-room-dao-classes-e06e1c9a1535",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Odd things to look out for when converting code to Kotlin",
+      "summary": "Here are a few interesting tidbits and errors that Gabor Varadi found while converting a larger existing codebase to Kotlin.",
+      "url": "https://medium.com/@Zhuinden/odd-things-to-look-out-for-when-converting-code-to-kotlin-a00b6239828c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing Android Apps with Pseudolocalization",
+      "summary": "Learn how to avoid UX issues, like truncated texts or undersized content space, in applications. Karol Wrótniak shows how to use pseudolocalization.",
+      "url": "https://www.thedroidsonroids.com/blog/testing-android-apps-pseudolocalization",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting rid of boilerplate with Kotlin Android Extensions",
+      "summary": "Andras Kindler shows how to reduce boilerplate code using Kotlin Android Extensions.",
+      "url": "https://www.kotlindevelopment.com/kotlin_android_extensions_eliminate_findviewbyid/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Open-sourcing RacerD: Fast static race detection at scale",
+      "summary": "Introducing RacerD, Facebook's new open source race detector searches for data races in Java programs, and it does this by employs symbolic reasoning to cover many paths through an app, quickly.",
+      "url": "https://code.facebook.com/posts/293371094514305",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting rid of boilerplate with Kotlin Android Extensions",
+      "summary": "In this article Andreas Kindler walks you through the magic of leveraging the Kotlin Android Extensions to clean up verbose and unnecessary code.",
+      "url": "https://www.kotlindevelopment.com/kotlin_android_extensions_eliminate_findviewbyid/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin, you’ve broken my heart!",
+      "summary": "Nice journey by Krzychu Kosobudzki about using platform dependent code. Interesting Kotlin caveat.",
+      "url": "https://medium.com/@krzychukosobudzki/kotlin-youve-broken-my-heart-ea0e8f991b70",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place A Sponsored Post",
+      "summary": "Reach more than 60k Android developers and Android development enthusiasts with a sponsored post on Android Weekly.",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Badoo, the world's biggest dating app, is seeking Android Developers to join our highly experienced team, owning delivery of features to delight our 360 million global users! (team.badoo.com)",
+      "url": "https://goo.gl/4f2A3X",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Lead Android Developer (m/f)",
+      "summary": "The COBI Software Team is looking for a hands-on Lead Android Developer (or a Senior Android Developer who wants to grow into a Lead role) who is hungry to take on responsibility at our rapidly growing start-up.",
+      "url": "https://cobi.bike/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Join troido, one of the oldest Android software houses in Europe and the people behind droidcon Amsterdam and droidcon Zagreb. We work only 4 days a week and use the Friday for learning new things. Our projects are awesome and involve some cool technologies like block chain, big data, IoT and more.",
+      "url": "http://troido.de/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Mobile Engineer",
+      "summary": "We want people to be able to blog and manage their site or shop wherever they are on their iOS and Android devices, taking advantage of the things that make our mobile devices our most important ones such as media and notifications.",
+      "url": "https://automattic.com/work-with-us/mobile-engineer/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Ribble",
+      "summary": "Simple Dribbble Client using Dribbble API, fully written in Kotlin. Lots of goodies in there since it uses a lot of great libraries like Dagger 2, RxJava 2, RxAndroid 2, Room for ORM and many more.",
+      "url": "https://github.com/armcha/Ribble",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ok-gradle",
+      "summary": "IntelliJ/Android Studio Plugin for searching artifacts ids of popular Java libraries.",
+      "url": "https://github.com/scana/ok-gradle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "actions-on-google-kotlin",
+      "summary": "This is an unofficial port of the official Node.js Actions on Google SDK to Kotlin. This can also be used from Java and any JVM language.",
+      "url": "https://github.com/TicketmasterMobileStudio/actions-on-google-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.2 Beta2 is out",
+      "summary": "JetBrains announces the second Beta release for Kotlin 1.2.",
+      "url": "https://blog.jetbrains.com/kotlin/2017/10/kotlin-1-2-beta2-is-out/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.0 RC 2 now available",
+      "summary": "Android Studio 3.0 RC 2 is now available in the Canary, Dev, and Beta channels",
+      "url": "https://androidstudio.googleblog.com/2017/10/android-studio-30-rc-2-now-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Emulator 26.2.0 canary with Quick Boot",
+      "summary": "This is the first release to include the new Quick Boot feature, which makes the Android Emulator start up much faster based on a snapshot of your previous AVD instance.",
+      "url": "https://androidstudio.googleblog.com/2017/10/android-emulator-2620-canary-with-quick.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Architecture Components",
+      "summary": "All major artifacts (except Paging) are now 1.0.0-rc1.",
+      "url": "https://developer.android.com/topic/libraries/architecture/release-notes.html#release_candidate_-_october_18_2017",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon Berlin 2017",
+      "summary": "A playlist of all the sessions from droidcon Berlin 2017.",
+      "url": "https://www.youtube.com/playlist?list=PL9Pfzam3fFddDjRJyE1UU3CuAdfGwGYeB",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Remote Dev - Huyen Tue Dao",
+      "summary": "In this second episode of the new podcast The Remote Dev, Joe Birch & David González chat with Huyen Tue Dao from Trello.",
+      "url": "https://soundcloud.com/the-remote-dev/the-remote-dev-huyen-tue-dao",
+      "sponsored": false
+    }
+  ]
+}

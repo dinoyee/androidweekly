@@ -1,0 +1,217 @@
+{
+  "number": 198,
+  "date": "2016-03-27",
+  "href": "/issues/issue-198",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Design Support Library 實作底部面板",
+      "summary": "Design Support Library 持續改進，從 23.2 版起支援底部面板。本文示範如何在自己的 App 中輕鬆實作這種設計模式。",
+      "url": "http://code.tutsplus.com/articles/how-to-use-bottom-sheets-with-the-design-support-library--cms-26031",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 執行緒註解的侷限",
+      "summary": "Android 推出 @UiThread、@WorkerThread 等執行緒註解時，Michael Comella 相當期待。用了好幾個月後，他發現效果不如預期，於是決定找出原因。",
+      "url": "http://mcomella.xyz/blog/2016/thread-annotations.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AutoValue 擴充功能",
+      "summary": "Google 的 AutoValue 函式庫能產生程式碼，讓你在 Java 中輕鬆定義值型別。即將推出的版本還加入了強大的擴充功能。這場演講介紹其運作方式、適用於 Android 的實用擴充套件，以及自行開發套件的訣竅。",
+      "url": "http://jakewharton.com/presentation/2016-03-08-ny-android-meetup/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "向量圖終於人人可用",
+      "summary": "這是不定期探討 Android 對 VectorDrawable 支援現況的系列第 3 篇。Google 推出的 Android Support Library 23.2 包含眾人期待已久的 VectorDrawableCompat。",
+      "url": "https://blog.stylingandroid.com/vectors-for-all-finally/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "5 種鮮為人知會卡住主執行緒的情況",
+      "summary": "一般來說，方法呼叫若讓主執行緒卡住 16*N 毫秒，就會掉 N 個影格。本文將這類方法稱為「阻塞方法」，先看一個實例，再探討 5 種較少人知道、可能卡住主執行緒的情況。",
+      "url": "http://blog.nimbledroid.com/2016/03/21/ways-to-hang-main-thread.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SoundCloud 將 Android 函式庫 LightCycle 開源",
+      "summary": "SoundCloud 近日將 Android 函式庫 LightCycle 開源。它能將邏輯從 Activity 和 Fragment 類別中拆出，分成稱為 LightCycles 的小型獨立元件。",
+      "url": "https://developers.soundcloud.com/blog/Open-sourcing-LightCycle-for-Android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Felipe Lima 談 Airbnb 的 Android 團隊如何導入 RxJava",
+      "summary": "這場演講分享 Airbnb 採用新程式設計典範與技術的動機、實作難題和經驗，也透過正式環境的程式碼，比較命令式與反應式寫法各自的優點和限制。",
+      "url": "https://realm.io/news/kau-felipe-lima-adopting-rxjava-airbnb-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "最初的 5 年",
+      "summary": "Mark Allison 每週撰寫深度文章，與大家分享 Android 知識。歡迎到 Twitter、G+ 或這篇文章留言向他道謝。趁他還有空檔，快找他合作！",
+      "url": "https://blog.stylingandroid.com/the-first-five-years/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 的 Subject 有哪些問題？",
+      "summary": "Subject 同時是 Observable 和 Observer。有些功能看似方便，卻很容易讓人寫出反模式。Thomas Nield 整理了幾個可能遇到的問題。",
+      "url": "http://tomstechnicalblog.blogspot.com/2016/03/rxjava-problem-with-subjects.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "進階 RxJava：自訂反應式基礎型別",
+      "summary": "不時有人想定義自己的反應式型別。RxJava 的 Observable 已提供許多方法，也能透過 lift()、extend() 和 compose() 擴充，但有時你會希望它多個 xyz() 運算子，或希望某些呼叫鏈禁止呼叫 uvw()。",
+      "url": "http://akarnokd.blogspot.com/2016/03/writing-custom-reactive-base-type.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild：全球首個行動 App 迭代開發平台",
+      "summary": "Buddybuild 是行動 App 持續整合與部署平台，幾分鐘就能設定完成。透過 SDK，你可以輕鬆即時取得使用者意見與當機報告。省下拼湊、維護各種建置、部署、當機回報與意見回饋系統的工夫，專心打造大家喜愛的 App！",
+      "url": "https://www.buddybuild.com/?ref=androidweekly0328",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired：Android 開發者求職平台",
+      "summary": "Android 開發者正搶手，何不讓公司主動找你？在 Hired，只要申請 1 次，就能收到 Uber、Stripe、Facebook 等公司提供的 5+ 份工作邀約。現在加入 Hired，找到工作還可獲得 1k 獎金！",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "行動 App 設計：吸引使用者並提高轉換率",
+      "summary": "在競爭激烈的市場中，App 如何吸引新客、培養忠誠度並提供價值？靠的是出色的設計，讓人用起來愉快。",
+      "url": "https://www.thinkwithgoogle.com/collections/principles-of-mobile-app-design-engage-users-and-drive-conversions.html",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "搭配使用 Keyline Pushing 與 Layout Bound",
+      "summary": "Taylor Ling 常被問到如何從設計角度檢視 App，尤其是版面配置、對齊和基準線。本文分享他使用的工具與技巧。",
+      "url": "http://androiduiux.com/2016/03/23/designprotip-keyline-pushing-app-layout-bound/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "動態設計是 UI 的未來",
+      "summary": "動態設計為何受到關注？它為何重要？動態能說故事。App 裡的互動都有先後順序，動態能引導使用者理解每次按下按鈕或切換畫面後，接著會發生什麼事。",
+      "url": "https://blog.prototypr.io/motion-design-is-the-future-of-ui-fc83ce55c02f#.j9nd6n6yl",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Android 的底部分頁",
+      "summary": "Android 原本就有將分頁放在 App 頂端的設計模式。改放到底部有兩個明顯的理由：在大螢幕手機上，手指通常更容易碰到底部，也能讓畫面在視覺上更平衡。",
+      "url": "http://blog.iangclifton.com/2016/03/19/bottom-tabs-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "行動 UX 設計：底部導覽",
+      "summary": "Nick Babich 認為，應把頂層操作與常用操作放在畫面底部，讓使用者單手操作時，只用拇指也能輕鬆點到。",
+      "url": "https://uxplanet.org/perfect-bottom-navigation-for-mobile-app-effabbb98c0f#.z9wpqrtwa",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "微互動：出色 App 設計的祕訣",
+      "summary": "最好的產品在功能與細節上都下足功夫。功能吸引使用者，細節讓他們留下，也讓 App 從競爭對手中脫穎而出。",
+      "url": "https://uxplanet.org/microinteractions-the-secret-to-great-app-design-4cfe70fbaccf#.8ji3xgx27",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "行動 App 開發者",
+      "summary": "Khan Academy 致力讓任何人在任何地方都能免費接受世界級教育。到 http://khan.co/ka_stories 看看你能帶來什麼改變，再加入我們，用 RxJava、Dagger、Retrofit 等最新 Android 技術打造 App，提供免費、優質的學習內容。",
+      "url": "http://grnh.se/2cmief",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Censio 正在塑造互聯世界的未來，並在過程中挽救生命。我們的資料科學家與工程師運用先進的智慧型手機感測技術、大數據及資料分析，提升行車安全，也重新定義保險的定價與提供方式。",
+      "url": "http://grnh.se/xejy3w",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 行動工程師",
+      "summary": "Rally Health, Inc. 是數位健康公司，協助個人與雇主重新思考如何讓人們參與健康管理，讓每個人都能更輕鬆地掌握自己的健康。我們正在招募 Android 團隊成員！",
+      "url": "http://grnh.se/nam4o0",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Yelp 幫助全球消費者找到各地的優質商家。我們招募各種資歷的 Android 開發者，歡迎樂於為數百萬人打造愉快使用體驗、主動為產品負責的你加入。",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Lightcycle",
+      "summary": "LightCycle 是 Android 函式庫，能將邏輯從 Activity 和 Fragment 類別中拆出，分成稱為 LightCycles 的小型獨立元件。",
+      "url": "https://github.com/soundcloud/lightcycle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MaterialColorsApp",
+      "summary": "Roman Nurik 製作的實用 Mac 小工具，讓你快速取用 Material Design 標準色盤。",
+      "url": "https://github.com/romannurik/MaterialColorsApp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LandscapeVideoCamera",
+      "summary": "功能強大的自訂 Android 相機，可細部控制影片畫質與檔案大小，並限定以橫向錄影。",
+      "url": "https://github.com/JeroenMols/LandscapeVideoCamera",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Experiments I/O Challenge",
+      "summary": "和 Google 一起用程式碼展現創意！即日起至 4 月 13 日提交你的 Android Experiment，就有機會帶著作品一起前進 Google I/O 2016！",
+      "url": "https://www.androidexperiments.com/challenge",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Fragmented Podcast 近況：T 恤來了！",
+      "summary": "Fragmented 限量版 T 恤登場。",
+      "url": "http://fragmentedpodcast.com/misc/sol2/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.1 Preview 4 開放下載",
+      "summary": "Google 已在 Canary 頻道推出 Android Studio 2.1 Preview 4，這個版本修正了更多 Instant Run 錯誤。",
+      "url": "http://tools.android.com/recent/androidstudio21preview4available",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Google 推出 Accessibility Scanner",
+      "summary": "新的 Accessibility Scanner 能檢查 App 的潛在無障礙問題，並找出可改善之處。可至 Play Store 免費下載，目前似乎僅支援 Android 6.0 裝置。",
+      "url": "http://www.androidpolice.com/2016/03/23/googles-new-accessibility-scanner-helps-developers-check-their-apps-for-accessibility-issues/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Sympli 的 Max Ignatyev 聊設計",
+      "summary": "本週 Liam Spradlin 訪問了 Sympli.io 創辦人 Max Ignatyev。Sympli.io 能串接 Photoshop、Sketch 等應用程式與 Android Studio、X Code 等 IDE，讓開發者與設計師更容易協作。",
+      "url": "http://www.designnotes.fm/all/with-max-ignatyev-of-sympli",
+      "sponsored": false
+    }
+  ]
+}

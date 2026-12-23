@@ -1,0 +1,168 @@
+{
+  "number": 682,
+  "date": "2025-07-06",
+  "href": "/issues/issue-682",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🚀 用自動化 QA 加快 Android 應用程式發布",
+      "summary": "Android 手動測試耗時、零散，結果也不穩定。測試裝置不夠多樣，重大錯誤就容易漏網。QA Wolf 在幾週內即可達到 80% 的自動化測試覆蓋率，採用高擬真 Android 模擬器，完整支援手勢、感測器與視覺測試。測試 100% 平行執行，沒有偶發性失敗，讓你更快、更有信心地發布。立即預約展示。",
+      "url": "https://www.qawolf.com/?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=ACQ_All_Demo_Conversions__NewsletterAudience_-_Newsletter_FasterAndroidAppReleases_20250622-None_Experiment-FALSE&utm_term=cta-ScheduleADemo&utm_content=FasterAndroidAppReleases_ScheduleADemo_None_Headline%3AFasterAndroidAppReleasesWithAutomatedQA____Newsletter-PrimaryPlacement_20250622_v1_",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Alarmee 在 KMP 中排程本機通知與推播通知",
+      "summary": "Vivien Mahé 介紹 KMP 函式庫 Alarmee，透過同一套共用 API，就能在 Android 和 iOS 上排程本機通知與推播通知。",
+      "url": "https://vivienmahe.medium.com/alarmee-schedule-local-and-push-notifications-in-kmp-44ea47972ae7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我如何將 Android 應用程式從 15MB 縮到 2MB 以下",
+      "summary": "Mubarak Basha 替換 osmdroid，以 R8/ProGuard 搭配資源縮減，並將圖片素材轉為 WebP，讓應用程式從 15 MB 縮至 1.7 MB。",
+      "url": "https://mubaraknative.medium.com/how-i-optimize-my-android-app-from-15mb-to-under-2mb-2612c759362a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 測試夾具的支援現況",
+      "summary": "Andrzej Zabost 指出，AGP 8.5 可透過實驗性旗標啟用 Android 測試夾具的 Kotlin 支援。雖然相關文件有限，共用測試工具的設定已更容易。",
+      "url": "https://brightinventions.pl/blog/current-test-fixtures-support-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow 運算子速查表",
+      "summary": "Omar 以 Android 協同程式的實際案例整理 Kotlin Flow 運算子速查表，涵蓋轉換、攤平、組合、緩衝與錯誤處理等常用操作。",
+      "url": "https://omaroid.medium.com/the-kotlin-flow-operator-cheat-sheet-01a4cf8978a2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Jetpack Compose 文字元件：Composable 的內部運作",
+      "summary": "Richa Sharma 解析 Compose 如何透過編譯器產生的參數、slot table、位元遮罩檢查，以及直接在 Canvas 上繪製，來最佳化 Text()。",
+      "url": "https://sharmaricha7724.medium.com/deep-dive-into-jetpack-compose-text-views-the-secret-life-of-composable-dea4b12bd725",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "當 Kotlin object 不再是單例",
+      "summary": "Anatolii Frolov 指出，Gson 等函式庫在反序列化時可能建立額外的 Kotlin object 執行個體，因此需要自訂轉接器才能維持單例行為。",
+      "url": "https://proandroiddev.com/when-kotlin-object-stops-being-a-singleton-604a3354e4ec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造 Compose Multiplatform 應用程式：第 3 篇",
+      "summary": "Domen Lanišnik 在 Compose Multiplatform 新聞應用程式中，以 SQLDelight 實作離線快取，並加入重試邏輯來處理錯誤。",
+      "url": "https://proandroiddev.com/building-a-space-flight-news-app-with-compose-multiplatform-for-android-ios-and-desktop-part-3-1efe6545f885",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中管理跨畫面的導覽狀態",
+      "summary": "Dmitry Glazunov 說明如何運用 ViewModel、SavedStateHandle、CompositionLocal、rememberSaveable，以及 Navigation 3 的 rememberNavBackStack，在畫面導覽與裝置設定變更時妥善管理狀態。",
+      "url": "https://proandroiddev.com/managing-state-across-navigation-in-jetpack-compose-7ff5a9f49864",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遷移至 Jetpack Compose Navigation 3",
+      "summary": "Stefano Natali 說明遷移至 Nav3 的做法，包括以 NavKey 定義畫面類型、自行管理返回堆疊、使用 NavDisplay，以及在導覽動作中直接操作返回堆疊。",
+      "url": "https://proandroiddev.com/migrating-to-navigation-3-in-jetpack-compose-34b0389a9aea",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Firebase Studio：一站式產品開發工具組",
+      "summary": "Abhishek Doshi 介紹以 VS Code 為基礎的 AI 開發工作區 Firebase Studio，示範如何在瀏覽器中透過 Gemini 簡化全端應用程式的開發與部署。",
+      "url": "https://medium.com/google-developer-experts/firebase-studio-fa51e6ad6116",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別在 Kotlin Gradle DSL 中使用型別安全的專案存取器",
+      "summary": "Zac Sweers 提醒，在 Kotlin Gradle DSL 中使用型別安全的專案存取器，可能因 ABI 變更導致增量建置失效，建議停用以改善建置效能。",
+      "url": "https://www.zacsweers.dev/dont-use-type-safe-project-accessors-with-kotlin-gradle-dsl/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "消失的底部面板預覽",
+      "summary": "Saurabh Arora 示範如何使用 rememberStandardBottomSheetState，讓強制回應式底部面板在預覽中顯示，解決 Jetpack Compose 截圖測試看不到面板的問題。",
+      "url": "https://saurabharora.dev/posts/curious-case-of-missing-bottom-sheet-previews/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "alarmee",
+      "summary": "Kotlin/Compose Multiplatform 函式庫，可在 Android 和 iOS 上排程鬧鐘、顯示本機通知及處理推播通知。",
+      "url": "https://github.com/Tweener/alarmee",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 拉丁美洲 Indie Games Fund 邁入第 4 年",
+      "summary": "Google 宣布在拉丁美洲推出總額 $2M 的 Indie Games Fund，資助 10 家工作室，每家可獲 $150K–$200K。申請至 2025 年 7 月 31 日截止，7 月 15 日前送件者優先。",
+      "url": "https://android-developers.googleblog.com/2025/07/google-plays-indie-games-fund-latin-america-returns-2025.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "迎接 Play Games Services 帶來的新一代遊戲體驗",
+      "summary": "Google 推出 Play Games Services v2，改進成就、推廣活動與無縫登入體驗，並加入 AI 虛擬化身，呼籲開發者在 2026 年 5 月前完成遷移。",
+      "url": "https://android-developers.googleblog.com/2025/06/get-ready-for-next-generation-gameplay-play-games-services.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Embedded Layout Inspector：Jetpack Compose 技巧",
+      "summary": "本教學示範如何在 Android Studio 開啟 Embedded Layout Inspector，操作 Component Tree 與 Attributes Panel，並善用 Deep Inspect 等工具。",
+      "url": "https://www.youtube.com/watch?v=HxCHwExm9rM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 上讓 FFmpeg-Kit 支援 16 KB 分頁大小*🚀",
+      "summary": "Agam Koradiya 詳解如何建置並整合支援 16 KB 分頁的 FFmpeg-Kit .aar，以符合 Google Play 對 Android 15+ 的分頁大小要求。",
+      "url": "https://proandroiddev.com/ffmpeg-kit-16-kb-page-size-in-android-d522adc5efa2",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "2025 年 6 月 Firebase 更新：SDK、CLI、Firebase Crashlytics 等",
+      "summary": "跟著 Cynthia 掌握 Firebase 在 2025 年 6 月推出的新功能，包括測試應用程式的新方法、Firebase Crashlytics，以及 CLI 和 SDK 更新。",
+      "url": "https://www.youtube.com/watch?v=0c8pKtWObDY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 開發者直播：耦合與內聚",
+      "summary": "Jov Mit 在直播中撰寫程式碼，探討架構、規則與原則，以及耦合與內聚。",
+      "url": "https://www.youtube.com/watch?v=JNGPZezLpdU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "新版穩定版 Android Studio、Firebender AI 等消息：2025 年 7 月 Android 新聞",
+      "summary": "Philipp Lackner 整理 6 月 Android 與 KMP 最值得關注的變動。",
+      "url": "https://www.youtube.com/watch?v=R08ggLxcNVY",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "2025 年用 LLM 開發軟體的實況",
+      "summary": "AI 新創與大型科技公司的開發者如何使用 AI 工具？他們怎麼看這些工具？本文綜覽 Anthropic、Google、Amazon 等公司的工具使用現況。",
+      "url": "https://newsletter.pragmaticengineer.com/p/software-engineering-with-llms-in-2025",
+      "sponsored": false
+    }
+  ]
+}

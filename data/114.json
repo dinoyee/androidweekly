@@ -1,0 +1,175 @@
+{
+  "number": 114,
+  "date": "2014-08-10",
+  "href": "/issues/issue-114",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的剖面導向程式設計",
+      "summary": "剖面導向程式設計將程式邏輯拆成多個「關注點」，每個關注點涵蓋一組緊密相關的功能。本文深入探討如何在 Android 上實作。",
+      "url": "http://fernandocejas.com/2014/08/03/aspect-oriented-programming-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 裝置上遠端執行程式碼",
+      "summary": "Bromium 團隊以長文探討如何利用 addJavascriptInterface API 漏洞。",
+      "url": "http://labs.bromium.com/2014/07/31/remote-code-execution-on-android-devices/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Gradle 與資源資料夾建立建置變體",
+      "summary": "本文示範如何用 Gradle 建立建置變體。以顏色區分版本的例子雖然有點冷門，卻能說明整個流程。你可以建立開發、預備上線與正式版本，分別連到對應的後端。",
+      "url": "http://ptrprograms.blogspot.de/2014/08/build-variations-using-gradle-and.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Wear 安裝與設定",
+      "summary": "本教學說明如何設定 Android Wear 開發環境。",
+      "url": "http://www.technotalkative.com/android-wear-part-1-installation-setup/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Wear 的 Hello World",
+      "summary": "Android Wear 開發系列第 2 篇，帶你寫一個簡單的「Hello World」。",
+      "url": "http://www.technotalkative.com/android-wear-part-2-hello-world/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Face Cropper",
+      "summary": "Android Face Cropper 是個小型 UI 工具，方便使用者裁切出好看的個人頭像。",
+      "url": "http://lafosca.cat/android-face-cropper/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android L 的浮動操作按鈕",
+      "summary": "Big Nerd Ranch 示範如何建立浮動操作按鈕。",
+      "url": "http://www.bignerdranch.com/blog/floating-action-buttons-in-android-l/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 AndroidTV 開發媒體應用程式",
+      "summary": "本教學示範如何為 AndroidTV 建立媒體應用程式。",
+      "url": "http://ptrprograms.blogspot.com/2014/07/creating-media-app-for-androidtv.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "漣漪效果（第 2 篇）",
+      "summary": "Mark Allison 在系列第 2 篇探討如何控制 Ripple drawable 的外觀。",
+      "url": "http://blog.stylingandroid.com/archives/2726",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "UI 設計模式：為什麼要協助使用者達成目標",
+      "summary": "Juhani Lehtimaki 以自己用過的一款應用程式為反例。它連使用者的基本目標都沒掌握，正好說明設計一味著重功能、忽略使用者目標會造成哪些問題。",
+      "url": "http://www.androiduipatterns.com/2014/08/on-importance-of-supporting-user-goals.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "只需應徵一次，就有 5-15 個 Android 開發職缺邀約！",
+      "summary": "每週有超過 1,000 家公司在 Hired 爭取資深 Android 開發者。從新創到上市公司，你都能收到多個不同的工作邀約，一開始就知道薪資和股權數字。零風險，只有收穫。今天就加入！",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-july21_14-androidw_jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "農業科技遠端開發職缺",
+      "summary": "我們正在找 Android 開發者，一起徹底解決國際農業面臨的實務難題。這是難得的機會，能在起步階段就加入頂尖團隊，一起執行已驗證可行的計畫。（kevin@onfarminnovations.com）",
+      "url": "http://www.onfarminnovations.com",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "加入 SeatGeek 開發 Android 應用程式",
+      "summary": "現在開發票務應用程式很有意思。行動購票的體驗就像四年前的照片分享一樣糟，而我們正在改變這件事。加入我們，一起翻新購票和尋找活動的體驗，也享受開發的樂趣。",
+      "url": "http://seatgeek.theresumator.com/apply/S7Xj3S/Android-Developer.html?source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FillingEffect",
+      "summary": "漂亮的進度指示效果。",
+      "url": "https://github.com/fedestyla/FillingEffect",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MPAndroidChart",
+      "summary": "Android 圖表函式庫，支援 LineChart、BarChart2D、BarChart3D、PieChart 和 ScatterChart，每種圖表都有多種樣式。",
+      "url": "https://github.com/PhilJay/MPAndroidChart",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WilliamChart",
+      "summary": "另一個圖表函式庫，提供 LineChartView 和 BarChartView。功能看來還沒有 MPAndroidChart 齊全，兩邊的開發者或許可以合作。",
+      "url": "https://github.com/diogobernardino/WilliamChart",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "QMBForm",
+      "summary": "用來建立簡單 Android 表單的函式庫。QMBForm 的靈感來自 iOS 上的 XMLForm。",
+      "url": "https://github.com/quemb/QMBForm",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidGradleSignPlugin",
+      "summary": "在建置 Android 發行版時提示輸入 keystore 密碼的 Gradle 外掛程式。",
+      "url": "https://github.com/alexvasilkov/AndroidGradleSignPlugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "fb Android Dagger",
+      "summary": "這組輔助類別讓你在 Applications、Activities、Fragments、BroadcastReceivers 和 Services 等 Android 元件中使用 Square 的 Dagger。",
+      "url": "https://github.com/adennie/fb-android-dagger",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "支援 @AutoValue 的 Gson TypeAdapterFactory",
+      "summary": "這個 Gson TypeAdapterFactory 可序列化 @AutoValue 型別，採用 Apache 2 授權。",
+      "url": "https://gist.github.com/JakeWharton/0d67d01badcee0ae7bc9",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Amphitheatre",
+      "summary": "Amphitheatre 是一款 Android TV 應用程式，可連到網路共享資料夾、整理影片，並將影片提供給任何支援 Android 的媒體播放器。",
+      "url": "https://github.com/jerrellmardis/Amphitheatre",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Eclipse 的 ADT Plugin 23.0.3 與 Android Studio 0.8.6 發布",
+      "summary": "Google 剛發布 ADT 23.0.3 和 Android Studio 0.8.6，修正了幾個重大錯誤。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/adtpluginforeclipse2303released",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "查看 Material Design 色盤的應用程式",
+      "summary": "Guillaume Imbert 製作的這款小工具列出了 Google 設計規範中的所有 #materialdesign 色彩。",
+      "url": "https://plus.google.com/+KatherineKuanPlus/posts/4fiZ1D9du7a",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "提交 Android 開發研討會資訊",
+      "summary": "網站改版的最新功能是研討會清單！現在可以透過網站頁尾的連結清單，提交即將舉辦的 Android 開發研討會或活動。審核後，我們會將研討會加入清單 http://androidweekly.net/conferences。完全免費！",
+      "url": "http://androidweekly.net/#submit-stuff",
+      "sponsored": false
+    }
+  ]
+}

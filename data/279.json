@@ -1,0 +1,161 @@
+{
+  "number": 279,
+  "date": "2017-10-15",
+  "href": "/issues/issue-279",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在模組化 Android 專案中依功能劃分套件",
+      "summary": "Joe Birch 說明模組化專案如何清楚劃分職責，讓開發者能專注於眼前的工作，每次完成較小的實作任務。",
+      "url": "https://overflow.buffer.com/2017/10/13/package-feature-modularised-android-projects/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 .class 檔探索 Kotlin：第 2 篇",
+      "summary": "Boris Farber 打造了一款工具，方便理解並持續追蹤 .class 檔的內容。這次他示範如何在撰寫 Kotlin 程式碼時運用這款工具。",
+      "url": "https://proandroiddev.com/exploring-the-class-side-of-kotlin-part-2-60d71a780279",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Things：透過 I2C 讀取 Rainbow Hat 的溫度感測器",
+      "summary": "本文說明如何使用 I2C 協定，讓 Android Things 應用程式取得輸入資料。",
+      "url": "http://blog.blundellapps.co.uk/tut-android-things-temperature-sensor-i2c-on-the-rainbow-hat/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MVVM、RxJava、Room 與 Job Queue 打造離線優先的應用程式",
+      "summary": "這個可執行的離線應用程式範例使用 MVVM、Google 新推出的 Lifecycle Architecture Components，以及 Android Priority Job Queue、Room、RxJava2、Dagger Android 2.11、Retrofit 和 ButterKnife。",
+      "url": "https://proandroiddev.com/offline-apps-its-easier-than-you-think-9ff97701a73f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Dialogflow：了解 Agent 的互動方式",
+      "summary": "Joe Birch 快速介紹 Dialogflow 的各項概念，幫助讀者掌握平台基礎。",
+      "url": "https://medium.com/@hitherejoe/exploring-dialogflow-understanding-agent-interaction-8f3323e3b738",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為多個環境設定 Android 版 Firebase",
+      "summary": "只有一個環境時，安裝 Firebase 很容易。如果專案分成開發、預備與正式環境，又該怎麼做？本文逐步說明設定方式。",
+      "url": "https://medium.com/bam-tech/setup-firebase-on-ios-android-with-multiple-environments-ad4e7ef35607",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 改善 Android 測試：第 2 篇",
+      "summary": "Fábio Carballo 透過簡單範例，示範如何善用 Kotlin 的特性，以及為 Mockito 提供 Kotlin 封裝的實用函式庫 mockito-kotlin。",
+      "url": "https://proandroiddev.com/improve-your-tests-with-kotlin-in-android-pt-2-f3594e5e7bfd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "來玩 APK 高爾夫",
+      "summary": "高爾夫球的桿數越少越好。把同樣的原則套用到 Android，挑戰做出能安裝在 Oreo 裝置上、體積盡可能小的應用程式。",
+      "url": "https://fractalwrench.co.uk/posts/playing-apk-golf-how-low-can-an-android-app-go/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Dagger 保持鋒利",
+      "summary": "Dagger 2 是出色的相依性注入函式庫，但有些細節容易讓人踩坑。看看 Square 的幾項實務做法，了解他們如何幫助行動開發工程師避開這些問題。",
+      "url": "https://medium.com/square-corner-blog/keeping-the-daggers-sharp-%EF%B8%8F-230b3191c3f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 2 指南：加快 Android 開發的必備知識",
+      "summary": "Aritra Roy 透過多個實務案例與易懂的程式碼範例，深入解說 RxJava 的核心概念，幫助讀者牢記基礎知識。",
+      "url": "https://techbeacon.com/missing-rxjava-2-guide-supercharge-your-android-development",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用模組化架構縮短建置時間",
+      "summary": "Hazem Saleh 分享幾個做法，說明他如何縮短一個複雜專案的建置時間。",
+      "url": "https://proandroiddev.com/modular-architecture-for-faster-build-time-d58397cb7bfe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Kotlin Coroutines",
+      "summary": "Kotlin 推出的 Coroutines 雖仍屬實驗性功能，但已能穩定運作，有望簡化非同步程式碼的撰寫。Adrian Bukros 從基本範例帶你上手，並探討背後的運作原理。",
+      "url": "https://www.kotlindevelopment.com/deep-dive-coroutines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用神話學反應式程式設計：中斷模式",
+      "summary": "Shashank Tomar 以有趣的神話故事搭配 Kotlin，介紹反應式程式設計模式。",
+      "url": "https://medium.com/@tomarShashank/reactive-mythology-interrupt-patterns-e244979b865a",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "行動應用程式工程師",
+      "summary": "我們希望善用媒體與通知等讓行動裝置不可或缺的功能，讓使用者隨時隨地都能在 iOS 和 Android 裝置上寫部落格、管理網站或商店。",
+      "url": "https://automattic.com/work-with-us/mobile-engineer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "加入團隊擔任資深 Android 開發者，為古典音樂串流服務 IDAGIO 打造最佳的 Android 應用程式。發揮你的專長，讓目前處於 Beta 階段的應用程式更上一層樓！",
+      "url": "https://idagio-jobs.personio.de/job/22339",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "透過 Android Weekly，將職缺資訊直接送進超過 59k 位 Android 開發者與愛好者的收件匣。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "literallytoast",
+      "summary": "補足 Android 所缺的 Toast 函式庫，讓 Toast 再次發光。",
+      "url": "https://github.com/dvoiss/literallytoast",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "chips-input-layout",
+      "summary": "可高度自訂的 Android ViewGroup，用來顯示 Material Design 指南定義的 Chips。",
+      "url": "https://github.com/tylersuehr7/chips-input-layout",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "取得 Android Studio 預覽版",
+      "summary": "Android Studio 3.0 RC1 現已開放下載。",
+      "url": "https://developer.android.com/studio/preview/index.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Instant Apps SDK 1.1 登場",
+      "summary": "Google 推出 Android Instant Apps SDK 1.1，加入多項呼聲很高的功能，包括改善 NDK 支援、透過設定 APK 縮小二進位檔，以及新增 API，讓使用者從即時應用程式轉到安裝版時保留原有的操作情境。",
+      "url": "https://android-developers.googleblog.com/2017/10/introducing-android-instant-apps-sdk-11.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為下一個十億使用者設計與 Material Design",
+      "summary": "Huyen 與 Google UX／設計專家兼設計顧問 Raveesh Bhalla 暢談 Material Design，以及 Raveesh「為下一個十億使用者設計」的研究，探討如何為初次上網的人設計並打造最合適的體驗。",
+      "url": "https://www.youtube.com/watch?v=1akC0g5nlmo&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Stephanie Saad Cuthbertson 聊 Android Studio、Kotlin 與更多話題",
+      "summary": "Laurence 與 Stephanie Saad Cuthbertson 暢聊 Android Studio、加入 Kotlin 支援的經過，以及在 Google IO 2017 揭曉這項消息的幕後趣事。",
+      "url": "https://www.youtube.com/watch?v=Te0e2pZO-is&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

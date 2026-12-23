@@ -1,0 +1,231 @@
+{
+  "number": 569,
+  "date": "2023-05-07",
+  "href": "/issues/issue-569",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Functional Error Handling in Kotlin, Part 1",
+      "summary": "This article by Riccardo Cardin focuses on the functional approaches and introduces the Arrow library, looking at Absent values, Nullables, and Options.",
+      "url": "https://blog.rockthejvm.com/functional-error-handling-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tired of dealing with Play Console?",
+      "summary": "Having to context switch in and out of Play Console can be time-consuming and frustrating. Let Runway manage your Android releases, from kickoff to rollout — so you don't even need to set foot in Play Console.",
+      "url": "https://www.runway.team/integrations/app-store/google-play?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=may_7_23",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using GloVe Word Embeddings for NLP In Android",
+      "summary": "glove-android is an Android library that provides a clean interface to GloVe word embeddings, which have been quite popular in NLP applications. Shubham Panchal shows how to make use of it.",
+      "url": "https://proandroiddev.com/glove-android-using-glove-word-embeddings-for-nlp-in-android-b7e412cf5de6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ScreenShot Testing Composable with Paparazzi Library",
+      "summary": "Learn how to test composables in Android development using the Paparazzi library by CashApp.",
+      "url": "https://medium.com/@10kanake/screenshot-testing-composable-with-paparazzi-library-e766006d0705",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unlock the results: Mobile DevOps Assessment 2023",
+      "summary": "What happens when you survey 1600+ Mobile DevOps teams? You get 5 key Mobile DevOps benchmarks that can guide mobile teams to high performance. Download our free report and start setting goals for your team based on industry-recognized benchmarks.",
+      "url": "https://yo.bitrise.io/mobile-devops-assessment-report-2023-download.html?utm_source=sponsorships-newsletter&utm_campaign=MODAS_campaign_2023&utm_content=androidweeklyQ2",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Better design for bigger screens",
+      "summary": "How Material You supports beautiful, efficient tablet and foldable experiences",
+      "url": "https://material.io/blog/material-you-large-screens",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to optimize your Android app for large screens (And what NOT to do!)",
+      "summary": "This article provides tips and is a great starting point as you optimize your app for large screens.",
+      "url": "https://android-developers.googleblog.com/2023/05/optimizing-your-android-app-for-large-screens.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Media transcoding and editing, transform and roll out!",
+      "summary": "The Jetpack Media3 1.0 release includes new functionality in the Transformer module for converting media files between formats, or transcoding, and applying editing operations.",
+      "url": "https://android-developers.googleblog.com/2023/05/media-transcoding-and-editing-transform-and-roll-out.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to implement Biometric Authentication in Android using Kotlin",
+      "summary": "Biometric authentication allows users to access their apps using their unique characteristics like fingerprint, face, or iris recognition. John Codeos shows how to add support to your Android app.",
+      "url": "https://johncodeos.com/how-to-implement-biometric-authentication-in-android-using-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Statistically Rigorous Android Macrobenchmarks",
+      "summary": "This article by Pierre-Yves Ricau leverages statistics fundamentals to suggest a scientifically sound approach to analyzing Jetpack Macrobenchmark results.",
+      "url": "https://py.hashnode.dev/statistically-rigorous-android-macrobenchmarks",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle Cheat Sheet for Android and KMP Projects - Plugins",
+      "summary": "This series by Kevin Schildhorn provides some definition of commonly seen code in Gradle builds, and act as a cheat sheet you can reference in the future.",
+      "url": "https://touchlab.co/gradle-cheat-sheet/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Blazing fast Composables",
+      "summary": "This week Alex Styl goes through all about optimizing your composable functions.",
+      "url": "https://www.composables.com/tutorials/optimize",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "An Immersive Preview Card for Android TV with Compose",
+      "summary": "Joe Birch decided to revisit an old project and create a Composable that will play a short preview of the currently selected item.",
+      "url": "https://joebirch.co/android/building-an-immersive-preview-card-for-android-tv-with-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Discovering Material3 for Android — SearchBar",
+      "summary": "Renaud Mathieu takes a closer look at the different components and features of Material 3, examining the Material3 SearchBar.",
+      "url": "https://medium.com/@renaud.mathieu/discovering-material3-for-android-searchbar-d92ea0bbde74",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PreviewCard",
+      "summary": "Show live previews of video content using Jetpack Compose for Android TV",
+      "url": "https://github.com/hitherejoe/PreviewCard",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Compose-Rich-Editor",
+      "summary": "A Rich text editor library for both Jetpack Compose and Compose Multiplatform, fully customizable and supports the common rich text editor features.",
+      "url": "https://github.com/MohamedRejeb/Compose-Rich-Editor",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "glove-android",
+      "summary": "glove-android is an Android library that provides an interface for using popular GloVe word embeddings.",
+      "url": "https://github.com/shubham0204/glove-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidAnimatedNavigationBar",
+      "summary": "AnimatedNavigationBar is a navigation bar with a number of preset animations written in Jetpack Compose",
+      "url": "https://github.com/exyte/AndroidAnimatedNavigationBar",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Material Design at I/O ‘23",
+      "summary": "Get the latest Material 3 updates and online content at Google’s annual developer conference",
+      "url": "https://material.io/blog/material-google-io23",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KotlinConf 2023: Watch the Recordings",
+      "summary": "KotlinConf 2023 session recordings are now available",
+      "url": "https://blog.jetbrains.com/kotlin/2023/05/kotlinconf-2023-recordings/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Get ready for I/O ‘23: start planning your sessions!",
+      "summary": "Google I/O 2023 is just a week away, kicking off on Wednesday May 10 at 10AM PT with the Google Keynote and followed at 12:15PM PT by the Developer Keynote",
+      "url": "https://android-developers.googleblog.com/2023/05/get-ready-for-io-23-android-sessions-and-favorite-moments.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Improving Consistency of Background Work on Android",
+      "summary": "Google is announcing deeper partnerships with Android hardware manufacturers to help ensure APIs for background work are supported predictably and consistently across the ecosystem.",
+      "url": "https://android-developers.googleblog.com/2023/05/improving-consistency-of-background-work-on-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Create an EPIC Android Studio Plugin",
+      "summary": "Ivan Morgillo and Sebastiano Poggi create a custom plugin for IntelliJ IDEA and Android Studio.",
+      "url": "https://www.youtube.com/watch?v=LbyxFEZ_J5s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Add Inputs to GitHub Actions Workflows",
+      "summary": "In this GitHub Actions Tutorial, learn how to add user inputs to workflow_dispatch triggers in your GitHub Actions workflow.",
+      "url": "https://www.youtube.com/watch?v=Sb_zLeHEVqQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Synthesising a Database with Kotlin",
+      "summary": "In this episode of Talking Kotlin, learn how Synthesized uses Kotlin together with custom DSLs and OpenAPI work like magic!",
+      "url": "https://www.youtube.com/watch?v=Vq3Mmdl1Tyg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Discover Hidden Recursion Features in Kotlin",
+      "summary": "Charfaoui Younes delves into the lesser-known recursion features of Kotlin that can assist you in crafting code that is both succinct and effective while avoiding stack overflow errors.",
+      "url": "https://www.youtube.com/watch?v=EZ-QEHpRxuU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Intro to Collection Builders in Kotlin",
+      "summary": "Dave Leeds shows what collection builders are, and why you'd want to use them. And as a bonus also take a look at immutable collections!",
+      "url": "https://www.youtube.com/watch?v=T7hLJsLGhJA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Custom Layouts In Jetpack Compose - Crash Course",
+      "summary": "Philipp Lackner shows how you can build your very own layouts in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=bTgyDqBoZ_o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building a GraphQL in Jetpack Compose using Clean Architecture",
+      "summary": "Daniel Atitienei teaches how to use GraphQL with Clean Architecture in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=TVkRjuIKliU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Functional Error Handling in Kotlin, Nullables and Options",
+      "summary": "This video is a guide to functional programming in Kotlin",
+      "url": "https://www.youtube.com/watch?v=783eGYfsVuU",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly on LinkedIn",
+      "summary": "We're now on LinkedIn too! Say Hello 👋",
+      "url": "https://www.linkedin.com/company/androidweekly/",
+      "sponsored": false
+    }
+  ]
+}

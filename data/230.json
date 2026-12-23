@@ -1,0 +1,168 @@
+{
+  "number": 230,
+  "date": "2016-11-06",
+  "href": "/issues/issue-230",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "擴充 Mockito",
+      "summary": "Jeroen Mols 示範自訂 Mockito 比對器能做到什麼。",
+      "url": "http://jeroenmols.com/blog/2016/10/31/mockitomatchers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout 鏈結（第 2 篇）",
+      "summary": "上一篇中，Mark Allison 示範了如何建立鏈結，以及基本的 spread 鏈結有哪些用法。本篇介紹兩端固定、其餘空間平均分配的 spread inside 鏈結。",
+      "url": "https://blog.stylingandroid.com/constraintlayout-chains-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "初探 Android 上的 Async-Await",
+      "summary": "Kotlin 1.1 將引入協程，讓運算能在特定位置暫停，稍後再繼續。",
+      "url": "https://medium.com/@haarman.niek/async-await-in-android-f0202cf31088#.bpzsiyz97",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2.0 有哪些不同？",
+      "summary": "一覽 RxJava 2.0 的新功能。",
+      "url": "https://github.com/ReactiveX/RxJava/wiki/What's-different-in-2.0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Activity 如何重生？從旋轉裝置談起",
+      "summary": "你很難預料 Activity 會因何被終止，因此得預先準備。Joanna Smith 示範如何讓應用程式妥善處理設定變更。",
+      "url": "https://medium.com/google-developers/activity-revival-and-the-case-of-the-rotating-device-167e34f9a30d#.5ycoeubsd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 和 Retrofit 鬧脾氣了",
+      "summary": "上週，Pierre-Yves Ricau 發現 JDK 的 Throwable 類別有個有趣的 API 設計問題，導致 RxJava 和 Retrofit 出錯。本文記錄他發現這些錯誤的過程。",
+      "url": "https://medium.com/square-corner-blog/no-cause-for-concern-rxjava-and-retrofit-throwing-a-tantrum-96c9e4ba8a6c#.cu18601rx",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "改造 Espresso",
+      "summary": "本文介紹如何讓 Espresso 等待 RxJava 的背景排程器完成工作。",
+      "url": "http://collectiveidea.com/blog/archives/2016/10/13/retrofitting-espresso/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用擴充功能與運算子組合 Kotlin 函式",
+      "summary": "Kotlin 提供強大的語言擴充機制。我們能否利用這些機制改善函式的呼叫方式？",
+      "url": "https://www.novoda.com/blog/composing-functions-in-kotlin-with-extensions-and-operators/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "傳統驗證方式難用，安全性差也不行",
+      "summary": "本文探討傳統身分驗證為何難用，以及如何運用 Android KeyStore 改善驗證方式，同時兼顧使用者安全。",
+      "url": "https://medium.com/@flschweiger/authentication-sucks-bad-security-too-345ed20463d4#.yl40vbtgd",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild 讓持續整合與交付更簡單",
+      "summary": "Buddybuild 是行動應用程式的持續整合與部署平台，幾分鐘就能設定完成。透過我們的 SDK，就能輕鬆即時取得使用者意見與當機報告，專心打造大家喜愛的應用程式！",
+      "url": "https://buddybuild.com/?ref=androidweekly1023",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Hired 在 1 週內取得 5+ 份錄取邀約！",
+      "summary": "只要申請一次，就有數千個潛在工作機會。Hired 是 21 世紀的求職平台。",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=1week&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章",
+      "summary": "想推廣能協助 Android 開發者處理日常工作的服務或產品嗎？在 Android Weekly 刊登贊助文章，就能觸及全球超過 48000 名 Android 開發者！",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Material Design 應用程式的 8 個禁忌",
+      "summary": "你的應用程式正要採用 Material Design 嗎？如果想善用這套設計系統，這裡列出我認為最該避免的 8 種做法。",
+      "url": "https://blog.prototypr.io/common-material-design-bad-practices-to-avoid-b7995f251329#.uyagbxyzg",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 軟體工程師",
+      "summary": "Netflix 是全球領先的影音串流服務，Netflix Android 應用程式也是全球使用最廣泛的行動應用程式之一。我們持續提升應用程式的效能、功能與品質，並將服務拓展至全球各國。",
+      "url": "https://jobs.lever.co/netflix/ff094eee-e8e2-4581-ac34-7bd3d96589ba?lever-origin=applied&lever-source%5B%5D=ANDROIDWEEKLY",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "加入 Circle，一起打造金錢往來的未來。Circle 讓你免費轉帳給朋友，過程簡單又有趣。我們正迅速拓展全球市場，邀請你一起開發並改進我們獲 Google 獎項肯定的 Android 應用程式。",
+      "url": "https://www.circle.com/en/careers/job_20160608184006_JMIN4LRVVEKJJFIK",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Constant Contact 是為中小企業提供電子郵件行銷服務的頂尖公司之一。加入我們風趣隨和的團隊，發揮創意、精益求精的精神與程式設計能力，一起打造更出色的 Android 應用程式。",
+      "url": "http://rolp.co/pTvVa",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-proguards",
+      "summary": "只要一行程式碼，就能套用多數知名函式庫的 ProGuard 設定。",
+      "url": "https://github.com/yongjhih/android-proguards",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Moxy",
+      "summary": "Moxy 函式庫讓你在開發 Android 應用程式時輕鬆採用 MVP 模式，省去處理生命週期與撰寫樣板程式碼的麻煩。",
+      "url": "https://github.com/Arello-Mobile/Moxy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WiseFy",
+      "summary": "為 Android 的 WifiManager 與 ConfigurationManager 提供封裝。",
+      "url": "https://github.com/isuPatches/WiseFy",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Eclipse Android Developer Tools 終止支援",
+      "summary": "隨著 Android Studio 2.2 發布，也到了向 Eclipse Android Developer Tools 告別的時候。",
+      "url": "http://android-developers.blogspot.com/2016/11/support-ended-for-eclipse-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "在 Firebase Test Lab 測試 Android 7.1 Developer Preview",
+      "summary": "Google 宣布，Firebase Test Lab 的虛擬裝置現已提供 Android 7.1 Developer Preview。",
+      "url": "http://android-developers.blogspot.com/2016/11/android-dev-preview-in-firebase-test-lab.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ConstraintLayout beta 3 現已推出",
+      "summary": "Google 已發布 ConstraintLayout beta 3，修正了多項錯誤。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/constraintlayoutbeta3isnowavailable",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon NYC 2016",
+      "summary": "Droidcon NYC 2016 的所有演講錄影。",
+      "url": "https://www.youtube.com/playlist?list=PLnVy79PaFHMXJha06t6pWfkYcATV4oPvC",
+      "sponsored": false
+    }
+  ]
+}

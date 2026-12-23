@@ -1,0 +1,175 @@
+{
+  "number": 383,
+  "date": "2019-10-13",
+  "href": "/issues/issue-383",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "繪製 Google Material Rally 風格的貝茲曲線",
+      "summary": "Chan Myae Aung 介紹貝茲曲線的基本概念、Android 提供的支援，以及如何透過 Canvas API 繪製曲線。",
+      "url": "https://proandroiddev.com/drawing-bezier-curve-like-in-google-material-rally-e2b38053038c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將依賴反轉應用於 Android 主題設計",
+      "summary": "本文說明如何將依賴反轉應用在資源檔上，適合需要為 App 設計主題的開發者參考。",
+      "url": "https://jorgecastillo.dev/dependency-inversion-on-android-theming",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "投履歷投累了嗎？🙄",
+      "summary": "我們也是 😜。加入排名第 1 的 Android 工程師求職平台 Hired，讓企業主動向你投遞職缺。面試前就能掌握薪資與股權資訊，還能選擇技術組合，省下投履歷的工夫。",
+      "url": "http://hired.com/join?utm_source=sponsor&utm_medium=cpc&utm_campaign=(b2c)(r-swe)(q3-19-android-weekly)&utm_content=job-apps",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AndroidX：Security 函式庫",
+      "summary": "Scott Alexander-Bown 介紹 AndroidX 中首款專為 Android 打造的安全性函式庫。",
+      "url": "https://scottyab.com/2019/10/androidx-security-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 10 上用 openFile() 存取 Media Store",
+      "summary": "從 Android 10 起，App 存取自身範圍以外檔案的方式略有改變。Joe Birch 說明這項改變如何源自 Scoped Storage，以及它保護使用者檔案隱私的用意。",
+      "url": "https://joebirch.co/2019/10/09/media-store-access-using-openfile-on-android-10/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Firebase ML Kit: AutoML Vision Edge",
+      "summary": "Nikit Bhandari 打造一款名為 SeeFood 的 App，運用 Firebase ML Kit 與自訂模型，辨識眼前的食物並告訴你它是什麼。",
+      "url": "https://proandroiddev.com/firebase-ml-kit-automl-vision-edge-62416d4575cc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配 CameraX 使用 FirebaseMLKit",
+      "summary": "ML Kit 簡化了人臉偵測，CameraX 的影像分析步驟則讓影像能輕鬆傳入人臉偵測器。Andrew Marshall 示範如何結合兩者，偵測人臉輪廓。",
+      "url": "https://www.bignerdranch.com/blog/using-firebasemlkit-with-camerax/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 列舉實用寫法",
+      "summary": "Artur Dryomov 分享列舉的使用技巧與常見寫法，讓程式碼更容易閱讀。",
+      "url": "https://arturdryomov.online/posts/kotlin-enum-recipes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Formula 是什麼？用它管理 Android 狀態",
+      "summary": "Laimonas Turauskas 介紹 Formula，這是一款以 Kotlin 打造的開源狀態管理函式庫。",
+      "url": "https://tech.instacart.com/what-the-formula-managing-state-on-android-f5569ce09274",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 最佳化：列舉的序號與名稱",
+      "summary": "本文出自 Jake Wharton 介紹 Android 新一代 DEX 編譯器 D8 與最佳化工具 R8 的系列文章，這一篇探討 R8 如何最佳化列舉。",
+      "url": "https://jakewharton.com/r8-optimization-enum-ordinals-and-names/?utm_source=share&utm_medium=ios_app&utm_name=iossmf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 將伺服器寫成函式",
+      "summary": "在 Kotlin 生態系中，http4k 是「伺服器即函式」最具代表性的實作。維護者形容它是「以 Kotlin 編寫、專注於建立簡單且易於測試的 API 的 HTTP 工具組」。Simon Wirtz 解說其運作方式。",
+      "url": "https://kotlinexpertise.com/kotlin-http4k/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Lenny 從按小時計費的汽車保險起步，在人們需要時提供高度彈性、個人化的保障。成為我們首位 Android 工程師，你將有機會從零打造 Android App，參與選定技術組合與規劃目標架構。",
+      "url": "https://lenny.app/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深軟體工程師：Android 語音與視訊 SDK",
+      "summary": "快速成長的 Twilio 正為語音與視訊 SDK 團隊招募資深軟體工程師。團隊協助開發者以 WebRTC 打造豐富的多媒體體驗，你開發的 SDK 將面向使用 Twilio 的 2M+ 名開發者。",
+      "url": "https://grnh.se/0001d49b1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kaspresso",
+      "summary": "Kaspresso 是以 Espresso、UIAutomator 與 Kakao 為基礎的 UI 測試框架，讓你更輕鬆地寫出正確的 UI 測試。",
+      "url": "https://github.com/KasperskyLab/Kaspresso",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "hypershard-android",
+      "summary": "快速易用的 CLI 工具，透過 AST（抽象語法樹）解析測試檔案，以收集測試案例。",
+      "url": "https://github.com/dropbox/hypershard-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "formula",
+      "summary": "以 RxJava 為基礎的函數式反應式框架，用於管理狀態與副作用。",
+      "url": "https://github.com/instacart/formula",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "spotless",
+      "summary": "讓程式碼保持整潔。Spotless 可協助格式化程式碼。",
+      "url": "https://github.com/diffplug/spotless",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "http4k",
+      "summary": "http4k 是以純 Kotlin 編寫的輕量、完整 HTTP 工具組，讓你以一致的函數式寫法提供及呼叫 HTTP 服務。http4k 應用程式就是 Kotlin 函式，可掛載到執行中的後端。",
+      "url": "https://github.com/http4k/http4k",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AR-Toolbox",
+      "summary": "用來試玩 ARCore 與 Sceneform 的開源 App。",
+      "url": "https://github.com/SimonMarquis/AR-Toolbox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Dagger2 Shaded",
+      "summary": "想將 App 遷移至 Dagger 2，專案卻太大，無法一次完成？Dagger 2 Shaded 使用 Maven Shade Plugin 封裝 Dagger 2，讓 Dagger 1 與 Dagger 2 能在同一個專案中並存。",
+      "url": "https://github.com/blinkist/dagger2-shaded",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "insetter",
+      "summary": "Insetter 是讓 App 更容易處理 WindowInsets 的函式庫。",
+      "url": "https://github.com/chrisbanes/insetter",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Gradle 增量註解處理",
+      "summary": "許多熱門的註解處理器都支援增量註解處理。查閱這份表格，即可確認你使用的註解處理器是否支援。",
+      "url": "https://docs.gradle.org/nightly/userguide/java_plugin.html#state_of_support_in_popular_annotation_processors",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin/Everywhere Buenos Aires",
+      "summary": "Kotlin/Everywhere Buenos Aires 的演講影片。",
+      "url": "https://www.youtube.com/playlist?list=PLCDIutLaQECNAam6ZfjWkV67RuUIbYt14",
+      "sponsored": false
+    }
+  ]
+}

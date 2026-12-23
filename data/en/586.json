@@ -1,0 +1,147 @@
+{
+  "number": 586,
+  "date": "2023-09-03",
+  "href": "/issues/issue-586",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a widget using Jetpack Glance",
+      "summary": "Victor Brandalise's quick walkthrough of building an app widget using Jetpack Glance.",
+      "url": "https://proandroiddev.com/building-a-widget-using-jetpack-glance-59317dfbfe9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Join the Mobile DevOps Summit 2023 on Oct 4-5",
+      "summary": "A two-day, free event with 40+ workshops and sessions brought to you by 50+ industry-leading speakers from eBay, Reddit, AWS and more. Learn from real-world examples of successful Mobile DevOps implementations. Check out our speaker list",
+      "url": "https://summit.bitrise.io/page/2783516/speakers?utm_source=sponsorship&utm_medium=cpc&utm_campaign=mobile-devops-summit-2023&utm_content=androidweeklyQ3",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Refactoring Multi-Module Kotlin Project With Konsist",
+      "summary": "Igor Wojda focuses on consistency and refactors a simple imaginary project to unify its codebase using Konsist linter to assure that it goes smoothly.",
+      "url": "https://proandroiddev.com/refactoring-multi-module-kotlin-project-with-konsist-f0de0de59a3d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unpacking Android Security: Part 4 - Insecure Authentication",
+      "summary": "Ed Holloway-George continues this series, exploring more of the OWASP Top 10 for Mobile. This time it's all about authentication.",
+      "url": "https://www.spght.dev/articles/31-08-2023/owasp-m4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Interoperability in Espresso Tests",
+      "summary": "Joe Birch offers a workaround for espresso tests interacting with Compose views that were no longer working after porting from Android Views.",
+      "url": "https://joebirch.co/android/compose-interoperability-in-espresso-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform GitHub Actions CI Verification using Labels",
+      "summary": "Aleksander Jaworski shows how to set up a Continuous Integration for a Kotlin Multiplatform repository.",
+      "url": "https://akjaw.com/kotlin-multiplatform-github-actions-ci-verification-labels/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making ADB a little bit dynamic",
+      "summary": "Zarah Dominguez documents how to build a shell script that smoothly handles multiple attached devices when using adb to test deep links.",
+      "url": "https://zarah.dev/2023/08/30/adb-deeplinks.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating an Android app to iOS with KMP — Part I: First steps and architecture",
+      "summary": "Igor Escodro documents all the big-picture steps, tips, and challenges he faced during the migration of an Android app to Kotlin Multiplatform.",
+      "url": "https://proandroiddev.com/migrating-an-android-app-to-ios-with-kmp-part-i-first-steps-and-architecture-cd151a930bc9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material 3 Adaptive: Making Responsive Layouts with Jetpack Compose easily",
+      "summary": "Dylan Roussel takes a look at the new Jetpack Compose library: “Material 3 Adaptive\".",
+      "url": "https://evowizz.dev/blog/first-look-m3-compose-adaptive",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Writing Swift-friendly Kotlin Multiplatform APIs — Part VIII: Generics",
+      "summary": "André Oriani teaches how to code Kotlin libraries that your iOS teammates will not frown upon using them. In this chapter: generics",
+      "url": "https://proandroiddev.com/writing-swift-friendly-kotlin-multiplatform-apis-part-viii-generics-da682b6aa748",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software Engineer (Remote)",
+      "summary": "We are Scruff & Jack’d, two of the world’s largest LGBTQ+ dating apps on Android. We are hiring experienced Android developers to help us build the next-generation version of Scruff and Jack’d. We’re looking to hire experienced engineers from South America, North America, and Europe.",
+      "url": "https://grnh.se/922e96194us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Essenty",
+      "summary": "Essenty brings both Android Parcelable interface and the @Parcelize annotation from kotlin-parcelize compiler plugin to Kotlin Multiplatform, so they both can be used in common code.",
+      "url": "https://github.com/arkivanov/Essenty#parcelable-and-parcelize",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Dagger 2.48 (now with initial KSP support)",
+      "summary": "Dagger 2.48 includes the alpha release of the Dagger and Hilt KSP processors",
+      "url": "https://github.com/google/dagger/releases/tag/dagger-2.48",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "adb_deeplink.sh",
+      "summary": "This script allows running an adb command (deeplinks, specifically) dynamically - i.e. ask for which device to send a command to if there are multiple devices found.",
+      "url": "https://gist.github.com/zmdominguez/1b74a2fa6bb027870362a3ca5202a8df",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform 1.5.0 Release",
+      "summary": "Compose Multiplatform 1.5.0 is available for you to use. It takes the Jetpack Compose declarative UI framework for Kotlin and extends it beyond Android to desktop, iOS, and web",
+      "url": "https://blog.jetbrains.com/kotlin/2023/08/compose-multiplatform-1-5-0-release/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Going beyond the map: Introducing Environment APIs",
+      "summary": "Google Maps announces new solar, air quality, and pollen APIs",
+      "url": "https://cloud.google.com/blog/products/maps-platform/going-beyond-map-introducing-environment-apis/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Accompanist Deprecations",
+      "summary": "Stefan Jovanović examines why several parts of the Accompanist library are being deprecated.",
+      "url": "https://www.youtube.com/watch?v=7VAUXo_TgTk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Step-by-Step Guide to Screenshot Testing in Android!",
+      "summary": "Charfaoui Younes Teaches step-by-step how to implement screenshot testing in Android using the Shot library.",
+      "url": "https://www.youtube.com/watch?v=y8uhCQjHkWk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Full Guide to Manual Dependency Injection + Removing Dagger",
+      "summary": "Philipp Lackner considers how you can get rid of Dagger-Hilt and start manually injecting your dependencies to have the same advantages while minimizing build time and errors.",
+      "url": "https://www.youtube.com/watch?v=eX-y0IEHJjM",
+      "sponsored": false
+    }
+  ]
+}

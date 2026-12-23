@@ -1,0 +1,168 @@
+{
+  "number": 356,
+  "date": "2019-04-07",
+  "href": "/issues/issue-356",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adding Tools Attributes to your Toolbox",
+      "summary": "According to Eric Maxwell, Android Tools Attributes are a critical element of any well designed app that uses Data Binding, a RecyclerView or top level navigation, such as a Navigation Drawer or Bottom Navigation View.",
+      "url": "https://www.bignerdranch.com/blog/adding-tools-attributes-to-your-toolbox/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Q to the Res-Q!",
+      "summary": "Wojciech Dziemianczyk dives into the new RoleManager provided with Android Q.",
+      "url": "https://proandroiddev.com/android-q-to-the-res-q-9a88733aedda",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Inline Classes",
+      "summary": "In this article, Simon Wirtz shows how inline classes work in Kotlin and when it makes sense to use them.",
+      "url": "https://kotlinexpertise.com/kotlin-inline-classes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Find Your Next Android Job With Hired",
+      "summary": "Hired is the #1 job marketplace for Android Developers. We use cutting-edge technology to match you with the world’s most innovative companies. Simplify your job search - create 1 profile and unlock thousands of opportunities on Hired.",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Physics-based Animations in Custom Views",
+      "summary": "Rebecca Franks shows how to use physics-based animations in a Custom View implementation for natural looking animations in your app.",
+      "url": "https://medium.com/over-engineering/android-using-physics-based-animations-in-custom-views-springanimation-5c3a70c0dd0d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger Assisted Injection",
+      "summary": "The goal of this post by Fred Porciúncula is to be a quick and straight to the point introduction to the AssistedInject library, to be used along with Dagger 2. He goes through an example to show how it works.",
+      "url": "https://proandroiddev.com/dagger-assisted-injection-2002885b3cba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modularization - Real-life example",
+      "summary": "With a clear view from the previous articles on how multi-module apps should be architected, Jeroen Mols dives into a real-life practical example.",
+      "url": "https://jeroenmols.com/blog/2019/04/02/modularizationexample/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Managing exceptions in nested coroutine scopes",
+      "summary": "Coroutine scopes are really useful to group together some coroutines and to drive their lifecycle. Fabio Collini shows how we need to pay attention to how to use them when nested scopes are involved.",
+      "url": "https://proandroiddev.com/managing-exceptions-in-nested-coroutine-scopes-9f23fd85e61",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Locale changes and the AndroidViewModel antipattern",
+      "summary": "Jose Alcérreca describes how In a ViewModel, if you’re exposing data coming from resources, you have to take into account that they objects ignore configuration changes such as locale changes.",
+      "url": "https://medium.com/androiddevelopers/locale-changes-and-the-androidviewmodel-antipattern-84eb677660d9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Better way to Manage Gradle Build Script",
+      "summary": "Birju Vachhani describes a way to clean up your Gradle scripts using the Kotlin DSL.",
+      "url": "https://medium.com/simform-engineering/a-better-way-to-manage-gradle-build-script-784586e8e560",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Optimizing Bytecode by Manipulating Source Code",
+      "summary": "This post by Jake Wharton is a follow-up to “The Economics of Generated Code” which argued that spending time optimizing generated code is more worthwhile than the same optimizations done in manually-written code.",
+      "url": "https://jakewharton.com/optimizing-bytecode-by-manipulating-source-code/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Muselee 16: Q Connectivity – Part 1",
+      "summary": "Mark Allison explores how we can overcome some deprecations in Android Q, and look at how we should detect connectivity status.",
+      "url": "https://blog.stylingandroid.com/muselee-q-connectivity-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Mobbin - Latest Mobile Design Patterns",
+      "summary": "Mobbin is a hand-picked collection of the latest mobile design patterns from apps that reflect the best in design",
+      "url": "https://mobbin.design/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer at BabylonHealth",
+      "summary": "Looking for a few Android engineers to join our team of 17 to help provide affordable and accessible healthcare to everyone on earth! MVI setup with clean architecture, 50% Kotlin, and a big focus on doing things properly.",
+      "url": "https://jobs.lever.co/babylonhealth/29884d44-ff18-41b8-ac38-4ad66a59f585",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer @ Over 🎨 💚 🌈",
+      "summary": "Join our team and help to unleash the creativity of millions. We have have a large backlog of exciting features including video editing, filters, blend modes, and collaboration tools. Does this sounds like a fit for you? Then please get in touch, we would love to hear more about you!",
+      "url": "https://madewithover.com/work-at-over/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MaterialBanner",
+      "summary": "A library that provides an implementation of the banner widget from the Material design.",
+      "url": "https://github.com/sergivonavi/MaterialBanner",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pulkovo",
+      "summary": "Kotlin friendly library to measure elapsed time for methods, code blocks, RxJava chains",
+      "url": "https://github.com/vanatka/pulkovo",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Q Beta 2 update",
+      "summary": "Google has released Android Q Beta 2 and an updated SDK for developers. It includes the latest bug fixes, optimizations, and API updates for Android Q, along with the April 2019 security patches",
+      "url": "https://android-developers.googleblog.com/2019/04/android-q-beta-2-update.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Q feedback: Scoped Storage",
+      "summary": "Tell Google your thoughts about the Android Q privacy feature \"Scoped Storage\". The survey has 7 quick questions and should only take a few minutes.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhhKVRKp1a7lj5XsQJ6rN9HyJ8d9WGPcdGwmTibWfhPUmj_g/viewform?vc=0&c=0&w=1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ML Kit expands into NLP",
+      "summary": "Google announced the release of two new features to ML Kit: Language Identification and Smart Reply.",
+      "url": "https://android-developers.googleblog.com/2019/04/ml-kit-expands-into-nlp-with-language.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Effective Java Item# 20 – Prefer interfaces to abstract classes",
+      "summary": "In this episode, Donn talks about Item #20 in the Effective Java book (third series) by Joshua Bloch.",
+      "url": "https://fragmentedpodcast.com/episodes/157/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Announcing Android Q Beta 2",
+      "summary": "Dan Galpin highlights many of the changes in both the Q beta 1 and 2 releases, including extended support for foldables, faster ShareSheets with updated direct sharing, and high performance features such as Vulkan 1.1",
+      "url": "https://www.youtube.com/watch?v=hvUH8ZHAq3A&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

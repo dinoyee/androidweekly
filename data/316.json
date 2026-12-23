@@ -1,0 +1,161 @@
+{
+  "number": 316,
+  "date": "2018-07-01",
+  "href": "/issues/issue-316",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 中透過註解產生程式碼",
+      "summary": "Android 開發者經常得撰寫樣板程式碼，這些程式碼通常很簡單，寫法也有跡可循。Nish Tahir 和 Osama Rao 示範如何透過註解處理與程式碼產生，減少這類重複工作。",
+      "url": "https://willowtreeapps.com/ideas/generating-code-via-annotations-in-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android KTX：用 Kotlin 開發 Android 應用程式",
+      "summary": "Jovche Mitrejcevski 介紹 Android KTX（Kotlin Extensions）函式庫的內容與用法。它沿用現有 Android API 的功能，透過 Kotlin 的語言特性讓這些 API 更容易使用。",
+      "url": "https://kotlinexpertise.com/android-ktx-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別忘了 11 月要把目標 API 設為 26！",
+      "summary": "Android 團隊宣布，今年 11 月起，所有既有應用程式的更新都必須以 API 26+ 為目標。Fabio Negri 整理了一份簡短的檢查清單，幫你完成 API level 26 的調整。",
+      "url": "https://medium.com/@fabionegri/remember-remember-to-target-api-26-on-november-7ce4fdde2c08",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我剛開始做 Android 開發的幾週",
+      "summary": "Barbara Arango 分享擔任 Android 開發實習生頭四週的經歷。",
+      "url": "https://engineering.udacity.com/my-first-weeks-as-an-android-dev-e956ee49418d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Espresso 測試中停用動畫的旗標",
+      "summary": "應用程式中的某些動畫會讓 Espresso 測試失敗，這點許多人都知道。較少人知道的是，Gradle 有個旗標可以在測試時停用動畫。",
+      "url": "https://github.com/ghostbuster91/espresso-animations-disabled-test",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 上的 Firebase MLKit：條碼掃描（第三篇）",
+      "summary": "Joe Birch 深入示範如何使用 Firebase MLKit，在應用程式中掃描條碼與 QR Code。",
+      "url": "https://medium.com/@hitherejoe/exploring-firebase-mlkit-on-android-barcode-scanning-part-three-cc6f5921a108",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Slice Builders KTX 簡介",
+      "summary": "Slice Builders KTX 是 Android KTX 最近新增的功能之一。Doug Sigelbaum 示範如何用這套新 DSL 簡化建立 Slice 的流程。",
+      "url": "https://medium.com/google-developers/introducing-slice-builders-ktx-2218ebde356",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造解決實際問題的 Action（第 1 篇）：規劃與設計",
+      "summary": "準備技術面試時，許多人會先讀題，再慢慢解題。但許多公司仍採用白板面試，需要的技巧截然不同。Jessica Dene Earley-Cha 分享她如何打造一個 Action on Google，幫助大家練習白板面試。",
+      "url": "https://medium.com/google-developers/building-an-action-to-solve-a-real-world-problem-part-1-plan-design-2a701fa004c8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MotionLayout 入門（I）",
+      "summary": "MotionLayout 是 ConstraintLayout 2.0 函式庫的新類別，讓 Android 開發者管理應用程式中的動態效果與元件動畫。Nicolas Roard 透過系列文章介紹用法。",
+      "url": "https://medium.com/google-developers/introduction-to-motionlayout-part-i-29208674b10d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Koin 進行測試",
+      "summary": "依賴注入的一大優點是方便測試。Danny Preussler 用 Kotlin 依賴注入函式庫 Koin 示範實際做法。",
+      "url": "https://proandroiddev.com/testing-with-koin-ade8a46eb4d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 實作 MVVM",
+      "summary": "本文示範如何在 Gaphy 自家的 MVVM 架構中搭配使用 Android Architecture Components、Dagger 2、Retrofit 與 RxAndroid。",
+      "url": "https://proandroiddev.com/mvvm-with-kotlin-android-architecture-components-dagger-2-retrofit-and-rxandroid-1a4ebb38c699",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 adb-enhanced：Android 開發的瑞士刀",
+      "summary": "Android 開發與測試往往得用上許多彼此獨立的方法。為了減輕負擔，作者打造了 adb-enhanced。",
+      "url": "https://ashishb.net/tech/introducing-adb-enhanced-a-swiss-army-knife-for-android-development/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Stocard 正在尋找熱愛 Android 開發的夥伴。加入團隊，一起打造擁有超過 25 百萬名使用者的歐洲領先行動錢包！Stocard 曾獲 Apple 選為年度最佳應用程式之一，也是少數入選 Google 團隊 Android Excellence 的應用程式。",
+      "url": "https://www.stocard.de/jobs#op-62511-senior-android-developer-mf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們正在尋找經驗豐富、積極主動的 Android 工程師，帶頭從零開發 Android 應用程式。加入這家資金充足、持續成長的新創公司，與重視團隊文化的夥伴共事。",
+      "url": "https://angel.co/workyard/jobs/338533-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Big Nerd Ranch 招募 Android 開發者",
+      "summary": "Big Nerd Ranch 為客戶開發有助業務成長的行動應用程式、培訓開發者，並編寫暢銷的《Big Nerd Ranch Guides》系列書籍。我們正在招募 Android 工程師。",
+      "url": "https://www.bignerdranch.com/about/careers/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "加入 Android 團隊，你會用到 RxJava、Dagger 2、Retrofit、JUnit、Mockito 和 Espresso。應徵條件包括 3+ 年 Android 程式開發經驗、紮實的架構知識，以及撰寫簡潔易讀程式碼的能力。了解這些條件背後的原因：",
+      "url": "https://boards.greenhouse.io/letgo/jobs/888192",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ColorPickerView",
+      "summary": "用法和 ImageView 一樣。只要輕觸相簿照片或自訂圖片，就能取得該處的 HSV 色彩、RGB 數值與 HTML 色碼。",
+      "url": "https://github.com/skydoves/ColorPickerView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "adb-enhanced",
+      "summary": "受 android-scripts 啟發的 Android 測試與開發瑞士刀。",
+      "url": "https://github.com/ashishb/adb-enhanced",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Google Play 自動發布應用程式",
+      "summary": "Publishing API 支援上傳 APK 和推出新版本，讓你將發布作業整合至現有發布流程或自動化工作流程。本文概述 API 第 3 版中可立即使用的幾項改進。",
+      "url": "https://android-developers.googleblog.com/2018/06/automating-your-app-releases-with.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ConstraintLayout 2.0.0 alpha 1",
+      "summary": "Google 推出 ConstraintLayout 2.0 的首個 alpha 版，也是第一個包含全新 MotionLayout 類別的版本。",
+      "url": "https://androidstudio.googleblog.com/2018/06/constraintlayout-200-alpha-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "將 Java 轉換為 Kotlin",
+      "summary": "準備好從 Java 轉用 Kotlin 了嗎？Nate Ebel 在影片中示範如何輕鬆完成轉換，並介紹幾種改善轉換後程式碼的方法。",
+      "url": "https://www.youtube.com/watch?v=LB8EZLGt3cc&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fragmented：與 Sam Bobra 聊 Android 上的 gRPC",
+      "summary": "本集 Fragmented 邀請 VSCO 工程經理 Sam Bobra 聊聊 Android 上的 gRPC。她是 Android 的忠實粉絲，也是 gRPC 魔法師，有人甚至稱她為 gRPC 傳道者！",
+      "url": "http://fragmentedpodcast.com/episodes/128/",
+      "sponsored": false
+    }
+  ]
+}

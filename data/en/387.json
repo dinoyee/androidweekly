@@ -1,0 +1,203 @@
+{
+  "number": 387,
+  "date": "2019-11-10",
+  "href": "/issues/issue-387",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger Party Tricks: Deferred OkHttp Initialization",
+      "summary": "Zac Sweers shows how to leverage Dagger to defer OkHttp's initialization to a background thread and buy back precious startup time.",
+      "url": "https://www.zacsweers.dev/dagger-party-tricks-deferred-okhttp-init/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unit Test a ViewModel logic with Cloud Firestore operations",
+      "summary": "Gaëlle Minisini shares a solution to unit test a ViewModel with Firestore operations.",
+      "url": "https://proandroiddev.com/unit-test-a-viewmodel-logic-with-cloud-firestore-operations-6f6325bed61d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Check out our New Shows for Devs on YouTube",
+      "summary": "Square has Android SDKs for building payments into your own app or even kiosks for in-person payments. We also have APIs to help you manage a business outside of payments—including keeping track of your inventory or taking orders in advance. Check out the new Square YouTube channel for developers.",
+      "url": "https://www.youtube.com/channel/UC1N2X6PEMGo2xjJY1Pm0vng",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unit Testing Coroutine Suspend Functions using TestCoroutineDispatcher",
+      "summary": "Coroutines provide an elegant way to write asynchronous code, but sometimes they make it difficult to write unit tests. Craig Russell describes how to use TestCoroutineDispatcher to write efficient and stable unit tests for code written with coroutines.",
+      "url": "https://craigrussell.io/2019/11/unit-testing-coroutine-suspend-functions-using-testcoroutinedispatcher/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bitrise - CI / CD for your Android apps",
+      "summary": "From Android-specific solutions to full cross-platform support, we are here to streamline your Android development process through one, easy-to-use platform. Connect your repo and let us handle building, testing, and deployment for you. Sign up for a free trial!",
+      "url": "https://www.bitrise.io/features/android-features/?utm_source=newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweekly10112019",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modularizing your Android app, breaking the monolith (Part 1)",
+      "summary": "Stavro Xhardha starts a series of blog posts where he'll try to break a simple app into a modularized Android app using various techniques.",
+      "url": "https://www.coroutinedispatcher.com/2019/11/modularizing-your-android-app-breaking.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Working with RxJava Disposables in Kotlin\\",
+      "summary": "In this tutorial, Lawrence Tan teaches the basics of RxJava Disposables. You will be building an app from scratch that retrieves real-time cryptocurrency data.",
+      "url": "https://www.raywenderlich.com/3983802-working-with-rxjava-disposables-in-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nearby Connection API",
+      "summary": "Suchi Bansal writes about nearby connections, a peer-to-peer networking API that allows apps to easily discover, connect to, and exchange data with nearby devices in real-time, regardless of network connectivity.",
+      "url": "https://proandroiddev.com/nearby-connection-api-b235529e6643",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android CameraX: Tap to focus, Pinch to zoom, Zoom slider.",
+      "summary": "There’s been a lot of excitement around CameraX. With its next alpha release and its upcoming beta release next month, Husayn Hakeem takes a look at some of the new APIs and features that have been added.",
+      "url": "https://proandroiddev.com/android-camerax-tap-to-focus-pinch-to-zoom-zoom-slider-eb88f3aa6fc6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout Flow: Simple Grid Building Without Nested Layouts",
+      "summary": "ConstraintLayout chains are great, but they only work for one row of items. Andrew Marshall shows how ConstraintLayout Flow allows a long chain of items to wrap onto multiple rows or columns.",
+      "url": "https://www.bignerdranch.com/blog/constraintlayout-flow-simple-grid-building-without-nested-layouts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Learn Kotlin Through Unit Tests",
+      "summary": "It’s a scary first step to begin writing Kotlin code, especially if no one on the team is familiar with it. David Herman suggests starting with unit tests.",
+      "url": "https://medium.com/androiddevelopers/learn-kotlin-through-unit-tests-914106d2d8c5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ProGuard & R8: Part 1",
+      "summary": "Dustin Summers demystifies the ProGuard & R8 black box and teaches developers how to properly diagnose the code going into and coming out of these build tools. He explains why you should care and why applying these tools should be a priority before shipping any code into the wild.",
+      "url": "https://dustn.dev/post/2019-11-6-understanding-the-android-build-pipeline/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons: Loading V3",
+      "summary": "Mark Allison shows how to take a Lottie animated loading indicator, and implement it as an AnimatedVectorDrawable.",
+      "url": "https://blog.stylingandroid.com/animatedicons-loading-v3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin extension functions: more than sugar",
+      "summary": "Kotlin’s extension functions have been around for a while, but Patrick Cousins takes a step back and looks more deeply at a core feature of the language.",
+      "url": "https://medium.com/@patrickcousins/kotlin-extension-functions-more-than-sugar-1f04ca7189ff",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "The Evolution of Material Design’s Text Fields",
+      "summary": "Susanna Zaraysky shows how user research reshaped the design of Google’s open-source text fields.",
+      "url": "https://medium.com/google-design/the-evolution-of-material-designs-text-fields-603688b3fe03",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Come join the excellent Android Development team at State Farm! We love Kotlin, Jetpack, and keeping our crash-free rate 💯. Highly autonomous, easygoing, with excellent work/life balance. We deliver new features to Play Store every three weeks, and have the support to constantly pursue innovation.",
+      "url": "https://findjobs.statefarm.com/ShowJob/JobId/383227/SoftwareDeveloperMobileDevelopment",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android developer",
+      "summary": "Do you care about really high quality in code but also think it's important that the things you build are based on actual user needs and the user experience? Then Daresay is the right company for you!",
+      "url": "https://daresay.co/job/android-developer-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin Developer",
+      "summary": "Join X-Team, the most energizing community for developers, and work with the world's leading brands on long-term, full-time teams. From anywhere.",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ChiliPhotoPicker",
+      "summary": "Photo picker library for android. Let's you pick photos directly from files, or navigate to camera or gallery",
+      "url": "https://github.com/ChiliLabs/ChiliPhotoPicker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxRequester",
+      "summary": "Simple & Clean RxJava requester for Android",
+      "url": "https://github.com/ShabanKamell/RxRequester",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FlipTabs",
+      "summary": "FlipTabs is a lightweight library that contains a 2-tab view that switches using flip animation",
+      "url": "https://github.com/Chrisvin/FlipTabs",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "recycleradapter-generator",
+      "summary": "Make displaying RecyclerViews easier by generating it's adapter with simple annotations",
+      "url": "https://github.com/PsHegger/recycleradapter-generator",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Cheat Sheet and Quick Reference",
+      "summary": "Download a handy 2-page PDF Kotlin Cheat Sheet and Quick Reference",
+      "url": "https://www.raywenderlich.com/6362971-kotlin-cheat-sheet-and-quick-reference",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developers Blog: Modern app and game distribution on Google Play",
+      "summary": "The Google Play team is focusing on modern app and game distribution — a set of powerful and customizable distribution features and tools that work together to power your success on Google Play.",
+      "url": "https://android-developers.googleblog.com/2019/11/modern-app-and-game-distribution-on.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking Android Dev Summit 2019 with Florina Muntenescu",
+      "summary": "Android Dev Summit 2019 brought many announcements and updates. Denis and Ash invited Florina Muntenescu to discuss highlights from two days of the major event for Android Developers this year.",
+      "url": "https://devpodcast.app/android-dev-podcast-6/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Code Comments",
+      "summary": "In this episode of Fragmented, Donn talks about when it’s appropriate to comment your code.",
+      "url": "https://fragmentedpodcast.com/episodes/180/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin/Everywhere Twin Cities 2019",
+      "summary": "Playlist of all the presentations from Kotlin/Everywhere Twin Cities",
+      "url": "https://www.youtube.com/playlist?list=PLRIsvmiLqpX3_cCqrLszKXmW9IdtnFl75&app=desktop",
+      "sponsored": false
+    }
+  ]
+}

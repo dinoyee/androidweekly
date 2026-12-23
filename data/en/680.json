@@ -1,0 +1,175 @@
+{
+  "number": 680,
+  "date": "2025-06-22",
+  "href": "/issues/issue-680",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Runway's 2025 Mobile Release Survey",
+      "summary": "Responses from 300+ mobile teams show that automation alone isn't solving core challenges: teams that invest significantly in automation still lose 6–10 hours per release to manual busywork and coordination overhead – about the same as teams with less automation in place! See why →",
+      "url": "https://www.runway.team/whitepapers/2025-state-of-mobile-release-management-report?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=jun-20-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Elegant Error Handling in Kotlin: Using runCatching and Result",
+      "summary": "Ignacio Carrión shows how Kotlin’s runCatching combined with the Result type enables clear, functional-style error handling—supporting chaining, recovery, and exception handling without verbose try/catch blocks.",
+      "url": "https://carrion.dev/en/posts/runcatching-result-pattern/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Autofill in Compose 1.8.0",
+      "summary": "Bryan Herbst explains how Compose 1.8.0's new autofill APIs are a big improvement for developers requiring significantly less code and offering more functionality.",
+      "url": "https://bryanherbst.com/2025/06/12/compose-autofill-update/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🚀 Faster Android app releases with automated QA",
+      "summary": "Manual testing on Android is slow, fragmented, and unreliable—and without broad device coverage, critical bugs slip through. QA Wolf delivers 80% automated coverage in weeks, running tests on high-fidelity Android emulators with full gesture, sensor, and visual support. Tests run in 100% parallel with zero flakes—so you can release faster, with confidence. Schedule a demo.",
+      "url": "https://www.qawolf.com/?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=ACQ_All_Demo_Conversions__NewsletterAudience_-_Newsletter_FasterAndroidAppReleases_20250622-None_Experiment-FALSE&utm_term=cta-ScheduleADemo&utm_content=FasterAndroidAppReleases_ScheduleADemo_None_Headline%3AFasterAndroidAppReleasesWithAutomatedQA____Newsletter-PrimaryPlacement_20250622_v1_",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing a LottieAnimation in Compose",
+      "summary": "Jordi Coll Marin presents several effective strategies for reliably testing Lottie animations in Jetpack Compose UI tests.",
+      "url": "https://medium.com/justeattakeaway-tech/testing-a-lottieanimation-in-compose-2f94329a3079",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering ConstraintLayout in Jetpack Compose: From Basics to Advanced",
+      "summary": "Karishma Agrawal guides developers through implementing ConstraintLayout in Jetpack Compose, showing how it enables precise, flat, performant layouts ideal for complex UI scenarios.",
+      "url": "https://proandroiddev.com/mastering-constraintlayout-in-jetpack-compose-from-basics-to-advanced-cbe1cb1a4b2b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Future Of Android: Why Navigation 3 is a Game-Changer!",
+      "summary": "Ashiq highlights that Navigation 3 enables state-driven, flexible navigation in Compose, offering improved predictability and alignment with modern Android app architecture.",
+      "url": "https://proandroiddev.com/future-of-android-why-navigation-3-is-a-game-changer-f835f841c17f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Top 3 things to know for AI on Android at Google I/O ‘25",
+      "summary": "Google highlights Gemini Nano for on-device ML, enhanced custom model support with AI Edge and Play for On-Device AI, and new cloud AI integrations using Firebase AI Logic.",
+      "url": "https://android-developers.googleblog.com/2025/06/top-3-updates-for-ai-on-android-google-io.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Does Cursor Generate Accessible Android Apps?",
+      "summary": "Eevis Panula finds Cursor’s AI-generated Android apps often lack proper accessibility and lag behind tools like Gemini or Junie.",
+      "url": "https://eevis.codes/blog/2025-06-16/does-cursor-generate-accessible-android-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animating Text along a Path in Jetpack Compose",
+      "summary": "sinasamaki demonstrates how to animate and position text along any path in Jetpack Compose by leveraging the Path API for rotation, measurement, and curved text effects.",
+      "url": "https://www.sinasamaki.com/animating-text-along-a-path-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material 3 Expressive for Compose: Loading Indicator",
+      "summary": "Joe Birch examines the new Material 3 Expressive LoadingIndicator in Compose, which uses animated polygons for more engaging loading states.",
+      "url": "https://joebirch.co/android/material-3-expressive-for-compose-loading-indicator/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "debugln",
+      "summary": "Dead simple logging for Kotlin Multiplatform apps. Supports: Android, iOS, JVM, Browser (JS/WASM), NodeJS targets.",
+      "url": "https://github.com/alexstyl/debugln",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ktor 3.2.0 Is Now Available",
+      "summary": "Jetbrains announces Ktor 3.2.0, adding typed configuration deserialization, new optional DI and HTMX modules, Gradle version catalog support, and Unix domain socket support for CIO with performance improvements.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/06/ktor-3-2-0-is-now-available/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Devs Live Stream - Recompositions & Animations",
+      "summary": "Jov Mit's livestream recording working on optimizing recompositions & animations.",
+      "url": "https://www.youtube.com/watch?v=HNKz07wMKpY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The $4000 Mistake I Made as a Freelancer (my journey)",
+      "summary": "Daniel Atitienei shares an experience from the start of his freelancing career.",
+      "url": "https://www.youtube.com/watch?v=jLokcaKkZDQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "All about Androidify with Rebecca Frank and Roberto Orgiu!",
+      "summary": "Seb, Roberto and Rebecca talk about the new Androidify sample app, launched at Google I/O. Find out about some fun behind the scenes facts, the many adaptive layout tricks used, and marvel at the many sweet sweet animations in the app.",
+      "url": "https://www.youtube.com/watch?v=Irc6moPhows",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Unlock the full potential of your game with Vulkan and ADPF",
+      "summary": "Vulkan unlocks the potential of modern mobile graphics hardware, bringing new features, and increased performance.",
+      "url": "https://www.youtube.com/watch?v=vxtX5ul6aL8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Reaching billions: Multiplatform strategies and performance tools for Android",
+      "summary": "Discover how major updates to Google Play Games on PC allows you to effortlessly expand your reach and maximize your game's potential",
+      "url": "https://www.youtube.com/watch?v=oNU8Zl-_ez8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Detect Root Causes of Performance Issues in your Kotlin App",
+      "summary": "Miguel walks you through how you can detect and investigate the root cause of performance issues using the Timeline User Session View in the Kotzilla Platform.",
+      "url": "https://www.youtube.com/watch?v=onLYPlvOzJE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigating the future with Jetpack Navigation 3 - Core Concepts",
+      "summary": "Explore the core concepts of Jetpack Navigation 3 and how it simplifies navigation in Compose apps.",
+      "url": "https://www.youtube.com/watch?v=opLYavQHBB8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Full Guide to Material3 Theming in Compose Multiplatform",
+      "summary": "Philipp Lackner shows how you can set up your Material3 theme in Compose Multiplatform with colors, fonts and shapes.",
+      "url": "https://www.youtube.com/watch?v=SH7HzLUjyBs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What’s new in Android development at Google I/O 2025 (part 2)",
+      "summary": "Dan Galpin covers part two of the biggest announcements from Google I/O 2025. From Jetpack Compose, Camera and Media, accessibility, Kotlin Multiplatform, Android development tools, Google Play, and more.",
+      "url": "https://www.youtube.com/watch?v=iB6lYZ_9VxI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Makers by droidcon 2025",
+      "summary": "Playlist of all the presentations from Android Makers by droidcon 2025",
+      "url": "https://www.youtube.com/playlist?list=PLn7H9CUCuXAuEvoiAbUMD-Z2dw51BTrMT",
+      "sponsored": false
+    }
+  ]
+}

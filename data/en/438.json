@@ -1,0 +1,210 @@
+{
+  "number": 438,
+  "date": "2020-11-01",
+  "href": "/issues/issue-438",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "In-app Updates: be prepared for the critical-bug-case",
+      "summary": "Bevan Steele shows how to build an \"emergency\" update mechanism that you can trigger using the In-app Update library.",
+      "url": "https://www.rockandnull.com/in-app-updates/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DayNight — Applying dark mode without recreating your app",
+      "summary": "Jamshid Mamatkulov shares an example of how to allow your app to switch between light and dark mode without restarting the app.",
+      "url": "https://proandroiddev.com/daynight-applying-dark-mode-without-recreating-your-app-c8a62d51092d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines on Android Made Simple",
+      "summary": "Federico Puy provides a clear and straightforward guide to get on board with the latest concurrency design pattern, Kotlin Coroutines.",
+      "url": "https://proandroiddev.com/coroutines-on-android-made-simple-32274132fc7e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fewer crashes and more stability with Kotlin",
+      "summary": "Florina Muntenescu shares a couple of the ways Kotlin improved the stability of some apps but also looks at the results of some Google Play store stats and see if there’s a correlation between using Kotlin and the number of crashes.",
+      "url": "https://medium.com/androiddevelopers/fewer-crashes-and-more-stability-with-kotlin-b606c6a6ac04",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 2 in Android Dynamic Multimodule project",
+      "summary": "This article by Lukáš Sztefek focuses on the approach based on the dynamic-feature modules, where the feature module depends on the main application module and not vice versa",
+      "url": "https://blog.thefuntasty.com/dagger-2-in-android-dynamic-multimodule-project-c90954630615",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Automate dependencies upgrades with Releases Hub",
+      "summary": "Maxi Rosson shares a way to automatically keep your Gradle project dependencies up to date.",
+      "url": "https://medium.com/swlh/automate-dependencies-upgrades-with-releases-hub-8eac6d7f43d6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making Android UI testing enjoyable",
+      "summary": "In this post, Rafa Vázquez shares some of the work he's been doing to make UI testing less painful!",
+      "url": "https://dev.to/adevintaspain/making-android-ui-testing-enjoyable-3a1n",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Jetpack Compose: @Preview annotation",
+      "summary": "The ability to Preview Jetpack Compose composables within Android Studio is possibly one of Joe Birch's favorite things about this new way of building apps.",
+      "url": "https://joebirch.co/android/exploring-jetpack-compose-preview-annotation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Motion: Container Transform",
+      "summary": "The latest Material Design Components introduced Material Transitions and Motion. In this series, Mark Allison looks at the different transitions, and explore how and, perhaps more importantly, when to use them.",
+      "url": "https://blog.stylingandroid.com/material-motion-container/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines Exception Handling Cheat Sheet",
+      "summary": "Lukas Lechner has created a cheat sheet that could be helpful for implementing appropriate exception handling in coroutine-based code.",
+      "url": "https://www.lukaslechner.com/coroutines-exception-handling-cheat-sheet/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android library development - Getting started",
+      "summary": "Jeroen Mols starts a mini-series covering the differences between SDK and App development and explores some interesting challenges around SDK modularization and transitive dependencies.",
+      "url": "https://jeroenmols.com/blog/2020/10/28/library-gettingstarted/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Proto DataStore Android: Is It Worth It?",
+      "summary": "Jetpack DataStore is a new way of storing data in Android, and today Vlad Sonkin takes a look at the Proto DataStore with a typical example.",
+      "url": "https://vladsonkin.com/proto-datastore-android-is-it-worth-it/?utm_source=feedly&utm_medium=rss&utm_campaign=proto-datastore-android-is-it-worth-it",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating the deprecated Kotlin Android Extensions compiler plugin",
+      "summary": "JetBrains deprecated Kotlin Android Extensions compiler plugin, so Ahmad El-Melegy checks out a good alternative: Android View Binding.",
+      "url": "https://proandroiddev.com/migrating-the-deprecated-kotlin-android-extensions-compiler-plugin-to-viewbinding-d234c691dec7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Leak detection: Android Studio vs LeakCanary",
+      "summary": "Py digs into code to figure out why sometimes LeakCanary shows memory leaks where Android Studio does not.",
+      "url": "https://dev.to/pyricau/leak-detection-android-studio-vs-leakcanary-35j5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KMM exploration",
+      "summary": "Jamie McDonald writes about his experiment with KMM to write Kotlin code to run on both Android and iOS.",
+      "url": "https://jdam.cd/kmm-exploration/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Netflix Android and iOS Studio Apps in Kotlin",
+      "summary": "David Henry & Mel Yahya write about using Kotlin Multiplatform for platform agnostic business logic in Kotlin and compiling to a Kotlin library for Android and a native Universal Framework for iOS via Kotlin/Native.",
+      "url": "https://netflixtechblog.com/netflix-android-and-ios-studio-apps-kotlin-multiplatform-d6d4d8d25d23",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer at onX",
+      "summary": "As a Senior Android Engineer, you will work on a talented cross-platform team to develop user-facing features using the latest mapping and Android technologies. At onX we bring our devotion to the outdoors to work daily with a singular, powerful goal; to awaken the adventurer inside everyone.",
+      "url": "https://onxmaps.bamboohr.com/jobs/view.php?id=234&source=aWQ9MTA%3D",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "releases-hub-gradle-plugin",
+      "summary": "Gradle Plugin to automatically upgrade your gradle project dependencies and send a GitHub pull request with the changes.",
+      "url": "https://github.com/releaseshub/releases-hub-gradle-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Helpful product updates from Firebase Summit 2020",
+      "summary": "Francis Ma shares some of the new features coming to FIrebase.",
+      "url": "https://firebase.googleblog.com/2020/10/whats-new-at-Firebase-Summit-2020.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "kotlinx.coroutines 1.4.0: Introducing StateFlow and SharedFlow",
+      "summary": "Jetbrains announced the release of version 1.4.0 of the Kotlin Coroutines library. The highlights of the release are StateFlow and SharedFlow, which are being promoted to stable API",
+      "url": "https://blog.jetbrains.com/kotlin/2020/10/kotlinx-coroutines-1-4-0-introducing-stateflow-and-sharedflow/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Hilt the DI Ground Running",
+      "summary": "Moyinoluwa Adeyemi teaches about the concept of Dependency Injection - first without libraries, and then with Hilt. You’ll learn how to incorporate Hilt into a new app and how to migrate an existing app.",
+      "url": "https://www.youtube.com/watch?v=l4mclUMaEr8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Migrating from LiveData to Coroutines and Flow",
+      "summary": "Jossi Wolf's presentation will help you tackle your migration from LiveData to Coroutines and Flow and improve your codebase.",
+      "url": "https://www.youtube.com/watch?v=j91fz33v_iM&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "DevFest South Africa - No Play Services? No Worries!",
+      "summary": "What if you are building apps for a device that does not implement the Play Services. Julien Salvi shares a glimpse of the tools you can use to build your Android applications without the Play Services such as OpenStreetMap, OpenPush, or alternative ways to deploy an APK",
+      "url": "https://www.youtube.com/watch?v=Y1n5nl15174&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dependency Injection: Comparing Dagger, Koin and Hilt",
+      "summary": "Hilt is the new kid on the dependency injection block. How does this compare to Dagger, Manual dependency injection, and Koin? Maia Grotepass' presentation will help you decide!",
+      "url": "https://www.youtube.com/watch?v=-MJm4UGoh5I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Breaking down destructuring declarations",
+      "summary": "In this video, Florina discusses the use of Kotlin’s destructuring declarations, how to implement it in your own classes, and much more!",
+      "url": "https://www.youtube.com/watch?v=VIrIl03kn44",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Paging3",
+      "summary": "Romain and Chet talked with Dustin Lam and Chris Craik from the Toolkit team about Paging3.",
+      "url": "http://androidbackstage.blogspot.com/2020/10/episode-151-paging3.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Assistant on Air - Games season",
+      "summary": "Assistant on Air is all about game development. Hear from game creators who recently built some fun and creative Assistant games for smart displays. Learn about the opportunities on this new gaming platform, the game design process, and technical best practices to delight players in this quickly expanding market.",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsIKhzT-8-78KerqzhBfVhMyI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Summit 2020",
+      "summary": "Playlist for Firebase Summit 2020, a two-day virtual event packed with product updates, technical talks, demos, and more.",
+      "url": "https://www.youtube.com/playlist?list=PLl-K7zZEsYLlRjj-mSComCq3Vd4IJese1",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "number": 163,
+  "date": "2015-07-26",
+  "href": "/issues/issue-163",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Drag and Swipe with RecyclerView",
+      "summary": "This article will expand on the previous article, adding support for grid layouts, “handle” initiated drags, indicating the selected view, and custom swipe animations.",
+      "url": "https://medium.com/@ipaulpro/drag-and-swipe-with-recyclerview-6a6f0c422efd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Prism Fundamentals – Part 2",
+      "summary": "Mark Allison continues with his series on Prism – an all-new dynamic theming library for Android.",
+      "url": "https://blog.stylingandroid.com/prism-fundamentals-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Squeezing your Gradle builds",
+      "summary": "Saúl Molinero shares some great Gradle tips and tricks.",
+      "url": "http://saulmm.github.io/squeezing-gradle-builds/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dude, Where's My char[]?",
+      "summary": "When Android M preview 2 was released, there were reports of LeakCanary crashing when parsing heap dumps. LeakCanary reached into the char array of a String object to read a thread name, but in Android M that char array wasn't there anymore!",
+      "url": "https://corner.squareup.com/2015/07/dude-wheres-my-char.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Glide – How Yelp’s Android App Loads Images",
+      "summary": "Engineers at Yelp explored several solutions to the problem of downloading and handling several images in parallel, and ultimately decided that Glide provided a great combination of performance, ease of use, and a robust feature set.",
+      "url": "http://engineeringblog.yelp.com/2015/07/glide-how-yelps-android-app-loads-images.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "My verdict for unit testing on Android",
+      "summary": "Matthias Käppler's verdict for unit testing on Android: it's 2015, and it's still somewhat broken. Perhaps not as broken as it used to be, but still broken in some really fundamental ways.",
+      "url": "https://plus.google.com/+MatthiasK%C3%A4ppler/posts/8sBUyYyRXfn",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Overview of the Android Design Support Library",
+      "summary": "Paul Trebilcox-Ruiz gives a visual overview of the controls provided by the Design Support library.",
+      "url": "http://code.tutsplus.com/articles/overview-of-the-android-design-support-library--cms-24234",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to test a watch face?",
+      "summary": "Chiu-Ki Chan created an Android Wear watch face that shows the time with a different cat depending on how many steps you walked that day. How do you test something like that?",
+      "url": "http://blog.sqisland.com/2015/07/how-to-test-a-watch-face.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "InstaMaterial meets Design Support Library",
+      "summary": "In this post the author updates his InstaMaterial source code from custom views implementatations to those provided by Google's Material support library.",
+      "url": "http://frogermcs.github.io/instamaterial-meets-design-support-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making a TDD-based HackerNews client for Android",
+      "summary": "This post (and the ones that will likely follow it) share a little bit about some of the techniques used to follow a TDD-based workflow for developing a Hacker News client application.",
+      "url": "http://www.philosophicalhacker.com/2015/07/17/making-a-tdd-based-hackernews-client-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Databinding: Goodbye Presenter, hello ViewModel!",
+      "summary": "The author illustrates the change from MVP to MVVM via Google's new Data Binding support, using Hannes Dorfmann’s illustration from the introduction of his Ted Mosby framework",
+      "url": "http://tech.vg.no/2015/07/17/android-databinding-goodbye-presenter-hello-viewmodel/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Get 5+ Job Offers in One Week!",
+      "summary": "Hired gives top Android developers more power in their job search. You'll create a profile & over 1 week tech companies will apply to you! You'll get salary/equity offers upfront & you're under no obligation to accept any offer. Interested? Join Hired today!",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-q3_15-androidweeklyspons",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Make the right FAB",
+      "summary": "After some analysis on the FABs in some apps using the latest L release, UX GDE Taylor Ling is surprised to find the huge inconsistence in the implementation of FAB, even in Google's apps.",
+      "url": "http://androiduiux.com/2015/07/22/make-the-right-fab/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software engineer",
+      "summary": "Own and build new features on the Peak Android app Solve challenging client performance and scaling issues Use expert knowledge of the Android platform to help guide design and engineering decisions Improve unit testing and continuous integration processes",
+      "url": "https://peak.workable.com/jobs/88266",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer Android (m/f)",
+      "summary": "Rheinfabrik is hiring! Founded in 2012, Rheinfabrik, located in Düsseldorf, Germany, produces high-quality mobile apps for both iOS and Android. Since 2015 Rheinfabrik is the exclusive solution partner for trivago, the worldwide leading hotel search and price comparison engine.",
+      "url": "http://www.rheinfabrik.de/i-love-android.pdf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ Booking.com",
+      "summary": "Join to improve the best travel app - Booking.com is the biggest accommodation reservation platform with 850 000 reservations made daily - there are challenges to accept!",
+      "url": "https://workingatbooking.com/vacancies/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Dart",
+      "summary": "In Dart 2.0, the team added new module is called Henson, which is an annotation processor that helps you navigate between activities.",
+      "url": "https://github.com/f2prateek/dart",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Retroauth",
+      "summary": "Android library build on top of retrofit, for simple handling of authenticated requests",
+      "url": "https://github.com/Unic8/retroauth",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Lighting the way with BLE beacons",
+      "summary": "Google is expanding the range of use cases for beacon technology by publishing a new and open format for BLE beacons that anyone can use: Eddystone. Eddystone is robust and extensible: It supports multiple frame types for different use cases, and it supports versioning to make introducing new functionality easier",
+      "url": "http://googledevelopers.blogspot.com/2015/07/lighting-way-with-ble-beacons.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Connect With the World Around You Through Nearby APIs",
+      "summary": "Nearby provides a proximity API, Nearby Messages, for iOS and Android devices to discover and communicate with each other, as well as with beacons.",
+      "url": "http://googledevelopers.blogspot.com/2015/07/connect-with-world-around-you-through.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Smartphone Test Farm",
+      "summary": "Control and manage real Smartphone devices from your browser.",
+      "url": "https://openstf.github.io/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Android Dialogs: Richa Khandelwal",
+      "summary": "While in Mountain View, Chiu-Ki takes some time to talk to Richa Khandelwal, Senior Software Engineer at Coursera, about Android and VIPER.",
+      "url": "https://www.youtube.com/watch?v=VTaguVtvuYI",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Follow Us On Google+",
+      "summary": "",
+      "url": "https://plus.google.com/108270462768813988861/posts",
+      "sponsored": false
+    }
+  ]
+}

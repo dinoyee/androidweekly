@@ -1,0 +1,119 @@
+{
+  "number": 688,
+  "date": "2025-08-17",
+  "href": "/issues/issue-688",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "2025 行動應用程式發布管理現況",
+      "summary": "Runway 最新報告指出，單靠自動化仍無法解決行動應用程式發布的核心問題。即使大力投入自動化，團隊每次發布仍要花 6–10 小時處理人工雜務與協調工作，和自動化程度較低的團隊差不多！閱讀完整報告 →",
+      "url": "https://www.runway.team/whitepapers/2025-state-of-mobile-release-management-report?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=aug-17-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將暫停函式或 Flow 轉成回呼",
+      "summary": "Marcin Moskała 示範如何將 Kotlin 的暫停函式與 Flow 轉成回呼式 API，包括用 launch 包裝暫停函式以處理結果與錯誤，以及在 CoroutineScope 內使用 collect 將 Flow 轉成回呼。",
+      "url": "https://kt.academy/article/interop-coroutines-to-callback",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "整合測試實務指南：搭配 Hilt、Compose 與 Room",
+      "summary": "Tobi Oyelekan 以 DogBreed App 為例，示範如何使用 Hilt、Jetpack Compose 與 Room 設定 Android 整合測試。他以模擬回應取代實際 API，並使用記憶體內的 Room 資料庫測試真實使用流程，無須模擬內部各層，就能驗證 UI、ViewModel 與資料存取層能否正確協作。",
+      "url": "https://proandroiddev.com/integration-testing-on-android-a-practical-guide-with-hilt-compose-room-73d49e243001",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 與 Koog 打造深度研究 AI 代理程式",
+      "summary": "Kashif Mehmood 介紹 Kotlin 原生框架 Koog，可用來為 Android、Spring 與桌面平台開發 AI 代理程式。",
+      "url": "https://proandroiddev.com/building-agentic-deep-research-with-kotlin-and-koog-part1-e48c38983ac6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AudioTrack 打造精準到取樣點的節拍器",
+      "summary": "Nazarii Moshenskyi 示範如何在 Android 上使用 AudioTrack 並計算 PCM 音訊框數，打造精準到取樣點的節拍器。",
+      "url": "https://moshenskyi.medium.com/building-a-sample-accurate-metronome-with-audiotrack-in-android-7da27ac7dae1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 RecyclerView 的捲動事件傳給 Compose 父元件",
+      "summary": "Leonidas Partsas 示範如何搭配 Scaffold、AndroidFragment、NestedScrollDispatcher 與 NestedScrollConnection，將既有 RecyclerView 的捲動事件整合到 Jetpack Compose 版面，讓頂端應用程式列隨捲動收合或展開。",
+      "url": "https://le0nidas.gr/2025/08/10/send-recyclerviews-scroll-events-to-a-compose-parent/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Jetpack Compose 中的 Material Design",
+      "summary": "Selen Demir 以 3 分鐘指南為 Compose 系列收尾，示範如何在 Jetpack Compose 中透過 Compose 函式、主題與動態樣式套用 Material Design，全程不必使用 XML。",
+      "url": "https://proandroiddev.com/article-5-everything-you-need-to-know-about-material-design-in-jetpack-compose-d5b7537e89c4",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WordMasterKMP",
+      "summary": "Joreilly 的 WordMasterKMP 是 Wordle 的多平台仿作，使用 Kotlin Multiplatform 共用遊戲邏輯。",
+      "url": "https://github.com/joreilly/WordMasterKMP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Landscapist",
+      "summary": "Skydoves 示範如何用 Landscapist 簡化 Jetpack Compose 的圖片載入。它支援 Glide、Coil 與 Fresco，內建動畫、預留圖與色盤擷取功能，也能透過 Coil3 支援多平台。",
+      "url": "https://github.com/skydoves/landscapist",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack Compose ’25 年 8 月版新功能",
+      "summary": "Jetpack Compose 1.9 新增 Modifier.dropShadow() 與 Modifier.innerShadow() 修飾符，可自訂方框陰影效果，突破預設陰影只能依高度變化的限制。",
+      "url": "https://android-developers.googleblog.com/2025/08/whats-new-in-jetpack-compose-august-25-release.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "呈現層、領域層與資料層的模型與映射器",
+      "summary": "這段影片介紹 Android 或 KMP 常見的分層架構，以及呈現層、領域層與資料層中不同類型的模型與映射器。",
+      "url": "https://www.youtube.com/watch?v=_1RiiR2jZ1w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 建立可選取項目的清單",
+      "summary": "Jov Mit 示範如何在 Jetpack Compose 中建立可選取項目的清單。",
+      "url": "https://www.youtube.com/watch?v=6JK_UHJAqaM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kevin Galligan 談 KMP 的挑戰與 AI",
+      "summary": "Touch Lab 執行長 Kevin Galligan 分享自己的 Android 開發歷程，深入比較 Kotlin Multiplatform 與其他跨平台框架，探討 AI 在行動開發中的角色，並回顧透過 DroidCon NY 建立社群的經驗。",
+      "url": "https://open.spotify.com/episode/4GxLDsxrd7o89npL5vOPIa?si=P4PiROmqRfKZ5fQNM68wcg&nd=1&dlsi=cdef66bdf7a94066",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "進階共享元素轉場：讓形狀平滑變換",
+      "summary": "Rebecca Franks 示範 Jetpack Compose 的進階共享元素轉場，結合形狀變換、Material 3 新增的表現力造型與核心動畫 API，打造流暢討喜的 UI 體驗。",
+      "url": "https://www.youtube.com/watch?v=0moEXBqNDZI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "多平台函式庫開發案例研究",
+      "summary": "Dylan Bennett 分享建置與維護 Kotlin Multiplatform 函式庫的實務經驗，從為各平台 API 建立抽象層，到因應生態系快速演進。",
+      "url": "https://www.youtube.com/watch?v=vMNCAryfJys",
+      "sponsored": false
+    }
+  ]
+}

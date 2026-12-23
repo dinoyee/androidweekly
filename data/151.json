@@ -1,0 +1,168 @@
+{
+  "number": 151,
+  "date": "2015-05-03",
+  "href": "/issues/issue-151",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "優雅地寫單元測試 — Droidcon Spain 2015",
+      "summary": "這份投影片介紹單元測試的基礎與重要性，並透過檢視 GitHub 上的 Android 專案，說明如何撰寫新測試及改進既有測試。",
+      "url": "https://speakerdeck.com/guardiola31337/elegant-unit-testing-droidcon-spain-2015",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發探險：使用者通知",
+      "summary": "Spire 團隊全面介紹 Android 通知，內容從 GCM 涵蓋到自動同步通知。",
+      "url": "https://medium.com/@Bicx/adventures-in-android-user-notifications-e6568871d9be",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何加入 Facebook 原生「讚」按鈕",
+      "summary": "「讚」按鈕是提高網站流量的重要手段之一。Facebook 推出的原生「讚」按鈕 LikeView，讓開發者能在 Android 或 iOS 應用程式中直接加入這項功能。",
+      "url": "http://inthecheesefactory.com/blog/how-to-add-facebook-like-button-in-android-app/en",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過資料匯出將 Play 數據整合到工作流程",
+      "summary": "現在可以透過 Google Cloud Storage 存取及匯出應用程式與遊戲的所有統計資料，包括安裝次數、評分與 GCM 使用量。",
+      "url": "http://android-developers.blogspot.com/2015/04/integrate-play-data-into-your-workflow.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Dagger 1 遷移到 2",
+      "summary": "這篇簡短教學示範如何從 Dagger 1 遷移到 2。",
+      "url": "http://frogermcs.github.io/dagger-1-to-2-migration/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "製作 Android Wear 錶面（第 3 篇）",
+      "summary": "本系列透過製作顯示即時天氣資料的 Android Wear 錶面，探討開發穿戴式應用程式的挑戰。第 3 篇介紹穿戴式裝置的 API。",
+      "url": "http://swarmnyc.com/whiteboard/building-android-wear-watch-face-with-live-weather-data-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何讓 Android 應用程式能做單元測試（第 1 篇）",
+      "summary": "Android 應用程式很難做單元測試，常見的架構設計方式有時甚至讓測試無從下手。Matt Dupree 介紹另一種組織 Android 應用程式的方式，讓單元測試更容易進行。",
+      "url": "http://philosophicalhacker.com/2015/05/01/how-to-make-our-android-apps-unit-testable-pt-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 效能技巧",
+      "summary": "許多 Android 效能技巧都是為了避開 Dalvik 的問題。Android 5+ 的執行環境 ART 有截然不同的效能特性，其中最可能受影響的技巧是物件池。本文說明原因。",
+      "url": "https://plus.google.com/109486821799932251955/posts/WNmqMFQqXeS",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Java 反射避開問題",
+      "summary": "Jose Arinas 介紹一種運用 Java 反射避開 Bluetooth 連線問題的方法。",
+      "url": "https://medium.com/devs-foodit/java-reflection-workarounds-ac2786cbc95b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dirty Phrasebook（第 5 篇）",
+      "summary": "Mark Allison 在 Dirty Phrasebook 系列第 5 篇聚焦 MainActivity，說明它如何串起前幾篇介紹的翻譯引擎、版面配置與 InputView。",
+      "url": "https://blog.stylingandroid.com/dirty-phrasebook-part-5/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Intel® INDE 加快原生應用程式開發",
+      "summary": "在慣用的 IDE 整合工具，撰寫原生程式碼，節省開發時間。Intel® Integrated Native Developer Experience（Intel® INDE）是跨架構開發套件，提供工具、支援與 IDE 整合，協助開發適用於 Intel® Architecture 的高效能應用程式。",
+      "url": "https://software.intel.com/en-us/intel-inde?utm_source=Android+Weekly&utm_medium=Banner+Ad&utm_campaign=Android+ASMO+Q2-15+Android+Weekly&utm_content=General+Developers",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "一週內收到 5+ 份工作邀約！",
+      "summary": "Hired 讓頂尖 Android 開發者掌握求職主動權。建立個人檔案後，科技公司會在 1 週內主動邀請你加入。薪資與股權條件一開始就看得到，由你決定是否接受。有興趣就加入 Hired！",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-q2_15-androidweeklyspons",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "使用者測試指南",
+      "summary": "易用性測試能找出設計中的問題與瓶頸。不同的測試目標適合不同的使用者測試方式。該不該預先設計腳本？本文說明有腳本與無腳本測試的差異，以及如何充分運用兩者。",
+      "url": "http://thenextweb.com/creativity/2015/04/27/user-testing-explained/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Adobe After Effects 元件貼紙集",
+      "summary": "這套元件也包含製作 Material Design 陰影的動畫預設集，以及導覽列、狀態列與觸控漣漪等可操控的動畫元件。",
+      "url": "https://dribbble.com/shots/2019739-After-Effects-for-Material-Design?list=users&offset=0",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Expensify 徵 Android 開發者",
+      "summary": "一起解決費用報支的痛點！我們正在尋找能主動做事、充滿熱情、善於合作，且具備紮實 Android 經驗的多面手，一起讓業界最佳的費用報支方案更上一層樓。",
+      "url": "http://grnh.se/0pgbi3",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Prolific Interactive 重視產品的功能，也講究外觀與操作體驗，因此 Angie's List、Udacity 等知名品牌都委託我們開發應用程式。加入團隊，寫出優雅的程式碼，在第一線參與行動產品開發與創新。",
+      "url": "http://grnh.se/2wpugs",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Material View Pager",
+      "summary": "容易上手的 Material Design 風格 ViewPager 函式庫。",
+      "url": "https://github.com/florent37/MaterialViewPager",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Tray",
+      "summary": "Tray 提供進階 API，內建升級與遷移機制，讓設定資料易於存取及維護。這就是有「SharedPreferences 2.0」之稱的 Tray。",
+      "url": "https://github.com/grandcentrix/tray",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 1.2 正式推出",
+      "summary": "Android Studio 1.2 已推出！這個版本改以 IntelliJ 14.1 為基礎，為 IDE 帶來許多新功能。詳情請見版本說明。",
+      "url": "http://tools.android.com/recent/androidstudio12available",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Androidtool-mac",
+      "summary": "Android tool 讓 Android 設計師與開發者只要按一下，就能在所有連接到 Mac 的裝置上執行常見工作，包括擷取螢幕截圖、錄製螢幕影片、不經 Play 商店側載 APK、擷取錯誤報告及執行常用腳本。",
+      "url": "https://github.com/mortenjust/androidtool-mac",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Juan Gomez 談 Android App Indexing",
+      "summary": "Android App Indexing 能將網頁連結到應用程式內的特定內容。已安裝應用程式的使用者，還能直接從 Google 行動搜尋結果開啟對應內容。",
+      "url": "http://realm.io/news/juan-gomez-android-app-indexing/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Droidcon 2015／主題演講",
+      "summary": "這是 Mario Viviani 與 Sebastiano Poggi 在 Droidcon Italy 2015 的主題演講影片。",
+      "url": "https://www.youtube.com/watch?v=IrJ_SkwqI_Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Sky：用 Dart 開發 Android 應用程式的實驗",
+      "summary": "Sky 是用 Dart 撰寫行動應用程式的實驗性開源框架。它讓 Android 上的 Dart 開發者能持續部署、縮短開發週期，並打造專為小螢幕設計的 60Hz 使用者體驗。",
+      "url": "https://www.youtube.com/watch?v=PnIWl33YMwA",
+      "sponsored": false
+    }
+  ]
+}

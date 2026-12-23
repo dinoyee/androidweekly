@@ -1,0 +1,203 @@
+{
+  "number": 550,
+  "date": "2022-12-25",
+  "href": "/issues/issue-550",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly Stickers",
+      "summary": "Official Android Weekly sticker packs and individual stickers, handmade by one of our co-founders.",
+      "url": "https://www.etsy.com/shop/androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly x Mastodon",
+      "summary": "We followed thousands of Android developers to the Android dev Mastodon server. So if you are on Mastodon, say hello 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unit testing a fragment with View Model in Android",
+      "summary": "Tanay Tandon examines how we can unit-test a fragment with three states.",
+      "url": "https://medium.com/@tanaytandon/unit-testing-a-fragment-with-view-model-in-android-172fcd7807aa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using a KMM library to share your ViewModel",
+      "summary": "John O'Reilly shows how using KMM-ViewModel library makes it possible to share your ViewModel between iOS and Android.",
+      "url": "https://johnoreilly.dev/posts/kmm-viewmodel/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The What, When, Why, and How of Testing (Part 3)",
+      "summary": "Continuing this series on testing, Corey Scott completes the thread with an examination of What we should be testing and What we should not be testing.",
+      "url": "https://coreyscott.dev/2022/12/22/the-what-when-why-and-how-of-testing-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose OTP input field",
+      "summary": "Ban Markovic shows how we can make our own custom OTP input field in Jetpack Compose.",
+      "url": "https://medium.com/@banmarkovic/jetpack-compose-otp-input-field-bcfa22c85e5f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing State restoration - Compose",
+      "summary": "Nav Singh shows how to test state restoration in your Composables.",
+      "url": "https://navczydev.medium.com/testing-state-restoration-compose-c80c18344f94",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Don’t scratch your head, scratch the files instead",
+      "summary": "Akash Khunt shows how you can quickly work out code in Android Studio/IntelliJ using Scratch Files.",
+      "url": "https://akashkhunt.medium.com/dont-scratch-your-head-scratch-the-files-instead-3a00743fdded",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Stylus Low Latency",
+      "summary": "Cedric Ferry writes about creating organic stylus experiences with low-latency graphics and motion prediction APIs.",
+      "url": "https://medium.com/androiddevelopers/stylus-low-latency-d4a140a9c982",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Test your UI",
+      "summary": "Thomas Künneth continues his series on foldable devices, taking a look at how to test our app on them.",
+      "url": "https://dev.to/tkuenneth/test-your-ui-54ed",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModel: for UI business, not UI operations",
+      "summary": "Shreyas Patil shares an opinionated post about what ViewModels should and shouldn't do, based on recent experiences and seeing common mistakes or anti-patterns.",
+      "url": "https://blog.shreyaspatil.dev/viewmodel-for-ui-business-not-ui-operations",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing functions with lambdas using MockK",
+      "summary": "At some point, you will have to test functions with callback/lambda arguments. James Shvarts shows how to do this using MockK",
+      "url": "https://www.valueof.io/blog/testing-listener-lambda-mockk",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improving Your Gradle Workflow by Not Auto-reloading Build Files",
+      "summary": "IntelliJ and Android Studio try to constantly reload Gradle projects by default. Zac Sweers shows how disabling that behavior can improve your workflow",
+      "url": "https://www.zacsweers.dev/improving-your-workflow-by-not-auto-reloading-build-files/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to model complex screens in Jetpack Compose",
+      "summary": "Alex Styl teaches you how to model complex screens in Jetpack Compose.",
+      "url": "https://www.composables.co/blog/modelling",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Minding your Handlers and Queues",
+      "summary": "When Paparazzi test shards became flaky on CI, it was time for Luis Cortes to dig in and figure out why.",
+      "url": "https://code.cash.app/minding-your-handlers-and-queues",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "parcelize-darwin",
+      "summary": "Experimental Kotlin/Native compiler plugin that generates Parcelable implementations for Darwin (Apple) targets. Allows writing Parcelable classes for all Darwin targets, similary to the Android's kotlin-parcelize plugin.",
+      "url": "https://github.com/arkivanov/parcelize-darwin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DodoForMastodon",
+      "summary": "A multiplatform Mastodon client written in Kotlin for the amazing androiddev.social community and everyone else who enjoys #Fediverse",
+      "url": "https://github.com/AndroidDev-social/DodoForMastodon",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PriceTagScanner",
+      "summary": "Price Tag Scanner app built using Kotlin, Jetpack Compose, MLKit and OpenCV4 SDK.",
+      "url": "https://github.com/itshedimisawi/PriceTagScanner",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android developers: a big thank you for a great 2022!",
+      "summary": "Google put together a highlights recap, and a commemorative poster celebrating 2022!",
+      "url": "https://android-developers.googleblog.com/2022/12/android-2022-recap.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Notes from Google Play: growing for the next decade",
+      "summary": "Google Play's recap of this past year.",
+      "url": "https://android-developers.googleblog.com/2022/12/notes-from-google-play-growing-for-next-decade.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ktor 2023 Roadmap",
+      "summary": "Jetbrains has published the Ktor roadmap for 2023, highlighting the main areas of focus for the year ahead.",
+      "url": "https://blog.jetbrains.com/ktor/2022/12/16/ktor-2023-roadmap/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Kotlin",
+      "summary": "In this episode, James Ward joins Chet, Tor, and Romain to talk about Kotlin. They talk about Kotlin Multiplatform (both KMP and KMM) and what’s coming for Kotlin in 2023, especially the new K2 frontend.",
+      "url": "https://adbackstage.libsyn.com/episode-193-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to the Attribution Reporting API",
+      "summary": "The Attribution Reporting API is designed to provide improved user privacy by removing reliance on cross-party user identifiers, and to support key use cases for attribution and conversion measurement. This video will walk you through a sample implementation of the Attribution Reporting API on Android.",
+      "url": "https://www.youtube.com/watch?v=7DfLO5ez5bo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building An Esports Widget With Jetpack Glance (Part TWO)",
+      "summary": "Adam McNeilly is building a widget using Jetpack Glance! In this section, he goes through the work to create and render a widget on the screen using some test data.",
+      "url": "https://www.youtube.com/watch?v=vaf7uIqJZs0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Full Guide About the DateTime API in Kotlin - YouTube",
+      "summary": "In this video, Philipp Lackner teaches how you can use LocalDate, LocalTime, LocalDateTime, and ZonedDateTime in your Kotlin projects.",
+      "url": "https://www.youtube.com/watch?v=gzHy6wKAJh8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to FLEDGE",
+      "summary": "An in-depth walkthrough of a sample app using the FLEDGE API, a component of the Privacy Sandbox on Android.",
+      "url": "https://www.youtube.com/watch?v=NoNxJidJSnk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Room Database - Dependency Injection with Hilt",
+      "summary": "Charfaoui Younes shows how we can inject Room dependencies through the hilt. That way, we can reduce too much boilerplate code to set up the ViewModel, Repository, and Database instance.",
+      "url": "https://www.youtube.com/watch?v=JOfGnXp4NgA",
+      "sponsored": false
+    }
+  ]
+}

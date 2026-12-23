@@ -1,0 +1,231 @@
+{
+  "number": 514,
+  "date": "2022-04-17",
+  "href": "/issues/issue-514",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Refactoring an Android App to Kotlin Multiplatform",
+      "summary": "Aleksander Jaworski shares his experience making a Kotlin Multiplatform app from an Android-only codebase.",
+      "url": "https://akjaw.com/refactoring-android-to-kotlin-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Free Play Store Data Safety Report Generator",
+      "summary": "Privado CLI tool scans your app's code & automatically identifies the data types it collects & the data types you share with SDKs. The tool uses this data to automatically generate a data safety report that you can import directly to your Play Store console. Learn more about our free tool here.",
+      "url": "https://www.privado.ai/data-safety-report?utm_source=paid&utm_medium=email-androidw&utm_campaign=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose: Testing animations",
+      "summary": "In this article, Alex Zhukovich explores the possibilities of the \"Compose UI Test\" framework in terms of testing animations, and more.",
+      "url": "https://alexzh.com/jetpack-compose-testing-animations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Synchronize Dependencies with BOM",
+      "summary": "Benoît Quenaudon shows how a BOM is used for a Platform dependency, Gradle will make sure that the project will depend on the same version for all modules of the same library.",
+      "url": "https://code.cash.app/sync-dependencies-with-bom",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Discover Key Metrics to Monitor in the Mobile APM Guide",
+      "summary": "Discover key metrics to monitor such as launch times and crash-free sessions to ensure customer retention and happiness.",
+      "url": "https://try.instabug.com/ebook/mobile-application-monitoring-guide/?utm_source=iosdevweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q222-april&utm_content=spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose with Lifecycle-Aware Composables",
+      "summary": "Stephen Vinouze shares a technique that bridges between Composable and View’s lifecycles.",
+      "url": "https://betterprogramming.pub/jetpack-compose-with-lifecycle-aware-composables-7bd5d6793e0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Flow under the hood: how does it really work",
+      "summary": "In this article, Marcin Moskała helps you gain a deeper understanding of how Kotlin Flows work.",
+      "url": "https://kt.academy/article/how-flow-works",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Developer Options that you probably forgot",
+      "summary": "Stacy Devino demonstrates an Android phone's Developer Options in a practical sense for practical devs that actually shows & explains the options.",
+      "url": "https://medium.com/@DoesitPew/android-developer-options-that-you-probably-forgot-431e31d4c5fc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animated Placeholder with Jetpack Compose",
+      "summary": "Kasem SM shows how to build an animated placeholder for your text view in Compose.",
+      "url": "https://proandroiddev.com/animated-placeholder-with-jetpack-compose-60c85547b47a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing Periodic Notifications with WorkManager",
+      "summary": "How Sanskar Agrawal implemented daily reminders to log expenses in his app, first using FCM and then WorkManager.",
+      "url": "https://sanskar10100.hashnode.dev/implementing-periodic-notifications-with-workmanager",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Integrate Version catalog in Android",
+      "summary": "Version catalog is an effective way to manage our dependencies when we have multiple modules. Hardik P shows how to use them",
+      "url": "https://blog.canopas.com/integrate-version-catalog-in-android-2f26d6fff3ea",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How can I debug recompositions in Jetpack Compose?",
+      "summary": "Recomposition is fundamental to how Compose operates. Vinay Gaba shares a couple of ways to debug recomposition to make sure your app is working optimally.",
+      "url": "https://www.jetpackcompose.app/articles/how-can-I-debug-recompositions-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating Architecture Blueprints to Jetpack Compose",
+      "summary": "This blog post by Manuel Vivo tells the story of how the team migrated Architecture Blueprints to Jetpack Compose",
+      "url": "https://medium.com/androiddevelopers/migrating-architecture-blueprints-to-jetpack-compose-8ffa6615ede3?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Composable metrics",
+      "summary": "Chris Banes explores the new metrics in Compose 1.2.0 to peek behind the curtains and see where any potential performance issues are.",
+      "url": "https://chris.banes.dev/composable-metrics/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using the `kotlin-dsl` Gradle Plugin forces Kotlin 1.4 Compatibility",
+      "summary": "Sam Edwards demonstrates compatibility between Gradle Convention Plugin and whatever version of Kotlin you're using to compile your Gradle scripts.",
+      "url": "https://handstandsam.com/2022/04/13/using-the-kotlin-dsl-gradle-plugin-forces-kotlin-1-4-compatibility/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Ultimate Guide to Android ANR Internals",
+      "summary": "Join this webinar for a deep dive into how the Android framework monitors, processes, and triggers ANRs. You'll also learn what data is collected for each type of ANR and a few different approaches for detecting ANRs in production.",
+      "url": "https://go.embrace.io/WBNR-How-the-Android-Framework-Monitors-Processes-and-Triggers-ANRs_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-514",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a job post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (United States, Remote)",
+      "summary": "We are looking for a talented Android Software Engineer to join our team of 10 Android engineers. Doximity is based in San Francisco, CA, but our entire Android team is remote! We embrace remote work life, using industry standard tools to collaborate.",
+      "url": "https://grnh.se/3bc1bcab1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (Remote)",
+      "summary": "Fabulous is looking for a Senior Android Developer who wants to see their code used by millions of people around the world.",
+      "url": "https://apply.workable.com/fabulousco/j/D5C26AAF24/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer @Fretello (Remote)",
+      "summary": "Do you want to add value and make a long-lasting impact on our users’ digital guitar learning journey? If you have 5+ years of experience in Android development and Kotlin is your instrument of choice, then check out our opening to join our interdisciplinary product team!",
+      "url": "https://career.fretello.com/jobs/1158783-senior-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android engineer (Milan or Remote)",
+      "summary": "With tens of millions of active users and hundreds of thousands daily downloads, we’re one of Europe’s leading app developers. We’re looking for talented and passionate native Android developers eager to help us make the best apps on the Play Store and contribute to improving our technology stack.",
+      "url": "https://bendingspoons.com/careers.html?cmp=350&job=5dfc98ae55358a492f023ecb&flt0_0=False",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Remote Senior Android Engineer (Remote)",
+      "summary": "Scruff & Jack'd, two of the world's largest LGBTQ+ dating apps on Android, are looking for Senior Android Software Engineers to help build experimental features that will shape the next generation of their products and advance the online dating app industry.",
+      "url": "https://boards.greenhouse.io/perrystreetsoftware/jobs/4215724004",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PopupBarChart",
+      "summary": "A custom bar chart that shows a tooltip when the user clicks on the bar.",
+      "url": "https://github.com/JustinGeorgeJoseph/PopupBarChart",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Fragula",
+      "summary": "Fragula is a swipe-to-dismiss extension for navigation component library for Android",
+      "url": "https://github.com/massivemadness/Fragula",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "vd-tool",
+      "summary": "Android Studio's Vector Drawable conversion tool in convenient packaging",
+      "url": "https://github.com/rharter/vd-tool",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Developer Policy Updates Webinar - April 19th & 20th 2022",
+      "summary": "In this webinar, Google will walk you through key reminders, dive deep into Store Listing and Promotions policy, and share helpful resources for a better app publishing experience on Google Play.",
+      "url": "https://developersonair.withgoogle.com/events/policy-webinar-april2022",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Level up your UI with Skia Shaders",
+      "summary": "Learn about Shaders, how to use them with Compose, how to playground and debug them as Kirill Grouchnikov joins your favorite two Italian coders.",
+      "url": "https://www.youtube.com/watch?v=gDsqmfGNjaA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Top 5 Libraries for Modern Android Development",
+      "summary": "Bhavna Thacker covers Top 5 Libraries for Modern Android Development",
+      "url": "https://www.youtube.com/watch?v=zLY5ISl_cXY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Context Receivers Are Coming to Kotlin!",
+      "summary": "Kotlin 1.6.20 comes with a new toy: Context Receivers. They elegantly constrain functions to a specific context. Sebastian helps you figure out what exactly that means.",
+      "url": "https://www.youtube.com/watch?v=GISPalIVdQY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Exotic Car Salesman to Mobile Developer with Ephraim Schmitt",
+      "summary": "In this episode, Donn sits down and talks to Ephraim Schmitt about how he changed careers from being an exotic car salesman to a mobile software developer.",
+      "url": "https://fragmentedpodcast.com/episodes/227/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android App Excellence Summit 2022",
+      "summary": "All the sessions from the Android App Excellence Summit from April 12th, 2022.",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc_4exbhZ53VKXm86mUbWjZc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's New In Kotlin 1.6.20",
+      "summary": "Kotlin 1.6.20 has officially been released and Anton Arhipov checks out what's new.",
+      "url": "https://www.youtube.com/watch?v=8F19ds109-o",
+      "sponsored": false
+    }
+  ]
+}

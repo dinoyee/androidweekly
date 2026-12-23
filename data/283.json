@@ -1,0 +1,182 @@
+{
+  "number": 283,
+  "date": "2017-11-12",
+  "href": "/issues/issue-283",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "遷移至 RxJava 2.x",
+      "summary": "Dmytro Khmelenko 分享遷移至 RxJava 2.x 的經驗，包括過程中遇到的問題與解法。",
+      "url": "https://medium.com/@d.khmelenko/rxjava-library-has-already-become-a-standard-in-android-development-f825fed8c6e4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Things 的 IoT 應用可能",
+      "summary": "HacksterIO 最近日與 Google 和 NXP 合辦競賽，探索 Android Things 的 IoT 新構想。這篇文章介紹 Novoda 的參賽作品與作者心得。",
+      "url": "https://www.novoda.com/blog/android-things-iot-proof-of-concept-devices/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 相依性寫法實驗",
+      "summary": "Alex Fu 將標準 dependencies 區塊中的相依性依功能分組，再建立 dependencyGroup DSL，讓相依性宣告寫起來更自然。",
+      "url": "http://alexfu.github.io/android/2017/11/07/experimenting-with-gradle-dependencies.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RadialGradient",
+      "summary": "Mark Allison 在放射狀漸層系列的最後一篇，說明如何在硬體圖層上繪製漸層。",
+      "url": "https://blog.stylingandroid.com/radialgradient-gradients/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Big Nerd Ranch 進階 Android 訓練課程，2018 年 1 月",
+      "summary": "這門為期 5 天的密集課程專為進階 Android 開發者設計。你可以學習新技能、認識其他開發者，也能針對手上的專案獲得協助。Android Weekly 讀者使用優惠碼「BNR_AndWkly_100off」可折抵 $100。報名將於 2017 年 12 月截止。",
+      "url": "https://www.bignerdranch.com/training/courses/advanced-android",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin DSL 撰寫 Android 的 Gradle 腳本：逐步教學",
+      "summary": "在 Gradle 檔案中使用 Kotlin DSL 值得嗎？Antonio Leiva 為你解答。",
+      "url": "https://antonioleiva.com/kotlin-dsl-gradle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rx2Firebase : Firebase + RxJava",
+      "summary": "Francisco García Sierra 介紹 Rx2Firebase，這套函式庫以 RxJava 2.0 封裝 Google 的 Android Firebase 函式庫。",
+      "url": "https://medium.com/@franciscodurdingarcia/rx2firebase-firebase-rxjava-android-bde8158fb4cf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Crashlytics 遷移至 Firebase Console",
+      "summary": "Nate Ebel 示範如何把應用程式遷移到新的 Firebase Crashlytics 錯誤回報服務。",
+      "url": "https://proandroiddev.com/migrating-crashlytics-to-the-firebase-console-5e05b6ff8c12",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的 Gradle 入門指南",
+      "summary": "Adam Haafiz 概述 Gradle，說明它在 Android 應用程式整體建置系統中的角色。",
+      "url": "https://journals.apptivitylab.com/beginners-guide-to-gradle-for-android-developers-7972bfdf0668",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "保護 Android 資料：Android 加密，第 2 部分",
+      "summary": "這篇文章說明如何使用 keyguard、建立與管理密碼金鑰，以及在 Android 上加密和解密資料。",
+      "url": "https://proandroiddev.com/secure-data-in-android-encryption-in-android-part-2-991a89e55a23",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RenderScript 縮放點陣圖，避免鋸齒",
+      "summary": "Petros Douvantzis 示範如何用 RenderScript 實作有彈性的點陣圖縮放方案。",
+      "url": "https://medium.com/@petrakeas/alias-free-resize-with-renderscript-5bf15a86ce3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "迎接 Android Studio 3.0",
+      "summary": "Andrew Lord 分享在新版 Android Studio 3.0 中升級至最新版 Gradle Android 外掛程式的技巧。",
+      "url": "https://proandroiddev.com/welcome-to-android-studio-3-0-466350f5b707",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Kotlin 測試技巧",
+      "summary": "Karumi 團隊公開了他們在訓練中使用的 Kotlin 練習題，示範如何測試應用程式。",
+      "url": "http://blog.karumi.com/testing-like-a-pro-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Buffer 的 Android 應用程式下載次數已達 1 million+，評分為 4.5 星。我們正在徵求中階 Android 開發者加入遠端團隊，讓應用程式更好用。你認識適合在有趣、多元的國際團隊中發揮的人嗎？歡迎在 11 月 17 日前推薦！",
+      "url": "http://journey.buffer.com/android-developer/en",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Doist 致力於打造出色的產品，也用心組成優秀的團隊。我們的跨領域團隊熱衷開發像 Todoist 和 Twist 這樣能改善生活的產品。Doist 是一家以遠端工作為主的全球公司。",
+      "url": "https://doist.workable.com/jobs/567464/candidates/new",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "觸及全球超過 60k 名 Android 開發者。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RIBs",
+      "summary": "RIBs 是 Uber 多款行動應用程式採用的跨平台架構框架。",
+      "url": "https://github.com/uber/RIBs",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "BottomSheetLayout",
+      "summary": "簡易的 Android 底部面板檢視元件。",
+      "url": "https://github.com/qhutch/BottomSheetLayout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rx2Firebase",
+      "summary": "以 RxJava 2.0 封裝 Google 的 Android Firebase 函式庫。",
+      "url": "https://github.com/FrangSierra/Rx2Firebase",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Architecture Components 1.0 穩定版發布",
+      "summary": "Google 宣布 Architecture Components 的 Room 和 Lifecycle 函式庫已推出 1.0 穩定版。",
+      "url": "https://android-developers.googleblog.com/2017/11/announcing-architecture-components-10.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Kotlin Edu",
+      "summary": "用這些簡單易用的專業工具學習與教授 Kotlin。",
+      "url": "https://www.jetbrains.com/education/kotlin-edu/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Architecture Components: ViewModel",
+      "summary": "ViewModel 是 Lifecycle 函式庫的一部分。這套函式庫協助開發者處理常見的 Android 生命週期問題，讓應用程式更容易維護與測試。",
+      "url": "https://www.youtube.com/watch?v=c9-057jC1ZA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Architecture Components: Room",
+      "summary": "Florina Muntenescu 介紹 Architecture Components 中負責資料持久化的 Room 函式庫。Room 可減少樣板程式碼，自動將查詢結果對應至物件，並在編譯時檢查查詢。",
+      "url": "https://www.youtube.com/watch?v=H7I3zs-L-1w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ADB 82：聊聊開發工具",
+      "summary": "本集 Chet、Romain 和 Tor 聊到剛發布的 Android Studio 3.0、即將推出的 3.1 預覽版、KotlinConf，以及上週想到的其他話題。",
+      "url": "http://androidbackstage.blogspot.com/2017/11/episode-82-tooling-around.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "LiveData 與 Lifecycle",
+      "summary": "LiveData 是 Lifecycle 函式庫的一部分。這套函式庫協助開發者處理常見的 Android 生命週期問題，讓應用程式更容易維護與測試。",
+      "url": "https://www.youtube.com/watch?v=jCw5ib0r9wg&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

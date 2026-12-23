@@ -1,0 +1,196 @@
+{
+  "number": 375,
+  "date": "2019-08-18",
+  "href": "/issues/issue-375",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上製作圖示刪除線動畫",
+      "summary": "Tiger Oakes 介紹一個圖示動畫：圖示逐漸轉灰，同時一條斜線從一端延伸，劃過整個圖示。他分享製作時考量的色彩、線條、曲線與裁切路徑等細節。",
+      "url": "https://tigeroakes.com/posts/android-animate-strike-thru/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coil 登場：以 Kotlin 為優先的 Android 圖片載入函式庫",
+      "summary": "Colin White 發布 Coil，一款以 Kotlin 為優先的 Android 開源圖片載入函式庫。Coil 快速、輕量且設計現代，原生支援 Kotlin Coroutines、OkHttp、Okio 與 AndroidX Lifecycles。",
+      "url": "https://tech.instacart.com/introducing-coil-kotlin-first-image-loading-on-android-f0fdc7a2a99e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "學習 Android 的最佳方式",
+      "summary": "精選書籍幫你精進 Android 與 Kotlin 技能，包括《Kotlin Coroutines》、《Advanced Android App Architecture》、《Reactive Programming with Kotlin》等。跟著 raywenderlich.com，輕鬆入門或提升現有的開發能力。",
+      "url": "https://store.raywenderlich.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "人人都能用的 Android，第 1 篇：Android 與無障礙",
+      "summary": "Pamela Hill 的系列文章寫給想深入了解無障礙的開發者與設計師，尤其著重 Android 平台。",
+      "url": "https://proandroiddev.com/android-for-everyone-part-1-android-accessibility-a0dd9043db76",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "厭倦投履歷了嗎？🙄",
+      "summary": "我們也是 😜。加入排名第 1 的 Android 工程師求職平台 Hired，讓企業主動來找你。面試前就能知道薪資與股權細節，還能選擇技術組合，省去一再投履歷的麻煩。",
+      "url": "http://hired.com/join?utm_source=sponsor&utm_medium=cpc&utm_campaign=(b2c)(r-swe)(q3-19-android-weekly)&utm_content=job-apps",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "改善巢狀 RecyclerView 的捲動行為，第 1 篇",
+      "summary": "Rúben Sousa 發布 GravitySnapHelper 時，還附上了 OrientationAwareRecyclerView 類別。他說明建立這個類別的原因，並分享如何用它改善巢狀 RecyclerView 的捲動行為。",
+      "url": "https://rubensousa.com/2019/08/16/nested_recyclerview_part1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "團隊全面改開非同步會議之後",
+      "summary": "Victoria Gonda 分享 Buffer 團隊如何成功試行非同步會議，以及這項做法如何改善團隊溝通。",
+      "url": "https://open.buffer.com/asynchronous-meetings/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "非阻塞式 I/O",
+      "summary": "Erik Hellman 說明什麼是非阻塞式 I/O、如何使用，以及適用的情境。",
+      "url": "https://www.hellsoft.se/non-blocking-io/amp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MVWTF：解開架構模式的疑惑",
+      "summary": "Android 開發新手常擔心自己選錯架構模式，因而難以下決定。無論你正在考慮先學哪一種，或想確認現用的模式是否合適，本文都能幫你做判斷。",
+      "url": "https://dev.to/adammc331/mvwtf-demystifying-architecture-patterns-ap1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google 提醒開發者：新的 Android App 需要三天審核",
+      "summary": "開發者 Dan Fabulich 從 Google 客服得知，Google Play 正對部分 App 採取更嚴格的審查，上架時間可能比以往更長。",
+      "url": "https://www.choiceofgames.com/2019/08/google-warns-developers-that-all-new-apps-require-three-days-for-approval/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 RecyclerView 狂熱者到 Fragment 品鑑家",
+      "summary": "Bernardo Ferrari 分享自己如何開始使用 MvRx 函式庫，以及使用一年後發現的優點。",
+      "url": "https://medium.com/@bernaferrari/1-year-with-mvrx-my-journey-from-recyclerview-addiction-to-fragment-sommelier-e51dd49bad78",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼值得關注功能旗標？",
+      "summary": "Jeroen Mols 在短篇系列中說明功能旗標的好處，並提出一套實用架構，支援本機與遠端設定，也方便測試。",
+      "url": "https://jeroenmols.com/blog/2019/08/13/featureflags/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "iOS 與 Android 共用程式碼的成本，其實看得見",
+      "summary": "Eyal Guthmann 說明 Dropbox 為何逐步放下以 C++ 在 iOS 與 Android 間共用程式碼的策略，改用各平台的原生語言，並分享團隊對有效共用程式碼所需成本的體會。",
+      "url": "https://blogs.dropbox.com/tech/2019/08/the-not-so-hidden-cost-of-sharing-code-between-ios-and-android/amp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "主要建構子為何重要？",
+      "summary": "主要建構子在 Kotlin 類別中扮演關鍵角色。Márton Braun 深入探討哪些部分屬於主要建構子，以及它有何特別之處。",
+      "url": "https://zsmb.co/primaries-matter-a-discussion-of-constructors/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "我們需要你的技術與協調能力，也期待你參與規劃團隊的未來方向。你將主導 Android 專屬工作的優先順序，擬定平台的技術發展藍圖。",
+      "url": "https://forzafootball.teamtailor.com/jobs/252302-senior-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "柏林資深 Android 開發者",
+      "summary": "加入歐洲最大的新聞 App upday，發揮你身為資深 Android 開發者的專長。我們期待你主動、有條理、善於解決問題，能在快節奏的環境中持續交付高品質成果。",
+      "url": "https://career.axelspringer.com/job/senior-android-developer-m-f-d-berlin-5/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin 開發者",
+      "summary": "加入充滿活力的遠端開發者社群，成為長期合作的行動開發團隊成員，與全球領先品牌一起工作。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android/Kotlin 工程師",
+      "summary": "Chewy 是歷來成長最快的電商零售商之一，正改變寵物產業。我們正在招募資深 Android/Kotlin 工程師。如果你積極主動、想發揮影響力，也能在快節奏的環境中發揮所長，歡迎與我們聯絡！",
+      "url": "https://www.chewy.com/jobs/position/1657787?gh_jid=1657787",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Chucker 🔎",
+      "summary": "Chucker 讓你輕鬆檢查 Android App 的 HTTP(S) 請求與回應，以及拋出的 Throwable。它透過 OkHttp Interceptor 將這些事件儲存在 App 內，並提供 UI 供你檢視及分享內容。",
+      "url": "https://github.com/ChuckerTeam/chucker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android 動畫範例儲存庫",
+      "summary": "這個儲存庫收錄多個獨立的 Android Studio 專案，幫助你理解 Android 動畫功能並開始動手實作。",
+      "url": "https://github.com/android/animation",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Coil",
+      "summary": "以 Kotlin Coroutines 為基礎的 Android 圖片載入函式庫。",
+      "url": "https://github.com/coil-kt/coil/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "改善 Android 生態系的無障礙體驗",
+      "summary": "Ian Stoba 介紹 Google 推出的工具如何協助開發者改善 Android App 的無障礙體驗，以及這些工具已為現有 App 帶來的初步成效。",
+      "url": "https://android-developers.googleblog.com/2019/08/improving-accessibility-in-android_56.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 如何無故「終止」一名開發者的帳號",
+      "summary": "一位 Android 開發者寫給 Google Play 團隊、Android 開發者與使用者社群的公開信。",
+      "url": "https://medium.com/@tokata/how-google-play-terminated-a-developer-for-no-reason-e4d760e9f472",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 公開 Google I/O 2019 Android App 原始碼",
+      "summary": "Google 已釋出 Google I/O 2019 官方 Android App 的原始碼。",
+      "url": "https://android-developers.googleblog.com/2019/08/google-releases-source-code-for-google.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Romain Guy：Podcast S09 E09",
+      "summary": "Dru 與 Jenn 和 Google 的 Android Toolkit 首席開發者 Romain Guy 聊 Q 與 UX，接著由 Jenn 介紹 Jetpack Compose。",
+      "url": "https://www.raywenderlich.com/4809247-romain-guy-podcast-s09-e09",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Colin White 聊 Coil 圖片載入函式庫",
+      "summary": "本集 Donn 與 Kaushik 邀請 Instacart 工程師 Colin White，聊聊他開發的新圖片函式庫 Coil。",
+      "url": "https://fragmentedpodcast.com/episodes/171/",
+      "sponsored": false
+    }
+  ]
+}

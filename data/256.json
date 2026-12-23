@@ -1,0 +1,133 @@
+{
+  "number": 256,
+  "date": "2017-05-07",
+  "href": "/issues/issue-256",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewPagerAnimator 基礎入門",
+      "summary": "Mark Allison 推出輕量且功能強大的 ViewPager 動畫函式庫 ViewPagerAnimator。使用者在 ViewPager 中切換頁面時，它能讓任意數值隨翻頁以動畫方式變化。",
+      "url": "https://blog.stylingandroid.com/viewpageranimator-the-basics/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "什麼是尾端遞迴？如何在 Kotlin 中使用？",
+      "summary": "Jorge Castillo 介紹尾端遞迴，以及如何在 Kotlin 中運用這項技巧。",
+      "url": "https://medium.com/@JorgeCastilloPr/tail-recursion-and-how-to-use-it-in-kotlin-97353993e17f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MVI 進行反應式開發，第 6 部分：還原狀態",
+      "summary": "介紹如何還原記憶體中的狀態，例如螢幕方向改變時，以及如何還原已保存的狀態，例如從 Activity.onSaveInstanceState() 先前儲存的 Bundle 還原。",
+      "url": "http://hannesdorfmann.com/android/mosby3-mvi-6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DroidConBos 2017 回顧",
+      "summary": "Victoria Gonda 分享參加 Droidcon Boston 的精彩體驗。",
+      "url": "https://collectiveidea.com/blog/archives/2017/05/05/droidconbos-2017-review",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "BrailleBox：用 Android Things 打造點字新聞閱讀器",
+      "summary": "Joe Birch 使用 Android Things 製作點字閱讀器原型。",
+      "url": "https://medium.com/exploring-android/braillebox-building-a-braille-news-reader-with-android-things-f848fe6de596",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 2：Android 模組",
+      "summary": "Ash Davies 提出使用 Dagger 2 將 Android App 模組化的方法。",
+      "url": "https://medium.com/proandroiddev/dagger-2-android-modules-e168821cfc57",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android 測試設定 Jenkins Pipeline",
+      "summary": "The Philosophical Hacker 相當重視測試，為了讓測試自動執行，他通常會先架設 Jenkins 伺服器。",
+      "url": "https://www.philosophicalhacker.com/post/setting-up-a-jenkins-pipeline-for-android-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 與 Java：初次使用 Kotlin 的感想",
+      "summary": "ArcTouch 團隊初次使用 Kotlin 就深受吸引。這次體驗讓他們很難想像還會選擇其他語言開發原生 Android 專案。",
+      "url": "https://arctouch.com/2017/05/kotlin-vs-java/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Flax：為 Android 打造的反應式架構",
+      "summary": "Cody Engel 介紹他正在開發的新反應式框架 Flax。",
+      "url": "https://hackernoon.com/hello-flax-a-reactive-architecture-for-android-8e56af9c575a",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "你的 Android App 有多安全？",
+      "summary": "Codified Security 提供易用、快速且精準的行動 App 自動化安全測試。我們保證 1 個工作天的 SLA，提供低誤報率與修正建議。立即註冊並上傳 Android App，使用優惠碼 ANDROIDWEEKLY 即可獲得 $100 免費額度。",
+      "url": "https://codifiedsecurity.com/?utm_source=android%20weekly&utm_medium=newsletter&utm_campaign=9.5.17",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Kobiton：完整的行動裝置測試實驗室方案",
+      "summary": "Kobiton 行動裝置雲端平台讓你管理自有裝置，也能取用其他所需裝置。從手動到自動化測試，所有測試紀錄都能集中檢視。立即註冊免費試用 15 天，開始在實機上測試。",
+      "url": "https://www.kobiton.com/?utm_source=Android%20Weekly%204.23&utm_medium=Newsletter%20Sponsorship&utm_campaign=Android%20Weekly%204.23%20placement&utm_term=Mobile%20Device%20Lab&utm_content=Production",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ViewPagerAnimator",
+      "summary": "輕量且功能強大的 Android ViewPager 動畫函式庫。",
+      "url": "https://github.com/StylingAndroid/ViewPagerAnimator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "floatingMenu",
+      "summary": "可自訂的動作按鈕，帶有類似軌道運行的動畫。",
+      "url": "https://github.com/rjsvieira/floatingMenu",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxLoader",
+      "summary": "用 compose() 組合 Observable 與 Single，讓它們載入資料，並在 Activity 螢幕方向改變時保留快取。這樣既能避免 Activity 記憶體洩漏，也不必操心取消訂閱。",
+      "url": "https://github.com/kmdupr33/RxLoader",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AdaptableBottomNavigation",
+      "summary": "這個函式庫讓你輕鬆建立適用於 Bottom Navigation 的 adapter，用類似 ViewPager 的方式操作 View。",
+      "url": "https://github.com/bufferapp/AdaptableBottomNavigation",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Makers 2017",
+      "summary": "收錄法國 Android Makers 2017 研討會的所有演講。",
+      "url": "https://www.youtube.com/playlist?list=PLn7H9CUCuXAs2N7Wh57yR9RmzMke-hPY-",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kate Catlin：單元測試（共 4 篇，第 2 篇）",
+      "summary": "Kate 發現，測試工作有很大一部分是重構，於是將邏輯從 Activity 抽出，移到純 Java 類別中。",
+      "url": "https://www.youtube.com/watch?v=zBYHja21JDM&t=39s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ExoPlayer 2.0 入門與 Lint 複習",
+      "summary": "4 月 NY Android Developers Meetup 的兩場演講，分別介紹 ExoPlayer 2.0 入門技巧與 Lint 複習重點。",
+      "url": "https://www.youtube.com/watch?v=RQHYVj2k3NM",
+      "sponsored": false
+    }
+  ]
+}

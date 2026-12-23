@@ -1,0 +1,119 @@
+{
+  "number": 75,
+  "date": "2013-11-01",
+  "href": "/issues/issue-75",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "ActionBarCompat（第 4 篇）",
+      "summary": "Mark Allison 延續 ActionBarCompat 系列，示範如何使用 ActionModes。",
+      "url": "http://blog.stylingandroid.com/archives/2087",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 動畫教學 7：揭開 fillBefore、fillAfter 與 fillEnabled 的祕密",
+      "summary": "搞不清楚 fillBefore、fillAfter 與 fillEnabled 該怎麼用？本文解釋這些屬性各自的作用，以及它們如何互相影響。",
+      "url": "http://cogitolearning.co.uk/?p=1203",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓使用者更容易從 Google 找到應用程式內容",
+      "summary": "Android 官方部落格介紹如何讓使用者更容易找到應用程式內的內容。",
+      "url": "http://android-developers.blogspot.de/2013/10/making-your-app-content-more-accessible.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為何現在該只支援 Android 4.0 以上版本",
+      "summary": "Danny Roa 撰文說明，為什麼現在是只支援 Android 4.0 以上裝置的時機。",
+      "url": "http://dannyroa.com/2013/10/17/why-its-time-to-support-only-android-4-0-and-above/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解決 Android 圖片載入問題：Volley 與 Picasso 比較",
+      "summary": "BigNerdRanch 團隊比較兩種主流圖片載入方案 Volley 與 Picasso。",
+      "url": "http://blog.bignerdranch.com/3177-solving-the-android-image-loading-problem-volley-vs-picasso/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不用 GCM 訊息也能測試 Android GCM 廣播接收器",
+      "summary": "視開發環境而定，在實機上測試 Google Cloud Messaging 可能相當麻煩。Nicholas Pike 示範如何直接在本機測試負責接收 GCM 訊息的程式碼。",
+      "url": "https://plus.google.com/108612553581259107752/posts/ERVnjUAjsbZ",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "留意基線對齊",
+      "summary": "Dave Smith 示範如何正確使用 LinearLayout 將多個元素排成一列，並讓它們沿基線對齊。",
+      "url": "http://www.doubleencore.com/2013/10/shifty-baseline-alignment/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 的 GridView 中自動調整圖片大小",
+      "summary": "Roger Câmara 示範如何實作能自動調整圖片大小的 GridView。",
+      "url": "http://www.rogcg.com/blog/2013/11/01/gridview-with-auto-resized-images-on-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "重現 Google+ 個人資料畫面",
+      "summary": "Antoine Merle 示範如何實作 Google+ 的個人資料畫面，並分享多種版面配置技巧。",
+      "url": "http://antoine-merle.com/blog/2013/10/04/making-that-google-plus-profile-screen/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 4.4 的算繪管線改進",
+      "summary": "Romain Guy 介紹 Android 4.4 帶來的幾項圖形處理最佳化。",
+      "url": "https://plus.google.com/+RomainGuy/posts/9QSTyVCSoz3",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Firebase：Android 應用程式的即時後端",
+      "summary": "使用 Firebase 的 Java SDK，即可輕鬆加入即時功能，省去處理網路連線、擴充系統規模及撰寫複雜伺服器程式碼的工夫。Firebase 以同步為基礎的 API 適合開發跨平台應用程式，並能處理快取、重新連線與資料合併。跟著 Quickstart Guide，2 分鐘即可上手。",
+      "url": "https://www.firebase.com/docs/java-quickstart.html?utm_source=Android+Weekly+Newsletter&utm_medium=email&utm_campaign=Android+Weekly+10-25",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "為 Airbnb、IDEO 與 JPMorgan 等公司接案",
+      "summary": "透過 Toptal，以頂尖 Python 開發者的身分參與知名企業的專案。你可以自訂週費或時薪，在世界各地工作。來看看你是否符合資格！",
+      "url": "http://launchbit.com/taz/10355-5005-",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Card Library",
+      "summary": "Gabriele Mariotti 發布了 Card Library 0.7 版。這個函式庫讓你輕鬆在 Android 應用程式中顯示卡片式介面元件。",
+      "url": "https://github.com/gabrielemariotti/cardslib",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android 開發筆記",
+      "summary": "CodePath 團隊發布了一系列 Android 開發實用指南。",
+      "url": "https://github.com/thecodepath/android_guides",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "開發者眼中的 Android KitKat",
+      "summary": "Google 推出 Nexus 5，同時發布最新版 Android 作業系統 Android KitKat。這份官方文件介紹如何偵測低記憶體裝置、新增的媒體功能，以及將音訊直接傳送至 DSP 的 Audio Tunneling。",
+      "url": "http://developer.android.com/about/versions/kitkat.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "DevBytes：Android 4.4 新功能",
+      "summary": "Reto Meier 介紹 Android 4.4 KitKat 的最新功能。",
+      "url": "http://wla.tv/NMbG",
+      "sponsored": false
+    }
+  ]
+}

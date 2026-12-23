@@ -1,0 +1,210 @@
+{
+  "number": 480,
+  "date": "2021-08-22",
+  "href": "/issues/issue-480",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "成為 Xoogler",
+      "summary": "Chris Banes 回顧一路走來幫助他的人，以及影響他職涯的專案。",
+      "url": "https://chris.banes.dev/becoming-xoogler/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutine 建構器",
+      "summary": "Marcin Moskała 介紹 kotlinx.coroutines 函式庫提供的 3 種核心 Coroutine 建構器。",
+      "url": "https://kt.academy/article/cc-builders",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 位 Android 開發者",
+      "summary": "在週報刊登職缺或贊助文章，觸及全球數千位 Android 開發者！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 2 初學者完整教學",
+      "summary": "Tuan Kiet 從最基礎的概念帶你認識 Dagger，希望這個系列能成為你最後一套需要的 Dagger 教學。",
+      "url": "https://medium.com/@nlg.tuan.kiet/dagger-2-complete-tutorial-for-beginner-e40cd71fe40b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的副作用：LaunchedEffect",
+      "summary": "Udit Verma 透過系列文章介紹在 Compose 中執行副作用的各種方式，首篇探討 LaunchedEffect。",
+      "url": "https://proandroiddev.com/jetpack-compose-side-effects-launchedeffect-59d2330d7834",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的無障礙功能",
+      "summary": "Nav Singh 介紹無障礙設計的基本概念，以及如何在應用程式中實作與測試無障礙功能。",
+      "url": "https://proandroiddev.com/accessibility-in-the-android-world-6e73d687660a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 Google ML Kit 擷取實體",
+      "summary": "Danish Amjad 介紹 Google 在裝置端執行的 ML Kit，以及其中新增的實體擷取（Entity Extraction）API。",
+      "url": "https://proandroiddev.com/entity-extraction-using-googles-ml-kit-on-android-71e3b9ec2b44",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MoveNet 與 TensorFlow Lite 估算及分類姿勢",
+      "summary": "Yuchen Shi 介紹先進的姿勢估算模型 MoveNet，可從即時攝影機畫面偵測 17 個身體部位。",
+      "url": "https://blog.tensorflow.org/2021/08/pose-estimation-and-classification-on-edge-devices-with-MoveNet-and-TensorFlow-Lite.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Firestore Emulator Requests Monitor",
+      "summary": "Yuchen Shi 介紹 Firestore Emulator Requests Monitor，可即時查看送往本機 Firestore Emulator 的請求，並檢視每筆請求的方法、路徑及 Firebase Security Rules 評估結果。",
+      "url": "https://firebase.googleblog.com/2021/08/firestore-emulator-requests-monitor.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造優質 Android 應用程式",
+      "summary": "Jacob Lehrbaum 列出打造優質應用程式的幾項最佳做法。",
+      "url": "https://android-developers.googleblog.com/2021/08/working-towards-android-app-excellence.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "衡量應用程式螢幕截圖的成效",
+      "summary": "David Serrano Canales 分享如何加入美觀且能傳達產品特色的螢幕截圖，提高應用程式的商店轉換率。",
+      "url": "https://reprom.io/measuring-the-impact-of-the-app-screenshots-in-google-play-and-how-it-affects-the-overall-downloads-amount-how-to-improve-the-store-conversion-rate-of-your-app-by-adding-beautiful-and-meaningful-screenshots",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 WindowManager 獨立為函式庫",
+      "summary": "Pietro Maggi 介紹已進入 Beta 階段的 Jetpack WindowManager。這個函式庫及其 API 提供類似 Android 框架 WindowManager 的功能，包括支援響應式 UI、偵測螢幕變化的回呼轉接器，以及視窗測試 API。",
+      "url": "https://medium.com/androiddevelopers/unbundling-the-windowmanager-fa060adb3ce9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼選擇 Workflow？",
+      "summary": "Stephen Edwards 說明 Square 為何自行開發應用程式框架。",
+      "url": "https://developer.squareup.com/blog/why-workflow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Block Store 無縫移轉帳號",
+      "summary": "Meghan Mehta 介紹 Block Store API，讓使用者在新裝置上重新登入應用程式，就像在裝置設定過程中還原備份一樣簡單。",
+      "url": "https://medium.com/androiddevelopers/seamless-account-transfers-with-block-store-987a38517311",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "衡量 Jetpack Compose 的繪製效能",
+      "summary": "Will Shelor 分享團隊分析 Jetpack Compose 效能時的心得。",
+      "url": "https://engineering.premise.com/measuring-render-performance-with-jetpack-compose-c0bf5814933",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中觀察即時網路連線狀態",
+      "summary": "Shreyas Patil 示範如何用 Jetpack Compose 即時顯示網路連線狀態，並為畫面增添設計巧思。",
+      "url": "https://medium.com/scalereal/observing-live-connectivity-status-in-jetpack-compose-way-f849ce8431c7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Kotlin Multiplatform 用於 Android 與網頁開發（第 1 部分）",
+      "summary": "Aleksander Jaworski 分享 Kotlin Multiplatform 論文的部分內容，研究專案包含 Android 應用程式、Kotlin React.JS 應用程式與 Ktor 伺服器。",
+      "url": "https://akjaw.com/kotlin-multiplatform-for-android-and-the-web-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 Jetpack Compose 支援不同螢幕尺寸",
+      "summary": "Rahul Sainani 說明把尺寸寫死在程式碼中容易遇到的問題，並分享支援不同螢幕尺寸的做法。",
+      "url": "https://proandroiddev.com/supporting-different-screen-sizes-on-android-with-jetpack-compose-f215c13081bd",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "Doximity 致力於改變醫療產業，協助醫師提升效率、掌握資訊並保持聯繫。身為 Android 工程師，你將在跨職能團隊中與其他工程師、設計師和產品經理合作，打造改善美國醫療服務的軟體。",
+      "url": "https://grnh.se/10c6adfb1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Univrses 徵 Android 應用程式開發者",
+      "summary": "你將為 Univrses 智慧城市平台 3DAI™ City 的核心 Android 應用程式設計、開發及維護解決方案，並與設計師、科學家及產品負責人密切合作，開發改變人們生活方式的尖端技術。",
+      "url": "https://career.univrses.com/jobs/1303789-android-app-developer-working-with-smart-city-technology",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "全端 Android 工程師",
+      "summary": "Scruff & Jack'd 是全球規模最大的 LGBTQ+ Android 交友應用程式之二，現正招募全端開發者，一起打造實驗性功能，塑造下一代產品。",
+      "url": "https://smrtr.io/54R5k",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "加入 GoDaddy，開發簡單易用的行動工具，協助小型企業主銷售商品、拓展業務，也為自己的職涯開拓機會。歡迎主動積極、技術扎實的 Android 開發者加入。點選連結認識 #GoDaddyLife。",
+      "url": "https://boards.greenhouse.io/godaddy/jobs/4548805003?gh_src=89361a263us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "datmusic-android",
+      "summary": "可搜尋、下載及播放音樂的應用程式。開發中的 v2 採用 Compose UI，正全面重寫程式碼並重新設計介面。",
+      "url": "https://github.com/alashow/datmusic-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pose_estimation",
+      "summary": "這款應用程式可持續偵測裝置攝影機畫面中的身體部位。",
+      "url": "https://github.com/tensorflow/examples/tree/master/lite/examples/pose_estimation/android",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "以函數式風格解 Advent of Code 謎題",
+      "summary": "示範如何將命令式程式碼改寫為更接近函數式的風格，也介紹如何處理成對資料、使用 reduce、以欄選取模式編輯程式碼，以及修正整數溢位問題。",
+      "url": "https://www.youtube.com/watch?v=ounCIclwOAw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 建立跨平台專案，認識伺服器驅動 UI",
+      "summary": "Adit Lal 介紹伺服器驅動 UI，John O'Reilly 示範如何在 Kotlin Multiplatform 專案的共用程式碼中使用 GraphQL。",
+      "url": "https://www.youtube.com/watch?v=TqgnogQG-cc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Coroutines：Kotlin 團隊解答重要問題",
+      "summary": "在本集 5 Kotlin Questions 中，Kotlin 函式庫團隊負責人 Vsevolod Tolstopyatov 回答關於 Coroutines 現況與未來的 5 個熱門問題。",
+      "url": "https://www.youtube.com/watch?v=cpagMN1H9_g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Material Components：底部面板",
+      "summary": "認識 3 種底部面板（bottom sheets），並學會選出最符合需求的類型。",
+      "url": "https://www.youtube.com/watch?v=v4frprCy5Ho",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Leland Richardson 聊 Jetpack Compose 的狀態與效能",
+      "summary": "Leland Richardson 在本集探討如何衡量 Jetpack Compose 的繪製效能。",
+      "url": "https://www.youtube.com/watch?v=eDcGrY_AVlw",
+      "sponsored": false
+    }
+  ]
+}

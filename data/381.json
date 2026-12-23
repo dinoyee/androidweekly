@@ -1,0 +1,203 @@
+{
+  "number": 381,
+  "date": "2019-09-29",
+  "href": "/issues/issue-381",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "WindowInsets：從監聽器到版面配置",
+      "summary": "處理視窗邊界留白可能相當複雜。Chris Banes 提出幾種做法，希望讓這項工作更容易。",
+      "url": "https://chris.banes.dev/2019/04/12/insets-listeners-to-layouts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 管理本機變更",
+      "summary": "Balogh Tamás 介紹 Android Studio 提供哪些功能，讓你直接操作版本控制系統。",
+      "url": "https://blog.autsoft.hu/managing-your-local-work-in-android-studio/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "連線使用世界各地的 Android 實機",
+      "summary": "掌握應用程式的登入時間、冷啟動時間、APK 大小、方法數量、耗電量、網路呼叫、漸進式載入、網路請求、圖片載入時間、搜尋執行時間、第三方呼叫（SDK、API 等）及更多指標。立即免費試用。",
+      "url": "https://ui.headspin.io/register?utm_source=androidweekly&utm_medium=newsletter&referral=start-testing-androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 SQLDelight 的檢視表驅動 UI",
+      "summary": "Leandro Favarin 說明如何用 SQLite 檢視表簡化 SQLDelight 產生的程式碼。",
+      "url": "https://leandrofavarin.com/sqldelight-powerful-codegen",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "厭倦投履歷了嗎？🙄",
+      "summary": "我們也是 😜 加入排名第 1 的 Android 工程師求職平台 Hired，讓企業主動找你。面試前就能掌握薪資與股權條件，還能挑選技術組合，省去投履歷的麻煩。",
+      "url": "http://hired.com/join?utm_source=sponsor&utm_medium=cpc&utm_campaign=(b2c)(r-swe)(q3-19-android-weekly)&utm_content=job-apps",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "共用元素轉場容易忽略的錯誤",
+      "summary": "Dmitry Berdnikov 分享使用 Shared Element Transition 時，幾個曾讓他耗費許多時間的錯誤，以及如何避免。",
+      "url": "https://medium.com/redmadrobot-mobile/hidden-mistakes-with-shared-element-transitions-65d79831c63",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Swiggy 如何用 In-App Update API 讓更多使用者採用新版應用程式",
+      "summary": "Sarabjeet Singh 以程式碼片段說明實作 In-App Update API 的建議做法，並分享自己如何在應用程式中整合更新流程。",
+      "url": "https://bytes.swiggy.com/how-swiggy-uses-in-app-update-api-for-better-app-adoption-dc04d2f62e0e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Assistant 智慧家庭第 2 篇：實作 API",
+      "summary": "Daniel Myers 繼續介紹如何用 Google Assistant 打造聲控裝置。本篇說明傳入與傳出的呼叫如何運作，以及部分錯誤處理方式。",
+      "url": "https://medium.com/google-developers/jdanielmyers-smart-home-eac8f87fd56e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "View Binding 的效能",
+      "summary": "Mark Allison 透過基準測試，量測 Android Studio 與 Android Gradle Plugin 的 View Binding 新功能會增加多少建置時間。",
+      "url": "https://blog.stylingandroid.com/view-binding-performance/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "View Binding 與 Android Studio 版本",
+      "summary": "Mark Murphy 說明新版 View Binding 的版本需求取決於 Android Gradle Plugin，須使用 3.6.0-alpha11 以上版本，與 Android Studio 版本無關。",
+      "url": "https://commonsware.com/blog/2019/09/22/view-binding-android-studio-versions.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 最佳化：類別反射與強制內嵌",
+      "summary": "Jake Wharton 說明 R8 如何用類別字面值取代 getClass() 呼叫。這項最佳化本身幅度很小，卻能讓後續的其他最佳化得以進行。",
+      "url": "https://jakewharton.com/r8-optimization-class-reflection-and-forced-inlining/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 新增自訂 Live Templates",
+      "summary": "Jovche Mitrejchevski 示範 Android Studio 自訂 Live Templates 的用途，以及如何建立自己的範本。",
+      "url": "https://proandroiddev.com/add-custom-live-templates-in-android-studio-11b59dd0284d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 與 Arrow 進行函數式程式設計",
+      "summary": "Massimo Carli 講解函數式程式設計的基礎，以及如何用 Kotlin 的各種語言特性實踐這些概念。",
+      "url": "https://www.raywenderlich.com/9527-functional-programming-with-kotlin-and-arrow-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "設計行動應用程式時常忘的 30 件事",
+      "summary": "這份備忘錄提醒你，將應用程式提交到 AppStore／GooglePlay 前，還有哪些設計細節要顧到。",
+      "url": "https://uxplanet.org/30-things-we-often-forget-when-designing-mobile-apps-ae30cc3b2c6b",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "我們的平台協助企業照顧員工的工作滿意度，提供適合他們發揮潛能的環境。我們的 Kotlin 應用程式還在開發初期，許多決策都能參與，目前也沒有技術債。",
+      "url": "https://peakon.workable.com/jobs/726306",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Onfido 開發的 Android 函式庫已整合到 Revolut、Barclays、Couchsurfing、Babylon Health 等應用程式的新使用者引導流程，服務數百萬名使用者。我們也規劃了幾個從零開始的身分識別專案，值得期待。",
+      "url": "https://onfido.workable.com/jobs/672450",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Valtech 正在打造未來，誠徵資深 Android 工程師，一起讓構想順利運作。",
+      "url": "https://www.valtech.com/career/jobs/androidengineerstdiego/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AddressPicker",
+      "summary": "簡單輕量的 Android 函式庫，可透過 Google Maps 和 Places API 選取地址。",
+      "url": "https://github.com/BilalSiddiqui/AddressPicker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SurveyKit",
+      "summary": "想用問卷蒐集使用者意見、進行臨床試驗調查，或像操作手冊一樣逐步呈現指示嗎？SurveyKit 這套 Android 函式庫能幫你建立這些內容。",
+      "url": "https://github.com/quickbirdstudios/SurveyKit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "rally",
+      "summary": "Rally 是 Material Design Studies 中的個人理財示範應用程式，運用 Material Design 元件和 Material Theming，打造符合品牌風格、以資料為視覺核心的使用體驗。",
+      "url": "https://github.com/hashlin/rally",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-lint-checks-demo",
+      "summary": "示範如何設定並撰寫基本自訂 lint 檢查規則的專案。",
+      "url": "https://github.com/alexjlockwood/android-lint-checks-demo",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Google Play Pass 發揮創意",
+      "summary": "Google 發表全新訂閱服務 Play Pass，提供數百款應用程式和遊戲，完全沒有廣告或應用程式內購買項目。目前採邀請制，Google 會定期邀請更多開發者參與。",
+      "url": "https://android-developers.googleblog.com/2019/09/unlock-your-creativity-with-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Summit 2019",
+      "summary": "收錄 Firebase Summit 2019 在西班牙馬德里舉行的所有議程。",
+      "url": "https://www.youtube.com/playlist?list=PLl-K7zZEsYLk2OolaVXVyYrFErctrZXSX",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 Firebase App Distribution",
+      "summary": "Firebase App Distribution 是 Fabric 的 Crashlytics Beta 的後繼服務，讓你能在同一處管理 Android 與 iOS 的所有發布前測試。",
+      "url": "https://www.youtube.com/watch?v=SiPOaV-5j9o&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin/Everywhere Minsk",
+      "summary": "收錄 Kotlin/Everywhere 明斯克場的所有演講。部分影片為俄語，其餘為英語。",
+      "url": "https://www.youtube.com/playlist?list=PL0SwNXKJbuNmNzTBowoiL7tem0-1gOsmo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon NYC 2019",
+      "summary": "收錄 Droidcon NYC 2019 的所有演講影片。",
+      "url": "https://www.droidcon.com/videos?path=NewYork%20City",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 和 Java，該學哪一個？",
+      "summary": "Donn 在本集說明為何兩種語言都值得學，以及哪些考量會讓你優先選擇其中一種。",
+      "url": "https://fragmentedpodcast.com/episodes/175/",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "number": 248,
+  "date": "2017-03-12",
+  "href": "/issues/issue-248",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why your app should crash",
+      "summary": "Too many times I've seen developers trying to avoid crashes at all cost. Actually, sometimes you want your app to crash. Jeroen Mols explains why and gives some practical tips.",
+      "url": "http://jeroenmols.com/blog/2017/03/08/appcrash/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Two ID Problem",
+      "summary": "Dan Lew calls out a surprisingly tricky problem he ran into when developing offline mode in the Trello Android app: handling identifiers.",
+      "url": "http://tech.trello.com/sync-two-id-problem/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Retaining Dagger components",
+      "summary": "Here's one way to retain application components across configuration changes that involves using Dagger.",
+      "url": "https://medium.com/@Zhuinden/retaining-dagger-components-across-configuration-change-using-service-tree-3709c78bf6d2#.6jvjx2tb6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Burden of Knowledge",
+      "summary": "Sharing knowledge is the mark of a professional software engineer. If you have unique knowledge which is crucial to the company, it is your duty, as a professional, to share it.",
+      "url": "https://medium.com/@trionkidnapper/the-burden-of-knowledge-52cc73508081#.bvispnnsj",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Realm Migrations Supercharged with Dagger",
+      "summary": "Annyce Davis is always looking for opportunities to improve her code, and she realized that the recommended way of handling migrations in Realm could be improved significantly by means of Dagger 2.",
+      "url": "http://www.adavis.info/2017/03/realm-migrations-supercharged-with.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to be a Mock-Star…",
+      "summary": "In this post by Garima Jain you'll learn the whys and hows of mocking objects... until you're a \"Mock-Star\".",
+      "url": "https://medium.com/fueled-android/how-to-be-a-mock-star-fc00714d8c2f#.9a8fj7mcj",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animating Markers with MapOverlayLayout",
+      "summary": "In the second part of a four part series by Mariusz Brona you'll learn how to animate markers on a Google Map.",
+      "url": "https://www.thedroidsonroids.com/blog/workcation-app-part-2-animating-markers-with-mapoverlaylayout/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What Unit Tests are Trying to Tell us About Activities Pt 2",
+      "summary": "In this second part of the series, the Philosophical Hacker show how using Activity’s and Fragments as building blocks makes our code hard to test and show that our failure to unit test tell us that our target class has low-cohesion.",
+      "url": "https://www.philosophicalhacker.com/post/what-unit-tests-are-trying-to-tell-us-about-activities-pt-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "JUnit 5: DisplayName",
+      "summary": "JUnit 5 offers a @DisplayName annotation which we can use on our tests. The text which we add to this annotation is what the test runner will display in the test report. Mark Allison shows how this can be useful.",
+      "url": "https://blog.stylingandroid.com/junit-5-displayname/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Clearer RxJava intentions with Single and Completable",
+      "summary": "You should consider using two wonderful RxJava 2 constructs called Single and Completable. Valentin Hinov shares some examples of how to use them.",
+      "url": "https://medium.com/@ValCanBuild/making-your-rxjava-intentions-clearer-with-single-and-completable-f064d98d53a8#.j8b0w75uw",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Custom FindBugs detectors in Android",
+      "summary": "There are two tools that exist to take compile(ish)-time code checking to the next level - Android Lint and the FindBugs Project. Here's a closer look at FindBugs and how it can help even beyond what Lint provides.",
+      "url": "https://rhye.org/post/custom-android-findbugs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Static Code Analysis Tools",
+      "summary": "Dmytro Danylyk continues his series on optimal project setups, this time showing how to use static code analysis tools to catch issues early on.",
+      "url": "https://medium.com/@dmytrodanylyk/configuring-android-project-static-code-analysis-tools-b6dd83282921#.e7sc5x1if",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sync Failure Handling",
+      "summary": "Part three of the Dan Lew's Trello Android offline series. This time it's about how they handle errors while syncing.",
+      "url": "http://tech.trello.com/sync-failure-handling/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "JitPack - Publish your Android libraries",
+      "summary": "JitPack is an easy to use package repository for Android libraries. You can publish your code straight from GitHub without setting up build and deployment. Super quick releases make sharing code even easier and faster.",
+      "url": "https://jitpack.io",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "A Better Location Stack for Android - Try it Free",
+      "summary": "Sign up for the PathSense SDK right now to enjoy (1) Geofencing 2x faster, and 2x more accurate than Google Play Services (2) Activity recognition that's 6x faster with half the battery drain (3) and our new TruePath system - insanely improved map matching!",
+      "url": "https://pathsense.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "LottieFiles",
+      "summary": "Free high quality Lottie animation files",
+      "url": "http://www.lottiefiles.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Google 🤜🤛️ ️Designers",
+      "summary": "Nick Butcher is part of Google's Design Relations team, helping designers understand or apply Material Design, design a Progressive Web App or to get their head around designing for Android, Nick and his teammates can help.",
+      "url": "https://medium.com/@crafty/google-%EF%B8%8F-%EF%B8%8Fdesigners-c12b70627b2e#.q0fvxp16i",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer - Android @ trivago",
+      "summary": "Do you have proven Android app development credentials to match your passion for creating world-class products? We believe in achieving innovation through constant experimentation and are seeking an experienced software engineer with the passion and expertise to help push us to greater heights.",
+      "url": "http://bit.ly/2mEOVHV",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "You want to create apps that are used daily by millions of users worldwide? Join our team and use your Android passion to make the life of millions healthier.",
+      "url": "https://runtastic.jobbase.io/job/vog9svad",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Nodes is a young, ambitious mobile agency doing native apps with offices in London, Copenhagen and Aarhus. We take pride in developing great experiences while having fun using all the newest patterns and tech.",
+      "url": "https://www.nodesagency.com/mobile-developers-london-office/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Building the best banking app in the world @ Monzo",
+      "summary": "We're building a bank for the 21st century, and we want a 4th product-aware Android engineer to join our team. Our designers care about a slick native experience & understand Android best practices. We use an MVP architecture, RxJava, and our minimum SDK is 21 🎉 Join us!",
+      "url": "http://grnh.se/3uo1je1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Want to work on the world's leading video platform and community for gamers? Join us at Twitch!",
+      "url": "https://jobs.lever.co/twitch/8957b377-85c7-49a1-9329-282f04aab78b?lever-source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DiscreteScrollView",
+      "summary": "A RecyclerView-based implementation of a scrollable list, where current item is centered and can be changed using swipes (Similar to a ViewPager)",
+      "url": "https://github.com/yarolegovich/DiscreteScrollView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SimpleRatingBar",
+      "summary": "SimpleRatingBar allows us to create a RatingBar with margin between items.",
+      "url": "https://github.com/borjabravo10/SimpleRatingBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "InstaCropper",
+      "summary": "A View for cropping images that is similar to Instagram's crop.",
+      "url": "https://github.com/yasharpm/InstaCropper",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GuildWars2_APIViewer",
+      "summary": "Guild Wars 2 API Viewer utilizes Dagger 2, Databinding, Retrofit 2, and RxJava 2, in conjuction with MVVM architecture.",
+      "url": "https://github.com/huhx0015/GuildWars2_APIViewer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "here-be-dragons",
+      "summary": "Here be dragons is an Intellij/Android Studio plugin that let's you annotate your impure Java methods with the @SideEffect annotation and shows a little dragon icon in the gutter when you call them.",
+      "url": "https://github.com/anupcowkur/here-be-dragons",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RoboGif",
+      "summary": "A small utility to record Android device screen to an optimized GIF so you can paste it to GitHub or a simillar service.",
+      "url": "https://github.com/izacus/RoboGif",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "service-tree",
+      "summary": "A tree that stores services in its node for a given key, and allows traversing them.",
+      "url": "https://github.com/Zhuinden/service-tree",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "SOLID principles",
+      "summary": "Tamas Losonczi presents on the joys of SOLID principles, which help developers leverage the capabilities of an object-oriented programming language.",
+      "url": "https://www.youtube.com/watch?v=OuJoMIL6eSM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Damn Functional Programming with Paco Estevez",
+      "summary": "In this episode Artem & Hannes talked with Paco Estevez about Functional Programming and how he applies Functional Programming in his Android apps.",
+      "url": "https://github.com/artem-zinnatullin/TheContext-Podcast/releases/tag/Episode_8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Developing a watch face & Android Wear 2.0",
+      "summary": "Ondrej Komarek showed how to add complications to the watch face and discussed ways to make your current Android Wear app compatible with the latest version.",
+      "url": "https://www.youtube.com/watch?v=HTphunkW_ew&t=535s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Development tips & tricks",
+      "summary": "Lukas Hermann goes over how you can speed up an app by picking the correct layout or using vector images instead of raster ones. He also discussed how to make APK output smaller, so it takes less megabytes.",
+      "url": "https://www.youtube.com/watch?v=gZ1p9nE_gPQ&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Special Discount Tickets for Droidcon Boston",
+      "summary": "For a limited time only, Android Weekly is offering special $100 off tickets for the first Droidcon in Boston - April 10-11, 2017 @Calderwood Pavilion. Get them now before they're all gone!",
+      "url": "https://www.eventbrite.com/e/droidcon-boston-tickets-31396904988?discount=AWN",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Get your Ticket for the 9th MobileCamp",
+      "summary": "Germany's largest barcamp around mobile topics has open its registration for free Tickets. So hurry up to get yours. The MobileCamp takes place in Dresden from 29. – 30. April. Up to 300 developers, innovators, early adopters and users come together to share their knowledge.",
+      "url": "http://mobilecamp.de/",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "number": 395,
+  "date": "2020-01-05",
+  "href": "/issues/issue-395",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Biometrics UX Guide – User Messaging",
+      "summary": "Sam Edwards considers the best messaging and user experience when using biometric authentication in your apps.",
+      "url": "https://handstandsam.com/2020/01/03/android-biometrics-ux-guide-user-messaging/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modeling States vs. Facts",
+      "summary": "Lots of object models primarily track application state. Jesse Wilson has recently started to prefer models that primarily track facts instead. Here's why.",
+      "url": "https://publicobject.com/2020/01/01/modeling-states-vs-facts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Safely accessing lateinit variables",
+      "summary": "Kotlin, by design, doesn't allow a non-null variable to be left uninitialized during its declaration. Rahul Chowdhury demonstrates how Kotlin's lateinit allows us to declare a variable first and then initialize it some point in the future to get past this issue,",
+      "url": "https://okkotlin.com/lateinits/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Unidirectional Data Flow and Local Unit Testing",
+      "summary": "When Adam Hurwitz started building an app using a unidirectional data flow with the LiveData pattern he did not allocate the time to develop tests. Now he shares extensive experience with implementing these tests over time.",
+      "url": "https://proandroiddev.com/android-unidirectional-data-flow-local-unit-testing-487a6e6f5c9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Developer Skills for 2020",
+      "summary": "Many Android developers ask “what do I need to know to become a good Android developer?”. Vasiliy Zukanov helps answer this question for various levels of developer experience.",
+      "url": "https://www.techyourchance.com/android-developer-skills/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Jetpack Compose: Row & Column",
+      "summary": "Joe Birch shows how to layout child components in a vertical or horizontal format using the Row or Column component.",
+      "url": "https://joebirch.co/2020/01/03/exploring-jetpack-compose-row-column/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cross-platform with Kotlin/Native at PlanGrid",
+      "summary": "Ben Asher and Agnes Vasarhelyi have been using Kotlin/Native and Kotlin multiplatform as a cross-platform initiative since the start of 2019. They’ve learned a lot, and share the experiences and findings using Kotlin multiplatform!",
+      "url": "https://medium.com/plangrid-technology/cross-platform-with-kotlin-native-at-plangrid-3e84b9cfe39c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlinx Json vs Gson",
+      "summary": "Juraj Kušnier demonstrates the JSON parser provided as a Kotlin extension library and compares it to Gson.",
+      "url": "https://medium.com/@jurajkunier/kotlinx-json-vs-gson-4ba24a21bd73",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons: Search / X",
+      "summary": "Mark Allison shows how to programmatically create a cool animated transition from a search / magnifying glass icon to a cross.",
+      "url": "https://blog.stylingandroid.com/animatedicons-search-x/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger in a multi-module project without dagger.android",
+      "summary": "Setting up Dagger in a multi-module project is non-trivial. Vlastimil Brečka shows how to do this without using the problematic dagger.android library.",
+      "url": "https://medium.com/@vlastobrecka/dagger-in-a-multi-module-project-without-dagger-android-5d9cc5ae981c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing your first Android lint rule",
+      "summary": "Fábio Carballo assures you that by the end of the article you should be able to write your first Android lint rule!",
+      "url": "https://proandroiddev.com/implementing-your-first-android-lint-rule-6e572383b292?",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to make a Scrollable list in Jetpack Compose?",
+      "summary": "Nikit Bhandari shows how easy it is to create a list in Jetpack Compose using VerticalScroller and HorizontalScroller.",
+      "url": "https://proandroiddev.com/how-to-make-a-recyclerview-in-jetpack-compose-fd54417d8479",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build complex screens faster on Android with Epoxy",
+      "summary": "Akshay Chordiya shares the basics of Epoxy and an overview of the problems it helps solve when using a RecyclerView as your main layout for UI.",
+      "url": "https://medium.com/bleeding-edge/build-complex-screens-faster-on-android-1773c5a64352",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Reimagining Design Systems at Spotify",
+      "summary": "Spotify introduced Encore, a family of design systems, managed by distributed teams. In this post, they share what motivated them to create Encore, how it’s structured, and how it’s different from what they’ve tried before.",
+      "url": "https://spotify.design/articles/2019-12-16/reimagining-design-systems-at-spotify/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer @ Peloton",
+      "summary": "Peloton uses technology and design to bring studio-style workouts into millions of homes globally. We continuously innovate and bring Members socially-connected fitness experiences. Adding a Sr. Android Engineer, experienced with writing code in Kotlin, to our fast-growing team of smart creatives.",
+      "url": "https://grnh.se/53a75c3a1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Contract for Senior Engineers and Teams",
+      "summary": "LumaTouch is looking for talented senior engineers and teams to contract to develop a feasibility demo for bringing LumaFusion, our industry-leading iOS professional mobile video editor, to Android and ChromeOS. If the demo is successful, this will lead to larger development project",
+      "url": "https://luma-touch.com/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ Big Nerd Ranch",
+      "summary": "Big Nerd Ranch specializes in developing business-building mobile apps for our clients, teaching fellow developers, and writing our best selling Big Nerd Ranch Guides. We are looking for Android Engineers to join our team. Learn more about us: https://www.bignerdranch.com/about-us/careers/",
+      "url": "https://bignerdranch.applytojob.com/apply/C1gTxdevJb/Android-Developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PowerSpinner",
+      "summary": "A lightweight dropdown popup spinner with an arrow and animations",
+      "url": "https://github.com/skydoves/powerspinner",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Timeline-View",
+      "summary": "Android Timeline View is used to display views like Tracking of shipment/order, steppers etc.",
+      "url": "https://github.com/vipulasri/Timeline-View",
+      "sponsored": false
+    }
+  ]
+}

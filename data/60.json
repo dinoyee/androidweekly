@@ -1,0 +1,91 @@
+{
+  "number": 60,
+  "date": "2013-04-19",
+  "href": "/issues/issue-60",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Parcelable 與 Serializable 的差異",
+      "summary": "為什麼 Android 有兩種序列化機制？Philippe Breault 撰文解釋 Parcelable 與 Serializable 的差異。",
+      "url": "http://www.developerphil.com/parcelable-vs-serializable/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 ImageView 翻面",
+      "summary": "Antoine Merle 撰寫入門文章，介紹他的 FlipImageView 函式庫。",
+      "url": "http://castorflex.github.io/blog/2013/04/16/flip-your-imageviews/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "編輯模式：為什麼表單不宜使用 Contextual ActionBar",
+      "summary": "Daryl Gent 說明為什麼不適合用 Contextual ActionBar 實作表單的編輯模式。",
+      "url": "http://dazcorp.blogspot.de/2013/04/edit-mode-and-why-using-contextual.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adapter，第 3 篇",
+      "summary": "Mark Allison 解說 Adapter 的系列文章來到第 3 篇。",
+      "url": "http://blog.stylingandroid.com/archives/1710",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 行動應用工程師",
+      "summary": "我們正在招募行動應用工程師，一起為 Eventbrite 打造先進的 Android 應用程式。我們開發的工具讓活動主辦方直接用手機或平板售票、為參加者辦理報到，也讓參加者自行在現場報到。",
+      "url": "https://hire.jobvite.com/j?cj=okVcXfw8&s=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "給平面設計師的 Android 設計速查表",
+      "summary": "Petr Nohejl 為想設計 Android 作品的設計師製作了一份圖解速查表。",
+      "url": "http://petrnohejl.github.io/Android-Cheatsheet-For-Graphic-Designers/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Flip Image View",
+      "summary": "Antoine Merle 開發的 FlipImageView 函式庫。",
+      "url": "https://github.com/castorflex/FlipImageView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Numeric Page Indicator",
+      "summary": "Manuel Peinado 開發的 ViewPager 頁碼指示器可顯示目前頁碼，也可選擇顯示總頁數。還可顯示按鈕，讓使用者前往上一頁、下一頁、第一頁或最後一頁。",
+      "url": "https://github.com/ManuelPeinado/NumericPageIndicator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Refresh Action Item-Native",
+      "summary": "這個版本衍生自 RefreshActionItem，使用原生動作列取代 ActionBarSherlock。如果應用程式無須維持與 Android 2.X 的相容性，就可以使用。",
+      "url": "https://github.com/ManuelPeinado/RefreshActionItem-Native",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Multi Cursor Adapter",
+      "summary": "這個 Android CursorAdapter 可讓同一個 ListView 使用多個 Cursor 作為資料來源。",
+      "url": "https://github.com/the4thfloor/MultiCursorAdapter",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Glass 採用 Android",
+      "summary": "Google 執行長 Larry Page 證實，Google Glass 的底層作業系統是 Android。",
+      "url": "http://www.engadget.com/2013/04/18/google-ceo-larry-page-confirms-google-glass-runs-android/",
+      "sponsored": false
+    }
+  ]
+}

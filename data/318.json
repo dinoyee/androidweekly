@@ -1,0 +1,196 @@
+{
+  "number": 318,
+  "date": "2018-07-15",
+  "href": "/issues/issue-318",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Jetpack - NavigationUI",
+      "summary": "Jetpack 簡化了 Android 開發，讓你少花時間處理框架的實作細節，更能專注於應用程式的商業邏輯。Sagar Viradiya 示範如何使用 NavigationUI。",
+      "url": "https://proandroiddev.com/android-jetpack-navigationui-a7c9f17c510e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "線上講座：Kotlin 如何與 Java 互通",
+      "summary": "在線上座談中與《Kotlin Programming》作者交流，還有機會免費獲得作者簽名書。名額有限，歡迎查看詳情並報名。",
+      "url": "https://attendee.gotowebinar.com/register/6331196152339169281?utm_source=AndroidWeekly&utm_medium=PaidAd&utm_campaign=2018_07_KotlinBook&utm_term=SponsoredAd",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼 Android 函式庫需要「fat」AAR",
+      "summary": "Sam Edwards 說明為何開發者需要能從多個 Android 函式庫的原始碼建置出單一「fat」AAR。這件事目前並不容易，他希望獲得社群支持。",
+      "url": "https://handstandsam.com/2018/07/13/why-we-need-fat-aars-for-android-libraries/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在應用程式內取得使用者的詳細錯誤回報",
+      "summary": "Instabug SDK 會自動為每份錯誤回報附上圖像化的重現步驟、網路記錄與執行環境資訊，縮短除錯時間。Lyft、eBay 等行動應用大廠都用 Instabug 提升品質。只需一行程式碼，即可免費開始使用。",
+      "url": "https://try.instabug.com/androidweekly?utm_source=androidweekly&utm_medium=email&utm_campaign=newsletter-androidweekly&utm_content=title",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "易於維護的架構：UI 層",
+      "summary": "Mark Allison 在上一篇文章加入了提供五天天氣預報的資料層。有了這一層，串接 UI 就簡單多了。",
+      "url": "https://blog.stylingandroid.com/maintainable-architecture-five-day-forecast-ui-layer/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "想用 Android vitals 提升應用程式品質嗎？",
+      "summary": "了解如何找出並解決應用程式的品質問題，以及修正當機和不必要的 wake lock 如何改善應用程式在 Play Store 上的表現。",
+      "url": "https://medium.com/googleplaydev/https-medium-com-googleplaydev-how-to-fix-app-quality-issues-with-android-vitals-part-2-7ba6ebe646ab",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將使用 Realm 的應用程式移轉至 Kotlin：Blue Apron Engineering",
+      "summary": "Prem Nirmal 分享將應用程式逐步移轉至 Kotlin 的後續進展，包括移轉使用 Realm 的資料庫層。",
+      "url": "https://blog.blueapron.io/migrating-your-realm-to-kotlin-ee0fa5fc29b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Model-View-Intent & Data Binding",
+      "summary": "Jarosław Michalik 深入探討如何用 Model-View-Intent 實作 UI，並嘗試透過資料繫結減少樣板程式碼。",
+      "url": "https://proandroiddev.com/model-view-intent-data-binding-39c7a6a6512f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 整合社群平台",
+      "summary": "Aaqib Hussain 示範如何在 Android 應用程式整合 Facebook 和 Twitter 帳號，讓使用者能用這些帳號登入，也能直接從應用程式分享貼文到自己的社群帳號。",
+      "url": "https://www.raywenderlich.com/191933/social-network-integration-on-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搞懂 Kotlin：什麼是作用域函式？有何特別之處？",
+      "summary": "Kotlin 的作用域函式（scope functions）讓你改變變數的作用範圍。Nicole Borrelli 逐一介紹這些函式，並舉例示範用法。",
+      "url": "https://medium.com/google-developers/kotlin-demystified-scope-functions-57ca522895b1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Seedbank 探索機器學習範例",
+      "summary": "Google 推出 Seedbank，讓你探索互動式機器學習範例。無須設定環境，直接在瀏覽器中就能執行。",
+      "url": "https://medium.com/tensorflow/seedbank-discover-machine-learning-examples-2ff894542b57",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Java Builder 到 Kotlin DSL",
+      "summary": "Márton Braun 示範一種 DSL 的實作方式，用 Kotlin 封裝現有的 Java Builder。",
+      "url": "https://kotlinexpertise.com/java-builders-kotlin-dsls/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Infomaker 招募應用程式開發者，一起投入創新",
+      "summary": "Infomaker 是一家重視專業知識、創新與投入的大型軟體公司。成員以小團隊形式工作，與 Gota Media、Bonnier News、Hall Media 等媒體客戶密切合作。",
+      "url": "https://www.infomaker.se/article/app-utvecklare-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "Asana 開發協作軟體，讓每個團隊都能輕鬆合作。我們正在尋找有經驗的 Android 工程師，一起規劃並打造未來在 Android 行動裝置上追蹤工作的方式。",
+      "url": "https://grnh.se/5475c4151",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Big Nerd Ranch 招募 Android 開發者",
+      "summary": "Big Nerd Ranch 為客戶開發有助業務成長的行動應用程式、培訓開發者，並編寫暢銷的《Big Nerd Ranch Guides》系列書籍。我們正在招募 Android 工程師。",
+      "url": "https://www.bignerdranch.com/about/careers/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-face-detector",
+      "summary": "這個 Android 臉部偵測函式庫以 Firebase ML Kit 的臉部偵測 API 為基礎，可輕鬆整合至任何相機 API。",
+      "url": "https://github.com/husaynhakeem/android-face-detector",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "UnderlinePageIndicator",
+      "summary": "這個指示器會在每個分頁標籤的文字下方加上底線，底線長度會隨捲動調整。",
+      "url": "https://github.com/dcampogiani/UnderlinePageIndicator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Seedbank",
+      "summary": "我們稱這些範例為「種子」。每顆種子都是可以動手玩的機器學習範例。你可以從中探索、學習，再把它培養成自己想要的樣子。",
+      "url": "https://tools.google.com/seedbank/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Emulator 支援 AMD 處理器與 Hyper-V",
+      "summary": "Google 宣布 Android Emulator 現已支援 AMD 處理器與 Hyper-V 虛擬機器監視器。",
+      "url": "https://android-developers.googleblog.com/2018/07/android-emulator-amd-processor-hyper-v.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Architecture Components - Navigation",
+      "summary": "Architecture Components 中的 Navigation 功能已推出 1.0.0-alpha03 版。",
+      "url": "https://developer.android.com/jetpack/docs/release-notes#july_12_2018",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "如何用 Action 擴充 Android 應用程式的服務",
+      "summary": "為 Google Assistant 建立 Action，讓使用者透過助理互動時，也能在新的裝置與情境中使用你的服務，擴大品牌能見度。",
+      "url": "https://android-developers.googleblog.com/2018/07/how-creating-action-can-complement-your.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "該學 Java 還是 Kotlin？",
+      "summary": "剛開始做 Android 開發，該學 Java 還是 Kotlin？Nate Ebel 分享他的看法，以及安排學習優先順序的策略。",
+      "url": "https://www.youtube.com/watch?v=p35QeE_mEsE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Yulia Kaleda 聊 ARCore",
+      "summary": "Fragmented 團隊訪問 Yuliya Kaleda，她有「行走的 ARCore 魔法師」之稱。",
+      "url": "http://fragmentedpodcast.com/episodes/131/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly 周邊商品",
+      "summary": "我們的周邊商店終於開張了！首批商品都印有 Android Weekly 標誌，之後也會不定期推出新設計。來挑件 T 恤或帶個咖啡杯回家吧 :)",
+      "url": "https://shop.spreadshirt.com/androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Mobiconf 2018",
+      "summary": "Mobiconf 讓設計師與開發者齊聚一堂，10 月 4–5 日只在 Krakow 舉行。早鳥票只賣到 6 月 22 日！",
+      "url": "https://2018.mobiconf.org/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "贏得免費參加 Space App Camp 2018 的機會",
+      "summary": "有機會免費前往義大利 Frascati 參加 ESA Space App Camp 2018！認識志同道合的夥伴，運用衛星資料開發行動應用程式，並了解 ESA 的工作。",
+      "url": "https://www.app-camp.eu/?utm_source=NL&utm_medium=Android",
+      "sponsored": false
+    }
+  ]
+}

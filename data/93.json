@@ -1,0 +1,161 @@
+{
+  "number": 93,
+  "date": "2014-03-16",
+  "href": "/issues/issue-93",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 轉場動畫如何運作",
+      "summary": "Android KitKat 的一大亮點是全新的 Transitions 框架，提供方便的 API，讓 UI 在不同狀態間以動畫轉場。",
+      "url": "http://lucasr.org/2014/03/13/how-android-transitions-work/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Google Play 宣傳圖片在地化",
+      "summary": "Google Play 的國際使用者持續增加。現在除了在地化文字，你還能針對 Google Play 支援的 49 種語言，分別在商店資訊中加入圖片與影片網址，更容易向各地使用者推廣應用程式。",
+      "url": "http://android-developers.blogspot.com/2012/12/localize-your-promotional-graphics-on.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android AutoValue",
+      "summary": "Google AutoValue 的 Android 移植版。",
+      "url": "https://github.com/frankiesardo/android-auto-value",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 POJO 存入 SharedPreferences",
+      "summary": "這篇短文示範如何使用 GSON 將較複雜的物件存入 SharedPreferences。",
+      "url": "http://engineering.meetme.com/2014/03/android-tricks-and-tips-storing-a-pojo-into-shared-preferences/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發技巧：為自訂 View 載入版面配置",
+      "summary": "簡短介紹如何合併版面配置，減少巢狀層級。",
+      "url": "http://trickyandroid.com/protip-inflating-layout-for-your-custom-view/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "進階圖片模糊處理技巧",
+      "summary": "本文評估幾種圖片模糊處理方法。",
+      "url": "http://trickyandroid.com/advanced-blurring-techniques/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "GlassGif：使用 GDK 現場寫程式的筆記",
+      "summary": "這篇指南示範如何開發 GDK（Glass Developer Kit）應用程式。內容以 UI 程式碼為主，說明如何建立 Activity 和 Fragment。",
+      "url": "http://www.recursiverobot.com/post/79436012240/glassgif-notes-for-a-live-coding-session-using-the",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 WebView",
+      "summary": "Stefano Dacchille 說明使用 WebView 時，部分 API 之間有哪些細微差異。",
+      "url": "http://stefanodacchille.github.io/blog/2014/02/23/webview-explorations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 相機開發完整指南",
+      "summary": "這個系列共 5 篇文章，搭配範例專案，介紹如何在 Android Studio 中使用 Fragment 與 ListFragment 開發相機功能。",
+      "url": "http://www.airpair.com/android/android-camera-development",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "從 Android 應用程式連線至 Google Drive",
+      "summary": "這個範例示範如何從 Android 應用程式連線至使用者個人的 Google Drive 雲端儲存空間。",
+      "url": "http://intel.ly/1kBzlpc",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Uber.com 徵 Android 工程師",
+      "summary": "Uber 正從零打造 Android 解決方案，需要你的開發實力。從第一天起，你就能主導新功能、嘗試全新構想並參與設計，讓成果觸及全球數百萬名使用者。",
+      "url": "https://www.uber.com/jobs/4801",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發人員",
+      "summary": "比利時極具潛力的開發公司 In the Pocket 正招募有企圖心、主動積極的資深 Android 開發人員。團隊協助企業迎接智慧型手機、平板與其他連網裝置帶來的數位新時代。",
+      "url": "http://inthepocket.mobi/careers/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工匠",
+      "summary": "Novoda Limited 在倫敦與柏林設有據點，邀請 Android 軟體工匠加入充滿活力的應用程式開發團隊。若你對 Android 裝置互聯的未來充滿熱情，歡迎與我們聯絡。",
+      "url": "http://jobs.github.com/positions/f6931730-9d42-11e3-9a08-d3427f9fa61f",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發人員",
+      "summary": "加入年輕、精實的專業團隊，在你喜愛的行動平台上打造高品質原生應用程式。我們重視程式碼品質、對最佳實務的掌握，以及設計與使用者體驗的敏銳度。需具備基本德語能力。",
+      "url": "https://nxtbgthng.com/#jobs-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Jimdo 徵 Android 開發人員",
+      "summary": "Jimdo 讓你輕鬆用電腦或行動裝置建立自己的網站。我們正在尋找經驗豐富的 Android 開發人員，為使用者打造出色的 Android 體驗。你愛 Android 愛到皮膚都快變綠了嗎？歡迎聯絡我們！",
+      "url": "http://www.jimdo.com/jobs/android-hero/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Answers.com（ForeSee）徵資深 iOS／Android 開發人員",
+      "summary": "Answers.com 正在開發跨裝置平台的企業分析解決方案，徵求經驗豐富的行動開發人員，協助引導開發方向、解決效能與資料品質難題，並將業界最佳實務導入客戶使用的 SDK 開發流程。",
+      "url": "http://foresee.jobs/pcrbin/reg5.aspx?i1=PUBLIC&i2=547576059242731&i3=DETAIL&i4=547576059242731&i5=&i6=&i7=&i8=3%2f4%2f2014%209:44:00%20AM&hash=803314475&i10=&pcr-id=Nfk%2b1FRQyVo1yOsLutwZp%2bSNJJRAy79kYsPOGYwzx9fLClvyl3Uyt9CRaghfahSvgKywygmOR8lH%0d%0a2yZX8CQwOvEeJzE%3d",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Gif Drawable",
+      "summary": "提供在 Android 上顯示 GIF 動畫的 View 與 Drawable。",
+      "url": "https://github.com/koral--/android-gif-drawable",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "程式碼片段：讓 TextView 的文字環繞圖片",
+      "summary": "這篇短文示範如何使用 Span 讓文字環繞 ImageView。",
+      "url": "http://gmariotti.blogspot.com/2014/03/snippet-align-textview-around-image.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Discreet App Rate",
+      "summary": "輕量的 Android 應用程式評分提醒元件，不打擾使用者操作。",
+      "url": "https://github.com/PomepuyN/discreet-app-rate",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SpritzerTextView",
+      "summary": "Spritz 是熱門的速讀技巧，SpritzerTextView 可用同樣的方式呈現任意文字。",
+      "url": "https://github.com/andrewgiang/SpritzerTextView",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "MobileCamp 開放報名",
+      "summary": "MobileCamp 邁入第六年，即日起開放報名。這場德語圈規模最大的 Barcamp 將於 5 月 10 日與 11 日在德勒斯登工業大學資訊學院舉行，主題涵蓋行動開發、穿戴式裝置、物聯網、行動廣告、第二螢幕等。",
+      "url": "http://mobilecamp.de",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "如何提升 Android 應用程式的評分",
+      "summary": "CloudMagic 團隊分享如何正確衡量評分，以及如何在不打擾使用者的情況下提升評分。對這個主題有興趣，也可以看看程式碼專欄中的「Discrete App Rate」。",
+      "url": "http://blog.cloudmagic.com/2014/02/12/how-to-get-better-ratings-for-your-ios-and-android-app/",
+      "sponsored": false
+    }
+  ]
+}

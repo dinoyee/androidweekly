@@ -1,0 +1,105 @@
+{
+  "number": 84,
+  "date": "2014-01-11",
+  "href": "/issues/issue-84",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發行動應用程式的四種方式",
+      "summary": "本系列共四篇，介紹四種行動應用程式開發方式。作者在第兩篇中示範如何用 Android 原生工具製作簡單的應用程式。",
+      "url": "http://mobile.smashingmagazine.com/2014/01/10/four-ways-to-build-a-mobile-app-part2-native-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 版 Mapbox 登場",
+      "summary": "MapBox SDK 以 OSMDroid 為基礎，這個熱門 Java 函式庫可在 Android 應用程式中嵌入 OpenStreetMap。SDK 支援最新版 Android，方便整合 Mapbox 地圖 ID，也為後續新增與改進功能奠定基礎。",
+      "url": "https://www.mapbox.com/blog/mapbox-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Espresso 1.1",
+      "summary": "Android 測試框架 Espresso 推出將近 3 個月了，做 UI 測試時，時間過得真快。很高興與大家分享新版 1.1。",
+      "url": "https://plus.google.com/108967384991768947849/posts/82DsBBAVAFH",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play Services 4.1",
+      "summary": "新版 Google Play services 已開始分批推送給使用者。除了更新多項功能，這一版也新增回合制多人遊戲支援，並提供可將 Google Drive 整合至應用程式的初步版 API。",
+      "url": "http://android-developers.blogspot.com/2014/01/google-play-services-41.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 測試（第 2 篇）：功能測試",
+      "summary": "Daniel Lew 的 Android 測試系列來到第 2 篇。這次他檢視眾多功能測試框架，並討論其中最值得使用的選擇。",
+      "url": "http://daniel-codes.blogspot.com/2014/01/testing-on-android-part-2-functional.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TextClock 第 2 版（第 2 篇）",
+      "summary": "Mark Allison 重訪製作簡易小工具的系列教學，探討如何調整細節，讓小工具更精緻，並跟上當時最新版的 Android 4.4 KitKat。",
+      "url": "http://blog.stylingandroid.com/archives/2256",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Wearables DevCon",
+      "summary": "Wearables DevCon 是為穿戴式運算裝置與軟體的設計、製作及開發人員舉辦的先驅活動。研究分析師預估，到 2017 年，這類裝置的年銷量可達 4 億台。來學習如何為 Google Glass、FitBit、Pebble、SmartWatch 2、Jawbone 和 Galaxy Gear SmartWatch 等新一代裝置開發，參與穿戴式科技革命！使用優惠碼 WEARIT 可折抵 $200 會議費用，展覽免費入場！",
+      "url": "http://www.wearablesdevcon.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Dolby 為應用程式帶來更好的音效",
+      "summary": "Dolby Audio API 登場，讓你更容易為應用程式或遊戲打造令人印象深刻的音效。API 100% 免費，整合簡單，效果立竿見影，最佳化後的聲音更自然、均衡。立即下載！",
+      "url": "http://developer.dolby.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "免費向量圖示",
+      "summary": "這套圖示集收錄大量可免費用於應用程式的圖示，只需在應用程式內標示作者。",
+      "url": "http://www.flaticon.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Social Point 徵求資深遊戲開發者",
+      "summary": "你將參與遊戲開發，每天持續改進遊戲。應徵者需具備扎實的 C++ 基礎、熟悉 2D/3D 圖形與電腦圖學所需的數學，並有遊戲開發經驗。工作地點為巴塞隆納。",
+      "url": "http://hire.jobvite.com/j/?aj=oA1fXfwx&s=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "認識 Android 開發工具 ButterKnifeZelezny",
+      "summary": "這款 Android Studio/IDEA 外掛程式可直接從 XML 版面配置產生 ButterKnife 注入程式碼，進一步節省撰寫程式碼的時間。",
+      "url": "https://plus.google.com/110778431549186951626/posts/guHSdCEpJDf",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Scalpel",
+      "summary": "這款除錯工具可用 3D 視圖逐層檢視應用程式，協助找出版面配置問題與效率不佳之處。",
+      "url": "https://github.com/JakeWharton/scalpel",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "我們為何選擇在 iOS 與 Android 同步推出應用程式",
+      "summary": "CloudMagic 開發團隊分享為何選擇在 Android 與 iOS 兩個平台推出新應用程式。",
+      "url": "http://blog.cloudmagic.com/2014/01/07/why-we-launched-on-both-ios-and-android-and-you-should-too/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "從技術、商業與行銷角度看 Timely Alarm Clock",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=rbDTV9-MsBA",
+      "sponsored": false
+    }
+  ]
+}

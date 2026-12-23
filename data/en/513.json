@@ -1,0 +1,252 @@
+{
+  "number": 513,
+  "date": "2022-04-10",
+  "href": "/issues/issue-513",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "From Views to Composable",
+      "summary": "Alex Styl shares a quick mindset jump from Android Views to Jetpack Compose (with a cheat sheet included).",
+      "url": "https://medium.com/@alexstyl/views-to-composables-d715b92c6055",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How the Android Framework Actually Triggers ANRs",
+      "summary": "ANRs happen for way more reasons than just blocking the main thread for 5 seconds. Join this webinar for a deep dive into the Android internals for ANRs, including how they are monitored, processed, and triggered. You'll also learn about different approaches to detecting ANRs in production.",
+      "url": "https://go.embrace.io/WBNR-How-the-Android-Framework-Monitors-Processes-and-Triggers-ANRs_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-513",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Slope-intercept library design",
+      "summary": "Jake Wharton describes the slope-intercept way to think about the design of libraries in relation to each other.",
+      "url": "https://jakewharton.com/slope-intercept-library-design/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Big Should Touch Areas in Car Interfaces Be?",
+      "summary": "Casper Kessels shares some design insights into creating a more usable automotive touch interface.",
+      "url": "https://medium.com/snapp-automotive/how-big-should-touch-areas-be-in-car-interfaces-ae1fce925c96",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Control Mobile App Releases Without the Hassle",
+      "summary": "Runway is a first-of-its-kind platform that serves as mission control for you and your entire mobile team. Runway connects all of your existing tools (think GitHub, Play Console, Jira, etc.) to create a single source of truth and automate everything from kickoff to submission to release – even hands-free, customizable staged rollouts. Ditch the massive spreadsheets and constant pinging people on Slack and get started with Runway for free today!",
+      "url": "https://www.runway.team/?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=apr_10",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Sequences",
+      "summary": "In this Kotlin Sequences tutorial, Ricardo Costeira teaches what a sequence is, its operators, and when you should consider using them instead of collections.",
+      "url": "https://www.raywenderlich.com/31290959-kotlin-sequences-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The L in 12L",
+      "summary": "12L adds new features to improve the user’s experience on a large screen device. Pietro Maggi shows one of these improvements is the simpler UI to enter split-screen multi-window mode.",
+      "url": "https://medium.com/androiddevelopers/the-curious-case-of-flag-activity-launch-adjacent-f1212f37a8e0?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting started with Canvas in Compose",
+      "summary": "James Shvarts' goal with this post is to create a reusable Canvas component and explore basic concepts of drawing on it.",
+      "url": "https://www.valueof.io/blog/jetpack-compose-canvas-custom-component-ondraw-drawscope",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Shader based render effects in Compose Desktop with Skia",
+      "summary": "Kirill Grouchnikov looks at the recent addition in Skia – shader-based image filters, that are available as render effects in Compose Desktop.",
+      "url": "https://www.pushing-pixels.org/2022/04/09/shader-based-render-effects-in-compose-desktop-with-skia.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Composed modifiers in Jetpack Compose",
+      "summary": "Jorge Castillo writes about composed modifiers and compares those to standard ones.",
+      "url": "https://jorgecastillo.dev/composed-modifiers-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Snackbar for dual-screens",
+      "summary": "Andrei C announces a new SnackbarContainer which allows you to place a Snackbar on a specific display area on foldable devices.",
+      "url": "https://devblogs.microsoft.com/surface-duo/snackbar-dual-screen/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Of sharks and heaps of sticky marshmallows",
+      "summary": "Pierre-Yves Ricau takes a deep dive into GC roots in Android M heap dumps.",
+      "url": "https://py.hashnode.dev/of-sharks-and-heaps-of-sticky-marshmallows",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a job post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android engineer (Milan or Remote)",
+      "summary": "With tens of millions of active users and hundreds of thousands daily downloads, we’re one of Europe’s leading app developers. We’re looking for talented and passionate native Android developers eager to help us make the best apps on the Play Store and contribute to improving our technology stack.",
+      "url": "https://bendingspoons.com/careers.html?cmp=350&job=5dfc98ae55358a492f023ecb&flt0_0=False",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Remote Senior Android Engineer (Remote)",
+      "summary": "Scruff & Jack'd, two of the world's largest LGBTQ+ dating apps on Android, are looking for Senior Android Software Engineers to help build experimental features that will shape the next generation of their products and advance the online dating app industry.",
+      "url": "https://boards.greenhouse.io/perrystreetsoftware/jobs/4215724004",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (Remote - US)",
+      "summary": "Working on our Android team, you’ll have the opportunity to solve challenging problems, work with the latest technologies, collaborate with a kind and capable team, and contribute to a one-of-a-kind app with over 5million daily active users!",
+      "url": "https://grnh.se/0006ce001us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer (Toronto, Ontario or Vancouver, British Columbia)",
+      "summary": "Konrad is looking for Android developers of all experience levels to join our mobile team building native apps for the world’s most exciting companies. Our team of 200+ developers is always looking to solve challenging problems, learn, and have fun!",
+      "url": "https://grnh.se/3e62bee73us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Mojito",
+      "summary": "100% Kotlin, UIs are completely written in Compose",
+      "url": "https://github.com/hvsimon/Mojito",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "intro-showcase-view",
+      "summary": "Highlight different features of the app using Jetpack Compose",
+      "url": "https://canopas.github.io/Intro-showcase-view/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-material-dialogs",
+      "summary": "A Material Dialog Builder for Jetpack Compose",
+      "url": "https://github.com/vanpra/compose-material-dialogs",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Grow your indie game with help from Google Play",
+      "summary": "If you are a small studio, the Indie Games Accelerator and the Indie Games Festival are tailored to help you grow your game and your business, no matter what stage of your journey you are in. If you want to enter the 2022 editions, start getting ready now, as submissions will open soon.",
+      "url": "https://g.co/play/indies",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Expanding Play’s Target Level API Requirements to Strengthen User Security",
+      "summary": "As part of Play’s latest policy updates, Google is taking additional steps to protect users from installing apps that may not have the latest privacy and security features by expanding their target level API requirements.",
+      "url": "https://android-developers.googleblog.com/2022/04/expanding-plays-target-level-api-requirements-to-strengthen-user-security.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.6.20 Released",
+      "summary": "Kotlin 1.6.20 has officially been released. It offers previews of future language features, makes the hierarchical structure the default for multiplatform projects, and brings performance improvements for the JVM, JS, and Native platforms",
+      "url": "https://blog.jetbrains.com/kotlin/2022/04/kotlin-1-6-20-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose UI Development with Thomas Künneth",
+      "summary": "In this episode, Matt McKenna and Madona Wambua talk with Thomas Künneth, Android Google GDE, author, and seasoned developer.",
+      "url": "https://androiddevdiscussions.substack.com/p/jetpack-compose-ui-development-with?r=1bxg6m&s=w&utm_campaign=post&utm_medium=email",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How Long Does Your Code Take?",
+      "summary": "Watch Seb give a quick overview of the measureTimedValue function, and learn how you can time your code!",
+      "url": "https://www.youtube.com/watch?v=j_LEcry7Pms",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Skia and AGSL - Shaders of Things to Come",
+      "summary": "In this episode listen to Derek and Brian from the Skia team discuss Skia, pixel shaders, and the new “AGSL” API that lets you provide pixel shaders for advanced graphics effects, which was recently added to the preview release of Android T.",
+      "url": "https://adbackstage.libsyn.com/episode-184-skia-and-agsl-shaders-of-things-to-come",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Reunion – Themes, VS Code and More",
+      "summary": "In this episode Donn and Kaushik are back together on the mic. After an extended break, they both returned renewed and ready to dive into all things software, starting off with IDE themes, plugins and what they’ve been up",
+      "url": "https://fragmentedpodcast.com/episodes/226/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Architecture: The Domain Layer",
+      "summary": "Developer Relations Engineer Don Turner explains how the domain layer can simplify your app architecture, making it easier to understand and test.",
+      "url": "https://www.youtube.com/watch?v=gIhjCh3U88I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Optimize your game for Ramadan",
+      "summary": "Explore the latest market insights, trends, and best practices to optimize your game and marketing efforts for the Ramadan holiday.",
+      "url": "https://www.youtube.com/watch?v=L8K46aqeTEo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play Billing - Integrate with Android TV & Google TV",
+      "summary": "Thomas discusses how you can monetize your Android TV app using Google Play Billing.",
+      "url": "https://www.youtube.com/watch?v=gb55CjH7NHY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "April 2022 Google Play Policy updates",
+      "summary": "Theresa, Product Marketing Manager for Android and Google Play, shares important updates from our April 2022 Play policy announcements",
+      "url": "https://www.youtube.com/watch?v=O0UwUF2DgQc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "State Hoisting in Jetpack Compose",
+      "summary": "Bhavna Thacker demonstrates building a BMI Calculator App using Jetpack Compose to simplify understanding of State Hoisting in Jetpack Compose",
+      "url": "https://www.youtube.com/watch?v=nn2E6Hal120",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Multiple Draggable objects in Jetpack Compose",
+      "summary": "In this video, you'll learn how to drag object in Jetpack compose using Modifier pointerInput with detectDragGestures",
+      "url": "https://www.youtube.com/watch?v=17WypJzuX7k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dependency Analysis Android Gradle Plugin with Tony Robalik",
+      "summary": "Nicola Corti talks about Gradle with Tony Robalik and the Dependency Analysis Android Gradle Plugin (DAAGP).",
+      "url": "https://thebakery.dev/31/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "DevProdEng Showdown: Android Developer Experience",
+      "summary": "In this episode, Android gurus will weigh in on thought-provoking technology choices they support or interesting practices they recommend to scale their Android developer experience.",
+      "url": "https://gradle.com/training/devprodeng-showdown-s2e1-android-developer-experience/?utm_campaign=showdown&utm_source=twitter&utm_medium=social",
+      "sponsored": false
+    }
+  ]
+}

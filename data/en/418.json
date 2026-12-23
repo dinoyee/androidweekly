@@ -1,0 +1,217 @@
+{
+  "number": 418,
+  "date": "2020-06-14",
+  "href": "/issues/issue-418",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Dagger Hilt: An Introduction",
+      "summary": "When it comes to dependency injection on Android, we’ve seen many different solutions that have arisen in the community. In this post, Joe Birch focuses on these Dependency Injection solutions, including the new Dagger Hilt from Google.",
+      "url": "https://joebirch.co/android/exploring-dagger-hilt-an-introduction/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Symbol Processing: Early Thoughts",
+      "summary": "Google announced Kotlin Symbol Processing (KSP) today, a new compiler-plugin-based API for annotation processing in Kotlin. Zac Sweers shares his first impressions.",
+      "url": "https://www.zacsweers.dev/kotlin-symbol-processor-early-thoughts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Achieve 99% crash-free sessions with Instabug SDK",
+      "summary": "Quickly identify and resolve your app crashes 4x faster with Instabug. Know which line of code caused the crash along with network logs and detailed repro steps. 25,000+ developers trust and rank Instabug as the number one SDK for bug and crash reporting. Find out why and see more features by trying out Instabug for free here.",
+      "url": "https://try.instabug.com/crashlytics-alternative?utm_source=&utm_medium=newsletter&utm_campaign=androidweekly-newsletters-q220-may",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What’s new in Jetpack",
+      "summary": "Here’s a round up of the latest updates in Jetpack by Florina Muntenescu.",
+      "url": "https://medium.com/androiddevelopers/whats-new-in-jetpack-1891d205e136",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "Place a job post or sponsored post in our Android Weekly newsletter and reach more than 66k subscribers around the world!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Fakes To Test Reactive Flows",
+      "summary": "Adam McNeilly writes how unlike mocks, fake implementations give us full control of our dependencies in unit tests, allowing us to accurately and thoroughly test reactive flows.",
+      "url": "https://tech.okcupid.com/using-fakes-to-test-reactive-flows-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Great Way to do Presenters",
+      "summary": "The Cash App Android app uses presenters because they’re easy to write, easy to review and result in boring code that just works. In this post, Benoît Quenaudon shows how to use presenters with or without RxJava.",
+      "url": "https://cashapp.github.io/2020-06-09/android-presenters",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MotionLayout: Visibility",
+      "summary": "MotionLayout is a wonderful tool for creating complex layout animations. In this post, Mark Allison looks at some oddities concerning the visibility of views within the layout.",
+      "url": "https://blog.stylingandroid.com/motionlayout-visibility/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger Hilt: Basics, Architecture, Concerns",
+      "summary": "Dagger Hilt is a new library from Google which constitutes a thin wrapper around Dagger 2 dependency injection framework. Vasiliy Zukanov examines the details of how to use it, and if in fact, you should.",
+      "url": "https://www.techyourchance.com/dagger-hilt/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Network call interface in Kotlin",
+      "summary": "How do I define my network call interfaces in Kotlin? Bevan Steele shows the best way to make network calls using Kotlin Coroutines.",
+      "url": "https://www.rockandnull.com/network-call-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin and Exceptions",
+      "summary": "What are Kotlin Exceptions and how should you use them? Kotlin lead Roman Elizarov takes a closer look.",
+      "url": "https://medium.com/@elizarov/kotlin-and-exceptions-8062f589d07",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Draggable bottom Navigation Drawer",
+      "summary": "Francisco Franco shows how to create a draggable bottom navigation drawer.",
+      "url": "https://medium.com/snapp-mobile/draggable-bottom-navigation-drawer-c56aba594f1e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Replacing Mocks",
+      "summary": "As Ryan Harter has become better at testing, and programming in general, he's come to use Mock objects less and less, even removing them from existing projects and using Fakes instead.",
+      "url": "https://ryanharter.com/blog/2020/06/replacing-mocks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to break your Android App with proguard / R8",
+      "summary": "Paul Woitaschek recently updated the android gradle plugin to 4.0.0, and noticed that network calls were hanging. He writes about how he tracked it down, and which Proguard rule was causing the issue.",
+      "url": "https://medium.com/@woitaschek/how-to-break-your-android-app-with-proguard-r8-6566bc387b63",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fueled Reactive apps with Asynchronous Flow — Part 3",
+      "summary": "Raul Hernandez Lopez prepares to migrate an RxJava + Java application to Kotlin + Coroutines/Flows. In this third part, he elaborates on the details of the data layer.",
+      "url": "https://proandroiddev.com/fueled-reactive-apps-with-asynchronous-flow-part-3-data-layer-implementation-f6754d3f880",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fueled Reactive apps with Asynchronous Flow — Part 2",
+      "summary": "Raul Hernandez Lopez prepares to migrate an RxJava + Java application to Kotlin + Coroutines/Flows. In this second part, he details asynchronous communication with streams.",
+      "url": "https://proandroiddev.com/fueled-reactive-apps-with-asynchronous-flow-part-2-asynchronous-communication-streams-ed5b98f1fff8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fueled Reactive apps with Asynchronous Flow — Part 1",
+      "summary": "Raul Hernandez Lopez prepares to migrate an RxJava + Java application to Kotlin + Coroutines/Flows. In this first part, he writes about the use case & migration strategy.",
+      "url": "https://proandroiddev.com/fueled-reactive-apps-with-asynchronous-flow-part-1-use-case-migration-strategy-68840be77cf0",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Compose Academy",
+      "summary": "Snippets and guides for Jetpack Compose on the Android platform",
+      "url": "https://compose.academy/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sample-materials-shop",
+      "summary": "Romain Guy's sample app for Jetpack Compose Developer Preview 2",
+      "url": "https://github.com/romainguy/sample-materials-shop",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "StateMachine",
+      "summary": "A Kotlin DSL for finite state machine.",
+      "url": "https://github.com/Tinder/StateMachine",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new in Android gaming",
+      "summary": "Google has numerous updates on all the new features announced in March of this year, at the Google for Games Developer Summit.",
+      "url": "https://android-developers.googleblog.com/2020/06/whats-new-in-android-gaming.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "11 Weeks of Android",
+      "summary": "Over 11 weeks, we'll be diving deeper into different areas of Android with new developer content. Each week brings a new focus, everything from UI to Android Jetpack to Machine Learning.",
+      "url": "https://developer.android.com/11weeksofandroid",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing the new Google Play Console beta",
+      "summary": "Play Console has been redesigned from the ground up to ensure it continues to help you grow your business on Google Play for years to come. Try the beta today!",
+      "url": "https://android-developers.googleblog.com/2020/06/introducing-new-google-play-console-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Unwrapping the Android 11 Beta, plus more developer updates",
+      "summary": "Google's unwrapping the Beta release for Android 11 as well as the latest updates for developers from Kotlin coroutines, to progress on the Jetpack Compose toolkit, to faster builds in Android Studio, even a refreshed experience for the Play Console.",
+      "url": "https://android-developers.googleblog.com/2020/06/unwrapping-android-11-beta-plus-more.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Performance insights for Games",
+      "summary": "As part of Google's work to help you deliver better game experiences to more Android users, they've introduced Android Performance Tuner - a new library in the Android Game SDK that unlocks game performance insights in Android Vitals.",
+      "url": "https://android-developers.googleblog.com/2020/06/performance-insights-for-games.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Meet Google Play Billing Library Version 3",
+      "summary": "Google is launching Billing Library version 3. Now available, this newest version includes new ways users can pay, subscription promotion capabilities, purchase attribution for games, and improvements to purchase reliability and security",
+      "url": "https://android-developers.googleblog.com/2020/06/meet-google-play-billing-library.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Distribution data for Android",
+      "summary": "This web app pulls most recent android distribution data from Android Studio, while making historical data available as well.",
+      "url": "https://androiddistribution.io/#/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Makers 2020",
+      "summary": "The playlist for Virtual Android Makes 2020, including all presentations.",
+      "url": "https://www.youtube.com/playlist?list=PLn7H9CUCuXAsILGb3mNo654e2G-d9K_I1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "All about Android 11 - Playlist",
+      "summary": "The first Beta of Android 11 is out, with a focus on People, Controls, and Privacy. Find out more about the release as well as developments in other libraries and tools, including Jetpack, Android Studio, Kotlin, the Google Play Console Beta, and Jetpack Compose Developer Preview 2.",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc9hqKx4qZWolQxy59Bt20t_",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Panel Discussion",
+      "summary": "A virtual panel discussion with expert Android engineers Jake Wharton, Sha Sha Chu, Donn Felker, and Alex Chioua.",
+      "url": "https://www.youtube.com/watch?v=7HPfx6i-bvA&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

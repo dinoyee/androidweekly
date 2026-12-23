@@ -1,0 +1,189 @@
+{
+  "number": 409,
+  "date": "2020-04-12",
+  "href": "/issues/issue-409",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "週報將從 Mailchimp 改用 Constant Contact",
+      "summary": "Covid-19 讓我們暫時失去收入，而用 Mailchimp 寄送週報給超過 66k 位訂閱者的費用又高，因此我們趁優惠改用 Constant Contact 寄信。讀者的收信體驗應該會和以往一樣。建議將 contact@androidweekly.net 加入聯絡人，以免週報遭到過濾。",
+      "url": "https://androidweekly.net",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose 的 Checkbox",
+      "summary": "Joe Birch 帶你快速認識 Jetpack Compose 的 Checkbox 元件。",
+      "url": "https://joebirch.co/android/exploring-jetpack-compose-checkbox/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "D8 Desugaring",
+      "summary": "Mark Allison 介紹 D8 dex 編譯器的 desugaring 功能，解釋什麼是語法糖轉換，以及它能帶來哪些好處。",
+      "url": "https://blog.stylingandroid.com/d8-desugaring/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造出色的 MVVM Android App：Jetpack 與架構",
+      "summary": "Jaewoong Eum 延續系列文章，這次探討現代 Android 開發工具與架構。",
+      "url": "https://medium.com/@skydoves/building-a-beautiful-disney-mvvm-android-application-2-jetpack-architectures-6b13e062cacf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Gradle 建置跨平台專案",
+      "summary": "設定 Kotlin Multiplatform 專案時，想確認 Gradle 指令碼中的區塊或目標名稱？來查查全新的 Kotlin Multiplatform DSL Reference！",
+      "url": "https://kotlinlang.org/docs/reference/mpp-dsl-reference.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用檢查清單掌握程式碼審查重點",
+      "summary": "試著用 Michaela Greiler 的程式碼審查清單改善審查方式，讓團隊從中獲益。",
+      "url": "https://hackernoon.com/a-code-review-checklist-to-focus-on-the-important-parts-au4f3ykj",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Duolingo 的 Android App 遷移至 100% Kotlin",
+      "summary": "Duolingo 的 Android App 最初五年都是用 Java 編寫，兩年後已全面改用 Kotlin。Art Chaidarun 分享這次遷移如何大幅提升程式碼的可維護性，也讓開發者工作得更開心。",
+      "url": "https://blog.duolingo.com/migrating-duolingos-android-app-to-100-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Chrome Custom Tabs 提升 WebView 的安全性",
+      "summary": "Zachary Sweigart 說明為何 Chrome Custom Tabs 是輸入敏感資訊最安全的選擇，以及如何克服過程中遇到的技術問題。",
+      "url": "https://blog.plaid.com/securing-webviews-with-chrome-custom-tabs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 10 的 Bubbles 入門教學",
+      "summary": "Jenn Bailey 示範如何在 Android 10 使用 Bubble API 建立通知泡泡，讓使用者輕鬆處理多項工作。",
+      "url": "https://www.raywenderlich.com/8220197-bubbles-tutorial-for-android-10-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "以 Jetpack 與 Coroutines/Flow 實作 Android MVI 架構（第 2 篇）",
+      "summary": "第 1 篇建立了可快速建構清單的 RecyclerView 基底配接器。這次 Pavlos-Petros Tournaris 示範如何擷取、轉換並呈現畫面所需的資料。",
+      "url": "https://medium.com/google-developer-experts/android-mvi-architecture-with-jetpack-coroutines-flow-part-2-bc1f3cb1dd2d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 版 Lottie 入門",
+      "summary": "Bevan Steele 示範如何用 Lottie 函式庫輕鬆為 App 加入生動有趣的動畫。",
+      "url": "https://www.rockandnull.com/lottie-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 App 建立 DevOps 管線：選擇 CI/CD 伺服器",
+      "summary": "Peter-John Welcome 比較多種適用於行動 App 的線上持續整合服務。",
+      "url": "https://proandroiddev.com/building-a-devops-pipeline-for-your-app-choose-a-ci-cd-server-fd99e886ab76",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AoG ProTips：智慧家庭測試套件",
+      "summary": "Dave Smith 介紹如何使用智慧家庭測試套件自行測試智慧家庭 Action，在送審前確認它符合所有必要條件。",
+      "url": "https://medium.com/google-developers/aog-protips-test-suite-for-smart-home-929a181e91e9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自訂 WorkManager 基礎",
+      "summary": "Pietro Maggi 介紹如何自訂 WorkManager 設定，讓 App 執行背景工作。",
+      "url": "https://medium.com/androiddevelopers/customizing-workmanager-fundamentals-fdaa17c46dd2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "簡化多模組 Android 專案的導覽",
+      "summary": "Gaël Marhic 採用多模組架構，讓每個 Gradle 模組各負責一項功能，卻遇到了 Activity 之間的導覽問題。他分享了自己的解法。",
+      "url": "https://proandroiddev.com/easy-navigation-in-a-multi-module-android-project-2374ecbaa0ae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "檢查 Kotlin 資料類別不可變性的 Android Lint 規則",
+      "summary": "Sinan Kozak 在學習 Kotlin 時發現幾種容易寫出錯誤程式碼的模式，於是撰寫了幾條 Lint 規則來減少這些問題。",
+      "url": "https://medium.com/@sinankozak/android-lint-rule-for-immutable-kotlin-data-classes-5c91517c7611",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Microsoft YourPhone 的 Android 耗電測試",
+      "summary": "Aaron Oertel 介紹如何透過耗電測試降低 App 的耗電量。",
+      "url": "https://medium.com/android-microsoft/android-battery-testing-at-microsoft-yourphone-a1d6068bf09e",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 位 Android 開發者",
+      "summary": "在 2020 年 4 月底前預訂贊助文章，即可享有 20% 折扣，並可安排在 2020 年任何仍有空位的期數刊登。詳情請洽 martin@androidweekly.net。",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Material Design 得獎團隊 Fabulous 招募資深 Android 開發者",
+      "summary": "加入曾入圍 Google Play Awards 最佳 App 的 Fabulous，運用行為改變技巧，為人們的生活帶來正面影響。",
+      "url": "https://blog.thefabulous.co/jobs-opening/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Bosch eBike / COBI.Bike 軟體團隊正在招募經驗豐富、對聯網交通充滿熱忱的 Android 開發者，在快速成長的新創團隊中承擔新 App 的開發工作。",
+      "url": "https://cobibike.recruitee.com/o/senior-android-developer-fmx-frankfurt-am-main",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GuideToCustomViews",
+      "summary": "Android 自訂 View 完整指南。",
+      "url": "https://github.com/ZieIony/GuideToCustomViews",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-lints",
+      "summary": "一組自訂 Android Lint 規則。",
+      "url": "https://github.com/kozaxinan/android-lints",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Quadrant",
+      "summary": "讓 Android 多模組專案更容易實作導覽的 Gradle 外掛程式。",
+      "url": "https://github.com/gaelmarhic/Quadrant",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 更新與資訊：開發者資源",
+      "summary": "Google 彙整了協助你維持業務運作的重要資訊，以及在環境變動時靈活應對的最佳做法。",
+      "url": "https://android-developers.googleblog.com/2020/04/google-play-updates-and-information.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+blogspot/hsDu+(Android+Developers+Blog)&m=1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Local Home SDK 開放提交 Action",
+      "summary": "Dave Smith 宣布，Google 現已開放使用 Local Home SDK v1.0 的開發者，透過 Actions console 一併提交智慧家庭 Action 與在本機執行指令的 App。",
+      "url": "https://developers.googleblog.com/2020/04/local-home-sdk-ready-for-actions.html?linkId=85936598&m=1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "droidcon Online",
+      "summary": "未來幾個月，Droidcon 將舉辦一系列線上聚會，邀請全球社群的 GDE 與其他 Android 專家探討各種 Android 開發主題。這些線上研討會內容豐富，全程開放互動。",
+      "url": "https://www.online.droidcon.com/",
+      "sponsored": false
+    }
+  ]
+}

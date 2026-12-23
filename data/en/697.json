@@ -1,0 +1,175 @@
+{
+  "number": 697,
+  "date": "2025-10-19",
+  "href": "/issues/issue-697",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Shrinking Elephants",
+      "summary": "Block Engineering explains cutting Gradle sync times by 97% through targeted build and dependency optimizations in large Kotlin projects.",
+      "url": "https://engineering.block.xyz/blog/shrinking-elephants",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Scope-based State Preservation in Jetpack Compose",
+      "summary": "Jaewoong Eum examines the upcoming retain { } API in Jetpack Compose for preserving state across recomposition and component removal without boilerplate.",
+      "url": "https://proandroiddev.com/understanding-retain-internals-a-new-way-to-preserve-state-in-jetpack-compose-54471a32fd05",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build apps in days, not months",
+      "summary": "Android devs: tired of building the same screens over and over? Choicely Mobile App SDK lets you set up a fully functioning native Android & iOS app fast, with ready-made navigation, feeds, and backend – while keeping full control of your code. Click the link and try for free today!",
+      "url": "https://www.choicely.com/mobile-app-sdk?utm_source=androidweekly&utm_medium=affiliate&utm_campaign=aweekly-10-25-email&utm_content=ad1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Multi-Layer Navigation in Jetpack Compose with Navigation 3",
+      "summary": "This article shows how Navigation 3 enables modular, type-safe multi-layer navigation in Jetpack Compose using NavDisplay and Kotlin APIs.",
+      "url": "https://medium.com/@kmpbits/exploring-multi-layer-navigation-in-jetpack-compose-with-navigation-3-cfcfcd982964",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A guide to higher-order functions and lambdas in Kotlin",
+      "summary": "Amit Srivastava outlines how Kotlin’s higher-order functions and lambdas enable concise, reusable Android code.",
+      "url": "https://proandroiddev.com/baking-with-functions-a-guide-to-higher-order-functions-and-lambdas-in-kotlin-615846d0f74a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Static vs Dynamic CompositionLocals — Reads, Writes and Trade Offs",
+      "summary": "Pablo Costa clarifies that picking staticCompositionLocalOf versus compositionLocalOf is about recomposition semantics rather than change frequency.",
+      "url": "https://proandroiddev.com/jetpack-compose-static-vs-dynamic-compositionlocals-its-not-about-change-frequency-81f56b3dd991",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Guaranteeing Feature Combinations With CameraX 1.5",
+      "summary": "Google adds CameraX 1.5’s Feature Group API to safely combine advanced camera features like HDR and 60 FPS across devices.",
+      "url": "https://android-developers.googleblog.com/2025/10/beyond-single-features-guaranteeing.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Again, Be Wary of Random Gradle Projects",
+      "summary": "Mark Murphy advises verifying Gradle wrapper sources and checksums to avoid security risks from untrusted projects.",
+      "url": "https://commonsware.com/blog/2025/10/12/be-ware-random-gradle-projects.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to use the Develocity IntelliJ plugin to speed up Gradle builds",
+      "summary": "Stefan Wolf presents the Develocity IntelliJ plugin for real-time Gradle build analysis and performance diagnostics directly within IDEs.",
+      "url": "https://gradle.com/blog/develocity-intellij-plugin-speed-up-gradle-builds-insights/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding the internal of Flow, StateFlow, and SharedFlow",
+      "summary": "Jaewoong Eum explains Flow, SharedFlow, and StateFlow internals, focusing on context safety, buffering, and hot-flow behavior.",
+      "url": "https://www.revenuecat.com/blog/engineering/flow-internals/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "placeholder-compose",
+      "summary": "Fully customizable placeholder loading effects for Jetpack Compose and KMP.",
+      "url": "https://github.com/RevenueCat/placeholder-compose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Boost user engagement with AI Image Generation",
+      "summary": "Google showcases Imagen and Gemini 2.5 Flash Image for integrating AI-powered image editing and generation into Android apps.",
+      "url": "https://android-developers.googleblog.com/2025/10/boost-user-engagement-with-ai-image.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Koog 0.5.0 Is Out: Smarter Tools, Persistent Agents, and Simplified Strategy Design",
+      "summary": "Jetbrains introduces Koog 0.5.0 with persistent agents, smarter tools, and a new non-graph strategy API.",
+      "url": "https://blog.jetbrains.com/ai/2025/10/koog-0-5-0-is-out-smarter-tools-persistent-agents-and-simplified-strategy-design/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The State of Developer Ecosystem 2025 Report",
+      "summary": "The Jetbrains State of Developer Ecosystem 2025 Report is live. See what’s shaping the next era of software.",
+      "url": "https://jb.gg/deveco-2025",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Variance Modifiers",
+      "summary": "Marcin Moskala's presentation on Kotlin variance modifiers",
+      "url": "https://vimeo.com/1115480340?fl=pl&fe=sh",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The NEW Material3 Expressive Motion Physics Animation System",
+      "summary": "Philipp Lackner shows the most important changes about the new MotionScheme and how you can use expressive and standard animation styles in your M3 expressive app.",
+      "url": "https://www.youtube.com/watch?v=wZJZcoPVagk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Share Test-Doubles Between Source Sets And Modules",
+      "summary": "Jov Mit examines how to share test-doubles between source sets and modules.",
+      "url": "https://www.youtube.com/watch?v=4PGaquv7-as",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Your Voice Belongs Here: Creating Compelling KotlinConf Proposals",
+      "summary": "Join Pamela Hill and Cheuk Ting Ho, who'll guide you through what makes a CFP stand out, and how to shape your Kotlin journey into a strong proposal.",
+      "url": "https://www.youtube.com/watch?v=cTfHRUSDnS0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "From natural language to UI tests: A deep dive into Journeys for Android Studio",
+      "summary": "Hosts Tor and Chet are joined by Adarsh Fernando, a Product Manager, and Ray Buse, a Software Engineer, to discuss Journeys for Android Studio.",
+      "url": "https://www.youtube.com/watch?v=DiqQrSqHyds",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Split Buttons in Material3 Expressive - Full Guide",
+      "summary": "Philipp Lackner talks about the new SplitButtonLayout composable that you can use to create two split buttons with a primary action as well as showing a drop down when clicked on the secondary.",
+      "url": "https://www.youtube.com/watch?v=qdjblbYrsFU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Discussing Kotlin Coroutines with Marcin Moskała",
+      "summary": "Sebastian and Márton chat with Marcin Moskała about coroutines",
+      "url": "https://www.youtube.com/watch?v=1zY4_iDyFco",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Koin to Kotzilla - with Arnaud Giuliani and Miguel Faura",
+      "summary": "Watch Dave Leeds examine Koin, a strong contender for dependency injection on JVM, Android, and multiplatform projects for many years.",
+      "url": "https://www.youtube.com/live/mh9pJWczf8Y",
+      "sponsored": false
+    }
+  ]
+}

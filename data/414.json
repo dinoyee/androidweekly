@@ -1,0 +1,196 @@
+{
+  "number": 414,
+  "date": "2020-05-17",
+  "href": "/issues/issue-414",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Shape 使用陷阱",
+      "summary": "Material Shape 功能強大。Mark Allison 說明如何慎選形狀，妥善安排樣式、主題與主題覆寫，避免日後難以維護。",
+      "url": "https://blog.stylingandroid.com/material-shape-gotchas/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Activity, Intent, Bundle",
+      "summary": "Magda Miu 為 Android 初學者整理了一份 Activity、Intent 與 Bundle 速查表。",
+      "url": "https://magdamiu.com/2020/05/13/activity-intent-bundle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Instabug SDK 達成 99% 無當機工作階段",
+      "summary": "Instabug 讓你以 4 倍速度找出並解決 App 當機問題。你可以直接看到哪一行程式碼造成當機，並查看網路記錄與詳細重現步驟。25,000+ 名開發者信賴 Instabug，將它評為回報錯誤與當機的首選 SDK。立即免費試用，了解原因並探索更多功能。",
+      "url": "https://try.instabug.com/crashlytics-alternative?utm_source=&utm_medium=newsletter&utm_campaign=androidweekly-newsletters-q220-may",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 測試初探",
+      "summary": "Joe Birch 以開發中 App 的一小段使用者操作流程為例，示範如何為流程中的各個畫面撰寫自動化 UI 測試。",
+      "url": "http://joebirch.co/android/early-learnings-in-testing-with-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SDK 和 API 正從你的 App 擷取資料",
+      "summary": "你的 App 使用 SDK 和 API 處理背景定位、地理圍欄、將定位點對齊道路等功能。這些服務會從 App 擷取使用者資料，加以儲存、使用，甚至可能出售。使用 PathSense，資料始終留在手機上，PathSense 也無法存取。立即免費試用。",
+      "url": "https://pathsense.com/privacy.html?utm_source=androidweekly&utm_medium=email&utm_content=privacy",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 ViewModel 和 SavedStateHandle 持續保留狀態",
+      "summary": "ViewModel 解決了裝置旋轉時的狀態問題。那麼，只要把狀態存在 ViewModel，而非 Activity 或 Fragment，就萬無一失了嗎？",
+      "url": "https://www.rockandnull.com/viewmodel-savedstate/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fan(s)tastic：讓搜尋結果飛快出現",
+      "summary": "Viswanathan K P 分享他如何重寫搜尋模組，並運用呈現層驅動 App 的 UI。",
+      "url": "https://bytes.swiggy.com/fan-s-tastic-search-for-blazing-fast-results-46aa706313ef",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用心智模型理解 Kotlin Coroutines",
+      "summary": "Lukas Lechner 幫你建立清楚的心智模型，掌握現代軟體開發中逐漸興起的協程概念。",
+      "url": "https://www.lukaslechner.com/understanding-kotlin-coroutines-with-this-mental-model/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我該用 Jetpack ViewModel 嗎？",
+      "summary": "Grégory Lureau 深入探討 Jetpack ViewModel，分析專案導入這套函式庫會帶來哪些影響。",
+      "url": "https://www.glureau.com/2020/05/15/Jetpack-ViewModel-ProCons/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 專案中使用 Koin",
+      "summary": "John O'Reilly 探討現在如何在跨平台專案中使用 Koin 函式庫。",
+      "url": "https://johnoreilly.dev/posts/kotlinmultiplatform-koin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼需要 Jetpack Compose？",
+      "summary": "Pamela Hill 從整體開發脈絡出發，探討為什麼需要 Jetpack Compose。",
+      "url": "https://proandroiddev.com/why-do-we-need-jetpack-compose-d69a5fd20122",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 withContext 與 Async-await 比較",
+      "summary": "Amit Shekhar 介紹如何在 Kotlin Coroutines 中使用 withContext 與 Async-await。",
+      "url": "https://blog.mindorks.com/kotlin-withcontext-vs-async-await",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "除非必要，別重寫 App",
+      "summary": "重寫 App 可能帶來好成果，過程卻充滿挑戰。Snap 工程團隊分享他們如何做決策，以及從重寫經驗中學到的事。",
+      "url": "https://eng.snap.com/dont-rewrite-your-app-unless-you-have-to",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "oolong",
+      "summary": "適用於 Kotlin Multiplatform 的 MVU。",
+      "url": "https://github.com/oolong-kt/oolong/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FernwehApp",
+      "summary": "這個 Jetpack Compose 小型範例 App 會依你選擇的目的地，在 Unsplash 搜尋賞心悅目的旅遊照片。",
+      "url": "https://github.com/pahill/FernwehApp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AU-COVIDSafe-android",
+      "summary": "澳洲的 COVIDSafe Android App。",
+      "url": "https://github.com/AU-COVIDSafe/mobile-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EasyFlipViewPager",
+      "summary": "這套函式庫可在 Android 的 ViewPager 中製作翻書及翻牌動畫。",
+      "url": "https://github.com/wajahatkarim3/EasyFlipViewPager",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-ecosystem-cheat-sheet",
+      "summary": "Igor Wojda 的專案整理了 Android 生態系的重要資源，涵蓋 200+ 項工具、服務、外掛程式與函式庫。",
+      "url": "https://github.com/igorwojda/android-ecosystem-cheat-sheet",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Learn-Jetpack-Compose-By-Example",
+      "summary": "這個專案透過多個範例，示範如何用 Jetpack Compose 的方式實作各種功能。",
+      "url": "https://github.com/vinaygaba/Learn-Jetpack-Compose-By-Example",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Fluent UI 帶來新一代 Microsoft 365 體驗",
+      "summary": "Microsoft 發表 Fluent UI 設計系統，為網頁、Android 與 iOS 提供一套共通的控制項。",
+      "url": "https://medium.com/microsoft-design/how-fluent-ui-unlocks-the-next-generation-of-microsoft-365-experiences-8b24809faf06",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Sandbox Show: LeakCanary",
+      "summary": "本集 Sandbox Show 中，Pierre-Yves Ricau 和 Emily Kager 示範如何用 LeakCanary 處理開放原始碼的 Firefox Android App Fenix 中的記憶體洩漏問題。",
+      "url": "https://www.youtube.com/watch?v=kHHOhPPRytc&feature=youtu.be&app=desktop",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking Kotlin: Oolong",
+      "summary": "與 Michael Pardo 聊聊 MVU 模式，並簡短回顧歷年來其他 UI 開發模式。",
+      "url": "https://talkingkotlin.com/oolong/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何促進遠端協作、培養團隊文化",
+      "summary": "Novoda 設計主管 Leonie Brewin 與 Foolproof 策略總監 Tim Loo 分享如何讓每位成員都能參與遠端工作，改善團隊與公司的協作方式、績效和文化，以及這些因素為何攸關成敗。",
+      "url": "https://www.youtube.com/watch?v=1b_iDHNwOV0&feature=emb_title",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AsyncAndroid: Dampfnudel Drop",
+      "summary": "AsyncAndroid 新一輯影片上線，講題包括 Room 資料庫遷移，以及如何縮小 App 體積。",
+      "url": "https://www.youtube.com/playlist?list=PLU4MI50rsBvbk-4G-1cQf3oV2MtF5L17C",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Marion Hayoun & Eyal Lezmy",
+      "summary": "Android Dialogs 回來了！Huyen 透過視訊訪問 Eyal Ezmy 與 Marion Hayoun，兩人都是 Android 開發者，也是 Android Makers 團隊成員。",
+      "url": "https://www.youtube.com/watch?v=hl_Br5wiLhY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用協程管理平行運算",
+      "summary": "Fabio Collini 從基本概念談到進階範例，示範如何用 Kotlin 協程函式庫管理平行運算。",
+      "url": "https://www.youtube.com/watch?v=8js3BVXfsTg&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

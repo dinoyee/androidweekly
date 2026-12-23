@@ -1,0 +1,196 @@
+{
+  "number": 315,
+  "date": "2018-06-24",
+  "href": "/issues/issue-315",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android P：Priority Buckets",
+      "summary": "Joe Birch 簡介剛發表的 Priority Buckets，以及這項功能會如何影響應用程式在特定情況下的行為。",
+      "url": "https://medium.com/google-developer-experts/exploring-android-p-priority-buckets-d34d12059d36",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我的建置問題排查清單",
+      "summary": "如果你在使用最新版 Android Studio 時遇到類似的建置問題，可以參考 Mike Wolfson 分享的排查清單。",
+      "url": "https://medium.com/@mikewolfson/android-studio-is-borked-my-checklist-for-fixing-build-issues-e41a9dd8cba8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 NLP 了解使用者的情緒",
+      "summary": "Mirek Stanek 說明如何用 Google Cloud 與 Firebase 建立情緒分析系統，分析使用者提出的客服請求。",
+      "url": "https://medium.com/azimolabs/understanding-the-emotions-of-users-through-natural-language-processing-4535ff90f50b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為行動應用打造持續整合與持續交付流程",
+      "summary": "Bitrise 為 Fox、InVision、Grindr、PagerDuty 與 40K+ 名開發者自動執行建置、測試和部署。你可以用 170+ 項整合功能打造工作流程，並透過 CLI 在本機執行相同設定。註冊 Bitrise，幾分鐘內就能部署 Android 應用程式。",
+      "url": "https://www.bitrise.io/?utm_source=android_weekly&utm_medium=newsletter&utm_campaign=w25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Billingx 簡介",
+      "summary": "Ryan Harter 開發了 BillingX，這個輕量易用的函式庫讓你幾乎不必改動程式碼，就能在內部建置版本中模擬購買。",
+      "url": "https://ryanharter.com/blog/introducing-billingx/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 ML Kit 辨識文字",
+      "summary": "Victoria Gonda 示範如何在 Android 應用程式中設定並使用 Google 的 ML Kit。教學中的應用程式會從圖片辨識 Twitter 帳號名稱，並開啟對應的個人檔案。",
+      "url": "https://www.raywenderlich.com/197292/text-recognition-with-ml-kit",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "#IMakeApps：向全球應用程式創作者致敬",
+      "summary": "來自世界各地的創辦人、產品經理、設計師與開發者，分享他們離開辦公桌和電腦後的生活。看看他們的故事，也分享你的故事，就有機會獲得專文介紹。",
+      "url": "https://g.co/play/imakeapps",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Android、Kotlin 或 Java 函式庫發布到 mavenCentral",
+      "summary": "Niklas Baudy 不想再為了發布到 Maven Central 而反覆複製貼上 Gradle 指令碼。他將各種寫法整合成一個 Gradle 外掛程式，由外掛程式建立 uploadArchives 任務來發布函式庫。",
+      "url": "https://medium.com/@vanniktech/publishing-your-android-kotlin-or-java-library-to-mavencentral-e22f343b9659",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "改善 Yelp Android 應用程式的搜尋效能（第 3 篇）",
+      "summary": "Tyler Argo 說明如何監控這次與後續程式碼變更的效能，避免效能退步，讓先前的改善白費。",
+      "url": "https://engineeringblog.yelp.com/2018/06/android-search-perf-improvements-part-3.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Things 的 Google Cloud IoT Core 用戶端函式庫",
+      "summary": "Google 推出用戶端函式庫，讓開發者能輕鬆從 Android Things 裝置使用 Google Cloud IoT Core。",
+      "url": "https://android-developers.googleblog.com/2018/06/android-things-client-library-for.html?linkId=53347194",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何從 Android-Job 移轉至 WorkManager",
+      "summary": "Google 最近在 I/O 發表 WorkManager API。這個函式庫旨在簡化背景工作的處理方式，Annyce Davis 說明如何移轉至這套新 API。",
+      "url": "https://articles.caster.io/android/how-to-migrate-from-android-job-to-workmanager/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Airbnb 行動開發的下一步",
+      "summary": "Airbnb 減少使用 React Native 後，Gabriel Peal 詳細介紹幾項新方案，用來接替 React Native 原先提供的功能，讓原生應用程式開發更穩健。",
+      "url": "https://medium.com/airbnb-engineering/whats-next-for-mobile-at-airbnb-5e71618576ab",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fragmented：與 Caren Chang 聊 Android 音訊播放",
+      "summary": "本集 Fragmented 邀請來自 June 的 Caren Chang，聊聊 Android 音訊工程。",
+      "url": "http://fragmentedpodcast.com/episodes/127/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin/Native 上使用 SQLite",
+      "summary": "Kevin Galligan 分享他為 Kotlin/Native 發布的 SQLite 早期版本。具體來說，這是可用於多平台專案的 Android SQLite 軟體堆疊。",
+      "url": "https://medium.com/@kpgalligan/sqlite-on-kotlin-native-9bcf47854cae",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 64k 名 Android 開發者",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Big Nerd Ranch 招募 Android 開發者",
+      "summary": "Big Nerd Ranch 為客戶開發有助業務成長的行動應用程式、培訓開發者，並編寫暢銷的《Big Nerd Ranch Guides》系列書籍。我們正在招募 Android 工程師。",
+      "url": "https://www.bignerdranch.com/about/careers/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "加入 Android 團隊，你會用到 RxJava、Dagger 2、Retrofit、JUnit、Mockito 和 Espresso。應徵條件包括 3+ 年 Android 程式開發經驗、紮實的架構知識，以及撰寫簡潔易讀程式碼的能力。了解這些條件背後的原因：",
+      "url": "https://boards.greenhouse.io/letgo/jobs/888192",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SaveState",
+      "summary": "自動為應用程式產生 onSaveInstanceState 與 onRestoreInstanceState 方法。",
+      "url": "https://github.com/PrototypeZ/SaveState",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "morph-bottom-navigation",
+      "summary": "這個函式庫提供底部導覽列，並在選取項目上方呈現變形效果。",
+      "url": "https://github.com/tommybuonomo/morph-bottom-navigation",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "gradle-maven-publish-plugin",
+      "summary": "這個 Gradle 外掛程式會設定 uploadArchives 任務，自動將所有 Java、Kotlin 或 Android 函式庫上傳至任一 Maven 執行個體。",
+      "url": "https://github.com/vanniktech/gradle-maven-publish-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.2 Beta",
+      "summary": "Google 宣布推出 Android Studio 3.2 Beta。",
+      "url": "https://android-developers.googleblog.com/2018/06/android-studio-3-2-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 安全性中繼資料與應用程式離線發布",
+      "summary": "Google 宣布開始在 APK 加入少量安全性中繼資料，供人驗證 APK 是否經由 Google Play 發布。",
+      "url": "https://android-developers.googleblog.com/2018/06/google-play-security-metadata-and.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "#IMakeApps：向全球應用程式創作者致敬",
+      "summary": "在社群平台加上 #IMakeApps，分享你參與開發的應用程式或遊戲、你在其中扮演的角色，以及一張最能呈現你工作以外樣貌的圖片。Google 會定期挑選喜愛的貼文，在自家社群平台分享。",
+      "url": "https://android-developers.googleblog.com/2018/06/imakeapps-celebrating-app-makers.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Makers 2018",
+      "summary": "收錄 Android Makers 2018 所有演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLn7H9CUCuXAus0YgFW7QiIpnwHJd3Yinw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "追查記憶體洩漏：LeakCanary",
+      "summary": "Square 工程師 Pierre-Yves Ricau 透過應用程式現場示範，逐步說明他如何解讀記憶體洩漏的參照路徑。",
+      "url": "https://www.youtube.com/watch?v=KwArTJHLq5g&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：聊聊 Android TV",
+      "summary": "本集 Chet 和 Tor 與 Android TV 團隊的 Isaac Katzenelson 和 Virgil Dobjanschi 對談。",
+      "url": "https://androidbackstage.blogspot.com/2018/06/episode-94-tv-time.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android Studio 建立 Kotlin 專案",
+      "summary": "Nate Ebel 快速示範如何在 Android Studio 建立支援 Kotlin 的新專案，並說明為了支援 Kotlin，專案會新增哪些內容。",
+      "url": "https://www.youtube.com/watch?v=c8GRujan0DI",
+      "sponsored": false
+    }
+  ]
+}

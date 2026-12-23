@@ -1,0 +1,224 @@
+{
+  "number": 392,
+  "date": "2019-12-15",
+  "href": "/issues/issue-392",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們從 Genymotion 遷移到 Android Emulator 的歷程",
+      "summary": "David Schreiber-Ranner 和 Reinhard Hafenscher 分享他們如何在今年稍早將整套 CI 基礎設施從 Genymotion 遷移到 Android Emulator。",
+      "url": "https://pspdfkit.com/blog/2019/our-journey-from-genymotion-to-the-android-emulator/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深色模式隨筆：留意你使用的 Context",
+      "summary": "Rebecca Franks 說明，取得可能隨佈景主題變動的資源時，為何要格外留意使用哪個 Context。",
+      "url": "https://riggaroo.co.za/dark-mode-musings-beware-of-the-context/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "想宣傳與 Android 開發相關的服務或產品嗎？聯絡我們，讓全球超過 66,000 名 Android 開發者認識你！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 虛擬在地化近況",
+      "summary": "Dan Lew 分享使用虛擬在地化時遇到的兩個小問題。",
+      "url": "https://blog.danlew.net/2019/12/09/android-pseudolocalization-update/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Kotlin Multiplatform 函式庫設定持續交付",
+      "summary": "本文帶你為 Kotlin Multiplatform 函式庫設定持續交付流程。",
+      "url": "https://badootech.badoo.com/continuous-delivery-for-your-kotlin-multiplatform-library-3ab5ad5cba59",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何實作 Kotlin Multiplatform",
+      "summary": "StefMa 分享程式碼，讓你能直接動手開發 Kotlin Multiplatform 專案。",
+      "url": "https://medium.com/@StefMa/our-kotlin-multiplatform-implementation-c99ae369a0f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上以 Kotlin 搭配 Fritz AI 和 CameraX 標記影像",
+      "summary": "Lavanya Gaur 探討如何直接在裝置上即時辨識並標記影像中的物件。",
+      "url": "https://heartbeat.fritz.ai/image-labeling-on-android-in-kotlin-using-fritz-ai-and-camerax-1466089b2e34",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 Coroutines 探索 GraphQL",
+      "summary": "Joe Birch 說明如何設定專案以使用 GraphQL，並示範如何執行查詢。",
+      "url": "https://joebirch.co/2019/12/11/exploring-graphql-with-coroutines-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的複雜 UI 與動畫",
+      "summary": "Nikhil Panju 以 Dribble 上的一款設計為例，示範如何實作一組複雜的 UI 動畫。",
+      "url": "https://proandroiddev.com/complex-ui-animation-on-android-8f7a46f4aec4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 製作可展開的 RecyclerView",
+      "summary": "John Codeos 示範如何在不使用第三方函式庫的情況下，做出可展開且動畫流暢的 RecyclerView。",
+      "url": "https://johncodeos.com/how-to-make-expandable-recyclerview-using-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 序列化近況",
+      "summary": "Mark Allison 上週介紹 kotlinx.serialisation 函式庫，以及它解決 Kotlin 物件序列化問題的潛力。如今做法已有變化，他在本文中示範這件事變得有多簡單。",
+      "url": "https://blog.stylingandroid.com/kotlin-serialization-update/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式安全：Android 最佳做法",
+      "summary": "Stefan Kofler 彙整了保護使用者資料的 Android 開發最佳做法。",
+      "url": "https://quickbirdstudios.com/blog/mobile-app-security-best-practices-android-ios/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "資料與檔案儲存總覽",
+      "summary": "Android 團隊發布新指南，列出開發者可用的各種資料儲存方式。",
+      "url": "https://developer.android.com/training/data-storage",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 中實作 Dagger",
+      "summary": "Aniket Kadam 在系列第三篇深入說明如何將 Dagger 整合到 Android 應用程式中。",
+      "url": "https://dev.to/aniketsmk/dagger-android-implementation-1lo0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你需要的自動化測試框架 Kaspresso：第 1 篇",
+      "summary": "Eugene Matsyuk 介紹以 Espresso、UIAutomator 和 Kakao 為基礎的 UiTest 框架 Kaspresso，讓開發者更容易寫出正確的 UI 測試。",
+      "url": "https://proandroiddev.com/kaspresso-the-autotest-framework-that-you-have-been-looking-forward-to-part-i-e102ed384d11",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Big Nerd Ranch 的 Android 開發者職缺",
+      "summary": "Big Nerd Ranch 專為客戶開發能帶動業務成長的行動應用程式，也培訓開發者，並撰寫暢銷的 Big Nerd Ranch Guides 系列。我們正在招募 Android 工程師。進一步認識我們：https://www.bignerdranch.com/about-us/careers/",
+      "url": "https://bignerdranch.applytojob.com/apply/C1gTxdevJb/Android-Developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "加入新成立的內部行動開發團隊，擔任核心成員，重新設計我們的工時追蹤與排班應用程式，為企業與消費者提供最佳體驗。我們正逐步改用 100% Kotlin，甚至考慮明年轉用 Jetpack Compose！😍",
+      "url": "https://www.papershift.com/en/careers?jh=x4xcxjx9ptmxcng2f90hgh4nh6ngiti",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Dubsmash 以有趣易用的產品啟發創作者，為世界帶來歡樂。你將有機會參與開發全球數百萬人使用的應用程式，與一小群充滿熱情的工程師共事。他們重視程式碼品質與出色的使用者體驗，也在乎每天能如何改變人們的生活。",
+      "url": "https://hire.withgoogle.com/public/jobs/dubsmashcom/view/P_AAAAAACAAADIQi2FVM-agt",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（Java/Kotlin）",
+      "summary": "我們開發的企業級 Android 用戶端會連接後端服務，供遍布德國各地的員工使用，是能源業務數位化的關鍵。",
+      "url": "https://www.thermondo.de/unternehmen/jobs/berlin-zentrale/position/105585/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "IDAGIO 徵求資深 Android 工程師！",
+      "summary": "我們是古典音樂串流服務 IDAGIO，正在尋找友善、務實、會寫程式的夥伴加入我們出色的 Android 團隊。你將與 Gilad 共事（shorturl.at/ceIV7）。歡迎聯絡，期待認識你！",
+      "url": "https://idagio-jobs.personio.de/job/106046",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin 開發者",
+      "summary": "加入充滿活力的開發者社群，取得與全球頂尖品牌合作開發 Android 專案的工作機會，無論身在何處都能參與。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kaspresso",
+      "summary": "Kaspresso 是以 Espresso、UIAutomator 和 Kakao 為基礎的 UiTest 框架，讓你輕鬆寫出正確的 UI 測試。",
+      "url": "https://github.com/KasperskyLab/Kaspresso",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KotlinMultiplatformTemplate",
+      "summary": "可作為範本的 Kotlin Multiplatform 專案，幫助你開始使用 MPP。",
+      "url": "https://github.com/StefMa/KotlinMultiplatformTemplate?source=post_page-----c99ae369a0f3----------------------",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MaterialDialog-Android",
+      "summary": "這個 Android 函式庫讓你輕鬆在應用程式中加入美觀、有設計感且帶有動畫的 Material Dialog。",
+      "url": "https://github.com/PatilShreyas/MaterialDialog-Android?source=post_page-----c4fb35d7d050----------------------",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "press",
+      "summary": "以 Kotlin Multiplatform 撰寫的跨平台 Markdown 編輯器，目前仍在開發中。",
+      "url": "https://github.com/saket/press",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 對 Kotlin 的承諾",
+      "summary": "2020 年，Android 開發將持續以 Kotlin 為優先。",
+      "url": "https://android-developers.googleblog.com/2019/12/androids-commitment-to-kotlin.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "支援交叉參照的 AOSP 程式碼搜尋工具",
+      "summary": "Google 推出可公開使用的 Android Open Source Project 程式碼搜尋工具。",
+      "url": "https://android-developers.googleblog.com/2019/12/code-search-with-cross-references-for-aosp.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android TV 迎來 Android 10",
+      "summary": "Google 將 Android API level 29 引進 Android TV，一併帶來 Android 10 近期的效能與安全性更新。",
+      "url": "https://android-developers.googleblog.com/2019/12/android-10-on-android-tv.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 到底是什麼？從 FP 談起",
+      "summary": "在 Lambda World 2019 的演講中，軟體工程師 Katie Levy 和 Shelby Cohen 分享在 Intuit 導入 Kotlin 與函數式程式設計的經驗。",
+      "url": "https://www.youtube.com/watch?v=JsR4JD5RuGg&feature=emb_title",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Budapest 演講集",
+      "summary": "Kotlin Budapest 使用者社群的官方演講播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLnYRVL0Cw1FTnGVdGhW3yb3l4lFOb889c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KOTLIN/Everywhere Boston 2019",
+      "summary": "波士頓場 KOTLIN/Everywhere 於 11 月 8 日與 9 日舉行。這份播放清單收錄了各場議程的現場錄影。",
+      "url": "https://www.youtube.com/playlist?list=PLHNdTenpo3pieslLcqGfqBV4a6pXFOZCC",
+      "sponsored": false
+    }
+  ]
+}

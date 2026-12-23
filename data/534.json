@@ -1,0 +1,224 @@
+{
+  "number": 534,
+  "date": "2022-09-04",
+  "href": "/issues/issue-534",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 DataStore：Android 儲存資料的新方式",
+      "summary": "如果你目前用 SharedPreferences 儲存資料，Hardik 分享了值得考慮遷移至 DataStore 的原因。",
+      "url": "https://blog.canopas.com/exploring-data-store-a-new-way-of-storing-data-in-android-fb97c2ae298",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "運用 Android vitals 提升 Play Store 排名",
+      "summary": "Android vitals 指標會大幅影響 Google Play Store 排名，進而左右獲利。了解 Android vitals 提供哪些資料、有哪些資訊缺口，以及如何掌握所需資訊，推出表現出色的行動應用程式或遊戲。",
+      "url": "https://go.embrace.io/WBNR-Why-You-Should-Care-About-Android-Vitals_1GET.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-9-4",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "寫好 Android 有狀態測試",
+      "summary": "Sergio Sastre Florez 示範如何透過有狀態測試，驗證 Android 應用程式的狀態邏輯。",
+      "url": "https://sergiosastre.hashnode.dev/top-notch-stateful-testing-in-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "WhileSubscribed(5000)",
+      "summary": "Pierre-Yves Ricau 在 Google 的 Compose 範例程式碼中發現一種奇特的寫法，於是分析其用意，並提出更好的解法。",
+      "url": "https://py.hashnode.dev/whilesubscribed5000",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "立即試用 Stream 的 JetpackCompose 聊天 SDK！",
+      "summary": "本教學示範如何用幾行程式碼加入應用程式內通訊功能，並介紹 SDK 的彈性與自訂選項。",
+      "url": "https://getstream.io/chat/sdk/compose/?utm_source=AndroidWeekly&utm_medium=Promoted_Newsletter&utm_content=Developer&utm_campaign=AndroidWeekly_September2022_ComposeChatSDK_klmh22",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lambda 運算式",
+      "summary": "Marcin Moskała 深入探討 Lambda 運算式，以及如何用它更精簡地表達匿名函式。",
+      "url": "https://kt.academy/article/fk-lambda-expressions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 的 Jetpack Compose 中測試 Composable",
+      "summary": "Saurabh Pant 帶你開始為 Composable UI 撰寫測試。",
+      "url": "https://medium.com/mobile-app-development-publication/testing-composable-in-jetpack-compose-android-testing-fundamentals-d89d8d7115ae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探討 KMM 的相依性管理函式庫",
+      "summary": "在系列第 2 篇文章中，Pamela Hill 說明相依性注入與服務定位器兩種模式的差異，並詳述在 Multiplatform Mobile 中實作這些模式的主要函式庫與做法。",
+      "url": "https://www.pamelaahill.com/post/an-investigation-of-dependency-management-libraries-for-kotlin-multiplatform-mobile-part-2-koin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Maestro 登場：輕鬆實現行動 UI 測試自動化",
+      "summary": "Leland Takamine 發表開源專案 Maestro，讓你能用最簡單的方式自動測試行動應用程式的 UI。",
+      "url": "https://blog.mobile.dev/introducing-maestro-painless-mobile-ui-automation-bee4992d13c1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "監控應用程式效能",
+      "summary": "Ben Weiss 介紹監控應用程式效能的最佳做法與可用工具。",
+      "url": "https://medium.com/androiddevelopers/monitoring-app-performance-ebf9af4ebe36",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "試用 Jetpack Glance 實驗性工具",
+      "summary": "Marcel Pintó 介紹幾款剛推出的 Jetpack Glance 實驗性工具。",
+      "url": "https://medium.com/androiddevelopers/experimenting-with-jetpack-glance-35fbffe520f4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深層連結入門",
+      "summary": "Sabs 從連結的基本概念談起，逐一介紹各類深層連結，並說明安全注意事項。",
+      "url": "https://medium.com/androiddevelopers/the-deep-links-crash-course-part-1-introduction-to-deep-links-2189e509e269",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TikTok 如何改善 Android 上的影音社群體驗",
+      "summary": "TikTok 團隊遵循 Android 效能指南，並善用對 Android Gradle Plugin、Jetpack 函式庫等開發工具的深入了解，大幅提升整體效能。",
+      "url": "https://android-developers.googleblog.com/2022/08/precise-improvements-how-tiktok-enhanced-its-social-experience-on-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 製作可展開的清單",
+      "summary": "John Codeos 示範如何用 Jetpack Compose 製作可展開的清單。",
+      "url": "https://johncodeos.com/how-to-make-expandable-list-with-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我懂 Kotlin 的 Nothing",
+      "summary": "Colin 探討 Kotlin 中 Nothing 的用法。",
+      "url": "https://colintheshots.com/blog/2022/08/30/i-know-nothing-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 80k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端，紐西蘭、澳洲及亞太地區）",
+      "summary": "MEGA 正在招募熟悉 SOLID 原則、單元測試與重構的資深 Android 工程師，加入全球團隊。",
+      "url": "https://careers.mega.nz/jobs/1361789-senior-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（美國，遠端）",
+      "summary": "Jenius Bank 行動團隊正在面試 Senior 與 Staff 職級的工程師，以全職遠端方式投入 Android 開發。我們的應用程式 100% 採用最新技術，包括 Jetpack Compose、Kotlin、MVVM 與 Material Design v3。",
+      "url": "https://www.linkedin.com/jobs/cap/view/3222698083?pathWildcard=3222698083&trk=mcm&lipi=urn%3Ali%3Apage%3Ad_talent_job_post_tab%3BwK8h724WTiilX5ByUDZ17g%3D%3D",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "行動應用程式工程師（Android／Kotlin，北美遠端）",
+      "summary": "我們的小型遠端團隊正在招募優秀開發者。這裡有技術挑戰、有趣的夥伴，也有發揮影響力的機會。我們的營收每年成長 400 %，開發計畫也已排滿，現在正是加入的好時機！",
+      "url": "https://jobs.lever.co/circlemedical/a2d0b015-8ed9-4957-a4b7-f1159e249d79?lever-origin=applied&lever-source%5B%5D=Android%20Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 平台工程師－AOSP（美國，遠端）",
+      "summary": "加入 GoDaddy Payments，為商家與顧客在 GoDaddy Smart Terminals 上打造一流的支付體驗。作為 PoyntOS 團隊的核心成員，你將修改 AOSP，並為支付終端機開發 Android 系統應用程式。",
+      "url": "https://grnh.se/836532c73us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（遠端）",
+      "summary": "Scandit 結合現代機器學習方法與電腦視覺，為智慧型手機、穿戴式裝置與機器人開發即時電腦視覺解決方案。我們正在擴編工程團隊，招募 Android 軟體工程師。",
+      "url": "https://www.scandit.com/careers/job-description/?gh_jid=2598368",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "maestro",
+      "summary": "輕鬆實現行動 UI 自動化。",
+      "url": "https://github.com/mobile-dev-inc/maestro",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Indie Games Festival 2022 得獎名單",
+      "summary": "Google Play 公布 Indie Games Festival 得獎者與 2022 年 Accelerator 入選名單。",
+      "url": "https://android-developers.googleblog.com/2022/09/google-play-2022-winning-indie-titles.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 初學者入門：什麼是 Kotlin Coroutines？",
+      "summary": "Charfaoui Younes 在這堂 Kotlin 入門課中介紹 Kotlin Coroutines。",
+      "url": "https://www.youtube.com/watch?v=wPruHojzY0Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "監控效能",
+      "summary": "Ben Weiss 帶你監控應用程式效能，介紹讓應用程式維持最佳效能的工具、產品與最佳做法。",
+      "url": "https://www.youtube.com/watch?v=GiBu21pP9I0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 13",
+      "summary": "本集由 Tor、Romain 與 Chet 分享新版 Android 為使用者與開發者帶來的變化，以及他們特別喜歡的新功能與改動。",
+      "url": "https://adbackstage.libsyn.com/episode-188-android-13",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "多模組架構中應避免的重大錯誤",
+      "summary": "使用多模組架構開發應用程式時，有許多地方容易出錯。Philipp Lackner 指出其中最嚴重的 2 個錯誤。",
+      "url": "https://www.youtube.com/watch?v=p7-AffMucBw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "深層連結入門：第 1 篇",
+      "summary": "深層連結涉及的資訊與使用情境很多。本篇從幾個基本問題談起：連結是什麼？什麼是深層連結？它能做什麼？誰會用到它？",
+      "url": "https://www.youtube.com/watch?v=1qFIg-lz4Ys",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "個別應用程式的語言偏好設定",
+      "summary": "了解如何讓使用者為各個應用程式選擇偏好的語言。",
+      "url": "https://www.youtube.com/watch?v=DUKnNWwcNvo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "環境與模擬器",
+      "summary": "Marina 介紹 Firebase 環境與模擬器，並深入探討一個適合使用多個 Firebase 專案的情境。",
+      "url": "https://www.youtube.com/watch?v=xyvxvnIlgBo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play 的 Indie Games Festival",
+      "summary": "Indie Games Festival 旨在表揚 Google Play 上最出色的獨立遊戲。",
+      "url": "https://www.youtube.com/watch?v=LlFm0V2m5wY",
+      "sponsored": false
+    }
+  ]
+}

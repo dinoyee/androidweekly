@@ -1,0 +1,168 @@
+{
+  "number": 327,
+  "date": "2018-09-16",
+  "href": "/issues/issue-327",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Picasso? Watch out for half black images!",
+      "summary": "Paulina Sadowska looks at a couple image loading libraries, and how badly some of them deal with a failed download of a bitmap.",
+      "url": "https://proandroiddev.com/using-picasso-watch-out-for-half-black-images-957bc9550888",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A brief look at Koin on Android",
+      "summary": "Joe Birch shares a quick look at how DI is implemented using Koin so that you can use it to compare with the DI that you are currently using to see if it meets your needs.",
+      "url": "https://overflow.buffer.com/2018/09/13/a-brief-look-at-koin-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building Payments into an Android Photobooth",
+      "summary": "At DroidCon NYC. we showed off a demo using the Reader SDK. Pay a dollar, choose a filter, smile, snap! Check out the results on Twitter @SquickPic.",
+      "url": "https://squ.re/reader-sdk-photo-booth-Android",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a helpful Android CI with Danger & Jenkins",
+      "summary": "Pavlos-Petros Tournaris shares how he set up a continuous integration workflow using Danger and Jenkins.",
+      "url": "https://medium.com/@p.tournaris/building-a-helpful-android-ci-with-danger-jenkins-bf751be7a74c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Better optimize mobile game notifications",
+      "summary": "Learn how to improve your push notifications strategy to effectively engage players in your mobile game",
+      "url": "https://medium.com/googleplaydev/optimizing-notifications-in-games-5efd6ba89701",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing InboxRecyclerView",
+      "summary": "Saket Narayan introduces InboxRecyclerView — a library for building expandable descendant navigation with pull-to-dismiss gesture similar to what's in Google's Inbox app.",
+      "url": "https://saket.me/inboxrecyclerview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Find Your Next Android Job With Hired",
+      "summary": "Hired is a career marketplace that intelligently matches tech talent with the world’s most innovative companies. We combine cutting-edge technology with unbiased career coaching so both talent and employers can find the right fit, faster. We are on a mission to find everyone a job they love.",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Extension Members Are Great Even for Types You Do Control",
+      "summary": "Here's a quick example by Eric Cochran of the great power of Kotlin extension functions.",
+      "url": "http://blog.nightlynexus.com/kotlin-extension-members-are-great-even-for-types-you-do-control/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ML for Android Developers – Part 2",
+      "summary": "Mark Allison continues his series on MLKit, showing how easy it is to host a model in the cloud for dynamic updates to your ML functionality.",
+      "url": "https://blog.stylingandroid.com/ml-for-android-developers-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin and Android #3 — know your properties",
+      "summary": "Kotlin properties are awesome and super powerful, but each form comes with a bunch of gotchas. Sebastiano Poggi wants to make sure you fully understand them before deciding what type of property you use!",
+      "url": "https://tips.seebrock3r.me/kotlin-and-android-3-know-your-properties-1294e8f96272",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Polymorphic Deserialization with Moshi",
+      "summary": "Moshi has the machinery to map raw Java types to custom Java models. Since these raw Java types represent JSON types, a major benefit for JSON parsing is support for “polymorphic” object-mapping. Eric Cochran shows how to do this.",
+      "url": "http://blog.nightlynexus.com/polymorphic-deserialization-with-moshi/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Practical guide to Dagger 2",
+      "summary": "Practically using dagger had eluded Gaurav Chaddha for a while until he worked through some practical use cases. Now he explains and shares these simple use cases.",
+      "url": "https://android.jlelse.eu/practical-guide-to-dagger-76398948a2ea",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 65k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android / FireTV Developer",
+      "summary": "Bored of developing yet another REST app? Join our great team as an Android / FireTV developer on the Waipu project based on the latest tech stack and help us build the greatest next-generation-IPTV platform.",
+      "url": "https://uploads.strikinglycdn.com/files/cd2af5b4-f22d-454c-91f7-21661c048e44/Stellenausschreibung_Senior%20Android%20Entwickler.pdf",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "koin",
+      "summary": "a pragmatic lightweight dependency injection framework for Kotlin",
+      "url": "https://github.com/InsertKoinIO/koin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "InboxRecyclerView",
+      "summary": "Build expandable descendant navigation, inspired by Google Inbox",
+      "url": "https://github.com/saket/InboxRecyclerView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MVICore",
+      "summary": "MVI framework (not just) for Android, with events, middlewares, and time-travel debugger",
+      "url": "https://github.com/badoo/MVICore",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Koin 1.0.0 Unleashed",
+      "summary": "Arnaud Giuliani unleashes the first stable version of Koin.",
+      "url": "https://medium.com/koin-developers/koin-1-0-0-unleashed-2d9d3ffff1e3",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Build new experiences with the Google Photos Library API",
+      "summary": "After a successful developer preview over the past few months, the Google Photos Library API is now generally available.",
+      "url": "https://developers.googleblog.com/2018/09/build-new-experiences-with-google.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Summit 2018",
+      "summary": "Playlist of all the presentations from Android Summit 2018",
+      "url": "https://www.youtube.com/playlist?list=PLzJZrgVJE8BbctT8_LBqUUHDzFTjKsEkU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Create Custom Live Templates in Android Studio",
+      "summary": "Live templates can be used to generate commonly used bits of code by typing a short template abbreviation. Nate Ebel shows you how!",
+      "url": "https://www.youtube.com/watch?v=Hx8aUjCcnTA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Quickly View Your Recent Files in Android Studio",
+      "summary": "Nate Ebel shares another 2-Minute Tools & Tips Tuesday.",
+      "url": "https://www.youtube.com/watch?v=s1P32vm12WA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Mobiconf 5th edition, 4-5 October 2018, Krakow",
+      "summary": "",
+      "url": "https://2018.mobiconf.org/",
+      "sponsored": false
+    }
+  ]
+}

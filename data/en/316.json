@@ -1,0 +1,161 @@
+{
+  "number": 316,
+  "date": "2018-07-01",
+  "href": "/issues/issue-316",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Generating Code via Annotations in Kotlin",
+      "summary": "Android developers frequently find themselves writing boilerplate code. It’s typically very simple and quite deterministic. Nish Tahir and Osama Rao show how this can be alleviated using annotation processing and code generation.",
+      "url": "https://willowtreeapps.com/ideas/generating-code-via-annotations-in-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android KTX - Android development with Kotlin",
+      "summary": "In this article, Jovche Mitrejcevski takes a look at what’s inside the Android KTX (Kotlin Extensions) library and how we can take advantage of it. This library’s goal is not to add new features to the existing Android APIs, but rather make those APIs easier to use by leveraging the features of the Kotlin language.",
+      "url": "https://kotlinexpertise.com/android-ktx-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Remember, remember… to target API 26 on November!",
+      "summary": "The Android team announced that all existing apps updates must target API 26+ by November this year. Here is a brief checklist by Fabio Negri that may help you in your journey to API level 26!",
+      "url": "https://medium.com/@fabionegri/remember-remember-to-target-api-26-on-november-7ce4fdde2c08",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "My first weeks as an Android Dev",
+      "summary": "Barbara Arango tells all about her first four weeks as an Android developer intern.",
+      "url": "https://engineering.udacity.com/my-first-weeks-as-an-android-dev-e956ee49418d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Espresso animations disabled flag",
+      "summary": "It is not a secret that espresso fails when there are some animations in your application. But not many people know that there is a Gradle flag for disabling animations in tests.",
+      "url": "https://github.com/ghostbuster91/espresso-animations-disabled-test",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Firebase MLKit on Android: Barcode Scanning (Part Three)",
+      "summary": "In this post, Joe Birch dives into how we can scan barcodes and QR codes in our applications using Firebase MLKit.",
+      "url": "https://medium.com/@hitherejoe/exploring-firebase-mlkit-on-android-barcode-scanning-part-three-cc6f5921a108",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing Slice Builders KTX",
+      "summary": "One of the latest Android KTX additions is Slice Builders KTX. Doug Sigelbaum shows how to use this new DSL to simplify creating slices.",
+      "url": "https://medium.com/google-developers/introducing-slice-builders-ktx-2218ebde356",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building an Action to Solve a Real World Problem: Part 1, Plan & Design",
+      "summary": "People practice and prepare for technical interviews by reading the problem and taking their time to solve it. However, many companies still use whiteboards for technical interviews, which involves a completely different skill set. Jessica Dene Earley-Cha shows how she built an Action on Google to help practice.",
+      "url": "https://medium.com/google-developers/building-an-action-to-solve-a-real-world-problem-part-1-plan-design-2a701fa004c8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introduction to MotionLayout (part I)",
+      "summary": "MotionLayout is a new class available in the ConstraintLayout 2.0 library to help Android developers manage motion and widget animation in their application. Nicolas Roard shares a several part article describing its use.",
+      "url": "https://medium.com/google-developers/introduction-to-motionlayout-part-i-29208674b10d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing with Koin",
+      "summary": "One of the great advantages in using dependency injection is ease of testing. Danny Preussler shows how this works with the Kotlin DI library Koin.",
+      "url": "https://proandroiddev.com/testing-with-koin-ade8a46eb4d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MVVM with Kotlin",
+      "summary": "This post was written with the aim to show how to make Android Architecture Components, Dagger 2, Retrofit and RxAndroid work together with Gaphy's own MVVM architecture.",
+      "url": "https://proandroiddev.com/mvvm-with-kotlin-android-architecture-components-dagger-2-retrofit-and-rxandroid-1a4ebb38c699",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing adb-enhanced: A swiss army knife for Android development",
+      "summary": "Android development requires tons of disconnected approaches for the development and testing. When that became a burden, the author created a tool called adb-enhanced.",
+      "url": "https://ashishb.net/tech/introducing-adb-enhanced-a-swiss-army-knife-for-android-development/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "Hi there, Stocard is looking for whole hearted Android developer. Join our team and help us build Europe's leading mobile wallet with over 25 Mio. users! Stocard has been listed as one of the best apps of the year by Apple and is one of the few Android Excellence apps selected by the Google team.",
+      "url": "https://www.stocard.de/jobs#op-62511-senior-android-developer-mf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "We’re looking for an experienced and motivated Android engineer to spearhead the development our Android app from the ground up. This is a great opportunity to join a well-funded growing startup with a great culture.",
+      "url": "https://angel.co/workyard/jobs/338533-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ Big Nerd Ranch",
+      "summary": "Big Nerd Ranch specializes in developing business-building mobile apps for our clients, teaching fellow developers, and writing our best selling Big Nerd Ranch Guides. We are looking for Android Engineers to join our team.",
+      "url": "https://www.bignerdranch.com/about/careers/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "If you join our Android team you will work with the following technologies: RxJava, Dagger 2, Retrofit, JUnit, Mockito and Espresso. To get there, you'll need: 3+ years of experience programming with Android, Solid architecture knowledge, Ability to write clean, easy-to-read code. Understand why:",
+      "url": "https://boards.greenhouse.io/letgo/jobs/888192",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ColorPickerView",
+      "summary": "You can use like just ImageView and you can get HSV colors, RGB values, Html color codes from your gallery pictures or custom images just touch",
+      "url": "https://github.com/skydoves/ColorPickerView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "adb-enhanced",
+      "summary": "Swiss-army knife for android testing and development, inspired from android-scripts",
+      "url": "https://github.com/ashishb/adb-enhanced",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Automating your app releases with Google Play",
+      "summary": "The Publishing API enables you to integrate publishing operations into your existing release process or automated workflows by providing the ability to upload APKs and roll out releases. Here's an overview of some of the improvements you can now take advantage of in Version 3 of the API.",
+      "url": "https://android-developers.googleblog.com/2018/06/automating-your-app-releases-with.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ConstraintLayout 2.0.0 alpha 1",
+      "summary": "Google's first alpha release of ConstraintLayout 2.0. This is the first release containing the new MotionLayout class.",
+      "url": "https://androidstudio.googleblog.com/2018/06/constraintlayout-200-alpha-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Convert Java to Kotlin",
+      "summary": "Ready to go from Java to Kotlin? In this video, Nate Ebel shows how easy it is to convert Java to Kotlin and you'll gain insight into a few ways you can improve the converted code.",
+      "url": "https://www.youtube.com/watch?v=LB8EZLGt3cc&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fragmented: gRPC on Android with Sam Bobra",
+      "summary": "In this episode, the Fragmented team is joined by Sam Bobra – engineering manager @VSCO, android fangirl and gRPC magician (some would even say evangelist !) to talk about gRPC on Android.",
+      "url": "http://fragmentedpodcast.com/episodes/128/",
+      "sponsored": false
+    }
+  ]
+}

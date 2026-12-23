@@ -1,0 +1,189 @@
+{
+  "number": 330,
+  "date": "2018-10-07",
+  "href": "/issues/issue-330",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Do it Asynchronously but Intelligently",
+      "summary": "It has been covered before but in this post you'll learn about the different ways to do things asynchronously. You'll start with low level threads go over to AsynTank and end with IntentServices (combined with ContentProviders) as the highest level of abstraction.",
+      "url": "https://medium.com/mindorks/do-it-asynchronously-but-intelligently-35004312c291",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Create beautiful shapes with MaterialShapeDrawable",
+      "summary": "In this post Pavel Skala explains to beautify your Material UI components with custom drawables. You'll also learn how to apply treatments (cut, triangle edge, ...) to the shape of a drawable.",
+      "url": "https://medium.com/@skalapav/create-beautiful-shapes-with-materialshapedrawable-874dd46e0fd5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Get Detailed Bug Reports from Users In-App",
+      "summary": "Tired of wasting time debugging your Android app? Instabug’s SDK attaches complete device details, network logs, and visual repro-steps with every bug report so you could focus on fixing your app instead of trying to reproduce the issue. It only takes a line of code to integrate Instabug with your Android app.",
+      "url": "https://dashboard.instabug.com/signup?utm_source=androidweekly&utm_medium=email&utm_campaign=newsletter-androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Smoothly reacting to keyboard visibility changes in Android",
+      "summary": "In this post Saket Narayan explains how to react to keyboard visibility changes with smooth animations.",
+      "url": "https://saket.me/smoothly-reacting-to-keyboard/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Learn Kotlin from Certified JetBrains Partner Big Nerd Ranch",
+      "summary": "Join Big Nerd Ranch for Certified Kotlin training on 10/29 in San Jose, CA. Limited to 20 students. Secure your seat today.",
+      "url": "https://www.eventbrite.com/e/kotlin-certification-2-day-training-tickets-50715843453",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Importance Of Contributing To Open-Source",
+      "summary": "One thing that many developers take for granted are all the libraries, extensions, etc. that can be used in production software for free. According to The 2018 Stack Overflow Survey, only 40% of developers contribute to open source projects. Nick Mowen thinks this number should be much more in favor of contribution.",
+      "url": "https://medium.com/@nickm_27/the-importance-of-contributing-to-open-source-909161cac63f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Are you interested in outsourcing app development?",
+      "summary": "In this three part series, get tips how to determine if using an agency for is right for your business, how to choose the right one, and how to manage a successful project from start to finish for successful Android app development.",
+      "url": "https://medium.com/googleplaydev/outsourcing-app-development-laying-the-foundations-5167b43b23d1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Navigation Architecture Component Tutorial",
+      "summary": "In this tutorial, you’ll learn how to use the Navigation Architecture Component, which simplifies the implementation of navigation in Android apps.",
+      "url": "https://www.raywenderlich.com/6014-the-navigation-architecture-component-tutorial-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Moving Map Under Marker Like Uber",
+      "summary": "Baraa Abuzaid implements a draggable map with a fixed marker on top that only changes when moving the map, similar to the Uber or Lyft apps.",
+      "url": "http://baraabytes.com/how-to-move-a-map-under-a-marker-like-uber/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Discovering Kotlin Contracts",
+      "summary": "Nicola Corti is excited that the release of Kotlin 1.3 is really near! He writes about a feature that will allow library developers to write cleaner and better code: Kotlin contracts.",
+      "url": "https://ncorti.com/blog/discovering-kotlin-contracts",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Learning Android today",
+      "summary": "Roberto Orgiu knows learning Android programming is no easy task! Here he shares a list of resources from the amazing community that we can count on when we learn.",
+      "url": "https://medium.com/@_tiwiz/learning-android-today-6e1db3c49bf3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Disposing on Android. The right way.",
+      "summary": "In this post you'll learn why it's necessary to dispose rxJava at the right time to avoid memory leaks. You'll also learn about a library called disposer (check out Libraries & Code) where you easily specify the callbacks that should dispose the object.",
+      "url": "https://medium.com/@sellmair/disposing-on-android-the-right-way-97bd55cbf970",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unidirectional Data Flow using Coroutines",
+      "summary": "In this post Fabio Collini will explain how to realize a unidirectional data flow architecture leveraging coroutines. He covers many aspects like immutable state and how to produce (dispatch) multiple actions.",
+      "url": "https://proandroiddev.com/unidirectional-data-flow-using-coroutines-f5a792bf34e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MVVM + Single Source of Truth Pattern",
+      "summary": "In this tutorial Pedro Massango will teach you how apply the MVVM with the single source of truth pattern. Single source of truth means that your ViewModels should only get data from one source (e.g. a Room database or SQLite).",
+      "url": "https://blog.usejournal.com/android-studio-mvvm-single-source-of-truth-pattern-2e0bea70b747",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why You Should Wrap LiveData With Your Own Abstraction",
+      "summary": "In this Ronen Sabag will elaborate why it makes sense to wrap LiveData in your own abstraction for testability and user experience reasons.",
+      "url": "https://proandroiddev.com/why-should-you-wrap-livedata-with-your-own-abstraction-e738d94cc745",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 65k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android / FireTV Developer",
+      "summary": "Bored of developing yet another REST app? Join our great team as an Android / FireTV developer on the Waipu project based on the latest tech stack and help us build the greatest next-generation-IPTV platform.",
+      "url": "https://uploads.strikinglycdn.com/files/cd2af5b4-f22d-454c-91f7-21661c048e44/Stellenausschreibung_Senior%20Android%20Entwickler.pdf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "We're looking for someone with deep knowledge of the Android framework and an equally strong intuition for pairing beautiful app experiences with beautiful code. You'll be the architect of major features, making your code available to the world.",
+      "url": "https://jobs.lever.co/signal/cc2a16be-b9aa-496e-ba2c-cf8ba3672267",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Join the most energizing community for remote developers. Work with the world's leading brands on incredible Android projects. Be a part of a community of digital nomads. Commit From Anywhere.",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software Engineer",
+      "summary": "SCRUFF, one of the largest gay social dating apps on Android with more than 14M members worldwide, is looking for experienced Android developers to work on the next generation of core UI/UX in our app.",
+      "url": "https://www.scruff.com/en/careers/ase",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software Engineers",
+      "summary": "Over-C is looking for exceptional software engineers to join our team building location-based apps. We're Kotlin all the way so come chat to learn more about why we're so excited about the future.",
+      "url": "https://my.hirehive.io/over-c/jobs/26909/android-application-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Protein",
+      "summary": "Protein is a Kotlin code generator for Retrofit 2 and RxJava 2 based on Swagger.",
+      "url": "https://github.com/SchibstedSpain/Protein",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "disposer",
+      "summary": "Easily dispose rxJava streams with Android's Lifecycle.",
+      "url": "https://github.com/sellmair/disposer",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Game Developer Day",
+      "summary": "In the wake of Melbourne International Games Week, you are invited to Google's new office in Melbourne for the half day workshop; Google Play Game Developer Day.",
+      "url": "https://events.withgoogle.com/game-developer-day/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Momentum for Android and Beyond",
+      "summary": "Some Kotlin-related announcements from Google during the days of KotlinConf.",
+      "url": "https://android-developers.googleblog.com/2018/10/kotlin-momentum-for-android-and-beyond.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ADB: Accessibility Time",
+      "summary": "In this episode, Chet and Tor talk with Phil Weaver about accessibility on Android",
+      "url": "https://androidbackstage.blogspot.com/2018/10/episode-99-accessibility-time.html",
+      "sponsored": false
+    }
+  ]
+}

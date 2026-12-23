@@ -1,0 +1,210 @@
+{
+  "number": 744,
+  "date": "2026-09-13",
+  "href": "/issues/issue-744",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pushwoosh launches a new Push-only plan",
+      "summary": "Stop overpaying for push notifications. Get powerful push infrastructure for $7 per 1,000 MAU, with high-speed delivery, 99.9% push-to-gateway delivery, migration support, and a 24-month price lock. Calculate your savings.",
+      "url": "https://www.pushwoosh.com/push-only-plan/?utm_source=android-weekly&utm_medium=partner&utm_campaign=push-only-plan",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android's AI Era: Hype vs. Architecture",
+      "summary": "Thomas Künneth examines Android's AppFunctions architecture and agent distribution claims behind Google's \"intelligent system\" framing.",
+      "url": "https://dev.to/tkuenneth/androids-ai-era-hype-vs-architecture-13kf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Two Racing Lines: Annotations and the DSL in NetFlow 0.7.0",
+      "summary": "KMP Bits explains adding an annotation-based API layer atop NetFlow's DSL, keeping compile-time-checked mapping and paging support intact.",
+      "url": "https://medium.com/@kmpbits/two-racing-lines-annotations-and-the-dsl-in-netflow-0-7-0-kmp-bits-f9484efe9371?source=rss-7a64779f2182------2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How many app issues fell off your radar this week?",
+      "summary": "Mobile teams deal with a firehose of incoming issues: regressions from QA, beta feedback, Play Store reviews, crashes, etc. AI code makes managing this even harder. Triage by Runway pulls every issue into one inbox, de-dupes, assigns, and tracks fixes so nothing is missed. See how it works.",
+      "url": "https://www.runway.team/features/triage?utm_source=android-weekly&utm_medium=newsletter&utm_campaign=triage-launch&utm_content=2026-09-11",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adding Rive and Lottie Animations to Android Paywalls",
+      "summary": "Jaewoong Eum explains building custom Rive and Lottie animated components for RevenueCat's server-driven Android paywalls.",
+      "url": "https://www.revenuecat.com/blog/engineering/paywalls-custom-anims",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I Put Speech Recognition Inside an Android Keyboard. Here's What Broke.",
+      "summary": "Farhad Ranjbar explores the architecture challenges of building an offline speech-recognition engine inside an Android keyboard.",
+      "url": "https://medium.com/@barbossa.fama.dev/i-put-speech-recognition-inside-an-android-keyboard-heres-what-broke-f6ce867f02d3?postPublishedType=initial",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to blur what's behind a Compose dialog, down to API 23",
+      "summary": "Timofey Krestyanov explains blurring content behind a Compose dialog across window boundaries, down to API 23.",
+      "url": "https://github.com/timkrest/Underlay/blob/main/docs/article-window-boundary.md",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose HotSwan 2.0.0: The Future of Hot Reload on Android, iOS, and Desktop",
+      "summary": "Jaewoong Eum introduces Compose HotSwan 2.0's own interpreter engine, enabling structural hot reload across Android, iOS, and Desktop.",
+      "url": "https://hotswan.dev/blog/compose-hotswan-2-0-release",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "Advertise your Android development related service or product! We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels.",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "countrycodekit",
+      "summary": "A Compose Multiplatform country calling-code picker with search, flags, formatting, and phone validation for Android and iOS.",
+      "url": "https://github.com/tharukack/countrycodekit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "guidekit",
+      "summary": "A Compose Multiplatform library for building coach marks, product tours, and onboarding spotlight overlays.",
+      "url": "https://github.com/tharukack/guidekit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "woof-demo",
+      "summary": "An open-source MVVM architecture demo app showcasing atomic design, lint rules, and BDD tests for Android and iOS.",
+      "url": "https://github.com/perrystreetsoftware/woof-demo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Now in Android KMP",
+      "summary": "A full Kotlin Multiplatform port of Google's Now in Android sample, running on Android, iOS, desktop, and web.",
+      "url": "https://github.com/skydoves/nowinandroid-kmp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Squishy",
+      "summary": "A Jetpack Compose library that gives you full control over overscroll effects and their visuals.",
+      "url": "https://github.com/iamjosephmj/Squishy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "backupkit",
+      "summary": "A Kotlin Multiplatform library that backs up app data to the user's own iCloud or Google Drive, no server required.",
+      "url": "https://github.com/vaazh-studios/backupkit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WidgetBridge",
+      "summary": "A Kotlin Multiplatform library that hands off typed data and images to native Glance and WidgetKit widgets.",
+      "url": "https://github.com/vaazh-studios/widgetbridge",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AppCommander",
+      "summary": "AppCommand by Olli Zieger helps you to quickly run commands (like switching from light to dark mode) on multiple emulated devices. This saves a lot of time with manual clicking.",
+      "url": "https://github.com/OlliZi/app-commander/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 2.4.20 Released",
+      "summary": "JetBrains releases Kotlin 2.4.20, with coroutine stack trace recovery, Swift export improvements, and Gradle 9.7.0 support.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/09/kotlin-2-4-20-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing Fast and Reliable Wireless Debugging with Android Debug Bridge (ADB) Wi-Fi 2.0",
+      "summary": "Google introduces ADB Wi-Fi 2.0, a reworked wireless debugging stack improving connection reliability and speed.",
+      "url": "http://android-developers.googleblog.com/2026/09/wireless-debugging-adb-wifi-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The NEW Compose Grid Layout Is Amazing!",
+      "summary": "Philipp Lackner shows how Compose's new grid layout works and reduces nested rows and columns.",
+      "url": "https://www.youtube.com/watch?v=PRGYJCbK6Ak",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "RemoteCompose: Building for remote surfaces with Compose",
+      "summary": "Yuri Schimke introduces RemoteCompose, walking through state, expressions, actions, and components for remote UI surfaces.",
+      "url": "https://www.youtube.com/watch?v=2beXNMQJy9I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "This may be the MOST important software architecture video",
+      "summary": "Philipp Lackner explains why modularity, not specific patterns like MVVM or MVI, is what makes architecture effective.",
+      "url": "https://www.youtube.com/watch?v=1UhiSi0YkeU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Engineering High Performance Multiplatform Graphic Rendering with Jetpack Compose",
+      "summary": "Rahul and Tunji demonstrate high-performance multiplatform graphic rendering techniques in Jetpack Compose, avoiding GIF and Lottie tradeoffs.",
+      "url": "https://www.youtube.com/watch?v=6kqNfJuELyg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Automate upgrading to Kotlin 2 with OpenRewrite",
+      "summary": "Rooz SF and Jonathan Schneider demonstrate automating Kotlin 2 upgrades using OpenRewrite's refactoring engine.",
+      "url": "https://www.youtube.com/watch?v=XrPqvtWniuk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Bringing Native iOS Feel to Compose Multiplatform Apps (Mohamed Ben Rejeb)",
+      "summary": "Mohamed Ben Rejeb demonstrates Calf, an open-source library giving Compose Multiplatform apps a native iOS look.",
+      "url": "https://www.youtube.com/watch?v=0Bqv-u78Mqo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Your Life on a Map: Private Geospatial Analytics with Kotlin DataFrame and Kandy (Aleksei Zinovev)",
+      "summary": "Aleksei Zinovev shows how to turn personal location data into private geospatial analytics using Kotlin DataFrame and Kandy.",
+      "url": "https://www.youtube.com/watch?v=qBL5WMESV00",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Koin Framework: All of the Koin DSL Is Now Checked at Compile Time",
+      "summary": "Developer Observability for Mobile Apps demonstrates Koin Compiler Plugin 1.2 validating dependency injection graphs at compile time.",
+      "url": "https://www.youtube.com/watch?v=bgd7xJFwo-s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How Kotlin Conquered Android",
+      "summary": "Stevdza-San traces how Kotlin became Android's dominant development language over Java.",
+      "url": "https://www.youtube.com/watch?v=FuSbjruNxYU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Powering Up Your Assertions",
+      "summary": "Brian Norman previews Kotlin 2.4's Power-Assert improvements, covering simpler Gradle setup and better library integration.",
+      "url": "https://www.youtube.com/watch?v=KhT1jYMpkRU",
+      "sponsored": false
+    }
+  ]
+}

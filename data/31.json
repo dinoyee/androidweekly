@@ -1,0 +1,70 @@
+{
+  "number": 31,
+  "date": "2012-07-12",
+  "href": "/issues/issue-31",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "建立 Android 自訂版面配置",
+      "summary": "這篇教學簡要說明建立自訂版面配置時常遇到的問題。",
+      "url": "http://www.arpitonline.com/blog/2012/07/01/creating-custom-layouts-for-android/?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Appunta",
+      "summary": "這款 AR 引擎除了擴增實境，也支援指南針與定位等相關功能。",
+      "url": "http://code.google.com/p/appunta/?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "iosched",
+      "summary": "Google I/O 2012 Android 應用程式的原始碼已在 Google Code 公開。剛入門的開發者可以看看各部分如何整合，從中獲得靈感。",
+      "url": "http://code.google.com/p/iosched/?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "基本的 Android HTTP 用戶端",
+      "summary": "我對它使用 AsyncTask 的方式有些保留，因為 Activity 銷毀時（例如螢幕方向改變時），AsyncTask 很容易出問題。整體看來仍相當扎實。",
+      "url": "http://turbomanage.wordpress.com/2012/06/12/a-basic-http-client-for-android-and-more/?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Toolbox",
+      "summary": "我們今天推出了第一版 Android Toolbox，幫你依任務挑選合適的函式庫。如果有想補充的項目，歡迎在這裡提交。",
+      "url": "http://androidweekly.net/toolbox/?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android 裝置清單",
+      "summary": "這個有趣的計畫嘗試彙整各款裝置使用的像素密度。",
+      "url": "http://blog.blundell-apps.com/list-of-android-devices-with-pixel-density-buckets/?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Asset Studio",
+      "summary": "Asset Studio 是一套工具，可利用現有圖片、剪貼畫或文字，快速輕鬆地產生圖示。",
+      "url": "http://android-ui-utils.googlecode.com/hg/asset-studio/dist/index.html/?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Screencasts",
+      "title": "Asset Studio",
+      "summary": "這段預覽影片帶你搶先看 Asset Studio 的新 9-patch 產生器。",
+      "url": "http://watchlaterapp.com/cIoQ/?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "App of the Week",
+      "title": "Android UI Patterns",
+      "summary": "這款免費應用程式展示了 Android 上各種常見的 UI 設計模式。",
+      "url": "https://play.google.com/store/apps/details?id=com.groidify.uipatterns",
+      "sponsored": false
+    }
+  ]
+}

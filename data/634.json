@@ -1,0 +1,175 @@
+{
+  "number": 634,
+  "date": "2024-08-04",
+  "href": "/issues/issue-634",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的 Android 應用程式需要快速可靠的掃描功能嗎？",
+      "summary": "使用 Scanbot SDK，只要 10 分鐘就能在應用程式中整合進階條碼與文件掃描功能。現成的掃描畫面可節省開發時間，掃描功能針對速度與可靠性最佳化，支援 100% 離線運作。SDK 定期更新，也可透過 Slack 取得開發支援。立即試用！",
+      "url": "https://scanbot.io/?utm_source=android_weekly&utm_medium=sponsored_content&utm_campaign=android_weekly_aug24",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android 應用程式支援無障礙功能（第 4 篇）",
+      "summary": "Karol Wrótniak 介紹清單與連結的無障礙語意，並示範如何使用 TalkBack、Switch Access、Android Ally 和 Accessibility Scanner 等工具測試應用程式。",
+      "url": "https://www.thedroidsonroids.com/blog/mobile-app-accessibility-android-guide-part-4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中輕鬆顯示 Snackbar",
+      "summary": "Krzysztof Borowy 介紹一種實作方式，讓你在 Compose UI 樹內外都能顯示 Snackbar，例如從 ViewModel 觸發顯示。",
+      "url": "https://www.kborowy.com/blog/easy-compose-snackbar/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Firestore 中更有效率一點地執行地理查詢",
+      "summary": "Frank van Puffelen 說明過去在 Firestore 執行地理查詢的難處，介紹現在更簡單的做法，並比較兩種方式。",
+      "url": "https://medium.com/firebase-developers/how-to-perform-geoqueries-on-firestore-somewhat-efficiently-6c2f10fd285f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google 如何協助你修補 Android 應用程式的漏洞",
+      "summary": "資安並不容易，卻是保護使用者及其資料的關鍵。Google 協助開發者打造更安全、漏洞更少的 Android 應用程式，讓每個人都能享有更安全的 Android 生態系。",
+      "url": "https://android-developers.googleblog.com/2024/07/making-security-easy-vuln-remediation.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 架構決策：Response 類別",
+      "summary": "Zsolt Bertalan 說明 Response 與 Reply 類別的差異。",
+      "url": "https://herrbert74.github.io/posts/architecture-related-decisions-response-classes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Multiplatform 與 Lottie 動畫",
+      "summary": "Gustavo Fão Valvassori 示範如何將 Lottie 與 Bodymovin 打造的精彩動畫用在 Compose Multiplatform 專案中。",
+      "url": "https://touchlab.co/compose-multiplatform-lottie",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何新增 .aiexclude 檔案",
+      "summary": "Donovan LaDuke 示範如何在專案中加入 .aiexclude 檔案，避免分享過多內容。",
+      "url": "https://dladukedev.com/articles/041_android_studio_ai_ignore/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Jetpack Compose Previews 的運作原理",
+      "summary": "Jansel Valentin 探討 Jetpack Compose Previews 的運作方式，提供完整的範例專案，並說明幾個能派上用場的實際情境。",
+      "url": "https://proandroiddev.com/jetpack-compose-previews-delving-deep-into-their-inner-workings-57601ea32ebc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Hilt 遷移至 Koin 的詳細指南",
+      "summary": "從 Hilt 遷移至 Koin 乍看之下有些棘手，實作起來可能比想像中容易。這份完整指南帶你簡化遷移流程。",
+      "url": "https://blog.kotzilla.io/migrate-from-hilt-to-koin",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。來這裡推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "使用應用程式的方式正在改變，設計也該跟著改變",
+      "summary": "從應用程式的現況與 AI 的興起來看，設計應用程式時，應以使用者想執行的動作為核心。手機只是更大生態系中的一環。",
+      "url": "https://blog.viditb.com/action-centered-design/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-game",
+      "summary": "完全以 Jetpack Compose 打造的簡易 2D 遊戲引擎。",
+      "url": "https://github.com/vgupta98/compose-game",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 15 Beta 4 登場",
+      "summary": "Google 已發布 Android 15 Beta 4，這是 Android 15 Beta 計畫中最後一次排定的更新。",
+      "url": "https://android-developers.googleblog.com/2024/07/the-fourth-beta-of-android-15.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KotlinConf 2025 門票開賣！",
+      "summary": "KotlinConf 2025 將於 2025 年 5 月 21–23 日在丹麥哥本哈根舉行，活動正式進入倒數。",
+      "url": "https://blog.jetbrains.com/kotlin/2024/07/kotlinconf-2025-tickets-on-sale/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "更小、更安全、更透明：推動負責任的 AI",
+      "summary": "Google 於 6 月發布 Gemma 2，這款同級領先的新一代開放模型提供 27B 與 9B 兩種參數規模。",
+      "url": "https://developers.googleblog.com/en/smaller-safer-more-transparent-advancing-responsible-ai-with-gemma/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "認識 Collections：在裝置上展示內容的新介面",
+      "summary": "Google 推出 Collections，讓你自然呈現個人化內容，引導使用者直接進入應用程式，接續原本的操作。",
+      "url": "https://android-developers.googleblog.com/2024/07/introducing-collections-powered-by-engage-sdk.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "密封介面與密封類別有何不同？",
+      "summary": "Charfaoui Younes 說明密封類別與密封介面如何改善程式碼，並比較兩者的差異。",
+      "url": "https://www.youtube.com/watch?v=A6ce7UlEwHg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "使用 Jetpack Compose 觀察網路連線狀態",
+      "summary": "Daniel Atitienei 使用 Jetpack Compose 與 Kotlin 建立應用程式，監測網路連線狀態的變化。",
+      "url": "https://www.youtube.com/watch?v=aifdePk-HYI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AI 監控、Genkit、Firestore 備份正式推出等更新",
+      "summary": "Rosario 在影片中介紹 AI 監控、Genkit、Firestore 備份正式推出（GA）及 Firebase SDK 等最新消息。",
+      "url": "https://www.youtube.com/watch?v=1HfMI21e42c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose Multiplatform 的 Kotlinx DateTime API",
+      "summary": "Philipp Lackner 介紹如何在 Compose Multiplatform 中使用 Kotlinx DateTime API。",
+      "url": "https://www.youtube.com/watch?v=v5z-I_7Q3RI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Coroutines：Kotlin 的並行處理",
+      "summary": "Dave Leeds 介紹 Kotlin 協程的基本概念，以及如何用協程進行並行與平行處理。",
+      "url": "https://www.youtube.com/watch?v=e7tKQDJsTGs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "巢狀捲動：Compose 小技巧",
+      "summary": "本集示範如何用 Compose 的巢狀捲動，讓多個元件協同回應同一次捲動，完成看似複雜的互動。",
+      "url": "https://www.youtube.com/watch?v=JfYBCKRjFA0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Multiplatform 的地理編碼、定位與地點自動完成",
+      "summary": "Stevdza-San 探討 Kotlin Multiplatform 中的地理編碼、定位與地點自動完成功能。",
+      "url": "https://www.youtube.com/watch?v=JexqGWoH72g",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "number": 454,
+  "date": "2021-02-21",
+  "href": "/issues/issue-454",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Android 12: Unified rich content API",
+      "summary": "With the announcement of the first Android 12 Developer Preview, Joe Birch started to take a dive into the new unified rich content API, which provides a simplified way of transferring media between applications.",
+      "url": "https://joebirch.co/uncategorized/exploring-android-12-unified-rich-content-api/?preview=true&_thumbnail_id=3645",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "GitHub Actions for Android developers",
+      "summary": "This post by Enrique López-Mañas aims to provide some insights based on his personal experience using GitHub Actions for Android app builds.",
+      "url": "https://medium.com/google-developer-experts/github-actions-for-android-developers-6b54c8a32f55",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Shadow Jobs",
+      "summary": "Most major build tools have some degree of public alpha, beta, RC, or snapshot channel to allow developers to try out new versions and features. Zac Sweers writes how his team continuously tests upcoming releases to catch problems early.",
+      "url": "https://slack.engineering/shadow-jobs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Measure and optimize bitmap size using Glide or Picasso",
+      "summary": "One thing that can highly elevate your memory consumption is bitmaps. In this article, Paulina Sadowska shows how to find out the size of bitmaps that are loaded in memory and how to make them smaller.",
+      "url": "https://proandroiddev.com/measure-and-optimize-bitmap-size-using-glide-or-picasso-3273b4a569cd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ShapeableView in Jetpack Compose. Part 2",
+      "summary": "In an earlier post, Rasul Aghakishiyev showed how to create Shapes with cut corners. Now he continues to add some new functionality such as rounded corners to a ShapeableView.",
+      "url": "https://proandroiddev.com/shapeableview-in-jetpack-compose-part-2-f52cf6fb1509",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Repository Artifact Safelists in Gradle",
+      "summary": "Mark Murphy shows how to secure your builds by using Gradle artifact safelists.",
+      "url": "https://commonsware.com/blog/2021/02/20/using-repository-safelist-gradle.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improve app stability with Firebase Crashlytics and Kotlin",
+      "summary": "Akua Prempeh goes over how developing with Kotlin can lead to fewer crashes; and how you can monitor your app’s stability with Firebase Crashlytics once your app has been released.",
+      "url": "https://firebase.googleblog.com/2021/02/improve-app-stability-with-firebase-crashlytics-and-kotlin.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Considerations when creating Android libraries",
+      "summary": "Enrique López-Mañas discusses the following aspects of creating Android Libraries: keeping in mind exposed functionality, Kotlin/Java interaction, exposing resources and transitive dependencies with strategies to solve them.",
+      "url": "https://medium.com/google-developer-experts/considerations-when-creating-android-libraries-c80940d79ae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Switching from Mac to Ubuntu for Android Development",
+      "summary": "Last year, Nick Skelton decided to swap from OSX to a custom-built PC with Ubuntu. The following is a narrative about why and how he decided to make the switch, along with some results.",
+      "url": "https://medium.com/google-developer-experts/switching-from-mac-to-ubuntu-for-android-development-a0806c3d0a41",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Activity Result Contract - The Basics",
+      "summary": "Mark Allison shows that there is a relatively new addition to AndroidX Activity which simplifies setting runtime permissions somewhat: ActivityResultContracts.",
+      "url": "https://blog.stylingandroid.com/activity-result-contract-basics/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines: The Suspend Function",
+      "summary": "Rechee Jozil takes a look at how suspend functions actually work underneath the hood. What does Kotlin actually generate?",
+      "url": "https://medium.com/microsoft-mobile-engineering/kotlin-coroutines-the-suspend-function-571ee8237a7b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Best Way to Collect a Flow in Kotlin",
+      "summary": "At some point, you’ll need to collect (receive items) from a Flow (reactive stream) within a Kotlin Coroutine. Sam Edwards shows you how it's done!",
+      "url": "https://handstandsam.com/2021/02/19/the-best-way-to-collect-a-flow-in-kotlin-launchin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Aircall Journey to Android App Bundle",
+      "summary": "In this article, Julien Salvi explores a journey to Android App Bundles, from his own motivations to the development within the application and the CI with CircleCI and fastlane to release on the Play Store.",
+      "url": "https://medium.com/inside-aircall/aircall-journey-to-android-app-bundle-14d0df0d0ea7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unit Testing as a 1st-class Citizen",
+      "summary": "Testing can sometimes be seen as not adding value, or being too complicated. Rob Holmes tries to change those perceptions, to help you see why tests are just as important as the code itself!",
+      "url": "https://robholmes.app/posts/unit-testing-as-a-first-class-citizen/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Let’s be explicit about our intent(-filters)",
+      "summary": "Nicole Borrelli shares an important change coming to Android 12 that improves both app and platform security. Activities, services, and broadcast receivers with declared intent-filters now must explicitly declare whether they should be exported or not.",
+      "url": "https://medium.com/androiddevelopers/lets-be-explicit-about-our-intent-filters-c5dbe2dbdce0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "An opinionated guide on improved Kotlin code",
+      "summary": "Gabor Varadi's tips and style recommendations help you write better Kotlin and make your code a joy to read.",
+      "url": "https://medium.com/@Zhuinden/an-opinionated-guide-on-how-to-make-your-kotlin-code-fun-to-read-and-joy-to-work-with-caa3a4036f9e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Multik: Multidimensional Arrays in Kotlin",
+      "summary": "A lot of data-heavy tasks, as well as optimization problems, boil down to performing computations over multidimensional arrays. Maria Khalusova shares the first preview of a library for doing just this in Kotlin.",
+      "url": "https://blog.jetbrains.com/kotlin/2021/02/multik-multidimensional-arrays-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Help Fundrise bring the future of real estate investing to everyone! We're looking for talented Android Engineers to join our small but growing team to help us get to the next level. Do you have a passion for Kotlin, CI/CD, testing, and clean architecture? Send us your resume, we'd like to talk!",
+      "url": "http://fundrise.com/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Work for the world's first omnichannel outlet with its own online shop and develop our app in the world's coolest team by using the latest technologies. Fluency in German is mandatory.",
+      "url": "https://outletcity.jobbase.io/job/z5pexqq01f3ia4idv1vosmtijn6k0vx",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Perry Street Software publishes two of the world’s largest gay & queer social dating apps. We are hiring Android developers with experience in design and architecture patterns, Android SDK, Kotlin, RxJava, and a good sense of usability and product.",
+      "url": "https://www.scruff.com/en/careers/ase",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer @ Monzo",
+      "summary": "At Monzo we’re building a bank that’s fair, transparent and a pleasure to use, and we're looking for a product-aware Android engineer passionate about great UI and UX to help!",
+      "url": "https://grnh.se/be5d9ff21us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Staff Android Engineer",
+      "summary": "Join the team that delivers the member-facing experience for our core products - the bike & tread. This team works heavily with Kotlin - all within our custom fork of AOSP. We care about architecture, testing, and “together we go far” mentality. Staff engineers at Peloton are technical leaders",
+      "url": "https://grnh.se/b727a60f1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (remote)",
+      "summary": "Hi! We are that super-groundbreaking technology provider you've probably never heard of! We're building the PhotoEditor SDK and VideoEditor SDK, fully customizable photo and video editing solution for web and mobile platforms that are being used by marvelous brands around the world. Now, we're on the rise for the next generation of our SDKs. And that's where you step in.",
+      "url": "https://imgly.kenjo.io/senior-android-architect-remote-210211",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "karavel",
+      "summary": "Lightweight navigation library for Compose for Desktop",
+      "url": "https://github.com/app-outlet/karavel",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Bindables",
+      "summary": "Android DataBinding kit for notifying data changes from Model layers to UI layers on MVVM architecture",
+      "url": "https://github.com/skydoves/Bindables",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "multik",
+      "summary": "Multidimensional array library for Kotlin.",
+      "url": "https://github.com/Kotlin/multik",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Material Design Components for Android 1.3.0",
+      "summary": "Google announced the release of Material Design Components (MDC) 1.3.0! A host of exciting new features have been added along with many bug fixes and accessibility improvements.",
+      "url": "https://material.io/blog/android-stable-release-1-3-0",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack WindowManager Updates",
+      "summary": "Jetpack WindowManager library helps you build apps that are aware of new device features such as folds and hinges. Kenneth Ford writes about a couple of updates in the latest release.",
+      "url": "https://medium.com/androiddevelopers/jetpack-windowmanager-updates-8bee061aa2fb",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "First preview of Android 12",
+      "summary": "Google has released the first Developer Preview of Android 12, the next version of Android, for your testing and feedback.",
+      "url": "https://android-developers.googleblog.com/2021/02/android-12-dp1.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "Equity for Software Engineers at Big Tech and Startups",
+      "summary": "This post by Gergely Orosz attempts to summarize the most common equity compensation setups you might come across, help you understand their value, and point to additional resources.",
+      "url": "https://blog.pragmaticengineer.com/equity-for-software-engineers/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Declarative UIs with Kotlin data Flows",
+      "summary": "Raul Hernandez Lopez's FOSDEM presentation on getting ready for declarative UIs with unidirectional data flow using Kotlin Coroutines.",
+      "url": "https://ftp.osuosl.org/pub/fosdem/2021/D.kotlin/declarative_ready_unidirectionaldataflow_with_coroutines.webm",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking AWS Amplify with Kilo Loco",
+      "summary": "In this episode of Talking with Apples, chat to Kilo Loco (Kyle) about AWS Amplify. We deep dive into the tool suite and what it can offer mobile developers. This included API's Databases, Storage, and more",
+      "url": "https://anchor.fm/talkingwithapples/episodes/Talking-AWS-Amplify-with-Kilo-Loco-eqc9fh",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Friends App Android Client Ep3",
+      "summary": "Jovche Mitrejchevski sets up the deployment script to run both Unit and UI tests as a requirement before publishing to Play Store. The UI tests are leveraging the Firebase Test Lab to run on a real physical device, and we walk through the actual setup required on the Firebase Console side to be able to run the tests",
+      "url": "https://www.youtube.com/watch?v=OecIJo5dCO0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Android Runtime Classic",
+      "summary": "Tor, Romain, and Chet were joined by Dan Bornstein, to talk about some of the early placeholder VMs used while Dalvik was coming online, some of the design decisions for Dalvik, and nice techy details about runtimes, garbage collectors, and optimizations.",
+      "url": "http://androidbackstage.blogspot.com/2021/02/episode-156-android-runtime-classic.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Koin with Arnaud Giuliani",
+      "summary": "Talk about Dependency Injection with Arnaud Giuliani on stage, Kotlin GDE, and author of Koin, a popular dependency injection framework for Kotlin.",
+      "url": "https://thebakery.dev/06/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Collections Explained",
+      "summary": "Cody Engel's series taking a closer look at the functionality of Kotlin collections.",
+      "url": "https://www.youtube.com/playlist?list=PLMZ2RODGNLRKIDSJlSVygPsi5bru4jk4g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#TheAndroidShow: Jetpack Compose",
+      "summary": "Hosted by Kari Byron, hear the latest on Jetpack Compose from the people who built it, plus a fireside interview with Android’s Dave Burke",
+      "url": "https://landing.google.com/theandroidshow/",
+      "sponsored": false
+    }
+  ]
+}

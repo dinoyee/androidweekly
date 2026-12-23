@@ -1,0 +1,182 @@
+{
+  "number": 105,
+  "date": "2014-06-08",
+  "href": "/issues/issue-105",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何測試 Android 的 Parcelable 介面",
+      "summary": "作者最近在使用 Parcelable 物件時踩了個大坑，於是撰文說明如何為這些物件撰寫適當的單元測試。",
+      "url": "http://tech.gilt.com/post/87599117269/how-to-test-androids-parcelable-interface",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式 UI / UX（第 3 篇）",
+      "summary": "Mark Allison 繼續開發 Bluetooth LE 應用程式，探討如何依 LE 裝置測得的溫度改變背景顏色。",
+      "url": "http://blog.stylingandroid.com/archives/2591",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Retrofit 實作入門：REST API 用戶端",
+      "summary": "發送網路請求的方法很多，卻往往得寫一堆樣板程式碼，或用冗長的指令碼做各種轉換，才能得到可用的程式碼。Square 的 Retrofit 函式庫提供了更省事的做法。",
+      "url": "http://s3xy4ngyc.github.io/articles/hands-on-retrofit/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為自訂 View 加入屬性",
+      "summary": "Android 內建的 View 有時無法滿足需求，這時就得建立自己的 View。Zarah Dominguez 示範具體做法。",
+      "url": "http://droidista.blogspot.com/2014/06/adding-attributes-to-custom-view.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上打造卡片式 UI",
+      "summary": "本文說明如何只用一般的 ListView 搭配 Adapter 邏輯，建立卡片式 UI。",
+      "url": "http://www.technology-ebay.de/the-teams/ebay-kleinanzeigen/blog/creating-a-cards-ui-on-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AOSP 第 2 篇：建置變體",
+      "summary": "Udi Cohen 繼續介紹如何建置 AOSP。",
+      "url": "http://udinic.wordpress.com/2014/06/04/aosp-part-2-build-variants/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 依賴注入：Dagger（第 1 篇）",
+      "summary": "這個新系列將說明什麼是依賴注入、它的主要目的，以及如何在 Android 專案中使用 Dagger。Dagger 是以 Android 為設計對象的依賴注入實作中最知名的一個。",
+      "url": "http://antonioleiva.com/dependency-injection-android-dagger-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 執行 Robolectric 測試時除錯",
+      "summary": "這則小技巧示範如何搭配 Gradle，在 Android Studio 中為 Robolectric 測試除錯。",
+      "url": "http://www.culmination.org/2014/03/debugging-during-robolectric-test-execution-in-android-studio/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Android Activity 抽出表單模型",
+      "summary": "Matt Swanson 一直在嘗試將程式碼移出 Android Activity。他最近在專案中採用傳統的 Form Model 模式，成效很好，於是分享了實作心得。",
+      "url": "http://www.mdswanson.com/blog/2014/06/02/android-form-models.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上使用 Groovy",
+      "summary": "Apple 推出較容易上手的新程式語言 Swift，Android 生態系也得跟上腳步。Cédric Champeau 在文章中示範如何用語法類似 Ruby 的 Groovy 開發 Android 應用程式。",
+      "url": "http://melix.github.io/blog/2014/06/grooid.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "SDK 擴充了 Podio 的自訂功能",
+      "summary": "Podio 是一款易於透過 API 擴充的工作工具，可協助團隊安排日常工作。現在，Podio 推出 iOS 與 Android 行動 SDK 測試版，讓使用者有更多自訂空間。詳見 developers.podio.com。",
+      "url": "https://developers.podio.com/clients?utm_source=newsletter&utm_medium=email&utm_content=client&utm_campaign=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Nick Butcher 談如何打造出色的 Android 設計",
+      "summary": "這場演講深入介紹打造符合 Android Design 指南的應用程式所需的工具與技巧，並分享實作 Holo 視覺語言的設計模式與實用訣竅，體現內容優先的理念與響應式設計手法。",
+      "url": "http://parleys.com/play/52adb157e4b04354fb7e7abb/chapter0/about",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Android Wear 應用程式的設計歷程",
+      "summary": "幾週前，Roman Nurik 與 Timothy Jordan 為了驗證預計在 Google I/O 20141 分享的部分內容，聊起了穿戴式應用程式設計。本文記錄了他們從零開始設計一款穿戴式應用程式的完整過程。",
+      "url": "http://android-developers.blogspot.com/2014/06/an-android-wear-design-story.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Phunware 徵 Android 開發者",
+      "summary": "根據最新的 Inc. 500 榜單，Phunware 是全美成長速度第 4 快的軟體公司，也很榮幸入選 Forbes 2014 年美國最具潛力企業榜。加入我們，為運動、娛樂等各領域的頂尖客戶品牌打造使用者體驗。",
+      "url": "http://www.phunware.com/company/careers/current-openings/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Mirego 徵 Android 開發者",
+      "summary": "Mirego 打造世界級行動解決方案，協助各行各業用科技轉型。我們正在尋找真誠、熱情的 Android 開發者，一起打造出色的產品與使用者體驗。公司供應午餐，還有啤酒時間 ;)",
+      "url": "http://life.mirego.com/en/available-positions",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深軟體工程師（Android/ 74-030414A）",
+      "summary": "全球居家自動化領導廠商 Control4 Corporation 急徵專精 Android 的資深軟體工程師，負責開發高品質的消費型手機與平板應用程式、設計並開發新功能，以及撰寫供多個團隊共用的穩健基礎程式碼。",
+      "url": "https://www.smartrecruiters.com/control4/77116180-sr-software-engineer-android-74-030414a-",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Holoaccent",
+      "summary": "這個 Android 函式庫可自訂 Holo 主題的強調色，也能透過程式碼設定顏色，讓 UI 動態變化。",
+      "url": "https://github.com/negusoft/holoaccent",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Dynamicbox",
+      "summary": "DynamicBox 可載入自訂版面配置，顯示內容載入狀態、錯誤訊息或自訂 View。支援 ListView、GridView、ExpandableListView、Activity、FragmentActivity、Fragment、LinearLayout、RelativeLayout、ScrollView。",
+      "url": "https://github.com/medyo/dynamicbox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Image Slider",
+      "summary": "這個 Android 圖片輪播元件提供多種圖片變換效果。",
+      "url": "https://github.com/daimajia/AndroidImageSlider",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Circular Progress Button",
+      "summary": "這個 Android 按鈕可變形成環形進度指示器。可從 GIF 預覽動畫效果。",
+      "url": "https://github.com/dmytrodanylyk/circular-progress-button",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KeyboardlessEditText",
+      "summary": "這個原生 EditText 在使用者操作時不會叫出鍵盤，其他編輯功能仍可正常使用。我們也很好奇大家會怎麼用，有這類需求的話可以看看。",
+      "url": "https://github.com/danialgoodwin/android-widget-keyboardless-edittext",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "如何教使用者上手",
+      "summary": "87% 的使用者連說明手冊都不願打開，更別說閱讀了。該如何幫他們充分運用你的應用程式？",
+      "url": "https://www.youtube.com/watch?v=8dIIM9j1BSY",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Codelearn Android 應用程式開發挑戰",
+      "summary": "這項挑戰要你發送 HTTP 網路請求，並整合 Twitter4J 函式庫，打造功能完整的 Twitter 應用程式。來試試吧。",
+      "url": "http://www.codelearn.org/android-tutorial/challenges/android-http-twitter",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Smooth Reviews",
+      "summary": "你幫別人寫評論，也能獲得評論。用行動裝置前往 SmoothReviews.com，我們就會提供一款應用程式讓你評論。把握時間，在 6 月 10 日前評論其他應用程式，即可為自己的應用程式取得不限次數的免費評論。",
+      "url": "http://smoothreviews.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Android Developer Days 全部場次",
+      "summary": "錯過在安卡拉舉辦的 Android Developer Days 嗎？這裡有各場次的錄影，也可在這裡查看簡報檔：http://goo.gl/PRJ5RK",
+      "url": "http://www.paylas.com/gdgankara",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "number": 428,
+  "date": "2020-08-23",
+  "href": "/issues/issue-428",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow Retry Operator with Exponential Backoff Delay",
+      "summary": "In this tutorial, Amit Shekhar teaches about the Kotlin Flow retry and retryWhen operators and how to retry the task with exponential backoff delay using it.",
+      "url": "https://blog.mindorks.com/kotlin-flow-retry-operator-with-exponential-backoff-delay",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fragments: Rebuilding the Internals",
+      "summary": "Ian Lake describes some of the most significant restructuring of the internals of FragmentManager available in Fragment 1.3.0-alpha08. This release swaps out much of the logic that used to live directly in FragmentManager with smaller, testable, and maintainable (internal) classes, the core of which is FragmentStateManager.",
+      "url": "https://medium.com/androiddevelopers/fragments-rebuilding-the-internals-61913f8bf48e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Remote ADB Debugging with Kobiton",
+      "summary": "Debug your app on hundreds of real Android devices and release faster, with better quality.",
+      "url": "https://kobiton.com/lp-androidtesting-androidweekly/?utm_campaign=August%202020%20Android%20Weekly&utm_source=Android_weekly&utm_content=adbdebugging",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "\"Rate this app\" functionality using In-App Review API",
+      "summary": "Bevan Steele shows how to use a new API that allows you to show discrete in-app pop-ups to urge users to rate (or review) your app.",
+      "url": "https://www.rockandnull.com/rate-this-app-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Achieve 99% crash-free sessions with Instabug SDK",
+      "summary": "Quickly identify and resolve your app crashes 4x faster with Instabug. Know which line of code caused the crash along with network logs and detailed repro steps. 25,000+ developers trust and rank Instabug as the number one SDK for bug and crash reporting. Find out why and see more features by trying out Instabug for free here.",
+      "url": "https://try.instabug.com/crashes-alt?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q320-august",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Framework For Speedy and Scalable Development Of Android UI Tests",
+      "summary": "If you're struggling with UI testing, Nishant Soni shows how you can enhance UI test automation tools by using a Fluent design pattern to create easy to read, manageable tests that are fast to implement and will enable scalability.",
+      "url": "https://doordash.engineering/2020/08/19/speedy-and-scalable-development-of-android-mobile-ui-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Basic Coroutine Level 1",
+      "summary": "In this blog series, Tarun Sharma will discuss the concept of coroutines, from basic to advanced.",
+      "url": "https://proandroiddev.com/basic-coroutine-level-1-fd46c4bccd8f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Lint Framework — An Introduction",
+      "summary": "Saurabh Mishra creates a lint check using Android Lint Framework and incorporates a quick fix as well.",
+      "url": "https://proandroiddev.com/android-lint-framework-an-introduction-36139deedf8b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Codelabs for new Android game technologies",
+      "summary": "Google Developer Codelabs are guided, hands-on tutorials that walk you through the nuts and bolts of adding new features to your code. Google announced new game developer Codelabs for Play Asset Delivery and the Android Performance Tuner.",
+      "url": "https://medium.com/androiddevelopers/codelabs-for-new-android-game-technologies-486a847eb92e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SSID Connector - Compatibility Wrapper",
+      "summary": "In this second article in the series, Mark Allison looks at the specific problem that prompted this series: How to perform the connection to and disconnection from a specific Wifi SSID in a backwards compatible way.",
+      "url": "https://blog.stylingandroid.com/ssid-connector-compatibility-wrapper/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Vitals - When did my app start?",
+      "summary": "This blog series is focused on stability and performance monitoring of Android apps in production. Last week, Py wrote about using process importance to determine why an app was started, this week he looks at how to determine when an app starts.",
+      "url": "https://dev.to/pyricau/android-vitals-when-did-my-app-start-24p4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Comparing Three Dependency Injection Solutions",
+      "summary": "Adam McNeilly compares three different approaches to dependency injection: DIY, Koin and Dagger Hilt.",
+      "url": "https://androidessence.com/comparing-three-dependency-injection-solutions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Avoiding memory leaks when using Data Binding and View Binding",
+      "summary": "Anders Ullnæss describes how to track down and fix memory leaks that are due to Data and View Binding.",
+      "url": "https://medium.com/@Zredna/avoiding-memory-leaks-when-using-data-binding-and-view-binding-3b91d571c150",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Anti-patterns of automated software testing",
+      "summary": "Sometimes it’s easier to learn from ‘what not to do’ rather than from ‘what to do’. Anti-patterns represent common bad practices, code smells and pitfalls, in this case, when creating automated tests. You should learn them so that you can spot them.",
+      "url": "https://medium.com/swlh/anti-patterns-of-automated-software-testing-b396283a4cb6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using bytecode analysis to find unused dependencies",
+      "summary": "In this first of a series of posts, Tony Robalik discusses how the Dependency Analysis Gradle Plugin works to help maintain a healthy build for your Android, Java, and Kotlin projects.",
+      "url": "https://dev.to/autonomousapps/dependency-analysis-gradle-plugin-using-bytecode-analysis-to-find-unused-dependencies-509n",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Top 10 Health&Fitness App recruiting a Senior Dev",
+      "summary": "Join Fabulous: 🎖Top 10 Health&Fitness app, material design award winner, and nominated among Best Android Apps. If you really care about crafting a great experience that helps people change their lives, join us!",
+      "url": "https://blog.thefabulous.co/jobs-opening/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "At Doist, our mission is to inspire the workplace of the future by creating simple yet powerful productivity tools that promote a more fulfilling way to work and live. We're looking for a passionate Android developer who is excited to continue improving Todoist and Twist.",
+      "url": "https://doist.com/jobs/#senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer (Java/Kotlin)",
+      "summary": "We're looking for an Android Engineer (Java/Kotlin) in Berlin who will join our international tech team as soon as possible in creating one of the fastest growing companies in the heating market.",
+      "url": "https://www.thermondo.de/unternehmen/jobs/berlin-zentrale/position/240401/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "refreshVersions",
+      "summary": "The refreshVersions Gradle plugin brings the following benefits: Centralizes dependencies versions, shows available updates in seconds, allows applying the available updates with minimal effort and brings autocomplete for select dependencies (you can add yours too)",
+      "url": "https://github.com/jmfayard/refreshVersions",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new for Android game developers: August update",
+      "summary": "Welcome to our latest Android games update and the start of our #11WeeksOfAndroid week focused on games, media and 5G.",
+      "url": "https://android-developers.googleblog.com/2020/08/whats-new-for-android-game-developers.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Release Updates: ConstraintLayout 2.0.0",
+      "summary": "Google announced the stable release of ConstraintLayout 2.0 -- a long journey, but this version adds a very long list of capabilities to v1!",
+      "url": "https://androidstudio.googleblog.com/2020/08/constraintlayout-200.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ktor 1.4.0 now available!",
+      "summary": "Jetbrains announced the availability of Ktor 1.4.0. In addition to a few minor features, the release addresses a bunch of known problems and provides compatibility with Kotlin 1.4.",
+      "url": "https://blog.jetbrains.com/ktor/2020/08/18/ktor-1-4-0-now-available/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.4 Released with a Focus on Quality and Performance",
+      "summary": "Jetbrains has released Kotlin 1.4.0 with an effort to improving the performance and quality of Kotlin and its tooling.",
+      "url": "https://blog.jetbrains.com/kotlin/2020/08/kotlin-1-4-released-with-a-focus-on-quality-and-performance/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Study Guide Twitch",
+      "summary": "Over on Twitch, Adam McNeilly live-streamed building an Android Study Guide application. These videos are an archive of all the live streams in case you missed them in real-time.",
+      "url": "https://www.youtube.com/playlist?list=PLeJI6UYqZX0IppqVFXBleKoRgLExOC19T",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Media",
+      "summary": "In Android 11 Google released a bunch of new media features, including new media controls, playback resumption, and seamless transfer. They've also released updated APIs and libraries to make it easy for you, the developer, to build high-quality media apps.",
+      "url": "https://www.youtube.com/watch?v=fhii2K9o6ts",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Performance Tuner deep dive",
+      "summary": "In this video walk through some of the considerations you’ll be making as you integrate APT into your game and also be stepping through an example of how to interpret the results.",
+      "url": "https://www.youtube.com/watch?v=AO0O8HaqG-w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: The Game Changer",
+      "summary": "Romain was hosting all on his own for this conversation about game technology with Greg Hartrell, product manager for games on Play/Android, and Dan Galpin, developer advocate for games on Android.",
+      "url": "http://androidbackstage.blogspot.com/2020/08/episode-146-game-changer.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking Machine Learning with Hoi Lam",
+      "summary": "A chat with Hoi Lam who is a developer advocate for machine learning at Google about machine learning on Mobile. He speaks about the MLKit and Firebase offering and also goes through Tensorflow and what it has to offer, finally finishing off with talking about UX for Machine learning.",
+      "url": "https://anchor.fm/talkingwithapples/episodes/Talking-Machine-Learning-with-Hoi-Lam-eiaj7v",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Google Pay on Android: Integration Jam + Q&A",
+      "summary": "Are you building an app that collects payments for physical goods and services? Bring your app along and join us for a virtual Google Pay integration jam. We'll walk you through the process of integrating Google Pay into your app while answering your questions.",
+      "url": "https://goo.gle/31sYXi2",
+      "sponsored": false
+    }
+  ]
+}

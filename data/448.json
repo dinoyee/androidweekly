@@ -1,0 +1,238 @@
+{
+  "number": 448,
+  "date": "2021-01-10",
+  "href": "/issues/issue-448",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "當「Compat」函式庫也幫不上忙",
+      "summary": "Danny Preussler 探討為什麼應該避免抑制「NewApi」警告。",
+      "url": "https://proandroiddev.com/when-compat-libraries-do-not-save-you-dc55f16b4160",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "兩種程式碼審查",
+      "summary": "Aleksey Kladov 探討程式碼審查時應考量的取捨。",
+      "url": "https://matklad.github.io//2021/01/03/two-kinds-of-code-review.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我如何無心插柳做起 Podcast API 生意",
+      "summary": "我是 Podcast 搜尋引擎 Listen Notes 的創辦人 Wenbin，想和大家分享我經營 API 業務的歷程與背後的技術。如果你想開發 Podcast 應用程式，歡迎試試我們的 Podcast API :)",
+      "url": "https://www.listennotes.com/blog/how-i-accidentally-built-a-podcast-api-business-46/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 11 的泡泡通知與對話",
+      "summary": "Jenn Bailey 示範如何使用 Android 的 Bubbles 加入通知，並為 Direct Share 建立對話捷徑。",
+      "url": "https://www.raywenderlich.com/18503960-bubbles-conversations-in-android-11-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 動畫",
+      "summary": "Rasul Aghakishiyev 透過範例示範如何使用 Jetpack Compose 提供的 API，在應用程式中製作動畫。",
+      "url": "https://proandroiddev.com/animations-in-jetpack-compose-bbeaa886210e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何審查安全規則的程式碼",
+      "summary": "Rachel Myers 逐步說明如何審查 Firebase Security Rules，並提出具體有用的回饋。",
+      "url": "https://firebase.googleblog.com/2021/01/code-review-security-rules.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用與測試 Room Kotlin API",
+      "summary": "Florina Muntenescu 示範如何使用與測試 Room Kotlin API，並說明其內部運作方式。",
+      "url": "https://medium.com/androiddevelopers/using-and-testing-room-kotlin-apis-4d69438f9334",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "WorkManager 的 Kotlin API",
+      "summary": "Florina Muntenescu 以 WorkManager codelab 為基礎，介紹如何搭配協同程式使用 WorkManager。",
+      "url": "https://medium.com/androiddevelopers/workmanager-kotlin-apis-a0fb9dfbfeb6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "處理 RecyclerView 的點擊事件",
+      "summary": "在建立與使用 RecyclerView 的基礎系列第 3 篇中，Meghan Mehta 介紹如何處理點擊事件。",
+      "url": "https://medium.com/androiddevelopers/for-my-next-trick-i-will-write-about-onclick-45e0a6881c8a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我是如何加入 Google Developers Experts 計畫的",
+      "summary": "Angélica Oliveira 分享成為 Google Developer Expert 的過程，以及途中幫助她達成目標的幾個步驟。",
+      "url": "https://medium.com/google-developer-experts/how-i-joined-the-google-developers-experts-program-52428d2c2d06",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 使用自訂字型的 2 種最佳方式",
+      "summary": "Vlad Sonkin 深入介紹 Android 自訂字型，探討在 Android 專案中使用自訂字型的最佳做法。",
+      "url": "https://vladsonkin.com/2-best-ways-to-use-custom-fonts-in-android/?utm_source=feedly&utm_medium=rss&utm_campaign=2-best-ways-to-use-custom-fonts-in-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android 實作應用程式內更新",
+      "summary": "John Codeos 逐步示範如何用 Kotlin 在 Android 實作應用程式內更新（In-App Updates）。",
+      "url": "https://johncodeos.com/how-to-implement-in-app-updates-in-android-using-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 自訂側邊導覽抽屜",
+      "summary": "Amr Yousef 在使用 Jetpack Compose 時需要自訂側邊導覽抽屜，於是分享了實作方式。",
+      "url": "https://amryousef.me/side-drawer-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 學習計畫",
+      "summary": "Magda Miu 經常被問到該如何開始學 Android，或如何成為 Android 開發者，因此整理了一份學習資源清單。",
+      "url": "https://magdamiu.com/2021/01/09/android-learning-plan/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Kotlin Coroutines 時常犯的 7 個錯誤",
+      "summary": "Kotlin Coroutines 簡化了非同步與並行程式碼的撰寫方式。Lukas Lechner 整理出許多開發者在使用 Coroutines 時常犯的錯誤。",
+      "url": "https://www.lukaslechner.com/7-common-mistakes-you-might-be-making-when-using-kotlin-coroutines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OpenGL 學習資源",
+      "summary": "Rebecca Franks 花了幾年學習用 OpenGL 撰寫圖形程式，這裡分享她覺得實用的學習資源。",
+      "url": "https://riggaroo.dev/resources-for-learning-opengl-an-android-developers-guide/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "單元測試與並行處理",
+      "summary": "Stojan Anastasov 指出，測試 RxJava 程式碼時，無須將所有排程器換成 Trampoline，否則可能會漏掉並行問題。",
+      "url": "https://lordraydenmk.github.io/2021/unit-tests-and-concurrency/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 的難題",
+      "summary": "如果你一直難以理解 Gradle 的運作方式，Bruce Eckel 的文章提供了一些思考方向。",
+      "url": "https://www.bruceeckel.com/2021/01/02/the-problem-with-gradle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "GitHub Actions 使用技巧",
+      "summary": "Harsh Shandilya 介紹 Actions 的用途，也分享安全技巧，協助你保護工作流程，防範惡意 Action 作者與惡意 pull request。",
+      "url": "https://msfjarvis.dev/posts/github-actions-tips-tricks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "高階函式的用法、用途與注意事項",
+      "summary": "高階函式可接受函式作為參數，也可以傳回函式。本文以範例示範如何在 Kotlin 運用這個概念。",
+      "url": "https://www.funkymuse.dev/2020/12/high-order-functions-how-why-and-what.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "你將運用最新的 Android 與地圖技術，開發影響數百萬名使用者的指標性越野 GPS 應用程式。在 onX，我們每天都把對戶外的熱愛帶進工作，只為喚醒每個人心中的冒險家。",
+      "url": "https://onxmaps.clearcompany.com/careers/jobs/ae0d8949-37bd-2087-9f6c-b6121f156a66/apply?source=1467881-CS-39685",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深軟體工程師（Android）",
+      "summary": "BigSpring 正快速成長，徵求實力扎實的資深 Android 工程師，全面負責 Android 程式碼庫，與團隊一起開發並擴充行動應用程式。",
+      "url": "https://bigspring.io/careers/position?4123953003?gh_jid=4123953003",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "為支援持續成長的產品，我們徵求經驗豐富的 Android 工程師，熱衷於打造出色的使用者體驗、注重細節，並相信軟體能幫助使用者。",
+      "url": "https://jobs.lever.co/elevatelabs/50161a85-fc59-4c3b-9d77-a61b3541f7f2",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 React Native 工程師（行動開發）",
+      "summary": "你將負責設計並擴充新舊程式碼庫，針對新功能為 Axios 的產品與設計團隊提供技術建議與回饋，並運用業界在測試、無障礙與文件撰寫方面的最佳實務，協助團隊成員精進技能。",
+      "url": "https://grnh.se/b05898031us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "chip-8",
+      "summary": "以 Kotlin 撰寫的 Chip-8 模擬器。",
+      "url": "https://github.com/cbeust/chip-8",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "gifdecoder",
+      "summary": "100% 以 Kotlin 撰寫的 GIF 解碼器，附有對應的 Android Drawable。",
+      "url": "https://github.com/redwarp/gifdecoder",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "recompose",
+      "summary": "recompose 可將 Android 的 XML 版面配置轉換為使用 Jetpack Compose 的 Kotlin 程式碼。可在命令列執行、作為 IntelliJ 或 Android Studio 外掛程式，也可當作函式庫整合到自己的程式碼中。",
+      "url": "https://github.com/pocmo/recompose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "適用於 Microsoft Surface Duo 的 Figma 設計套件",
+      "summary": "Microsoft 發布適用於 Microsoft Surface Duo 的 Figma 設計套件 v0.1。",
+      "url": "https://devblogs.microsoft.com/surface-duo/figma-design-kit-preview/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Activity 生命週期完整指南",
+      "summary": "Vlad Sonkin 在這份實用指南中說明 Android Activity 生命週期的概念、理解它的重要性，以及正確用法。",
+      "url": "https://www.youtube.com/watch?v=qgnKr6-XbcY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "打造記帳應用程式：專案前置設定",
+      "summary": "本系列教學帶你使用現代 Android 架構元件，從零開始開發記帳應用程式。本集介紹如何在 Android Studio 完成專案前置設定。",
+      "url": "https://www.youtube.com/watch?v=2ECwPYq1Sl4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "掌握 Kotlin API 的可見性",
+      "summary": "設計函式庫時，應盡量縮小對外公開的 API 範圍。Márton Braun 在演講中介紹 Kotlin 提供的各種做法，幫助你精確控制可見性。",
+      "url": "https://www.youtube.com/watch?v=Efsj3VoIxVA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Eliza Camber 聊 Google Assistant",
+      "summary": "Peter-John 與 Eliza Camber 暢談 Google Assistant 和全新的 Actions Builder，也深入討論 Android 應用程式的自訂意圖等主題。",
+      "url": "https://anchor.fm/talkingwithapples/episodes/Talking-Google-Assistant-with-Eliza-Camber-eoipvl",
+      "sponsored": false
+    }
+  ]
+}

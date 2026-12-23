@@ -1,0 +1,203 @@
+{
+  "number": 698,
+  "date": "2025-10-26",
+  "href": "/issues/issue-698",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sweep 是 Android Studio 最好用的自動補全工具",
+      "summary": "Sweep 就像 Android Studio 版的 Cursor Tab。Sweep Tab 會參考你最近的編輯紀錄和 Kotlin 型別，建議符合當下情境的程式碼修改。Ramp、Amplitude 等公司的工程師都信賴 Sweep。",
+      "url": "https://sweep.dev/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetliner XR：在 Android 上開發空間應用程式",
+      "summary": "Charles Muchene 以 3D 噴射客機示範如何為 Android XR 空間應用程式製作原型。",
+      "url": "https://charlesmuchene.com/jetliner-xr",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play 訂閱按比例計費：開發者指南",
+      "summary": "Jaewoong Eum 說明 Google Play 的五種按比例計費模式，以及各模式對訂閱帳務與程式實作的實際影響。",
+      "url": "https://www.revenuecat.com/blog/engineering/google-proration/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Android Studio 最強 AI 👊",
+      "summary": "寫程式快 10 倍。只要告訴 Firebender 要建立什麼完整畫面、推出什麼功能或修正哪個錯誤，就能看它幫你完成。Tinder、Adobe、Instacart 等公司的頂尖 Android 團隊都已在實務中驗證過它。",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 LeakCanary 找出記憶體洩漏的根源",
+      "summary": "Pierre-Yves Ricau 說明如何運用 LeakCanary，循序找出造成 Android 記憶體洩漏的那個錯誤參照。",
+      "url": "https://engineering.block.xyz/blog/the-leakcanary-method",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Jetpack Compose 自訂 Material3 Snackbar 的顯示時間",
+      "summary": "Vamsi Vaddavalli 示範如何使用 Kotlin 的 select 運算式，突破 Short 和 Long 兩種選項的限制，精準控制 Snackbar 的顯示時間。",
+      "url": "https://proandroiddev.com/how-to-set-custom-duration-for-material3-snackbar-in-jetpack-compose-497fbc491f8b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Hilt 輔助注入：完整指南",
+      "summary": "Vamsi Vaddavalli 示範當透過注入取得的 ViewModel 需要執行階段資料時，如何使用輔助注入。",
+      "url": "https://proandroiddev.com/mastering-assisted-injection-in-hilt-a-complete-guide-d95037dd38b1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔔 KMP 通知：用共用 Kotlin 程式碼處理原生通知",
+      "summary": "KMP Bits 示範如何只寫少量原生程式碼，就能在共用 Kotlin 程式碼中完整管理 Android 和 iOS 通知。",
+      "url": "https://medium.com/@kmpbits/kmp-notifications-handling-native-notifications-in-shared-kotlin-f06fcb780d7a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "原生支援 Compose 的 CameraX 推出穩定版：Jetpack Compose 完整指南",
+      "summary": "Ioannis Anifantakis 探討新版 CameraX，示範如何用 CameraXViewfinder 和 camera-compose 建立相機介面。",
+      "url": "https://proandroiddev.com/goodbye-androidview-camerax-goes-full-compose-4d21ca234c4e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Jetpack Compose 介面更流暢的 3 個實用技巧",
+      "summary": "Yunho Lee 示範如何將繁重工作移出主執行緒，消除 Compose 畫面卡頓，並建議優先使用 ViewModel 協程，或採用 produceState 和 LaunchedEffect。",
+      "url": "https://proandroiddev.com/eliminating-jank-in-composables-3-practical-techniques-for-smooth-jetpack-compose-ui-6c66d4f7c4f4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 JUnit 寫 Kotlin 單元測試：JUnit 6 與 JUnit 5 後期版本的實用更新",
+      "summary": "Elena van Engelen - Maslova 介紹 JUnit 6 對 Kotlin 的支援改進，特別著重協程與型別可空性。",
+      "url": "https://proandroiddev.com/recent-junit-updates-for-kotlin-6e1161aaea7f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "運用 Dynamic App Links 強化 Android 深層連結",
+      "summary": "Ran Mor 介紹 Android 15 的 Dynamic App Links，說明如何設定深層連結的排除規則與參數，以及如何動態更新設定。",
+      "url": "https://android-developers.googleblog.com/2025/10/dynamic-app-links-elevating-your.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack XR SDK 將 Androidify 帶到 XR",
+      "summary": "Dereck Bridie 說明如何運用 Jetpack XR SDK 和自適應空間設計，為 Android XR 重新設計 Androidify。",
+      "url": "https://android-developers.googleblog.com/2025/10/bringing-androidify-to-xr-with-jetpack.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unity 與 Android XR 開發入門",
+      "summary": "Luke Hopkins 說明如何搭配 Vulkan 和官方 OpenXR 套件，設定 Unity 6 的 Android XR 開發環境。",
+      "url": "https://android-developers.googleblog.com/2025/10/getting-started-with-unity-and-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Unity 最佳化 Android XR 效能",
+      "summary": "Luke Hopkins 詳解注視點渲染、Vulkan 次取樣等 Unity 技巧，讓 Android XR 應用程式維持高效能。",
+      "url": "https://android-developers.googleblog.com/2025/10/optimizing-performance-for-android-xr.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用伺服器端 Firebase Remote Config 動態設定 Java 應用程式",
+      "summary": "Athira M 示範如何用 Firebase Remote Config 動態管理 Java 伺服器邏輯，無須重新部署。",
+      "url": "https://medium.com/firebase-developers/dynamic-configuration-in-java-using-server-side-firebase-remote-config-9d30a3c2e1a1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android XR 發布應用程式前要知道的 5 件事",
+      "summary": "Google 整理 Android XR 應用程式的必要發布步驟，協助開發者確保品質與相容性，並透過 Play Store 有效發行。",
+      "url": "https://android-developers.googleblog.com/2025/10/5-things-you-need-to-know-about.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的零成本抽象：行內函式與值類別",
+      "summary": "Ignacio Carrión 詳解 Kotlin 的行內函式與值類別如何以極低的執行階段負擔，讓程式碼更安全、執行更快。",
+      "url": "https://carrion.dev/en/posts/kotlin-inline-functions-value-classes/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "用 Google Play Apps Accelerator 帶動應用程式成長，立即申請",
+      "summary": "Google 推出為期 12 週的 Google Play 加速計畫，協助早期應用程式成長並有效獲利。",
+      "url": "https://android-developers.googleblog.com/2025/10/grow-your-app-with-google-play-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 2.2.21（還有 2.2.20！）有哪些新功能？",
+      "summary": "Kotlin 2.2.20 和修補版本 2.2.21 帶來許多新功能，一起來看看重點功能的實際樣貌。",
+      "url": "https://www.youtube.com/watch?v=QWpp5-LlTqA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Buck2 在 Meta 的單一程式碼庫中建置 Android 應用程式",
+      "summary": "本集 Pascal 與 Meta Android Developer Experience 團隊的 Iveta、Navid 和 Joshua 討論，哪些技術策略能讓 Meta 工程師在大規模開發下維持生產力。",
+      "url": "https://www.youtube.com/watch?v=LtPj9AxqHXc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Jetpack Compose 建立可點擊的動態 Span",
+      "summary": "Jov Mit 示範如何在 Jetpack Compose 建立可動態產生、供使用者點擊的文字區段。",
+      "url": "https://www.youtube.com/watch?v=j-ClFEWams8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "使用 Kotlin Flow 時常犯的錯誤 🥶",
+      "summary": "來看看使用 Kotlin Flow 時容易犯的一個錯誤。",
+      "url": "https://www.youtube.com/watch?v=6V1whcH_T3Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 與 KMP 中的狀態、動作與事件有何不同？",
+      "summary": "Philipp Lackner 說明狀態包裝型別，以及分別代表動作與事件的密封介面有何差異。",
+      "url": "https://www.youtube.com/watch?v=kzfVub-AJPs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android XR 焦點週",
+      "summary": "本週焦點帶你搶先了解如何為 Android XR 裝置開發應用程式。",
+      "url": "https://www.youtube.com/watch?v=rdhPfrj9vgU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android XR #AskAndroid",
+      "summary": "觀看 10 月 24 日（星期五）的 Android XR 直播問答。",
+      "url": "https://www.youtube.com/watch?v=VcP8Zz4J714",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "將 Androidify 帶到 XR",
+      "summary": "透過 Androidify XR 示範，學習如何為應用程式加入空間版面配置。",
+      "url": "https://www.youtube.com/watch?v=Yo_vSI0HgOs",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "number": 266,
+  "date": "2017-07-16",
+  "href": "/issues/issue-266",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Zen Android MVVM",
+      "summary": "This article by Cain Wong is a follow up to the Okuki library introduction from last week. It's about developing a clean architecture while staying sane.",
+      "url": "https://medium.com/@cainwong/zen-android-mvvm-160c26f3203c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Converting an App to Use Clean Architecture",
+      "summary": "In this article Joe Birch tells us about his journey moving an app with almost no architecture to a clean architecture.",
+      "url": "https://news.realm.io/news/converting-an-app-to-use-clean-architecture/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Make Widgets on Android",
+      "summary": "There are a lot blog posts about making apps - but rarely some about making widgets. This one explains the basics and tells you about the things to look out for and some caveats when developing a widget.",
+      "url": "https://tecsynt.com/blog/development/how-to-make-widgets-on-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating off Roboguice 3 - Part 1",
+      "summary": "A post by Mark Ng describing the motivation moving away from the retired Roboguice 3 library - be sure to checkout the second part as well.",
+      "url": "https://medium.com/@markchristopherng/migrating-off-roboguice-3-part-1-cee0875f6620",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating off Roboguice 3 - Part 2",
+      "summary": "Follow up post by Mark Ng where he compares different implementations in various DI frameworks.",
+      "url": "https://medium.com/@markchristopherng/migrating-off-roboguice-3-part-2-c06644d2d1ef",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ShimmerLayout",
+      "summary": "A post by Tamas Vegh describing his journey to create the shimmer layout library. Also checkout the repository in the code section.",
+      "url": "https://medium.com/supercharges-mobile-product-guide/shimmerlayout-26978ab53c28",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture Components - Looking at Lifecycles - Part 3",
+      "summary": "In this blog post, Rebecca Franks examines the new classes that were introduced to handle Lifecycle changes.",
+      "url": "https://riggaroo.co.za/android-architecture-components-looking-lifecycles-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 2 - Custom scopes, Component dependencies, Subcomponents",
+      "summary": "A more advanced Dagger 2 tutorial by Eugene Matsyuk.",
+      "url": "https://proandroiddev.com/dagger-2-part-ii-custom-scopes-component-dependencies-subcomponents-697c1fa1cfc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Assistant Trivia Game",
+      "summary": "Google open sourced a trivia game app for the Google Assistant, and now you get to see the design and logic that makes it all work using Actions on Google, the development platform for the Google Assistant.",
+      "url": "https://medium.com/@leonnicholls/google-assistant-trivia-game-742f38cae5de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Architecture Components: LiveData",
+      "summary": "In this series Mark Allison takes a look at the new architecture components and shows how we can benefit from them. In this second article he takes a look at LiveData.",
+      "url": "https://blog.stylingandroid.com/architecture-components-livedata/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "WebRTC for Android — Loopback P2P calls",
+      "summary": "Peer to Peer video calling is on the rage for sometime and now every app has audio/video calling inbuilt. This tutorial series is all about exploring the possibility of providing such feature in an easy and understandable manner for beginners.",
+      "url": "https://vivekc.xyz/peer-to-peer-video-calling-webrtc-for-android-4132fd0ac54",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin delegates in Android development - Part 2",
+      "summary": "This is the second part of a two part series by Fabio Collini that explains how to implement the delegate pattern in Kotlin.",
+      "url": "https://medium.com/@fabioCollini/kotlin-delegates-in-android-development-part-2-2c15c11ff438",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android O: Phone Number Verification With SMS Tokens",
+      "summary": "In this tutorial, you'll learn about the cool new SMS token feature in Android O. You'll learn how to generate an app-specific token that will fire up a pending intent when the device first receives a message containing that token so as to verify the phone number.",
+      "url": "https://code.tutsplus.com/tutorials/android-o-phone-number-verification-with-sms-token--cms-29141",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "FSM on Android: how to reach app modularity?",
+      "summary": "In this article by Romain Rochegude you'll learn to implement a finite state machine to structure your app.",
+      "url": "https://medium.com/@romain.rochegude/fsm-on-android-how-to-reach-app-modularity-f62d0a0054a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Knowledge boost for junior Android developers - Part I",
+      "summary": "This is a blog post dedicated to beginners to avoid certain pitfalls and get you up to speed. Even if you're an advanced Android developer there might be something in the list that you don't know.",
+      "url": "https://medium.com/@ffvanderlaan/knowledge-boost-for-junior-android-developers-part-i-b3250fe4b622",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin can’t choose",
+      "summary": "Nice article by Benjamin Monjoie about a Kotlin language quirk regarding lambdas.",
+      "url": "https://medium.com/@xzan/kotlin-cant-choose-6ef1fe8d5bcd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android O, N and below component lifecycles and background tasks",
+      "summary": "With Android O changes are coming how you start background tasks. One of the main differences is that a Started Service that does not have a persistent notification won’t be allowed to run in the background when the Activity goes away. In this post you'll learn how to implement background tasks the right way in Android O.",
+      "url": "https://developerlife.com/2017/07/10/android-o-n-and-below-component-lifecycles-and-background-tasks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using ResultReceiver to communicate with IntentService",
+      "summary": "In this post by Bakhtar Sobat you'll learn how to use ResultReceiver to get results from an IntentService. An IntentService is a base class for services that handles asynchronous requests (expressed as Intents) on demand. It's a common pattern to offload work from the main thread - but passing data around can be a bit tedious.",
+      "url": "https://proandroiddev.com/intentservice-and-resultreceiver-70de71e5e40a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Interview Questions",
+      "summary": "So - you want to land your dream job as an Android developer then you should take a look at these questions. I admit many of them are knitpicking niche topics and probably (to stand an interview) you must not now everything - but it's a great compilation anyways.",
+      "url": "https://github.com/MindorksOpenSource/android-interview-questions",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Spread your Android Dev job offer to thousands of Android Devs",
+      "summary": "With a job posting in Android Weekly, you will reach more than 57000 Android developers around the world. Spread your job offer in Android Weekly today.",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DropDownView",
+      "summary": "A simple drop down view with built-in animations.",
+      "url": "https://github.com/AnthonyFermin/DropDownView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxIdler",
+      "summary": "An IdlingResource for Espresso which wraps an RxJava Scheduler.",
+      "url": "https://github.com/square/RxIdler",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "whorlwind",
+      "summary": "A reactive wrapper around Android's fingerprint API that handles encrypting/decrypting sensitive data using a fingerprint.",
+      "url": "https://github.com/square/whorlwind",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "adbons",
+      "summary": "A wrapper for the Android adb tool. It's just adb on steroids.",
+      "url": "https://github.com/dbaelz/adbons",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ShimmerLayout",
+      "summary": "Memory efficient shimmering effect for Android applications by Supercharge.",
+      "url": "https://github.com/team-supercharge/ShimmerLayout",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Learning Kotlin – Properties a first class language feature",
+      "summary": "In this mini Fragment, KG talks about his journey learning Kotlin as a newby.",
+      "url": "http://fragmentedpodcast.com/episodes/89/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Intro to Android Architecture Components — 20 July",
+      "summary": "Join us Google Developer Experts Rebecca Franks, Alex Koller and Dario Mungoi as they take you through the new Android Architecture Components introduced during Google I/O 2017.",
+      "url": "https://medium.com/@riggaroo/google-developers-africa-experts-on-air-intro-to-android-architecture-components-20-july-3aba471f1c04",
+      "sponsored": false
+    }
+  ]
+}

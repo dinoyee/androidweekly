@@ -1,0 +1,224 @@
+{
+  "number": 502,
+  "date": "2022-01-23",
+  "href": "/issues/issue-502",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fixing simpleperf broken records",
+      "summary": "Pierre-Yves Ricau shows how to fix simpleperf traces which are otherwise unusable!",
+      "url": "https://py.hashnode.dev/fixing-simpleperf-broken-records",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Customizing the Compose Chat SDK with ChatTheme",
+      "summary": "Learn how to customize your app's colors, shapes, and typography using Stream's Compose ChatTheme component.",
+      "url": "https://getstream.io/blog/compose-chat-chattheme/?utm_source=AndroidWeekly&utm_medium=Newsletter_Content_Ad&utm_content=Developer&utm_campaign=AndroidWeekly_Jan2022_ChatTheme",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Non-fatal crashes: the crash rate that matters",
+      "summary": "Bevan Steele makes the case for monitoring the silent crashes in your app.",
+      "url": "https://www.rockandnull.com/crashlytics-non-fatal/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Tale of Two Composable Default Text Sizes",
+      "summary": "Rebecca Stockbridge shares some font default differences she found between Text and ClickableText composables.",
+      "url": "https://www.rstockbridge.dev/2022-01-18-compose-default-text-sizes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building Mobile Apps at Scale - free ebook",
+      "summary": "140+ pages of insights on building for mobile at scale, sourced from teams at Google, Uber, Amazon, and more. Download a free copy!",
+      "url": "https://www.bitrise.io/downloads/scaling-mobile-apps-ebook?utm_source=sponsorship&utm_medium=cpc&utm_campaign=androidweekly_2022Q1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Remember, Remember, Jetpack Compose",
+      "summary": "This article focuses on one particular, easily misused part of Jetpack Compose… the remember() function.",
+      "url": "https://colintheshots.com/blog/2022/01/12/remember-remember-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App widgets in Android with Glance",
+      "summary": "Husayn Hakeem goes over the basics of building an app widget with Glance and explores the key features it offers.",
+      "url": "https://proandroiddev.com/building-app-widgets-with-glance-8278cb455afa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introduction to Jetpack DataStore",
+      "summary": "In this blog post, Simona Stojanovic takes a closer look at DataStore — how it works, what implementations it provides, and their individual use cases.",
+      "url": "https://medium.com/androiddevelopers/introduction-to-jetpack-datastore-3dc8d74139e7?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetnews for every screen",
+      "summary": "Alex Vanyo takes you through the design and development process for updating the Jetnews sample app to enhance its behavior across all mobile devices, both big and small.",
+      "url": "https://medium.com/androiddevelopers/jetnews-for-every-screen-4d8e7927752?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Authenticating on Android with the AppAuth Library",
+      "summary": "Paul Ruiz shares a guide on how you can update your apps with the AppAuth library for authenticating and authorizing your Android users.",
+      "url": "https://medium.com/androiddevelopers/authenticating-on-android-with-the-appauth-library-7bea226555d5?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Idea to Game in 24 hours with Firebase",
+      "summary": "Michael Bleigh shares how he went from idea to playable word game within 24 hours using Firebase.",
+      "url": "https://medium.com/firebase-developers/pictle-idea-to-game-in-24-hours-with-firebase-a18e0da8475f?source=rss----8e8b7dc6774d---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Choosing the Right Transitions",
+      "summary": "A short analysis on how to make interfaces feel \"fancy\" with animated transitions.",
+      "url": "https://material.io/blog/motion-research-container-transform",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose WindowState preview",
+      "summary": "Kristen announce the release of WindowState, a new utility library to simplify the logic required to enhance your apps for large screens and foldables.",
+      "url": "https://devblogs.microsoft.com/surface-duo/jetpack-compose-windowstate-preview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Automate library publishing with GitHub Actions",
+      "summary": "Let GitHub Actions work for you with just a click and you just chill with this post from Shreyas Patil.",
+      "url": "https://blog.shreyaspatil.dev/automate-library-publishing-to-maven-central-with-github-actions-workflow-dispatch",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose for Wear: CurvedRow() and CurvedText()",
+      "summary": "Mark Murphy demonstrates Compose for Wear's support for having content curve to match the edges of a round Wear OS device.",
+      "url": "https://commonsware.com/blog/2022/01/17/compose-wear-curvedrow-curvedtext.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Becoming a Better Writer in Tech",
+      "summary": "Writing is an increasingly important skill for engineering leaders. Gergely Orosz shares tactics for being more clear, more frequent, and more confident in your writing.",
+      "url": "https://blog.pragmaticengineer.com/becoming-a-better-writer-in-tech/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Disabling mapping file uploads with Crashlytics",
+      "summary": "Zarah Dominguez writes a quick post on how to prevent the Crashlytics plugin from uploading the mapping file for your app, and why you would want that.",
+      "url": "https://zarah.dev/2022/01/18/crashlytics-deobfuscate.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Develop a Password Strength Calculator Application for Android",
+      "summary": "Sylvain Saurel shares the steps to build a password strength calculator for Android.",
+      "url": "https://www.ssaurel.com/blog/develop-a-password-strength-calculator-application-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigating in Compose: Criteria",
+      "summary": "Mark Murphy shares some criteria to consider when choosing a navigation library for your Compose-based app.",
+      "url": "https://commonsware.com/blog/2022/01/22/navigating-compose-criteria.html",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer (Remote in US) (Chicago / Salt Lake City / US)",
+      "summary": "Seeking Android Engineer with 2-3+ years of experience to join our product development team and contribute towards the end-to-end development, operation, and future evolution of our Android app. Our product currently enjoys great reviews, and the Android app has over 140,000 installs.",
+      "url": "https://grnh.se/627fee671us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer (Remote)",
+      "summary": "Our HQ is located in Washington, DC but you can work anywhere! Our company has committed to offer both in-person positions at our HQ as well as fully-remote positions anywhere in the US. We're looking for an Android Software Engineer to help create the best Android real estate investor experience.",
+      "url": "https://jobs.lever.co/fundrise/4870436b-f123-465d-a94b-1256104ea799",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer (Remote)",
+      "summary": "Social Mobile builds GMS certified Android devices and the software to go along with those devices. Join us in writing the SDKs, system-level components and apps utilizing Kotlin, Coroutines, Service connections, Reflection, and oftentimes requiring insight into AOSP to figure out the solution.",
+      "url": "https://socialmobile.bamboohr.com/jobs/view.php?id=42&source=aWQ9MTU%3D",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer (Remote, Europe)",
+      "summary": "You’ll team up with four world-class Android engineers and take over full responsibility for our Android app. You’ll work on all parts of the Android app and make outdoor adventures easily accessible to our users.",
+      "url": "https://www.komoot.com/jobs/EBFDAAA6FF/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DrawBox",
+      "summary": "DrawBox is a multi-purpose tool to draw anything on canvas, written completely on jetpack compose",
+      "url": "https://github.com/akshay2211/DrawBox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Chassis",
+      "summary": "A lightweight Kotlin library for a form state management and field validation.",
+      "url": "https://github.com/boguszpawlowski/Chassis",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WindowState",
+      "summary": "WindowState is a component for Jetpack Compose that helps you easily get details about the window state of the dual-screen, foldable and large screen devices, using the Google Jetpack WindowManager library",
+      "url": "https://github.com/microsoft/surface-duo-compose-sdk/tree/main/WindowState",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin KODERS 2021",
+      "summary": "A playlist of all the presentations from Kotlin Koders 2021 conference.",
+      "url": "https://www.youtube.com/playlist?list=PLCSWhEBMYD8r_kt21Xq99fSxoTuh8fU-Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to add documents to your Kotlin API using KDoc and Dokka?",
+      "summary": "In this video, you will learn how to add documents to your Kotlin API using KDoc and how to export them using Dokka.",
+      "url": "https://www.youtube.com/watch?v=GesMbOt5hIo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to DataStore",
+      "summary": "See how DataStore works, what implementation it provides, the individual use cases, and more with Simona Stojanovic.",
+      "url": "https://www.youtube.com/watch?v=mdQjuZbLv9Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TalkBack - Accessibility on Android",
+      "summary": "In this episode, learn about TalkBack, the Google screen reader, and how you can use it to improve the Accessibility of your app.",
+      "url": "https://www.youtube.com/watch?v=_1yRVwhEv5I",
+      "sponsored": false
+    }
+  ]
+}

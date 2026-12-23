@@ -1,0 +1,196 @@
+{
+  "number": 435,
+  "date": "2020-10-11",
+  "href": "/issues/issue-435",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Sharesheet：老功能也有新招",
+      "summary": "Vlad Sonkin 探討 Android 分享面板的最新變更，並介紹幾個新技巧。",
+      "url": "https://vladsonkin.com/android-sharesheet-old-dog-new-tricks/?utm_source=feedly&utm_medium=rss&utm_campaign=android-sharesheet-old-dog-new-tricks",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "善用預設引數",
+      "summary": "預設引數簡短易用，能省下實作函式多載所需的樣板程式碼。Florina Muntenescu 帶你瞭解預設引數的底層運作方式。",
+      "url": "https://medium.com/androiddevelopers/dont-argue-with-default-arguments-2245b2c752c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kobiton 的 ITA 向不穩定的測試宣戰",
+      "summary": "告別「NoSuchElement」例外，迎接 Intelligent Test Automation。Appium Anywhere 結合機器學習與能自動修復的腳本引擎，解決測試腳本容易失效、結果不穩定的問題，讓同一份腳本輕鬆沿用到不同廠牌的裝置。立即瞭解詳情！",
+      "url": "https://kobiton.com/intelligent-test-automation/?utm_campaign=ita-android-weekly&utm_source=android-weekly&utm_medium=email&utm_content=flaky-tests",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 Kotlin Coroutines 重點整理",
+      "summary": "Roman Kamyshnikov 精簡整理多篇文章與多場演講，歸納在 Android 上使用 Kotlin Coroutines 的重點。",
+      "url": "https://medium.com/swlh/kotlin-coroutines-in-android-summary-1ed3048f11c3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 如何在底層實作 lambda",
+      "summary": "Yawei 從位元組碼層級探討 Kotlin 如何實作與最佳化 lambda 運算式。",
+      "url": "https://medium.com/@yangweigbh/how-kotlin-optimize-lambda-under-the-hood-3f7eb286736c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 Model-View-Intent 與單元測試",
+      "summary": "Adam Hurwitz 示範 Model-View-Intent（MVI）模式本身如何支援測試，讓開發者能遵循測試驅動開發（TDD）的最佳實務。",
+      "url": "https://proandroiddev.com/android-model-view-intent-with-unit-tests-260e9a0cdd64",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 Kotlin Flow 處理非同步資料流",
+      "summary": "Gaurav Goyal 探討 Kotlin Flow 的優點與使用情境。",
+      "url": "https://medium.com/android-microsoft/kotlin-flow-in-android-process-asynchronous-stream-8ece82e857df",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 suspend 在編譯時期追蹤副作用",
+      "summary": "Jorge Castillo 探討如何將 suspend 視為 Kotlin 標準函式庫的一種機制，用來在編譯時期標示與追蹤副作用。",
+      "url": "https://jorgecastillo.dev/tracking-side-effects-with-suspend",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 與 Android Paging Library 建立無限捲動清單",
+      "summary": "Harun Wangereka 製作簡易的仿 Reddit 應用程式，示範如何用 Paging 3.0 與 Room 逐頁載入資料，形成可無限捲動的清單。",
+      "url": "https://www.raywenderlich.com/12244218-paging-library-for-android-with-kotlin-creating-infinite-lists",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 GitHub Actions 中透過 Gradle 存取 Android 應用程式的機密資料",
+      "summary": "開源專案常需使用 API 金鑰、驗證權杖等不應寫入原始碼的機密資料。Jake Lee 示範透過 GitHub Actions 建置時該如何處理。",
+      "url": "https://blog.jakelee.co.uk/accessing-android-app-secret-from-github-actions-using-gradle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 GitHub Actions 自動化發布流程",
+      "summary": "Rebecca Franks 分享她如何用 GitHub Actions，盡可能將應用程式的發布流程自動化。",
+      "url": "https://riggaroo.dev/using-github-actions-to-automate-our-release-process/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 生物辨識驗證（第 2 部分）",
+      "summary": "Isai Damier 在第 2 部分介紹如何設計程式碼，以處理生物辨識驗證的各個面向。",
+      "url": "https://medium.com/androiddevelopers/biometric-authentication-on-android-part-2-bc4d0dae9863",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 生物辨識驗證（第 1 部分）",
+      "summary": "Isai Damier 說明如何在有無加密的情況下呼叫 BiometricPrompt，並比較每次使用都須驗證的加密金鑰，以及驗證後可在時限內使用的加密金鑰。",
+      "url": "https://medium.com/androiddevelopers/biometric-authentication-on-android-part-1-264523bce85d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用書籤輕鬆瀏覽程式碼",
+      "summary": "Zarah Dominguez 發現，熟悉新專案時，沿著資料流查找程式碼是一大挑戰。她示範如何設定書籤並用它們跳轉到相關位置。",
+      "url": "https://zarah.dev/2020/10/03/as-bookmarks.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "把委派交給 Kotlin",
+      "summary": "Murat Yener 示範 Kotlin 如何透過類別委派與屬性委派簡化實作，並介紹 Kotlin 內建的委派物件。",
+      "url": "https://medium.com/androiddevelopers/delegating-delegates-to-kotlin-ee0a0b21c52b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用現代做法實作啟動畫面",
+      "summary": "Brian Gardner 更新了先前介紹如何為應用程式加入啟動畫面的文章，補上較新的實作方式。",
+      "url": "https://www.bignerdranch.com/blog/an-updated-look-at-launching-a-splash-screen/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自由接案",
+      "summary": "Mark Allison 分享擔任接案開發者的經驗與心得，幫助你判斷這條路是否適合自己。",
+      "url": "https://blog.stylingandroid.com/freelancing/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KtRssReader",
+      "summary": "KtRssReader 是用來在 Android 上解析 RSS 資訊來源的 Kotlin 函式庫。",
+      "url": "https://github.com/ivanisidrowu/KtRssReader",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Orchestra",
+      "summary": "Orchestra 是一組讓 Android 自訂 View 能與 Jetpack Compose 搭配使用的函式庫。",
+      "url": "https://github.com/skydoves/Orchestra",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 與 IntelliJ Kotlin Plugin 的新發布週期",
+      "summary": "JetBrains 宣布 Kotlin 1.X 將每六個月發布一次，依預定日期推出，不以特定功能完成與否決定發布時間。",
+      "url": "https://blog.jetbrains.com/kotlin/2020/10/new-release-cadence-for-kotlin-and-the-intellij-kotlin-plugin/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 發展藍圖",
+      "summary": "JetBrains 分享 Kotlin 未來六個月的發展規劃。",
+      "url": "https://kotlinlang.org/roadmap.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "kotlinx.serialization 1.0 正式推出",
+      "summary": "JetBrains 推出跨平台序列化函式庫 kotlinx.serialization 1.0。",
+      "url": "https://blog.jetbrains.com/kotlin/2020/10/kotlinx-serialization-1-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Remote Config 改進應用程式版本篩選功能",
+      "summary": "Firebase 為 Remote Config 的應用程式版本篩選帶來兩項改進：新增依語意化版本號篩選的功能，並改善 iOS 版本號的篩選方式。",
+      "url": "https://firebase.googleblog.com/2020/10/improved-version-targeting-in-remote.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Assistant Developer Day 2020 (GADD)",
+      "summary": "Google Assistant Developer Day（GADD）播放清單收錄最新產品公告、功能與工具介紹，還有 Google Assistant 開發者關係團隊回答大家的提問。",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsILpqBa1Xpzr3EkMdkMRsi6T",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "無伺服器程式設計",
+      "summary": "Kaushik 與 Donn 在第 200 集暢談無伺服器程式設計。🎉 恭喜節目達成 200 集里程碑！🎉",
+      "url": "https://fragmentedpodcast.com/episodes/200/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Google Assistant 與 App Actions 擴充 Android 應用程式",
+      "summary": "開發者可透過 App Actions 將 Google Assistant 整合到 Android 應用程式。Dan Myers 說明 App Actions 的核心概念與實作步驟。",
+      "url": "https://www.youtube.com/watch?v=fV54rTntWX4&feature=emb_title",
+      "sponsored": false
+    }
+  ]
+}

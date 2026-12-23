@@ -1,0 +1,245 @@
+{
+  "number": 484,
+  "date": "2021-09-19",
+  "href": "/issues/issue-484",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 使用 Realm Database",
+      "summary": "Rodrigo Guerrero 示範如何在 Android 使用 Realm 資料庫保存資料，從將 Realm 加入應用程式到使用它的各項功能。",
+      "url": "https://www.raywenderlich.com/25768145-realm-database-on-android-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 ViewModel 與框架層的依賴解耦",
+      "summary": "Shreyas Sharad Patil 探討在 Android 中使用 ViewModel 的良好實務。",
+      "url": "https://blog.shreyaspatil.dev/dont-let-viewmodel-knew-about-framework-level-dependencies",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "測試混用 XML 與 Jetpack Compose 的應用程式",
+      "summary": "Annyce Davis 示範如何測試 UI 同時使用 XML 與 Jetpack Compose 的應用程式。",
+      "url": "https://adavis.info/2021/09/testing-hybrid-jetpack-compose-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓應用程式跑得順，讓使用者用得開心",
+      "summary": "應用程式出狀況時，你可能得猜使用者會怎麼填客服單。Sentry 提供行動應用程式發生錯誤或效能下降時的詳細資訊，讓你直接掌握狀況。新使用者輸入優惠碼 ANDROIDWEEKLY，即可免費使用 1 個月。",
+      "url": "https://docs.sentry.io/platforms/android?utm_medium=paid-newsletter&utm_source=android-weekly&utm_campaign=mobile-sept-19&utm_content=docs",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中讓頂端應用程式列隨捲動浮起",
+      "summary": "Jetpack Compose 的頂端應用程式列沒有內建 liftOnScroll 功能，Matthew Dolan 示範如何自行實作。",
+      "url": "https://appmattus.medium.com/lift-on-scroll-in-jetpack-compose-ccd05170ea83",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Compose 擷取調色盤",
+      "summary": "Thomas Künneth 介紹較少人知道的 Jetpack 函式庫 Palette，可從 android.graphics.Bitmap 擷取代表色。",
+      "url": "https://dev.to/tkuenneth/composing-palettes-4pec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Effective Kotlin：清除不再需要的物件參照",
+      "summary": "Marcin Moskała 說明如何清除不再使用的物件參照。",
+      "url": "https://kt.academy/article/ek-object-references",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 12 的精確鬧鐘改進",
+      "summary": "Nav Singh 介紹 Android 12 對精確鬧鐘的改進。",
+      "url": "https://proandroiddev.com/exact-alarm-improvements-android12-65217094e5fa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Jetpack Compose 的 Swipeable 與 NestedScroll 修飾符",
+      "summary": "Material 元件很實用，但有時你想要的 UI 在外觀、樣式或行為上，和平台預設的略有不同。Angelo Marchesin 分享一個實例。",
+      "url": "https://proandroiddev.com/how-to-master-swipeable-and-nestedscroll-modifiers-in-compose-bb0635d6a760",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解 Advent of Code 謎題：集合運算",
+      "summary": "Anton Arhipov 介紹幾個實用的 Kotlin 函式，讓集合運算變得簡單。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/09/idiomatic-kotlin-set-operations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 12 使用 WorkManager",
+      "summary": "Caren Chang 介紹已推出穩定版的 WorkManager 2.6，現在可以讓 Worker 在任一指定的程序中執行。",
+      "url": "https://medium.com/androiddevelopers/using-workmanager-on-android-12-f7d483ca0ecb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "控制 TextView 的最小寬度",
+      "summary": "Vasya Drobushkov 說明以程式碼設定 TextView 最小寬度時要注意的一個細節。",
+      "url": "https://krossovochkin.com/posts/2021_09_14_controlling_textview_minwidth/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 TalkBack 的角度檢視畫面",
+      "summary": "Zarah Dominguez 說明應用程式的無障礙支援出問題時，該如何處理。",
+      "url": "https://zarah.dev/2021/09/13/debugging-accessibility.html",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Noto Home",
+      "summary": "Noto 是一套高品質字型，提供無襯線、襯線、等寬等風格，以及多種字重與字寬。Noto 適合用於跨語言溝通，涵蓋超過 1,000 種語言與 150 多種書寫系統，讓排版兼顧和諧、美感與各語言的排印規範。",
+      "url": "https://fonts.google.com/noto",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "調整焦點",
+      "summary": "具包容性的影像如何讓原本為部分人設計的產品，成為適合所有人的產品。",
+      "url": "https://material.io/blog/inclusive-imagery-at-google",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 軟體工程師",
+      "summary": "GoPro 的 Android 軟體工程師負責開發、實作及測試 Android 裝置上的軟體。這些裝置是串連相機、雲端服務、手機與使用者的生態系之一環。",
+      "url": "https://grnh.se/d351edd81us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（Java/Kotlin）",
+      "summary": "我們正在柏林招募能儘快到職的資深 Android 工程師（Java/Kotlin）。歡迎加入國際技術團隊，共同打造供暖市場成長最快的公司之一。",
+      "url": "https://www.thermondo.de/unternehmen/jobs/berlin-zentrale/position/449931/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "初階、資深及帶隊 iOS／Android 開發者與工程經理",
+      "summary": "我們是以行動服務為優先的銀行／金融科技公司，每天服務數百萬名消費者，擁有 200+ 名原生行動應用程式開發者。我們使用 Kotlin、Coroutines 和 Google 最新的技術開發應用程式，正在招募 40+ 名各職級的開發者與經理。",
+      "url": "https://www.capitalonecareers.com/job/mclean/senior-android-engineer/1732/19714078",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "B 輪新創 Persona 招募 Android 工程師",
+      "summary": "Persona 致力於讓網路更安全、更有人情味，已獲 Index、First Round 與 Coatue 投資 $67M。你將協助帶領 Persona 的 Android SDK 開發，供 Instacart、Robinhood、SimpleHealth、Coursera、Doordash 等客戶使用。",
+      "url": "https://webflow.withpersona.com/careers-mobile-engineering",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Quantitizer",
+      "summary": "可高度自訂的 Android 數量增減元件。",
+      "url": "https://github.com/kojofosu/Quantitizer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TravelPlanner",
+      "summary": "這個範例應用程式使用 SlidingPaneLayout 適應雙螢幕與摺疊裝置，並用 Jetpack Room 儲存資料。",
+      "url": "https://github.com/microsoft/surface-duo-window-manager-samples/tree/main/TravelPlanner",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "waves-timer-animation",
+      "summary": "以 Jetpack Compose 製作、讓人放鬆的波浪動畫。",
+      "url": "https://github.com/manueldidonna/waves-timer-animation",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Gamebaaz",
+      "summary": "透過完整的 Android 應用程式與後端 API，展現 Kotlin 能力的全端應用程式。",
+      "url": "https://github.com/sarnavakonar/Gamebaaz",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "workflow-kotlin",
+      "summary": "這個 Swift 與 Kotlin 函式庫可用來建立可組合的狀態機，以及由這些狀態機驅動的 UI。",
+      "url": "https://github.com/square/workflow-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Wear OS Jetpack 函式庫推出穩定版",
+      "summary": "多個 Wear OS 函式庫已移植到 Jetpack。",
+      "url": "https://android-developers.googleblog.com/2021/09/wear-os-jetpack-libraries-now-in-stable.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 2021 年度線上盛會：2021 年 10 月 19 日",
+      "summary": "一窺 Kotlin 的未來，了解 Kotlin 如何幫你把想法化為可執行的程式碼。你將聽到 Kotlin 團隊分享最新進展，以及整個 Kotlin 生態系的消息。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/09/kotlin-2021-premier-online-event/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "提升效能，打造優質應用程式",
+      "summary": "打造高效能應用程式的過程並不總是那麼直接。本文從幾個主要面向拆解應用程式效能。",
+      "url": "https://android-developers.googleblog.com/2021/09/app-performance-to-drive-app-excellence.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "將權限自動重設功能擴及數十億部裝置",
+      "summary": "以 Android 11（API level 30）以上版本為目標的應用程式，若一段時間未使用，系統就會自動撤銷其權限。現在，使用者也能為目標 API level 介於 23 至 29 的應用程式手動啟用這項功能。",
+      "url": "https://android-developers.googleblog.com/2021/09/making-permissions-auto-reset-available.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Hilt 擴充功能",
+      "summary": "Daniel Santiago 概覽 Hilt 擴充功能，介紹如何產生程式碼、實際案例，以及 Hilt Extension Annotations 等主題。",
+      "url": "https://www.youtube.com/watch?v=53higH5LIBs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "讓 Android 應用程式支援 Google Assistant（Assistant on Air）",
+      "summary": "Eliza Camberogiannis 在本集探討如何擴充 Android 應用程式，讓使用者能透過 Google Assistant 操作。",
+      "url": "https://www.youtube.com/watch?v=pIiO-nPC7kI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking Kotlin：如何教 Coroutines",
+      "summary": "這部影片邀請 Kotlin 與 Android 領域的 Google Developer Expert Mohit Sarveiya，暢談 Coroutines 的各個面向。",
+      "url": "https://www.youtube.com/watch?v=VlQoEi5q26U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：Lottie",
+      "summary": "Chet、Romain 和 Tor 邀請 Tonal 的 Gabriel Peal 一起聊聊。他因參與 Mavericks、Lottie 等專案，為 Android 社群做出貢獻而廣為人知。",
+      "url": "https://adbackstage.libsyn.com/episode-175-lottie",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 無障礙設計：EditText",
+      "summary": "本集介紹如何改善 Android 應用程式文字輸入框的無障礙體驗，讓所有使用者都更容易操作。",
+      "url": "https://www.youtube.com/watch?v=Pjzjs3kB0JA",
+      "sponsored": false
+    }
+  ]
+}

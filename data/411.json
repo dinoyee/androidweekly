@@ -1,0 +1,196 @@
+{
+  "number": 411,
+  "date": "2020-04-26",
+  "href": "/issues/issue-411",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "該不該用 Mock？這是個問題",
+      "summary": "Vasiliy Zukanov 試著為「在單元測試中使用 Mock 究竟是好是壞？」給出明確的答案。",
+      "url": "https://www.techyourchance.com/mocks-in-unit-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自動更新 Android 版本代碼的簡單做法",
+      "summary": "Bevan Steele 示範如何用 Gradle 輕鬆更新 App 的版本代碼。",
+      "url": "https://www.rockandnull.com/update-app-version-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Bitrise 加快 Android App 的建置與維運",
+      "summary": "從 Android 專屬方案到完整的跨平台支援，Bitrise 用單一、易用的服務簡化你的開發流程。無論你使用 Kotlin、React Native 或其他框架，都能用上 Bitrise。立即註冊免費試用！",
+      "url": "https://www.bitrise.io/features/android-features?utm_source=sponsorship_newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweeklyQ22020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 支援 Dagger 程式碼導覽",
+      "summary": "Manuel Vivo 介紹最新版 Android Studio 4.1 新增的編輯器邊欄圖示，讓你輕鬆在相依物件的提供端與使用端、元件、子元件及模組等 Dagger 程式碼之間跳轉。透過 Find usages 也能查到相同資訊。",
+      "url": "https://medium.com/androiddevelopers/dagger-navigation-support-in-android-studio-49aa5d149ec9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 在 Android 上打造 WhatsApp 仿作",
+      "summary": "本教學帶你用 Kotlin 做出可實際運作的 WhatsApp 仿作。過去開發通訊 App 並不容易，跟著教學，約 20 分鐘就能讓聊天功能跑起來。",
+      "url": "https://getstream.io/blog/build-whatsapp-clone/?utm_campaign=android_weekly&utm_medium=promoted_newsletter&utm_source=androidweekly_promoted",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 裝置畫面鏡像與錄影",
+      "summary": "將 Android 實機畫面鏡像投放到電腦並錄影並不容易，卻是開發者值得掌握的技能。Sam Edwards 分享他使用的工具。",
+      "url": "https://handstandsam.com/2020/04/25/android-device-mirroring-and-recording/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "試著用彙總操作將元素轉成 Map",
+      "summary": "Marcin Moskala 示範如何使用 Kotlin 的彙總操作，讓資料在 List 與 Map 之間相互轉換。",
+      "url": "https://blog.kotlin-academy.com/item-consider-aggregating-elements-to-map-a5a35a7b6c61",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Wealthfront 的 Android App 模組化：第 3 篇",
+      "summary": "在 App 模組化系列第 3 篇中，Naren Manoharanl 詳細說明如何藉由介面重構基礎架構模組。",
+      "url": "https://medium.com/@narenkmanoharan/android-app-modularization-at-wealthfront-part-3-f787b2c9d1de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你可能不知道的 AlertDialog 用法",
+      "summary": "AlertDialog 看似簡單，卻藏著許多功能。本文介紹幾種進階用法及注意事項。",
+      "url": "https://proandroiddev.com/what-you-might-not-know-about-the-alertdialog-2bdc55f3d907",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose：主題與字體排印",
+      "summary": "Alex 說明如何在 Jetpack Compose 中設計主題與設定字體排印。",
+      "url": "https://alexzh.com/jetpack-compose-theme-and-typography/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "初探 MergeAdapter",
+      "summary": "MergeAdapter 能組合不同的 RecyclerView Adapter，讓各自的邏輯保持獨立，也方便重複使用。Jintin 說明其運作方式。",
+      "url": "https://proandroiddev.com/mergeadapter-at-first-glance-8faf96528924",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose：單選按鈕群組",
+      "summary": "Joe Birch 延續 Jetpack Compose 系列，這次探討單選按鈕群組。",
+      "url": "https://joebirch.co/android/exploring-jetpack-compose-radio-group/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 View Binding 取代自訂 View",
+      "summary": "Jossi Wolf 說明如何使用 View Binding 取代自訂 View。",
+      "url": "https://proandroiddev.com/replacing-custom-views-with-view-binding-7836c34185fb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AsyncAndroid：Renderscript 入門",
+      "summary": "Mark Allison 進一步解說他在 AsyncAndroid 影片中介紹的 Renderscript 入門內容。",
+      "url": "https://blog.stylingandroid.com/introduction-to-renderscript/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 屬性委派寫出漂亮的程式碼",
+      "summary": "Marc Reichelt 介紹 Kotlin 的屬性委派功能，示範它能發揮多大的作用。",
+      "url": "https://dev.to/mreichelt/make-your-code-beautiful-with-kotlin-property-degelates-1ld5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Coroutines 與 LiveData 為 ViewModel 撰寫單元測試",
+      "summary": "Amit Shekhar 示範如何為採用基本 MVVM 架構、使用 Kotlin Coroutines 與 LiveData 的 ViewModel 撰寫單元測試。",
+      "url": "https://blog.mindorks.com/unit-testing-viewmodel-with-kotlin-coroutines-and-livedata",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上，除以 2 還是位移 1 位比較好？",
+      "summary": "在 CPU 速度很慢的年代，常有人用位移取代乘法以節省 CPU 週期。到了現代架構，這麼做的好處已大幅減少。Jake Wharton 為了追求最佳效能，仍仔細查證兩種做法的差異。",
+      "url": "https://jakewharton.com/which-is-better-on-android-divide-by-two-or-shift-by-one/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "刊登職缺，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "andColorPicker",
+      "summary": "方便、彈性且快速的 Android Material 風格色彩選擇器 View 元件。",
+      "url": "https://github.com/side-codes/andColorPicker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "venom",
+      "summary": "輕量級工具，讓測試應用程式行程遭終止的情境更簡單。",
+      "url": "https://github.com/YarikSOffice/venom",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "antimine-android",
+      "summary": "Anti-Mine 是一款踩地雷益智遊戲。目標是找出所有隱藏地雷，在不引爆任何一枚的情況下清空雷區。",
+      "url": "https://github.com/lucasnlm/antimine-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kotlin-Coroutine-Use-Cases-on-Android",
+      "summary": "透過實例學習 Android 上的 Kotlin Coroutines，內含實際 Android 使用情境的範例程式碼與單元測試。",
+      "url": "https://github.com/LukasLechnerDev/Kotlin-Coroutine-Use-Cases-on-Android",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 11: 開發人員預覽版 3",
+      "summary": "Developer Preview 3 帶來多項可供試用的新功能與變更，也更新了既有功能、API 和工具。",
+      "url": "https://android-developers.googleblog.com/2020/04/android-11-developer-preview-3.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Apps, Games, & Insights Podcast",
+      "summary": "Apps, Games, & Insights 邀集產業專家，為 App 與遊戲產業的開發者、企業決策者和愛好者帶來最新觀點與討論。",
+      "url": "http://appsgamesinsights.googledevelopers.libsynpro.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 無障礙功能",
+      "summary": "本集由 Romain、Chet 和 Tor 遠端訪問無障礙團隊的 Sally Yuen 與 Qasid Sadiq。",
+      "url": "https://androidbackstage.blogspot.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Now in Android #16",
+      "summary": "Chet Haase 在影片中整理近期 AndroidX 版本、關於 Database Inspector、Kotlin、Material Design Components 等主題的文章與影片，以及定位和無障礙功能的實作課程、範例與 ADB Podcast 節目。",
+      "url": "https://www.youtube.com/watch?index=2&list=PLWz5rJ2EKKc9AtgKMBBdphI-mrx8XzW56&v=C4nursAx-hY&app=desktop",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Async Android: Affogato Drop",
+      "summary": "Async Android 是 Android 開發者新發起的合作計畫，共同製作實用教學與優質 Android 開發內容。首批系列影片已於 4 月 24 日發布。",
+      "url": "https://www.youtube.com/playlist?list=PLU4MI50rsBvaSyQvDeMRADo2Q_MOBevo1",
+      "sponsored": false
+    }
+  ]
+}

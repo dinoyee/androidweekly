@@ -1,0 +1,154 @@
+{
+  "number": 689,
+  "date": "2025-08-24",
+  "href": "/issues/issue-689",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Firebase flags slow apps. Kotzilla reveals why",
+      "summary": "Join Arnaud Giuliani and Miguel's live webinar to see how the Kotzilla Platform is the Firebase Performance Monitoring alternative for modern Kotlin apps. See live how it identifies blocking calls, dependency slowdowns, and threading issues that Firebase misses. Learn the complete debugging workflow and monitoring setup for Koin-based apps.",
+      "url": "https://eu1.hubs.ly/H0md4mq0",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Google Reshaped Android Updates",
+      "summary": "Kirill Rozov describes how Project Mainline enables modular Android updates via Google Play using APK, APEX, and SDK Extensions to reduce reliance on manufacturers",
+      "url": "https://proandroiddev.com/project-mainline-31151e235d7a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Unstyled: The missing Design System layer for Compose UI",
+      "summary": "Alex Styl presents Compose Unstyled, a Foundation-based API offering unstyled, accessible components and theming to simplify creating cross-platform design systems.",
+      "url": "https://composables.com/blog/introducing-compose-unstyled",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2025 State of Mobile Release Management",
+      "summary": "Runway's new report on mobile releases shows that automation alone isn't solving core issues: teams that invest significantly in automation still lose 6–10 hours per release to manual busywork and coordination overhead – about the same as teams with less automation in place! Read the full report →",
+      "url": "https://www.runway.team/whitepapers/2025-state-of-mobile-release-management-report?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=aug-17-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Architectural Evolution of and Android app",
+      "summary": "Zsolt Bertalan presents “super layers” as an architectural pattern to manage growing Android apps by organizing across features, feature groups, shared components, and base-app layers.",
+      "url": "https://herrbert74.github.io/posts/architectural-evolution-of-an-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dependency Injection + Dependency Inversion: More Robust and Testable Code",
+      "summary": "Ignacio Carrión highlights how Dependency Inversion with Dependency Injection fosters decoupled, testable Kotlin code by shifting construction to external composition and leveraging abstractions.",
+      "url": "https://carrion.dev/en/posts/dependency-injection-benefits/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Does Claude Generate Accessible Apps?",
+      "summary": "Eevis Panula finds Claude’s generated apps visually polished but flawed in accessibility, with redundant semantics, role hallucinations, missing grouping, and navigation bar issues.",
+      "url": "https://eevis.codes/blog/2025-08-22/does-claude-generate-accessible-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-unstyled",
+      "summary": "The missing Design System layer for Compose UI",
+      "url": "https://github.com/composablehorizons/compose-unstyled/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The latest Gemini Nano with on-device ML Kit GenAI APIs",
+      "summary": "Google unveiled Gemini Nano available through ML Kit GenAI APIs, delivering efficient on-device AI features across Pixel 10 with quality ensured via evaluations and LoRA adapters.",
+      "url": "https://android-developers.googleblog.com/2025/08/the-latest-gemini-nano-with-on-device-ml-kit-genai-apis.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin on the Backend – What’s New From KotlinConf 2025",
+      "summary": "JetBrains spotlights Kotlin’s backend momentum via Spring integration, Ktor improvements, Exposed 1.0 beta, and AI tools Koog, Mellum, and Junie.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/08/kotlin-on-the-backend-what-s-new-from-kotlinconf-2025/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Accelerating development with monthly releases for Android Studio",
+      "summary": "Android Studio will shift to monthly stable releases doubling its release cadence in order to deliver new features, important fixes, and innovation more quickly without compromising on quality.",
+      "url": "https://android-developers.googleblog.com/2025/08/accelerating-development-with-monthly-releases-android-studio-2x-more-than-before.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 16 QPR2 Beta 1 is here",
+      "summary": "Android 16 QPR2 Beta 1 introduces a minor SDK version release for rapid API innovation with user enhancements such as forced dark theme inversion and auto-themed app icons along with new developer tools including display topology, GUI support in Linux terminal, and more.",
+      "url": "https://android-developers.googleblog.com/2025/08/android-16-qpr2-beta-1-is-here.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "64-bit app compatibility for Google TV and Android TV",
+      "summary": "Starting August 1, 2026, apps with native code targeting Google TV and Android TV must include 64‑bit (arm64) binaries alongside existing 32‑bit code and meet memory page size requirements to deliver enhanced performance and future readiness.",
+      "url": "https://android-developers.googleblog.com/2025/08/64-bit-app-compatibility-for-google-tv-android-tv.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Image generation with Firebase AI Logic",
+      "summary": "Marina shares how to use the Gemini and Imagen models to create stunning visuals for your client-side apps",
+      "url": "https://www.youtube.com/watch?v=UznJQ2l7PaA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Autofill in Compose",
+      "summary": "Hosts Tor, and Chet are joined by Melba and Ralston, Software Engineers on the Compose Team, to talk about Autofill in Compose.",
+      "url": "https://www.youtube.com/watch?v=Tb6bGiha6xg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "🔥 Build a REALTIME Chat App with TDD in Kotlin (Episode 1)",
+      "summary": "kt whisperer kickstarts a real-time chat app by setting up a Ktor server + Android client from scratch.",
+      "url": "https://www.youtube.com/watch?v=_eytmT4bcvc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Custom Design Systems In Jetpack Compose - THESE Are My Best Practices",
+      "summary": "Philipp Lackner shares what counts when creating your own design system in Compose.",
+      "url": "https://www.youtube.com/watch?v=4wTq3mbaYic",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Use Android Views In Compose & Composables In Android Views",
+      "summary": "Jov Mit shows how to combine Android views and composables.",
+      "url": "https://www.youtube.com/watch?v=l4ME8YYWG30",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Nested type aliases in Kotlin 2.2",
+      "summary": "With Kotlin 2.2, type aliase use is being extended to include nested type aliases",
+      "url": "https://www.youtube.com/watch?v=1W6d45IOwWk",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Forklifts Require Training",
+      "summary": "Zac Sweers warns that requiring juniors to generate production code with AI deprives them of learning opportunities and undercuts their long-term growth.",
+      "url": "https://www.zacsweers.dev/forklifts-require-training/",
+      "sponsored": false
+    }
+  ]
+}

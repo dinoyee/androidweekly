@@ -1,0 +1,189 @@
+{
+  "number": 737,
+  "date": "2026-07-26",
+  "href": "/issues/issue-737",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Who ships the release if your lead quits?",
+      "summary": "Only 7% of mobile EMs are confident anyone on their team could run a release end to end. The rest are one resignation away from a stall. Our 2026 Decision Guide shows where release knowledge actually sits and how the fastest teams move it out of a few people's heads. Free read.",
+      "url": "https://www.runway.team/whitepapers/2026-decision-guide-modern-mrm-for-em?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=july-26-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Verification Is the Next Bottleneck",
+      "summary": "Ishan Khanna examines how AI's code velocity shifts the bottleneck from generation to verification, demanding faster deterministic testing frameworks.",
+      "url": "https://blog.droidchef.dev/verification-is-the-next-bottleneck/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Practical Kotlin Multiplatform: Creating the Firebase Auth Remote Store with Ktor",
+      "summary": "Joe Birch walks through building a Firebase Auth remote store with Ktor for Kotlin Multiplatform apps.",
+      "url": "https://joebirch.co/android/practical-kotlin-multiplatform-creating-the-firebase-auth-remote-store-with-ktor/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile debugging: full context, no sampling",
+      "summary": "Debugging mobile apps is weird: intermittent connections, mid-onboarding drop-offs, edge cases on devices you've never tested. bitdrift captures 100% of data, unsampled and in real time, so it’s immediately queryable by engineers and agents. Try bitdrift: mobile observability for the real world.",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Goodbye, cw-json! Hello, kPointer!",
+      "summary": "Mark Murphy retires his cw-json library in favor of kPointer for JSON Pointer, YAML, and HTML/XML navigation with custom adapters.",
+      "url": "https://commonsware.com/blog/2026/07/22/goodbye-cwjson-hello-kpointer.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Generate a production-grade Kotlin Multiplatform app (Compose, Room 3, Navigation 3, Koin) in one dialog",
+      "summary": "Atanas Oreshkov walks through a production-grade Kotlin Multiplatform architecture using Compose, Room 3, Navigation 3, and Koin.",
+      "url": "https://dev.to/aoreshkov/generate-a-production-grade-kotlin-multiplatform-app-compose-room-3-navigation-3-koin-in-one-n6m",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Testing on Device: When Real-Device Testing Matters More Than Emulators",
+      "summary": "Device Changer examines when testing on real Android devices provides critical insights into performance, battery, sensors, and hardware behavior.",
+      "url": "https://dev.to/deviceschanger/android-testing-on-device-when-real-device-testing-matters-more-than-emulators-2m0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AppFunctions, revisited",
+      "summary": "Thomas Künneth updates his AppFunctions guide for alpha10, detailing the new @AppFunctionServiceEntryPoint pattern and migration steps.",
+      "url": "https://dev.to/tkuenneth/appfunctions-revisited-4n90",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "One Kotlin codebase, three platforms: building Multidex with Compose Multiplatform",
+      "summary": "Kunal Das walks through building Multidex, a Pokédex app shipping to Android, iOS, and desktop from one Kotlin Multiplatform codebase.",
+      "url": "https://kunal26das.github.io/blog/multidex-kotlin-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Complete Guide to Getting Started with Android XR Development",
+      "summary": "Akshay Nandwana outlines a practical roadmap from existing Android skills to Android XR development, covering tools, device types, and setup.",
+      "url": "https://medium.com/@anandwana/the-complete-guide-to-getting-started-with-android-xr-development-65bb057ec1b1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How One Missing Return Cut My Android Test Runtime by 72%",
+      "summary": "James Cullimore discovers a missing return in a test helper that was adding timeouts across the entire suite.",
+      "url": "https://levelup.gitconnected.com/how-one-missing-return-cut-my-android-test-runtime-by-72-74ab4ccd5aa7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding retain: A New Way to Retain State in Jetpack Compose",
+      "summary": "Richa Sharma examines the new retain API for state management in Jetpack Compose and when to use it over ViewModel.",
+      "url": "https://medium.com/@sharmaricha7724/understanding-retain-a-new-way-to-retain-state-in-jetpack-compose-5542962e56fa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to load ViewModel's data without using 'init'",
+      "summary": "Mykhailo Vasylenko examines why ViewModel init blocks cause data races and demonstrates an MVI-based solution using configurations.",
+      "url": "https://newsletter.androidlead.com/p/ui-state-restoration",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "We Called Our App Multiplatform. 848 Lines Actually Were.",
+      "summary": "Shiva Thapa recounts rebuilding a production KMP farming app to 93% shared code using Compose Multiplatform across both platforms.",
+      "url": "https://medium.com/@shivathapaa/we-called-our-app-multiplatform-848-lines-actually-were-01d95643cb3f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The challenge of adding a Web target to DroidconKotlin",
+      "summary": "Kevin Schildhorn explores the challenges of adding web support to a Kotlin Multiplatform project using Compose Multiplatform.",
+      "url": "https://touchlab.co/adding-web-target-to-droidcon",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Architecture Tests: What They Are and Why They Matter",
+      "summary": "Bao Le examines how to write and use architecture tests in Kotlin to enforce module boundaries and API contracts.",
+      "url": "https://medium.com/proandroiddev/kotlin-architecture-tests-what-they-are-and-why-they-matter-389ce9a1204c",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kPointer",
+      "summary": "Kotlin Multiplatform library implementing RFC 6901 JSON Pointer for navigating JSON, YAML, and HTML/XML object trees with custom adapters.",
+      "url": "https://codeberg.org/commonsguy/kPointer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Library Insight",
+      "summary": "MCP server and CLI for scanning Java/Kotlin libraries for version-specific API information.",
+      "url": "https://github.com/Coding-Meet/Library-Insight",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sweepwave",
+      "summary": "High-performance library for real-time ECG/PPG waveform rendering off the main thread.",
+      "url": "https://github.com/chaudhary-lakshay/sweepwave",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DebugOverlay-Android",
+      "summary": "Zero-config debug overlay with real-time metrics, logs, network monitoring, and one-tap diagnostics.",
+      "url": "https://github.com/Manabu-GT/DebugOverlay-Android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "core-globe",
+      "summary": "Kotlin Multiplatform library with interactive 3D globe Composable for Android.",
+      "url": "https://github.com/advait8/core-globe",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Livewire",
+      "summary": "Kotlin Multiplatform remote Compose framework for building desktop debugging companions.",
+      "url": "https://github.com/livewire-kt/livewire",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TextKit",
+      "summary": "Rich-text editor for Compose Multiplatform with formatting, links, lists, tables, and undo/redo.",
+      "url": "https://github.com/jjrodcast/TextKit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "storeshots-mcp",
+      "summary": "MCP server for generating store-ready App Store and Play screenshots with device frames.",
+      "url": "https://github.com/mtbun/storeshots-mcp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Traccar Client SDK",
+      "summary": "Kotlin Multiplatform SDK for background location tracking across Android, iOS, Flutter, and React Native.",
+      "url": "https://github.com/traccar/traccar-client-sdk",
+      "sponsored": false
+    }
+  ]
+}

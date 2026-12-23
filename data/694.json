@@ -1,0 +1,182 @@
+{
+  "number": 694,
+  "date": "2025-09-28",
+  "href": "/issues/issue-694",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入解析 Media3 的 PreloadManager（第 2 篇）",
+      "summary": "Google 說明 Media3 PreloadManager 的進階用法，涵蓋數據分析、UI 備援顯示，以及如何與 ExoPlayer 共用資源。",
+      "url": "https://android-developers.googleblog.com/2025/09/a-deep-dive-into-media3-preloadmanager.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一個放錯位置的依賴項，讓我們的 APK 暴增",
+      "summary": "Nav Singh 說明測試依賴項放錯位置如何讓 APK 變大，以及如何用 Gradle 外掛強制套用正確的依賴設定來解決問題。",
+      "url": "https://proandroiddev.com/how-a-misplaced-dependency-blew-up-our-apk-size-and-how-we-prevented-it-forever-916aa16e59ee",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 5 個較少人知道的 Compose 元件",
+      "summary": "Domen Lanišnik 介紹 5 個較少人知道的 Jetpack Compose Material 3 元件，讓 UI 更有彈性、更好用。",
+      "url": "https://proandroiddev.com/exploring-5-lesser-known-compose-components-9a5cfd5eb354",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutine 例外處理的黃金法則",
+      "summary": "Baljeet Singh 詳解 Kotlin coroutines 的結構化並行與例外處理模式。",
+      "url": "https://proandroiddev.com/the-golden-rule-of-coroutine-exceptions-8d4538158ab5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose Multiplatform 打造現代跨平台發票應用程式",
+      "summary": "Mike Yerou 分享如何運用 Compose Multiplatform 與 Kotlin，打造各平台共用的開立發票應用程式。",
+      "url": "https://www.paleblueapps.com/rockandnull/billin-building-a-cross-platform-invoice-app-with-kotlin-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose Multiplatform 存取 macOS 原生 API — Marco Gomiero",
+      "summary": "Marco Gomiero 示範如何搭配 Kotlin/Native 與 JNI，在 Compose Multiplatform 桌面應用程式中存取 macOS API。",
+      "url": "https://www.marcogomiero.com/posts/2025/compose-desktop-macos-api-jni/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "全部設為 internal",
+      "summary": "Zsolt Bertalan 說明如何在 Hilt 與 Dagger 中透過包裝模組與具名繫結處理 internal 類別，讓可見範圍更清楚，也略微提升效能。",
+      "url": "https://herrbert74.github.io/posts/make-everything-internal/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Compose 的 Material 3：浮動動作按鈕選單",
+      "summary": "Joe Birch 示範如何在 Compose 中使用 Material 3 的 FloatingActionButtonMenu，讓浮動按鈕展開後提供多個操作選項。",
+      "url": "https://joebirch.co/android/exploring-material-3-for-compose-floating-action-button-menu/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "analytiks",
+      "summary": "整合多項分析服務的 Android 函式庫，方便集中管理。",
+      "url": "https://github.com/aminekarimii/analytiks",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EasyAndroidPermissions",
+      "summary": "輕量的 Android 函式庫，搭配 Kotlin coroutines 與 Jetpack Compose，只需簡潔的 suspend 函式就能處理執行階段權限，省去回呼。",
+      "url": "https://github.com/ivamsi/easyandroidpermissions",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "reactive-collections-kt",
+      "summary": "Reactive Collections 是一套 Kotlin Multiplatform 函式庫，讓標準集合也能使用反應式程式設計。",
+      "url": "https://github.com/PatilShreyas/reactive-collections-kt",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin AI 技術堆疊",
+      "summary": "JetBrains 介紹 Kotlin AI 技術堆疊，涵蓋用來開發 AI 代理的 Koog、整合在 IDE 中的 Junie，以及透過 MCP 實現的互通性。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/09/the-kotlin-ai-stack-build-ai-agents-with-koog-code-smarter-with-junie-and-more/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "網頁版 Compose Multiplatform 進入 Beta 階段",
+      "summary": "以 Wasm 驅動的網頁版 Compose Multiplatform 已進入 Beta 階段！",
+      "url": "https://blog.jetbrains.com/kotlin/2025/09/compose-multiplatform-1-9-0-compose-for-web-beta/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ktor 開發藍圖與功能預覽",
+      "summary": "JetBrains 公布 Ktor 2025 開發藍圖，內容包括 OpenAPI、Service Discovery 與跨平台 WebRTC 支援等。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/09/ktor-roadmap-2025/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play Games Level Up 計畫登場",
+      "summary": "Google 推出 Play Games Level Up 計畫，提供工具與指南，幫助開發者提高玩家參與度、讓遊戲更容易被發現，並改善跨裝置遊玩體驗。",
+      "url": "https://android-developers.googleblog.com/2025/09/introducing-google-play-games-level-up.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 與 Kaggle 推出 AI Agents Intensive 課程",
+      "summary": "Google 與 Kaggle 推出為期 5 天的免費 AI Agents Intensive 課程，教開發者實際動手打造 AI 代理。",
+      "url": "https://blog.google/technology/developers/ai-agents-intensive/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Koin IDE Plugin 1.4.0：用 AI 協助偵錯依賴注入問題",
+      "summary": "Art Krivolapov 介紹 Koin IDE Plugin 1.4.0，為 Android 與 Kotlin 專案帶來 AI 輔助偵錯，也改善了依賴注入管理。",
+      "url": "https://blog.kotzilla.io/koin-ide-plugin-ai-debugging-android-kotlin-development",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "讓 Compose UI 在各平台都美觀又適用",
+      "summary": "學習讓 Compose UI 適應多種平台的技巧。",
+      "url": "https://www.youtube.com/watch?v=HD0FaoUQFMw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "利用 Android Vitals 的 Wake Lock 指標降低應用程式耗電量",
+      "summary": "Google Play Console 將把耗電訊號納入應用程式核心指標。過度使用 Wake Lock 將與使用者可感知的當機率及 ANR 率並列，成為衡量應用程式技術健全度的重要指標。",
+      "url": "https://www.youtube.com/watch?v=-6mEvkLOlno",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 打造你的第一個 AI 代理",
+      "summary": "學習使用 JetBrains 為 LLM 打造的 Koog 框架，以 Kotlin 開發你的第一個 AI 代理。",
+      "url": "https://www.youtube.com/watch?v=TAtU7joTGaA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "🚀 用 Kotzilla Platform 將 Kotlin 應用程式重大問題的修復速度提升至 5 倍",
+      "summary": "新版 Kotzilla Platform 會自動找出最嚴重的問題，產生可直接交給 AI 的提示詞，並附上快速修復所需的完整脈絡。",
+      "url": "https://www.youtube.com/watch?v=J_GnHiixxGE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play Games Level Up 計畫登場",
+      "summary": "歡迎加入 Google Play Games Level Up 計畫，透過新方式讓遊戲在 Play 上成長。",
+      "url": "https://www.youtube.com/watch?v=xy9wq-hreNE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "執行緒、Kotlin Coroutines 與 Dispatchers：一支影片搞懂差異",
+      "summary": "Philipp Lackner 詳解執行緒與 coroutines 的差異，帶你釐清什麼是阻塞式程式碼，以及多執行緒與平行運算有何不同。",
+      "url": "https://www.youtube.com/watch?v=0Hv5LTxAutw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 對齊 Composable 時，別犯這個錯",
+      "summary": "Jov Mit 深入探討對齊 Composable 時常見的一個錯誤。",
+      "url": "https://www.youtube.com/watch?v=zvW1njKZguU",
+      "sponsored": false
+    }
+  ]
+}

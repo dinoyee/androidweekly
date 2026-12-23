@@ -1,0 +1,175 @@
+{
+  "number": 410,
+  "date": "2020-04-19",
+  "href": "/issues/issue-410",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adventures in Compose - The Doom fire effect",
+      "summary": "Adam Bennett takes the fire effect from the iconic game Doom and implements it using Jetpack Compose.",
+      "url": "https://adambennett.dev/2020/04/adventures-in-compose-the-doom-fire-effect/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dark Mode: three Lint checks to help",
+      "summary": "Implementing Night Mode in Android can be pretty straightforward unless you're dealing with several-year-old legacy themes. Daniele Bottillo shares a couple lint checks that will help you correct issues in your themes and styles.",
+      "url": "https://dev.to/dbottillo/dark-mode-three-lint-checks-to-help-b32",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why The Top Apps Rely on Instabug over Crashlytics",
+      "summary": "Catch bugs as soon as they happen and know exactly why a crash occurred. With Instabug you will automatically receive device data, network logs, and reproduction steps with every bug and crash report. It only takes a line of code to integrate. See more detailed features comparison and try Instabug for free here.",
+      "url": "https://instabug.com/crashlytics-alternative?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q220-april",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Connectivity State on Android 10 and Above",
+      "summary": "A flaky network is something we've all experienced. Some of you may have written code to deal with it and you know that these corner cases always lead to brittle code. In this post you'll learn about NetworkCallback and how to use it in your app.",
+      "url": "https://proandroiddev.com/connectivity-network-internet-state-change-on-android-10-and-above-311fb761925",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "PathSense Smart Geofence, 6x Faster Than Google",
+      "summary": "PathSense Smart Geofence for Android & iOS is: 6x faster and 6x more accurate than Google Play Geofencing. Reliable in waking up your app from the background. Optimized for Android O, P, and Q. Test the SDK in your App for FREE today!",
+      "url": "https://www.pathsense.com/android-geofence.html?utm_source=androidweekly&utm_medium=email&utm_content=androidgeofence",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform — Firebase + MVVM",
+      "summary": "Javier Arroyo shares an examples of how to write a Kotlin Multiplatform app that communicates with Firebase.",
+      "url": "https://proandroiddev.com/kotlin-multiplatform-firebase-mvvm-4cdcddd98893",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout: Sized Align - Styling Android",
+      "summary": "Mark Allison continues looking at the extremely powerful ConstraintLayout, this time showing how to adjust the alignment to a group of controls without using container views.",
+      "url": "https://blog.stylingandroid.com/constraintlayout-sized-align/?utm_source=feedly&utm_medium=rss&utm_campaign=constraintlayout-sized-align",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Become a Google Developer Expert?",
+      "summary": "Wajahat Karim describes some of the steps he took to become Pakistan’s first Google Developer Expert in Android.",
+      "url": "https://wajahatkarim.substack.com/p/how-to-become-a-google-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build variants in Android",
+      "summary": "Slightly changing an Android app depending on various configurations is quite a common scenario. Bevan Steele takes a look at build variants to help achieve this.",
+      "url": "https://www.rockandnull.com/build-variants-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Callback Hell in Android",
+      "summary": "In this post, Vasiliy Zukanov explains what Callback Hell is and how to fix it in your code!",
+      "url": "https://www.techyourchance.com/callback-hell-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Where Should I Put Kotlin Code in an Android Project?",
+      "summary": "Sam Edwards answers the question and puts it into perspective.",
+      "url": "https://handstandsam.com/2020/04/12/where-should-i-put-kotlin-code-in-an-android-project/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Database Inspector",
+      "summary": "Murat Yener introduces a new tool called Database Inspector which helps you inspect, query, and modify databases in your running app. It's currently available in the latest version of Android Studio 4.1",
+      "url": "https://medium.com/androiddevelopers/database-inspector-9e91aa265316",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Jetpack Compose: Radio Button",
+      "summary": "Joe Birch's quick intro to using Radio Buttons in Jetpack Compose",
+      "url": "http://joebirch.co/android/exploring-jetpack-compose-radio-button/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating to Material Components for Android",
+      "summary": "Nick Rout walks you through the steps needed for moving from Android Support libs to Material Design components versions 1.0.0 and 1.1.0.",
+      "url": "https://medium.com/androiddevelopers/migrating-to-material-components-for-android-ec6757795351",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Simple Multiplatform RPC with Kotlin Serialization",
+      "summary": "Jake Wharton demonstrates how Kotlin Serialization can be used to pass data between Android and Kotlin/JS.",
+      "url": "https://jakewharton.com/simple-multiplatform-rpc-with-kotlin-serialization/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MVI in Kotlin Multiplatform — part 1 of 3",
+      "summary": "Arkadii Ivanov has found that MVI is a perfect pattern to use when using Kotlin Multi-Platform. In this first part, he examines what MVI is, and how this can be applied in a multi-platform world.",
+      "url": "https://badootech.badoo.com/mvi-in-kotlin-multiplatform-part-1-1-of-3-205c6feb4ac7",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Lead Android Developer",
+      "summary": "Pictarine is looking for their future Lead Android Developer. Our app is noted 4.8 on the Play Store with 220K ratings. In 2019 alone, we printed more than 50 million pictures in the U.S. Become the 18th member of our passionate team. Stack: Kotlin, Java, AndroidX, Glide, Retrofit, Gson, OkHttp",
+      "url": "https://www.linkedin.com/jobs/view/1792210202/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "BLTaxi",
+      "summary": "BL Taxi is a simple app for calling a taxi in the city Banja Luka built using modern Android development tools (100% Kotlin, Android Jetpack, CI pipeline and much more).",
+      "url": "https://github.com/VladimirWrites/BLTaxi",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kotlin Coroutines",
+      "summary": "Nice list by Lukas Lechner about real-world Android Use Cases of Kotlin Coroutines.",
+      "url": "https://github.com/LukasLechnerDev/Kotlin-Coroutine-Use-Cases-on-Android",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How we've used Kotlin to build a Mobile Design App",
+      "summary": "Rebecca Franks describes her experience working on a Kotlin codebase. She covers some of the features in Kotlin used the most, some features eagerly overused and some of the mistakes made along the way.",
+      "url": "https://www.youtube.com/watch?v=b3RXWiBxrz8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Going Full Kotlin Multiplatform",
+      "summary": "Sit down with Jesse and Egor from CashApp (Square) to discuss how they decided to port OKio and OKHttp completely to Kotlin Multiplatform back when Kotlin wasn't even officially supported by Google",
+      "url": "https://talkingkotlin.com/going-full-kotlin-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Remoting",
+      "summary": "In this episode, Romain, Chet and Tor chat with zero guests about the current work-from-home reality, and about adjustments we've all made as we change the way we work.",
+      "url": "http://androidbackstage.blogspot.com/2020/04/episode-136-remoting.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Jetpack: CameraX Beta",
+      "summary": "CameraX is a Jetpack support library created to make camera app development easier. Stay tuned to learn more about the CameraX API and use cases!",
+      "url": "https://www.youtube.com/watch?v=HGSj-JRpuxo&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Companion Objects & Object Expressions",
+      "summary": "Nate teaches how to use object expressions to write anonymous inner classes, how to use companion objects to create factories, and how to use an object declaration to implement thread-safe singletons.",
+      "url": "https://www.youtube.com/watch?v=yvQV70Rb8bw&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

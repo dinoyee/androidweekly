@@ -1,0 +1,147 @@
+{
+  "number": 291,
+  "date": "2018-01-07",
+  "href": "/issues/issue-291",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Symmetric Encryption with AES in Java and Android",
+      "summary": "Patrick Favre-Bulle gives a primer on the Advanced Encryption Standard (AES) and shows you how to easily implement this with Java avoiding most security issues.",
+      "url": "https://medium.com/@patrickfav/security-best-practices-symmetric-encryption-with-aes-in-java-7616beaaade9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Things: From 0 to Hello World",
+      "summary": "Nate Ebel was excited at the prospect of IoT and building with Android Things for a long time. Here's how he got started over the holidays, including hardware choice and setting it up.",
+      "url": "https://engineering.udacity.com/android-things-from-0-to-hello-world-9d3c24a3477a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unit testing reactive network requests using RESTMock",
+      "summary": "Josias Sena uses RESTMock for network testing due to its useful additional features and simplicity. Here's how it made a lot of his network testing easier.",
+      "url": "https://proandroiddev.com/unit-testing-reactive-network-requests-using-restmock-181a5240c661",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding and Mastering the World of Android Testing (Part 1)",
+      "summary": "Aritra Roy's in-depth discussion about testing in Android, and steps to starting your journey towards understanding and mastering it.",
+      "url": "https://blog.aritraroy.in/understanding-and-mastering-the-world-of-android-testing-part-1-32f6a1a06d3b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "New! Screencasts by Big Nerd Ranch",
+      "summary": "Take advantage of bite sized chunks of Android training today! New screencasts released weekly. Visit The Frontier by Big Nerd Ranch to sign up today. Free screencasts available for viewing.",
+      "url": "https://thefrontier.bignerdranch.com",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Designing for offline on Android",
+      "summary": "Prompted by research, the Wikimedia Android team introduced a number of improvements to the app in order to better serve app users who have restricted or low-bandwidth access to the internet.",
+      "url": "https://blog.wikimedia.org/2018/01/04/designing-for-offline-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Testing pt. 1.3",
+      "summary": "Ihor Klimov gets into testing Android apps with Robolectric and walks you through some of the tricky parts.",
+      "url": "http://myhexaville.com/2018/01/01/android-local-tests-robolectric/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Dex File Format",
+      "summary": "Have you ever wondered what happens to your Android application code when it’s compiled and packaged into an APK? This post by Jamie Lynch takes a deep dive into the Dalvik Executable Format, with a practical example of the structure of a minimal Dex file.",
+      "url": "https://blog.bugsnag.com/dex-and-d8/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How We Improved Our Android App “Cold Start” Time by 28%",
+      "summary": "Anshu Rustagi explains how four biggest and best improvements shaved off a full second of app launch time.",
+      "url": "https://redfin.engineering/how-we-improved-our-android-app-cold-start-time-by-28-a722e231314a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The RxJava2 Default Error Handler",
+      "summary": "Bryan Herbst looks at a few examples in which applications can crash due to a RxJava stream throwing an exception even if we have implemented onError correctly.",
+      "url": "https://medium.com/@bherbst/the-rxjava2-default-error-handler-e50e0cab6f9f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Syntax Part II — when did this switch happen?",
+      "summary": "Joao Alves continues his series on looking at the unique features in Kotlin's syntax, including When, Ranges and Smart Casting.",
+      "url": "https://proandroiddev.com/kotlin-syntax-part-ii-when-did-this-switch-happen-a95a78f37962",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring the Play Billing Library for Android",
+      "summary": "Joe Birch recently had a chance to try out the new Play Billing Library from Google and it’s a dream come true for in-app billing.",
+      "url": "https://medium.com/exploring-android/exploring-the-play-billing-library-for-android-55321f282929",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Perks of being an Associate Android Developer",
+      "summary": "Cyril Pillai writes about his experience and the impact that Android certification has had on his life.",
+      "url": "https://android.jlelse.eu/perks-of-being-an-associate-android-developer-a63e1c831949",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Christmas Face – Part 2 – Styling Android",
+      "summary": "Mark Allison writes an app using the Mobile Vision library (which is part of Play Services) to magically transform anyone in the camera into either Santa Claus or an elf.",
+      "url": "https://blog.stylingandroid.com/christmas-face-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Christmas Face – Part 1 – Styling Android",
+      "summary": "Mark Allison writes an app using the Mobile Vision library (which is part of Play Services) to magically transform anyone in the camera into either Santa Claus or an elf.",
+      "url": "https://blog.stylingandroid.com/christmas-face-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 61k Android devs",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Colored-time-selector",
+      "summary": "A smart colored time selector. Users can select just free time with a handy colorful range selector.",
+      "url": "https://github.com/ehsunshine/colored-time-selector",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FancyToast-Android",
+      "summary": "A library that takes the standard Android toast to the next level with a variety of styling options. Style your toast from code.",
+      "url": "https://github.com/Shashank02051997/FancyToast-Android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RESTMock",
+      "summary": "RESTMock is a library working on top of Square's okhttp/MockWebServer. It allows you to specify Hamcrest matchers to match HTTP requests and specify what response to return.",
+      "url": "https://github.com/andrzejchm/RESTMock",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.1 Canary 7 is now available",
+      "summary": "Android Studio 3.1 Canary 7 is now available in the Canary and Dev channels, and includes general bug fixes.",
+      "url": "https://androidstudio.googleblog.com/2018/01/android-studio-31-canary-7-is-now.html",
+      "sponsored": false
+    }
+  ]
+}

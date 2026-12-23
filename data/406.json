@@ -1,0 +1,210 @@
+{
+  "number": 406,
+  "date": "2020-03-22",
+  "href": "/issues/issue-406",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "初探 AndroidX Activity Result APIs",
+      "summary": "Milosz Lewandowski 介紹新推出的 Activity Result APIs，說明如何以型別安全的方式處理要求 Activity 回傳結果的請求。",
+      "url": "https://medium.com/@miloszlewandowski/a-first-look-at-androidx-activity-result-apis-3dc0f887de09",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons：封存圖示",
+      "summary": "Mark Allison 修改平面動畫，讓封存圖示呈現立體感。",
+      "url": "https://blog.stylingandroid.com/animatedicons-archive/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bumble 多模組專案中的 Dynamic Delivery（第 1 篇）",
+      "summary": "了解如何動態提供應用程式的部分功能，例如 A/B 測試或特定國家用來辨識銀行卡號的程式碼。本文說明 SplitInstallManager 如何處理主要工作，以及使用時的注意事項。也別錯過下一篇。",
+      "url": "https://medium.com/p/part-1-dynamic-delivery-in-multi-module-projects-at-bumble-part-1-733748fdcad5?source=email-a44a9a02ef8c--writer.postDistributed&sk=2d7654c81063518aee58015bdcc43ec4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bumble 多模組專案中的 Dynamic Delivery（第 2 篇）",
+      "summary": "本篇介紹 Badoo 如何運用 RIB（Router、Interactor 與 Builder），以及團隊如何拆分實際的應用程式。",
+      "url": "https://badootech.badoo.com/part-2-dynamic-delivery-in-multi-module-projects-at-bumble-2220ad097ced",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose：狀態",
+      "summary": "Alex Zhukovich 說明如何在 Jetpack 架構中管理狀態，並運用 @Model 與 @Composable 函式，以宣告式寫法建立 UI。",
+      "url": "https://alexzh.com/jetpack-compose-state/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 資料隱私保護",
+      "summary": "Kolin Stürt 在這篇教學中示範如何使用 Kotlin 保護 Android 使用者的資料。",
+      "url": "https://www.raywenderlich.com/6901838-data-privacy-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不易察覺的記憶體洩漏：Fragment、RecyclerView 與其 Adapter",
+      "summary": "理解並正確使用框架的回呼有助於減少常見錯誤。Charles Muchene 示範如何運用 Android Studio Profiler、LeakCanary 等工具與函式庫，找出程式碼中隱藏的問題。",
+      "url": "https://charlesmuchene.hashnode.dev/a-subtle-memory-leak-fragment-recyclerview-and-its-adapter-ck805s7jd03frzns17uapi3vh",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓無效狀態無法表示",
+      "summary": "Pin-Sho Feng 示範如何運用 Kotlin 編譯器，讓模型只允許有效的狀態，從而排除錯誤情況。",
+      "url": "https://dev.to/psfeng/make-impossible-states-impossible-kotlin-edition-189e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "加快 Gradle 多專案建置中的 detekt 任務",
+      "summary": "本文示範如何大幅縮短 Gradle 多專案建置中 detekt 任務的執行時間。",
+      "url": "https://madhead.me/posts/detekt-faster/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android R Developer Preview 2 隨筆",
+      "summary": "Mark Murphy 分享對 Android R Developer Preview 2 的觀察。",
+      "url": "https://commonsware.com/blog/2020/03/19/random-musings-r-dp2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow 單元測試：延遲、錯誤與重試",
+      "summary": "Mohit 示範如何測試 Flow 的延遲、重試與錯誤，並分享撰寫單元測試的技巧與注意事項。",
+      "url": "https://medium.com/@heyitsmohit/unit-testing-delays-errors-retries-with-kotlin-flows-77ce00d0c2f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Multiplatform 開發應用程式：建置身分驗證模組",
+      "summary": "Joe Birch 建置第一個 Kotlin Multiplatform 模組，用來處理身分驗證功能的網路層。",
+      "url": "https://joebirch.co/2020/03/19/building-an-app-with-kotlin-multiplatform-building-our-authentication-module/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "全螢幕 Intent 通知",
+      "summary": "Giorgos Neokleous 介紹全螢幕 Intent 的用途、使用方式與適用時機。",
+      "url": "https://www.giorgosneokleous.com/2020/03/15/full-screen-intent-notifications-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "以 Material Components for Android 實作動態效果系統",
+      "summary": "Somesh Kumar 深入介紹新版 Material Design Component Library 的動態轉場效果。",
+      "url": "https://proandroiddev.com/implementing-the-motion-system-with-material-components-for-android-75bfeef8de9e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 CameraX Jetpack 函式庫進入 Beta 階段",
+      "summary": "Oscar Wahltinez 簡介 CameraX Jetpack 函式庫，並分享 Beta 版的新功能。",
+      "url": "https://medium.com/androiddevelopers/androids-camerax-jetpack-library-is-now-in-beta-bf4cf0cc3ea6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 建立由伺服器驅動的 UI",
+      "summary": "Vipul Asri 示範如何運用 Jetpack Compose 建立動態畫面。",
+      "url": "https://proandroiddev.com/server-driven-ui-using-jetpack-compose-8fae9889bb2b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "enum 與 sealed class 該選哪一個？",
+      "summary": "Marcin Moskala 列出 enum 與 sealed class 各自的優點。",
+      "url": "https://blog.kotlin-academy.com/enum-vs-sealed-class-which-one-to-choose-dc92ce7a4df5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 內建 ProGuard 規則指南",
+      "summary": "Android 建置工具為發行版建置提供多項 ProGuard 設定。Zac Sweers 逐一說明這些設定的內容與用法。",
+      "url": "https://www.zacsweers.dev/android-proguard-rules/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 依賴注入入門",
+      "summary": "Shreyas Patil 以簡單的範例說明熱門依賴注入框架 Dagger 的基本概念。",
+      "url": "https://medium.com/mindorks/introduction-to-dagger-di-by-a-life-way-d34f62540329",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何因應 Android 終止背景應用程式",
+      "summary": "Android 會終止背景應用程式以回收資源與記憶體。Wajahat Karim 示範開發者如何處理這種情況。",
+      "url": "https://wajahatkarim.com/2020/03/defending-your-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "SCRUFF 與 Jack'd 是 Android 上規模最大的兩款男同志社交約會應用程式，全球會員超過 20M 人，現正招募經驗豐富的 Android 開發者，打造新一代應用程式。",
+      "url": "https://www.scruff.com/en/careers/ase",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Foodium",
+      "summary": "Foodium 是美食部落格的 Android 範例應用程式，示範如何使用現代 Android 開發工具與技術，包括 Kotlin、Coroutines、Flow、Dagger 2、Architecture Components、MVVM、Room、Retrofit、Moshi 與 Material Components。",
+      "url": "https://github.com/PatilShreyas/Foodium",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RoomExplorer",
+      "summary": "這個函式庫可讓你直接在應用程式內快速檢視與管理 Room 資料庫。",
+      "url": "https://github.com/wajahatkarim3/RoomExplorer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WhatIf",
+      "summary": "提供可串接的 Kotlin 運算式，用於單一 if-else 敘述、可為 null 的值與布林值。",
+      "url": "https://github.com/skydoves/whatif",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "3 月 23 日 Google for Games Developer Summit",
+      "summary": "3 月 23 日線上參加 Google for Games Developer Summit，了解全新的 Google Play Asset Delivery 如何支援彈性的傳送模式、依裝置選擇紋理壓縮格式，以及自動更新。",
+      "url": "https://goo.gle/gdc2020-registration",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 11：Developer Preview 2",
+      "summary": "Google 工程副總裁 Dave Burke 介紹 Android 11 的下一個里程碑版本，供開發者試用。",
+      "url": "https://android-developers.googleblog.com/2020/03/android-11-developer-preview-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 基礎入門",
+      "summary": "這部影片介紹 Kotlin 的基礎概念。",
+      "url": "https://www.youtube.com/watch?v=sUe_N65jP70",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 詞彙：suspend 函式",
+      "summary": "Kotlin 的 Coroutines 能簡化 Android 上的非同步操作。這部影片深入說明協程的重要性、底層運作方式，以及如何在不阻塞執行緒的情況下暫停協程。",
+      "url": "https://www.youtube.com/watch?v=IQf-vtIC-Uc&list=PLWz5rJ2EKKc_T0fSZc9obnmnWcjvmJdw_&index=5",
+      "sponsored": false
+    }
+  ]
+}

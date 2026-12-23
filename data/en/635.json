@@ -1,0 +1,189 @@
+{
+  "number": 635,
+  "date": "2024-08-11",
+  "href": "/issues/issue-635",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "The subtle art of making releases boring",
+      "summary": "Read how Squarespace’s Unfold team made their mobile release process boring: learn what these non-eventful releases are like and how they came about, dig into how eventful they used to be, and hear why having uneventful releases is a superpower.",
+      "url": "https://engineering.squarespace.com/blog/2024/unfolds-modern-mobile-release-process-and-the-subtle-art-of-making-them-boring",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Google Open-source Android Security Lint Library",
+      "summary": "Mickco Lai takes a look at some existing security lint checks that can help you identify security issues in your codebase.",
+      "url": "https://medium.com/@mickcolai/first-look-using-google-open-source-android-security-lint-library-eeaf183ef642",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advanced Kotlin Flow Cheat sheet (for Android Engineer)",
+      "summary": "This cheat sheet consolidates the key concepts of various aspects of Kotlin Flows and Gaëlle Minisini shares the insights picked up along the way.",
+      "url": "https://medium.com/@galou.minisini/advanced-kotlin-flow-cheat-sheet-for-android-engineer-cb8157d4f848",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building an effective abstraction layer for UI resources on Android",
+      "summary": "Michell Bak shows how to create a flexible, type-safe abstraction layer for managing UI resources, such as strings and drawables, in Android development.",
+      "url": "https://medium.com/@michellbak/building-an-effective-abstraction-layer-for-ui-resources-on-android-1806448caf50",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Release Automation - Journey to Fully Automated Weekly Releases",
+      "summary": "Marjana Karzek describes the journey to fully automated weekly releases has transformed processes, reducing the time it takes to successfully roll out a feature to 100% of users from 21-25 days to just nine days without engineers getting involved.",
+      "url": "https://www.getyourguide.careers/posts/android-release-automation---our-journey-to-fully-automated-weekly-releases",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Implement a Splash Screen in Jetpack Compose with the SplashScreen API",
+      "summary": "Learn how to create a simple splash screen using the SplashScreen API.",
+      "url": "https://blog.kotlin-academy.com/how-to-implement-a-splash-screen-in-jetpack-compose-with-the-splashscreen-api-6f2767ede9d9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MutableState or MutableStateFlow",
+      "summary": "Kerry Bisset explore the functionalities of both MutableState and MutableStateFlow, comparing their use cases and highlighting how they cater to different needs within the Compose ecosystem",
+      "url": "https://proandroiddev.com/mutablestate-or-mutablestateflow-a-perspective-on-what-to-use-in-jetpack-compose-ccec0af7abbf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material3 PullToRefresh for Jetpack Compose",
+      "summary": "Stefano Natali explores the new and improved way to implement the PullToRefresh in your Compose UI.",
+      "url": "https://proandroiddev.com/material3-pulltorefresh-for-jetpack-compose-ebce277b9bca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Composing Suspend Functions",
+      "summary": "Tanya Arora dives into the world of asynchronous programming with Kotlin coroutines and unlock the full potential of concurrent computation and parallel processing.",
+      "url": "https://proandroiddev.com/composing-suspend-functions-a4ad61703442",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Efficient Render Passes — On Tile-Based Rendering Hardware",
+      "summary": "Shahbaz Youssefi explains features of TBR hardware, how it can be most efficiently used, how Vulkan makes it very easy to do that, and how OpenGL ES makes it so easy to ruin performance.",
+      "url": "https://medium.com/androiddevelopers/efficient-render-passes-on-tile-based-rendering-hardware-621070158e40",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Accessibility Checklist",
+      "summary": "Eevis Panula developed an accessibility checklist for Android developers which aims to help catch many possible accessibility problems.",
+      "url": "https://eevis.codes/blog/2024-08-07/android-accessibility-checklist/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Piloting Kotlin Multiplatform is Easy. Scaling is Hard.",
+      "summary": "To get the most out of KMP for your team, and for KMP as a platform to succeed, Kevin Galligan considers why we need to make scaling easy as well.",
+      "url": "https://touchlab.co/kmp-teams-piloting-vs-scaling",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing: Anvil-KSP",
+      "summary": "After more than a year of work and contributions from the community, Zac Sweers announces a functionally-complete KSP implementation of Anvil code gen.",
+      "url": "https://www.zacsweers.dev/introducing-anvil-ksp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A simple way to proxy local HTTP endpoints for Android Development",
+      "summary": "Mike Yerou takes a look at dev tunnels, which offer a convenient and secure way to proxy local HTTP traffic for your Android app development with minimal configuration and code changes.",
+      "url": "https://www.paleblueapps.com/rockandnull/proxy-local-http-android-dev-tunnels/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shukan",
+      "summary": "Shukan is a minimalist habit tracker built using Kotlin with Jetpack Compose and Room.",
+      "url": "https://github.com/eesuhn/Shukan",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "krossbow",
+      "summary": "A Kotlin multiplatform coroutine-based STOMP client over websockets, with built-in conversions.",
+      "url": "https://github.com/joffrey-bion/krossbow",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Bottom Sheet - Composables Core",
+      "summary": "A renderless, highly performant foundational component to build bottom sheets with, jam-packed with styling features without compromising on accessibility or keyboard interactions",
+      "url": "https://composablescore.com/bottom-sheet/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Roundup: Ktor in Focus",
+      "summary": "Daria Voronina shines the spotlight on Ktor, the framework for building asynchronous servers and clients in connected systems!",
+      "url": "https://blog.jetbrains.com/kotlin/2024/08/kotlin-roundup-ktor-in-focus/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Stabilize Your Kotlin Development with Koin 3.5 Long-Term Support",
+      "summary": "Kotzilla announces Long Term Support (LTS) versions of Koin.",
+      "url": "https://blog.kotzilla.io/koin-3.5-lts",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Applying the Strategy Pattern in Kotlin",
+      "summary": "Dave Leeds examines why the strategy pattern is helpful, applies the pattern in Kotlin, and then shows how to use some of Kotlin's language features to put a more modern spin on it.",
+      "url": "https://www.youtube.com/watch?v=-Ak44LFwlwI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Background Work in Android: Strategies and Best Practices",
+      "summary": "Aayush Chaudhary traces the history and evolution of background work in Android. Understand how background task management has evolved over different Android versions and the reasons behind these changes.",
+      "url": "https://www.youtube.com/watch?v=ALHMmcCrFQA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "3 Small Tips To Improve Your Refactoring!",
+      "summary": "Charfaoui Younes discusses how sealed classes and interfaces can improve your code and examines the differences between them.",
+      "url": "https://www.youtube.com/watch?v=u5iI58ozAK8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Targeting Android 15 - Why Your App Is NOT Ready",
+      "summary": "Philipp Lackner teaches about the new private space in Android 15 and why it will cause problems for lots of different types of apps.",
+      "url": "https://www.youtube.com/watch?v=Xr77_wimcFs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose To SwiftUI Guide",
+      "summary": "Daniel Atitienei shares a brief introduction to SwiftUI from the perspective of a Jetpack Compose use.",
+      "url": "https://www.youtube.com/watch?v=iT2gaA7DyZs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Lifecycle path to Multiplatform",
+      "summary": "Google recently converted the AndroidX Lifecycle libraries (ViewModel, Lifecycle Runtime, and Compose support) to Kotlin multi-platform (KMP).",
+      "url": "https://www.youtube.com/watch?v=k1PIzEIO6jo",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "number": 521,
+  "date": "2022-06-05",
+  "href": "/issues/issue-521",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Glance 製作貼近實際需求的小工具",
+      "summary": "Kasem SM 分享如何搭配 Glance Widget 與 Work Manager API，為自己的開源專案開發功能，以及過程中的心得。",
+      "url": "https://medium.com/@kasem.sm/when-jetpacks-glance-met-his-fellow-worker-work-manager-18cf19eff983",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "免費 Play Store 資料安全性報告產生器",
+      "summary": "Privado CLI 會掃描應用程式的程式碼，自動辨識應用程式收集哪些類型的資料，以及哪些資料類型會與 SDK 共用，再據此產生可直接匯入 Play Store 控制台的資料安全性報告。點此瞭解這款免費工具。",
+      "url": "https://www.privado.ai/data-safety-report?utm_source=paid&utm_medium=email-androidw&utm_campaign=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你可能錯過的 3 個 Android Studio 功能",
+      "summary": "Bevan Steele 分享 3 個你可能還不知道的 Android Studio 實用功能。",
+      "url": "https://www.rockandnull.com/android-studio-features/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Slot API 實例",
+      "summary": "James Shvarts 探討 Compose 常見的 Slot API 模式，說明如何透過通用的 lambda 接收 composable 內容。",
+      "url": "https://www.valueof.io/blog/compose-slot-api-example-composable-content-lambda",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "後端工具難以滿足行動開發團隊的需求",
+      "summary": "行動團隊往往只能依賴原本為其他環境設計的可觀測性或 APM 工具。這些工具的不足會拖慢以行動裝置為優先的計畫。參加線上研討會，瞭解該把資源投在哪裡，讓行動產品長期發展。",
+      "url": "https://go.embrace.io/WBNR-Why-Container-Monitoring-Cant-Fix-Your-Mobile-App_2GET.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-521",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 避免重組的小技巧",
+      "summary": "Natalie B 分享如何偵錯與避免重組，也整理了 Android 官方文件未提及的實務心得。",
+      "url": "https://natalieb.substack.com/p/jetpack-compose-quick-tips-to-avoid?s=r",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 App Actions",
+      "summary": "Vinod Baste 示範如何將 App Actions 加入應用程式，讓使用者透過 Google Assistant 操作。",
+      "url": "https://proandroiddev.com/android-app-actions-8e05d5c1e5a6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Compose：開發 Maps Compose 的心得",
+      "summary": "Chris Arriola 分享開發 Maps Compose 時，在互通性與 Compose API 方面學到的經驗。",
+      "url": "https://medium.com/androiddevelopers/diving-into-compose-lessons-learned-while-building-maps-compose-d20ef5dfe1bb?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModel 處理一次性事件的反模式",
+      "summary": "Manuel Vivo 分析一種 ViewModel 反模式，並提出更好的解法。",
+      "url": "https://medium.com/androiddevelopers/viewmodel-one-off-event-antipatterns-16a1da869b95",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "免費 GraphQL Kotlin 工作坊（6 月 22 日）",
+      "summary": "學習在行動應用程式開發中使用 GraphQL 的基礎與優點，以及如何整合與使用 Apollo Kotlin。Apollo GraphQL 的解決方案架構實務主管 Shane Myrick 將於 6 月 22 日上午 9–11 點（PST）主持免費工作坊。立即報名！",
+      "url": "https://www.apollographql.com/events/workshop/register/welcome-to-graphql-and-apollo-kotlin-2/?utm_campaign=2022-06-08_welcome-to-graphql-and-apollo-kotlin&utm_medium=sponsorship&utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 70k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "應讀者要求，分享幾組人氣字型搭配",
+      "summary": "Sarah Daily 介紹精選的 Google Fonts 字型搭配，以及如何在 Figma 開始使用。",
+      "url": "https://material.io/blog/google-fonts-pairing-figma",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端，NZ 與 APAC）",
+      "summary": "MEGA 正在招募熟悉 SOLID 原則、單元測試與重構的資深 Android 工程師，加入全球團隊。",
+      "url": "https://careers.mega.nz/jobs/1361789-senior-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（遠端）",
+      "summary": "PSPDFKit 招募具備 Java、Kotlin、Jetpack Compose、RxJava 和 Android NDK 等技術經驗的 Android 開發者，負責 Android 版 PDF SDK 的設計、架構規劃與開發。",
+      "url": "https://pspdfkit.bamboohr.com/jobs/view.php?id=35&source=aWQ9MzE%3D",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（Toronto, ON 或 Vancouver, BC）",
+      "summary": "Konrad 招募各種經驗程度的 Android 開發者加入行動團隊，為全球最令人期待的企業打造原生應用程式。團隊有 200+ 名開發者，樂於挑戰難題、學習新知，也享受開發的樂趣！",
+      "url": "https://grnh.se/daa0ecad3us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "conferences4hall",
+      "summary": "實際的 Kotlin Multiplatform 專案：iOS 應用程式以 Swift 和 SwiftUI 開發，Android 應用程式使用 Kotlin 和 Jetpack Compose，後端以 Kotlin 撰寫並部署於 AppEngine。",
+      "url": "https://github.com/GerardPaligot/conferences4hall",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kmp4free",
+      "summary": "這款 Gradle 外掛可讓你在 Kotlin JVM 與 Kotlin Multiplatform 外掛之間順暢切換。",
+      "url": "https://github.com/handstandsam/kmp4free",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google I/O'22 關於裝置型態的 3 個重點",
+      "summary": "Google 在今年 I/O 再度聚焦不同裝置型態，並宣布 Wear OS 與大螢幕裝置的重大更新。",
+      "url": "https://android-developers.googleblog.com/2022/05/form-factors-google-io-22.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Multiplatform Mobile Beta 開發藍圖更新",
+      "summary": "Ekaterina Petrova 分享 Kotlin Multiplatform Mobile 的開發進度。這項技術讓開發者能在行動平台之間共用程式碼，兼具跨平台與原生開發的優點。",
+      "url": "https://blog.jetbrains.com/kotlin/2022/05/kotlin-multiplatform-mobile-beta-roadmap-update/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "協助獨立遊戲開發者成長的計畫",
+      "summary": "Google 的兩項年度計畫開始受理申請，支持獨立遊戲社群將富有創意的作品帶給全球玩家。",
+      "url": "https://android-developers.googleblog.com/2022/06/submissions-now-open-indie-games.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何用 Jetpack Compose 建立導覽抽屜",
+      "summary": "導覽抽屜是可滑出的側邊選單，用來顯示選單項目等資訊。Philipp Lackner 在影片中示範如何實作。",
+      "url": "https://www.youtube.com/watch?v=JLICaBEiJS0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Dev Day 演講集錦",
+      "summary": "收錄 Kotlin Dev Day 全部場次的演講影片。",
+      "url": "https://kotlindevday.com/#s-schedule",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 延遲載入元件的內容內距與項目間距",
+      "summary": "Bhavna Thacker 在 Android Studio 示範如何為 Jetpack Compose 的 LazyRow、LazyColumn 等延遲載入元件設定內容內距與項目間距。",
+      "url": "https://www.youtube.com/watch?v=zS5HCc3tnxk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "覺得自己好笨的時候",
+      "summary": "本集 Donn 聊聊那種心裡一沉的感覺：明明覺得自己應該知道，卻偏偏不知道。",
+      "url": "https://fragmentedpodcast.com/episodes/230-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "和 Jonathan Leitschuh、Yahor Berdnikau 聊 ktlint-gradle",
+      "summary": "Nicola Corti 邀請維護者 Jonathan Leitschuh 和 Yahor Berdnikau 一起聊 ktlint-gradle。",
+      "url": "https://thebakery.dev/35/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "移除集合中的重複項目",
+      "summary": "Sebastian 示範如何移除 Kotlin 清單中的重複項目，也介紹如何將清單轉為本身就不允許重複項目的 set。",
+      "url": "https://www.youtube.com/watch?v=ECOf0PeSANw",
+      "sponsored": false
+    }
+  ]
+}

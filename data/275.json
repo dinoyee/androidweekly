@@ -1,0 +1,175 @@
+{
+  "number": 275,
+  "date": "2017-09-17",
+  "href": "/issues/issue-275",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "MapMe：Android 地圖轉接器",
+      "summary": "Josh Burton 介紹以 Kotlin 撰寫的 Android 函式庫 MapMe，將轉接器模式應用於地圖。",
+      "url": "https://medium.com/default-to-open/mapme-the-android-maps-adapter-bfca21713772",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "CloudRail：API 串接速度快 10 倍",
+      "summary": "透過單一介面就能連接 Dropbox、Google Drive、OneDrive 與 Box，何必為每個 API 分別寫程式？CloudRail 為雲端儲存、社群登入、付款、SMS、電子郵件、影片、興趣點（PoI）等服務提供統一 API。社群版 100% 免費，立即開始使用！",
+      "url": "https://cloudrail.com",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 可測試性，第 1 篇",
+      "summary": "Mark Allison 在這個短篇系列中介紹幾項技巧，讓 Kotlin 類別更容易測試。",
+      "url": "https://blog.stylingandroid.com/kotlin-testability-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModel 與 LiveData 的模式與反模式",
+      "summary": "Jose Alcérreca 分析使用 ViewModel 與 LiveData 時常見的模式與反模式。",
+      "url": "https://medium.com/google-developers/viewmodels-and-livedata-patterns-antipatterns-21efaef74a54",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "管理 Android 上的狀態與副作用",
+      "summary": "Ivan Kupalov 提出類似 Redux 的做法，管理 Android App 的狀態。",
+      "url": "https://medium.com/@charlag/taming-state-and-side-effects-on-android-d4749a8a50bc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MVI 打造響應式 App，第 7 篇",
+      "summary": "Hannes Dorfmann 探討如何運用 Model-View-Intent 與適當的狀態管理，解決 SingleLiveEvent 聲稱能處理的問題。",
+      "url": "http://hannesdorfmann.com/android/mosby3-mvi-7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Remixer 為 Android 專案增色",
+      "summary": "Remixer 是 Google 推出的框架，可快速反覆調整 UI。你可以直接修改數值、顏色、布林值與字串，不必重新建置，甚至不必重啟 App。本文示範操作方式。",
+      "url": "https://android.jlelse.eu/make-your-android-project-pop-with-remixer-by-google-26366a02f146",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Realm 與 RxJava2 建立響應式資料層",
+      "summary": "Gábor Váradi 深入說明 Realm 為何適合作為響應式事件來源，以及如何充分運用它的響應特性，有效搭配 RxJava2。",
+      "url": "https://academy.realm.io/posts/creating-a-reactive-data-layer-with-realm-and-rxjava2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何使用 AsyncListUtil",
+      "summary": "Jason Feinstein 介紹 Support Library 的 AsyncListUtil，示範如何正確地以 SQLite 資料庫作為 RecyclerView 的資料來源。",
+      "url": "https://android.jlelse.eu/how-to-use-asynclistutil-16b5175bb468",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發課程大綱",
+      "summary": "這門課帶你掌握 Android App 開發基礎，從設定開發環境到將 App 發布至 Play Store，逐步完成整個流程。",
+      "url": "https://novicedock.com/learn/computer-science/android-development",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的大型資料庫查詢",
+      "summary": "Chris Craik 說明 SQLiteCursor 的分頁問題，以及這些問題為何促使他改用 Android Architecture Components 的 Room Persistence 與 Paging 函式庫，透過小型查詢讀取資料。",
+      "url": "https://medium.com/google-developers/large-database-queries-on-android-cb043ae626e8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Actions on Google 打造吉他和弦教練，第 1 篇",
+      "summary": "本文概述如何在 Actions on Google 平台上開發，並介紹建立 Google Action 所用的工具與方法。",
+      "url": "https://medium.com/@hitherejoe/building-a-guitar-chord-tutor-for-google-actions-part-one-975e4f855e58",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "談底部導覽列",
+      "summary": "Juhani Lehtimäki 深入探討如何利用底部導覽統一跨平台設計，同時符合 Android 導覽規範。",
+      "url": "https://medium.com/android-ui-patterns/on-the-bottom-navigation-bar-d07d9b4b5e18",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發主管／Android 開發者",
+      "summary": "遊戲業領先企業 CashQuizz GmbH 正在招募 Android 開發者。我們提供良好的工作環境，並獎勵優異表現。如果你開發技術純熟、個性有趣，又想投身行動遊戲產業，立即應徵！",
+      "url": "https://www.cashquizz.com/jobs-en",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "material-remixer-android",
+      "summary": "Remixer 是可快速反覆調整 UI 的框架。你可以直接修改數值、顏色、布林值與字串，不必重新建置，甚至不必重啟 App。",
+      "url": "https://github.com/material-foundation/material-remixer-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AdaptiveIconPlayground",
+      "summary": "用來實驗 Adaptive Icons 的 Android App。",
+      "url": "https://github.com/nickbutcher/AdaptiveIconPlayground",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MapMe",
+      "summary": "MapMe 是用於地圖開發的 Android 函式庫，將轉接器模式應用於地圖，方便管理標記與註記。",
+      "url": "https://github.com/TradeMe/MapMe",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Paging Library",
+      "summary": "Paging Library 讓 App 更容易按需從資料來源逐步載入資料，避免裝置負載過重，或因大型資料庫查詢而等待太久。",
+      "url": "https://developer.android.com/topic/libraries/architecture/paging.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "JUnit 5 使用指南",
+      "summary": "JUnit 5.0 已推出，可用來撰寫 Android 測試。",
+      "url": "http://junit.org/junit5/docs/current/user-guide/#release-notes-5.0.0",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.0 Beta 6 已推出",
+      "summary": "Android Studio 3.0 Beta 6 已在 Canary、Dev 與 Beta 更新頻道推出。",
+      "url": "https://androidstudio.googleblog.com/2017/09/android-studio-30-beta-6-is-now.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TextView 現在支援自動調整文字大小",
+      "summary": "從 Android O 與 Support Lib 26 開始，TextView 新增 autoSizeTextType 屬性，可在處理動態內容時等比例縮放文字。",
+      "url": "https://www.youtube.com/watch?v=fjUdJ2aVqE4&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Developer Days Europe 2017",
+      "summary": "Google Developer Days Europe 2017 在波蘭克拉科夫舉行。這份播放清單收錄所有議程的錄影，涵蓋 Develop on Mobile、Mobile Web、Beyond Mobile 與 Android 四大主題。",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsIJz-cYWfjQP8SV7n8C-PTVm",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Effie Barak 聊 Android 內部運作",
+      "summary": "在 ADB 第 77 集中，Chet 與 Tor 邀請 Pinterest 的 Effie Barak，聊聊 Android 的內部運作，以及如何衡量與改善 App 效能。",
+      "url": "http://androidbackstage.blogspot.com/2017/09/episode-77-android-internals-from-effie.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Romain Guy 談顯示器、CPU、GPU 與色彩",
+      "summary": "本集由 Google 的 Romain Guy 詳解行動裝置顯示圖形時的重要技術，包括更新率、垂直同步（vsync）、雙重緩衝與色彩空間。",
+      "url": "http://fragmentedpodcast.com/episodes/96/",
+      "sponsored": false
+    }
+  ]
+}

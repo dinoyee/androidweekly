@@ -1,0 +1,203 @@
+{
+  "number": 544,
+  "date": "2022-11-13",
+  "href": "/issues/issue-544",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "We are now on Mastodon",
+      "summary": "We've followed thousands of Android developers to the Android dev Mastodon server. So if you are on Mastodon, say hello 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Show BottomBar conditionally in Compose",
+      "summary": "In most apps that use BottomBar for bottom navigation, you’d want some screens to exclude the BottomBar. James Shvarts looks at how to accomplish this with Jetpack Compose.",
+      "url": "https://www.valueof.io/blog/should-show-bottombar-conditionally-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Try Stream's Chat SDK for JetpackCompose today!",
+      "summary": "The tutorial shows you how to add an in-app messaging feature with just a few lines of code, as well as the flexibility and customization options of SDK.",
+      "url": "https://getstream.io/chat/sdk/compose/?utm_source=AndroidWeekly&utm_medium=Promoted_Newsletter&utm_content=Developer&utm_campaign=AndroidWeekly_September2022_ComposeChatSDK_klmh22",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "When It Comes to Twitter, Have a Plan",
+      "summary": "Mark Murphy shares some thoughts on the Android community on Twitter and how we can continue expanding it to other social platforms as well.",
+      "url": "https://commonsware.com/blog/2022/11/11/when-twitter-have-plan.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What’s new-Material Design 1.7.0",
+      "summary": "In this article, Nav Singh examines the changes introduced with Material Design 1.7.0.",
+      "url": "https://navczydev.medium.com/whats-new-material-design-1-7-0-18c3eabb618b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Stop Attackers from Blocking Mobile App Ads",
+      "summary": "Did you know that threat actors can easily reverse engineer mobile apps to block ads, bypass premium features, and access originally unavailable capabilities? To prevent these attacks and save your revenue, join our webinar to gain practical and actionable security tips.",
+      "url": "https://www.guardsquare.com/webinar/the-invisible-thief?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=demandgen-novwebinar",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a Design System: What is Flamingo Design",
+      "summary": "Anton Popov considers building a Design System from the point of view of an Android developer.",
+      "url": "https://proandroiddev.com/building-a-modern-design-system-using-jetpack-compose-8bd8084e8b0c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Becoming A Successful Android Open-Source Librarian",
+      "summary": "In this post, Jaewoong (a.k.a skydoves) introduces his strategies for how he built and maintains successful open-source software.",
+      "url": "https://proandroiddev.com/becoming-a-successful-open-source-librarian-3a008b50b808",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Foray into Relay",
+      "summary": "Jamie Sanson examines Relay and how it can generate Jetpack Compose code for you from Figma designs.",
+      "url": "https://medium.com/google-developer-experts/a-foray-into-relay-a95a899fb85f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DpadRecyclerView - A RecyclerView built for Android TV",
+      "summary": "In this post, Rúben Sousa goes over the motivation for a new component for Android TV.",
+      "url": "https://rubensousa.com/2022/11/08/dpadrecyclerview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava Subject - Publish, Replay, Behavior, and Async",
+      "summary": "In this blog, Amit Shekhar teaches about RxJava Subjects - Publish, Replay, Behavior, and Async.",
+      "url": "https://amitshekhar.me/blog/rxjava-subject-publish-replay-behavior-async",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Apollo Kotlin Data Builders for Testing",
+      "summary": "Data Builders provide an easy way for creating GraphQL response classes. In this post, Aleksander Jaworski shows how they can be used to improve your tests.",
+      "url": "https://akjaw.com/using-apollo-kotlin-data-builders-for-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Android Dialogs: Don’t follow official Google Guides",
+      "summary": "This article by Patryk Kosieradzki explains why he thinks Google Guides for Dialogs are bad and what risks you and your apps may face if you follow them.",
+      "url": "https://medium.com/codex/mastering-android-dialogs-dont-follow-official-google-guides-3821f8e9dd91",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What's new in Jetpack Security Crypto Version 1.1.0-alpha04",
+      "summary": "Ed Holloway-George examines what’s new in the latest alpha release of the Jetpack Security Crypto library.",
+      "url": "https://www.spght.dev/articles/09-11-2022/jetpack-security-1-1-0-alpha04",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing: Maestro Cloud",
+      "summary": "Mobile UI testing just got a whole lot easier. Maestro Cloud is the easiest way to run your Flows in CI.",
+      "url": "https://blog.mobile.dev/introducing-maestro-cloud-4233d58852fb",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a job post & reach over 80k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Top Tips for Data Accessibility",
+      "summary": "Kent Eisenhuth and Gerrit de Vries share six strategies for making your data visualization accessible, scalable, and helpful.",
+      "url": "https://material.io/blog/data-visualization-accessibility",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer (Fort Washington, PA, USA - Remote)",
+      "summary": "Chariot Solutions is a Philly based consulting company that strives to create a product company culture. We work hard to win exciting projects with some of the top companies in the world, while helping our employees maintain a great work life balance.",
+      "url": "https://apply.workable.com/chariot-solutions/j/303CCCC08B/?utm_source=website&utm_medium=careerspage",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Easy SharedPreferences with Delegated Properties in Kotlin",
+      "summary": "Dave Leeds shows how you can easily customize the behavior of a property with Kotlin's property delegates. In this video, we'll learn how Kotlin's delegated properties work, by turning Android's SharedPreferences into a delegate.",
+      "url": "https://www.youtube.com/watch?v=KFgb6l1PUJI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building Flows with Molecule",
+      "summary": "Learn how to build flows with Molecule and how to test it with Turbine",
+      "url": "https://www.youtube.com/playlist?list=PLY-K9deHTAW7w28X1RL1YKAk9gCrvVr54",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Monitoring Android Apps with Firebase Crashlytics and Performance",
+      "summary": "Charfaoui Younes guides you on integrating firebase monitoring features into Android apps using the best practices. Monitoring Android apps in production are essential to improve but also hard, but with Firebase, it is somehow easy and intuitive.",
+      "url": "https://www.youtube.com/watch?v=infKu-sxCFQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose Lazy Layouts",
+      "summary": "Rebecca Franks from the developer relations team joins Chet as a guest host. They talked with Andrei Shikov, Matvei Malkov, and Andrey Kulikov from the Jetpack Compose engineering team about layouts, especially the lazy ones, which are the Compose equivalent of RecyclerView.",
+      "url": "https://adbackstage.libsyn.com/episode-191-compose-lazy-layouts",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "3 Performance Optimizations for your Jetpack Compose UI",
+      "summary": "When your Jetpack Compose UI isn't running as smoothly as you'd like, you need to optimize something. In this video, Philipp Lackner shows you 3 ways to do this you might not think about at first.",
+      "url": "https://www.youtube.com/watch?v=EVVFhyuVV5g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Health Connect by Android",
+      "summary": "In this playlist, you’ll learn about how to get started building a Health Connect integration, how to request permissions, and read and write data.",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc_m5mZzWneZ6MbLDBhKcyMS",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Worldwide October 2022",
+      "summary": "Playlist of all October presentations for Android Worldwide.",
+      "url": "https://www.youtube.com/playlist?list=PLjQD4n5Df70Gn_e2IL1FeXW1z1au78Zit",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "UI Components from Figma to Composable Functions",
+      "summary": "In this video, Stevdza-San introduces you to Relay, a new way of converting your UI Design from Figma to Android Studio in the form of Composable Functions.",
+      "url": "https://www.youtube.com/watch?v=CMXXHLwA2io",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly RSS feed fixed",
+      "summary": "We've worked on our RSS feed and are hoping that it's finally somewhat readable. Let us know if there are bigger issues with it.",
+      "url": "https://androidweekly.net/rss.xml",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "How I aced the Staff Software Engineer interviews and earned multiple offers",
+      "summary": "Omid Ghenatnevi shares how he approached and answered each interview, and sheds light on a different approach to interviewing for tech companies.",
+      "url": "https://crocsandcoffee.medium.com/how-i-aced-the-staff-software-engineer-interviews-and-earned-multiple-offers-spoiler-no-aa08523243",
+      "sponsored": false
+    }
+  ]
+}

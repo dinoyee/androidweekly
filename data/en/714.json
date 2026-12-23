@@ -1,0 +1,140 @@
+{
+  "number": 714,
+  "date": "2026-02-15",
+  "href": "/issues/issue-714",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build Fire TV Apps with React Native for Vega",
+      "summary": "Vega OS delivers cross-device development with native performance, hot reloading, and built-in focus management. Vega Developer Tools provides you with the resources you need to develop, test, and distribute apps on Vega OS-powered devices.",
+      "url": "https://fandf.co/4aIHRkR",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How kotlinx.serialization generates code: a compiler plugin deep dive",
+      "summary": "Jaewoong Eum dives deep into the internal mechanisms of the kotlinx.serialization compiler plugin.",
+      "url": "https://www.revenuecat.com/blog/engineering/kotlinx-serialization/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Goodbye ViewModel. Hello retain!",
+      "summary": "Abhi says Compose \"retain\" lets you drop ViewModel ceremony by retaining simple injectable presenters and cleaning them up via RetainObserver.",
+      "url": "https://avatsav.dev/hello-retain/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering the New Embedded Photo Picker in AndroidX",
+      "summary": "Oğuzhan Aslan takes a closer look at the new Embedded Photo Picker.",
+      "url": "https://proandroiddev.com/mastering-the-new-embedded-photo-picker-in-androidx-4cd151870757",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Prepare your app for the resizability and orientation changes in Android 17",
+      "summary": "Miguel Montemayor says Android 17 targeting forces large screen resizability and orientation support, pushing apps to adopt adaptive layouts, resilient camera previews, and robust state handling.",
+      "url": "https://android-developers.googleblog.com/2026/02/prepare-your-app-for-resizability-and.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Handle RecyclerView’s scroll events in custom TopAppBarScrollBehavior",
+      "summary": "Leonidas Partsas implements a custom TopAppBarScrollBehavior that translates RecyclerView scroll into smooth collapse and expansion without partial rendering.",
+      "url": "https://le0nidas.gr/2026/02/08/handle-recyclerviews-scroll-events-in-custom-topappbarscrollbehavior/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Do I need an umbrella framework for my Kotlin Multiplatform app?",
+      "summary": "Pamela Hill says iOS-targeted multi-module KMP apps need an umbrella framework to prevent stdlib duplication and incompatible binaries across modules.",
+      "url": "https://www.pamelaahill.com/post/do-i-need-an-umbrella-framework",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Random Musings on the Android 17 Beta 1",
+      "summary": "Mark Murphy warns that Android 17 Beta 1 mainly adds behavior hardening that can break apps using a small set of rare features.",
+      "url": "https://commonsware.com/blog/2026/02/14/random-musings-android-17-beta-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "The First Beta of Android 17",
+      "summary": "Google says Android 17 Beta 1 mostly advances adaptability and media, connectivity, and companion device tooling alongside ongoing privacy, security, and performance work.",
+      "url": "https://android-developers.googleblog.com/2026/02/the-first-beta-of-android-17.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Return... in Expression Bodies?!",
+      "summary": "Dave Leeds explores a Kotlin feature change allowing return keywords in expression bodies.",
+      "url": "https://www.youtube.com/watch?v=Y8huP6eFbZY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Retrofit vs OkHttp",
+      "summary": "Amit Shekhar provides a detailed comparison of Retrofit and OkHttp, two popular libraries used by Android developers for networking.",
+      "url": "https://www.youtube.com/watch?v=-6m2D2KTIpE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Custom Video Player In Jetpack Compose On Android (Media3 Library)",
+      "summary": "Philipp Lackner explores the Media3 library along with its Jetpack Compose toolkit to build a custom-styled video player with our own UI letting you control media playback.",
+      "url": "https://www.youtube.com/watch?v=6Wh1CXzRF2k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "API Design at Google: Building Android Libraries",
+      "summary": "Alan Viverette and Aurimas Liutikas discuss the challenges and evolution of API design, particularly within the Android ecosystem.",
+      "url": "https://www.youtube.com/watch?v=HdlAlN_u_-Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "No more get() calls in your Koin Module!",
+      "summary": "Stevdza-San examines the new Koin Kotlin compiler plugin, which brings auto-detect constructor parameter features and compile-time code transformation, catching errors during the build process",
+      "url": "https://www.youtube.com/watch?v=yD182S7m7Fs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Can we Make It So on Android?",
+      "summary": "Peter Friese and Marina Coelho attempting to port their \"Make It So\" to-do list app from iOS to Android using AI-powered coding agents, specifically Antigravity and Stitch",
+      "url": "https://www.youtube.com/watch?v=7gR7WRHsvSs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Exact AI Workflow I Use to Build Apps SOLO (step by step / no fluff)",
+      "summary": "Daniel Atitienei presents a detailed AI-powered workflow for developing and launching profitable apps as a solo developer",
+      "url": "https://www.youtube.com/watch?v=7UMd-XmrQYw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What Really Is Structured Concurrency In Kotlin?",
+      "summary": "Philipp Lackner explains structured concurrency in Kotlin coroutines, using a cooking analogy to illustrate concurrency concepts.",
+      "url": "https://www.youtube.com/watch?v=Of6cqKjEBGw",
+      "sponsored": false
+    }
+  ]
+}

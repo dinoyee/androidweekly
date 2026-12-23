@@ -1,0 +1,189 @@
+{
+  "number": 449,
+  "date": "2021-01-17",
+  "href": "/issues/issue-449",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nested tests with Junit5",
+      "summary": "Nested tests in Junit5 allows us to group test cases. Jarosław Michalik shows how to do this in presenter tests.",
+      "url": "https://kotlintesting.com/nested-tests-in-junit5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hilt: custom entry points",
+      "summary": "Hilt's annotations support injection only for some basic system classes. What happens when you encounter a system class but you need to inject? Bevan Steele shares how to do this.",
+      "url": "https://www.rockandnull.com/hilt-entrypoint-example/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Join us at Apollo Day Mobile - Jan 26, 2021!",
+      "summary": "Apollo Day is a one day event focused on mobile development using Apollo GraphQL. We’ll start with 2 talks on Android, followed by a panel discussion, and then 2 more talks on iOS. Topics covered include caching, developer experience stories, performance, and more. Register for free here:",
+      "url": "https://events097286.typeform.com/to/c0Vgoy2q",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Kotlin Analytics Made Simple!",
+      "summary": "William Gouvea shows a way to wrap your analytics classes into a simple set of classes to make it easier to add or remove libraries.",
+      "url": "https://proandroiddev.com/android-kotlin-analytics-made-simple-c494caa0e787",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to create realistic UI with Jetpack Compose - Part II",
+      "summary": "Kruti Kamani starts to create the UI of the Flower app from Dribbble shots and will show how to create this simple UI with Jetpack Compose.",
+      "url": "https://medium.com/mindful-engineering/how-to-create-simple-ui-with-jetpack-compose-part-ii-1c14148b7ffe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Visual Feedback: Dialogs, Snackbars and Toasts",
+      "summary": "Providing visual feedback to the user is very important. In this tutorial by Jemma Slater, you’ll learn about Dialogs, Snackbars, and Toasts.",
+      "url": "https://www.raywenderlich.com/18993779-visual-feedback-dialogs-snackbars-and-toasts",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Avoid backing properties for LiveData and StateFlow",
+      "summary": "Danny Preussler shows that by using interfaces or abstract classes you not only get rid of all the duplications in the implementation of a ViewModel, but can focus on the functionality as well.",
+      "url": "https://medium.com/google-developer-experts/avoid-backing-properties-for-livedata-and-stateflow-706006c9867e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Warning Regarding Android App Startup with Multiprocess Apps",
+      "summary": "It’s possible to run different components of your Android application in different processes. Dan Lew shows that you should be aware that the new AndroidX App Startup library may not work as you expect it to in this case.",
+      "url": "https://blog.danlew.net/2021/01/14/a-warning-regarding-android-app-startup-with-multiprocess-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Academy",
+      "summary": "The Floating Action Button is a core component in applications that lean into material design. Joe Birch shows how to compose a multi-action FAB.",
+      "url": "https://compose.academy/blog/building_a_multi-action_floating_action_button_in_jetpack_compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrate from LiveData to StateFlow and SharedFlow",
+      "summary": "Alex Zhukovich proposes to replace LiveData with StateFlow and SharedFlow from Kotlin Flow because it solves LiveData issues and gives few additional benefits.",
+      "url": "https://alexzh.com/migrate-from-livedata-to-stateflow-and-sharedflow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "My MutableStateFlow Didn’t Emit!",
+      "summary": "Sam Edwards shows why to use immutable data structures with MutableStateFlow to avoid unexpected behavior.",
+      "url": "https://handstandsam.com/2021/01/15/my-mutablestateflow-didnt-emit/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Choose Wisely: 5 Ways To Show A Message In Android",
+      "summary": "We have 5 ways how to show a message in Android, but the question is, which tool to use in which case? Vlad Sonkin helps you decide.",
+      "url": "https://vladsonkin.com/choose-wisely-5-ways-to-show-a-message-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Ctrl Group is looking for an Android engineer to join our team in London, or work remotely. You will be a part of an engineering team that values collaboration and shared ownership of the codebase. With our designers, you will work on features that help patients and clinicians work together.",
+      "url": "https://www.ctrl-group.com/careers/android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "To support our growing products, we're looking for an experienced Android engineer who has a passion for building great user experiences, pays meticulous attention to details, and believes in software that helps its users.",
+      "url": "https://jobs.lever.co/elevatelabs/50161a85-fc59-4c3b-9d77-a61b3541f7f2",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior React Native Engineer (Mobile)",
+      "summary": "You will architect and grow new and existing codebases, give technical input and feedback to Axios’ product and design teams for new features, and help develop the skills of your teammates with industry best practices around testing, accessibility, and documentation.",
+      "url": "https://grnh.se/b05898031us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "donut",
+      "summary": "Donut is an Android library which helps you to easily create beautiful doughnut-like charts.",
+      "url": "https://github.com/futuredapp/donut",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SpockAdb",
+      "summary": "Android Studio plugin Helps you to have full control of your project and device",
+      "url": "https://github.com/WahdanZ/SpockAdb",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "skelly",
+      "summary": "Skelly is a tiny library for displaying skeletons while the content itself is loading. All skeletons are completely synchronized across the whole application no matter how many of them visible on a screen at the moment.",
+      "url": "https://github.com/int02h/skelly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "accompanist",
+      "summary": "A collection of extension libraries for Jetpack Compose",
+      "url": "https://github.com/chrisbanes/accompanist",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "MAD Skills Kotlin and Jetpack: wrap-up",
+      "summary": "Google has wrapped up another series of MAD Skills videos and articles - this time on Kotlin and Jetpack.",
+      "url": "https://android-developers.googleblog.com/2021/01/mad-skills-kotlin-and-jetpack-wrap-up.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Smart Home app discovery and deep linking",
+      "summary": "App discovery and deep linking are two easy-to-implement features to help users discover your Smart Home Actions and smart devices that are compatible with Google Assistant",
+      "url": "https://www.youtube.com/watch?v=Lgvxnq9C6JM&feature=emb_title",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin and Jetpack API: Live Q&A",
+      "summary": "Welcome to the live Q&A of the Kotlin and Jetpack APIs for MAD Skills series hosted by Android Developer Relations Engineer Chet Haase",
+      "url": "https://www.youtube.com/watch?v=d-GkmHE8G80",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Become A Published App Developer In 4.5 Hours",
+      "summary": "This series of 20 videos by Rahul Pandey takes you step-by-step to create a simple game app and publish it to the Play store.",
+      "url": "https://www.youtube.com/watch?v=ivZN2Ozs5fA&list=PL7NYbSE8uaBCvfw20f0Q6pNSGgiYGLwzI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Fragment Lifecycle in 192 Seconds",
+      "summary": "Android Fragment Lifecycle is complicated, and official documentation is even worse. But don’t panic; Vlad Sonkin explains it in an easy way to understand and use it correctly.",
+      "url": "https://www.youtube.com/watch?v=fEmS9vEUqTE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin: MAD Skills",
+      "summary": "Google Developer Expert (GDE) for Android Magda Miu shares how you can leverage Kotlin to speed up developments and improve quality.",
+      "url": "https://www.youtube.com/watch?v=5oMb2fsb7y0",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "number": 479,
+  "date": "2021-08-15",
+  "href": "/issues/issue-479",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Detect Instagram-like gestures with Jetpack Compose",
+      "summary": "Thomas Pucci recreates the Instagram stories screen, along with its gestures, in Compose UI.",
+      "url": "https://blog.bam.tech/developer-news/detect-instagram-like-gestures-with-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What's the equivalent of in Jetpack Compose?",
+      "summary": "Vinay Gaba's tool for finding the Jetpack Compose equivalents to XML attributes and Views.",
+      "url": "https://jetpackcompose.app/What-is-the-equivalent-of--in-Jetpack-Compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Safe delay in Android Views: goodbye Handlers, Hello Coroutines!",
+      "summary": "Julien Salvi shows how we can take advantage of the coroutines and lifecycle libraries to replace the Handler().postDelay() method to safely trigger an action after a specified amount of time.",
+      "url": "https://juliensalvi.medium.com/safe-delay-in-android-views-goodbye-handlers-hello-coroutines-cd47f53f0fbf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "Place a sponsored post or job post to reach thousand of Android developers around the world",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to animate BottomSheet content using Jetpack Compose",
+      "summary": "Yahor Urbanovich demonstrates an animated & interactive bottom sheet implementation in Compose UI.",
+      "url": "https://proandroiddev.com/how-to-animate-bottomsheet-content-using-jetpack-compose-3eab972b3bdc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Support in Workflow",
+      "summary": "A deep, deep dive into making Square Workflow @Composable",
+      "url": "https://developer.squareup.com/blog/jetpack-compose-support-in-workflow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android App Modularisation and Navigation",
+      "summary": "Júlio Cesar Bueno Cotta presents a common problem when modularising Android Apps and the navigation library that he created to help us with it.",
+      "url": "https://medium.com/vptech/android-app-modularization-and-navigation-d09a30d46ddf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrate from Dagger to Hilt — A Step by Step Guide",
+      "summary": "In this post, Trinh Le shares a step-by-step guide to migrate from Dagger to Hilt gradually.",
+      "url": "https://trinhlbk1991.medium.com/migrate-from-dagger-to-hilt-a-step-by-step-guide-ac249d0eac07",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "An introduction to snapshot testing on Android in 2021",
+      "summary": "Snapshot testing is a powerful tool if used properly, ensuring that your app looks as it should under any specification our app requires. Sergio Sastre Florez examines how to implement these tests.",
+      "url": "https://sergiosastre.hashnode.dev/an-introduction-to-snapshot-testing-on-android-in-2021",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Activity Recognition API Tutorial for Android",
+      "summary": "Andrej Vukelic teaches how to track your activities in your Android app by creating a fitness app that uses the Activity Recognition API.",
+      "url": "https://www.raywenderlich.com/24859773-activity-recognition-api-tutorial-for-android-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose – Text Shadows",
+      "summary": "Sam Edwards shares his adventures in recreating TextView-style text shadows in Compose UI.",
+      "url": "https://handstandsam.com/2021/08/09/jetpack-compose-text-shadows/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pushing the right buttons in Jetpack Compose",
+      "summary": "This article walks you through the evolutionary journey of a relatively ‘simple’ component, Button, to give you an inside look at how iteratively the APIs were designed to be easy to use, yet flexible.",
+      "url": "https://medium.com/androiddevelopers/pushing-the-right-buttons-in-jetpack-compose-124cb4b17197",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "At GoDaddy, you can propel your career. You'll have the ability to do so by enabling small business owners to sell and grow their business via easy-to-use Mobile tools. If you're a self-driven, and strong Android developer, you belong at GoDaddy! Click the link to learn more about the #GoDaddyLife.",
+      "url": "https://boards.greenhouse.io/godaddy/jobs/4548805003?gh_src=89361a263us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Help us craft new greenfield architecture in Android using the latest technologies, Compose, AndroidX, Kotlin, Jetpack. Our foundational technology mobile team needs you!",
+      "url": "https://grnh.se/4288ea2f2us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Quantitizer",
+      "summary": "An animated quantity stepper for android projects",
+      "url": "https://github.com/kojofosu/Quantitizer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ruler",
+      "summary": "Ruler is a Gradle plugin which helps you analyze the size of your Android apps",
+      "url": "https://github.com/spotify/ruler",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "link-router",
+      "summary": "This library contains the basic infrastructure for routing deepLinks, activities and fragments within a multi-module application in a way that a feature module does not need to explicitly depend of another",
+      "url": "https://github.com/veepee-oss/link-router",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "chesso",
+      "summary": "Chesso is an animated, Jetpack Compose-based chess app aimed at beginners and intermediate players for studying purposes.",
+      "url": "https://github.com/zsoltk/chesso",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "moko-kswift",
+      "summary": "KSwift it's gradle plugin for generation Swift-friendly API for Kotlin/Native framework",
+      "url": "https://github.com/icerockdev/moko-kswift",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "McCompose",
+      "summary": "A sample app built with Jetpack Compose",
+      "url": "https://github.com/hitanshu-dhawan/McCompose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Sharing Tiles with your smartwatch users:",
+      "summary": "Google announced Tiles can be shared with your smartwatch users. You can start creating your custom Tile by downloading the latest Alpha release of the Jetpack Tiles API",
+      "url": "https://android-developers.googleblog.com/2021/08/sharing-tiles-with-your-smartwatch-users.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 12 Beta 4 and Platform Stability",
+      "summary": "Google has released the fourth Beta of Android 12, and moving into the final phase of the release.",
+      "url": "https://android-developers.googleblog.com/2021/08/android-12-beta-4-and-platform-stability.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Join the Android Study Jams to learn about developing quality Android apps",
+      "summary": "Join fellow developers in your community and improve your skills by attending an Android Study Jam!",
+      "url": "https://android-developers.googleblog.com/2021/08/join-north-america-android-study-jams-to-learn-more-about-developing-quality-Android-apps.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.5.30-RC",
+      "summary": "The 1.5.30 release is approaching, and now Jetbrains is presenting the release candidate",
+      "url": "https://blog.jetbrains.com/kotlin/2021/08/kotlin-1-5-30-rc-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking Kotlin: 10 Years of Kotlin Special",
+      "summary": "This special episode is dedicated to the 10 Years of Kotlin celebration and features 6 guests talking about their journeys with the language.",
+      "url": "https://www.youtube.com/watch?v=6LtHSU_biUw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What Does Android's Jetpack Compose 1.0 Release Mean For You?",
+      "summary": "Nate Ebel explores what the release of Jetpack Compose means for you and your projects, and shares his thoughts after working with Compose in production for the past couple of months.",
+      "url": "https://www.youtube.com/watch?v=VAlxODQUo2Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Privacy features in Android 12",
+      "summary": "In this episode, Chet, Romain and Tor talk with Sara N Marandi, Fred Chung and Erik Wolsheimer about the new privacy features in Android 12, such as the privacy dashboard, and the camera and microphone usage indicators.",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-172-privacy-features-in-android-12",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Future of Kotlin",
+      "summary": "What lies in store for Kotlin in the next decade? Together with Roman Elizarov, gaze into the future, and watch the collected insights in this video.",
+      "url": "https://www.youtube.com/watch?v=maTL7Whco70",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Everything is an API with Ash Davies",
+      "summary": "Ash Davies shows that by taking the stance that every piece of code we write is an API we can build more versatile and scalable applications.",
+      "url": "https://www.youtube.com/watch?v=f82xgVyx37A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin State & Shared Flows in Action with Mohit Sarveiya",
+      "summary": "Mohit Sarveiya dives deep into the Shared & State Flow APIs",
+      "url": "https://www.youtube.com/watch?v=SA0Ti3_GlyQ",
+      "sponsored": false
+    }
+  ]
+}

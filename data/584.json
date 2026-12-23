@@ -1,0 +1,154 @@
+{
+  "number": 584,
+  "date": "2023-08-20",
+  "href": "/issues/issue-584",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 與 Java 互通實用註解",
+      "summary": "Marcin Moskała 分享幾種改善 Kotlin 程式碼與 Java 互通性的方法。",
+      "url": "https://kt.academy/article/ak-java-interop-3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Kotlin 幫你寫程式碼，第 II 篇：Retrofit 與 Proxy",
+      "summary": "André Oriani 示範如何從零開始打造簡易版 Retrofit。",
+      "url": "https://proandroiddev.com/let-kotlin-do-the-code-for-you-part-ii-retrofit-and-proxy-28c57d26c928",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用自訂 Modifier 玩出 Android Jetpack Compose UI 創意",
+      "summary": "從漸層背景到互動手勢，Nirbhay Pherwani 分享如何運用自訂 Modifier 豐富 UI 設計。",
+      "url": "https://proandroiddev.com/unleashing-creativity-with-custom-modifiers-in-android-jetpack-compose-e4d9e8f1c953",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用懸停互動改善觸控筆與滑鼠體驗",
+      "summary": "Cedric Ferry 探討觸控筆有哪些互動方式，以及如何在 Android 應用程式中實作。",
+      "url": "https://medium.com/androiddevelopers/enrich-stylus-and-mouse-experiences-with-hover-9db19320bf56",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "測試 StateFlow 時的值合併問題",
+      "summary": "StateFlow 一律會合併值的更新，Márton Braun 探討這項特性如何影響測試的撰寫。",
+      "url": "https://zsmb.co/conflating-stateflows/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 製作無障礙圖表，第 3 篇：不靠顏色區分資料",
+      "summary": "在無障礙圖表系列第 3 篇中，Eevis Panula 介紹顏色以外區分資料的方法。",
+      "url": "https://eevis.codes/blog/2023-08-16/more-accessible-graphs-with-jetpack-compose-part-3-differentiating-without/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 中用 when 涵蓋所有情況",
+      "summary": "Donovan LaDuke 探討 Kotlin 中功能強大的流程控制結構 when。",
+      "url": "https://dladukedev.com/articles/007_exhaustive_when/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Appyx 2.0：為 Compose Multiplatform 帶來手勢導覽",
+      "summary": "Zsolt Kocsi 介紹 Appyx 函式庫的發展，以及 2.0 版帶來的多項改進。",
+      "url": "https://medium.com/bumble-tech/appyx-2-0-gesture-driven-navigation-for-compose-multiplatform-a9a55af5a315",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在反應式程式設計中組合與合併 Flow",
+      "summary": "Nirbhay Pherwani 深入探討如何運用 Combine、Merge、Zip 和 Transform 函式有效管理 Flow。",
+      "url": "https://proandroiddev.com/kotlins-supercharged-flow-api-combining-and-merging-flows-for-reactive-programming-3aed81f028f0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "依條件套用 Modifier，打造動態 UI",
+      "summary": "Katie Barnett 分享 Compose Modifier 的使用技巧，特別著重於如何依條件套用。",
+      "url": "https://proandroiddev.com/jetpack-compose-tricks-conditionally-applying-modifiers-for-dynamic-uis-e3fe5a119f45",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "改善 Compose 水平分頁指示器",
+      "summary": "Alexandre Brunea 示範如何調整現有的 Compose 分頁與指示器，讓它們支援更多頁面。",
+      "url": "https://bootcamp.uxdesign.cc/improving-compose-horizontal-pager-indicator-bcf3b67835a",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報和社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫助 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助貼文！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（遠端）",
+      "summary": "Scruff 和 Jack’d 是全球規模名列前茅的兩款 Android LGBTQ+ 交友應用程式。我們正在南美洲、北美洲及歐洲招募經驗豐富的 Android 工程師，一起打造下一代 Scruff 和 Jack’d。",
+      "url": "https://grnh.se/922e96194us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "JsonTree",
+      "summary": "JsonTree 是在 Compose 中顯示 JSON 資料的 Android 函式庫，支援語法醒目標示等功能。",
+      "url": "https://github.com/snappdevelopment/JsonTree",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Appyx",
+      "summary": "為 Compose Multiplatform 提供模型驅動的導覽，以及支援手勢控制的 UI 元件。",
+      "url": "https://bumble-tech.github.io/appyx/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DoodleSketch",
+      "summary": "使用 Compose 進行塗鴉實驗，繪圖功能在 Android 與桌面版 Compose 上都能順暢運作。",
+      "url": "https://github.com/maiatoday/DoodleSketch",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "WebGPU",
+      "summary": "Chet 和 Romain 與 WebGPU 團隊的 Ken Russell、Corentin Wallez 對談。",
+      "url": "https://www.youtube.com/watch?v=e25VTGmtPrs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Room 資料庫實作全文搜尋（FTS）",
+      "summary": "Charfaoui Younes 帶你探索 Room 的全文搜尋功能，提升資料查詢能力。",
+      "url": "https://www.youtube.com/watch?v=LzIk_ZC87Fo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "導覽抽屜：用 Material3 設計使用者體驗",
+      "summary": "Philipp Lackner 示範如何使用 Material3 實作導覽抽屜。",
+      "url": "https://www.youtube.com/watch?v=aYSarwALlpI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Firebase Test Lab 在 Pixel Fold 上測試應用程式",
+      "summary": "Marina 介紹如何透過 Firebase Test Lab，在 Pixel Fold 裝置上測試應用程式。",
+      "url": "https://www.youtube.com/watch?v=FfSBJEHaBXg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 打造高度可自訂的圖表",
+      "summary": "Stevdza-San 示範如何將圖表整合到 Jetpack Compose 畫面中。",
+      "url": "https://www.youtube.com/watch?v=HGsVBqUrnGY",
+      "sponsored": false
+    }
+  ]
+}

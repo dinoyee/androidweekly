@@ -1,0 +1,189 @@
+{
+  "number": 556,
+  "date": "2023-02-05",
+  "href": "/issues/issue-556",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introduction to the Kotlin Playground",
+      "summary": "Iván Garza Bermea examines the lesser-known Kotlin Playground, a great option to try out code on the fly.",
+      "url": "https://proandroiddev.com/introducing-the-kotlin-playground-e3625c05a109",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A more streamlined way to ship Android",
+      "summary": "Context-switching in and out of Play Console costs your team time and unnecessary headache. Manage everything you need to do for your Android rollout — without setting foot in Play Console.",
+      "url": "https://get.runway.team/google-play?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=feb_5_23",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating from TextureView to SurfaceView - Part #2",
+      "summary": "Part 2 of Mozart Louis's technical guide on how to migrate away from TextureView to the much preferred SurfaceView focused on Color Washout with HDR tone-mapping.",
+      "url": "https://medium.com/androiddevelopers/android-hdr-migrating-from-textureview-to-surfaceview-part-2-dealing-with-color-washout-60d57d0ab129",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fundamentals of Compose layouts and modifiers",
+      "summary": "Simona Stojanovic explains the fundamentals of layouts and modifiers.",
+      "url": "https://medium.com/androiddevelopers/fundamentals-of-compose-layouts-and-modifiers-64d794664b66",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Leveraging the Snapshot Mutation Policies of Jetpack Compose",
+      "summary": "Shreyas Patil shows how we can specify policies by which we can tell compose when exactly to recompose and it's a Snapshot Mutation Policy in compose.",
+      "url": "https://blog.shreyaspatil.dev/leveraging-the-snapshot-mutation-policies-of-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "callbackFlow - Callback to Flow API in Kotlin",
+      "summary": "Amit Shekhar shows how to convert any Callback to Flow API in Kotlin using callbackFlow.",
+      "url": "https://amitshekhar.me/blog/callback-to-flow-api-in-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Composing the desktop",
+      "summary": "Thomas Künneth describes how the relatively new Compose for Desktop can be used to build desktop apps.",
+      "url": "https://dev.to/tkuenneth/composing-the-desktop-1m5d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to create a parameterized base test class in Kotlin",
+      "summary": "In some situations you need a base test class in your parameterized Junit 4 tests, so Marco Gomiero shows how to implement them.",
+      "url": "https://www.marcogomiero.com/posts/2023/parameterized-kotlin-base-test/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Java Reflection with Kotlin Companion Objects",
+      "summary": "Java doesn’t really know what a Kotlin companion object is, so Sam Edwards shares some tips and tricks.",
+      "url": "https://handstandsam.com/2023/02/01/using-java-reflection-with-kotlin-companion-objects/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to build a custom login button with Firebase Auth",
+      "summary": "Alex Styl showcases how to create your own login button to sign in with Facebook using Jetpack Compose and Firebase Authentication.",
+      "url": "https://www.composables.co/blog/firebase-auth-facebook",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a Language Learning App with Compose – Part 2",
+      "summary": "Victor Brandalise is building a language learning app, and shares his learnings along the way in this second part of a series.",
+      "url": "https://victorbrandalise.com/building-a-language-learning-app-with-compose-part-2/?utm_source=rss&utm_medium=rss&utm_campaign=building-a-language-learning-app-with-compose-part-2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "You don't need a custom share sheet for that!",
+      "summary": "Marcin Koziński shows how native share sheets have come a long way on Android and there's really no excuse for implementing custom share sheets anymore",
+      "url": "https://androiddev.blog/native-share-sheet-customisation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improving the Compose DropdownMenu",
+      "summary": "Peter Törnhult discovered that Compose's DropdownMenu can be slow in certain situations, and provides a faster alternative.",
+      "url": "https://proandroiddev.com/improving-the-compose-dropdownmenu-88469b1ef34",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "How Ravn solves design-developer handoff with Relay",
+      "summary": "Louise Macfadyen examines one team’s approach to sharing design intent using Google’s new design-to-code tool.",
+      "url": "https://material.io/blog/relay-ravn-case-study",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Material Design Components for Android 1.8.0",
+      "summary": "James Williams covers new ways to navigate in and interact with your applications.",
+      "url": "https://material.io/blog/android-stable-release-1-8-0",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "The ultimate guide to proper use of animation in UX",
+      "summary": "Taras Skytskyi collected all the main principles & rules for UI animation in one place, so that others who want to start animating interfaces don’t have to search for additional information.",
+      "url": "https://uxdesign.cc/the-ultimate-guide-to-proper-use-of-animation-in-ux-10bd98614fa9",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Test Automation Engineer (Remote)",
+      "summary": "About the role We’re looking for an outstanding engineer to play a key role in scaling our testing process by automating our manual test suite and enabling our development teams to release faster with confidence. You’ll also have a strong QA mindset with a clear understanding of which user flows are",
+      "url": "https://www.komoot.com/jobs/523F75CD5C/android-test-automation-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.8.0 Is Here, Roadmap for 2023, KotlinDL on Android, and More!",
+      "summary": "Here are the biggest highlights of the Kotlin 1.8.0 release",
+      "url": "https://blog.jetbrains.com/kotlin/2023/01/kotlin-news-1-8-0-is-here-roadmap-for-2023-kotlindl-on-android-and-more/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "We Are Improving Library Authors’ Experience!",
+      "summary": "Denis Ambatenne describes JetBrains' plans to improve library authors’ experience and what’s already been done, particularly the Dokka documentation update.",
+      "url": "https://blog.jetbrains.com/kotlin/2023/01/library-authors-experience/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to handle Backpressure aka BufferOverflows",
+      "summary": "In this video, Lukas Lechner teaches how to deal with Backpressure / BufferOverflows by applying the various onBufferOverflow strategies.",
+      "url": "https://www.youtube.com/watch?v=Lu1a6vQbtLg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android list all libraries in app",
+      "summary": "In this episode, Ivan Morgillo and Sebastiano Poggi found an unconventional way to list all the libraries they use in the app, reading them from Gradle and showing them in a LazyColumn.",
+      "url": "https://www.youtube.com/watch?v=XgEzdE2RNac",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fundamentals of Compose Layouts and Modifiers",
+      "summary": "In this video of Compose Layouts and Modifiers, Simona will talk about the fundamentals - how Layouts and Modifiers work together, what out-of-the-box APIs are offered, and how to style your UI.",
+      "url": "https://www.youtube.com/watch?v=xc8nAcVvpxY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dynamic Theme Date Picker With Jetpack Compose",
+      "summary": "In this episode of the TOA live stream series, Adam McNeilly implements a date picker using Material 3 Dynamic Theming.",
+      "url": "https://www.youtube.com/watch?v=1wa0GafAhmg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to Compose Layouts and Modifiers",
+      "summary": "This MAD Skills video covers Compose Layouts - components that lay out UI elements and Modifiers - which change the appearance and behavior of composables.",
+      "url": "https://www.youtube.com/watch?v=LjeHsvPIdpY",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "We followed thousands of Android developers to the Android dev Mastodon server. So if you are on Mastodon, say hello 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

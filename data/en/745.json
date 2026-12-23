@@ -1,0 +1,133 @@
+{
+  "number": 745,
+  "date": "2026-09-20",
+  "href": "/issues/issue-745",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Let agents pick up mobile issues proactively",
+      "summary": "Your agents are getting good at fixing things, but humans still have to monitor, review, and assign issues first. Triage by Runway pulls every mobile issue into one inbox: test results, beta feedback, reviews, crashes, and more. Then auto-assign, or let agents connect via MCP to pick up fixes.",
+      "url": "https://www.runway.team/features/triage?utm_source=android-weekly&utm_medium=newsletter&utm_campaign=triage-launch&utm_content=2026-09-20",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I Gave My AI Agent Eyes: Introducing ComposeProof",
+      "summary": "Adit Lal explains ComposeProof, an MCP server giving AI coding agents ways to see and verify Compose UI.",
+      "url": "https://aditlal.dev/built-composeproof/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Runtime crashes hiding in your Gradle files",
+      "summary": "Nacho Carrión explains how Gradle's dependency resolution causes silent runtime crashes in KMP projects, especially on iOS.",
+      "url": "https://touchlab.co/gradle-transitive-dependency-resolution",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile debugging: full context, no sampling",
+      "summary": "Debugging mobile apps is weird: intermittent connections, mid-onboarding drop-offs, edge cases on devices you've never tested. bitdrift captures 100% of data, unsampled and in real time, so it’s immediately queryable by engineers and agents. Try bitdrift: mobile observability for the real world.",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "On-Device AI Series (Part 5): LiteRT-LM",
+      "summary": "Oğuzhan Aslan explains LiteRT-LM's Engine/Session model for on-device chat, covering streaming, tool calling, multimodal input, and thinking mode.",
+      "url": "https://proandroiddev.com/on-device-ai-series-part-5-litert-lm-d6c23b102094",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "One Android app. Why so many processes?",
+      "summary": "Rotem Meidan examines why Chrome, Firefox, WhatsApp, and Discord split Android apps into separate processes for isolation and recovery.",
+      "url": "https://returnzero.dev/articles/one-android-app-why-so-many-processes",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Custom Purchase Flows and Paywalls with RevenueCat on Android",
+      "summary": "Jaewoong Eum walks through building custom purchase flows and paywalls with RevenueCat's Android Purchases SDK.",
+      "url": "https://www.revenuecat.com/blog/engineering/custom-flows-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a Camera-Aware Voice AI App on Android",
+      "summary": "Akshay Nandwana builds a camera-aware Voice AI Android app using Agora Conversational AI, Gemini Live, and Jetpack Compose.",
+      "url": "https://medium.com/@anandwana/building-a-camera-aware-voice-ai-app-on-android-58cba07629bb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Native Android OTA Updates: Practical Options and Limits",
+      "summary": "RayLabs examines native Android update options — In-App Updates, remote config, server-driven UI — and their security boundaries.",
+      "url": "https://raylabs.app/articles/native-android-over-the-air-updates/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Gradle Is Going Agentic",
+      "summary": "Gradle explains prioritizing agent-facing skills and benchmarking over defaulting Configuration Cache in Gradle 10.",
+      "url": "https://blog.gradle.org/gradle-is-going-agentic",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Bench 2.0: Pushing the frontier with challenging long-horizon tasks",
+      "summary": "Google unveils Android Bench 2.0, adding long-horizon tasks, agentic evaluation, and continuous scoring for AI coding models.",
+      "url": "https://android-developers.googleblog.com/2026/09/android-bench-2-long-horizon-tasks.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing the AndroidX Security State Libraries: A Unified View of Device Security",
+      "summary": "Google releases stable AndroidX Security State libraries, giving apps component-level device patch and vulnerability visibility.",
+      "url": "https://android-developers.googleblog.com/2026/09/introducing-androidx-security-state-libraries.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kermit 2.2.0 adds WasmWasi support and a new Coil3 extension",
+      "summary": "Touchlab releases Kermit 2.2.0, adding WasmWasi support plus a new kermit-coil module for routing Coil 3 logs.",
+      "url": "https://touchlab.co/kermit-220",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The 2026 Kotlin Developer Survey Is Live",
+      "summary": "JetBrains opens its annual Kotlin Developer Survey for feedback on the language and tooling.",
+      "url": "https://surveys.jetbrains.com/s3/kotlin-developer-survey-2026",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's New in Kotlin 2.4.20",
+      "summary": "Kotlin by JetBrains covers Kotlin 2.4.20's new standard library additions, iOS and Wasm/JS improvements.",
+      "url": "https://www.youtube.com/watch?v=UhRfN7fx5rs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Certificate Pinning - The MOST Important Security Measure for Network Traffic In Your App",
+      "summary": "Philipp Lackner demonstrates certificate pinning to protect Android app network traffic from man-in-the-middle attacks.",
+      "url": "https://www.youtube.com/watch?v=hGdI7aKtVxI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build apps that talk with Firebase AI Logic text-to-speech",
+      "summary": "Firebase demonstrates generating low-latency Gemini text-to-speech audio with emotion control and multi-speaker dialogue via Firebase AI Logic.",
+      "url": "https://www.youtube.com/watch?v=n3QwWz2Uof4",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "number": 390,
+  "date": "2019-12-01",
+  "href": "/issues/issue-390",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 CI 上執行 Android 檢測測試",
+      "summary": "從 Bitrise.io 到 GitHub Actions，Yang Chen 分享他如何為開源專案尋找在 CI 上執行 Android 模擬器的最佳方案。",
+      "url": "https://dev.to/ychescale9/running-android-emulators-on-ci-from-bitrise-io-to-github-actions-3j76",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "功能單薄的 Repository",
+      "summary": "Jetpack 的《Guide to App Architecture》建議 ViewModel 應與 Repository 溝通。Gabor Varadi 解釋為什麼這不代表程式碼一定要有 Repository。",
+      "url": "https://proandroiddev.com/anemic-repositories-mvi-and-rxjava-induced-design-damage-and-how-aac-viewmodel-is-silently-1762caa70e13",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "raywenderlich.com 年訂閱 $99，還有更多優惠",
+      "summary": "趁黑色星期五優惠提升開發實力！每年只要 $99，就能看 3,000+ 部教學影片，省下超過 $140。書籍套組也只要 $99.97 起，把握機會為開發生涯做一筆值得的投資。",
+      "url": "https://store.raywenderlich.com",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AssistedInject 探索 Android 新世界",
+      "summary": "Assisted Inject 是依賴注入的一項有趣功能，初看卻有些古怪。Łukasz Marczak 說明它在哪些情況下能派上用場。",
+      "url": "https://proandroiddev.com/brave-new-android-world-with-assistedinject-d11bdc20147d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓文字與圖示在背景上清晰可辨",
+      "summary": "在有色背景或圖片上放置圖示或文字時，常會遇到對比不足的問題。Jorge Castillo 示範如何依背景顏色判斷該用淺色還是深色。",
+      "url": "https://jorgecastillo.dev/contrasting-text-and-icons-over-background",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose 的 Container",
+      "summary": "Joe Birch 介紹 Jetpack Compose 的 Container 元件。",
+      "url": "https://joebirch.co/2019/11/26/exploring-jetpack-compose-container/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 更改專案名稱與套件名稱",
+      "summary": "John Codeos 逐步示範如何更改 Android 專案的名稱與套件名稱。",
+      "url": "https://johncodeos.com/how-to-change-your-project-name-package-name-in-android-studio/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2019 年 11 月 Android 原生開發現況",
+      "summary": "Android 生態系近期變化頻繁，Vasiliy Zukanov 特地花時間研究，整理目前的發展，並預測原生開發的未來走向。",
+      "url": "https://www.techyourchance.com/the-state-of-native-android-development-november-2019/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Dev Summit 2019 應用程式使用 Coroutines Flow 的心得",
+      "summary": "Android Dev Summit 2019 應用程式剛開放原始碼。Manuel Vivo 分享團隊在其中使用 Flow 時摸索出的最佳實務。",
+      "url": "https://medium.com/androiddevelopers/lessons-learnt-using-coroutines-flow-4a6b285c0d06",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 主任工程師",
+      "summary": "你將指導團隊成員改善弱點、發揮長處，為他們設定目標並鼓勵他們達成，也將負責開發高品質產品。",
+      "url": "https://free-now.com/uk/career/jobs/engineering/lead-android-engineer-1721618/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin 開發者",
+      "summary": "加入充滿活力的開發者社群，無論身在何處，都有機會與全球頂尖品牌合作開發 Android 專案。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LiquidSwipe",
+      "summary": "LiquidSwipe 是 ViewPager 函式庫，可用來設計吸睛的新手引導畫面。",
+      "url": "https://github.com/Chrisvin/LiquidSwipe",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MusicPlayer",
+      "summary": "使用 Clean Architecture、MVVM、LiveData、Room、Koin、Coil、Service、Notification 與 ExoPlayer 實作的音樂播放器模組。",
+      "url": "https://github.com/ZahraHeydari/MusicPlayer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "adssched",
+      "summary": "Android Dev Summit 應用程式（adssched）衍生自 Google I/O 應用程式（iosched），曾用作 2018 年 11 月在加州山景城舉辦的 Android Dev Summit 官方應用程式。",
+      "url": "https://github.com/google/iosched/tree/adssched",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FlowBinding",
+      "summary": "受 RxBinding 啟發，為 Android 平台內建及獨立發布的 UI 元件提供 Kotlin Coroutines Flow 綁定 API。",
+      "url": "https://github.com/ReactiveCircus/FlowBinding",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KTX 擴充功能清單",
+      "summary": "Google 公布了所有可用 KTX 擴充功能的完整清單。",
+      "url": "https://developer.android.com/kotlin/ktx/extensions-list",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "面向 2020 年的 Android 與 iOS 應用程式功能架構",
+      "summary": "Kaushik Gopal 受 MVVM、MVI 等知名架構模式啟發，嘗試整理一套不限架構的原則，幫助開發者打造穩健、安全且可測試的應用程式功能。",
+      "url": "https://www.youtube.com/watch?v=BdGVCsHj2vU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin/Native 與跨平台開發",
+      "summary": "Vipul Shah 在這場演講中介紹 Kotlin/Native，並用共用的 Kotlin 程式碼建置可在 iOS 和 Android 上執行的 Kotlin Multiplatform 應用程式。",
+      "url": "https://www.youtube.com/watch?v=hl6M455rfrY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Coroutines 與 ReactiveX 如何處理錯誤",
+      "summary": "無論用什麼方式撰寫非同步程式碼，都得妥善處理錯誤。Milos Marinkovic 比較 Coroutines 與 ReactiveX 在這方面的做法。",
+      "url": "https://www.youtube.com/watch?v=ykrfSh2Dj8M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 在 Android 上實作 MVI",
+      "summary": "Luca Nicoletti 簡介 Jetpack Compose 如何幫助 Android 開發者落實 MVI。",
+      "url": "https://www.youtube.com/watch?v=Rc-1TAUNX_0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "寫 Kotlin 時該避免的事",
+      "summary": "Kotlin 提供許多可能，也需要開發者謹慎運用。寫 Kotlin 時有哪些做法該避免？Marcin Moskała 舉例說明。",
+      "url": "https://www.youtube.com/watch?v=-YkDyE-K2Kc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何打造不讓使用者分心的自訂應用程式",
+      "summary": "Jacek Rondio 介紹 Android Auto 介面與功能的最新變化。",
+      "url": "https://www.youtube.com/watch?v=2hv1yJ59upQ",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "學歷",
+      "summary": "Mark Allison 取得與資訊科學無關的學位，後來才轉入這個領域。他在這篇非技術文章中解釋當初的選擇，以及為什麼他覺得這段背景從未妨礙職涯發展。",
+      "url": "https://blog.stylingandroid.com/qualifications/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "只收到正面回饋",
+      "summary": "當別人重視你的看法，主動來徵詢意見時，除了簡單稱讚，還能說些什麼？Márton Braun 分享如何給出有建設性的回饋。",
+      "url": "https://zsmb.co/getting-only-positive-feedback/",
+      "sponsored": false
+    }
+  ]
+}

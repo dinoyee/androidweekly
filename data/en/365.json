@@ -1,0 +1,203 @@
+{
+  "number": 365,
+  "date": "2019-06-09",
+  "href": "/issues/issue-365",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android debug tools",
+      "summary": "Ihor Kucherenko shares his experience of usage different debugging tools, starting with Android debug tools.",
+      "url": "https://proandroiddev.com/android-debug-tools-a403a3f5bae8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Push and pop fragments in style",
+      "summary": "In this article, Prasant Barahi shows how we can implement a circular reveal during opening and closing of a fragment — in a clean way.",
+      "url": "https://proandroiddev.com/circular-reveal-in-fragments-the-clean-way-f25c8bc95257",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Looking to sell your app? Let's talk",
+      "summary": "Is life too busy? Do you wish you had the time to focus on other projects? It’s easier than you think to sell your app. We would love to make you an offer, and often can have the money in your account in less than a week.",
+      "url": "https://prometheusinteractive.com",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Storage Access Framework: Counterpoints",
+      "summary": "While Mark Murphy agrees that the Storage Access Framework API has issues, he shares some points that show how minimal the impact will be for most apps.",
+      "url": "https://commonsware.com/blog/2019/06/05/storage-access-framework-counterpoints.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Find An Android Job Through Vettery",
+      "summary": "Vettery specializes in developer roles and is completely free for job seekers. Interested? Submit your profile, and if accepted, you can receive interview requests directly from top companies growing their dev teams.",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Death of External Storage: The End of the Saga(?)",
+      "summary": "Mark Murphy reviews where we are now with regards to external storage in Q beta 4, with another set of fictionally-asked questions.",
+      "url": "https://commonsware.com/blog/2019/06/07/death-external-storage-end-saga.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Burnout",
+      "summary": "Mark Allison shares his experiences with burnout so that it might help others who are unfortunate enough to be experiencing it as well, and offer insights in to something which can affect us all irrespective how good or experienced you are at your job.",
+      "url": "https://blog.stylingandroid.com/burnout/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making incremental KAPT work (Speed Up your Kotlin projects!)",
+      "summary": "Are you using kapt with Dagger, Glide, or Room? Daniel Novak shows how you can make your project build much faster by enabling incremental annotation processing.",
+      "url": "https://medium.com/@daniel_novak/making-incremental-kapt-work-speed-up-your-kotlin-projects-539db1a771cf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adding Drop In Authentication to Your Android Apps with AWS Amplify",
+      "summary": "Kurtis Kemple shows how you can now sign up users to your Android apps without having to write a line of authentication code, using AWS Amplify.",
+      "url": "https://dev.to/kkemple/adding-drop-in-authentication-to-your-android-apps-with-aws-amplify-4kbd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to use 9-patch images for resizable backgrounds in Android",
+      "summary": "Jake Lee Shows what 9-patch images are and how to create and use then in your app.",
+      "url": "https://blog.jakelee.co.uk/how-to-use-9-patch-images-for-resizable-backgrounds-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Use Fastlane for Android (with examples)",
+      "summary": "Barry Bryant shows how Fastlane, a tool to automate all of various repetitive tasks from building and testing to notifying our teammates and deploying to Google Play, can be integrated into your project.",
+      "url": "https://willowtreeapps.com/ideas/how-to-use-fastlane-for-android-with-examples",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Effective Approach to Mobile App Testing",
+      "summary": "Robert Konarskis believes that it is a good time to start thinking about covering your apps with automated tests, and in this post he shares his findings with you.",
+      "url": "https://proandroiddev.com/effective-approach-to-mobile-testing-52f6cf4862d6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Super Simple Authentication Flow with Flutter & Firebase",
+      "summary": "In this article Andrea Bizzotto shows how to implement a simple authentication flow in Flutter, in less than 100 lines of code.",
+      "url": "https://medium.com/coding-with-flutter/super-simple-authentication-flow-with-flutter-firebase-737bba04924c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Short History of Android and Reactive Programming: Coroutines Edition",
+      "summary": "Ash Davies provides an extensive overview of the history and appropriate use of Kotlin Coroutines vs RxJava.",
+      "url": "https://proandroiddev.com/a-short-history-of-android-and-reactive-programming-coroutines-edition-573b7ee0b475",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Execution context of Kotlin Flows",
+      "summary": "Kotlin Flows are designed to enable such modularization, so let us see how they behave with respect to an execution context.",
+      "url": "https://medium.com/@elizarov/execution-context-of-kotlin-flows-b8c151c9309b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pair and Triple in Kotlin",
+      "summary": "In this blog post you will learn how to use pairs and triples in Kotlin.",
+      "url": "https://blog.mindorks.com/pair-and-triple-in-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Easy Augmentation with Decorators in Kotlin",
+      "summary": "Class Delegation in Kotlin is another powerful tool to add to your belt, and this blog post by Adam Bennett gives you some ideas as to where this might be useful in your own codebase.",
+      "url": "https://adambennett.dev/2019/06/easy-augmentation-with-decorators-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer - Android",
+      "summary": "Quora's mobile apps are critical platforms for sharing and growing the world's knowledge to millions of users. We are looking for Android engineers who are excited about both building user-facing product and designing and implementing abstractions to scale mobile development across the company.",
+      "url": "https://www.quora.com/careers/software_engineer_android?lever-origin=applied&lever-source%5B%5D=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "busuu is world´s largest language learning community with over 90 million users. We are scaling at speed and looking for smart, independent engineers to take our Android apps to the next level, providing more amazing ways for our users to interact with one another an improve their learning.",
+      "url": "https://grnh.se/93b627091",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "MYPINPAD develops industry changing payment and authentication solutions. We are looking for highly skilled Android developers to join our small experienced team developing & supporting existing MPP products. 100% Kotlin. International candidates considered (potentially as long term consultants)",
+      "url": "https://mypinpad.com/careers/#android-developers",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Etsy is looking for a passionate Senior Android Engineer to join the Mobile Engineering team. In this role you will be working to create exceptional native experiences for our customers on Google’s mobile OS. You will need to be an amazing technical contributor who thrives in busy environment.",
+      "url": "https://jobs.lever.co/etsy/3f3c5f10-20b4-477a-aa23-23cda24bca06",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android (Kotlin) Engineer",
+      "summary": "Is Android Lifecycle wrangling one of your favorite team sports? At WillowTree, Sr Android Engineers have the freedom to create products that impact millions of users and improve people’s lives. Life is Short. Love your Job,",
+      "url": "https://grnh.se/d42dcdda2",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CalendarView",
+      "summary": "A highly customizable calendar library for Android, powered by RecyclerView.",
+      "url": "https://github.com/kizitonwose/CalendarView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kson",
+      "summary": "An annotation processor generates Gson TypeAdapter from Kotlin Data Classes",
+      "url": "https://github.com/aafanasev/kson",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Vector",
+      "summary": "Kotlin Coroutines based MVI architecture library for Android",
+      "url": "https://github.com/haroldadmin/Vector",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "AndroidX Versions",
+      "summary": "Google has made it lot easier to see what the latest version of each AndroidX library is with a new table, as well as links to release notes for each version.",
+      "url": "https://developer.android.com/jetpack/androidx/versions",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Chicago Roboto 2019",
+      "summary": "Chicago Roboto 2019 Session videos",
+      "url": "https://chicagoroboto.com/session-videos/",
+      "sponsored": false
+    }
+  ]
+}

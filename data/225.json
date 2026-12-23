@@ -1,0 +1,196 @@
+{
+  "number": 225,
+  "date": "2016-10-02",
+  "href": "/issues/issue-225",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "快速設定圖塊",
+      "summary": "從 Android 7.0（API 24）起，任何 App 都能建立快速設定圖塊，讓使用者從通知面板上方快速存取重要功能。",
+      "url": "https://medium.com/google-developers/quick-settings-tiles-e3c22daf93a8#.6oty9then",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發實務建議",
+      "summary": "Amit Shekhar 整理了自己的 Android 開發實務。內容雖然沒有驚人之處，仍是一份值得參考的清單。",
+      "url": "https://medium.com/@amitshekhar/android-development-best-practices-83c94b027fd3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Launchpad Build Lagos 活動回顧：聚焦 Firebase",
+      "summary": "Chike Mgbemena 回顧在拉哥斯舉辦的 Google Launchpad 活動。",
+      "url": "http://chikemgbemena.com/2016/09/27/recap-lagos-launchpad-developers-conference-all-about-firebase/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓舊版 Android 也能使用共用元素轉場",
+      "summary": "在 Lollipop 以上版本實作共用元素轉場相當容易，要支援舊版 Android 則可能讓人卻步。其實做法沒那麼複雜，本文將示範如何實作。",
+      "url": "https://medium.com/@aitorvs/android-shared-element-transitions-for-all-b90e9361507d#.sca2aotn9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "寫出更好的 Adapter",
+      "summary": "實作 Adapter 是 Android 開發者最常做的工作之一。寫久了容易忽略程式碼的品質，連難看的寫法都習以為常。是時候仔細檢視 Adapter 的寫法了。",
+      "url": "https://medium.com/@dpreussler/writing-better-adapters-1b09758407d2#.wj9lu8s7o",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Wear：使用 Data Layer API",
+      "summary": "Manuel Vicente Vivo 說明使用 Data Layer API 同步手機與穿戴裝置時的注意事項。",
+      "url": "https://medium.com/@manuelvicnt/android-wear-accessing-the-data-layer-api-d64fd55982e3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Espresso 測試 TextSwitcher",
+      "summary": "本文說明用 Espresso 測試 TextSwitcher 時遇到的問題、成因與解法。",
+      "url": "http://www.ottodroid.net/?p=493",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android Activity 與 View 加入滑動動畫",
+      "summary": "Kyle Banks 示範如何為 Android 的 View 與 Activity 加入基本的左右滑動動畫。",
+      "url": "https://kylewbanks.com/blog/left-and-right-slide-animations-on-android-activity-or-view",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 ActiveAndroid 實作 ORM：第 1 篇",
+      "summary": "只要跟上資料庫結構的變更，用 ActiveAndroid 管理資料庫就很輕鬆。Robert Scott Carson 在這個教學系列分享自己的心得。",
+      "url": "http://www.rscottcarson.com/2016/09/22/the-ultimate-guide-to-orm-in-android-using-activeandroid-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 當機回報工具比較",
+      "summary": "本文簡介幾款熱門工具，可偵測 App 當機，協助開發者修正造成當機的錯誤。",
+      "url": "https://www.captechconsulting.com/blogs/a-comparison-of-android-crash-reporting-tools",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play Services：Google Cast v3 與媒體",
+      "summary": "Paul Trebilcox-Ruiz 示範如何使用在 2016 Google I/O 發表的 Cast SDK v3，建立支援 Cast 的基本 Android App。",
+      "url": "https://code.tutsplus.com/tutorials/google-play-services-google-cast-v3-and-media--cms-26893",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ExoPlayer 2.x 登場，附常見問題解答",
+      "summary": "Google 推出 ExoPlayer 2.x 首個版本。這次函式庫大幅更新，調整了 API 與架構，也加入許多新功能。",
+      "url": "https://medium.com/google-exoplayer/exoplayer-2-x-its-here-plus-faqs-cce34b0d4c7b#.196w7wq8l",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何重新規劃 Buffer Android App 的套件結構",
+      "summary": "Joe Birch 分享團隊重新思考 Buffer Android App 整體套件結構的過程，以及一路上的收穫。",
+      "url": "https://overflow.buffer.com/2016/09/26/android-rethinking-package-structure/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Firebase Task（第 3 篇）",
+      "summary": "介紹 Android 版 Play services Task API 的系列文章來到第 3 篇，這次深入探討 Task 的進階用法。",
+      "url": "https://firebase.googleblog.com/2016/09/become-a-firebase-taskmaster-part-3_29.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "求職遇到挫折？試試 Hired",
+      "summary": "受夠了緊迫盯人的招募人員和沒有下文的面試？透過 Hired，有機會收到超過 4,000 家公司的邀約，還有個人化職涯支援，讓你只與適合的公司洽談。",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=frustrated&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Photo Editor SDK",
+      "summary": "為 App 加入功能與風格豐富的相片編輯器，只要幾分鐘就能依需求完整自訂 SDK。",
+      "url": "https://www.photoeditorsdk.com/?utm_source=androidweekly&utm_medium=email&utm_term=newsletter&utm_content=20160925&utm_campaign=aw-20160925",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "觸及超過 47500 位 Android 開發者",
+      "summary": "在 Android Weekly 刊登贊助文章，將專為 Android 開發者打造的產品或服務直接介紹給目標讀者。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Square 徵 Register Android 工程師",
+      "summary": "Android 開發並不容易！Square 透過開發函式庫、打破慣例，讓精美的 UI 更容易實作，也讓令人驚豔的設計成為可能。我們正在打造新一代 Android App，以精準嚴謹的工程方法開發行動產品，大力投資測試自動化與工具，提升品質，讓客戶用得開心。",
+      "url": "https://www.smartrecruiters.com/Square/98905122-android-engineer-register",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "groupie",
+      "summary": "Groupie 協助你顯示及管理複雜的 RecyclerView 版面配置。你可以依邏輯將內容分組，由 Groupie 處理變更通知。",
+      "url": "https://github.com/Genius/groupie",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-junit5",
+      "summary": "可在 Android 環境中執行 JUnit 5 單元測試的 Gradle 外掛程式。",
+      "url": "https://github.com/aurae/android-junit5",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "epoxy",
+      "summary": "Epoxy 是用來在 RecyclerView 中建構複雜畫面的 Android 函式庫。它封裝了 ViewHolder、項目類型、項目 ID、跨欄數等樣板程式碼，簡化含多種 View 類型的畫面開發，也支援儲存 View 狀態、自動比對項目變更。",
+      "url": "https://github.com/airbnb/epoxy",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ConstraintLayout alpha 9 已推出",
+      "summary": "Google 發布 ConstraintLayout alpha 9，已包含 1.0 的完整功能，也是首個 beta 候選版前的最後一個版本。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/constraintlayoutalpha9isnowavailable",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Icon Animator",
+      "summary": "Roman Nurik 著手開發了一款製作圖示動畫的網頁工具。目前仍是 beta 版，歡迎試用並提供意見。",
+      "url": "https://romannurik.github.io/AndroidIconAnimator/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "實用的 Android 架構",
+      "summary": "這場 360AnDev 演講分享 Coursera Android App 的開發經驗，從使用 MVC 遇到的問題談起，說明如何以 MVC 為起點，逐步找出符合 App 需求的架構。",
+      "url": "https://realm.io/news/360andev-richa-khandelwal-effective-android-architecture-patterns-java/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 GDE Lisa Wray 聊 Data Binding",
+      "summary": "本集 Fragmented 團隊訪問 Genius Android App 的創作者、精通 Data Binding 的 Lisa Wray。",
+      "url": "http://fragmentedpodcast.com/episodes/057/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 55: Glide",
+      "summary": "本集 Chet 與 Romain 邀請 Google Photos 團隊的 Sam Judd，聊聊圖片載入與快取函式庫 Glide，以及 Google Photos App 如何使用它。",
+      "url": "http://androidbackstage.blogspot.com/2016/08/episode-55-glide.html",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "The Open Mobile Summit 2016 舊金山場",
+      "summary": "The Open Mobile Summit 邁入第 8 年，是北美規模最大、與會主管層級最高的數位產品年度盛會，吸引 500+ 位高階主管參加，來自極具影響力的消費品牌、行動優先企業及 App 業界翹楚。",
+      "url": "http://openmobilemedia.com/san-francisco/?utm_source=Android+Weekly&utm_medium=Newsletter&utm_campaign=4563",
+      "sponsored": false
+    }
+  ]
+}

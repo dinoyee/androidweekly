@@ -1,0 +1,217 @@
+{
+  "number": 516,
+  "date": "2022-05-01",
+  "href": "/issues/issue-516",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 密封類別入門",
+      "summary": "Bevan Steele 帶你快速認識 Kotlin 的密封類別。",
+      "url": "https://www.rockandnull.com/sealed-class-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "免費 Play Store 資料安全性報表產生器",
+      "summary": "Privado CLI 會掃描應用程式的程式碼，自動辨識應用程式收集的資料類型，以及與 SDK 分享的資料類型，再據此產生可直接匯入 Play Store 控制台的資料安全性報表。點此進一步了解這項免費工具。",
+      "url": "https://www.privado.ai/data-safety-report?utm_source=paid&utm_medium=email-androidw&utm_campaign=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "追查 Worker 意外當機的原因",
+      "summary": "WorkManager 很適合在 Android 上排程背景工作，但排程工作的生命週期獨立於應用程式，因此可能意外當機。Jeroen Mols 說明原因與預防方式。",
+      "url": "https://jeroenmols.com/blog/2022/04/27/workmanager-crash/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼要驗證 Gradle Wrapper",
+      "summary": "JD Porterfield 分享幾項 Gradle 技巧，協助提升專案安全性，防範針對開發工具的攻擊。",
+      "url": "https://jdvp.me/articles/Gradle-Wrapper-Validation",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "改善應用程式發布協作與自動化",
+      "summary": "用 Runway 改善行動應用程式發布流程！Runway 可串接 GitHub、Play Console 等現有工具，簡化並自動執行從啟動、送審到發布的各個步驟，還能依自訂設定自動分階段推出。立即免費開始使用！",
+      "url": "https://www.runway.team/?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=may_01",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Fastlane 與 GitHub Actions 為不同產品變種的 Android 應用程式建立 CI/CD 流程",
+      "summary": "Kashif Mehmood 示範如何使用 Fastlane 與 GitHub Actions 建置及分發不同產品變種的應用程式。",
+      "url": "https://proandroiddev.com/ci-cd-pipeline-for-flavoured-android-apps-using-fastlane-and-github-actions-51667b7175af?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 用 SSE 實作從伺服器到用戶端的單向通訊",
+      "summary": "Hitesh Chopra 探討 Server-Sent Events（SSE）的作用與不同的通訊機制，並說明如何在 Android 應用程式中實作 SSE。",
+      "url": "https://proandroiddev.com/unidirectional-server-client-communication-using-sse-in-android-79b825aa0670?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何模擬 Retrofit API 呼叫或其他介面",
+      "summary": "開發新功能時，常會遇到後端尚未就緒的情況。Roman Kamyshnikov 分享模擬 API 呼叫的技巧。",
+      "url": "https://proandroiddev.com/how-to-mock-retrofit-api-calls-or-any-other-interface-53161eee6789?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "重新思考使用者操作，改善單向資料流",
+      "summary": "Rygel Lou 說明如何在實作單向資料流（UDF）時，把使用者操作放在重要位置，讓 Composable 維持簡潔。",
+      "url": "https://proandroiddev.com/passive-views-keep-your-ui-code-simple-and-stupid-part-2-ec7ee456167c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Data Binding 進階技巧：版面配置運算式",
+      "summary": "Ivan Kušt 教你在 Android 的資料繫結中使用版面配置運算式，讓程式碼更簡潔、更不易出錯。",
+      "url": "https://www.raywenderlich.com/27762347-advanced-data-binding-in-android-layout-expressions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MAD Skills 架構系列總整理",
+      "summary": "快速回顧 MAD Skills 架構系列各集的重點。",
+      "url": "https://android-developers.googleblog.com/2022/04/architecture-mad-skills-series-wrap-up.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 13 Developer Beta 1 隨筆",
+      "summary": "Mark Murphy 探索 Android 13 Beta 1，檢視 API 有哪些變化。",
+      "url": "https://commonsware.com/blog/2022/04/30/random-musings-android-13-beta-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用泛型建立可重複使用的 Composable",
+      "summary": "James Shvarts 分享如何用泛型建立可重複使用的 Composable 對話方塊。",
+      "url": "https://www.valueof.io/blog/compose-composable-function-generics",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Flow 筆記",
+      "summary": "Maia Grotepass 分享她整理的 Kotlin Flow 圖解筆記。",
+      "url": "https://www.maiatoday.net/p/flow-notes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 與 Firebase 打造 Android 應用程式",
+      "summary": "Marina Coelho 使用 Jetpack Compose，搭配 Firebase Authentication、Crashlytics、Cloud Firestore 與 Hilt 等 Google 工具，從零開始打造應用程式。",
+      "url": "https://firebase.blog/posts/2022/04/building-an-app-android-jetpack-compose-firebase",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 框架中追蹤 Monet",
+      "summary": "Sid Patil 探索 Monet 帶來的變更，了解動態主題的底層運作方式，以及它如何支援全新的 Material You 設計。",
+      "url": "https://siddroid.com/post/android/chasing-monet-inside-the-android-framework/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 70k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（加州舊金山／遠端）",
+      "summary": "加入 Instacart 擔任 Android 工程師，與團隊打造穩健、架構良好的原生應用程式，簡化從商店將訂單送到顧客家門口的複雜流程。",
+      "url": "https://instacart.careers/job/?id=1924570",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（多倫多或溫哥華）",
+      "summary": "Konrad 歡迎各種資歷的 Android 開發者加入行動開發團隊，為全球最令人期待的企業打造原生應用程式。我們有 200+ 名開發者，喜歡挑戰難題、學習新知，也享受開發的樂趣！",
+      "url": "https://grnh.se/3e62bee73us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（美國，遠端）",
+      "summary": "Doximity 誠徵 Android 軟體工程師，加入由 10 名 Android 工程師組成的團隊。公司位於加州舊金山，整個 Android 團隊都採遠端工作，並使用業界標準工具協作。",
+      "url": "https://grnh.se/3bc1bcab1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端）",
+      "summary": "Fabulous 誠徵資深 Android 開發者，讓你寫的程式碼服務全球數百萬使用者。",
+      "url": "https://apply.workable.com/fabulousco/j/D5C26AAF24/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（米蘭或遠端）",
+      "summary": "我們是歐洲領先的應用程式開發商之一，擁有數千萬名活躍使用者，每日下載量達數十萬次。誠徵有實力、有熱情的原生 Android 開發者，一起打造 Play Store 上最出色的應用程式，並改善團隊採用的技術。",
+      "url": "https://bendingspoons.com/careers.html?cmp=350&job=5dfc98ae55358a492f023ecb&flt0_0=False",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Privacy Sandbox on Android 首個開發者預覽版",
+      "summary": "Google 推出 Privacy Sandbox on Android 的首個開發者預覽版，讓開發者搶先體驗 SDK Runtime 與 Topics API。",
+      "url": "https://android-developers.googleblog.com/2022/04/first-preview-privacy-sandbox-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 13 Beta 1 正式推出",
+      "summary": "Google 已推出 Android 13 的首個 Beta 版。",
+      "url": "https://android-developers.googleblog.com/2022/04/android-13-beta-1-blog.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "迎接 Jetpack DataStore，告別 SharedPreferences",
+      "summary": "Bhavna Thacker 介紹 Google 推薦的 Jetpack DataStore，用來持久儲存過去通常交由 SharedPreferences 處理的小型資料集。",
+      "url": "https://www.youtube.com/watch?v=gcDpBk1nwX4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play Coffee break 與 Jimjum Studios 對談",
+      "summary": "全新 Google Play Coffee breaks 系列首集邀請 Jimjum Studios 的 Nimrod Kimhi 與 Google Play 的 Leo Olebe 對談，分享推出獨立遊戲並帶動成長的經驗。",
+      "url": "https://www.youtube.com/watch?v=6cKCFYzBuwY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "應用程式架構現場問答",
+      "summary": "MAD Skills 架構系列的現場問答由 Manuel Vivo 主持，Yigit Boyar、TJ Dahunsi 與 Miłosz Moczkowski 共同參與。",
+      "url": "https://www.youtube.com/watch?v=_2BtE1P6MPE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Adit Lal 談 Andromeda 開源 Jetpack Compose 設計系統",
+      "summary": "這場演講介紹打造全新函式庫 Andromeda 的心得。這套開源設計系統提供自訂元件，主題也可依需求調整。",
+      "url": "https://www.youtube.com/watch?v=g68-miaxRs8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "CameraX VideoCapture API",
+      "summary": "Marwa Mabrouk 說明 CameraX 的重要性，並介紹 v1.1 的新功能，包括呼聲很高的 VideoCapture API。",
+      "url": "https://www.youtube.com/watch?v=FsId_kaYyiE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase 2022 年 4 月版本資訊",
+      "summary": "Frank van Puffelen 介紹 Firestore 快取資料的效能改善、Realtime Database 的新資料檢視器、Firebase 在 Google I/O 2022 的動態等消息。",
+      "url": "https://www.youtube.com/watch?v=wR3VB4OM8pw",
+      "sponsored": false
+    }
+  ]
+}

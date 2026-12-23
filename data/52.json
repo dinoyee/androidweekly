@@ -1,0 +1,119 @@
+{
+  "number": 52,
+  "date": "2013-02-05",
+  "href": "/issues/issue-52",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "PreferenceActivity、PreferenceFragment 與設定標頭（第 1 篇）",
+      "summary": "Gabriele Mariotti 在這系列文章中介紹如何依照 Android 的慣例，為應用程式建立偏好設定。",
+      "url": "http://gmariotti.blogspot.it/2013/01/preferenceactivity-preferencefragment.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "PreferenceActivity、PreferenceFragment 與設定標頭（第 2 篇）",
+      "summary": "",
+      "url": "http://gmariotti.blogspot.it/2013/01/preferenceactivity-preferencefragment_28.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "PreferenceActivity、PreferenceFragment 與設定標頭（第 3 篇）",
+      "summary": "",
+      "url": "http://gmariotti.blogspot.de/2013/02/preferenceactivity-preferencefragment.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 onDestroy 成了新的 onStop 嗎？",
+      "summary": "Kiran Rao 介紹在 Activity 生命週期中使用 onStop 的好處、容易踩到的坑，以及更好的用法。",
+      "url": "http://curioustechizen.blogspot.de/2013/01/android-ondestroy-is-new-onstop.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 GPS 有多準？",
+      "summary": "Andy Gup 的〈了解定位〉詳解 GPS 定位資料的必備知識。",
+      "url": "http://www.andygup.net/?p=1105",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式基本品質指南",
+      "summary": "這份 Android 應用程式品質檢查清單可幫你快速執行品質檢查，確認應用程式達到基本品質門檻。",
+      "url": "http://developer.android.com/distribute/googleplay/quality/core.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Bugdroid 徵求 Android/Linux 工程師！",
+      "summary": "Genymobile 是專精於 Android 作業系統與應用程式的法國公司。我們正在尋找熱愛 Android 和金屬樂的 Linux 駭客。想參與家庭自動化、連網裝置等創新專案嗎？歡迎加入團隊！",
+      "url": "https://genymobile.recruiterbox.com/jobs?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Android 開發者大會",
+      "summary": "這篇文章介紹 2 月 7 至 8 日在舊金山 Apps World North America 舉辦的免費 Android 開發者活動。多位知名 Android 開發者、作者、技術推廣者與營運商將分享各自的 Android 經驗。",
+      "url": "http://www.apps-world.net/blog/2013/01/north-america/android-developer-conference-highlights-at-appsworld?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EventBus",
+      "summary": "EventBus 是為 Android 最佳化的發布／訂閱式事件匯流排，常用來讓 Activity、Fragment 和背景執行緒彼此傳遞事件。",
+      "url": "https://github.com/greenrobot/EventBus",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GlowPadBackport",
+      "summary": "GlowPadView 由環狀排列的圓點組成，使用者可將中央把手拖向不同的自訂目標。這個元件主要以 Google 在 Android 4.2 Jelly Bean 中的 GlowPadView 內部實作為基礎。",
+      "url": "https://github.com/rock3r/GlowPadBackport",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TimesSquare",
+      "summary": "TimeSquare 是可獨立使用的 Android 元件，讓使用者從日曆檢視中選取單一日期。",
+      "url": "http://corner.squareup.com/2013/01/times-square.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ADAFramework",
+      "summary": "Android Data Abstraction Framework 是用來簡化程式碼的 ORM 函式庫。從豐富的範例與螢幕錄影來看，這個框架還不錯，不過我在程式碼儲存庫中沒看到任何測試，無法評估它的穩健性。",
+      "url": "https://github.com/mobandme/ADA-Framework",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "JazzyViewPager",
+      "summary": "這個容易上手的 ViewPager 提供多種自訂滑動動畫。只要把 ViewPager 換成 JazzyViewPager 就能使用。",
+      "url": "https://github.com/jfeinstein10/JazzyViewPager",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "用 parcelabler 實作 Android 的 Parcelable 介面",
+      "summary": "撰寫 Parcelable 實作相當耗時。Dallas Gutauckis 開發的產生器能代為產生所有樣板程式碼。",
+      "url": "http://dallasgutauckis.com/2012/01/20/parcelabler-for-implementing-androids-parcelable-interface/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "外流文件證實 Android Key Lime Pie 即將推出",
+      "summary": "坊間已有消息傳開，Key Lime Pie 就快來了。",
+      "url": "http://latestandroidnews.weebly.com/2/post/2013/02/leaked-documents-confirm-android-key-lime-pie-launch.html",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "number": 528,
+  "date": "2022-07-24",
+  "href": "/issues/issue-528",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "不用實體裝置也能熟悉 Wear OS 3",
+      "summary": "Ataul Munim 簡介 Wear OS 特有的 UI 畫面，接著建立模擬器，從使用者角度探索操作體驗，最後整理重點。",
+      "url": "https://medium.com/androiddevelopers/get-familiar-with-wear-os-3-without-a-physical-device-e7962c97f02b?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 iOS CI/CD 提供可彈性擴充的雲端 Apple silicon 運算資源",
+      "summary": "透過完全虛擬化、可彈性擴充的 M1 運算方案，加速轉移到 Apple Silicon，讓建置與測試比以往更快。",
+      "url": "https://www.bitrise.io/why/technologies/virtualized-m1-environment?utm_source=sponsorship&utm_medium=cpc&utm_campaign=androidweekly_m1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 互通應用：在 RecyclerView 中使用 Compose",
+      "summary": "Chris Arriola 說明最新版 Compose UI 與 RecyclerView 函式庫如何改善在 RecyclerView 中混用 Compose 的效能。",
+      "url": "https://medium.com/androiddevelopers/jetpack-compose-interop-using-compose-in-a-recyclerview-569c7ec7a583?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Road to GDE：培育未來的 Google Developer Experts",
+      "summary": "Justyna Politanska-Pyszko 介紹 Road to GDE 計畫，說明它如何協助來自科技界長期代表性不足族群的開發者，一步步成為 GDE。",
+      "url": "https://medium.com/google-developer-experts/road-to-gde-supporting-future-google-developer-experts-98a47384d81?source=rss----a67bd6fa7d58---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "以行動端為優先的監控加快業務成長",
+      "summary": "監控盲點會拖慢行動開發團隊的腳步。無論是監控新版本、處理服務中斷，或是改善關鍵功能來提高參與度與營收，都需要能回答問題的資料，省去猜測。參加線上講座，看看 Embrace 如何做到。",
+      "url": "https://go.embrace.io/WBNR-The-10-Fundamentals-of-Mobile-First-Visibility_1GET.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-7-24",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AppStartup 與 Hilt 自訂 WorkManager",
+      "summary": "Divyansh Saraswat 介紹 WorkManager 的最佳實務，包括如何使用 App Startup 函式庫高效率地初始化元件。",
+      "url": "https://proandroiddev.com/customize-workmanager-with-appstartup-hilt-97c16d103052",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Moshi 與 Retrofit 動態反序列化 JSON",
+      "summary": "Aleksandar Zekovic 說明如何用 Moshi 與 Retrofit 將多型 JSON 物件反序列化。",
+      "url": "https://proandroiddev.com/dynamic-json-deserialization-moshi-retrofit-d4a28645b022",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在正式上線的 App 使用 Kotlin Multiplatform 一年後的心得",
+      "summary": "Harshith Shetty 分享他如何在廣受使用的 Kotlin Multiplatform 專案中維持快速開發的步調。",
+      "url": "https://betterprogramming.pub/experience-using-kmp-in-production-apps-for-a-year-2474406d99d4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Google 的 Now in Android 開源專案",
+      "summary": "Jaewoong Eum 解析 Now in Android 開源專案，介紹 App 的整體架構與採用的技術組合。",
+      "url": "https://getstream.io/blog/exploring-now-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 Jetpack Compose 更改系統列顏色",
+      "summary": "Arkadiusz Chmura 示範如何用 Compose 更改狀態列與導覽列的顏色，無須修改任何 XML 檔案。",
+      "url": "https://arkadiuszchmura.com/posts/how-to-change-system-bar-colors-in-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Appyx 正式發布！",
+      "summary": "Zsolt Kocsi 宣布公開推出 Android App 框架 Appyx。這套輕量框架能快速製作原型，涵蓋業務邏輯與 UI 的 @Composable 函式。",
+      "url": "https://medium.com/bumble-tech/appyx-is-released-1-0-alpha02-41a27ad3b0cd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "movableContentOf 與 movableContentWithReceiverOf",
+      "summary": "Jorge Castillo 分享在 Jetpack Compose 中追蹤組合的小技巧。",
+      "url": "https://effectiveandroid.substack.com/p/movablecontentof-and-movablecontentwithreceivero",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 Mobius 教學",
+      "summary": "Massimo Carli 介紹 Mobius 這套管理狀態變化與副作用的函數反應式框架，並示範如何將它接到 Android UI。",
+      "url": "https://www.raywenderlich.com/33984930-mobius-tutorial-for-android-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何讀懂 Jetpack Compose 程式碼",
+      "summary": "Alex Styl 從熟悉 Android View 的開發者角度介紹 Jetpack Compose 基礎，幫你更快學會 Compose。",
+      "url": "https://www.composables.co/blog/compose-intro",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓你的 App 支援大螢幕",
+      "summary": "Roberto Orgiu 說明支援大螢幕的重要性，以及如何著手正確處理螢幕方向變更、長寬比等問題。",
+      "url": "https://medium.com/androiddevelopers/make-your-app-large-screen-ready-baf8fe505ae7?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 70k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（安大略省多倫多或卑詩省溫哥華）",
+      "summary": "Konrad 廣徵各種資歷的 Android 開發者加入行動開發團隊，為全球最具吸引力的企業打造原生 App。我們的團隊有 200+ 名開發者，喜歡一起挑戰難題、學習新知，享受開發的樂趣！",
+      "url": "https://grnh.se/daa0ecad3us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "chess.kt",
+      "summary": "以 Kotlin 打造的多平台西洋棋後端。",
+      "url": "https://github.com/krossovochkin/chess.kt",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kevlar",
+      "summary": "Kevlar 是 Android App 的安全工具函式庫，分為 antipiracy、rooting 和 integrity 共 3 個套件，各自提供專用工具與元件。",
+      "url": "https://kevlar-kt.github.io/kevlar/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Appyx",
+      "summary": "適用於 Jetpack Compose 的輕量 Android App 框架，支援快速製作原型，並提供導覽引擎。",
+      "url": "https://bumble-tech.github.io/appyx/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dose-android",
+      "summary": "Dose 是開發中的 Android App，會在身體需要用藥時準時提醒你。整個 App 以 Kotlin 和 Jetpack Compose 打造，採用 MVVM + Clean Architecture。",
+      "url": "https://github.com/waseefakhtar/dose-android",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Jetpack Compose 最新版本與依賴項目",
+      "summary": "Alex Styl 架設的網站，可用來查詢 Compose 最新版本。",
+      "url": "https://www.jetpackcomposeversion.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "今天終於搞懂 Insets 怎麼運作了",
+      "summary": "兩位義大利開發者直播寫程式、學習 Jetpack Compose。這一集由 Alex Vanyo 帶他們弄懂 Insets。",
+      "url": "https://www.youtube.com/watch?v=rorofoIpo1A",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "發掘 Android 鮮為人知的祕訣",
+      "summary": "你已掌握 Android 開發，現在就用全球最佳資源補齊全貌，掌握平台不斷演進的方向，發掘連 Google 員工都不知道的技巧。立即取得 Android Intelligence，從全新角度認識 Android。",
+      "url": "https://www.androidintel.net/?utm_source=androidweekly2&utm_medium=newsletter&utm_campaign=ai072422",
+      "sponsored": true
+    }
+  ]
+}

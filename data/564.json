@@ -1,0 +1,203 @@
+{
+  "number": 564,
+  "date": "2023-04-02",
+  "href": "/issues/issue-564",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓想法有據可循",
+      "summary": "Iury Souza 分享開發 Gradle 外掛程式的緣起，這個外掛能用 Mermaid.js 自動產生架構圖。",
+      "url": "https://iurysouza.dev/automating-project-architecture-graphs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 效能最佳化的關鍵策略",
+      "summary": "認識維持 Android 應用程式效能與穩定性的開發準則，涵蓋記憶體使用、網路請求、應用程式啟動和 UI 渲染效能。",
+      "url": "https://www.instabug.com/blog/key-performance-optimization-strategies-for-your-android-app-part-1?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q123-apr",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Kotlin 列舉型別，簡化程式碼",
+      "summary": "D'haval Asodariya 透過程式碼範例探討 Kotlin 列舉型別的進階用法，幫你掌握如何在自己的專案中運用。",
+      "url": "https://towardsdev.com/mastering-enums-in-kotlin-a-guide-to-simplify-your-code-130b5934cb16",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Dagger 與 Hilt 走向跨平台：使用 kotlin-inject",
+      "summary": "Fred Porciúncula 比較 kotlin-inject 與 Dagger、Hilt 的差異，讓熟悉後兩者的開發者能輕鬆上手 kotlin-inject。",
+      "url": "https://proandroiddev.com/from-dagger-hilt-into-the-multiplatform-world-with-kotlin-inject-647d8e3bddd5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "分階段發布，不必每天手動調整",
+      "summary": "每次發布都要天天登入 Play Console，在文字方塊裡改數字，十分耗時。Runway 支援自動化、可自訂的分階段發布，省去這項每日例行工作。",
+      "url": "https://get.runway.team/google-play?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=apr_2_23",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓應用程式的身分驗證更順暢",
+      "summary": "Niharika Arora 說明 Credential Manager API 如何幫助開發者和使用者解決安全性與易用性問題。",
+      "url": "https://medium.com/androiddevelopers/bringing-seamless-authentication-to-your-apps-using-credential-manager-api-b3f0d09e0093",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何解決 Jetpack Compose 1.4.0 引入的鍵盤問題",
+      "summary": "Patryk Kosieradzki 說明 Jetpack Compose 1.4.0 穩定版的一項重大問題，並提出正式修正前可嘗試的替代做法。",
+      "url": "https://patrykkosieradzki.com/how-to-fix-keyboard-issues-introduced-in-the-latest-jetpack-compose-1-4-0/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中使用 Navigation 元件",
+      "summary": "想為 Compose 畫面加入導覽功能嗎？Daniel Cook 介紹 Jetpack Navigation 及其優缺點。",
+      "url": "https://bignerdranch.com/blog/using-the-navigation-component-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用程式碼切換主題",
+      "summary": "延續上週的 Jetpack Compose 主題教學，Alex Styl 本週示範如何用程式碼切換主題。",
+      "url": "https://www.composables.co/tutorials/change-themes",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "更新應用程式小工具入門",
+      "summary": "隨著應用程式小工具再度受到關注，Thomas Künneth 開啟新系列，深入探討更新小工具的技巧。",
+      "url": "https://dev.to/tkuenneth/updating-widgets-introduction-4cof",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 OpenAI 工具協助 Android 開發",
+      "summary": "Craig Dunn 探討 Android 開發者可以如何運用採用 OpenAI 與 ChatGPT 技術的工具。",
+      "url": "https://devblogs.microsoft.com/surface-duo/android-openai-chatgpt-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Chucker 檢查 Android 上的 Ktor 網路流量",
+      "summary": "Yves Kalume 示範如何使用 Chucker 檢查應用程式的網路流量，直接查看所需資料，無須將手機連上 IDE。",
+      "url": "https://proandroiddev.com/inspect-ktors-network-traffic-on-android-with-chucker-ee2b0e52647a",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫上 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（瑞典斯德哥爾摩）",
+      "summary": "Bontouch 的目標很單純，也很有野心：打造世界上最棒的應用程式。我們的產品在 196 個國家有超過 5,000 萬人使用，目前在斯德哥爾摩與卡爾馬招募人才。歡迎加入！",
+      "url": "https://careers.bontouch.com/jobs/1460951-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-media",
+      "summary": "提供 Media 可組合元件的函式庫，可透過 AndroidX Media3（ExoPlayer 的後繼者）播放媒體。",
+      "url": "https://github.com/fengdai/compose-media",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-navigation-reimagined",
+      "summary": "小巧易用的 Jetpack Compose 導覽函式庫，功能完整且可自訂。",
+      "url": "https://github.com/olshevski/compose-navigation-reimagined",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-inject",
+      "summary": "在編譯期執行依賴注入的 Kotlin 函式庫。",
+      "url": "https://github.com/evant/kotlin-inject",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Mercari 減少 355K 行程式碼",
+      "summary": "看看 Mercari 如何用 Jetpack Compose 重寫應用程式，減少 355K 行程式碼，降幅達 69%。",
+      "url": "https://android-developers.googleblog.com/2023/03/mercari-reduces-lines-of-code-by-rebuilding-with-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KotlinConf 2023：看直播，讓你的問題獲得解答！",
+      "summary": "JetBrains 將在 YouTube 直播 KotlinConf’23，即使無法親自到場，也能全程參與大會。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/03/kotlinconf-2023-livestream/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 設計 API，第 2 篇",
+      "summary": "Márton Braun 延續前篇的探討，分享更多運用 Kotlin 的最佳實務。",
+      "url": "https://www.youtube.com/watch?v=yd53A8o0cBQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 基礎：彙總函式，集合系列第 7 篇",
+      "summary": "這是 Stavro Xhardha 的 Kotlin 基礎課程中，講解 Kotlin 集合的第 7 篇。",
+      "url": "https://www.youtube.com/watch?v=_gNirTpEqX4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 3D 渲染",
+      "summary": "跟著 Romain Guy 探索精彩的 3D 效果，深入了解 Filament 及其與 Android 的整合方式！",
+      "url": "https://www.youtube.com/watch?v=2C0wFVTtq2s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Flow API：讓 Flow 重試！",
+      "summary": "Charfaoui Younes 介紹兩個能讓 Flow 重試的運算子函式，為程式碼增添功能。",
+      "url": "https://www.youtube.com/watch?v=hGASwKGwg9Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從 Kotlin Multiplatform 正式上線到玩轉 Compose",
+      "summary": "在這集雙主題特輯中，Touchlab 的 Kevin Galligan、Tadeas Kriz 和 Russell Wolf 聊到即將在 KotlinConf ‘23 舉辦的工作坊，主題是如何將 Kotlin Multiplatform 導入正式環境。",
+      "url": "https://www.youtube.com/watch?v=MU1SLpwyesY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Mike McQuaid 聊 Homebrew",
+      "summary": "Nicola Corti 與 Mike McQuaid 暢談 macOS 套件管理工具 Homebrew 的大小事。",
+      "url": "https://thebakery.dev/55/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose Navigation：完整入門課程",
+      "summary": "Daniel Atitienei 示範如何在 Jetpack Compose 中實作畫面之間的導覽。",
+      "url": "https://www.youtube.com/watch?v=jt5sJEnDsSQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Zalim Bashorov 與 Sébastien Deleuze 介紹 Kotlin/Wasm",
+      "summary": "Zalim Bashorov 與 Sébastien Deleuze 深入剖析 Kotlin/Wasm 技術堆疊的內部運作，說明 Kotlin 程式碼如何編譯成 WebAssembly，並仔細解讀產生的程式碼及其結構。",
+      "url": "https://www.youtube.com/watch?v=LCtMC_IVCKo",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Kotlin 對決十億美元的錯誤",
+      "summary": "Corey Latislaw 分享她創作圖像小誌的過程。故事中，Kotlin 是帶人脫離 Java 的救星；她也介紹了將構想化為作品的工具與技巧。",
+      "url": "https://www.sketchnoting.tech/thoughts/kotlin-vs-the-billion-dollar-mistake",
+      "sponsored": false
+    }
+  ]
+}

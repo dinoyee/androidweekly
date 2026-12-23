@@ -1,0 +1,231 @@
+{
+  "number": 617,
+  "date": "2024-04-07",
+  "href": "/issues/issue-617",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Troubleshooting Expo apps: tips and best practices",
+      "summary": "If you’ve ever run into an Expo issue, this one’s for you. Come learn how to use Debug IDs, upload source maps (fast), and get tips for an overall better experience. Save your spot now.",
+      "url": "https://sentry.io/resources/troubleshooting-expo-apps-workshop/?utm_source=androidweekly&utm_medium=paid-community&utm_campaign=mobile-fy25q1-expoworkshop&utm_content=newsletter-expo-noheadshot-rsvp",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Enable users to share your app's deep links",
+      "summary": "Stylianos Gakis shows how to add a share link for your app in the navigation overview screen.",
+      "url": "https://dev.to/gakisstylianos/enable-recents-url-sharing-using-androidxnavigation-1189?signin=true",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Technical Debt Undermines Android Application Development",
+      "summary": "Olwethu Pissot shares info about a significant insight from the Kotzilla developer survey.",
+      "url": "https://blog.cloud-inject.io/technical-debt-and-android-app-development",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Genius Scan SDK: a document scanner in your app",
+      "summary": "Embed a reliable document scanner with OCR in your app, enabling your customers to capture high-quality, legible documents that you can process effortlessly. Hundreds of companies and millions of users trust the Genius Scan technology. Supports Android, iOS, and cross-platform frameworks.",
+      "url": "https://geniusscansdk.com/?utm_source=android_weekly&utm_medium=referral&utm_campaign=android_weekly_2024_04_07",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigating the Waters of Kotlin Multiplatform: Exploring Navigation Solutions",
+      "summary": "Thomas Kioko offers insights into a personal journey of arriving at a navigation solution.",
+      "url": "https://proandroiddev.com/navigating-the-waters-of-kotlin-multiplatform-exploring-navigation-solutions-eef81aaa1a61",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improving dependency sync speeds for your Gradle project",
+      "summary": "Harsh Shandilya examines a couple of ways to speed up your Gradle project load times.",
+      "url": "https://msfjarvis.dev/posts/improving-dependency-sync-speeds-for-your-gradle-project/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Loading Animation on Android",
+      "summary": "sinasamaki builds a fancy loading animation for your Android app.",
+      "url": "https://www.sinasamaki.com/loading-animation-view/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring the Android Photo Picker",
+      "summary": "Joe Birch takes a quick look at how we can use the Android Photo Picker in our apps – both in Composable UI and within activities/fragments.",
+      "url": "https://joebirch.co/android/exploring-the-android-photo-picker/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose to Compose Multiplatform",
+      "summary": "Gustavo Fão Valvassori shows how with a few changes you can also build your application for other platforms, such as iOS, macOS, and the Web.",
+      "url": "https://touchlab.co/compose-multiplatform-transition-guide",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OCR with Gemini LLM on Android",
+      "summary": "Paul Blundell briefly introduces setting up the Gemini API client SDK on Android to perform Optical Character Recognition (OCR) on images.",
+      "url": "https://blog.blundellapps.co.uk/ocr-with-gemini-llm-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Implement Biometric Authentication",
+      "summary": "Megh Lath shows how to implement biometric authentication with Jetpack Compose and AES encryption in Android apps for enhanced security and user experience.",
+      "url": "https://canopas.com/how-to-implement-biometric-authentication-with-jetpack-compose-and-aes-encryption-1b72cfccf4d4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Swift package export setup",
+      "summary": "JetBrains has published a new guide on exporting a Kotlin Multiplatform framework as a SwiftPM dependency.",
+      "url": "https://kotlinlang.org/docs/native-spm.html",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "measure-builds-gradle-plugin",
+      "summary": "Gradle Plugin for reporting build metrics at the end of the build.",
+      "url": "https://github.com/Automattic/measure-builds-gradle-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-report-to-html",
+      "summary": "A utility (Gradle Plugin + CLI) to convert Jetpack Compose compiler metrics and reports to beautified HTML page.",
+      "url": "https://github.com/PatilShreyas/compose-report-to-html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "navigation-recents-url-sharing",
+      "summary": "This library provides easy integration with the Android OS \"Recents\" screen by automatically figuring out if you are in a screen which has a deep link, and provides that deep link as the copyable/shareable link using the URL Sharing feature.",
+      "url": "https://github.com/StylianosGakis/navigation-recents-url-sharing",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "composable-sheep-lib",
+      "summary": "This library includes the standalone functions for Composable Sheep, Composable Fluff and Loading Sheep.",
+      "url": "https://github.com/nicole-terc/composable-sheep-lib",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The Ktor Plugin Registry Has Launched!",
+      "summary": "The new Ktor Plugin Registr enables the submission of community-based plugins to the Ktor team, categorizes plugins for easy searching, and provides users with essential documentation.",
+      "url": "https://blog.jetbrains.com/kotlin/2024/04/the-ktor-plugin-registry/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Multiplatform State of the Art Survey 2024",
+      "summary": "A survey about the Kotlin Multiplatform State of the Art 2024, which aims to shed light on the state of Kotlin Multiplatform development in 2024.",
+      "url": "https://www.snappmobile.io/kmp",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Adaptive Navigation Bar Using Jetpack Compose",
+      "summary": "Daniel Atitienei shows how to create an adaptive navigation bar using Jetpack Compose in this tutorial.",
+      "url": "https://www.youtube.com/watch?v=C8ILDBfTAq4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building a Speedometer widget using Jetpack Compose Canvas API",
+      "summary": "Mohsen Mirhoseini and Saurabh Arora guide you step by step on how to create a stunning Speedometer using Jetpack Compose Canvas!",
+      "url": "https://www.youtube.com/watch?v=gSDoOOalX_o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Aptabase with Guilherme Oenning",
+      "summary": "Nicola Corti interviews guest Guilherme Oenning, creator of Aptabase!",
+      "url": "https://thebakery.dev/79/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Here’s How to Improve your Project Architecture - Tips and Tricks!",
+      "summary": "Stevdza-San lists several tips that will improve you're app's architecture.",
+      "url": "https://www.youtube.com/watch?v=fMKZ180fuLc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose Preview Parameter Provider",
+      "summary": "Charfaoui Younes shows how to provide data to Preview Composables functions, thus making your preview dynamic and easy to implement.",
+      "url": "https://www.youtube.com/watch?v=5Lcs5y9E-dk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Improving Video Playback with ExoPlayer",
+      "summary": "Alexey Bykov shares practical approaches with ExoPlayer that go beyond what is documented.",
+      "url": "https://www.youtube.com/watch?v=ZcL6r_Hlwyw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Every Kind of Class in Kotlin",
+      "summary": "Kotlin offers many different kinds of classes and in this video, Dave Leeds looks at all of them.",
+      "url": "https://www.youtube.com/watch?v=KvehHqnEXuc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio Iguana, Compose Multiplatform Changes & More",
+      "summary": "Philipp Lackner shows you all the Android News for April 2024!",
+      "url": "https://www.youtube.com/watch?v=WYu-z1cIfl4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play PolicyBytes - April 2024 policy updates",
+      "summary": "Payal, Product Marketing Manager for Android and Google Play, shares important updates from our April 2024 Google Play policy announcements.",
+      "url": "https://www.youtube.com/watch?v=Q1NmhIwlyl4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "New Release Monitoring dashboard in Firebase",
+      "summary": "The beta version of the Firebase Release Monitoring dashboard allows you to monitor all the data you need to feel confident about your releases in real time",
+      "url": "https://www.youtube.com/watch?v=_KvbjXGemvU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2024, Women’s History Month, Vulkan on Android, and more!",
+      "summary": "Updates on Google I/O 2024, Women's History Month, Vulkan on Android, and much more!",
+      "url": "https://www.youtube.com/watch?v=BM3cjQGHGrY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin/Wasm — Compile Once Run Everywhere",
+      "summary": "Learn about recent developments in Kotlin/Wasm: tools, compiler, and the ecosystem around it. Zalim Bashorov shares practical examples, demonstrating how Kotlin/Wasm could be used in various environments",
+      "url": "https://www.youtube.com/watch?v=eEjrlctqTF8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Mastering Map Magic: Jetpack Compose GroundOverlay Tutorial & Code!",
+      "summary": "Luca Nicoletti shows how to add a GroundOverlay, using images, on top of a Google Map using Jetpack compose.",
+      "url": "https://www.youtube.com/watch?v=FOiuuhORvxQ",
+      "sponsored": false
+    }
+  ]
+}

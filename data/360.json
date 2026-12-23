@@ -1,0 +1,196 @@
+{
+  "number": 360,
+  "date": "2019-05-05",
+  "href": "/issues/issue-360",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "生物辨識：BiometricPrompt",
+      "summary": "Mark Allison 在這個系列中介紹 Pie 新增的 API，這些 API 用來取代 FingerprintManager 類別。",
+      "url": "https://blog.stylingandroid.com/biometrics-biometricprompt/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "選張卡吧，哪張都行",
+      "summary": "Ataul Munim 說明如何在 Android 上實作 Monzo Plus 的選卡動畫。",
+      "url": "https://medium.com/@ataulm/pick-a-card-any-card-implementing-the-monzo-plus-card-selection-animation-on-android-536e5622ada9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "精進行動開發，Manning 全品項現省 40%",
+      "summary": "想提升行動開發技能嗎？Manning 全品項折扣 40%，包含行動開發與 Java 書籍及影音課程。結帳時輸入折扣碼 android40 即可享優惠！",
+      "url": "http://mng.bz/0WXv",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "準備好迎接下一個 Android 挑戰了嗎？💪",
+      "summary": "只想用 Android、SQL 和 XML？只想加入新創公司？告訴 Hired 你喜歡做什麼，我們會為你媒合理想工作。選擇想投入的產業，打造喜愛的產品，掌握自己的職涯。加入 Hired。",
+      "url": "https://hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "LiveDataReactiveStreams：讓 RxJava 與 LiveData 搭配使用",
+      "summary": "Bryan Lindsey 探討 LiveDataReactiveStreams 的運作方式，以及哪些情況適合或不適合用它來串接 RxJava 與 LiveData。",
+      "url": "https://www.bignerdranch.com/blog/livedatareactivestreams-where-rxjava-meets-livedata/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升測試品質：建置也要快",
+      "summary": "Artur Dryomov 分享加快 CI 建置的幾個訣竅。",
+      "url": "https://arturdryomov.online/posts/superior-testing-need-for-speed/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Service 實作指南（第 2 篇）",
+      "summary": "Erik Hellman 介紹另一種與 Service 互動的方式：啟動與停止 Service。",
+      "url": "https://hellsoft.se/how-to-service-on-android-part-2-d3e5b1121bbf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何讓參加技術研討會更有收穫",
+      "summary": "Nate Ebel 分享一套參與活動的方法，適用於研討會、社群聚會，以及其他希望向同儕學習的場合。",
+      "url": "https://goobar.io/2019/05/03/how-to-get-the-most-out-of-attending-a-tech-conference/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bento 登場",
+      "summary": "Tyler Argo 介紹 Bento，這套開源框架可用於建構模組化的 Android 使用者介面。",
+      "url": "https://engineeringblog.yelp.com/amp/2019/05/introducing-bento.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上使用 Coroutines（II）：入門實作",
+      "summary": "這是 Android Coroutines 系列文章之一，重點是如何啟動工作，以及如何追蹤已啟動的工作。",
+      "url": "https://medium.com/androiddevelopers/coroutines-on-android-part-ii-getting-started-3bff117176dd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上使用 Coroutines（I）：基礎概念",
+      "summary": "這是 Sean McQuillan 的 Android Coroutines 系列文章之一，重點是 Coroutines 如何運作，以及能解決哪些問題。",
+      "url": "https://medium.com/androiddevelopers/coroutines-on-android-part-i-getting-the-background-3e0e54d20bb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Uber 如何衡量 Kotlin 建置效能",
+      "summary": "Uber Engineering 與 JetBrains 合作，針對不同專案結構大規模量測 Kotlin 建置效能，並依據量測結果制定 Android 開發的最佳實務。",
+      "url": "https://eng.uber.com/measuring-kotlin-build-performance/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio Project Marble：版面配置編輯器",
+      "summary": "Paris Hsu 深入介紹 Android Studio 3.5 版面配置編輯器在使用者體驗上的改進。",
+      "url": "https://medium.com/androiddevelopers/android-studio-project-marble-layout-editor-608b6704957a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別讓 Room 資料庫實體在模組間傳來傳去",
+      "summary": "如果你的 Android 應用程式使用 Room，又正打算將它模組化，就不宜直接在模組間傳遞 Room 實體。Jacques Smuts 說明背後的原因。",
+      "url": "https://jacquessmuts.github.io/post/modularization_room/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow 的簡潔設計",
+      "summary": "Roman Elizarov 深入剖析 Kotlin Flow 的底層設計，說明語言功能如何與函式庫配合，以簡潔的設計提供強大的抽象機制。",
+      "url": "https://medium.com/@elizarov/simple-design-of-kotlin-flow-4725e7398c4c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 MotionLayout：觸控區域",
+      "summary": "MotionLayout Alpha 5 加入可觸發轉場的觸控區域。Jossi Wolf 探討如何使用，以及為什麼要使用這項功能。",
+      "url": "https://medium.com/snapp-mobile/exploring-motionlayout-touch-regions-c0747e65cca0",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "idagio 資深 Android 工程師",
+      "summary": "我們正在尋找熱愛開發、重視產品的資深 Android 工程師加入行動開發團隊。Android 團隊負責開發原生應用程式，讓聽眾輕鬆串流收聽最完整的古典音樂曲庫。",
+      "url": "https://idagio-jobs.personio.de/job/106046",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Twitch Android 工程師",
+      "summary": "Twitch 行動工程團隊負責開發 Android 與 iOS 平台的影音觀看應用程式。擔任 Android 軟體工程師，你將參與一款快速演進的原生應用程式的核心開發工作，數百萬名使用者透過它進入 Twitch 社群。",
+      "url": "https://jobs.lever.co/twitch/bbc93f07-822a-4713-a41c-e0cc68807637",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者：從零打造銀行",
+      "summary": "Starling Bank 的工程師熱愛動手開發、嘗試新點子、學習新技術，並與各部門合作推出出色的產品與功能。如果你願意花心思為棘手的技術問題找出簡潔的解法，歡迎與我們聯絡。",
+      "url": "https://www.workable.com/j/C73DDED360",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "bento",
+      "summary": "Yelp 推出的模組化 Android 使用者介面框架，讓開發也有好滋味。",
+      "url": "https://github.com/Yelp/bento",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kyrie",
+      "summary": "Kyrie 涵蓋 Android 的 VectorDrawable 與 AnimatedVectorDrawable 類別的全部功能，還能做到更多。",
+      "url": "https://github.com/alexjlockwood/kyrie",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用你的意見改善更新流程",
+      "summary": "Google 說明調整 Play 商店流程的原因與做法，以及如何依據開發者意見，改善更新發布方式及與開發者社群的溝通。",
+      "url": "https://android-developers.googleblog.com/2019/04/improving-update-process-with-your.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "為 Android Automotive OS 開發應用程式",
+      "summary": "Google 宣布，從 Google I/O 起，媒體應用程式開發者就能為 Android Automotive OS 與 Polestar 2 打造新的娛樂體驗。",
+      "url": "https://android-developers.googleblog.com/2019/05/developing-apps-for-android-automotive.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Kotlin 開發 Android 應用程式",
+      "summary": "Android Kotlin 課程的最後幾堂課已上線！學習資料儲存庫、離線快取、精美的應用程式設計等主題。",
+      "url": "https://www.udacity.com/course/developing-android-apps-with-kotlin--ud9012",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "App Builders Switzerland 2019",
+      "summary": "收錄 App Builders Switzerland 2019 的所有演講。",
+      "url": "https://m.youtube.com/playlist?reload=9&list=PLLcE3DL3f5Bx0IAHAw6hsdZ3z_samz2iX",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 在 Uber 的應用",
+      "summary": "Hadi 與幾位 Uber Engineering 成員聊聊，了解他們如何在使用 Buck 的非典型開發環境中導入 Kotlin。",
+      "url": "http://talkingkotlin.com/kotlin-at-uber/",
+      "sponsored": false
+    }
+  ]
+}

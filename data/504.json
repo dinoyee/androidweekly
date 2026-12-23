@@ -1,0 +1,245 @@
+{
+  "number": 504,
+  "date": "2022-02-06",
+  "href": "/issues/issue-504",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Proto DataStore",
+      "summary": "Simona Stojanovic 說明如何建立 Proto DataStore、讀寫資料與處理例外，也介紹哪些情境特別適合使用 Proto。",
+      "url": "https://medium.com/androiddevelopers/all-about-proto-datastore-1b1af6cd2879?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "改善 Android App 的 5 個技巧",
+      "summary": "從找出行動 App 的問題、排定優先順序到解決問題，都有方法可循。這場線上講座分享成功的行動應用公司如何加快功能發布，同時提供出色的使用者體驗。",
+      "url": "https://go.embrace.io/WBNR-Ship-Better-Mobile-Apps-With-These-5-Tips_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-504",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用道地的 Kotlin 寫出高效能程式碼",
+      "summary": "Magda Miu 分享如何運用 Kotlin 慣用寫法，寫出易於維護、安全又具表現力的程式碼。",
+      "url": "https://magdamiu.com/2022/02/03/high-performance-with-idiomatic-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的各種形狀",
+      "summary": "Aida Issayeva 介紹 Compose Foundation 提供的標準形狀，示範如何依需求運用，也說明如何建立自訂形狀。",
+      "url": "https://cupsofcode.com/post/jetpack_compose_comes_in_many_shapes_path_forms/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "大規模開發行動 App：免費電子書",
+      "summary": "這本 140+ 頁的電子書彙整 Google、Uber、Amazon 等團隊大規模開發行動 App 的經驗。立即免費下載！",
+      "url": "https://www.bitrise.io/downloads/scaling-mobile-apps-ebook?utm_source=sponsorship&utm_medium=cpc&utm_campaign=androidweekly_2022Q1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 Google Assistant Slices（第 2 部分）",
+      "summary": "Cédric F 示範如何透過 Slices，直接在 Google Assistant 中提供出色的使用者體驗，讓使用者不必開啟 App 就能與它互動。",
+      "url": "https://proandroiddev.com/google-assistant-slices-for-android-part-2-8224568efd15?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "剖析 Android 安全性（第 1 部分）：平台功能使用不當",
+      "summary": "Ed George 展開全新文章系列，深入探討 Android 安全性。",
+      "url": "https://proandroiddev.com/unpicking-android-security-part-1-improper-platform-usage-ac677a9443b2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "拍個快照！用 Jetpack Compose 做快照測試",
+      "summary": "Anders Ullnæss 示範如何為 Jetpack Compose 設定 UI 快照測試。",
+      "url": "https://proandroiddev.com/oh-snap-966bd786b7a4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上讀取 App 使用紀錄",
+      "summary": "Shubham Panchal 介紹如何透過 UsageStatsManager 查詢 App 使用紀錄。",
+      "url": "https://proandroiddev.com/accessing-app-usage-history-in-android-79c3af861ccf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 KotlinDL 與 Ktor 進行物件偵測",
+      "summary": "Alexey Zinoviev 示範如何在不同影像中偵測物件，並使用 Ktor 與 KotlinDL 建立 Kotlin 網頁應用程式。",
+      "url": "https://blog.jetbrains.com/kotlin/2022/01/object-detection-with-kotlindl-and-ktor/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "合併 Flow：merge、zip 與 combine",
+      "summary": "Marcin Moskała 探討合併 Coroutine Flow 的不同方式。",
+      "url": "https://kt.academy/article/cc-flow-combine",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "井字遊戲：從 MVP 到 Jetpack Compose",
+      "summary": "Eric Donovan 以井字遊戲為例，比較 MVP 搭配 Android Views 與採用 Jetpack Compose UI 的實作方式。",
+      "url": "https://dev.to/erdo/tic-tac-toe-from-mvp-to-jetpack-compose-57d8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何從 GraphQL schema 產生 Kotlin DSL 用戶端",
+      "summary": "Dmitry Ermakov 介紹 Kobby Plugin，這項工具可產生 Kotlin GraphQL 用戶端程式碼。",
+      "url": "https://blog.kotlin-academy.com/how-to-generate-kotlin-dsl-client-by-graphql-schema-707fd0c55284",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose App 中使用 Google Maps",
+      "summary": "John O'Reilly 示範如何使用支援 Jetpack Compose 的 Google Maps 官方函式庫。",
+      "url": "https://johnoreilly.dev/posts/jetpack-compose-google-maps-part2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "編譯器警告其實是好事",
+      "summary": "Jesse Wilson 提醒開發者留意編譯器警告，但如果堅持清除警告才允許開發繼續，情況可能更糟。",
+      "url": "https://publicobject.com/2022/02/02/compiler-warnings-are-good-actually/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助貼文，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Doist 資深 Android 工程師（全球遠端）",
+      "summary": "Doist 的使命是打造 Todoist、Twist 這類簡單而強大的生產力工具，讓工作與生活更充實，也為未來職場帶來啟發。加入我們，與世界各地的夥伴一起塑造未來的工作方式。",
+      "url": "https://doist.com/careers/E381A54F44-wa-senior-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（慕尼黑）",
+      "summary": "Paradox Cat 正招募對 Android 充滿熱忱的開發者，為未來汽車開發人機介面。你有 4+ 年 Android 經驗，並熟悉 Kotlin 的各種細節嗎？來慕尼黑市中心加入我們！",
+      "url": "https://paradoxcat.jobbase.io/job/eyhvgzzc",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（德國杜塞道夫）",
+      "summary": "想和我們一起塑造旅遊業的未來嗎？想加入重質勝於量、測試覆蓋率高、採用現代技術且每天力求進步的團隊嗎？如果兩者都吸引你，就加入 trivago，站到原力有趣的這一邊！＊我們準備的點心是堅果，不是餅乾。",
+      "url": "https://grnh.se/0a1eaf692us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（遠端）",
+      "summary": "你將參與 Android App 各部分的開發，讓使用者更容易投入戶外探險。工作涵蓋導航、路線規劃、社群互動與內容視覺化等功能，兼具挑戰與樂趣。",
+      "url": "https://www.komoot.de/jobs/EBFDAAA6FF/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "物流供應商（資深）Android 工程師（Kotlin，德國柏林）",
+      "summary": "團隊裡的工程師對自己的成果全權負責，親手打造，也親自維運。你在乎自己開發的產品、擅長打造出色的 Android App，也想在開放、健康的環境中解決大規模系統的難題嗎？立即應徵。",
+      "url": "https://bit.ly/3rdiJfd",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（美國）",
+      "summary": "你將以 Kotlin 開發 Android App，推動 One Medical 的 Android 平台進入下一階段並擴充其功能。需具備至少 5 年 Android 開發相關經驗，並有整合 REST 與 GraphQL API 的經驗。",
+      "url": "https://grnh.se/4a33fd811us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "原生 Android 開發者（法國尚貝里或里昂）",
+      "summary": "Lunabee Studio 正招募對 Android 開發充滿熱忱、能獨立作業、重視 UX 與團隊合作的開發者。我們專做美觀、高效又實用的原生 App，作品包括 TousAntiCovid。如果你有 2 年 Kotlin 開發經驗，歡迎加入我們，在阿爾卑斯山開發 App！",
+      "url": "https://www.welcometothejungle.com/fr/companies/lunabee-studio",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（美國境內遠端；芝加哥／鹽湖城／美國）",
+      "summary": "我們正在尋找具備 2-3+ 年經驗的 Android 工程師加入產品開發團隊，全程參與 Android App 的開發、維運與後續改進。產品目前廣受好評，Android App 安裝次數已超過 140,000 次。",
+      "url": "https://grnh.se/627fee671us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kobby",
+      "summary": "Kobby 是程式碼產生外掛程式，可根據 GraphQL schema 產生 Kotlin DSL 用戶端。",
+      "url": "https://github.com/ermadmi78/kobby",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "lazybones",
+      "summary": "為 Android 與 ViewModel 的生命週期屬性提供支援延遲初始化與鏈式寫法的語法糖。透過能感知生命週期的屬性，Lazybones 可追蹤並觀察 Activity、Fragment 與 ViewModel 的生命週期。",
+      "url": "https://github.com/skydoves/Lazybones",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-maps-compose",
+      "summary": "Maps SDK for Android 的官方 Jetpack Compose 元件。",
+      "url": "https://github.com/googlemaps/android-maps-compose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "透過 Google Play Console 提升遊戲營收",
+      "summary": "Google 擴充 Play Console 工具組，新增一系列提供策略建議的工具，協助開發者提升遊戲營收。",
+      "url": "https://android-developers.googleblog.com/2022/02/grow-your-games-revenue-with-google.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Flow 開發你的 App",
+      "summary": "Gema Socorro Rodriguez 從 MVI 架構的起源與基礎談起，探討其優缺點，以及目前如何使用 StateFlow 實作。",
+      "url": "https://www.youtube.com/watch?v=0d5i0StIrmw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：大螢幕是件大事",
+      "summary": "本集邀請 Clara（Android Toolkit）、Florina（Android Developer Relations）與 Daniel（Android Product Management）和固定主持人一起聊聊，什麼是大螢幕，以及它對 App 開發者有何意義。",
+      "url": "https://adbackstage.libsyn.com/episode-182-large-screens-are-a-big-deal",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 人物專訪：Danny Preussler",
+      "summary": "透過這場專訪，認識 Danny Preussler、他對 Android 開發的看法，以及他近期對 Android 社群的貢獻。",
+      "url": "https://www.youtube.com/watch?v=pbl0Lw3PFYo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "摧毀程式碼庫指南：聰明程式碼的末路",
+      "summary": "Gabor Varadi 分析多種寫法與實例，說明某些原則用得太少、太多或用錯時，如何在不知不覺間增加出錯機會，引入不必要的複雜度或意料之外的耦合。",
+      "url": "https://www.youtube.com/watch?v=nD1BvJYWcSc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Proto DataStore",
+      "summary": "認識 DataStore 的第二種實作 Proto DataStore。Simona 說明如何建立 Proto DataStore、讀寫資料，以及處理例外。",
+      "url": "https://www.youtube.com/watch?v=aYhgwII6_VM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識擴充功能：Analyze Toxicity",
+      "summary": "了解 Firebase 中的 Analyze Toxicity with Perspective API 擴充功能。",
+      "url": "https://www.youtube.com/watch?v=3nilbcBGW0c",
+      "sponsored": false
+    }
+  ]
+}

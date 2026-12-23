@@ -1,0 +1,217 @@
+{
+  "number": 321,
+  "date": "2018-08-05",
+  "href": "/issues/issue-321",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Restitching Plaid",
+      "summary": "Nick Butcher and Florina Muntenescu write about updating the open source Plaid app to modern standards.",
+      "url": "https://medium.com/@crafty/restitching-plaid-9ca5588d3b0a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin’s Interoperability with Java: Get the Replay",
+      "summary": "Download this FREE online tech talk where author of Kotlin Programming provides valuable insight and guidance.",
+      "url": "https://www2.bignerdranch.com/webinar?utm_source=AndroidWeekly&utm_campaign=2018_Kotlin",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Find An Android Job Through Vettery",
+      "summary": "Vettery specializes in developer roles and is completely free for job seekers. Interested? Submit your profile, and if accepted onto the platform, you can receive interview requests directly from top companies growing their mobile dev teams.",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Learn about audience segmentation in mobile games",
+      "summary": "It's important to consider how you can better drive engagement or purchase behaviors of your users. Discover approaches to audience segmentation to curate personalized experiences and better target your users, and grow your business.",
+      "url": "https://medium.com/googleplaydev/user-segmentation-approaches-for-games-4457aa57d56e",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a Custom Machine Learning Model on Android with TensorFlow Lite",
+      "summary": "Building a custom TensorFlow Lite model may sound scary, but Rebecca Franks shows that you don’t need to be a Machine Learning or TensorFlow expert to add these capabilities to your app.",
+      "url": "https://riggaroo.co.za/building-a-custom-machine-learning-model-on-android-with-tensorflow-lite/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How dangerous permissions sneak into apps",
+      "summary": "A post-mortem from Jeroen Mols where the very dangerous permission, READ_PHONE_STATE, unintentionally sneaked into his app. Here’s how this could happen, how he debugged and finally how he solved it.",
+      "url": "https://jeroenmols.com/blog/2018/08/02/phonestatepermission/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What’s your text’s appearance?",
+      "summary": "This article by Nick Butcher outlines the different approaches to declaratively styling text (i.e. when you inflate an XML layout), looking at their scope and precedence and when you should use each technique.",
+      "url": "https://medium.com/google-developers/whats-your-text-s-appearance-f3a1729192d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Droidcon NYC App!",
+      "summary": "Kevin Galligan has taken advantage of the multi-platform features of Kotlin to help write both the Android and iOS versions of the Droidcon 2018 app. The logic and much of the architecture is shared.",
+      "url": "https://medium.com/@kpgalligan/droidcon-nyc-app-da868bdef387",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hidden Gems In Kotlin StdLib",
+      "summary": "Adam McNeilly shares two categories of hidden gems: Included methods and language features.",
+      "url": "https://tech.okcupid.com/hidden-gems-in-kotlin-stdlib/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Supporting display cutouts on edge-to-edge screens",
+      "summary": "Display cutouts are a popular way to achieve an edge-to-edge experience while providing space for important sensors. Here's how to make sure your apps run well on these devices.",
+      "url": "https://android-developers.googleblog.com/2018/07/supporting-display-cutouts-on-edge-to.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxRedux",
+      "summary": "Redux implementation based on RxJava",
+      "url": "https://github.com/freeletics/RxRedux",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Dialogs: Mastering Emoji on Android",
+      "summary": "Huyen sits down with Miquel Beltran to chat about making emojis work on Android and avoiding issues of having square boxes (aka tofu) in your text.",
+      "url": "https://www.youtube.com/watch?v=uFpJD_iJHjs",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "When lambdas and strong typing collide",
+      "summary": "Victoria Gonda writes about encountering an issue where multiple functions accept different lambdas.",
+      "url": "https://medium.com/victoriagonda/when-lambdas-and-strong-typing-collide-18ba065631f1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Setup an Authorization for your Actions on Google Application",
+      "summary": "In this blog post, Wassim Chegham tackles one of the advanced topics when it comes to building Actions for the Google Assistant: Account linking.",
+      "url": "https://medium.com/google-developer-experts/setup-an-authorization-server-less-for-your-actions-on-google-application-ff56f0328cf8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "LeakCanary 1.6",
+      "summary": "There's a new version of LeakCanary, and it’s got several new features!",
+      "url": "https://medium.com/square-corner-blog/leakcanary-1-6-91fad513b5cf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Awesome List Of Online Tools For Android Developers",
+      "summary": "Nice collection of online tools for Android Developers. Not all of them are free but it is a nice list anyways.",
+      "url": "https://medium.com/@naveentp/awesome-list-of-online-tools-for-android-developers-f40af8f46299",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modularizing Android Applications",
+      "summary": "In this post Joe Birch walks you through the possibilities to modularize your Android app with modern distribution methods (Instant Apps, App Bundles).",
+      "url": "https://medium.com/@hitherejoe/modularizing-android-applications-9e2d18f244a0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Filament",
+      "summary": "Filament is a physically based rendering (PBR) engine for Android. The goal of Filament is to offer a set of tools and APIs for Android developers that will enable them to create high quality 2D and 3D rendering with ease. This post will provide you with all the math needed to write that engine. Beware: Heavy stuff ahead.",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 65k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "The Braze SDK Engineering Team builds lifecycle engagement SDKs for the world's best known apps and sites. We provide rich APIs for integrating with our system as well as highly functional and flexible user interfaces. Our mission is to relentlessly optimize for performance, API design, etc.",
+      "url": "https://boards.greenhouse.io/braze/jobs/76801?gh_jid=76801",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ Faithlife",
+      "summary": "Faithlife is looking for an Android developer to join the Engagement Products team. Basic requirements: C++, Gradle (Groovy), React Native, ASP.NET Core, MVC, Google Play & Firebase, Git or similar, DVCS, SQLite, Jenkins or similar, Kotlin experience.",
+      "url": "https://faithlife.com/jobs/AndroidSoftwareDeveloper",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer, Android",
+      "summary": "Asana builds collaboration software to help all teams work together effortlessly. We are looking for an experienced Android engineer to help us define and build the future of work tracking on mobile devices, specifically on the Android platform.",
+      "url": "https://grnh.se/5475c4151",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CrunchyCalendar",
+      "summary": "A beautiful material calendar with endless scroll, range selection and a lot of more features.",
+      "url": "https://github.com/CleverPumpkin/CrunchyCalendar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Language-Switcher-Tile",
+      "summary": "An android plugin that allows you to easily change your device language",
+      "url": "https://github.com/AzimoLabs/Language-Switcher-Tile",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EmojiSlider",
+      "summary": "A slider widget rich in emoji and highly customisable.",
+      "url": "https://github.com/bernaferrari/EmojiSlider",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Filament",
+      "summary": "Filament is a physically based rendering engine for Android, Windows, Linux and macOS.",
+      "url": "https://github.com/google/filament",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Meet Google Play's target API level requirement",
+      "summary": "Google Play will require that new apps target at least Android 8.0 (API level 26) from August 1, 2018, and that app updates target Android 8.0 from November 1, 2018",
+      "url": "https://developer.android.com/distribute/best-practices/develop/target-sdk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "DroidJam India 2018",
+      "summary": "Videos of all the presentations from the first Android Conference in Bengaluru, India in July",
+      "url": "https://www.youtube.com/playlist?list=PLbgP71NCXCqFr6djMCR3KnZez31toGXS3&disable_polymer=true",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Create a Basic Kotlin Project in IntelliJ",
+      "summary": "Nate Ebel shows how to create a new basic Kotlin project in IntelliJ and how to build a .jar from that project that can then be run from the command line or integrated into other projects or services.",
+      "url": "https://www.youtube.com/watch?v=O8cpznQdDN8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "droidcon NYC 2018 / Aug 27-28, 2018",
+      "summary": "droidcon NYC is back for its 5th year! 2 days, 5 tracks and 70+ talks covering all the latest in Android, Kotlin and Multi-Platform native mobile development. Use promo code ANDROIDWEEKLY to get a discount.",
+      "url": "https://www.nyc.droidcon.com/",
+      "sponsored": false
+    }
+  ]
+}

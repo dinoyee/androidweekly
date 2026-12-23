@@ -1,0 +1,224 @@
+{
+  "number": 482,
+  "date": "2021-09-05",
+  "href": "/issues/issue-482",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 ViewModel 中使用 Kotlin Flow，選擇並不簡單",
+      "summary": "Christophe Beyls 探討實作 ViewModel 時，何時該用 LiveData、何時該用 Flow。兩者之間的取捨並不總是明確。",
+      "url": "https://bladecoder.medium.com/kotlins-flow-in-viewmodels-it-s-complicated-556b472e281a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配 ViewModel 的 Jetpack Compose 導覽架構",
+      "summary": "Tom Seifers 示範如何將 Jetpack Navigation 和 ViewModel 整合到採用 Compose UI 的應用程式。",
+      "url": "https://medium.com/@Syex/jetpack-compose-navigation-architecture-with-viewmodels-1de467f19e1c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines 的運作原理",
+      "summary": "Marcin Moskała 專文解說 Coroutines 如何運作。",
+      "url": "https://kt.academy/article/cc-under-the-hood",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 為 Android Views 加上動畫",
+      "summary": "Andrei Belous 示範如何將 Jetpack Compose 的 animate*asState 用於一般的 Android Views。",
+      "url": "https://proandroiddev.com/jetpack-compose-way-to-animate-android-views-f5ffe0344a0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 Room 支援快取與離線使用",
+      "summary": "Alejandro Weichandt 繼續分享團隊建置架構元件的經驗，這次談的是資料快取。",
+      "url": "https://proandroiddev.com/enabling-cache-offline-support-on-android-using-room-4b82ae0c9c88",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從實例理解 Jetpack Compose 的重組機制",
+      "summary": "Damian Petla 逐步檢視程式碼，找出 Composable 重組次數超出預期的原因。",
+      "url": "https://proandroiddev.com/understanding-re-composition-in-jetpack-compose-with-a-case-study-9e7d96d98095",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 拖放入門",
+      "summary": "Suraj Sau 帶你掌握在 Compose UI 中實作拖放功能的關鍵步驟。",
+      "url": "https://proandroiddev.com/basic-drag-n-drop-in-jetpack-compose-a6919ba58ba8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 拖放教學",
+      "summary": "Kushal Kumar R 示範如何使用 Android 的拖放框架，讓使用者透過手勢完成進階操作。",
+      "url": "https://www.raywenderlich.com/24508555-android-drag-and-drop-tutorial-moving-views-and-data",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "有效在地化的原則與技巧",
+      "summary": "本文說明除了翻譯，還能如何透過在地化讓更多人都能自在使用產品。",
+      "url": "https://material.io/blog/localization-principles-techniques",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hilt 測試最佳做法",
+      "summary": "Eric Chang 說明如何用 Hilt 撰寫測試，以及值得留意的最佳做法。",
+      "url": "https://medium.com/androiddevelopers/hilt-testing-best-practices-in-the-mad-skills-series-8186a57eee2c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 建立格線版面",
+      "summary": "Alex Zhukovich 介紹在 Jetpack Compose 中建立格線版面的多種做法，以及各自的優點與限制。",
+      "url": "https://alexzh.com/jetpack-compose-building-grids/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tasks Of Affirmation：全新 Twitch 直播系列",
+      "summary": "Adam McNeilly 介紹即將開播的新系列，他將在直播中打造一款別具特色的待辦清單。",
+      "url": "https://androidessence.com/toa-twitch-series",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "寫一次，就能到處執行？",
+      "summary": "Ankush Gupta 分享 Quizlet 遷移至 Kotlin Multiplatform 時，對跨平台開發細節的體會。",
+      "url": "https://increment.com/mobile/write-once-run-anywhere/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "動手整理 Gradle 設定",
+      "summary": "Márton Braun 盤點建置檔中已可移除的設定，以及能用更簡單寫法取代的設定。",
+      "url": "https://zsmb.co/a-bit-of-gradle-housekeeping/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 位 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "B 輪新創公司 Persona 徵 Android 工程師",
+      "summary": "Persona 致力於讓網路更安全、更有人情味，已獲 Index、First Round 與 Coatue 投資 $67M。你將協助帶領 Persona 的 Android SDK 開發，供 Instacart、Robinhood、SimpleHealth、Coursera、Doordash 等客戶使用。",
+      "url": "https://webflow.withpersona.com/careers-mobile-engineering",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "全端 Android 工程師",
+      "summary": "Scruff & Jack'd 是全球規模最大的 LGBTQ+ Android 交友應用程式之二，現正招募全端開發者，一起打造實驗性功能，塑造下一代產品。",
+      "url": "https://smrtr.io/6rG26",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "加入 GoDaddy，開發簡單易用的行動工具，協助小型企業主銷售商品、拓展業務，也為自己的職涯開拓機會。歡迎主動積極、技術扎實的 Android 開發者加入。點選連結認識 #GoDaddyLife。",
+      "url": "https://boards.greenhouse.io/godaddy/jobs/4548805003?gh_src=89361a263us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Atmostate",
+      "summary": "採用 MVVM 架構的 Android 天氣應用程式，使用 Hilt、Coroutines、Retrofit 與 Jetpack（Compose、Room、ViewModel）。",
+      "url": "https://github.com/ramzan/Atmostate",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "為優秀的獨立遊戲喝采",
+      "summary": "Google 公布 Indie Games Festival 得獎名單！",
+      "url": "https://android-developers.googleblog.com/2021/09/celebrating-some-of-best-indie-games.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Wear OS 3.0 更新指南，提高品質標準",
+      "summary": "Google 公布新指南，協助開發者打造使用者喜愛的高品質應用程式。",
+      "url": "https://android-developers.googleblog.com/2021/09/httpsandroid-developers.googleblog.com202109raising-quality-bar-with-wear-os-30.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Dev Hangout",
+      "summary": "這場聚會邀請現任及有志成為 Android 開發者的朋友交流經驗與知識，在輕鬆的互動中認識彼此，一起經營社群。",
+      "url": "https://www.androiddevhangout.com/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "試用全新 Kotlin/Native 記憶體管理器開發預覽版",
+      "summary": "JetBrains 宣布 Kotlin/Native 的新記憶體管理機制已推出開發預覽版，現在就能在自己的專案中試用。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/08/try-the-new-kotlin-native-memory-manager-development-preview/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "無障礙服務與 Android 無障礙模型",
+      "summary": "這場 Android 無障礙講座介紹無障礙服務，以及這些服務如何協助許多身心障礙使用者操作你開發的應用程式。",
+      "url": "https://www.youtube.com/watch?v=LxKat_m7mHk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Nearby Messages API",
+      "summary": "影片介紹 Nearby Messages API 的最佳做法，幫你提升使用體驗的品質與安全性。",
+      "url": "https://www.youtube.com/watch?v=px0l_-SNKn8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "驗證與清理輸入資料：Advent of Code 解題",
+      "summary": "Idiomatic Kotlin 的 #AdventofCode 系列第 4 集挑戰輸入資料的清理與驗證。",
+      "url": "https://www.youtube.com/watch?v=-kltG4Ztv1s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Hilt 測試最佳做法",
+      "summary": "Dagger 與 Hilt 工程師 Eric Chang 介紹 Hilt 的測試方式、如何用 Hilt 撰寫測試，以及測試時可採用的最佳做法與應考量的取捨。",
+      "url": "https://www.youtube.com/watch?v=oBpBWTb3k2g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 與 SwiftUI 比較：玩轉宣告式 UI",
+      "summary": "Pamela Hill 與 Peter-John Welcome 比較 Jetpack Compose 和 SwiftUI 這兩套宣告式 UI 框架。",
+      "url": "https://www.droidcon.com/media-detail?video=594587234",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Coding with Holger 邀 Marcin Moskala 聊 Kotlin",
+      "summary": "Marcin Moskala 作客 Coding With Holger，聊 Kotlin 與科技浪潮。",
+      "url": "https://anchor.fm/coding-with-holger/episodes/Kotlin-with-Marcin-Moskala-e16htko",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "科技業的職級起伏與降級轉職",
+      "summary": "在科技業跳槽，薪資或職稱幾乎總有一項提升，卻未必能兩者兼得。Gergely Orosz 探討轉職時的職級起伏。",
+      "url": "https://blog.pragmaticengineer.com/the-seniority-roller-coaster/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "該用 dip 還是 dp？",
+      "summary": "用 Compose 建立 UI 時，你會懷念在 XML 中使用 dip 的寫法嗎？Paul Blundell 為你準備了一個驚喜！",
+      "url": "https://blog.blundellapps.co.uk/to-dip-or-not-to-dp-that-is-the-compose-question/",
+      "sponsored": false
+    }
+  ]
+}

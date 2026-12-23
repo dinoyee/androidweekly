@@ -1,0 +1,203 @@
+{
+  "number": 171,
+  "date": "2015-09-20",
+  "href": "/issues/issue-171",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何讓更多女性站上技術研討會的講台",
+      "summary": "在 Corey Leigh Latislaw、Chiu-Ki Chan 等人的努力下，近期一場紐約 Android 研討會有 22% 的講者是女性。這裡整理了四點經驗，供你籌辦下一場研討會時參考。",
+      "url": "http://technical.ly/philly/2015/09/15/corey-leigh-latislaw-droidcon-keynote/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "了解 Doze 模式對 App 的影響",
+      "summary": "Marshmallow 新增了讓裝置進入閒置狀態來延長續航時間的機制。對 App 開發者來說，現在必須區分兩種情況：App 離開前景，以及裝置本身進入閒置狀態。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/94jCkmG4jff",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何讓 App 運作更流暢",
+      "summary": "持續量測 App 效能，才能及時察覺表現不如預期。一旦發現效能問題，就該集中精力找出根本原因。",
+      "url": "http://blog.nimbledroid.com/2015/09/17/how-to-make-your-application-fluid.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Espresso Intents 測試 Intent",
+      "summary": "有些 App 在你的 App 外部執行，Espresso 無法直接與它們互動。這時該如何測試自己的 App 行為？可以用 Espresso-Intents。",
+      "url": "http://michaelevans.org/blog/2015/09/15/testing-intents-with-espresso-intents/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 RxJava 的 Observable 與 Subscription 撰寫單元測試",
+      "summary": "RxJava 的非同步特性讓單元測試一開始顯得棘手，尤其當測試本身也依賴非同步互動時。幸好 RxJava 與 RxAndroid 提供了幾個工具，能讓測試輕鬆許多。",
+      "url": "http://fedepaol.github.io/blog/2015/09/13/testing-rxjava-observables-subscriptions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "入門指南：在 Mac 設定 Android 開發環境",
+      "summary": "本文帶你逐步設定 Mac，準備開發 Android App。",
+      "url": "http://coreylatislaw.com/getting-started-configuring-mac-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Lollipop 的 ASLR 現況",
+      "summary": "探討 Android 的 ASLR 現況、Zygote 為何使其失效，以及 Copperhead 如何在自家 ROM 中修正這個問題。",
+      "url": "https://copperhead.co/2015/05/11/aslr-android-zygote",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Data Binding，第 2 篇",
+      "summary": "Mark Allison 延續本系列，探討 Data Binding 函式庫替開發者處理了哪些工作，以及背後的運作方式。",
+      "url": "https://blog.stylingandroid.com/data-binding-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Telltale Games 分享在 Android TV 打造成功遊戲的訣竅",
+      "summary": "Google 持續邀請在 Google Play 取得成功的開發者分享心得。本週由 Telltale Games 介紹如何為 Android TV 打造成功的遊戲。",
+      "url": "http://android-developers.blogspot.com/2015/09/telltale-games-share-their-tips-for.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "自動建置與測試 App 的 CI 流程",
+      "summary": "Ship.io 為原生 Android App 提供易用的雲端 CI，可跨平台與裝置建置、測試及部署。Ship 支援 Gradle、最新版 Android OS 等。Android Dev Weekly 讀者註冊後輸入優惠碼 androiddevweekly，即可獲得 $100 抵用額度！",
+      "url": "https://ship.io/landing/?utm_source=androiddevweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Magnet Mobile App Challenge 黑客松",
+      "summary": "使用全新的開源訊息平台打造高度互動的行動 App，就有機會在黑客松贏得獎品。加入 Magnet Message Hackathon，快速為 App 加入強大的訊息功能，並在 10 月 26 日前提交一件或多件作品。現在就開始！",
+      "url": "http://ml.magnet.com/devpost-challengeAndroid.html",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "不用自己解讀數據的行動 App 分析服務",
+      "summary": "Answers 讓你即時掌握使用者在 App 中的行為，看出資料中真正重要的資訊。Spotify、Buzzfeed 等 Google Play 熱門 App 都信賴 Answers，每天處理的事件超過 50 億筆。立即免費使用！",
+      "url": "https://answers.io?utm_source=sponsor&utm_medium=androidweekly&utm_campaign=androidweekly_9.20.2015&utm_content=sponsor_link",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "歡迎收聽 DESIGN NOTES",
+      "summary": "Design Notes 是設計師 Liam Spradlin 推出的新 Podcast，邀請開發者與設計師聊聊手上或過去做過、讓他們興奮不已的專案。",
+      "url": "https://plus.google.com/+LiamSpradlin/posts/jVzRHAq3Vno",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "重新設計 Android 版 Twitter 體驗",
+      "summary": "Chris Basha 在這次練習中完整重新設計了 Twitter App，帶你一窺設計一款 App 涉及哪些工作。",
+      "url": "https://medium.com/@BashaChris/overhauling-the-twitter-experience-on-android-80f5b09e7c67",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "X-Team 招募 Android 開發者",
+      "summary": "我們正在尋找深入了解 Android、熟悉多種框架與函式庫的開發者。團隊採 100% 遠端工作，並提供經費，協助你達成目標，在遠端開發的職涯中成長。",
+      "url": "http://bit.ly/1LlB1jB",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們是位於哥倫布市、快速成長的軟體公司，正招募 Android 開發者加入軟體產品團隊。我們投入發展迅速的行動醫療軟體領域，與業界領導者合作，運用產品提供創新服務。僅招募能在當地全職工作的成員。",
+      "url": "http://columbus.craigslist.org/web/5216365723.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們正在尋找有經驗的 Android 開發者加入敏捷軟體開發團隊，負責設計與實作我們的 Android 原生 App。",
+      "url": "https://de.scalable.capital/wp-content/uploads/2015/09/20150914_Android_developer.pdf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "DramaFever 正招募工程師，在費城或紐約市加入我們的 4 人 Android 團隊。我們與設計及產品團隊密切合作，為手機、平板與電視上的所有使用者打造出色的串流影音體驗。歡迎加入！",
+      "url": "http://www.jsco.re/3c4l",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師：一起開發 SDK！",
+      "summary": "Dropbox 等數千款 App 都採用我們的核心技術，從 Lufthansa 的駕駛艙到倫敦地鐵也都有它的身影。PSPDFKit 將是你參與過最有趣也最複雜的專案之一。我們正在為團隊招募更多人才。",
+      "url": "https://pspdfkit.com/jobs/#section_android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidAppCrashFlowChart",
+      "summary": "這張流程圖協助現代 Android 開發者排除 App 閃退問題。開源的精神就是協作，歡迎提交 pull request。",
+      "url": "https://github.com/octohub/AndroidAppCrashFlowChart",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Material-Animations",
+      "summary": "這個大型程式碼範例示範 Android Transition Framework 能實作的三大類動畫。",
+      "url": "https://github.com/lgvalle/Material-Animations",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "全新 Android Marshmallow 範例 App",
+      "summary": "本週上線了三款新的 Android Marshmallow 範例 App。和往常一樣，你可以直接從 GitHub 的 Google Samples 儲存庫或 Android Studio 的範例瀏覽器取得。",
+      "url": "http://android-developers.blogspot.com/2015/09/new-android-marshmallow-sample-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Testing Support Library 推出新版",
+      "summary": "Google 剛釋出新版 Android Testing Support Library，包含 Espresso 等工具的更新與錯誤修正。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/SXVtgnoKcAY",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Feature Graphic Generator",
+      "summary": "Android Feature Graphic Generator 讓你輕鬆為 Android App 製作簡潔吸睛的主題圖片，並依 Google 規範產生 PNG 圖檔。",
+      "url": "http://www.norio.be/android-feature-graphic-generator/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 1.4 release candidate 1 已推送至 Canary 管道",
+      "summary": "Google 剛在 Canary 管道釋出 Android Studio 1.4 release candidate 1，也在 Beta 管道釋出 beta 4。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/9xKdWFJUWjN",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Android Dialogs：Sebastiano Poggi",
+      "summary": "XML 裡的各種「tools」屬性有什麼用途？Android Studio 又如何使用它們？來聽 Novoda 的 Android 開發者、同時也是 Android GDE 的 Sebastiano Poggi 介紹 Android 支援工具。",
+      "url": "https://www.youtube.com/watch?v=LilvK3N-5dU&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "用 CoordinatorLayout 協調元件行為",
+      "summary": "在這段螢幕錄影教學中，Dave Smith 示範 Android CoordinatorLayout 行為的基本用法，以及如何建立自訂行為。",
+      "url": "https://www.youtube.com/watch?v=x5o2hGMMmIw&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "在 ARM 平台開發 64 位元 Android 應用程式",
+      "summary": "ARM Systems and Software Group 的開發者與 ARM Partner Enablement Group 的講師將介紹 64 位元 ARM 平台對 Android 的最新支援情況。課程涵蓋 64 位元 ARMv8-A 架構、指令集與開發環境，並提供將原生程式碼移植到 64 位元的實務建議。",
+      "url": "https://www.eventbrite.co.uk/e/developing-for-64-bit-android-on-arm-tickets-16815505630",
+      "sponsored": false
+    }
+  ]
+}

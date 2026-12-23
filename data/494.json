@@ -1,0 +1,231 @@
+{
+  "number": 494,
+  "date": "2021-11-28",
+  "href": "/issues/issue-494",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MotionLayout 打造 Android NFC 感應付款體驗",
+      "summary": "Rodrigo Dominguez 以實例示範如何用 MotionLayout 在 NFC 感應付款時呈現流暢的動畫。",
+      "url": "https://medium.com/mercadolibre-tech/our-experience-using-motionlayout-in-nfc-payments-ec4d92205d98",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "取得機器學習專業認證",
+      "summary": "Elyes Manai 分享取得 Google Professional ML Engineer Certificate 的步驟。",
+      "url": "https://medium.com/google-developer-experts/get-recognized-as-an-ml-expert-with-the-google-professional-ml-engineer-certificate-c85a67e9270d?source=rss----a67bd6fa7d58---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用堆疊追蹤火焰圖輕鬆解決 ANR",
+      "summary": "讓團隊掌握所需資料，依業務影響決定 ANR 的處理順序，找出拖累 Google Play 商店排名的套件和第三方 SDK。透過堆疊追蹤火焰圖比對共通點，免去猜測，更快找出根因。",
+      "url": "https://go.embrace.io/WBNR-How-to-Solve-ANRs-and-Boost-Google-Play-Store-Ranking_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-494",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose for Desktop：動手做桌面天氣 App",
+      "summary": "Roberto Orgiu 示範如何用 Compose for Desktop 製作天氣 App，接收使用者輸入、從網路取得資料，再用 Compose UI 工具組顯示結果。",
+      "url": "https://www.raywenderlich.com/26791460-compose-for-desktop-get-your-weather",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "可變集合放進可變狀態，錯在哪？",
+      "summary": "Zach Klippenstein 探討為什麼不該把可變集合放進可變的狀態持有者。",
+      "url": "https://dev.to/zachklipp/two-mutables-dont-make-a-right-2kgp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Waldo，省下寫測試腳本的功夫",
+      "summary": "Waldo 是首款完全免寫程式碼的行動 App 測試工具。團隊裡的每個人都能建立可靠的自動化測試，幫你在使用者發現問題前修好錯誤。立即免費試用 Waldo。",
+      "url": "https://www.waldo.io/?utm_source=android+dev+weekly+nov+28+issue&utm_medium=web&utm_id=android+dev+weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上寫單元測試從未如此簡單：第 1 篇",
+      "summary": "Begüm Yazıcı 說明什麼是單元測試、為什麼該寫，以及怎麼寫。",
+      "url": "https://blog.kotlin-academy.com/it-has-never-been-easier-to-understand-how-to-write-unit-tests-on-android-part-1-5ed1e5d8112b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上「不聽話」的前景服務",
+      "summary": "Leon Chiver 在啟動前景服務時遇到不定時的當機問題，文中分享他如何追查原因並修正。",
+      "url": "https://proandroiddev.com/when-your-app-makes-android-foreground-services-misbehave-8dbcc57dd99c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 dependencyCheck 維護 App 安全",
+      "summary": "Cédric 介紹 dependencyCheck，這項工具可檢查第三方函式庫是否有安全漏洞。",
+      "url": "https://proandroiddev.com/keep-your-app-secure-with-dependencycheck-585d61aff3c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "完美主義與追求卓越",
+      "summary": "Hannes Dorfmann 分享他對完美主義與追求卓越兩者差異的看法。",
+      "url": "https://hannesdorfmann.com/perfectionism-vs-excellence/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 Jetpack Compose 建立底部面板",
+      "summary": "Jetpack Compose 提供 BottomSheetScaffold 與 ModalBottomSheetLayout 兩種底部面板，John Codeos 以範例示範各自的用法。",
+      "url": "https://johncodeos.com/how-to-create-a-bottom-sheet-with-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "因應螢幕轉軸調整版面",
+      "summary": "Thomas Künneth 示範如何調整 App，讓它在轉軸會遮住部分畫面的裝置上也能呈現良好版面。",
+      "url": "https://dev.to/tkuenneth/hacking-the-hinge-4a5m",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 巢狀捲動與 View 互通的變通做法",
+      "summary": "Chris Banes 分享 Jetpack Compose 的一個變通做法，讓 ComposeView 內的巢狀捲動版面能將正確的呼叫傳給上層 View，例如 AppBarLayout。",
+      "url": "https://twitter.com/chrisbanes/status/1464212757952217090?s=27",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "談 MVI 與 MVVM 常見卻少有人深究的迷思",
+      "summary": "從 MVC 到 MVP、MVVM、MVI，彷彿在 MV 後面加上任一字母，都可能已有這種架構。FunkyMuse 探討大家對這些模式的幾個誤解。",
+      "url": "https://funkymuse.dev/posts/the-story-of-mvi/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "懶人開發術：用編號切換分支",
+      "summary": "Zarah Dominguez 延續上一篇文章，分享如何用編號在最近用過的幾個分支之間快速切換。",
+      "url": "https://zarah.dev/2021/11/15/co-branch-alias.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 與 AGP 建置 API：如何撰寫外掛程式",
+      "summary": "Murat Yener 示範如何自行撰寫外掛程式，擴充建置流程。",
+      "url": "https://medium.com/androiddevelopers/gradle-and-agp-build-apis-how-to-write-a-plugin-1695b590e4ec?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Konrad 招募各種資歷的 Android 開發者加入行動團隊，為全球令人矚目的企業打造原生 App。我們有 200+ 名開發者，樂於挑戰難題、學習並享受開發的樂趣。",
+      "url": "https://grnh.se/72f3d9503us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 軟體工程師",
+      "summary": "Squarespace 招募資深 Android 軟體工程師加入緊密合作的小團隊，負責 Android App 的完整開發流程，並規劃 Squarespace 在行動裝置上的長期發展方向。直屬主管為紐約市的工程經理。",
+      "url": "https://grnh.se/3b73d1d61us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "招募初階到資深的 Android 軟體開發者，為 GM Infotainment 系統設計與開發世界一流的車載 App，並負責所屬領域的完整軟體開發流程。",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Markham-Ontario-Canada/Intermediate-Android-Developer_JR-000050534",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "mockative",
+      "summary": "透過 Kotlin Symbol Processing API（KSP），為 Kotlin/Native 與 Kotlin Multiplatform 提供模擬物件功能。",
+      "url": "https://github.com/mockative/mockative",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "swiftpoet",
+      "summary": "SwiftPoet 是一套可產生 .swift 原始碼檔案的 Kotlin 與 Java API。處理註解或與中繼資料檔案互動時，自動產生原始碼檔案就能派上用場。",
+      "url": "https://github.com/outfoxx/swiftpoet",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Dokka 進入 Beta，邀你試用並分享意見",
+      "summary": "JetBrains 宣布 Dokka 已進入 Beta，距離 Stable 版又近了一步。團隊希望聽聽你對這次 Beta 主要新功能，也就是全新 HTML 輸出格式的意見。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/11/dokka-beta/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KMM Plugin for Android Studio 0.3.0 發布",
+      "summary": "KMM Plugin for Android Studio 0.3.0 近期發布。多項新功能與改進簡化了建立 KMM 專案的步驟，也改善了使用 Kotlin Multiplatform Mobile 開發 iOS App 的流程。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/11/kmm-plugin-for-android-studio-0-3-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.6.0 Multiplatform 函式庫開發者注意事項",
+      "summary": "以 Android 為目標平台的 Kotlin Multiplatform 函式庫作者請留意：JetBrains 近期發現，若使用最新版 Kotlin、Gradle 與 Android Gradle plugin 發布函式庫，可能會遇到幾個相容性問題。",
+      "url": "https://twitter.com/kotlin/status/1463129142627553289?t=qN4OWPjPD0Y-fGxFIgNBKQ&s=03",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 線上座談會",
+      "summary": "Android 工程專家 Zarah Dominguez、Kaushik Gopal、Chet Haase 與 Emily Kager 參與線上座談。",
+      "url": "https://www.youtube.com/watch?v=zzgFrNopu40",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "新手掌握 Git 基礎：Git 的 80/20 法則",
+      "summary": "這部影片從零開始，帶你學會能發揮 80%+ 效益的 20% Git 指令，無須 Git 經驗。內容涵蓋建立儲存庫、新增提交、檢視儲存庫、建立與合併分支，以及推送到 GitHub 遠端儲存庫等操作。",
+      "url": "https://www.youtube.com/watch?v=JOIL6gof2BA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 路線圖：2021 年 11 月重點",
+      "summary": "JetBrains 更新了 Kotlin 公開路線圖，列出 Kotlin 1.7 及後續版本的計畫。Egor Tolstoy 在影片中介紹這次更新的七大亮點。",
+      "url": "https://www.youtube.com/watch?v=zcpUt5q8ihw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gradle 與建置 API：如何撰寫外掛程式",
+      "summary": "本集 MAD Skills 的 Gradle 與建置 API 系列示範如何撰寫自己的外掛程式，擴充建置流程。",
+      "url": "https://www.youtube.com/watch?v=LPzBVtwGxlo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase ’21 年 11 月版本資訊",
+      "summary": "Frank van Puffelen 介紹 Firebase Summit 2021 的最新消息，包括如何用 FCM 與 FIAM 統一執行訊息推廣活動，以及透過 App Distribution REST API 自動執行發布前測試。",
+      "url": "https://www.youtube.com/watch?v=7KaNHpOPYTs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fragmented 最新推薦書單",
+      "summary": "Donn 與 Kaushik 聊聊最近在讀的幾本書，逐本分享心得與推薦理由。",
+      "url": "https://fragmentedpodcast.com/episodes/224/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 有哪些陷阱？",
+      "summary": "Gabor Varadi 分享在實際 Android App 中使用 Jetpack Compose 的經驗，以及開發時該留意的問題。他也談到對 MVVM 與 MVI 架構的看法，並比較用 Flow 或 RxJava 進行反應式程式設計的差異。",
+      "url": "https://www.youtube.com/watch?app=desktop&v=RZLI4_1MZ5E",
+      "sponsored": false
+    }
+  ]
+}

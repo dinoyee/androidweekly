@@ -1,0 +1,175 @@
+{
+  "number": 524,
+  "date": "2022-06-26",
+  "href": "/issues/issue-524",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 範例應用程式：離線優先，以 Flow 管理 UI 狀態",
+      "summary": "James Shvarts 詳解一個以 Compose 和 Kotlin Flow 開發的簡單應用程式。",
+      "url": "https://www.valueof.io/blog/compose-ui-state-flow-offline-first-repository",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "免費的 Play Store 資料安全性報告產生器",
+      "summary": "Privado CLI 工具可掃描應用程式的程式碼，自動辨識應用程式收集的資料類型，以及你與 SDK 共用的資料類型，再據此自動產生可直接匯入 Play Store 控制台的資料安全性報告。點此深入了解這項免費工具。",
+      "url": "https://www.privado.ai/data-safety-report?utm_source=paid&utm_medium=email-androidw&utm_campaign=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 設定快取",
+      "summary": "Jonny Caley 說明如何啟用設定快取，並利用 Gradle BuildServices 及其內部 API 擷取建置資料。",
+      "url": "https://jonnycaley.medium.com/gradle-configuration-caching-replacing-a-build-listener-with-build-services-40bde11937f1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動端優先監控的 10 項基本原則",
+      "summary": "當機回報、錯誤監控與 APM 無法完整呈現行動應用程式的運作狀況。參加這場網路研討會，了解行動端優先監控的 10 項基本原則，找出代價高昂的監控盲點並加以補強，推出更好的應用程式。",
+      "url": "https://go.embrace.io/WBNR-The-10-Fundamentals-of-Mobile-First-Visibility_1GET.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-6-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 多重返回堆疊導覽",
+      "summary": "Dan Meng 說明什麼是多重返回堆疊導覽，並探討幾種實作方式。",
+      "url": "https://medium.com/@danmeng_44632/android-navigation-with-multiple-back-stacks-f8585e497a03",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 自動同步分頁與清單",
+      "summary": "Vaios Tsitsonis 打造一個複合版面，讓使用者捲動清單時，畫面會自動選取對應的分頁。",
+      "url": "https://engineering.theblueground.com/blog/auto-sync-tabs-and-a-list-with-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 內建哪些 lint 規則？",
+      "summary": "Vinay Gaba 深入查看問題說明文件，整理 Jetpack Compose 函式庫預設隨附的所有 lint 規則。",
+      "url": "https://www.jetpackcompose.app/articles/which-lint-rules-does-jetpack-compose-ship-with",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Live Templates 提升 Android 開發效率",
+      "summary": "Live Templates 能自動產生大量樣板程式碼，提升開發效率。Mike Wolfson 分享幾個使用範例。",
+      "url": "https://medium.com/google-developer-experts/using-live-templates-to-improve-android-development-productivity-ca796ff78678?source=rss----a67bd6fa7d58---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "合併多個 StateFlow 並轉換成新的 StateFlow",
+      "summary": "Shreyas Patil 製作了一個工具，可將多個 StateFlow 合併，並將轉換後的結果輸出為新的 StateFlow。",
+      "url": "https://blog.shreyaspatil.dev/combining-stateflows-and-transforming-it-into-a-stateflow",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 70k 位 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "行動應用工程師（Android／Kotlin，魁北克省蒙特婁）",
+      "summary": "Circle Medical 是一家獲創投注資的 Y-Combinator 醫療新創公司。我們正進入高速成長期，尋找樂於團隊合作的夥伴，一起解決醫療領域最棘手的挑戰，讓大家活得更久、更健康。你也認同這項使命嗎？",
+      "url": "https://jobs.lever.co/circlemedical/67f5adb9-e5a3-401e-abf7-2b2a396944b9?lever-origin=applied&lever-source%5B%5D=Android%20Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端工作，紐西蘭與亞太地區）",
+      "summary": "MEGA 正招募深入了解 SOLID 原則、單元測試與重構的資深 Android 工程師，加入我們的全球團隊。",
+      "url": "https://careers.mega.nz/jobs/1361789-senior-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Fragula",
+      "summary": "Fragula 是 Android 導覽元件函式庫的擴充套件，可透過滑動手勢關閉畫面，並支援 Jetpack Compose。",
+      "url": "https://github.com/massivemadness/Fragula#jetpack-compose-1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "zeplin-asset-download-gradle",
+      "summary": "這個簡單的 Gradle 外掛可從 Zeplin 下載素材，自動轉換成 Vector Drawable。外掛以 100% Kotlin 撰寫。",
+      "url": "https://github.com/underwindfall/zeplin-asset-download-gradle",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "認識 Kotlin 建置報告",
+      "summary": "從 Kotlin 1.7.0 起，你可以為 Kotlin 編譯器工作產生建置報告。",
+      "url": "https://blog.jetbrains.com/kotlin/2022/06/introducing-kotlin-build-reports/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 手記：讓 Play 更好地服務每個人",
+      "summary": "Google 持續改善 Play，讓你更容易拓展應用程式與遊戲業務，也能為世界各地的使用者提供更好的服務。",
+      "url": "https://android-developers.googleblog.com/2022/06/notes-from-google-play-making-play-work.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "由開發者推動的 CTS（CTS-D）",
+      "summary": "CTS-D 是 Compatibility Test Suite（CTS）的新模組，由應用程式開發者推動，聚焦他們在實務上遇到的問題。",
+      "url": "https://android-developers.googleblog.com/2022/06/developer-powered-cts-cts-d.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 常見問答",
+      "summary": "這場問答解答了 Jetpack Compose 的常見問題。",
+      "url": "https://www.youtube.com/watch?v=xBnQWf9k0BE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dagger-Hilt 依賴注入完整指南",
+      "summary": "依賴注入是軟體開發的核心概念。Philipp Lackner 在影片中示範如何用 Dagger-Hilt 在 Android 應用程式中實作依賴注入（DI）。",
+      "url": "https://www.youtube.com/watch?v=bbMsuI2p1DQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "SVG 路徑裡到處都是貝茲曲線！",
+      "summary": "Ivan Morgillo、Sebastiano Poggi 與特別來賓 Mark Allison 一起討論貝茲曲線與 SVG。",
+      "url": "https://www.youtube.com/watch?v=tJXmHiVL8J4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase 專案與應用程式如何運作",
+      "summary": "Marina 在影片中說明 Firebase 專案與應用程式的運作方式，並介紹 Firebase 團隊推薦的最佳實務。",
+      "url": "https://www.youtube.com/watch?v=27BUpiAXt9M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 開發中使用 Kotlin Coroutines 的最佳實務",
+      "summary": "Lukas Lechner 分享在 Android 應用程式中使用 Kotlin Coroutines 時，最重要的 6 項最佳實務。",
+      "url": "https://www.youtube.com/watch?v=tVDCpjqQ1Ro",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "哪些公司使用 RFC 或設計文件？來自 The Pragmatic Engineer 的實例",
+      "summary": "RFC（意見徵求文件）與設計文件是工程團隊用來加快軟體開發的常見工具。Gergely Orosz 分享幾個知名公司的實例。",
+      "url": "https://blog.pragmaticengineer.com/rfcs-and-design-docs/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "維持軟體正確性",
+      "summary": "Dan Lew 探討「維持軟體正確性」究竟代表什麼。",
+      "url": "https://blog.danlew.net/2022/06/22/maintaining-software-correctness/",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "number": 368,
+  "date": "2019-06-30",
+  "href": "/issues/issue-368",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Parcelize",
+      "summary": "Making a class Pareclizable actually requires a little bit of effort, but there’s a Kotlin extension that simplifies things enormously. In this post Mark Allison looks at @Parcelize and how it can make our lives easier.",
+      "url": "https://blog.stylingandroid.com/parcelize/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The 1-Star Android App Review",
+      "summary": "Your code is complete, your tests have all passed, and your app is now published to the Google Play Store. You receive the dreaded 1-Star review. Thomas Sunderland shares some thoughts on how to handle these.",
+      "url": "https://medium.com/swlh/the-1-star-android-app-review-b2892756925f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating to Room in the real world — Part 2",
+      "summary": "In this second part on migrating to Room, David Lázaro and Sebastiano Gottardo look at adding missing tests and using extract interfaces to add a Room-based implementation for each repository.",
+      "url": "https://proandroiddev.com/migrating-to-room-in-the-real-world-part-2-12ab3625238d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Want top companies to compete for you? 💰",
+      "summary": "Demand for mobile engineers increased by 15% last year. Stop job searching and join Hired. Where companies such as Wag!, Box, Grubhub and more will compete for you with salary details up front. Your next dream job is just a click away ☝️☝️☝",
+      "url": "https://hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing Custom Views with Robolectric 4",
+      "summary": "This is a short tutorial/intro by Peter Törnhult on how to set up and use Robolectric to create Component tests for your custom views.",
+      "url": "https://medium.com/@peter.tornhult/testing-custom-views-with-robolectric-4-bac7226f4a52?sk=5d296b2ac6e7fe2ce16ece28c6767c12",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to debug freezing JUnit tests",
+      "summary": "Ever write some unit tests that \"Work On Your Machine™️\" but not on your CI server? Piotr Zawadzki shares some tips on how to track down issues like this.",
+      "url": "https://medium.com/stepstone-tech/how-to-debug-freezing-junit-tests-e43c747a533a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Given When Then — Our Testing Approach",
+      "summary": "Using Given When Then has helped Alistair Sykes to structure tests, write single responsibility tests and improve test coverage. Here he describes how it helps.",
+      "url": "https://medium.com/@alistairsykes/given-when-then-our-testing-approach-c9087b291c36",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advanced in-app billing: handling alternative purchase flows",
+      "summary": "When designing and developing an app or game, at some point you may ask yourself if you want to monetize it. Oscar Rodriguez describes some more advanced billing flows and how to implement them.",
+      "url": "https://android-developers.googleblog.com/2019/06/advanced-in-app-billing-handling.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How I made CurvedBottomSheet",
+      "summary": "In this story, Tayfun Cesur describes how he drew and animated the curved shapes in a bottom sheet using Cubic Bezier Curves.",
+      "url": "https://proandroiddev.com/how-i-made-curvedbottomsheet-5614bad3b8ca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dynamic Feature Modules 101",
+      "summary": "Moyinoluwa Adeyemi walks through the steps involved with converting a module in an app to an Android Dynamic Feature module and all the pain points experienced.",
+      "url": "https://moyinoluwa.dev/dynamic-feature-modules-101",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating to Gradle Kotlin DSL - Groovy Closure",
+      "summary": "While migrating the real-life project’s Gradle build from Groovy to Kotlin, Eugene Petrenko collected some useful recommendations, code snippets, and explanations.",
+      "url": "https://jonnyzzz.com/blog/2019/06/25/gradle-kotlin-migration-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModels with Saved State, Jetpack Navigation, Data Binding and Coroutines",
+      "summary": "ViewModels promote better architecture by separating the data from your UI, making it easy to handle UI lifecycles while also improving testability. In this article, Lyla Fujiwara goes over four integrations that can help improve your app.",
+      "url": "https://medium.com/androiddevelopers/viewmodels-with-saved-state-jetpack-navigation-data-binding-and-coroutines-df476b78144e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build TensorFlow Lite model with Firebase AutoML Vision Edge",
+      "summary": "In this post, Mirek Stanek builds a simple classification model for a small subset of GTSRB traffic signs dataset, preview it’s structure, and put it into the app to test the implementation.",
+      "url": "https://thinkmobile.dev/build-tensorflow-lite-model-with-firebase-automl-vision-edge/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "On-Device Debugging Part II: Timbeeeeeeer!",
+      "summary": "Zarah Dominguez and her team have been building a Developer Options screen for their app. Here she describes how they integrated Timber logging.",
+      "url": "https://zdominguez.com/2019/06/24/debug-options-timber.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "On-Device Debugging Part I: Now It's On, Now It's Off",
+      "summary": "Zarah Dominguez and her team have been steadily building a Developer Options screen for an app. In this series of posts, she shares what these various options are and how they were created.",
+      "url": "https://zdominguez.com/2019/06/22/debug-options-toggles.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Into the Dark",
+      "summary": "Explore new color palettes, revamped contrast, and increased legibility as four Google products adopt Material’s dark theme.",
+      "url": "https://design.google/library/material-design-dark-theme/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "On the Democratization of Design",
+      "summary": "To democratize design, we need intelligent design tools and ecosystems that allow for the cooperation between all stakeholders, as well as a community that is open to share and learn from one another by building and sharing reusable and intelligent design components",
+      "url": "https://blog.photoeditorsdk.com/on-the-democratization-of-design-ce731e9374f0?sk=b7f4dc886eb04bc4987d3ed493a1a88d",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer (m/f/d) - MOIA",
+      "summary": "Our Operations domain has the goal, to build the most efficient and environmentally friendly fleet operations in the world. For that we need experienced developers to build Android solutions that integrate deeply with our own fleet of vehicles. So, grab your Jetpack and let’s have an instant Pie.",
+      "url": "https://moia.softgarden.io/job/4022332",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "We believe in achieving innovation through constant experimentation and are seeking an experienced software engineer with the passion and expertise to help push us to greater heights. If you think you can drive trivago’s Android app to the next level, apply today!",
+      "url": "https://company.trivago.com/jobs/r0001746/?utm_campaign=android-weekly-dev-job-619&utm_medium=newsletter-job-ad&utm_source=androidweekly&utm_content=software-engineering_&utm_term=",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin Developer",
+      "summary": "Work on incredible Android projects for the world's leading brands. Be part of the world's most energizing community for developers. And do it all from anywhere.",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer - Android",
+      "summary": "Quora's mobile apps are critical platforms for sharing and growing the world's knowledge to millions of users. We are looking for Android engineers who are excited about both building user-facing product and designing and implementing abstractions to scale mobile development across the company.",
+      "url": "https://www.quora.com/careers/software_engineer_android?lever-origin=applied&lever-source%5B%5D=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "MYPINPAD develops industry changing payment and authentication solutions. We are looking for highly skilled Android developers to join our small experienced team developing & supporting existing MPP products. 100% Kotlin. International candidates considered (potentially as long term consultants)",
+      "url": "https://mypinpad.com/careers/#android-developers",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Open Source Food Delivery and Hyperlocal Platform",
+      "summary": "An open source app for a food delivery platform written in Java and Kotlin with a nice stack of libraries (Butterknife, Retrofit, Ok-HTTP, Picasso, Dagger, Mapbox android SDK).",
+      "url": "https://github.com/SumeetMoray/Nearby-Shops-End-User-Android-app",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "droidcon-Berlin-2019-unofficial",
+      "summary": "Unofficial app for droidcon Berlin 2019",
+      "url": "https://github.com/thellmund/droidcon-Berlin-2019-unofficial",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CurvedBottomSheet",
+      "summary": "Curved-Waved-Animated BottomSheet using Cubic Bezier Curves",
+      "url": "https://github.com/TayfunCesur/CurvedBottomSheet",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RVcompose",
+      "summary": "Extensible Kotlin DSL for building dynamic reusable UI components with RecyclerView",
+      "url": "https://github.com/KingsMentor/RVcompose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "deblibs-gradle-plugin",
+      "summary": "A Gradle plugin that creates Github issue and Slack message for outdated dependencies so they can easily be tracked and manually upgraded.",
+      "url": "https://github.com/hellofresh/deblibs-gradle-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "OkHttp 4 Goes Kotlin",
+      "summary": "Jesse Wilson describes OkHttp 4, which changes everything and nothing after a complete switch to Kotlin.",
+      "url": "https://cashapp.github.io/2019-06-26/okhttp-4-goes-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Cross platform development talk with Jesse Wilson",
+      "summary": "Kaushik decides to hit record on a skype call he has with friend of the show Jesse Wilson.",
+      "url": "https://fragmentedpodcast.com/episodes/166/",
+      "sponsored": false
+    }
+  ]
+}

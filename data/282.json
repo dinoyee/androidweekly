@@ -1,0 +1,203 @@
+{
+  "number": 282,
+  "date": "2017-11-05",
+  "href": "/issues/issue-282",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Dagger 遷移到 Koin",
+      "summary": "Arnaud Giuliani 說明如何從 Dagger 遷移到以 Kotlin 打造的相依性注入框架 Koin。無須代理、CGLib、程式碼產生或內省機制，只靠函數式 Kotlin 和 DSL 就能完成。",
+      "url": "https://medium.com/@giuliani.arnaud/moving-from-dagger-to-koin-simplify-your-android-development-e8c61d80cddb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Firebase Predictions",
+      "summary": "Joe Birch 介紹全新的 Firebase Predictions，說明如何預測使用者在應用程式中的行為，並運用預測結果提高留存率。",
+      "url": "https://medium.com/@hitherejoe/exploring-firebase-predictions-fa22d093f98d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Architecture Components 常見陷阱：第 1 篇",
+      "summary": "Christophe Beyls 整理了幾個重要陷阱。這些問題大多未記載於文件，也很少有人討論，一旦忽略就可能影響應用程式。",
+      "url": "https://medium.com/@BladeCoder/architecture-components-pitfalls-part-1-9300dd969808",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "玩轉 Android 的 elevation",
+      "summary": "Sebastiano Poggi 示範，除了調整 elevation，還有哪些方法能微調 UI 元件投射的陰影。",
+      "url": "https://blog.usejournal.com/playing-with-elevation-in-android-91af4f3be596",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Grox：狀態管理的藝術",
+      "summary": "Alin Turcu 介紹 Groupon 最新的開源函式庫 Grox，可用來管理各種應用程式的狀態。Grox 的概念類似 Redux、Flux 等 JavaScript 框架，採用單向資料流，並鼓勵使用不可變資料結構。",
+      "url": "https://medium.com/groupon-eng/grox-the-art-of-the-state-b5223f48d696",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Canvas：盡情繪圖的遊樂場",
+      "summary": "Saurabh Pant 說明如何直接在 View 的 Canvas 上繪圖。",
+      "url": "https://medium.com/@saurabhpant/canvas-the-real-play-ground-android-c0faa4b79943",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RadialGradient 與圖層",
+      "summary": "先前的文章使用軟體圖層繪製 RadialGradient。Mark Allison 在這個短系列中比較軟體圖層與硬體圖層的差異。",
+      "url": "https://blog.stylingandroid.com/radialgradient-layers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kobiton 免費在實機上測試行動應用程式",
+      "summary": "Kobiton 是雲端行動裝置平台，可在 Android 實機上進行手動、自動化及 DevOps 測試。透過測試錄影與自動產生的活動記錄，你可以追蹤進度，更快解決問題。立即註冊免費試用，開始測試！",
+      "url": "http://www.kobiton.com/freetrial?utm_source=Android%20Weekly%2010.8%20Placement&utm_medium=Android%20Weekly%20Newsletter&utm_campaign=Android%20Weekly%2010.8%20Placement&utm_term=Video%20Recording&utm_content=Free%20Mobile%20App%20Testing",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 ADS1015 類比數位轉換器驅動函式庫",
+      "summary": "本文說明如何在 Android Things 上使用 ADS1015 類比數位轉換器。",
+      "url": "http://blog.blundellapps.co.uk/tut-android-things-using-the-ads1015-analog-to-digital-converter-driver-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "導入 Kotlin",
+      "summary": "Nate Ebel 分享 Udacity 行動開發團隊為何選擇 Kotlin，以及如何將它導入日常開發。",
+      "url": "https://engineering.udacity.com/adopting-kotlin-c12f10fd85d1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture Components：用 Room 建立資料關聯",
+      "summary": "Paulina Szklarska 介紹如何使用 Room 在資料庫中建立關聯。",
+      "url": "https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 與 Architecture Components 打造簡潔的應用程式：第 2 篇",
+      "summary": "這是 Marek Langiewicz 系列文章的第 2 篇，探討如何在一款簡單的天氣應用程式中使用 Kotlin Coroutines 與 Android Architecture Components。",
+      "url": "https://blog.elpassion.com/create-a-clean-code-app-with-kotlin-coroutines-and-android-architecture-components-part-2-4f585050d7d7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在背景預先擷取資料以提升效能",
+      "summary": "Instagram 團隊近期著手改善背景資料預取，讓使用者不論網路是否可用、採用哪種行動數據方案，都能使用 Instagram。",
+      "url": "https://engineering.instagram.com/improving-performance-with-background-data-prefetching-b191acb39898",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我的 Droidcon London 2017 心得",
+      "summary": "Michele Marchetti 帶來 Droidcon 2017 的精彩回顧。",
+      "url": "https://medium.com/@michele.marchetti/my-take-from-droidcon-london-2017-d870c82e41c1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的實用資料結構指南",
+      "summary": "Shikher Verma 介紹幾種常見的資料結構，其他平台的開發者也能參考。",
+      "url": "https://blog.mindorks.com/practical-data-structures-guide-for-android-developers-73fdec190802",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "《Effective Java》可能如何影響 Kotlin 的設計：第 3 篇",
+      "summary": "Lukas Lechner 在第 3 篇文章中介紹幾項出色的 Kotlin 功能，並說明它們的由來。",
+      "url": "http://www.lukle.at/blog/2017/08/how-effective-java-may-have-influenced-the-design-of-kotlin%E2%80%8A-%E2%80%8Apart-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 60k 位 Android 開發者",
+      "summary": "透過 Android Weekly，將贊助文章直接送進超過 60k 位 Android 開發者的收件匣，介紹你的產品如何幫助他們打造更好的應用程式。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 行動應用程式開發者（中高階）",
+      "summary": "加入 UrbanThings，你將有機會參與設計支援數百萬趟旅程的交通與行動票務應用程式。你會運用新的程式設計模式，以及 Kotlin、Rx 等現代技術，開發透過 beacon 與 NFC 搭乘交通工具等前瞻功能（見 ticketless.travel）。",
+      "url": "https://www.workable.com/j/7602900D84",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "行動應用程式工程師",
+      "summary": "我們希望善用媒體與通知等讓行動裝置不可或缺的功能，讓使用者隨時隨地都能在 iOS 和 Android 裝置上寫部落格、管理網站或商店。",
+      "url": "https://automattic.com/work-with-us/mobile-engineer/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rings",
+      "summary": "簡單的 Android 圖表，有 3 個個別指標，另有一個指標顯示整體狀況。",
+      "url": "https://github.com/lalongooo/rings",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ads1015",
+      "summary": "適用於 Android Things 的類比數位轉換器驅動程式，可透過 I2C 協定支援 ADS1015 周邊裝置。",
+      "url": "https://github.com/blundell/ads1015",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlinconf-app",
+      "summary": "KotlinConf 官方應用程式！從後端、前端到行動應用程式，全都以 Kotlin 開發。",
+      "url": "https://github.com/JetBrains/kotlinconf-app",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "grox",
+      "summary": "Grox 可協助管理 Java 與 Android 應用程式的狀態。",
+      "url": "https://github.com/groupon/grox",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 官方指南",
+      "summary": "這個網站收錄 Android 開發適用的 Kotlin 程式碼風格指南，以及 Kotlin 與 Java 的互通性指南。",
+      "url": "https://android.github.io/kotlin-guides/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 對 Kotlin 的支援近況",
+      "summary": "Google 說明 Android 支援 Kotlin 的最新進展。",
+      "url": "https://android-developers.googleblog.com/2017/11/update-on-kotlin-for-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon NYC 2017",
+      "summary": "droidcon NYC 2017 所有議程與主題演講的影片。",
+      "url": "https://www.youtube.com/playlist?list=PLdb5m83JnoaATBUkWTVxT_kGyhYBozZ4F",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 可見性修飾詞、internal 修飾詞與模組",
+      "summary": "Kaushik 在本集介紹可見性修飾詞的概念。",
+      "url": "http://fragmentedpodcast.com/episodes/101/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon London 2017",
+      "summary": "droidcon London 2017 所有演講的影片。",
+      "url": "https://skillsmatter.com/conferences/8265-droidcon-london-2017#skillscasts",
+      "sponsored": false
+    }
+  ]
+}

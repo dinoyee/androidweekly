@@ -1,0 +1,203 @@
+{
+  "number": 553,
+  "date": "2023-01-15",
+  "href": "/issues/issue-553",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "慶祝 Android Studio Electric Eel 發布",
+      "summary": "Roger Hu 介紹 Android Studio Electric Eel 版本說明裡一則不起眼的公告：現在支援平行匯入專案。",
+      "url": "https://developer.squareup.com/blog/celebrating-the-release-of-android-studio-electric-eel/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2023 年行動應用程式資安趨勢",
+      "summary": "1 月 24 日美東標準時間 10 點／中歐時間 16 點，參加線上直播講座，了解 2023 年值得關注的行動應用程式資安趨勢，以及資安專業人員與開發者可以如何提前因應。",
+      "url": "https://www.guardsquare.com/webinar/getting-ahead-of-mobile-app-security-trends-2023?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=janwebinar2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 RecyclerView 中處理程序終止與螢幕方向變更",
+      "summary": "Burak 示範如何使用 savedStateHandle，在 RecyclerView 中處理程序終止與螢幕方向變更。",
+      "url": "https://proandroiddev.com/process-death-orientation-change-in-recyclerview-8f9c902e491b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "整合 Google Maps、Places API 與反向地理編碼",
+      "summary": "Sanskar Agrawal 示範如何整合多項 Google API，為以 Jetpack Compose 打造的 UI 加入地圖與地點搜尋功能。",
+      "url": "https://sanskar10100.hashnode.dev/integrating-google-maps-places-api-and-reverse-geocoding-with-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式如何獲利？從零開始的 8 種做法",
+      "summary": "恭喜你開發出出色的應用程式！接下來可以怎麼獲利？這份免費指南介紹 8 種做法，幫你衡量各自的優缺點，希望你會喜歡。",
+      "url": "http://bit.ly/3vTIOBO",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何避免 Android 多模組應用程式的依賴項衝突",
+      "summary": "專案有多個模組時，依賴項特別難管理。Waseef Akhtar 分享一個簡化管理的方法。",
+      "url": "https://proandroiddev.com/how-to-avoid-dependency-conflicts-in-multi-module-android-apps-88ea88bc48b2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 http4k 開發易於測試的 Kotlin 服務",
+      "summary": "Ivan Sanchez 探討 http4k 如何善用 Kotlin 簡潔的特性，讓服務易於測試，同時兼顧開發者體驗。",
+      "url": "https://medium.com/google-developer-experts/creating-testing-friendly-kotlin-services-with-http4k-ac2233e6d0ca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Gradle 依賴樹",
+      "summary": "依賴樹是 Gradle 建置的核心。Ishan Khanna 詳細說明如何追蹤所有依賴項，以及如何最佳化建置流程。",
+      "url": "https://blog.droidchef.dev/mastering-the-gradle-dependency-tree/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 打造語言學習應用程式：第 1 篇",
+      "summary": "Victor Brandalise 在新系列的首篇文章中，開始分享他用 Jetpack Compose 開發語言學習應用程式的歷程。",
+      "url": "https://victorbrandalise.com/building-a-language-learning-app-with-compose-part-1/?utm_source=rss&utm_medium=rss&utm_campaign=building-a-language-learning-app-with-compose-part-1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 Universal Links 完整關聯應用程式與網站",
+      "summary": "Universal Links 同時適用於網站與應用程式。Antoine Thibierge 示範如何讓 Android 應用程式支援這類連結。",
+      "url": "https://www.bam.tech/article/how-to-make-a-complete-app-site-association-with-universal-links",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將第三方 Gradle 外掛程式整合為複合外掛程式",
+      "summary": "本文示範如何在自己的外掛程式中封裝第三方 Gradle 外掛程式，讓你能以程式碼與它互動。",
+      "url": "https://blog.blundellapps.co.uk/applying-a-3rd-party-gradle-plugin-as-a-composite-plugin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "摺疊裝置與大螢幕的 UI 是怎麼搞砸的？",
+      "summary": "Thomas Künneth 以實際案例說明，應用程式的 UI 可以如何改善，讓它更適合大螢幕與摺疊裝置。",
+      "url": "https://dev.to/tkuenneth/how-to-screw-up-foldable-and-large-screen-uis-23b2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的 Scaffold 有什麼用？一定要用嗎？",
+      "summary": "Alex Styl 介紹使用 Scaffold 的好處與不同類型，幫你判斷是否適合自己的使用情境。",
+      "url": "https://www.composables.co/blog/scaffold",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫上 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "webrtc-in-jetpack-compose",
+      "summary": "這個專案示範如何搭配 WebRTC 協定與 Jetpack Compose 實現即時視訊通訊。",
+      "url": "https://github.com/GetStream/webrtc-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-multiplatform-file-picker",
+      "summary": "一款跨平台 Compose 元件，可透過各平台原生的檔案選擇對話方塊挑選檔案。",
+      "url": "https://github.com/Wavesonics/compose-multiplatform-file-picker",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "擴充 Android SDK",
+      "summary": "Google 打造了新的 Extension SDK 架構，讓開發者能整合 Modular System Component API，並已發布 Extension SDK 的首個公開版本（Extension Level 4）。",
+      "url": "https://android-developers.googleblog.com/2023/01/extending-android-sdk.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Electric Eel",
+      "summary": "Android Studio 團隊發布了 Android 應用程式開發官方 IDE 的最新穩定版 Android Studio Electric Eel (2022.1.1)！",
+      "url": "https://android-developers.googleblog.com/2023/01/android-studio-electric-eel.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.8.0 發布",
+      "summary": "一起看看 Kotlin 1.8.0 有哪些新功能。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/01/kotlin-1-8-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": ".asLiveData() 運算子如何運作？",
+      "summary": "Lukas Lechner 說明 asLiveData 與 collect、launchIn 這幾個運算子之間的差異。",
+      "url": "https://www.youtube.com/watch?v=y9s8hgDad2k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "2023 年 Android 應用程式測試",
+      "summary": "在這集 Code With the Italians 中，來自 Google 的 Jose Alcerreca 與 Alex Vanyo 示範如何整合及使用最新的 Android 測試函式庫。",
+      "url": "https://www.youtube.com/watch?v=3YVVVp6mGR8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio Electric Eel 有哪些新功能？",
+      "summary": "Android Studio Electric Eel 預設啟用新版 Logcat UI，加入 App Quality Insights、改良 Jetpack Compose 預覽，並為模擬器與裝置提供更多選項。",
+      "url": "https://www.youtube.com/watch?v=bVt14IBv4NA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Compose Desktop 實作小範例",
+      "summary": "Charfaoui Younes 用 Compose Desktop 開發一個小型示範應用程式，展示這套 API 的部分功能。",
+      "url": "https://www.youtube.com/watch?v=FD4Tup-uAfU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 Firebase 帳務",
+      "summary": "了解 Firebase 的計費方式與各定價方案的差異，學習如何設定帳單帳戶、切換方案，以及估算並掌控費用。",
+      "url": "https://www.youtube.com/watch?v=FiDUqzWAfh8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何用 AlarmManager 在 Android 上排定鬧鐘",
+      "summary": "Philipp Lackner 示範如何使用 AlarmManager，在 Android 上排定鬧鐘。",
+      "url": "https://www.youtube.com/watch?v=mWb_hEBLIqA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "發布的壓力：恐懼、不安與懷疑",
+      "summary": "Donn 和 Kaushik 在這集聊到對軟體發布的恐懼，以及冒牌者症候群如何讓軟體開發者對自己的能力感到不安、產生懷疑。",
+      "url": "https://fragmentedpodcast.com/episodes/241/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 1.8.0 標準函式庫更新",
+      "summary": "Anton 在影片中解說 Kotlin 1.8 標準函式庫的更新內容。",
+      "url": "https://www.youtube.com/watch?v=cLyTx5wSPbg",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "我們跟著數千名 Android 開發者加入了 Android 開發者的 Mastodon 伺服器。你也在 Mastodon 上嗎？來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

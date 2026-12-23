@@ -1,0 +1,245 @@
+{
+  "number": 440,
+  "date": "2020-11-15",
+  "href": "/issues/issue-440",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "MediaPlayer: Simplified Video Playback on Android",
+      "summary": "Playing videos is a common requirement in Android apps. In this tutorial, Bhavesh Misri teaches about handling video playback via the MediaPlayer API on Android.",
+      "url": "https://www.raywenderlich.com/14273655-mediaplayer-simplified-video-playback-on-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Benchmarking Gradle Builds Using Gradle-Profiler",
+      "summary": "In this post, Nate Ebel takes an introductory look at benchmarking Gradle build performance using the gradle-profiler tool.",
+      "url": "https://goobar.io/benchmarking-gradle-builds-using-gradle-profiler/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 4.4 Chat SDK - Stream Chat",
+      "summary": "Build a fully-featured chat experience for your app in hours using Stream’s Kotlin Chat SDK. See why Stream powers activity feeds and chat for over a billion end-users. The Kotlin Chat Tutorial explains how to build a messaging interface with reactions, threads, offline support, typing indicators, and read state.",
+      "url": "https://getstream.io/tutorials/android-chat/#kotlin/?utm__https://getstream.io/tutorials/android-chat/%23kotlin",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Moving from React Native to Kotlin Multiplatform",
+      "summary": "In this article, Malvin Sutanto writes about a move away from React Native to Kotlin Multiplatform in mobile apps.",
+      "url": "https://medium.com/wantedly-engineering/moving-from-react-native-to-kotlin-multiplatform-292c7569692",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Track your users’ experience in the wild with APM",
+      "summary": "Instabug’s new Application Performance Monitoring measures the quality of the app as perceived by your users. Whether it’s a crash, slow screen transition, slow network call, or UI hangs, utilize performance patterns to trace the issue. Get started now and ship apps users love",
+      "url": "http://try.instabug.com/androidweekly-apm?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-oct&utm_content=Spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "IntelliJ IDEA / Android Studio Tricks: “Save Actions” plugin",
+      "summary": "One of Ivan Morgillo's favorite IntelliJ/Android Studio plugins that he constantly suggests installing is Save Actions.",
+      "url": "https://ivanmorgillo.com/2020/11/13/intellij-idea-android-studio-tricks-save-actions-plugin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "You Are Not Your Creations",
+      "summary": "Donn Felker delves into how we might get attached to the code we build, and how that might affect us.",
+      "url": "https://www.donnfelker.com/you-are-not-your-creations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Trello Android's Git Branching Strategy",
+      "summary": "Dan Lew describes how his team ended up basing their mobile app branching strategy off of Three-Flow.",
+      "url": "https://blog.danlew.net/2020/11/11/trello-androids-git-branching-strategy/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building your first app bundle",
+      "summary": "Ben Weiss shows why Android App Bundle is the new and official publishing format for Android applications.",
+      "url": "https://medium.com/androiddevelopers/building-your-first-app-bundle-bbcd228bf631",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Uncovering the Bubbles API",
+      "summary": "Filipe Batista examines the new Bubbles API and shares examples of how to implement it in your app.",
+      "url": "https://proandroiddev.com/uncovering-the-bubbles-api-c28ce69ec457",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ShapedBottomNavigationView - Part 1",
+      "summary": "Sometimes we have designs that are not possible using the Framework or Material Components widgets as-is. Mark Allison walks us through such a case and how he overcame challenges in the implementation.",
+      "url": "https://blog.stylingandroid.com/shapedbottomnavigationview-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Trunk-based mobile",
+      "summary": "This post by Jamie McDonald outlines a model for developing mobile apps with a trunk-based workflow.",
+      "url": "https://jdam.cd/trunk-based-mobile/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Configuring your app for Play Feature Delivery",
+      "summary": "The Android App Bundle is the publishing format for Android Applications in the Modern Android Development world. Ben Weiss shows how you can take matters into your own hands and modularize as well as optimize installation even further using Play Feature Delivery.",
+      "url": "https://medium.com/androiddevelopers/configuring-your-app-for-play-feature-delivery-f15a93856a0d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android library development - Dependencies",
+      "summary": "Jeroen Mols continues his series on building libraries. This post covers how transitive dependencies of an Android library affect apps integrating it.",
+      "url": "https://jeroenmols.com/blog/2020/11/11/library-dependencies/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Server-driven theming in Jetpack Compose",
+      "summary": "Adam Bennett and his team were wondering - how easy would it be to create a server-driven theme for Jetpack Compose in your app?",
+      "url": "https://adambennett.dev/2020/11/server-driven-theming-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Coroutine Scopes: How To Handle A Coroutine",
+      "summary": "Coroutines are launched in the context of CoroutineScope, but how to ensure that we choose the right scope and don’t leak in memory? Vlad Sonkin walks you through the basics.",
+      "url": "https://vladsonkin.com/android-coroutine-scopes-how-to-handle-a-coroutine/?utm_source=feedly&utm_medium=rss&utm_campaign=android-coroutine-scopes-how-to-handle-a-coroutine",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose: intro & basic layouts",
+      "summary": "Bevan Steele starts an exploratory series of posts that examines the new Jetpack Compose toolkit.",
+      "url": "https://www.rockandnull.com/jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Faking Dagger Injection in Instrumentation Tests",
+      "summary": "Amr Yousef shares an example of how to set up Dagger injections for instrumented tests.",
+      "url": "https://amryousef.me/dagger-android-instrumentation",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A pragmatic guide to Hilt with Kotlin",
+      "summary": "Hilt is a new dependency injection library built on top of Dagger that simplifies its use in Android apps. Filip Stanis showcases the core functionality with a few code snippets to help you get started with using Hilt in your project.",
+      "url": "https://medium.com/androiddevelopers/a-pragmatic-guide-to-hilt-with-kotlin-a76859c324a1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Built-in Kotline Delegates",
+      "summary": "Murat Yener takes a look at Kotlin's built-in delegates and how they work under the hood.",
+      "url": "https://medium.com/androiddevelopers/built-in-delegates-4811947e781f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How the Kotlin Multiplatform saves development time",
+      "summary": "Alex Pogrebnyak at IceRock has been developing applications on the Kotlin Multiplatform for 2 years now and shares some of the experience.",
+      "url": "https://dev.to/alexpogrebnyak/how-the-kotlin-multiplatform-saves-development-time-personal-experience-of-creating-a-quest-application-for-kotlinconf-2019-18np",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Help lead the development of a world-class, highly scalable Android application for Well's (https://www.well.co/) engagement and behavior change platform, delivering new user interface functionality and guiding the curation of our Kotlin-based Android native mobile application codebase.",
+      "url": "https://boards.greenhouse.io/well/jobs/4944164002",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Join our team as a Senior Android Engineer and help shape the technology that powers the DuckDuckGo search experience. As part of our growing team, you will collaborate with team members at all levels to identify and close major gaps in our products.",
+      "url": "https://duckduckgo.applytojob.com/apply/kRBTdGBZXp",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Software Engineer - Android",
+      "summary": "Squarespace is seeking a Senior Software Engineer - Android to join our small, collaborative team responsible for the end-to-end development of our Android applications and the long-term vision of Squarespace on mobile devices. This role reports to our Engineering Manager in New York City.",
+      "url": "https://grnh.se/18dd5d7a1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Engineering Lead - Android",
+      "summary": "Unfold is looking for a Team Lead - Android. You will join our small, collaborative team responsible for the end-to-end development of our Android applications and the long-term vision of Unfold on mobile devices. You will report to our Engineering Manager in Dublin, Ireland.",
+      "url": "https://grnh.se/a419611e1us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "gradle refreshVersions",
+      "summary": "gradle refreshVersions stores all the versions in one place in a Java Properties file and easily helps update to the latest versions.",
+      "url": "https://jmfayard.github.io/refreshVersions/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "exhaustive",
+      "summary": "An annotation and Kotlin compiler plugin for enforcing a when statement is exhaustive",
+      "url": "https://github.com/cashapp/exhaustive",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "New Improvements to App Distribution since Beta Launch",
+      "summary": "Firebase has a few updates to App Distribution since launch.",
+      "url": "https://firebase.googleblog.com/2020/11/new-improvements-to-app-distribution-since-beta-launch.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Dependency management improvements for Android",
+      "summary": "Firebase has begun leveraging Gradle’s support for Android BoMs (or “Bill of Materials”), which provides a way to manage the versions for all the libraries you use by specifying a single BoM version for your app.",
+      "url": "https://firebase.googleblog.com/2020/11/dependency-management-ios-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Welcome AOSP to the Bazel ecosystem",
+      "summary": "Google announced that the Android Open Source Project (AOSP) is migrating from its current build systems to Bazel.",
+      "url": "https://blog.bazel.build/2020/11/12/aosp_migrating_to_bazel.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "App Bundles: Configuring your app for Play Feature Delivery",
+      "summary": "The Android App Bundle is the distribution format for Android applications in the Modern Android Development world. Ben Weiss talks about the advanced features of Android App Bundles that enable Play Feature Delivery, and much more!",
+      "url": "https://www.youtube.com/watch?v=5HriGkqNqwk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "App Bundles: Testing bundles with bundletool and the Play Console",
+      "summary": "Android Developer Advocate Wojtek Kaliciński will walk you through some of the tools you should be using when handling Android App Bundles.",
+      "url": "https://www.youtube.com/watch?v=vAEAZPU7w-I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Image Loading with Coil",
+      "summary": "This week, Tor, Romain, and Chet are joined by a special guest: Colin White from Instacart. Colin is the author of Coil, a popular image loading library backed by Kotlin and Kotlin Coroutines.",
+      "url": "http://androidbackstage.blogspot.com/2020/11/episode-151-image-loading-with-coil.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    }
+  ]
+}

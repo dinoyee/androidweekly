@@ -1,0 +1,196 @@
+{
+  "number": 345,
+  "date": "2019-01-20",
+  "href": "/issues/issue-345",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android App Bundles 入門",
+      "summary": "Arturo Mejia 示範如何使用 App Bundles 縮小使用者實際下載到裝置上的應用程式，節省網路流量與儲存空間。",
+      "url": "https://www.raywenderlich.com/9043-android-app-bundles-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 預測輸入鍵盤",
+      "summary": "Jose Corbacho 介紹如何運用機器學習打造自己的預測輸入鍵盤。",
+      "url": "https://proandroiddev.com/android-predictive-keyboard-e6c9df01e527",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Big Nerd Ranch 訓練營",
+      "summary": "想了解 Big Nerd Ranch 訓練營嗎？線上說明會將解答你的疑問，今天就能免費報名。",
+      "url": "https://hub.bignerdranch.com/inside-big-nerd-ranch-bootcamp?utm_source=android%2Bweekly&utm_medium=email&utm_campaign=inside%2Bbig%2Bnerd%2Branch%2Bbootcamp%2Binfo%2Bsession",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 JUnit 4 與 JUnit 5 測試 LiveData",
+      "summary": "Architecture Components 是 Android 近年最令人振奮的發展之一。Jeroen Mols 以 LiveData 為例，示範如何有效測試這些元件。",
+      "url": "https://jeroenmols.com/blog/2019/01/17/livedatajunit5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Vettery 找 Android 工作",
+      "summary": "Vettery 專門媒合開發者職缺，求職者完全免費。送出個人檔案並通過審核後，就有機會直接收到正在擴編開發團隊的頂尖企業邀約面試。",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓程式碼審查更有效（第 3 篇）",
+      "summary": "Molly King 延續程式碼審查系列，分享她學到並嘗試實踐的幾個技巧。",
+      "url": "https://medium.com/retailmenot-engineering/better-code-review-part-3-4efb568885",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Muselee 4：Gradle Kotlin DSL",
+      "summary": "Mark Allison 在這個從零開始開發專案的系列中，深入探討相對較新的 Gradle Kotlin DSL。",
+      "url": "https://blog.stylingandroid.com/muselee-4-gradle-kotlin-dsl/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 生命週期速查表（第 IV 篇）",
+      "summary": "Jose Alcérreca 繼續以圖解介紹 Android 框架各個部分的生命週期。",
+      "url": "https://medium.com/androiddevelopers/the-android-lifecycle-cheat-sheet-part-iv-49946659b094",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "資料類別沒那麼神奇",
+      "summary": "許多人不清楚 Kotlin 的 data 關鍵字究竟會為類別帶來哪些改變，Márton Braun 帶你釐清。",
+      "url": "https://zsmb.co/data-classes-arent-that-magical",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 最佳化：null 資料流分析（第 2 篇）",
+      "summary": "Jake Wharton 示範 R8 如何透過資料流分析判斷值是否可能為 null，以及如何處理 null 檢查。",
+      "url": "https://jakewharton.com/r8-optimization-null-data-flow-analysis-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "重試測試為何出奇有效",
+      "summary": "為了能放心發布應用程式，Alejandro Rodriguez Salamanca 建立了涵蓋整合測試、單元測試、螢幕截圖測試、instrumentation 測試與 lint 檢查的大型測試套件。然而，每個大型測試套件都會遇到同一個難題：同樣的測試有時通過，有時失敗。",
+      "url": "https://engineering.shopify.com/blogs/engineering/unreasonable-effectiveness-test-retries-android-monorepo-case-study",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "低成本監控 API",
+      "summary": "提到 API 監控，容易想到複雜的工具與華麗的儀表板。Danny Preussler 示範如何從簡單的方案開始。",
+      "url": "https://medium.com/streamteam/poor-mans-api-monitoring-82828868b82c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "進階 UI 測試",
+      "summary": "Piotr Mądry 分享使用 Espresso 進行測試的進階技巧。",
+      "url": "https://proandroiddev.com/advanced-ui-testing-a1fba4f45894",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Pie 與依賴注入的未來",
+      "summary": "Jamie Sanson 指出，Android 9 Pie 的近期變更讓依賴注入有了更多選擇，尤其是新增的 AppComponentFactory 類別。",
+      "url": "https://medium.com/default-to-open/android-pie-and-the-future-of-dependency-injection-2fdbc65cb79b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Android 專案遷移至 Gradle Kotlin DSL",
+      "summary": "Miłosz Lewandowski 最近嘗試將專案遷移至 Gradle Kotlin DSL，分享過程中順利與受阻之處。",
+      "url": "https://medium.com/@miloszlewandowski/takeaways-from-migrating-a-complex-android-project-to-gradle-kotlin-dsl-eaeb5ccd8c84",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登職缺，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Material Design Palette Generator",
+      "summary": "輸入任意十六進位色碼，就能產生理想的 Material Design 調色盤。",
+      "url": "https://materialpalettes.com/?ref=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "如果你熱愛開發應用程式，希望再精進技術，歡迎加入 Lyft。我們的應用程式有數百萬人使用，團隊也以自己的作品為榮。我們重視良好的開發實務，仔細規劃程式碼架構，並以快速發布為目標安排團隊運作。",
+      "url": "https://boards.greenhouse.io/lyft/jobs/4015202002?gh_jid=4015202002",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "actions-on-google-java",
+      "summary": "供 Actions on Google 使用的 Java/Kotlin 函式庫。",
+      "url": "https://github.com/actions-on-google/actions-on-google-java",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "buildSrcVersions",
+      "summary": "管理 Gradle 依賴套件，支援 IDE 整合與可用更新查詢。",
+      "url": "https://github.com/jmfayard/buildSrcVersions",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Actions 推出 Java 與 Kotlin 用戶端函式庫",
+      "summary": "Google 發表適用於 Actions on Google 的 Java 用戶端函式庫。",
+      "url": "https://medium.com/google-developers/announcing-the-java-kotlin-client-library-for-actions-on-google-217828dead",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓應用程式符合 64 位元要求",
+      "summary": "Google 提供更詳細的資訊與時程，協助開發者在 2019 年順利轉用 64 位元原生程式碼。",
+      "url": "https://android-developers.googleblog.com/2019/01/get-your-apps-ready-for-64-bit.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.3",
+      "summary": "Google 在新年之初推出 Android Studio 3.3 穩定版，著重細節打磨與品質提升。",
+      "url": "https://android-developers.googleblog.com/2019/01/android-studio-33.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從程式碼審查到發布，全面自動化",
+      "summary": "Joe Birch 向工程團隊示範如何在 CI 流程中自動化程式碼審查與版本發布。",
+      "url": "https://www.youtube.com/watch?v=1xZHZa1ngo4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "學 Kotlin：行內類別與型別驅動設計",
+      "summary": "Kaushik 在這段簡短分享中介紹 Kotlin 1.3 的實驗性功能「行內類別」（inline classes），以及它如何協助實作型別驅動設計。",
+      "url": "https://fragmentedpodcast.com/episodes/149/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio 3.3 有哪些新功能？",
+      "summary": "Android Studio 3.3 帶來多項新功能。",
+      "url": "https://www.youtube.com/watch?v=DdWWsruUXTo&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Inside Facebook Mobile：Android 位元組碼最佳化",
+      "summary": "本集由 Pascal 與 Mihaela 和 Emma 聊 Redex，這是一款為 Android 應用程式最佳化位元組碼的開源工具。",
+      "url": "https://pca.st/J3cn",
+      "sponsored": false
+    }
+  ]
+}

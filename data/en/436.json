@@ -1,0 +1,217 @@
+{
+  "number": 436,
+  "date": "2020-10-18",
+  "href": "/issues/issue-436",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Synchronous communication with the UI using StateFlow",
+      "summary": "Raul Hernandez Lopez demonstrates using StateFlow to get rid of callbacks.",
+      "url": "https://proandroiddev.com/synchronous-communication-with-the-ui-using-stateflow-74f6ed68eff5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Test your app on hundreds of real android devices",
+      "summary": "Seamlessly access real physical devices in the cloud with full support for gestures, orientation and more. Test on the latest Android and iOS devices your customers use, all in a highly responsive environment. Start your free trial today!",
+      "url": "https://kobiton.com/lp-androidtesting/?utm_campaign=android-weekly-core&utm_source=android-weekly&utm_medium=email&utm_content=hundreds-of-devices",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Development in 2020",
+      "summary": "Nate Ebel shares a list of all the latest from this year that you should be aware of as an Android Developer.",
+      "url": "https://goobar.io/2020/10/12/android-development-in-2020/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Deploy Android Chat In Hours With Stream",
+      "summary": "Learn how easy it is to use Stream's Android Java & Kotlin chat SDK. Build real-time chat for Android in hours, not months. Start a free trial now and try out Stream's chat API and SDK Components. See why Stream powers the feeds and chat for over 500 million end-users.",
+      "url": "https://getstream.io/tutorials/android-chat/?utm_campaign=android_weekly&utm_medium=promoted_newsletter&utm_source=androidweekly_promoted#java",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Motion: Fade Through",
+      "summary": "The Material Design Components library has introduced Material Transitions and Motion. In this series, Mark Allison looks at the different transitions and explores how and when to use them.",
+      "url": "https://blog.stylingandroid.com/material-motion-fade-through/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "4 Easy Steps To Master Android Sharing Shortcuts",
+      "summary": "Android Sharing Shortcuts was introduced in Android 10, and it effectively replaces the old Direct Share API. Vlad Sonkin shows how Sharing Shortcuts use the push model, so the developer needs to prepare the shortcuts beforehand.",
+      "url": "https://vladsonkin.com/4-easy-steps-to-master-android-sharing-shortcuts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing Android Architecture Components",
+      "summary": "Enzo Lizama shows how to test the Architecture Components library included in the Android Jetpack suite.",
+      "url": "https://www.raywenderlich.com/12678525-testing-android-architecture-components",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to display your Android dependency graph in your README file",
+      "summary": "Fred Porciúncula helps make your CI work for you and watch your dependency graph take shape.",
+      "url": "https://medium.com/google-developer-experts/how-to-display-your-android-project-dependency-graph-in-your-readme-file-e52dcadafa7a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Surfacing Gradle Build Scans Within GitHub Actions Workflows",
+      "summary": "This post from Nate Ebel demonstrates several approaches for surfacing Gradle build scans within GitHub Actions workflows; thereby making them more discoverable and hopefully more useful to a team.",
+      "url": "https://goobar.io/2020/10/13/surfacing-gradle-build-scans-within-github-actions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 4.1, Library Modules, and VERSION_CODE",
+      "summary": "Mark Murphy noticed that Android Studio 4.1 — or, more accurately, version 4.1.0 of the Android Gradle Plugin — has a breaking change: it no longer adds VERSION_CODE (and, sometimes, VERSION_NAME), to BuildConfig.",
+      "url": "https://commonsware.com/blog/2020/10/14/android-studio-4p1-library-modules-version-code.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Configuration Driven UI from Epoxy to Compose",
+      "summary": "Hari Vignesh Jayapalan shares a story of how he came up with the solution for Configuration driven UI (a level below server-driven UI) in Android.",
+      "url": "https://harivignesh.netlify.app/android:-configuration-driven-ui-from-epoxy-to-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "IntelliJ IDEA / Android Studio Tricks: Live Templates",
+      "summary": "One of Ivan Morgillo's favorite features of IDEA/Android Studio is Live Templates. Here's an overview of the feature and how to create your own templates.",
+      "url": "https://ivanmorgillo.com/2020/10/15/intellij-idea-android-studio-tricks-live-templates/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation Component: An Overview",
+      "summary": "Chet Haase introduces some fundamental concepts of the Navigation component tool and APIs",
+      "url": "https://medium.com/androiddevelopers/navigation-component-an-overview-4697a208c2b5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Common policy violations and how you can avoid them",
+      "summary": "Google has identified some common mistakes and violations that developers make, and are sharing these with the developer community with tips and guides on how to avoid them, mitigating the risks of apps and developer accounts being suspended for violating our policies.",
+      "url": "https://android-developers.googleblog.com/2020/10/developer-tips-and-guides-common-policy.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin scope and extension functions",
+      "summary": "Scope functions in Kotlin can make code more concise but can also ruin it if not used properly. Dmitry Si covers the typical scope function issues and gotchas and offers mitigation practices.",
+      "url": "https://proandroiddev.com/kotlin-scope-and-extension-functions-b35925ec96b7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AndroidX Navigation: Building on the Wrong Abstraction",
+      "summary": "Isaac Udy feels that AndroidX Navigation is built on the wrong abstraction and doesn't have great out-of-the-box support for modules. So he's released Enro to be easier to use, less verbose, and integrate much more easily with multi-module projects",
+      "url": "https://proandroiddev.com/androidx-navigation-building-on-the-wrong-abstraction-1d7c4a64318c",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Mobile Engineer (React Native)",
+      "summary": "You will architect and grow new and existing codebases, give technical input and feedback to Axios’ product and design teams for new features, and help develop the skills of your teammates with industry best practices around testing, accessibility, and documentation.",
+      "url": "https://grnh.se/9eb9066d1us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "version-checker-gradle-lint",
+      "summary": "Warning on new versions available even when using Kotlin-DSL plugin",
+      "url": "https://github.com/PicPay/version-checker-gradle-lint",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "change-tracker-plugin",
+      "summary": "A Gradle plugin to discover the dependency graph between the modules and run specific tasks only on changed modules and his dependents.",
+      "url": "https://github.com/ismaeldivita/change-tracker-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Enro",
+      "summary": "A simple navigation library for Android",
+      "url": "https://github.com/isaac-udy/Enro",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "New Google Play Console features",
+      "summary": "Google announces two new features in the new Google Play Console: The Publishing overview page helps you better understand your publishing process and Managed publishing gives you better control of when your app updates go live on Google Play",
+      "url": "https://android-developers.googleblog.com/2020/10/optimize-your-app-publishing-process.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 4.1",
+      "summary": "Google has released the stable version of Android Studio 4.1, with a set of features addressing common editing, debugging, and optimization use cases.",
+      "url": "https://android-developers.googleblog.com/2020/10/android-studio-41.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s next with the latest in app analytics",
+      "summary": "Google announced that app developers could upgrade their Firebase projects to the next generation of app analytics. Upgrading enables them to view their app analytics data in Analytics and unlocks additional analysis capabilities.",
+      "url": "https://firebase.googleblog.com/2020/10/latest-in-app-analytics.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing the Android for Cars App Library",
+      "summary": "Google has released the Android for Cars App Library into open beta for any developer to use. You’ll now be able to design, develop, and test your navigation, parking or charging app on Android Auto.",
+      "url": "https://android-developers.googleblog.com/2020/10/introducing-android-for-cars-app-library.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to MAD Skills",
+      "summary": "Welcome to Modern Android Development (MAD) Skills, a series of videos and articles we’re creating to teach you how to use the latest technologies of Modern Android Development to create better applications easier.",
+      "url": "https://www.youtube.com/watch?v=PB-hZVTScUg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 1.4 Online Event",
+      "summary": "Join JetBrains for a deep dive into the latest Kotlin release. Kotlin 1.4: One for All! This playlist contains all the presentations from the event.",
+      "url": "https://www.youtube.com/playlist?list=PLQ176FUIyIUankIQrXKNfXaOxOPx04D8V",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Delegating delegates - Kotlin Vocabulary",
+      "summary": "Delegation is a design pattern in which an object handles a request by delegating to an object called delegate. The delegate is responsible for handling the request on behalf of the original object. Watch now to see more from Murat’s tutorial on delegating delegates in this episode of Kotlin Vocabulary and stay tuned for the next session!",
+      "url": "https://www.youtube.com/watch?v=I56uHKcuAaw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Android Studio 4.1",
+      "summary": "The Android Studio 4.1 release introduces a Database inspector, Dagger navigation support, a native memory profiler, improvements for Apply Changes, the ability to use the emulator directly inside Android Studio, and more!",
+      "url": "https://www.youtube.com/watch?v=Yhbr6u7f3ME",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Aaptly Named",
+      "summary": "In this episode, Chet, Romain, and Tor talk with Ryan Mitchell from the Android Framework Team. They cover the Android resources in general and the aapt2 tool in particular.",
+      "url": "http://androidbackstage.blogspot.com/2020/10/episode-150-aaptly-named.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    }
+  ]
+}

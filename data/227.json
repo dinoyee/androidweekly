@@ -1,0 +1,182 @@
+{
+  "number": 227,
+  "date": "2016-10-16",
+  "href": "/issues/issue-227",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "人臉偵測概念總覽",
+      "summary": "人臉偵測是自動找出視覺媒體（數位影像或影片）中人臉位置的過程。",
+      "url": "https://developers.google.com/vision/face-detection-concepts",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 與 iOS 上的 Firebase：Remote Config",
+      "summary": "Joe Birch 詳細介紹如何在應用程式中使用 Firebase Remote Config。",
+      "url": "https://medium.com/@hitherejoe/exploring-firebase-on-android-ios-remote-config-3e1407b088f6#.w3yuqqs98",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 ArrayMap 與 SparseArray 最佳化 Android 應用程式",
+      "summary": "本文說明為何應使用 ArrayMap 與 SparseArray 來最佳化 Android 應用程式，以及適合使用的時機。",
+      "url": "https://medium.com/@amitshekhar/android-app-optimization-using-arraymap-and-sparsearray-f2b4e2e3dc47#.tqn8mtf2r",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RecyclerView：我們如何讓 Workable 的 Android 應用程式達到 60 FPS",
+      "summary": "本文分享加快 RecyclerView 畫面繪製速度的幾個技巧。",
+      "url": "https://medium.com/@p.tournaris/recyclerview-how-we-achieved-60-fps-tips-in-workables-android-app-recyclerviews-c646c796473c#.h4gimmdkp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AutoValue 省去值類別的樣板程式碼",
+      "summary": "撰寫值類別及其 getter、setter 既繁瑣又容易出錯。使用 Google 的 AutoValue，只要定義欄位並為類別加上適當的註解即可。",
+      "url": "https://medium.com/rocknnull/no-more-value-classes-boilerplate-the-power-of-autovalue-bbaf36cf8bbe#.aot989yso",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "考慮用抽象類別取代介面",
+      "summary": "Hannes Dorfmann 說明他為何在其中一個函式庫專案中，改以抽象類別取代介面作為基底類別。",
+      "url": "http://hannesdorfmann.com/android/library-abstract-class",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SwiftKey 如何用 Zendesk 為 2.5 億名使用者提供支援",
+      "summary": "SwiftKey 使用 Zendesk Mobile SDK，在應用程式內為超過 2.5 億名使用者提供支援。將客服整合到應用程式中，可更了解使用者遇到問題時的情境，及早解決問題，提升應用程式商店評分。來看看 SwiftKey 的經驗。",
+      "url": "https://www.zendesk.com/customer/swiftkey/?ref=androiddevweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android BottomSheetDialog",
+      "summary": "實作 Material Design 底部面板有三種方式。這篇短文介紹 BottomSheetDialog 的用法。",
+      "url": "https://medium.com/@anitas3791/android-bottomsheetdialog-3871a6e9d538#.462vjndmp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 的 VCS 用戶端",
+      "summary": "Saúl Molinero 展示 Android Studio 強大的 VCS 整合功能，以及其他應用程式如何使用它的差異比對與合併工具。",
+      "url": "http://saulmm.github.io/vcs-android-studio",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Constraint Layout：圖示與文字標籤",
+      "summary": "Chiu-Ki Chan 分享一個版面配置技巧，用來排列一張可調整大小的向量圖與兩個標籤。",
+      "url": "http://blog.sqisland.com/2016/10/constraint-layout-icon-label-text.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "再見了，漢堡選單！",
+      "summary": "本文分析如何從側邊導覽（漢堡選單）改用底部導覽。Material 設計指南如今已接受這種做法。",
+      "url": "https://medium.com/startup-grind/bye-bye-burger-5bd963806015#.emir2u5kv",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nougat 的訊息樣式通知",
+      "summary": "Mark Allison 在這個系列中從不同角度探討 Nougat 的新功能與最佳用法。本篇介紹 Nougat 新增的訊息通知樣式。",
+      "url": "https://blog.stylingandroid.com/nougat-messaging-style-notifications/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓底部面板無所不在",
+      "summary": "Ha Duy Trung 示範如何在範例應用程式中加入底部面板對話框。",
+      "url": "http://www.hidroh.com/2016/06/17/bottom-sheet-everything/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "JRebel for Android 2.0 正式推出！",
+      "summary": "2.0 版正式登場！新版加入支援註解處理器的增量式 Java 編譯器，提升編譯速度，也支援 IntelliJ IDEA。等建置等膩了嗎？點選即可免費試用 JRebel for Android 21 天！",
+      "url": "https://zeroturnaround.com/software/jrebel-for-android/?utm_source=androidweekly&utm_medium=ad&utm_campaign=product_jra_20",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Mobile Vision API 進行機器學習（第 1 篇）",
+      "summary": "Moyinoluwa Adeyemi 示範如何使用 Google 的 Mobile Vision API 進行人臉偵測。",
+      "url": "https://hackernoon.com/machine-learning-for-android-developers-with-the-mobile-vision-api-part-1-face-detection-e7e24a3e472f#.8kmih1fyd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆用自訂字型設定文字格式",
+      "summary": "本文分享幾個運用 span 的小技巧，讓你輕鬆以自訂字型設定文字格式。",
+      "url": "https://medium.com/@andrei.rosca/custom-fonts-formatting-the-simple-way-c1a0e4f6687f#.79hblewh4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reductor：Android 上的 Redux（第 1 篇：簡介）",
+      "summary": "本系列介紹在 Android 上實作 Redux 的 Reductor 函式庫。",
+      "url": "https://yarikx.github.io/Reductor-introduction/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 進步了，求職方式也是",
+      "summary": "你站在行動技術前線，何必還用 1999 年的方式找工作？現在就試用 Hired，一次讓 4,000+ 家頂尖企業看見你。",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=longway&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Thalia Apps 資深 Android 開發者（不限性別）",
+      "summary": "Android SDK、JAVA、SCRUM……在 Thalia，圖書零售與資訊科技緊密結合。加入我們，成為原生 Android 應用程式開發者！Thalia 是德語區的市場領導者，你將與柏林、明斯特及哈根的優秀團隊一起開發高品質應用程式與跨通路服務。",
+      "url": "https://jobs.thalia.eu/Jobs/Job?Job=10325&Referrer=XML",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Yelp 讓消費者找到優質在地商家。我們正在尋找喜歡為數百萬人打造愉快、吸引人的體驗，也樂於主導產品開發的 Android 開發者。我們正開發新產品，並持續投資 Android 基礎架構。",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ImageTransition",
+      "summary": "ImageTransition 是小型 Android 函式庫，可讓一個 Activity 中的圓形 ImageView，以轉場動畫銜接到新啟動 Activity 中的矩形 ImageView。",
+      "url": "https://github.com/vikramkakkar/ImageTransition",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Design-Patterns-In-Kotlin",
+      "summary": "用 Kotlin 實作的設計模式。",
+      "url": "https://github.com/dbacinski/Design-Patterns-In-Kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.2.1 現已推出",
+      "summary": "Google 先在 canary、dev 與 beta 管道發布 Android Studio 2.2.1，並於 10 月 10 日在 stable 管道推出。此版本修正了 Android Studio 2.2 的幾項錯誤。",
+      "url": "http://tools.android.com/recent/androidstudio221isnowavailable",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "遵守 Google Play 政策的 10 個技巧",
+      "summary": "這 10 項最佳做法有助於開發並發布符合 Google Play 開發人員計畫政策的應用程式與遊戲。",
+      "url": "https://www.youtube.com/watch?v=62e4GGctnvY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Chiu-Ki Chan 講解如何用 Mockito 進行 Mocking 與 Stubbing",
+      "summary": "Fragmented 團隊邀請多才多藝的明星 GDE Chiu-Ki Chan 聊測試，深入探討如何運用 Mockito 滿足測試需求。",
+      "url": "http://fragmentedpodcast.com/episodes/059/",
+      "sponsored": false
+    }
+  ]
+}

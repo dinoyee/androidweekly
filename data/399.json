@@ -1,0 +1,217 @@
+{
+  "number": 399,
+  "date": "2020-02-02",
+  "href": "/issues/issue-399",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 動畫入門",
+      "summary": "Zsolt Kocsi 從 Kotlin-Pokedex 專案及其 Flutter 版本 flutter_pokedex 獲得靈感，開始嘗試用 Compose 實作。",
+      "url": "https://proandroiddev.com/rotating-pokeball-animation-with-jetpack-compose-e3e839782cba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 PeopleInSpace 加入儲存功能",
+      "summary": "John O'Reilly 寫了一篇短文，分享如何將 SQLDelight 加入他的 Kotlin Multiplatform 範例 PeopleInSpace。",
+      "url": "https://johnoreilly.dev/posts/adding-sqldelight-to-peopleinspace/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用型別表達錯誤",
+      "summary": "Danny Preussler 探討如何用自訂型別取代部分基本型別，減少程式碼對基本型別的依賴。",
+      "url": "https://developers.soundcloud.com/blog/power-of-types-for-errors",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Bitrise 加快 Android 應用程式的建置與維運",
+      "summary": "從 Android 專屬方案到完整的跨平台支援，Bitrise 用一項簡單易用的服務精簡開發流程。無論使用 Kotlin、React Native 或其他框架，都能用上 Bitrise。立即註冊免費試用！",
+      "url": "https://www.bitrise.io/features/android-features/?utm_source=sponsorship_newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweekly02022020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 AndroidX Security 函式庫加密 Shared Preferences",
+      "summary": "Seth Lopez 介紹新加入的 AndroidX Security 函式庫。最低支援 SDK 版本為 23+ 的應用程式，可以用它輕鬆儲存加密的 Shared Preferences 資料。",
+      "url": "https://www.bignerdranch.com/blog/encrypting-shared-preferences-with-the-androidx-security-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Chrome Custom Tabs 管理返回堆疊",
+      "summary": "Scott Pierce 探討如何使用 Chrome Custom Tabs 處理 OAuth 登入流程。",
+      "url": "https://www.rallyhealth.com/back-stack-management-with-chrome-custom-tabs",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Fragment 的 FragmentContainerView",
+      "summary": "Husayn Hakeem 解釋什麼是 FragmentContainerView、如何與它互動，以及它解決了哪些 Fragment 動畫問題。",
+      "url": "https://proandroiddev.com/android-fragments-fragmentcontainerview-292f393f9ccf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "寫部落格：從構思到動筆",
+      "summary": "Mark Allison 為系列文章收尾，分享他如何每週構思文章題材、撰寫文章，以及準備搭配的程式碼與專案。",
+      "url": "https://blog.stylingandroid.com/blogging-writing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "先呼叫 startActivity()，再呼叫 finish()？",
+      "summary": "Mark Murphy 探討從一個 Activity 導覽至另一個 Activity 時，呼叫 startActivity() 與 finish() 的先後順序是否重要。",
+      "url": "https://commonsware.com/blog/2020/02/01/start-before-finish.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 knot 實作反應式狀態容器架構",
+      "summary": "StefMa 使用 knot 函式庫實作反應式狀態容器架構。",
+      "url": "https://medium.com/@StefMa/reactive-state-container-architecture-with-knot-b68a6900b1c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 在 Android 上打造仿 WhatsApp 應用程式（第 1 篇）",
+      "summary": "Thierry 示範如何用 Kotlin 打造可實際運作的仿 WhatsApp 應用程式。",
+      "url": "https://dev.to/tschellenbach/build-a-whatsapp-clone-on-android-with-kotlin-part-1-mg",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Assistant 與披薩（第 1 篇）",
+      "summary": "Omar Miatello 展開系列教學，示範如何用 Kotlin 和 Actions on Google 為 Google Assistant 開發功能。",
+      "url": "https://medium.com/@jackl85/assistant-pizza-overview-part-1-7233ca547e87",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用記錄改善 Actions",
+      "summary": "如果你已在 Google Assistant 發布 Action，Jessica Earley-Cha 示範如何利用記錄提高意圖辨識準確度、評估使用者的操作歷程等。",
+      "url": "https://medium.com/google-developers/using-logs-to-improve-actions-e7ac6a89de3f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation 元件其實不難",
+      "summary": "Jimoh Zainab 以 Android 應用程式的導覽為例，示範 Navigation 元件有多容易上手。",
+      "url": "https://medium.com/@jimohzainab4753/the-navigation-component-not-that-hard-ca705cf4326",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines 與 Java 同步機制不宜混用",
+      "summary": "Dan Lew 示範將 Java 的 synchronized 函式改寫為 Kotlin 暫停函式時，如何用 Mutex 自然地完成轉換。",
+      "url": "https://blog.danlew.net/2020/01/28/coroutines-and-java-synchronization-dont-mix/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose 的抽屜元件",
+      "summary": "Nikit Bhandari 示範如何在 Jetpack Compose 中使用不同類型的抽屜元件。",
+      "url": "https://android.jlelse.eu/exploring-drawers-in-jetpack-compose-3131e6f1b07b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何組織 Kotlin 程式碼",
+      "summary": "Artur Dryomov 分享整理專案中 Java、Kotlin 程式碼與測試的技巧。",
+      "url": "https://arturdryomov.dev/posts/kotlin-code-organization/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "加入主動積極、持續成長的團隊，根據資料、研究與客戶回饋做決策。發揮你的行動開發專長，提升應用程式品質，一起打造讓你引以為傲的二手交易應用程式。",
+      "url": "https://smrtr.io/3PVMq",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 行動開發工程師",
+      "summary": "加入我們規模精簡、快速成長的團隊，一起開發已有數千款 Android 應用程式整合的 Android Messenger SDK。你可以深入研究行動作業系統，同時為數千萬名使用者打造美觀且高品質的介面與體驗。",
+      "url": "https://grnh.se/7663d7791",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們熱愛科技與自然，希望讓每個人都能輕鬆探索世界上最美的地方。加入歐洲最成功的單車與健行應用程式團隊，一起改變人們探索世界的方式！",
+      "url": "https://www.komoot.com/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "COBI.Bike 招募 Android 工程師",
+      "summary": "Bosch eBike / COBI.Bike 軟體團隊正在尋找經驗豐富、對聯網交通充滿熱情的 Android 開發者。加入快速成長的新創公司，擔起新應用程式的開發工作。",
+      "url": "https://cobibike.recruitee.com/o/android-developer-fmx-1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin 開發者",
+      "summary": "無論身在何處，都能與全球頂尖品牌合作開發 Android/Kotlin 專案。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "madman-android",
+      "summary": "Madman（Media Ads Manager）函式庫讓你能在影片內容中播放影音廣告。如果你有自己的 VAST 伺服器，想在 Android 上呈現影音廣告並完全掌控 UI，這個函式庫正適合你。",
+      "url": "https://github.com/flipkart-incubator/madman-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cycler",
+      "summary": "Square 的 Cycler API 讓你能以簡潔的宣告式語法設定 Android RecyclerView。",
+      "url": "https://github.com/square/cycler",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Keeper",
+      "summary": "這個 Gradle 外掛程式能為 androidTest 原始碼推導出 Proguard/R8 保留規則。",
+      "url": "https://slackhq.github.io/keeper/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-pokedex",
+      "summary": "以 Jetpack Compose 打造的 Android 寶可夢圖鑑。",
+      "url": "https://github.com/zsoltk/compose-pokedex",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 的註解處理",
+      "summary": "Csaba Kozák 介紹如何撰寫與測試註解處理器，讓它們在 Kotlin 專案中也能正常運作。",
+      "url": "https://www.youtube.com/watch?v=Rz8M-9om_pE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Work Manager 與 Moshi",
+      "summary": "收錄 1 月 Android Budapest 聚會的兩場演講。",
+      "url": "https://www.youtube.com/watch?v=Q1buS8LsKXs&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "科技力量越大，責任越大",
+      "summary": "Mozilla Foundation 為學生編寫的指南，探討如何面對科技業的倫理議題。",
+      "url": "https://foundation.mozilla.org/en/initiatives/great-tech-great-responsibility/",
+      "sponsored": false
+    }
+  ]
+}

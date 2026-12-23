@@ -1,0 +1,161 @@
+{
+  "number": 92,
+  "date": "2014-03-09",
+  "href": "/issues/issue-92",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "測試 Android 非同步工作",
+      "summary": "測試 Android 非同步工作並不容易。Enrique López Mañas 分享他如何使用 CountDownLatch 類別進行測試。",
+      "url": "http://codetalk.de/?p=43",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "圖片模糊處理，第 4 篇",
+      "summary": "Mark Allison 延續圖片模糊處理系列，這次嘗試在 Java 中執行模糊運算，省去跨記憶體空間傳遞資料所需的轉換，以期提升效能。",
+      "url": "http://blog.stylingandroid.com/archives/2341",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AndEngine 試做 Android 遊戲",
+      "summary": "快速介紹如何從頭建立並執行第一個 AndEngine 應用程式。",
+      "url": "http://pathofacoder.com/2014/03/04/lets-try-android-game-development-with-andengine/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "開發具備語音辨識功能的應用程式",
+      "summary": "Android 本身無法辨識語音，一般 Android 裝置就一定做不到嗎？Intel 開發團隊的 Stanislav Pavlov 撰寫了一個小型範例，示範如何在應用程式中使用語音搜尋。",
+      "url": "http://intel.ly/MbNcEi",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Uber.com 徵 Android 工程師",
+      "summary": "Uber 正從零打造 Android 解決方案，需要你的開發實力。從第一天起，你就能主導新功能、嘗試全新構想並參與設計，讓成果觸及全球數百萬名使用者。",
+      "url": "https://www.uber.com/jobs/4801",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "UberConference 徵資深 Android 開發人員",
+      "summary": "協助設計行動應用程式與網站產品的架構，參與開發、持續改良與管理。你將為 Google Android 平台打造創新應用程式，並與設計團隊密切合作，讓使用者操作起來流暢自然。",
+      "url": "https://www.uberconference.com/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Answers.com（ForeSee）徵資深 iOS／Android 開發人員",
+      "summary": "Answers.com 正在開發跨裝置平台的企業分析解決方案，徵求經驗豐富的行動開發人員，協助引導開發方向、解決效能與資料品質難題，並將業界最佳實務導入客戶使用的 SDK 開發流程。",
+      "url": "http://foresee.jobs/pcrbin/reg5.aspx?i1=PUBLIC&i2=547576059242731&i3=DETAIL&i4=547576059242731&i5=&i6=&i7=&i8=3%2f4%2f2014%209:44:00%20AM&hash=803314475&i10=&pcr-id=Nfk%2b1FRQyVo1yOsLutwZp%2bSNJJRAy79kYsPOGYwzx9fLClvyl3Uyt9CRaghfahSvgKywygmOR8lH%0d%0a2yZX8CQwOvEeJzE%3d",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DebugLog",
+      "summary": "這個小型函式庫能改善日誌輸出，自動以類別名稱作為標籤，並標示呼叫來源的方法名稱。",
+      "url": "https://github.com/MustafaFerhan/DebugLog",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EmailAutoCompleteTextView",
+      "summary": "EmailAutoCompleteTextView 是針對電子郵件地址自動補全最佳化的 AutoCompleteTextView。它透過 AccountManager 取得裝置上的電子郵件地址，因此必須宣告 GET_ACCOUNTS 權限。",
+      "url": "https://github.com/greenhalolabs/EmailAutoCompleteTextView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TypedPreferences",
+      "summary": "這個 Android 函式庫為每種原生型別提供專屬類別，可用來儲存與讀取偏好設定。",
+      "url": "https://github.com/johnjohndoe/TypedPreferences",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "U+2020",
+      "summary": "Jake Wharton 的 Android 範例應用程式，展示 Dagger 等開源函式庫的進階用法，裡頭有許多值得一看的技巧。",
+      "url": "https://github.com/JakeWharton/u2020",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ListBuddies",
+      "summary": "這個 Android 函式庫提供一對可自動循環捲動、具視差效果的 ListView，類似 Expedia 應用程式中的清單。",
+      "url": "https://github.com/jpardogo/ListBuddies",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shimmer for Android",
+      "summary": "Shimmer-android 將 Facebook 的 iOS 函式庫 Shimmer 移植到 Android。",
+      "url": "https://github.com/RomainPiel/Shimmer-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Java Deferred／Promise 函式庫",
+      "summary": "JDeferred 是 Java 的 Deferred／Promise 函式庫，類似 jQuery 的 Deferred 物件。",
+      "url": "http://jdeferred.org/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 與 Intel 推出支援 Google APIs 的 x86 系統映像檔",
+      "summary": "Google 與 Intel 終於推出支援 Google API 的 x86 系統映像檔。",
+      "url": "http://www.androidpolice.com/2014/03/04/developer-psa-google-and-intel-release-x86-emulator-image-with-google-apis-for-the-first-time/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "線上研討會：應用程式營利",
+      "summary": "歡迎 Android 開發人員參與，探討如何以創意做法提高應用程式的能見度與營利成效，並交流非傳統做法與最佳實務。研討會將於太平洋標準時間（PST）3 月 12 日中午 12:00 舉行。",
+      "url": "http://bit.ly/1m3yPwl",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android 開發工具",
+      "summary": "Ketan Parmar 整理了一份相當完整的 Android 開發實用工具清單。",
+      "url": "http://www.kpbird.com/p/android-dev-tools.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "db_getter.sh",
+      "summary": "用這段實用的程式碼從 Android 應用程式取出資料庫，適用於 Android 4.3+。",
+      "url": "https://gist.github.com/ignasi/8706888",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "搶先看 Alfred 2 的 Gradle Please 工作流程",
+      "summary": "Alfred 是 Mac OS X 的生產力工具。Evelio 正在開發 Alfred 擴充功能，透過 Gradle Please 讓你輕鬆將相依套件加入 Gradle 建置。",
+      "url": "https://plus.google.com/+EvelioTarazonaC%C3%A1ceres/posts/CSiGZ2E1qho",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 0.5.0 發布",
+      "summary": "新版內含更新的 IntelliJ 13.1 EAP 版本，支援以 Gradle 離線模式同步與建置，也支援函式庫專案的建置變體。",
+      "url": "http://tools.android.com/recent/androidstudio050released",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Gradle Retrolambda Plugin",
+      "summary": "這個外掛程式透過 Esko Luontola 開發的 retrolambda 自動建置 Java 或 Android 專案，讓你在 Java 6 或 7 也能使用 lambda 運算式。",
+      "url": "https://github.com/evant/gradle-retrolambda",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "提升建置伺服器效能",
+      "summary": "這個 Gradle 技巧可加快 CI 或建置伺服器上的建置速度。",
+      "url": "http://tools.android.com/tech-docs/new-build-system/tips#TOC-Improving-Build-Server-performance",
+      "sponsored": false
+    }
+  ]
+}

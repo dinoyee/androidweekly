@@ -1,0 +1,140 @@
+{
+  "number": 107,
+  "date": "2014-06-22",
+  "href": "/issues/issue-107",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to create simple view separators",
+      "summary": "This short post will show you how to easily create nice looking view separators, to use between a row of buttons for example.",
+      "url": "http://envyandroid.com/archives/1193/view-separators",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Primer on Threading and Handlers in Android",
+      "summary": "This article introduces you to the concept of threads, talk about how Java uses threads and explain how “Handlers” in Android help with threading.",
+      "url": "http://nerds.weddingpartyapp.com/tech/2014/06/20/primer-threading-handlers-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger: Scoped object graphs (Part 3)",
+      "summary": "Antonio Leiva's last part of three articles about Dagger and dependency injection in Android is focused on scoped object graphs.",
+      "url": "http://antonioleiva.com/dagger-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App UI / UX – Part 5",
+      "summary": "In this article Mark Allison adds a simple animation to the refresh ActionBar item to provide this visual indication that a bluetooth device discovery scan is occurring.",
+      "url": "http://blog.stylingandroid.com/archives/2644",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The ART of Garbage Collection",
+      "summary": "Mark Murphy takes a quick look at how the ART runtime may introduce a compacting garbage collector, and what that means.",
+      "url": "http://commonsware.com/blog/2014/06/16/art-garbage-collection.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Swipe, not Pull, to Refresh",
+      "summary": "Zarah Dominguez recently came across SwipeRefreshLayout in the support library package that allows your app to have built-in support for swipe to refresh, and shows how to use it.",
+      "url": "http://droidista.blogspot.com/2014/06/swipe-not-pull-to-refresh.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Needs A Simulator, Not An Emulator",
+      "summary": "Jake Wharton shares his thoughts on why development could be improved with a better emulator, or instead, a simulator.",
+      "url": "http://jakewharton.com/android-needs-a-simulator/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "New ways to connect your app to the Cloud",
+      "summary": "To quickly add a Google Cloud Platform backend to your Android app, you can now use a number of built-in features in Android Studio 0.6.1+.",
+      "url": "http://android-developers.blogspot.com/2014/06/new-ways-to-connect-your-app-to-the-cloud-android-studio.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Sponsored Post In Android Weekly",
+      "summary": "Do you want to promote your project, library or company? No problem! Reach more than 12.000 Android developers around the world with a sponsored post in Android Weekly. Contact Martin for further informations: martin(at)androidweekly.net",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "How I would further improve TuneIn Radio app",
+      "summary": "Taylor Ling redesigns the TuneIn Radio app, focusing on embracing the consistency of visual design for better aesthetic integrity of a product regardless of the visual styling you opt for.",
+      "url": "http://androiduiux.com/2014/06/19/tunein/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Sr. Software Engineer (Android/ 74-030414A)",
+      "summary": "Control4 Corporation, a worldwide leader in home automation, has an immediate need for a Senior Software Engineer specializing in Android to work to produce quality consumer mobile and tablet applications, design and develop new functionality and robust foundation code to be used by multiple teams.",
+      "url": "https://www.smartrecruiters.com/control4/77116180-sr-software-engineer-android-74-030414a-",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer @ Pinterest",
+      "summary": "We’re looking for Android Engineer's to help us build one of the best Android apps on the market. You should have experience delivering great apps and get excited by writing performant code for mobile devices. This is a full-time position based in San Francisco, CA.",
+      "url": "http://about.pinterest.com/en/careers/android-software-engineer_3879",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DesarrolloAntonio/FragmentTransactionExtended",
+      "summary": "FragmentTransactionExtended is a library which provide us a set of custom animations between fragments.",
+      "url": "https://github.com/DesarrolloAntonio/FragmentTransactionExtended",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Philm is now open source",
+      "summary": "If you haven't seen Philm yet, it is a movie collection and information app that I created for Android. It uses the Trakt and TMDB APIs. This morning Chris Banes pushed the source of Philm to GitHub under the Apache v2.0 licence.",
+      "url": "http://chris.banes.me/2014/06/18/philm-is-now-open-source/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MoshDev/ILog",
+      "summary": "Simple Logging Tool for Android and Java Platforms",
+      "url": "https://github.com/MoshDev/ILog",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The history of Android",
+      "summary": "A 40000 word history of Android by Ron Amodeo",
+      "url": "http://arstechnica.com/gadgets/2014/06/building-android-a-40000-word-history-of-googles-mobile-os/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Shell script for adb",
+      "summary": "A useful shell script that wraps Android adb commands when multiple devices or emulators are connected. The script will prompt for a device or emulator to run the command against, if it detects multiple devices / emulators.",
+      "url": "https://gist.github.com/bc-tparsons/06cb52a7a99b3f723c1e",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Vektah/CodeGlance · GitHub",
+      "summary": "Intelij IDEA plugin for displaying a code mini-map similar to the one found in Sublime",
+      "url": "https://github.com/Vektah/CodeGlance",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "An Introduction to Android Wear",
+      "summary": "Timothy Jordan gives an introduction of the current Android Wear developer preview.",
+      "url": "https://www.youtube.com/watch?v=Bl4Qne-RpcM",
+      "sponsored": false
+    }
+  ]
+}

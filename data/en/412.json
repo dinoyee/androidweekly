@@ -1,0 +1,203 @@
+{
+  "number": 412,
+  "date": "2020-05-03",
+  "href": "/issues/issue-412",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "A day with Kotlin Strings",
+      "summary": "A string is a linear sequence of characters. But it's a lot more complex than that, so Charles Muchene breaks it down for us.",
+      "url": "https://charlesmuchene.hashnode.dev/a-day-with-kotlin-strings-ck9fhb5h90680cxs1fgzfrzb8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Writing Unit Tests efficiently in Android with Spek",
+      "summary": "Rivu Chakraborty writes all about JetBrain's Spek unit testing framework. He covers setup, initializations, and two different DSL styles for writing test cases.",
+      "url": "https://www.rivu.dev/unit-testing-in-android-with-spek/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build and operate Android apps faster with Bitrise",
+      "summary": "From Android-specific solutions to full cross-platform support, we aim to streamline your development process through one, easy-to-use service. Whether you work in Kotlin, React Native, or any other framework, Bitrise is the way to go. Sign up for a free trial today!",
+      "url": "https://www.bitrise.io/features/android-features?utm_source=sponsorship_newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweeklyQ22020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Refactoring Android Themes with Style",
+      "summary": "Ataul Munim looks at themes and styles and how to effectively refactor them.",
+      "url": "https://medium.com/monzo-bank/refactoring-android-themes-with-style-restructuring-themes-15230569e50",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Debugging Android app launch by setting debug app",
+      "summary": "Segun Famisa shows how to set a debug app, so the app is not launched until a debugger is attached.",
+      "url": "https://segunfamisa.com/posts/android-debugging-set-debug-app",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to list 3rd Party Dependencies Licenses in your Android app",
+      "summary": "John Codeos show you how to implement a method that shows the licenses of the third-party dependencies automatically, using the OSS Licenses plugin made from Google.",
+      "url": "https://johncodeos.com/how-to-list-third-party-dependencies-licenses-in-your-android-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Custom Layouts, measuring and WithConstraints in Jetpack Compose",
+      "summary": "Compose is similar to Android in terms of how layout measuring works. Jorge Castillo looks at how this works.",
+      "url": "https://jorgecastillo.dev/jetpack-compose-withconstraints",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 Optimization: Lambda Groups",
+      "summary": "Jake Wharton continues his series looking at R8 & D8. This time he looks at how R8 reduces the APK size impact and runtime classloading burden at the expense of increasing the method body of the lambda by merging lambdas of the same shape together.",
+      "url": "https://jakewharton.com/r8-optimization-lambda-groups/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger Party Tricks: Extension Functions",
+      "summary": "Extension functions are a powerful feature in Kotlin, but did you know you can use them in Dagger? Zac Sweers shows you how you would use them in this context.",
+      "url": "https://www.zacsweers.dev/dagger-party-tricks-extension-functions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AoG ProTips: Handing Offline Devices",
+      "summary": "The smart home API supports multiple ways to indicate that a device is unreachable. Dave Smith explores when it’s appropriate to use each one.",
+      "url": "https://medium.com/google-developers/aog-protips-handing-offline-devices-f0c7cd15ffe4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Comparing Kotlin Coroutines with Callbacks and RxJava",
+      "summary": "In this blog post, Lukas Lechner shows you code implementing a simple use case with coroutines, callbacks and RxJava so that you can compare them.",
+      "url": "https://www.lukaslechner.com/comparing-kotlin-coroutines-with-callbacks-and-rxjava/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Into the Flow: Kotlin cold streams primer",
+      "summary": "Bevan Steele looks into Flows and shows how they can handle the basic \"cold stream\" needs.",
+      "url": "https://www.rockandnull.com/kotlin-flow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons: Share",
+      "summary": "Mark Allison animates a share icon as an Animated Vector Drawable.",
+      "url": "https://blog.stylingandroid.com/animatedicons-share/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Functional Programming in Kotlin - f(1)",
+      "summary": "Hari Vignesh starts a new functional programming (FP) series. The outcome of this series is to introduce you to the functional programming paradigm with the examples written in Kotlin and solutions from Android development eco-system",
+      "url": "https://www.harivignesh.dev/functional-programming-in-kotlin-f-1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Deep Dive into Activity Results API",
+      "summary": "In this article, Wajahat Karim discusses some problems in the traditional onActivityResult() way, and then he teaches about new Activity Results API.",
+      "url": "https://wajahatkarim.com/2020/05/activity-results-api-onactivityresult/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android MVI architecture with Jetpack & Coroutines/Flow — Part 3",
+      "summary": "In this third article, Pavlos-Petros Tournaris shows how to create different types of UseCases that will be used in our ViewModels.",
+      "url": "https://medium.com/@p.tournaris/android-mvi-architecture-with-jetpack-coroutines-flow-part-3-5ef0c0960ce9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Let's talk (Tts)Spans in Android Accessibility",
+      "summary": "In this blog post, Giorgos Neokleous talks about Spans in Android and how to enrich Spannables to provide a better UX to users with accessibility needs.",
+      "url": "https://www.giorgosneokleous.com/2020/04/29/lets-talk-ttsspans-in-android-accessibility/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Automate Publishing Android Library to Bintray using GitHub Actions 🚀",
+      "summary": "In this article, Shreyas Patil demonstrates the use of GitHub Actions to publish open-source Android Library to Bintray when it is released.",
+      "url": "https://medium.com/scalereal/automate-publishing-android-library-to-bintray-using-github-actions-9b8ad8ab2698",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Minimalist Dagger",
+      "summary": "Dagger 2 is often considered as too much complex for reasons, this article by Grégory Lureau will try to propose a really simple approach limiting complexity for newcomers.",
+      "url": "https://www.glureau.com/2020/04/27/Minimalist-Dagger/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Logging with clickable items",
+      "summary": "Merthan Erdem describes a way to make every log in your application have a clickable hyperlink to the exact file location of the log.",
+      "url": "https://medium.com/@.me./android-logging-on-steroids-clickable-logs-with-location-info-de1a5c16e86f",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Are you an Android developer who loves the outdoors? Bring your Android skills to onX, where we bring our devotion to the outdoors to work daily with a singular, powerful goal; to inspire others to find their own adventures off the pavement.",
+      "url": "https://onxmaps.bamboohr.com/jobs/view.php?id=166",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kermit 🐸",
+      "summary": "Kermit by Touchlab is a Kotlin Multiplatform centralized logging utility",
+      "url": "https://github.com/touchlab/Kermit",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "30 Days of Kotlin",
+      "summary": "Google is introducing “30 Days of Kotlin with Google Developers” to improve your understanding of Kotlin and apply it in real projects. They have created specific courses for Android developers at different expertise levels. Register by 7th May 2020, 5 PM IST. This is open to developers based in India only",
+      "url": "https://eventsonair.withgoogle.com/events/kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Async Android: Brownie Drop",
+      "summary": "A playlist for the next drop of video presentations from the Async Android channel. Async Android gathers collections of official developer-created content from some of the amazing members of the Android community.",
+      "url": "https://www.youtube.com/playlist?list=PLU4MI50rsBvY3y5jzV0xXbeM7ZUYzw-Mc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage",
+      "summary": "In this episode, Tor, Chet and Romain are joined by Jorim, Adrian and Taran from the Window Manager team.",
+      "url": "https://androidbackstage.blogspot.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fragmented: Composing with Leland",
+      "summary": "In this episode, Donn and Kaushik chat with Leland Richardson, a lead contributor to Jetpack Compose.",
+      "url": "https://fragmentedpodcast.com/episodes/196/",
+      "sponsored": false
+    },
+    {
+      "section": "Patreon",
+      "title": "Android Weekly on Patreon",
+      "summary": "We've created a Patreon page! Subscribing to our Android development newsletter will always be the biggest support, but if you want to support us that little bit more, and help us create some cool new features, then have a look here.",
+      "url": "https://www.patreon.com/androidweekly",
+      "sponsored": false
+    }
+  ]
+}

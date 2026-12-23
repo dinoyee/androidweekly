@@ -1,0 +1,238 @@
+{
+  "number": 481,
+  "date": "2021-08-29",
+  "href": "/issues/issue-481",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 撰寫簡潔程式碼",
+      "summary": "Magda Miu 回顧什麼是簡潔程式碼，說明取名有意義為何重要，並示範如何寫出簡潔的函式與類別。",
+      "url": "https://magdamiu.com/2021/08/23/clean-code-with-kotlin-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 中透過組合串接函式",
+      "summary": "Sid Patil 示範如何使用組合模式串接多個函式，一次將它們的效果套用到物件上。",
+      "url": "https://siddroid.com/post/kotlin/build-function-chains-using-composition-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose 版面中使用 AdMob 橫幅廣告",
+      "summary": "Paul Blundell 以短文分享在 Android Jetpack Compose 版面中使用 Google AdMob 橫幅廣告的訣竅。",
+      "url": "https://blog.blundellapps.co.uk/using-admob-banner-ads-in-a-compose-layout/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 位 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不只狀態變化：Jetpack Compose 動畫",
+      "summary": "Gustavo Fão Valvassori 分享嘗試在 Compose 中實作 AVLoadingIndicatorView 函式庫時遇到的問題。",
+      "url": "https://touchlab.co/jetpack-compose-animations-state-change/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 密封介面與密封機制的缺口",
+      "summary": "Kotlin 1.5 新增了功能強大的密封介面。本文說明何時適合使用這項功能，以及何時該避免使用。",
+      "url": "https://quickbirdstudios.com/blog/sealed-interfaces-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Datastore Preferences 函式庫使用 Kotlin 委派屬性",
+      "summary": "Yahor Urbanovich 示範 AndroidX Datastore 1.0 的一大優點：內建支援 Kotlin Flow 與 Coroutines。",
+      "url": "https://proandroiddev.com/kotlin-property-delegates-for-datastore-preferences-library-5d4e1cdb609b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 清單與分頁（第 1 部分）",
+      "summary": "Ruben Quadros 示範如何在 Jetpack Compose 中建立清單並處理分頁。",
+      "url": "https://proandroiddev.com/learn-with-code-jetpack-compose-lists-and-pagination-part-1-545447c55cb2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 MLKit 即時分割自拍影像",
+      "summary": "Shubham Panchal 示範如何在 Android 上以歷來最快的速度進行影像分割。",
+      "url": "https://proandroiddev.com/realtime-selfie-segmentation-in-android-with-mlkit-38637c8502ba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的介面與抽象類別",
+      "summary": "Mattia Ferigutti 介紹如何善用介面與抽象類別，在 Kotlin Android 應用程式中建立類別階層。",
+      "url": "https://www.raywenderlich.com/25627013-interfaces-and-abstract-classes-in-kotlin-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android 12 小工具發揮更多功能！",
+      "summary": "Murat Yener 介紹 Android 12 的進階功能，讓小工具更具互動性、更容易設定，並提供更好的介面體驗。",
+      "url": "https://medium.com/androiddevelopers/do-more-with-your-widget-in-android-12-e33f12710532",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "效能與開發速度：Duolingo 如何在 Android 上導入 MVVM",
+      "summary": "Duolingo 團隊將程式碼重構為 Model-View-ViewModel 架構，並使用 Android Jetpack 的 Dagger 與 Hilt 進行依賴注入，解決了效能問題，也讓開發效率回升。",
+      "url": "https://android-developers.googleblog.com/2021/08/android-app-excellence-duolingo.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MAD Skills 系列：Hilt 入門",
+      "summary": "Manuel Vivo 說明依賴注入（DI）對應用程式的重要性，並介紹 Jetpack 推薦的 Android DI 方案 Hilt。",
+      "url": "https://medium.com/androiddevelopers/introduction-to-hilt-in-the-mad-skills-series-40f0908f2fc0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遷移至 Compose：AndroidView",
+      "summary": "將應用程式遷移至 Jetpack Compose 時，有些情況需要沿用既有的 Android 類別，有時沿用也比改用對應的 Compose 元件更合理。Joe Birch 示範具體做法。",
+      "url": "https://compose.academy/blog/migrating_to_compose_-_androidview",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 中共用測試資源",
+      "summary": "Victoria Gonda 分享如何在 Kotlin Multiplatform（KMP）中使用測試用的資料檔，確認各平台的行為符合預期。",
+      "url": "https://developer.squareup.com/blog/kotlin-multiplatform-shared-test-resources/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實作 Android 對話泡泡",
+      "summary": "Mathias Roth 分享團隊如何加入對話泡泡（Conversation Bubbles）支援，以及過程中遇到的挑戰與解法。",
+      "url": "https://slack.engineering/building-android-conversation-bubbles/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KaMP Kit 導入 Jetpack Compose",
+      "summary": "KaMP Kit 是為考慮採用 Kotlin Multiplatform 的開發者設計的範例專案，簡單卻不流於簡化。Brady Aiello 示範專案如何改用 Jetpack Compose。",
+      "url": "https://dev.to/touchlab/kompose-kit-kamp-kit-goes-jetpack-compose-1k43",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深行動工程師",
+      "summary": "GoDaddy 提供有趣又有挑戰性的工作。我們正在北美招募遠端工作的資深行動工程師（Android/iOS/Java/Kotlin/Swift）。點選下方連結應徵，進一步認識 #GoDaddyLife！",
+      "url": "https://grnh.se/9ca1860a3us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "Doximity 致力於改變醫療產業，協助醫師提升效率、掌握資訊並保持聯繫。身為 Android 工程師，你將在跨職能團隊中與其他工程師、設計師和產品經理合作，打造改善美國醫療服務的軟體。",
+      "url": "https://grnh.se/10c6adfb1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Univrses 徵 Android 應用程式開發者",
+      "summary": "你將為 Univrses 智慧城市平台 3DAI™ City 的核心 Android 應用程式設計、開發及維護解決方案，並與設計師、科學家及產品負責人密切合作，開發改變人們生活方式的尖端技術。",
+      "url": "https://career.univrses.com/jobs/1303789-android-app-developer-working-with-smart-city-technology",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "全端 Android 工程師",
+      "summary": "Scruff & Jack'd 是全球規模最大的 LGBTQ+ Android 交友應用程式之二，現正招募全端開發者，一起打造實驗性功能，塑造下一代產品。",
+      "url": "https://smrtr.io/6rG26",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "加入 GoDaddy，開發簡單易用的行動工具，協助小型企業主銷售商品、拓展業務，也為自己的職涯開拓機會。歡迎主動積極、技術扎實的 Android 開發者加入。點選連結認識 #GoDaddyLife。",
+      "url": "https://boards.greenhouse.io/godaddy/jobs/4548805003?gh_src=89361a263us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MovieCompose",
+      "summary": "採用現代 Android 技術組合，以 Jetpack Compose 和 Hilt 打造的電影示範應用程式。",
+      "url": "https://github.com/skydoves/MovieCompose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-animations",
+      "summary": "一組幫助你用 Jetpack Compose 打造更好動畫的函式庫。",
+      "url": "https://github.com/touchlab-lab/compose-animations",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pluto",
+      "summary": "Pluto 是可直接在裝置上使用的 Android 應用程式除錯工具，可檢查 HTTP 請求與回應、擷取當機及 ANR 資訊，並隨時修改應用程式資料。",
+      "url": "https://github.com/mocklets/pluto",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Essenty",
+      "summary": "一組 Kotlin Multiplatform 開發常用的核心函式庫，涵蓋 Lifecycle 狀態轉換、StateKeeper、InstanceKeeper 等。",
+      "url": "https://github.com/arkivanov/Essenty",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "改善使用者與開發者的評分和評論體驗",
+      "summary": "Google 啟動為期數季的改善計畫，讓評分更個人化，更能反映每位使用者可預期的體驗，也讓開發者更容易瀏覽與運用這些資訊。",
+      "url": "https://android-developers.googleblog.com/2021/08/making-ratings-and-reviews-better-for.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "LazyColumn：輕鬆實作 RecyclerView 式清單",
+      "summary": "Waseef Akhtar 以簡單的小狗認養應用程式為例，示範用 LazyColumn 建立清單有多容易。",
+      "url": "https://www.youtube.com/watch?v=HcTFQGt4j8A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "我用 Jetpack Compose 做了一款應用程式",
+      "summary": "跟著 Coding in Flow 看如何將應用程式的 UI 改用 Jetpack Compose。",
+      "url": "https://www.youtube.com/watch?v=aIhitNgHjTA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Hilt 與依賴注入",
+      "summary": "Manuel Vivo 介紹依賴注入（DI），以及 Jetpack 推薦的 Android DI 方案 Hilt。",
+      "url": "https://www.youtube.com/watch?v=1Zt6aIqZnqU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 1.5.30 有哪些新功能？",
+      "summary": "Anton Arhipov 介紹 Kotlin 1.5.30 帶來的多項有趣更新。",
+      "url": "https://www.youtube.com/watch?v=rNbb3A9IdOo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "來自正式上線 Android 應用程式的 10 個 Jetpack Compose 技巧",
+      "summary": "Nate Ebel 分享用 Jetpack Compose 開發可正式上線的 Android 應用程式時實用的 10 個技巧，並介紹團隊目前在正式產品中受用的觀念與做法。",
+      "url": "https://www.youtube.com/watch?v=OLSbdnq5GEo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：再談基準測試",
+      "summary": "本集由 Chet、Romain 和 Tor 與工具套件效能團隊的 Chris Craik 和 Rahul Ravikumar 對談。",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-173-more-benchmarking",
+      "sponsored": false
+    }
+  ]
+}

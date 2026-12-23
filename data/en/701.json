@@ -1,0 +1,210 @@
+{
+  "number": 701,
+  "date": "2025-11-16",
+  "href": "/issues/issue-701",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improving your deep links with Dynamic App Links",
+      "summary": "Victor Brandalise outlines how Dynamic App Links improve deep-linking in Android by providing seamless in-app navigation, web fallback and analytics.",
+      "url": "https://victorbrandalise.com/improving-your-deep-links-with-dynamic-app-links/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating Now in Android to Koin Annotations 2.3",
+      "summary": "Arnaud Giuliani explains how Now in Android migrated to Koin Annotations 2.3 using JSR-330 support, module auto-discovery and a Dagger bridge to minimise disruption.",
+      "url": "https://blog.insert-koin.io/migrating-now-in-android-to-koin-annotations-2-3-67d252dbb97d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Achieve Speed & Security in Mobile App Development",
+      "summary": "Register now to join a live discussion between Carlos Rivera, Senior Analyst at Info-Tech Research Group, and Ryan Lloyd, CPO at Guardsquare, on how to bring automated MAST and multi-layered protection together in your CI/CD pipeline to achieve a well-secured app without compromising performance or delivery speed.",
+      "url": "https://hubs.la/Q03R0WM80",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MockK: Under the cover",
+      "summary": "Jintin reveals how MockK’s API design—using default values, inline reified types and Kotlin DSLs—makes the library feel like a native part of the Kotlin language.",
+      "url": "https://medium.com/@jintin/mockk-under-the-cover-93b3ee5bcae4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Recover Kotlin coroutine traces with Decoroutinator",
+      "summary": "Reformator introduces Decoroutinator for restoring accurate coroutine call stacks by generating auxiliary frames and continuing suspended continuations to reveal the true trace.",
+      "url": "https://medium.com/@berestinsky/recover-kotlin-coroutine-traces-with-decoroutinator-2ec8272a91f9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Interfacing with Wasm from Kotlin",
+      "summary": "CharlieTap shows how to call WebAssembly modules from Kotlin using Chasm’s interface-generation and runtime across JVM/JS/Native.",
+      "url": "https://dev.to/charlietap/interfacing-with-wasm-from-kotlin-2k2c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Easier Crash Debugging in Android with a Custom In-App Dialog",
+      "summary": "Alex Krafts offers a simple in-app crash-dialog tool to surface stack traces and developer context without external monitoring.",
+      "url": "https://proandroiddev.com/easier-crash-debugging-in-android-with-a-custom-in-app-dialog-a50a4dbcc9f5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building AI Agents in Kotlin – Part 1: A Minimal Coding Agent",
+      "summary": "Fatimazahra El Akkary guides building a Kotlin-based agent that uses Koog to give an LLM directory, file-read and edit tools.",
+      "url": "https://blog.jetbrains.com/ai/2025/11/building-ai-agents-in-kotlin-part-1-a-minimal-coding-agent/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Summer of Code 2025: What Our Contributors Built",
+      "summary": "Ksenia Shneyveys takes a closer look at this year’s Google Summer of Code projects related to Kotlin.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/11/google-summer-of-code-2025/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding flatMap vs flatMapLatest: A Deep Dive",
+      "summary": "Akshay Nandwana shows that flatMap processes multiple inner streams in parallel whereas flatMapLatest cancels earlier streams upon new emissions.",
+      "url": "https://proandroiddev.com/understanding-flatmap-vs-flatmaplatest-a-deep-dive-061994b7ffc4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Legacy Code: Evolving and testing what you thought was impossible",
+      "summary": "Gabriel Brasileiro shows how to methodically bring testability and evolution to legacy Android code through characterization tests and incremental modularization.",
+      "url": "https://proandroiddev.com/legacy-code-evolving-and-testing-what-you-thought-was-impossible-89939d9e2e7e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Deep Dive into Jetpack Compose Text Views : The Secret Life of Composable",
+      "summary": "Richa Sharma reveals how Compose’s Text internals use bit-mask flags, slot tables and direct drawing for performance optimisation.",
+      "url": "https://proandroiddev.com/deep-dive-into-jetpack-compose-text-views-the-secret-life-of-composable-dea4b12bd725",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why Your ViewModel Is Technically Unstable — and Why Compose Doesn’t Mind",
+      "summary": "Yunho Lee clarifies that while ViewModels are technically unstable in Compose’s stability model, Compose’s skipping logic remains effective without requiring developers to mark them stable.",
+      "url": "https://proandroiddev.com/why-your-viewmodel-is-technically-unstable-and-why-compose-doesnt-mind-6b837ca4ce53",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Retrofit 3.0.0: Detailed Migration Guide",
+      "summary": "Vikas Soni guides upgrading to Retrofit 3.0.0 by switching to Kotlin suspend functions, removing call adapters and simplifying converters.",
+      "url": "https://proandroiddev.com/retrofit-3-0-0-detailed-migration-guide-0d2c043d43e3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing CameraX 1.5: Powerful Video Recording and Pro-level Image Capture",
+      "summary": "Scott Nien shows how CameraX 1.5 enables pro-grade video and image capture with high-frame-rate, Feature Group combinations and RAW support.",
+      "url": "https://android-developers.googleblog.com/2025/11/introducing-camerax-15-powerful-video.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Stability Analyzer: Real-Time Stability Insights for Jetpack Compose",
+      "summary": "Jaewoong Eum presents a live-analysis tool for Jetpack Compose composables to surface unstable parameters and recomposition issues directly in the IDE.",
+      "url": "https://proandroiddev.com/compose-stability-analyzer-real-time-stability-insights-for-jetpack-compose-1399924a0a64",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "stacktrace-decoroutinator",
+      "summary": "Small lib for recovering stack trace in exceptions thrown in Kotlin coroutines",
+      "url": "https://github.com/Anamorphosee/stacktrace-decoroutinator",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Unstyled v1.47: Tooltips, Stack and responsive goodies",
+      "summary": "Alex Styl adds tooltip, stack layout, window-size API and stateful TextField in Compose Unstyled v1.47.",
+      "url": "https://composables.com/blog/compose-unstyled-1.47",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Raising the bar on battery performance: excessive partial wake locks metric",
+      "summary": "Google reveals that Android Vitals’ excessive partial wake-locks metric is now available and apps crossing the threshold risk reduced visibility and user warnings from March 2026.",
+      "url": "https://android-developers.googleblog.com/2025/11/raising-bar-on-battery-performance.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android developer verification: Early access starts now",
+      "summary": "Google outlines the launch of early access for Android’s developer verification program including identity verification and app registration, alongside plans for a lighter hobbyist track and advanced user sideloading option.",
+      "url": "https://android-developers.googleblog.com/2025/11/android-developer-verification-early.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Extension for Gemini CLI",
+      "summary": "The Firebase Extension for Gemini CLI brings AI capabilities directly into your development environment!",
+      "url": "https://www.youtube.com/watch?v=dW1HP15_YUM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio updates, Android 16 beta feature, and more!",
+      "summary": "Ash covers the latest releases from Android 16 QPR2 to Android Studio Narwhal. Discover The Android Show, Androidify, the Wear OS Spotlight Week, and more!",
+      "url": "https://www.youtube.com/watch?v=1H-LlH4G8U4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android developer verification walkthrough",
+      "summary": "Discover the new Android developer verification, a foundational step toward elevating Android security by deterring bad actors and making installing apps safer for everyone.",
+      "url": "https://www.youtube.com/watch?v=jEATR5sF5Lo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigation3 Setup, Multi Pane Support, Subgraphs & DeepLinks",
+      "summary": "Jov Mit digs into Navigation3 detup, multi-pane support, subgraphs & deep links.",
+      "url": "https://www.youtube.com/watch?v=M_Mq3avashE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building AI Agents With Koog",
+      "summary": "Sebastian and Márton talk to Vadim Briliantov, the Technical Lead for Koog: an agentic framework built by JetBrains.",
+      "url": "https://www.youtube.com/watch?v=hf_iN-eoC3w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Attract Users to Your App (Even Without Ads)",
+      "summary": "Daniel Atitienei considers that attracting users to download your app is easy, but to make them loyal is even harder.",
+      "url": "https://www.youtube.com/watch?v=NoUs4a1jZTc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "All Types of Sliders In Material3 Expressive Explained",
+      "summary": "Philipp Lackner covers all types of sliders you can use to select a value in a given range using Jetpack Compose. This covers horizontal sliders, range sliders as well as vertical ones.",
+      "url": "https://www.youtube.com/watch?v=NYIMiClGXA4",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "number": 636,
+  "date": "2024-08-18",
+  "href": "/issues/issue-636",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發者為開發者打造的 App 內聊天與視訊功能 🛠️",
+      "summary": "輕鬆為 App 加入即時視訊和聊天功能，省去建置基礎設施的麻煩。Stream 的開源 Android SDK 提供現成的聊天和視訊元件，可依品牌風格調整。你也可以直接使用自己的 UI 套件！",
+      "url": "https://getstream.io/chat/sdk/android/?utm_source=newsletter&utm_medium=referral&utm_content=&utm_campaign=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造 BookMatch：用 AI 推薦書籍",
+      "summary": "Dhananjay Navlani 介紹 BookMatch 的構想與技術選擇，說明為何使用 Supabase 處理後端作業，以及如何運用提示工程產生準確的推薦結果。",
+      "url": "https://medium.com/novumlogic/building-bookmatch-a-journey-into-ai-powered-book-recommendations-035c0594a2f6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Preference 與 DataStore 的禁忌之戀：第 1 部分",
+      "summary": "Alexey Leontyev 探討如何讓 PreferenceFragmentCompat 使用 DataStore 中的資料。",
+      "url": "https://proandroiddev.com/forbidden-love-of-preference-and-datastore-part-1-7770e8d98604",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 程序生命週期 + Coroutines == ❤",
+      "summary": "Joost Klitsie 示範 Kotlin Coroutines 與 Android Lifecycle 為何如此契合。",
+      "url": "https://proandroiddev.com/android-process-lifecycle-coroutines-7a8128470dd4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 清單格式化工具：第 1 部分",
+      "summary": "Dinoy Raj 示範清單格式化工具如何依使用者的語系呈現清單項目。",
+      "url": "https://proandroiddev.com/android-localization-list-formatter-in-android-05659d848a61",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的擴充函式",
+      "summary": "Amit Shekhar 介紹 Kotlin 的擴充函式，並示範其內部運作方式。",
+      "url": "https://outcomeschool.com/blog/extension-function-in-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用介面取代多餘的使用案例",
+      "summary": "Donovan LaDuke 示範如何讓使用案例發揮架構上的作用，同時避免程式碼不必要地膨脹。",
+      "url": "https://dladukedev.com/articles/042_avoid_useless_cases_part_2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "執行 Kotlin 程式碼的 50 種方法",
+      "summary": "想快速試跑一小段 Kotlin 程式碼？Maia Grotepass 分享幾種做法。",
+      "url": "https://www.maiatoday.net/p/50-ways-to-run-some-kotlin-code/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "善用 Compose 預覽設計有效的 UI",
+      "summary": "Jaewoong Eum 探討使用 Compose 預覽的最佳實務，以及如何充分發揮預覽功能。",
+      "url": "https://skydoves.medium.com/designing-effective-uis-for-enhancing-compose-previews-daa8565e109f",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Compose Icons",
+      "summary": "在找 App 圖示嗎？Alex Styl 將網路上最熱門的圖示庫轉換成 Jetpack Compose 的向量圖示，讓你的 Compose App 隨時都有圖示可用。",
+      "url": "https://composeicons.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Lingua",
+      "summary": "統一管理 iOS 與 Android 在地化內容的工具。",
+      "url": "https://github.com/poviolabs/Lingua",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CoinWatch",
+      "summary": "CoinWatch 是一款 Android 加密貨幣 App，提供即時幣價、歷史價格與市場資料。它採用最新的 Android 架構元件，具備模組化架構，易於擴充與測試。",
+      "url": "https://github.com/shorthouse/CoinWatch",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "BookMatch",
+      "summary": "BookMatch 是一款運用生成式 AI 提供個人化書籍推薦的 App。",
+      "url": "https://github.com/novumlogic/BookMatch",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Indie Games Fund：Google Play 的 $2m 拉丁美洲基金回來了",
+      "summary": "Google 在 2024 年再度開放申請 Google Play 拉丁美洲 Indie Games Fund，持續協助各種規模的開發者在 Google Play 上成長。",
+      "url": "https://android-developers.googleblog.com/2024/08/indie-games-fund-google-plays-2m-fund-in-latin-america-is-back.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "為你的外掛程式新增更多 UI 圖示！",
+      "summary": "JetBrains 在 IntelliJ Platform Icons 函式庫中新增超過 1,000 個專為新版 UI 設計的圖示，採用 Apache 2.0 授權。",
+      "url": "https://blog.jetbrains.com/platform/2024/08/more-new-ui-icons-for-your-plugins/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 的 Nothing 真有意思",
+      "summary": "Sebastian Sellmair 解釋 Kotlin 的 Nothing 型別有趣在哪裡，也介紹泛型、協變與逆變。",
+      "url": "https://www.youtube.com/watch?v=renRJnDtfxc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "輕鬆入門 Kotlin Symbol Processing",
+      "summary": "認識 Kotlin Symbol Processing（KSP）的基礎，了解如何用它簡化程式碼產生作業，改善開發流程。",
+      "url": "https://www.youtube.com/watch?v=DgbCYJ797gs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "提升 Android App 韌性：事件管理策略",
+      "summary": "Soumi Sarkar 深入探討專為 Android App 設計的進階事件管理技巧，著重如何主動減少服務中斷並維持使用者滿意度。",
+      "url": "https://www.youtube.com/watch?v=DuvFFho3v2Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何存取所有外部儲存空間的媒體檔案（適用於 Android 15！）",
+      "summary": "Philipp Lackner 示範如何使用新的 READ_MEDIA_IMAGES、READ_MEDIA_VIDEO 和 READ_MEDIA_AUDIO 權限，存取 Android 裝置的外部儲存空間，並以清單列出所有媒體檔案。",
+      "url": "https://www.youtube.com/watch?v=ji6Z32oPUpQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "我們為什麼會寫出糟糕的程式碼？",
+      "summary": "Charfaoui Younes 探討軟體工程師寫出糟糕程式碼的原因，以及如何換個角度看待加進專案的程式碼，改善這個問題。",
+      "url": "https://www.youtube.com/watch?v=Xv2omAw3_u8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "2024 年如何成為 Android 開發者",
+      "summary": "Daniel Atitienei 探討以 Android 開發為職涯需要學習哪些技能。",
+      "url": "https://www.youtube.com/watch?v=2uG9EjrI9lg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 技巧：Brush",
+      "summary": "深入了解純色筆刷、各種漸層筆刷及其設定選項，最後介紹 Jetsnack 如何實作細緻的漸層動畫。",
+      "url": "https://www.youtube.com/watch?v=qh72KAX6TSI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose Multiplatform 上別具特色的日期與時間選擇器",
+      "summary": "一款適用於 Compose Multiplatform、別具特色的日期與時間選擇器。",
+      "url": "https://www.youtube.com/watch?v=EN9HtxsUe3A",
+      "sponsored": false
+    }
+  ]
+}

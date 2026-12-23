@@ -1,0 +1,154 @@
+{
+  "number": 79,
+  "date": "2013-11-30",
+  "href": "/issues/issue-79",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Old WebView vs. Chromium backed WebView",
+      "summary": "Since Android 4.4 the WebView is backed by Chromium and not by it’s own rendering engine anymore. Tim Roes did a large benchmark and now shows his results.",
+      "url": "https://www.timroes.de/2013/11/23/old-webview-vs-chromium-webview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using RxJava with Android",
+      "summary": "RxJava is a Java implementation of Reactive Extensions developed by Netflix. This tutorial gets you started on how to do reactive programming on Android.",
+      "url": "http://howrobotswork.wordpress.com/2013/10/28/using-rxjava-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NotificationListenerService and KitKat",
+      "summary": "Android 4.4 (API 19) added new features to the NotificationListenerService and now we can have a lot of extra info about a notification.",
+      "url": "http://gmariotti.blogspot.de/2013/11/notificationlistenerservice-and-kitkat.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Transition Animations – Part 3",
+      "summary": "In this article Mark Allison continues his series and takes a look at different use cases for animations and how to use different transitions.",
+      "url": "http://blog.stylingandroid.com/archives/2168",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Property Animations: Introduction",
+      "summary": "Property Animations let you animate essentially anything. You are not limited by predefined animation types or by the type of object that you want to animate.",
+      "url": "http://cogitolearning.co.uk/?p=1290",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Make Your ProgressBar Smoother",
+      "summary": "Antoine Merle shows a way to reproduce the smooth indeterminate horizontal progress bar, similar to what's seen in the GMail app.",
+      "url": "http://antoine-merle.com/blog/2013/11/12/make-your-progressbar-more-smooth/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Protip: The power of drawables",
+      "summary": "Flavien Laurent shares a quick tip about the power of drawables.",
+      "url": "https://plus.google.com/+FlavienLaurent/posts/a9YPAyeyXd4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Performance Tuning On Android",
+      "summary": "Now that Venmo released their app, it was time to go that extra mile and make it as smooth as possible. They identified a few key areas that we wanted to optimize individually, and show how they achieved that optimization.",
+      "url": "http://blog.venmo.com/hf2t3h4x98p5e13z82pl8j66ngcmry/performance-tuning-on-android",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Export to Android Photoshop Script",
+      "summary": "Exporting assets from Photoshop can be a time consuming process. This little script helps you by automating this tedious task.",
+      "url": "http://www.uncorkedstudios.com/blog/export-to-android-photoshop-script",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ SFX Entertainment and Arc90",
+      "summary": "SFX Entertainment and Arc90 are looking for an Android Developer to help design and build a brand new music platform. There are opportunities to be involved in other areas of the platform as well (iOS, web, design, Clojure services, data science). Location: New York & Remote-friendly. Just write an email: brianb@arc90.com",
+      "url": "http://arc90.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Mobile Engineer @ Eventbrite",
+      "summary": "We're hiring a mobile engineer to build innovative Android apps. We're building the platform & tools that are changing a massive industry & looking for talented people to join our team. Have solid experience with client-side Java & the Android SDK? Let's talk. Location: San Francisco, CA.",
+      "url": "https://hire.jobvite.com/j?cj=okioXfwH&s=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Butterknife 4.0 is available",
+      "summary": "Version 4.0 of Jake Wharton's view injection framework has just been released with many new features.",
+      "url": "https://plus.google.com/+JakeWharton/posts/4huk8jHnBJ5",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Sample Android Project: Movies",
+      "summary": "Daniel Lew has released his sample application he worked on recently with talented designer Chris Arvin for a talk they gave at DroidCon UK 2013.",
+      "url": "http://daniel-codes.blogspot.com/2013/11/sample-android-project-movies.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SmoothProgressBar",
+      "summary": "A small Android library allowing you to have a smooth and customizable horizontal indeterminate ProgressBar.",
+      "url": "https://github.com/castorflex/SmoothProgressBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Media Chooser",
+      "summary": "Media choose is a library to browse & select videos and images from disk.",
+      "url": "https://github.com/learnNcode/MediaChooser",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "How Google Shrank Android For Version 4.4 KitKat",
+      "summary": "Having finished the goal of making Android as smooth as butter, Google turned its attention to making the memory footprint of Android smaller while retaining that top-end functionality. This was called “Project Svelte” and the results were released in the latest version of Android, version 4.4 KitKat.",
+      "url": "http://readwrite.com/2013/11/25/how-google-shrunk-android-for-version-44-kitkat",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Screenshot Cleaner",
+      "summary": "Waza_be is working on an app for cleaning the status bar of your screenshots on device to clean them up and prepare them for the Play store and more.",
+      "url": "https://plus.google.com/108315424589085456181/posts/SVdUhJ1uWEc",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Device frame generator app",
+      "summary": "Here's a port of Roman Nurik's device frame generator web app to an Android app (source included).",
+      "url": "http://f2prateek.com/android-device-frame-generator/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "AnDevCon San Francisco 2013 Google Keynote",
+      "summary": "Reto Meier talks about how the smartphone world has changed in the few short years since Android was launched, the increased importance of design, efficiency, and innovation, and how our users now demand magical experiences from their apps to live up to the beautiful new devices on which those apps run.",
+      "url": "https://www.youtube.com/watch?v=oVAfV3k2jyM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "What's new in Android 4.4 KitKat interview",
+      "summary": "Romain Guy and Chet Haase are interviewed at Devoxx, and discuss the latest and greatest in Android 4.4 KitKat.",
+      "url": "https://www.youtube.com/watch?v=WpF2v9zlKuY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Image processing on Android interview",
+      "summary": "Nicolas Roard is one of the engineers behind the Android KitKat Gallery. Here he's interviewed at Devoxx and discusses image processing.",
+      "url": "https://www.youtube.com/watch?v=c8-0Z6nvJW0",
+      "sponsored": false
+    }
+  ]
+}

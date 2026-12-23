@@ -1,0 +1,189 @@
+{
+  "number": 449,
+  "date": "2021-01-17",
+  "href": "/issues/issue-449",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 JUnit 5 撰寫巢狀測試",
+      "summary": "JUnit 5 的巢狀測試可將測試案例分組。Jarosław Michalik 示範如何用在 Presenter 測試中。",
+      "url": "https://kotlintesting.com/nested-tests-in-junit5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自訂 Hilt 進入點",
+      "summary": "Hilt 註解只支援對部分基本系統類別進行依賴注入。Bevan Steele 分享遇到其他需要注入依賴的系統類別時該怎麼做。",
+      "url": "https://www.rockandnull.com/hilt-entrypoint-example/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2021 年 1 月 26 日，一起參加 Apollo Day Mobile！",
+      "summary": "Apollo Day 是一場為期一天的活動，聚焦使用 Apollo GraphQL 開發行動應用程式。議程從 2 場 Android 演講開始，接著是座談，最後是 2 場 iOS 演講。主題涵蓋快取、開發經驗分享與效能等，歡迎免費報名。",
+      "url": "https://events097286.typeform.com/to/c0Vgoy2q",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "簡化 Android 的 Kotlin 分析程式碼",
+      "summary": "William Gouvea 示範如何用一組簡單的類別封裝資料分析類別，讓新增或移除分析函式庫更容易。",
+      "url": "https://proandroiddev.com/android-kotlin-analytics-made-simple-c494caa0e787",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 打造逼真的 UI（第 II 部分）",
+      "summary": "Kruti Kamani 以 Dribbble 上的設計圖為起點，示範如何用 Jetpack Compose 製作 Flower 應用程式的簡單介面。",
+      "url": "https://medium.com/mindful-engineering/how-to-create-simple-ui-with-jetpack-compose-part-ii-1c14148b7ffe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "視覺回饋：Dialog、Snackbar 與 Toast",
+      "summary": "為使用者提供視覺回饋很重要。Jemma Slater 在教學中介紹 Dialog、Snackbar 與 Toast。",
+      "url": "https://www.raywenderlich.com/18993779-visual-feedback-dialogs-snackbars-and-toasts",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "避免為 LiveData 和 StateFlow 使用後備屬性",
+      "summary": "Danny Preussler 示範如何用介面或抽象類別消除 ViewModel 實作中的重複程式碼，專注於功能本身。",
+      "url": "https://medium.com/google-developer-experts/avoid-backing-properties-for-livedata-and-stateflow-706006c9867e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "多程序應用程式使用 Android App Startup 的注意事項",
+      "summary": "Android 應用程式可以在不同程序中執行不同元件。Dan Lew 提醒，在這種情況下，新的 AndroidX App Startup 函式庫可能會有出乎預期的行為。",
+      "url": "https://blog.danlew.net/2021/01/14/a-warning-regarding-android-app-startup-with-multiprocess-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Academy",
+      "summary": "浮動動作按鈕（FAB）是採用 Material Design 的應用程式中的核心元件。Joe Birch 示範如何用 Compose 製作支援多個動作的 FAB。",
+      "url": "https://compose.academy/blog/building_a_multi-action_floating_action_button_in_jetpack_compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 LiveData 遷移至 StateFlow 和 SharedFlow",
+      "summary": "Alex Zhukovich 建議用 Kotlin Flow 的 StateFlow 和 SharedFlow 取代 LiveData，既可解決 LiveData 的問題，也有其他好處。",
+      "url": "https://alexzh.com/migrate-from-livedata-to-stateflow-and-sharedflow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我的 MutableStateFlow 怎麼沒發出新值？",
+      "summary": "Sam Edwards 說明為什麼搭配 MutableStateFlow 使用不可變資料結構，可以避免非預期行為。",
+      "url": "https://handstandsam.com/2021/01/15/my-mutablestateflow-didnt-emit/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何選用 Android 的 5 種訊息顯示方式",
+      "summary": "Android 有 5 種顯示訊息的方式。Vlad Sonkin 說明各種情境適合使用哪一種。",
+      "url": "https://vladsonkin.com/choose-wisely-5-ways-to-show-a-message-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Ctrl Group 徵求 Android 工程師，可加入倫敦團隊或遠端工作。工程團隊重視協作，共同維護程式碼。你將與設計師合作開發功能，讓病患與臨床醫療人員更容易協作。",
+      "url": "https://www.ctrl-group.com/careers/android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "為支援持續成長的產品，我們徵求經驗豐富的 Android 工程師，熱衷於打造出色的使用者體驗、注重細節，並相信軟體能幫助使用者。",
+      "url": "https://jobs.lever.co/elevatelabs/50161a85-fc59-4c3b-9d77-a61b3541f7f2",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 React Native 工程師（行動開發）",
+      "summary": "你將負責設計並擴充新舊程式碼庫，針對新功能為 Axios 的產品與設計團隊提供技術建議與回饋，並運用業界在測試、無障礙與文件撰寫方面的最佳實務，協助團隊成員精進技能。",
+      "url": "https://grnh.se/b05898031us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "donut",
+      "summary": "Donut 是一款 Android 函式庫，可輕鬆建立美觀的環圈圖。",
+      "url": "https://github.com/futuredapp/donut",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SpockAdb",
+      "summary": "這款 Android Studio 外掛程式讓你能全面掌控專案與裝置。",
+      "url": "https://github.com/WahdanZ/SpockAdb",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "skelly",
+      "summary": "Skelly 是一款輕量函式庫，可在內容載入時顯示骨架畫面。無論螢幕上同時顯示多少個骨架，整個應用程式的骨架都會保持同步。",
+      "url": "https://github.com/int02h/skelly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "accompanist",
+      "summary": "一組 Jetpack Compose 擴充函式庫。",
+      "url": "https://github.com/chrisbanes/accompanist",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "MAD Skills 的 Kotlin 與 Jetpack 系列回顧",
+      "summary": "Google 再度完成一系列 MAD Skills 影片與文章，這次的主題是 Kotlin 與 Jetpack。",
+      "url": "https://android-developers.googleblog.com/2021/01/mad-skills-kotlin-and-jetpack-wrap-up.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "智慧家庭應用程式探索與深層連結",
+      "summary": "應用程式探索與深層連結是兩項容易實作的功能，可協助使用者找到你的 Smart Home Actions，以及相容於 Google Assistant 的智慧裝置。",
+      "url": "https://www.youtube.com/watch?v=Lgvxnq9C6JM&feature=emb_title",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 與 Jetpack API 線上問答",
+      "summary": "Android 開發者關係工程師 Chet Haase 主持這場 MAD Skills 系列直播問答，主題是 Kotlin 與 Jetpack API。",
+      "url": "https://www.youtube.com/watch?v=d-GkmHE8G80",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 4.5 小時開發並上架應用程式",
+      "summary": "Rahul Pandey 透過 20 部系列影片，帶你一步步製作簡單的遊戲應用程式，並上架至 Play 商店。",
+      "url": "https://www.youtube.com/watch?v=ivZN2Ozs5fA&list=PL7NYbSE8uaBCvfw20f0Q6pNSGgiYGLwzI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 192 秒認識 Android Fragment 生命週期",
+      "summary": "Android Fragment 的生命週期很複雜，官方文件更難懂。Vlad Sonkin 用簡單的方式說明，幫助你理解並正確運用。",
+      "url": "https://www.youtube.com/watch?v=fEmS9vEUqTE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin：MAD Skills",
+      "summary": "Android 領域的 Google Developer Expert（GDE）Magda Miu 分享如何用 Kotlin 加快開發速度並提升品質。",
+      "url": "https://www.youtube.com/watch?v=5oMb2fsb7y0",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "number": 721,
+  "date": "2026-04-05",
+  "href": "/issues/issue-721",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Release white-label apps with a single click",
+      "summary": "Shipping white-label apps used to mean repeating the same steps and signing in and out of Google Play Console dozens of times per release. With Runway, ship everything in one place, just once.",
+      "url": "https://www.runway.team/use-case/white-label?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=feb-8-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Koin Annotations with the Koin Compiler Through Unit Tests",
+      "summary": "Tezov shows how to use Koin with the Koin Compiler and annotations to generate the dependency graph, and we validate everything through unit tests.",
+      "url": "https://blog.insert-koin.io/mastering-koin-annotations-with-the-koin-compiler-through-unit-tests-f5d169dad8f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutine bridges: converting any callback-based Android API to suspend functions",
+      "summary": "Jaewoong Eum explains the suspendCoroutine bridge pattern for converting callback-based Android APIs into clean suspend functions.",
+      "url": "https://www.revenuecat.com/blog/engineering/kotlin-coroutine-bridge/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Future of Android Apps with AppFunctions",
+      "summary": "Shreyas Patil explains Android AppFunctions, the new API that exposes app functionality to AI agents and assistants.",
+      "url": "https://blog.shreyaspatil.dev/the-future-of-android-apps-with-appfunctions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Loaders – Mathematical Loading Animations",
+      "summary": "Jorge Castillo shares a set of animated loaders based on mathematics.",
+      "url": "https://composeinternals.com/composeloaders",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Hidden Problem in Jetpack Compose TextField Max Length",
+      "summary": "inDrive.Tech explains how Jetpack Compose's built-in maxLength filter skips programmatic text changes, causing TextField to become completely unusable.",
+      "url": "https://hackernoon.com/a-hidden-problem-in-jetpack-compose-textfield-max-length",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The White Lines: Enforcing Design System Rules with Detekt",
+      "summary": "KMP Bits shows how to write custom Detekt rules that enforce design system constraints like banning hardcoded colors in Compose.",
+      "url": "https://medium.com/@kmpbits/the-white-lines-enforcing-design-system-rules-with-detekt-kmp-bits-835bec7a6efe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "IntelliJ IDEA Introduces New Coroutine Warnings",
+      "summary": "Marcin Moskala walks through new IntelliJ IDEA warnings for common Kotlin coroutines misuses, including awaitAll, currentCoroutineContext, and more.",
+      "url": "https://kt.academy/article/intellij-coroutines-new-warnings",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Implement Drag and Drop in Kotlin Multiplatform",
+      "summary": "Nick Skelton walks through implementing drag and drop in Kotlin Multiplatform with Compose, navigating experimental API documentation gaps.",
+      "url": "https://medium.com/google-developer-experts/how-to-implement-drag-and-drop-in-kotlin-multiplatform-5f00937545de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Biometric Auth in Compose Made Easy: The New Library You Need",
+      "summary": "Nav Singh demonstrates the new biometric-compose library for integrating biometric authentication directly in Jetpack Compose.",
+      "url": "https://medium.com/proandroiddev/biometric-auth-in-compose-made-easy-the-new-library-you-need-29814270506d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Hot Reload on Real Android Devices with Compose HotSwan",
+      "summary": "Jaewoong Eum demonstrates hot-reloading Jetpack Compose UI on real Android devices using Compose HotSwan.",
+      "url": "https://skydoves.medium.com/jetpack-compose-hot-reload-on-real-android-devices-with-compose-hotswan-2f5dfccd55bf",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "wiretapKMP",
+      "summary": "A Kotlin Multiplatform network inspection SDK that intercepts HTTP and WebSocket traffic, mocks API responses, and throttles requests without a proxy.",
+      "url": "https://github.com/skymansandy/wiretapKMP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cascade-editor",
+      "summary": "A native block-based rich text editor for Compose Multiplatform with drag-and-drop, slash commands, and custom block types.",
+      "url": "https://github.com/linreal/cascade-editor",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Media3 1.10 is out",
+      "summary": "Google releases Media3 1.10 with Material 3 Compose playback widgets, a new Player composable, and improved Transformer export speed adjustment.",
+      "url": "http://android-developers.googleblog.com/2026/03/media3-110-is-out.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Increase Guidance and Control over Agent Mode with Android Studio Panda 3",
+      "summary": "Google releases Android Studio Panda 3 with agent skills for custom AI workflows, granular Agent Mode permissions, and updated car development support.",
+      "url": "http://android-developers.googleblog.com/2026/04/Increase-Guidance-and-Control-over-Agent-Mode-with-Android-Studio-Panda-3.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Get your Wear OS apps ready for the 64-bit requirement",
+      "summary": "Google announces a 64-bit native code requirement for Wear OS apps starting September 15, 2026, with guidance on how to prepare.",
+      "url": "http://android-developers.googleblog.com/2026/04/get-your-wear-os-apps-ready-for-64-bit-requirement.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing Gemma 4 in the AICore Developer Preview",
+      "summary": "Google announces Gemma 4 is available via the AICore Developer Preview, the foundation for the next-generation Gemini Nano 4 on-device AI.",
+      "url": "http://android-developers.googleblog.com/2026/04/AI-Core-Developer-Preview.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Gemma 4: The new standard for local agentic intelligence on Android",
+      "summary": "Google announces Gemma 4 for Android, enabling local AI for both Android Studio coding assistance and on-device app development.",
+      "url": "http://android-developers.googleblog.com/2026/04/gemma-4-new-standard-for-local-agentic-intelligence.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio supports Gemma 4: our most capable local model for agentic coding",
+      "summary": "Google announces Gemma 4 is now available in Android Studio for local AI coding assistance, offering privacy and cost efficiency.",
+      "url": "http://android-developers.googleblog.com/2026/04/android-studio-supports-gemma-4-local.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "An update on Android KTX",
+      "summary": "Jake Wharton announces the Android KTX libraries are being retired, as Kotlin extensions have been merged into their respective AndroidX libraries.",
+      "url": "https://jakewharton.com/an-update-on-android-ktx/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to build on-device AI with Gemma 4",
+      "summary": "Android Developers demonstrates building on-device AI experiences in Android apps with the new Gemma 4 model.",
+      "url": "https://www.youtube.com/watch?v=iB5POKmXfWY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building android apps with Gemma 4 for AI coding assistance",
+      "summary": "Android Developers shows how to build AI-powered Android apps using Gemma 4 for local coding assistance.",
+      "url": "https://www.youtube.com/watch?v=4iPn1qRVsNY",
+      "sponsored": false
+    }
+  ]
+}

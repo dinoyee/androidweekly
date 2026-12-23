@@ -1,0 +1,224 @@
+{
+  "number": 522,
+  "date": "2022-06-12",
+  "href": "/issues/issue-522",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Shipping to Production",
+      "summary": "How you ship your code to production in a way that is fast and reliable is what differentiates a powerful team. Gergely Orosz discusses several aspects of how to make this happen.",
+      "url": "https://blog.pragmaticengineer.com/shipping-to-production/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A single place to simplify and speed up mobile releases",
+      "summary": "Release faster and more reliably with Runway. Runway integrates with all of your tools, enabling end-to-end automation and seamless coordination across your team. Try Runway for free today.",
+      "url": "https://www.runway.team/?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=june_12",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bazel build",
+      "summary": "Cesar Valiente teaches how to use the Bazel build system to build your next Android app.",
+      "url": "https://devblogs.microsoft.com/surface-duo/bazel-build/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How not to leak features when using Firebase Remote Config",
+      "summary": "Do you use Firebase Remote Config to enable features across your builds? Bevan Steele shares a tip on how to ensure that users always see the correct features when shifting between various build types.",
+      "url": "https://www.rockandnull.com/firebase-remote-config-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Free Play Store Data Safety Report Generator",
+      "summary": "Privado CLI tool scans your app's code & automatically identifies the data types it collects & the data types you share with SDKs. The tool uses this data to automatically generate a data safety report that you can import directly to your Play Store console. Learn more about our free tool here.",
+      "url": "https://www.privado.ai/data-safety-report?utm_source=paid&utm_medium=email-androidw&utm_campaign=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 13 launch devices will use EROFS for fast, efficient storage",
+      "summary": "Mishaal Rahman shares what EROFS is, and evidence pointing to it becoming mandatory on Android 13 launch devices.",
+      "url": "https://blog.esper.io/android-dessert-bites-25-erofs-in-android-13-47987123/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The State of Navigation in Jetpack Compose",
+      "summary": "Investing in a good navigation framework will help you save tons of migration work afterward. Kaustubh Patange examines a couple of different options.",
+      "url": "https://proandroiddev.com/the-state-of-navigation-in-jetpack-compose-cc13eb6ac3d9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing a custom Design Language System - Part 2",
+      "summary": "In this second article, Ehsan Mehranvari shows how the design system works in action by creating a sample Jetpack Compose application and using the Tiara Elm theme to create a sample screen.",
+      "url": "https://medium.com/volvo-cars-engineering/implementing-a-fully-custom-design-language-system-with-jetpack-compose-part-two-components-4954a8096ec0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Intro to Eithers in Android",
+      "summary": "Eric Donovan shows how powerful Eithers, a class that holds one of two states, can be when building an app.",
+      "url": "https://dev.to/erdo/intro-to-eithers-in-android-2om9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Interoperability with Jetpack Compose",
+      "summary": "Eric Duenes teaches how to use Compose Interoperability in your Android app.",
+      "url": "https://www.raywenderlich.com/31473074-interoperability-with-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Privacy, Platform & Security from Google I/O'22",
+      "summary": "Here are 3 things to know about Android Privacy, Platform & Security from Google I/O'22.",
+      "url": "https://android-developers.googleblog.com/2022/06/privacy-security-google-io-22.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why should you always test Compose performance in release?",
+      "summary": "Ben Trengrove demystifies why your debug apps with Jetpack Compose may be running slower than a release build.",
+      "url": "https://medium.com/androiddevelopers/why-should-you-always-test-compose-performance-in-release-4168dd0f2c71?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Easing in to Easing Curves in Jetpack Compose",
+      "summary": "Rebecca Franks teaches how to create and use custom easing functions in Compose.",
+      "url": "https://medium.com/androiddevelopers/easing-in-to-easing-curves-in-jetpack-compose-d72893eeeb4d?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Smarter Shared Kotlin Flows",
+      "summary": "Christophe Beyls solves an efficiency problem by designing a new Flow operator that will allow SharedFlows to integrate better with the lifecycle.",
+      "url": "https://bladecoder.medium.com/smarter-shared-kotlin-flows-d6b75fc66754?source=rss-54910f05af37------2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TOML + Gradle + project accessors",
+      "summary": "FunkyMuse shows how simple it is to add Gradle version catalogs to your build for centralized version management.",
+      "url": "https://funkymuse.dev/posts/toml-gradle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why Mobile Success Demands Perfect Data",
+      "summary": "Mobile experiences can be impacted by endless combinations of user actions, devices, connectivity, third-party SDKs, location variables, and more. Tracking latency and basic error data is not enough to make informed decisions that maximize your revenue potential. Find out why in this webinar.",
+      "url": "https://go.embrace.io/WBNR-Why-Container-Monitoring-Cant-Fix-Your-Mobile-App_2GET.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-522",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a job post & reach over 70k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer (UK/GER/PL/NL)",
+      "summary": "To enable Android users to use our translation technology, you will be responsible for the graphical interface and for implementing the concepts we develop together with the product team. You will be directly responsible for ensuring that millions of users have access to DeepL.",
+      "url": "https://deepl.recruitee.com/o/android-developer-fmd-uk-nl-ger-or-pl-koln-oder-paderborn",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (Remote work - NZ and APAC)",
+      "summary": "MEGA is looking for a Senior Android Engineer with a deep understanding of the SOLID principles, unit testing, and refactoring, to join our global team.",
+      "url": "https://careers.mega.nz/jobs/1361789-senior-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer (Toronto, ON or Vancouver, BC)",
+      "summary": "Konrad is looking for Android developers of all experience levels to join our mobile team building native apps for the world’s most exciting companies. Our team of 200+ developers is always looking to solve challenging problems, learn, and have fun!",
+      "url": "https://grnh.se/daa0ecad3us",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 13 Beta 3 and Platform Stability",
+      "summary": "Google has released the third Beta of Android 13, taking us into the final phase of our cycle where we’re focusing on polish and performance.",
+      "url": "https://android-developers.googleblog.com/2022/06/android-13-beta-3-platform-stability.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Multiplatform User Survey: Q2 2022",
+      "summary": "Do you use Kotlin Multiplatform in your projects? The Kotlin Multiplatform User Survey is now open.",
+      "url": "https://surveys.jetbrains.com/s3/a3df37f64f8a",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KotlinDL 0.4 Is Out",
+      "summary": "A new version of KotlinDL is available with new models, the experimental high-level Kotlin API for Pose Detection, new layers and preprocessors contributed by the community members, and many other changes.",
+      "url": "https://blog.jetbrains.com/kotlin/2022/06/kotlindl-0-4-is-out-with-pose-detection-api-efficientdet-for-object-detection-and-efficientnet-for-image-recognition/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Full Guide to Lazy Grid in Jetpack Compose",
+      "summary": "Philipp Lackner shows you how to easily implement a lazy loading grid in Jetpack Compose with either a fixed amount of columns or making it adaptive to adapt the columns to the width of the parent.",
+      "url": "https://www.youtube.com/watch?v=UhnTTk3cwc4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Live Edit for Jetpack Compose",
+      "summary": "Takeshi Hagikura shares an experimental Android Studio feature called Live Edit. With Live Edit, changes you make to your composables show up instantaneously on your emulator, physical device, and Compose Preview",
+      "url": "https://www.youtube.com/watch?v=FZPObrAIC6w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Learning Jetpack Compose with Vinay Gaba",
+      "summary": "In this episode, Donn and Kaushik talk to Android GDE Vinay Gaba about learning Jetpack Compose.",
+      "url": "https://fragmentedpodcast.com/episodes/231/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Live Edit",
+      "summary": "In this episode, Chet, Romain and Tor talk with Alan and Esteban from Android Studio about the new \"Live Edit\" feature recently launched at Google I/O in the Electric Eel canary build.",
+      "url": "https://adbackstage.libsyn.com/episode-186-live-edit",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's New in Kotlin 1.7",
+      "summary": "Kotlin 1.7.0 has been released. It unveils the Alpha version of the new Kotlin/JVM K2 compiler, stabilizes language features, and brings performance improvements for the JVM, JS, and Native platforms.",
+      "url": "https://www.youtube.com/watch?v=54WEfLKtCGk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Lazy Layouts in Jetpack Compose",
+      "summary": "Bhavna Thacker covers the basics of different Lazy Layouts in Jetpack Compose and what's new in Jetpack Compose 1.2 Beta.",
+      "url": "https://www.youtube.com/watch?v=EwczVfkajMU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Accessibility testing",
+      "summary": "Here's what to look for when testing for accessibility and summarize the different ways to approach testing",
+      "url": "https://www.youtube.com/watch?v=GRV1kucMqIo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What Happens if You Add `null + null` in Kotlin?",
+      "summary": "Seb ponders about what happens when you add null + null, and why it returns a string!",
+      "url": "https://www.youtube.com/watch?v=wwplVknTza4",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "number": 517,
+  "date": "2022-05-08",
+  "href": "/issues/issue-517",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using MotionLayout in Compose",
+      "summary": "In this blog post, James Shvarts goes over an example of using MotionLayout in Jetpack Compose by animating several widgets in relation to each other.",
+      "url": "https://www.valueof.io/blog/motionlayout-in-compose-motion-scene-json5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build real-time chat in less time with Stream",
+      "summary": "Discover Stream's Android v5 update with enhanced offline storage, deeply customizable UI components, JetpackCompose support moved to stable, and many more awesome features!",
+      "url": "https://getstream.io/chat/sdk/android/?utm_source=AndroidWeekly&utm_medium=Newsletter_Content_Ad&utm_content=Developer&utm_campaign=AndroidWeekly_Apr2022_AndroidChatSDK",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Collections: Maps",
+      "summary": "Dave Leeds' intro to everything about Kotlin Maps.",
+      "url": "https://typealias.com/start/kotlin-maps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reclaim the reactivity of your state management",
+      "summary": "Gabor Varadi considers a different way to implement your MVI reactive state management.",
+      "url": "https://zhuinden.medium.com/reclaim-the-reactivity-of-your-state-management-say-no-to-imperative-mvi-3b23ca6b8537",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Free Play Store Data Safety Report Generator",
+      "summary": "Privado CLI tool scans your app's code & automatically identifies the data types it collects & the data types you share with SDKs. The tool uses this data to automatically generate a data safety report that you can import directly to your Play Store console. Learn more about our free tool here.",
+      "url": "https://www.privado.ai/data-safety-report?utm_source=paid&utm_medium=email-androidw&utm_campaign=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Room presence detection app for Android",
+      "summary": "You probably have Bluetooth devices around your house, so Grzegorz Matyszczak thought why not leverage them to sense what room you're in with this Android implementation.",
+      "url": "https://smartification.dev/room-presence-detection-app-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hack to save time when working with Jetpack Compose",
+      "summary": "Vinay Gaba shares an Android Studio configuration that can help save you a lot of time in the long run when writing Compose code.",
+      "url": "https://www.jetpackcompose.app/articles/productivity-hack-to-save-tens-of-engineering-hours-when-working-with-Jetpack-Compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow: The easy way to deal with local and remote data",
+      "summary": "Florent Blot illustrates a simple way to deal with local and remote data using Kotlin Flows.",
+      "url": "https://proandroiddev.com/kotlin-flow-the-easy-way-to-deal-with-local-and-remote-data-fbcbc67eb7a5?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Downloadable fonts with Jetpack Compose",
+      "summary": "Pankaj Rai describes how the upcoming Compose 1.2.0 will support downloadable fonts, similar to what's already available for Android Views.",
+      "url": "https://proandroiddev.com/downloadable-fonts-with-jetpack-compose-561c6301b919?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "CI/CD Pipeline for Flavoured Android Apps using Fastlane and Github Actions",
+      "summary": "In this article, Kashif Mehmood automates a tedious workflow using Fastlane to build and share apks/aabs to Firebase App Distribution.",
+      "url": "https://blog.kotlin-academy.com/ci-cd-pipeline-for-flavoured-android-apps-using-fastlane-and-github-actions-2362253a7f8?source=rss----e57b304801ef---4&gi=6053f7688cf9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "EventListener is Like Logging, But Good",
+      "summary": "Jesse Wilson considers defining an event listener to make your systems observable. It’s a lot of power in a simple pattern.",
+      "url": "https://publicobject.com/2022/05/01/eventlisteners-are-good/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Accessibility in a dual-screen application",
+      "summary": "Bianca Miron dives into how to enhance accessibility for View-based layouts, especially on dual-screen devices.",
+      "url": "https://devblogs.microsoft.com/surface-duo/accessibility-dual-screen/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Spring 2022 Compose Hackathon Series",
+      "summary": "Zach Klippenstein writes daily about the work he's doing for the Compose team's internal hack week, where he's expanding Compose’s text editing APIs to be more flexible.",
+      "url": "https://dev.to/zachklipp/series/17970",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing Kotlin coroutines on Android",
+      "summary": "Google has released a new Kotlin coroutines testing guide. In this guide, you'll learn how to use the testing APIs new in kotlinx.coroutines.test 1.6, as well as the best practices you'll need to test your Android code.",
+      "url": "https://developer.android.com/kotlin/coroutines/test",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to use Kotlin Multiplatform ViewModel in SwiftUI and Jetpack Compose",
+      "summary": "Aleksey Mikhailov shares a simple example of how you can build a ViewModel from common code and use with Jetpack Compose and SwiftUI",
+      "url": "https://medium.com/icerock/how-to-use-kotlin-multiplatform-viewmodel-in-swiftui-and-jetpack-compose-8158e98c091d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How the Android Framework Actually Triggers ANRs",
+      "summary": "ANRs happen for way more reasons than just blocking the main thread for 5 seconds. Join this webinar for a deep dive into the Android internals for ANRs, including how they are monitored, processed, and triggered. You'll also learn about different approaches to detecting ANRs in production.",
+      "url": "https://go.embrace.io/WBNR-How-the-Android-Framework-Monitors-Processes-and-Triggers-ANRs_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-5-8",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a job post & reach over 70k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Roboto … But Make It Flex",
+      "summary": "Google’s most popular font gets customizable with the launch of Roboto Flex",
+      "url": "https://material.io/blog/roboto-flex",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer (Toronto or Vancouver)",
+      "summary": "Konrad is looking for Android developers of all experience levels to join our mobile team building native apps for the world’s most exciting companies. Our team of 200+ developers is always looking to solve challenging problems, learn, and have fun!",
+      "url": "https://grnh.se/3e62bee73us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (United States, Remote)",
+      "summary": "We are looking for a talented Android Software Engineer to join our team of 10 Android engineers. Doximity is based in San Francisco, CA, but our entire Android team is remote! We embrace remote work life, using industry standard tools to collaborate.",
+      "url": "https://grnh.se/3bc1bcab1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (Remote)",
+      "summary": "Fabulous is looking for a Senior Android Developer who wants to see their code used by millions of people around the world.",
+      "url": "https://apply.workable.com/fabulousco/j/D5C26AAF24/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeCG",
+      "summary": "Compose computer graphics playground",
+      "url": "https://github.com/Jaseemakhtar/ComposeCG",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PowerSpinner",
+      "summary": "A lightweight dropdown popup spinner, fully customizable with an arrow and animations for Android.",
+      "url": "https://github.com/skydoves/PowerSpinner",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Learn Android with Jetpack Compose (no programming experience needed!)",
+      "summary": "Google has released the first two units of Android Basics with Compose",
+      "url": "https://android-developers.googleblog.com/2022/05/new-android-basics-with-compose-course.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "eBay gets a 4.7 Google Play rating with tablet optimization",
+      "summary": "Matthew Mossman, Android engineer for eBay, shares how he and his team optimized the eBay app for large screens and discusses the impact they saw in their customer’s engagement and experience on the tablets",
+      "url": "https://www.youtube.com/watch?v=8gGXwOxHQjk",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.7.0-Beta Released",
+      "summary": "The first preview of the 1.7.0 release is out. Introducing Kotlin 1.7.0-Beta!",
+      "url": "https://blog.jetbrains.com/kotlin/2022/05/kotlin-1-7-0-beta/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Destructuring Declarations",
+      "summary": "Sebastian shows how with destructuring declarations in Kotlin, you can create multiple variables from a single object, all at once.",
+      "url": "https://www.youtube.com/watch?v=zu1PUAvk_Lw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Top 5 Android Developer Interview Tips",
+      "summary": "Bhavna Thacker covers Top 5 Android Developer Interview Tips that helps a developer to prepare and shine in an Interview.",
+      "url": "https://www.youtube.com/watch?v=L54iK_RhXJM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Sentry SDK with Manoel Aranda Neto and Roman Zavarnitsyn",
+      "summary": "Nicola Corti is back to talking about Monitoring, Profiling and Instrumentation with folks from the Sentry SDK.",
+      "url": "https://thebakery.dev/33/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Play Store",
+      "summary": "In this episode hear from Jon and Andrew of the Play team about the Play Store app.",
+      "url": "https://adbackstage.libsyn.com/episode-185-play-store",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gradle for Beginners",
+      "summary": "Philipp Lackner covers the core concepts of Android Gradle. That includes different build types (debug, release, etc.), product flavors and their use, build variants, and how to make use of different source sets.",
+      "url": "https://www.youtube.com/watch?v=o0M4f5djJTQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Worldwide April 2022",
+      "summary": "Playlist of all the latest new presentations released in April!",
+      "url": "https://www.youtube.com/playlist?list=PLjQD4n5Df70H_R71pIJG997WrlZw7_rF4",
+      "sponsored": false
+    }
+  ]
+}

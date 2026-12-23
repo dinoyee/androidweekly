@@ -1,0 +1,154 @@
+{
+  "number": 161,
+  "date": "2015-07-12",
+  "href": "/issues/issue-161",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Spock，哈囉！",
+      "summary": "寫出好的測試既困難又耗時，也容易讓人摸不著頭緒。Giulio Petek 分享他的應對方法。",
+      "url": "https://gi-lo.github.io/testing/android/2015/07/06/spock-ahoi/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上使用 Java 8 Stream",
+      "summary": "介紹如何在 Android 上使用 Java 8 資料串流。",
+      "url": "https://medium.com/@nicopasso/java-8-stream-on-android-c629e4237d5f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在具備 null 安全性的模型中使用 Drawable",
+      "summary": "本文介紹一種在模型物件中儲存圖片參照的方法：採用 DrawableSource 模式，遵循「絕不回傳 null」的原則。",
+      "url": "http://blog.gouline.net/2015/07/06/drawables-in-null-safe-models/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 技巧 #3：調整任務執行順序",
+      "summary": "本文深入探討如何在 Gradle 指令碼中改變任務的執行順序。",
+      "url": "http://trickyandroid.com/gradle-tip-3-tasks-ordering/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Design Support Library（IV）：可收合的工具列版面配置",
+      "summary": "Design Support Library 的一大特色是只要簡單設定 XML，就能做出生動的介面動畫。不必寫程式碼，也不必細部控制捲動行為。",
+      "url": "http://antonioleiva.com/collapsing-toolbar-layout/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發第一個 Android 應用程式前，我希望知道的 6 件事",
+      "summary": "作者整理自己開發第一個 Android 應用程式時犯過的錯，列出初次開發時值得留意的事項。",
+      "url": "http://www.philosophicalhacker.com/2015/07/09/6-things-i-wish-i-knew-before-i-wrote-my-first-android-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Design Library（第 5 篇）",
+      "summary": "Mark Allison 改寫 Material 系列中的 RSS Reader 應用程式，充分運用新的 Design Support Library。本篇檢視新元件在舊版 Android 上的表現。",
+      "url": "https://blog.stylingandroid.com/design-library-part-5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MVPR：彈性且易於測試的 Android 架構（第 1 篇）",
+      "summary": "Presenter 與 Activity 常同時負責將資料繫結至 View，以及回應使用者的輸入與操作。這違反單一職責原則，也容易讓兩者變得臃腫。",
+      "url": "http://www.philosophicalhacker.com/2015/07/07/mvpr-a-flexible-testable-architecture-for-android-pt-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "研討會：保護應用程式與使用者",
+      "summary": "幾乎每週都有應用程式外洩資料或遭受攻擊的報導。CommonsWare 將於 9 月 30 日在紐約市舉辦研討會，探討如何保護應用程式與使用者，涵蓋 Android M 權限系統、磁碟資料加密、簽章驗證、SSL、裝置管理 API 等主題。",
+      "url": "http://www.eventbrite.com/e/advanced-android-securing-your-apps-and-your-users-tickets-17379844583?aff=aw1",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "讓企業主動找你，省去逐家投履歷的工夫！",
+      "summary": "在 Hired Marketplace 上，1 週內就能收到來自美國與英國頂尖科技公司的 5 份以上聘用邀約。想了解更多？今天就到 Hired 看看！",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-q2_15-androidweeklyspons",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Netflix 徵資深 Android 工程師",
+      "summary": "Netflix 是適合開發者工作的好地方。獨特的文化與價值觀讓我們得以改變全球觀眾看電視的方式，2016 年將再拓展至 150 個國家。我們的 Android 應用程式廣受好評，每天有數百萬人使用。歡迎加入！",
+      "url": "https://jobs.netflix.com/jobs/2461/apply",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工匠",
+      "summary": "Novoda 是充滿活力的應用程式開發公司，在倫敦、利物浦、柏林與紐約市都有據點。如果你對 Android 裝置互連的未來充滿熱情，歡迎聯絡我們。",
+      "url": "http://surl.novoda.com/hiring",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TourGuide",
+      "summary": "TourGuide 是 Android 函式庫，可輕鬆加入指示標記、覆蓋層與提示框，引導使用者操作應用程式。",
+      "url": "https://github.com/worker8/TourGuide",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ProcessPhoenix",
+      "summary": "Process Phoenix 讓你輕鬆重新啟動應用程式的處理程序。僅適用於偵錯版本需要根本性狀態變更的情況，例如從預備環境切換到正式環境。",
+      "url": "https://github.com/JakeWharton/ProcessPhoenix",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Mortar-architect",
+      "summary": "Mortar Architect 搭配 Mortar 採用 MVP 模式，提供彈性的堆疊來切換與顯示 View，並管理對應的 Presenter。",
+      "url": "https://github.com/lukaspili/mortar-architect",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ThreeTenABP",
+      "summary": "Java 8 以 java.time.* 套件納入 JSR-310，可全面取代 Java 與 Android 中老舊的 Date 與 Calendar API。這個函式庫讓移植至 Java 6 的 JSR-310 更容易在 Android 上使用。",
+      "url": "https://github.com/JakeWharton/ThreeTenABP",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "M Developer Preview 首度更新",
+      "summary": "Google 已發布 M Developer Preview 更新，依據開發者的回饋修正問題並調整功能。",
+      "url": "http://android-developers.blogspot.com/2015/07/m-developer-preview-gets-its-first.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Giffify：輕鬆將影片轉成最佳化 GIF",
+      "summary": "Sebastiano Poggi 寫了一小段 gist，可將裝置的螢幕錄影轉成 GIF，用於 PR、網頁等場合。",
+      "url": "https://gist.github.com/rock3r/a923a79e8d8a850911aa",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "輕鬆檢視 Android 上的 SQLite 資料庫",
+      "summary": "這個簡短的 shell 指令碼會將裝置上的資料庫複製到本機檔案系統，再用 SQLiteBrowser 開啟，方便你快速檢視資料表。",
+      "url": "http://beust.com/weblog/2015/07/09/easily-inspect-your-sqlite-database-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 推出 Android NDK 支援預覽版",
+      "summary": "Android Tools 團隊已在 Canary 管道發布 Android Studio 1.3 RC 1，提供 Android NDK C/C++ 支援的預覽功能！",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudiowithandroidndkpreviewsupportavailable",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "用 RxJava 進行 Android 反應式程式設計",
+      "summary": "Ivan Morgillo 在 droidconDE 2015 的演講從反應式程式設計與觀察者模式的基礎概念談起，搭配程式碼範例與實際應用程式，帶你掌握 RxJava 的核心功能。",
+      "url": "https://www.youtube.com/watch?v=JCLZ55M2gVo",
+      "sponsored": false
+    }
+  ]
+}

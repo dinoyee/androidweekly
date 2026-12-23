@@ -1,0 +1,203 @@
+{
+  "number": 593,
+  "date": "2023-10-22",
+  "href": "/issues/issue-593",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Benchmark 1.2.0 有哪些更新？",
+      "summary": "Ben Weiss 整理這次重大版本的所有變更，包括正式穩定的 Baseline Profiles、新的基準測試模式與完整追蹤功能等。",
+      "url": "https://medium.com/androiddevelopers/whats-new-in-jetpack-benchmark-1-2-0-82da5092fc43",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓行動應用程式發版更順利、更快、更輕鬆",
+      "summary": "發版週第 1 步，開啟 12 個瀏覽器分頁。第 2 步，再開 12 個。有了 Runway，就能省下這些麻煩。本週若會參加 Droidcon NYC，歡迎到攤位看現場示範，也可以點選這則廣告前往官網。",
+      "url": "https://www.runway.team/features/build-distro?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=june_25_23",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓以 View 為基礎的函式庫支援 Compose",
+      "summary": "Chris Arriola 說明如何從 Compose 的角度思考 View API，並在 Compose 中封裝既有的 View 函式庫。",
+      "url": "https://medium.com/androiddevelopers/adopt-compose-for-view-based-libraries-8db5badf1afc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中自訂對話方塊動畫",
+      "summary": "sinasamaki 示範如何使用 AnimatedVisibility 等 Jetpack Compose 動畫元件，製作自訂對話方塊動畫。",
+      "url": "https://www.sinasamaki.com/custom-dialog-animation-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Instabug 除錯，提升應用程式商店評價",
+      "summary": "自動收集應用程式評論、重播相關使用工作階段，並比較各版本的評分。Instabug 會自動找出評論對應的工作階段，讓你直接透過重播找出問題。用 Instabug 整合平台提升應用程式品質，讓使用者更滿意。點此了解更多。",
+      "url": "https://www.instabug.com/product/app-ratings-reviews?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q323-october",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin Annotations 1.3.0 為 Kotlin 開發者帶來哪些改進？",
+      "summary": "Arnaud Giuliani 介紹隨 Koin 3.5 推出的 Koin Annotations 1.3 有哪些變更。",
+      "url": "https://blog.cloud-inject.io/koin-annotations-1.3.0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 中設定 KSP",
+      "summary": "Pavel Lahoda 示範如何在 Kotlin Multiplatform 專案中設定 KSP。",
+      "url": "https://medium.com/@actiwerks/setting-up-kotlin-multiplatform-with-ksp-7f598b1681bf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 反射：方法與屬性參照",
+      "summary": "Marcin Moskała 以一整章介紹 Kotlin 反射的各個面向。",
+      "url": "https://kt.academy/article/ak-reflection",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 13 中自訂返回操作",
+      "summary": "Aayush Chaudhary 深入探討 Google 淘汰 onBackPressed() 函式的原因，以及開發者需要做哪些調整。",
+      "url": "https://proandroiddev.com/adapt-your-android-app-embrace-custom-back-press-handling-in-android-13-050e6374b24e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 的 TextField 中編輯金額",
+      "summary": "Damian Petla 示範如何製作 TextField，依使用者裝置的貨幣格式顯示價格。",
+      "url": "https://proandroiddev.com/editing-currency-textfields-in-jetpack-compose-b7074b4682ea",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Gradle BOM 管理依賴項目",
+      "summary": "Donovan LaDuke 解釋 Maven Bill of Materials（BOM），以及如何用它簡化 Gradle 建置中依賴項目的引用方式。",
+      "url": "https://dladukedev.com/articles/016_gradle_bom/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在舊有程式碼中使用依賴注入",
+      "summary": "Paul Blundell 說明如何使用 Dagger 與 Hilt，為 Android 既有的單例物件，或任何不符合目前 Android 架構的類別注入依賴。",
+      "url": "https://blog.blundellapps.co.uk/dependency-injection-in-legacy-code/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不習慣 Logger.i()？自訂 Kermit Logger 吧！",
+      "summary": "Jigar Brahmbhatt 示範如何自訂 Kermit Logger，讓 Kotlin Multiplatform 的日誌記錄方式更符合你的習慣。",
+      "url": "https://touchlab.co/kermit-custom-logger",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "螢幕截圖測試也是手動測試",
+      "summary": "Ryan Harter 探討為何螢幕截圖測試很適合找出畫面變化，以及逐一人工確認這些變化的負擔。",
+      "url": "https://ryanharter.com/blog/2023/10/screenshot-tests-are-manual-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 14 為開發者帶來哪些更新？",
+      "summary": "Android 14 已推出，Kirill Rozov 盤點影響多數應用程式開發者的重要變更。",
+      "url": "https://proandroiddev.com/whats-new-in-android-14-1e5d7d8b3482",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "resaca",
+      "summary": "Android 函式庫，可將 ViewModel 的作用域限定在單一 Composable，並在設定變更或畫面導覽後保留該 ViewModel。",
+      "url": "https://github.com/sebaslogen/resaca",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeDialogs",
+      "summary": "適用於 Android 的 Compose 對話方塊，採用 M3 設計，提供對話方塊與底部面板兩種樣式，方便擴充。",
+      "url": "https://github.com/MFlisar/ComposeDialogs",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeDebugDrawer",
+      "summary": "適用於 Android 的 Compose 除錯抽屜，採用 M3 設計，方便擴充。",
+      "url": "https://github.com/MFlisar/ComposeDebugDrawer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Ackpine",
+      "summary": "提供一致 API 的函式庫，可用來在 Android 裝置上安裝與解除安裝應用程式。",
+      "url": "https://github.com/solrudev/Ackpine",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在地圖中使用 Jetpack Compose",
+      "summary": "Darryl Bayliss 在 Londroid 的演講，介紹 Jetpack Compose for Maps。",
+      "url": "https://www.youtube.com/watch?v=FSpP5DfwO8g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中實作雙指縮放手勢",
+      "summary": "Philipp Lackner 示範如何在 Android Studio 中，為任意 Composable 加入雙指縮放與旋轉手勢。",
+      "url": "https://www.youtube.com/watch?v=3CjOyoqi_PQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 變異測試入門",
+      "summary": "Charfaoui Younes 介紹變異測試的概念，以及如何在 Kotlin 中應用。",
+      "url": "https://www.youtube.com/watch?v=2CtXeCxGOAQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Snapchat 用 Camera2 Extensions 將相機功能整合速度提升 50%",
+      "summary": "Snapchat 與 Google 合作，透過 Camera2 Extensions API 在 Pixel 裝置上實作夜間模式、點按對焦與變焦功能。",
+      "url": "https://www.youtube.com/watch?v=d8YDBy-BhOo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Reddit 用 Jetpack Compose 重寫功能，程式碼減少 44%",
+      "summary": "資深工程經理 Laurie Darcey 與首席工程師 Eric Kuck 分享 Reddit 如何在設計系統與多項功能中採用 Jetpack Compose。",
+      "url": "https://www.youtube.com/watch?v=Hb5vWCwPmfE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Threads 僅花 5 個月打造，90% 的 UI 採用 Compose",
+      "summary": "Threads 軟體工程師 Richard Zadorozny 分享團隊採用 Compose 的歷程、喜歡它的原因，以及它如何讓新應用程式更快、更輕鬆地上線。",
+      "url": "https://www.youtube.com/watch?v=8PAZw0xhhEQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dave Burke 作客 #TheAndroidShow",
+      "summary": "Rebecca Gutteridge 邀請 Android 工程副總裁 Dave Burke 一同聊 Android 14 的最新進展，涵蓋生成式 AI、軟體效能等主題。",
+      "url": "https://www.youtube.com/watch?v=dQekoBZDEQY",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "用 Clarity Doc 釐清想法",
+      "summary": "Donn Felker 介紹「Clarity Doc」這種帶著明確目的的寫作方式，幫助你釐清自己對棘手議題的想法、觀點與感受。",
+      "url": "https://www.donnfelker.com/the-clarity-doc/",
+      "sponsored": false
+    }
+  ]
+}

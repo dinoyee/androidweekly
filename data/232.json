@@ -1,0 +1,196 @@
+{
+  "number": 232,
+  "date": "2016-11-20",
+  "href": "/issues/issue-232",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 如何成為我們開發 Android 的主要語言",
+      "summary": "幾個月前，一個團隊決定嘗試新做法，完全使用 JetBrains 推出的新程式語言 Kotlin 開發一款商用應用程式。",
+      "url": "https://medium.com/uptech-team/how-kotlin-became-our-primary-language-for-android-3af7fd6a994c#.1duxtd2ic",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "結合 Retrofit 2 與生命週期的 Android MVVM 架構",
+      "summary": "本文以結合 Retrofit 的 MVVM 架構示範 RxJava 2 的實際用法，並說明如何讓網路請求配合 View 的生命週期，改善應用程式效能。",
+      "url": "https://medium.com/@manuelvicnt/rxjava2-android-mvvm-lifecycle-app-structure-with-retrofit-2-cf903849f49e#.plfjqv4r8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "技術演講：你也有值得分享的事！",
+      "summary": "Florina Muntenescu 鼓勵每個人分享自己的知識。",
+      "url": "https://medium.com/upday-devs/tech-talks-you-do-have-something-to-say-a1a0ae23fa0#.au9ls5ugv",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 碎片化的真實案例：感測器",
+      "summary": "Pablo Guardiola 簡介 Android 感測器的用法，分析感測器在電池最佳化模式下的行為，並分享解決碎片化問題的技巧。",
+      "url": "http://pguardiola.com/blog/darealfragmentation-sensors/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "簡單的 Android 單元測試",
+      "summary": "介紹如何為 Android 應用程式撰寫簡單的單元測試。",
+      "url": "https://stfalcon.com/en/blog/post/simple-unit-tests-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reductor：Android 版 Redux，第 2 部分",
+      "summary": "第 1 部分介紹了 Reductor，以及如何用純函式描述狀態轉換。這一篇接著示範如何組合這些函式。",
+      "url": "https://yarikx.github.io/Reductor-composition/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 程序終止，對應用程式有多大影響？",
+      "summary": "Daniel Novak 提醒開發者，應用程式必須妥善處理程序遭終止的情況。",
+      "url": "https://medium.com/inloop/android-process-kill-and-the-big-implications-for-your-app-1ecbed4921cb#.iipoq2fne",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Anko 讓版面配置快 400%",
+      "summary": "Simon Vergauwen 示範用 Kotlin 程式碼撰寫的 Anko 版面配置，速度如何大幅超越 XML 版面配置。",
+      "url": "https://medium.com/@vergauwen.simon/400-faster-layouts-with-anko-da17f32c45dd#.ehmantke1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android Job 和 Dagger 處理背景工作",
+      "summary": "Evernote 開源了 Android Job，為執行背景工作的各種方式提供統一介面。Annyce Davis 透過多個範例深入介紹這個函式庫。",
+      "url": "http://www.adavis.info/2016/11/background-work-with-android-job-and.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "VectorDrawable PNG",
+      "summary": "Mark Allison 最近又遇到 VectorDrawable 繪製結果不如預期的問題，這篇文章探討幾個容易踩到的陷阱。",
+      "url": "https://blog.stylingandroid.com/vectordrawable-png/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "FlowUp：行動應用程式效能監控平台",
+      "summary": "FlowUp 能即時監控行動應用程式效能，分析每秒影格數、頻寬、記憶體與 CPU 用量、磁碟使用量等關鍵指標，幫你找出具體做法，大幅改善效能。",
+      "url": "http://flowup.io/?utm_source=android%20weekly%20232&utm_medium=email&utm_campaign=android_weekly_introducing",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "世界充滿變數，工作可以更有把握：試試 Hired",
+      "summary": "歡迎來到由企業主動找你的 21 世紀。告別緊迫盯人的獵才顧問、石沉大海的履歷和不合適的公司。試試 Hired。",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=q4-16-world-is-uncertain",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章",
+      "summary": "你的服務或產品能協助 Android 開發者處理日常工作嗎？在 Android Weekly 刊登贊助文章，就能觸及全球超過 48500 位 Android 開發者！",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Daniel Zeller 的 Depth Library",
+      "summary": "這款應用程式為設計師與開發者展示 Depth Library 的功能。",
+      "url": "https://www.androidexperiments.com/experiment/depth-library",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "軟體工程主管／資深軟體工程師",
+      "summary": "Magic Leap 匯集電影、機器人、視覺化、軟體、運算及使用者體驗等領域的創意人才與專家。團隊快速成長中，正招募各類軟體工程人才加入 Application 與 Application Framework 團隊。",
+      "url": "https://www.magicleap.com/#/job-post/482566",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new/#new_job",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Crescento",
+      "summary": "這個 Android 函式庫可在 ImageView 和 RelativeLayout 的底部加上曲線。",
+      "url": "https://github.com/developer-shivam/crescento/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LongPressPopup",
+      "summary": "這個函式庫可實作類似 Instagram 的長按查看詳情功能，彈出視窗內可放入各種 View。",
+      "url": "https://github.com/RiccardoMoro/LongPressPopup",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RMSwitch",
+      "summary": "簡單且可自訂的開關元件，支援兩種或三種狀態。",
+      "url": "https://github.com/RiccardoMoro/RMSwitch",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Depth-LIB-Android",
+      "summary": "這個函式庫可為 View 加入深度與厚度。",
+      "url": "https://github.com/danielzeller/Depth-LIB-Android-",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ConstraintLayout beta 4 已推出",
+      "summary": "Google 發布 ConstraintLayout beta 4，修正了參考線定位及使用 include 標籤時的幾個問題，也進一步改善效能。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/constraintlayoutbeta4isnowavailable",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Night in London 活動錄影（Kotlin Blog）",
+      "summary": "Kotlin Night in London 於 2016 年 10 月 12 日舉行，現在可以線上觀看活動錄影。",
+      "url": "https://blog.jetbrains.com/kotlin/2016/11/kotlin-night-in-london-recordings/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "給 SQL 開發者的 Firebase Database 入門",
+      "summary": "跟著 Firebase 團隊的 David East，透過八集系列內容，從 SQL 開發者的角度認識 Firebase Database。",
+      "url": "https://www.youtube.com/watch?v=SfenWGeHarE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從範例學 Rx",
+      "summary": "透過 RxJava 掌握反應式程式設計概念，最簡單的方法就是看範例。Kaushik Gopal 在這場演講中只用 3 個範例來說明。",
+      "url": "https://vimeo.com/190922794",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Mockito：什麼是好的單元測試？",
+      "summary": "這堂課介紹好的單元測試應具備哪些特性。",
+      "url": "https://caster.io/lessons/mockito-what-makes-a-good-unit-test/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "精通 RecyclerView",
+      "summary": "Yigit Boyar 在這場 360AnDev 演講中探討 RecyclerView 的整體架構，包括運作方式、設計時優先考量的事項，以及如何充分發揮它的功能。",
+      "url": "https://realm.io/news/360andev-yigit-boyar-pro-recyclerview-android-ui-java/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Mike Nakhimovich",
+      "summary": "Mike Nakhimovich 介紹 Dagger 2 的作用域，也分享他在專案貢獻者的技術演講中學到的新改進，包括 @Reusable 和靜態 @Provides 方法。",
+      "url": "https://www.youtube.com/watch?v=KwRXQ6nT7jQ&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

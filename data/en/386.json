@@ -1,0 +1,189 @@
+{
+  "number": 386,
+  "date": "2019-11-03",
+  "href": "/issues/issue-386",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Operator fusion in RxJava 2",
+      "summary": "In order to minimize overhead in RxJava, there are a number of optimizations, which are called “operator fusion”. Vasya Drobushkov talks about them in this article.",
+      "url": "https://proandroiddev.com/operator-fusion-in-rxjava-2-dcd6612cffae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "BottomNavigationView: Animating Icons",
+      "summary": "Animated icons in a BottomNavigationView control from Material Components can be tricky to get working. In this article, Mark Allison looks at some tricks for getting them to play nicely.",
+      "url": "https://blog.stylingandroid.com/bottomnavigationview-animating-icons/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why the top apps rely on Instabug over Crashlytics",
+      "summary": "Instabug helps you identify and resolve severe crashes quickly. You can retrace in-app events and know exactly which line of code caused the crash along with environment details, network logs, repro steps, and the session profiler. See more detailed features comparison and try Instabug for free here.",
+      "url": "https://instabug.com/crashlytics-alternative?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-november",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Better Android Instrumentation Testing with Gordon",
+      "summary": "Joshua Schriever introduces Gordon, an instrumentation test runner designed for speed, simplicity, and reliability, so you can plug it in and never worry about flaky UI tests again.",
+      "url": "https://proandroiddev.com/gordon-android-testing-49a5448317aa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bitrise - CI / CD for your Android apps",
+      "summary": "Bitrise is the place to go for your Android apps. Build amazing apps in Java, Kotlin, or whatever framework you prefer, and use Bitrise to automate your Android integration, build, test and deploy processes quickly and easily. Connect your repo and let us handle the rest. Sign up for a free trial!",
+      "url": "https://www.bitrise.io/features/android-features/?utm_source=newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweekly03112019",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scoped Storage Stories: DocumentFile",
+      "summary": "Android 10 is greatly restricting access to external storage via filesystem APIs. Instead, we need to use other APIs to work with content. In this third post, Mark Murphy explores how to work with those alternatives, starting with the Storage Access Framework (SAF).",
+      "url": "https://commonsware.com/blog/2019/11/02/scoped-storage-stories-documentfile.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animate image rotation like a PRO",
+      "summary": "Roi Bareket shares a quick tip for animating your image rotation UI.",
+      "url": "https://medium.com/@roibareket_1961/animate-image-rotation-like-a-pro-c08d2bd986c6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Oh Sh*t : There is no time to test",
+      "summary": "Writing a test is easy, ensuring your project is tested, is hard. Paul Blundell is here to advocate for end-to-end testing, to make controversy mainstream and hopefully convince you to join the cause.",
+      "url": "https://blog.novoda.com/no-time-to-test/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Resolving View Attributes on Android",
+      "summary": "Ataul Munim describes how maintaining a consistent design language in our apps is easier if we rely on app-wide theming as much as possible, and customize views only when necessary.",
+      "url": "https://ataulm.github.io/2019/10/28/resolving-view-attributes.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modernizing our Android build system: Part II, the execution",
+      "summary": "David Chang describes how he and his team moved from a custom build system to a more standard Gradle-based one.",
+      "url": "https://blogs.dropbox.com/tech/2019/10/modernizing-our-android-build-system-part-ii-the-execution/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Jetpack Compose: Text",
+      "summary": "Within Android Studio 4.0 Canary 1 we can start exploring Jetpack compose, a new way to build the UI for your android applications in a declarative manner. In this post, Joe Birch starts by looking at the Text component.",
+      "url": "https://joebirch.co/2019/10/30/exploring-jetpack-compose-text/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "D8 Optimizations",
+      "summary": "Jake Wharton describes how D8 can also perform some simple optimizations.",
+      "url": "https://jakewharton.com/d8-optimizations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Closer Look At Moshi 1.9",
+      "summary": "Zac Sweers announces that Moshi 1.9 is here! It's been in the oven for a year and this post takes a closer look at its changes.",
+      "url": "https://www.zacsweers.dev/a-closer-look-at-moshi-1-9/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Multiple Fragment backstacks on Android",
+      "summary": "TJ demonstrates some more complex navigation that's possible with Fragments and FragmentManager, and implements this in relatively simple patterns.",
+      "url": "https://proandroiddev.com/simplifying-the-fragmentmanager-api-multiple-fragment-backstacks-on-android-9b64ddb0d654",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Beyond Gson — Evaluating JSON Parsers for Android & Kotlin",
+      "summary": "Rob Pridham does some benchmarking of several JSON parsing libraries: Jackson, Gson, kotlinx.serialization and Moshi.",
+      "url": "https://medium.com/@robpridham/beyond-gson-evaluating-json-parsers-for-android-kotlin-e7aa4bcc413e",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "The Obvious UI is Often the Best UI",
+      "summary": "Susanna Zaraysky encourages to design clear interactions instead of clever ones, and users will follow.",
+      "url": "https://medium.com/google-design/the-obvious-ui-is-often-the-best-ui-7a25597d79fd",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android developer",
+      "summary": "Do you care about really high quality in code but also think it's important that the things you build are based on actual user needs and the user experience? Then Daresay is the right company for you!",
+      "url": "https://daresay.co/job/android-developer-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin Developer",
+      "summary": "Join X-Team, the most energizing community for developers, and work with the world's leading brands on long-term, full-time teams. From anywhere.",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Enterprise Android Engineer",
+      "summary": "Symphony is searching for a motivated, highly productive, team-oriented Senior Software Engineer to join our Mobile engineering team. The role is based in Sophia Antipolis, France. The team develops and maintains our core product, an enterprise ready secure collaboration tool.",
+      "url": "https://symphony.com/company/apply/?gh_jid=1723213&gh_src=a225768f1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "StringPacks",
+      "summary": "Extracts localized strings from an Android app and stores it in a much more efficient format.",
+      "url": "https://github.com/WhatsApp/StringPacks",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "moshi-sealed",
+      "summary": "Reflective and code gen implementations for serializing Kotlin sealed classes via Moshi polymorphic adapters",
+      "url": "https://github.com/ZacSweers/moshi-sealed",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Croppy",
+      "summary": "A modern image cropping library for Android",
+      "url": "https://github.com/lyrebirdstudio/Croppy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Gordon",
+      "summary": "Gordon is an Android instrumentation test runner designed for speed, simplicity, and reliability",
+      "url": "https://github.com/Banno/Gordon",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "New Analytics updates in Actions on Google Console",
+      "summary": "In this blog post, Mandy Chan dives into 3 improvements that the Actions on Google Console team has made to give you more insight into how your Action is being used.",
+      "url": "https://medium.com/google-developers/actions-on-google-console-analytics-updates-1132a593bff9",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "One Biometric API Over all Android",
+      "summary": "With the launch of Android 10 (API level 29), developers can now use the Biometric API, part of the AndroidX Biometric Library, for all their on-device user authentication needs.",
+      "url": "https://android-developers.googleblog.com/2019/10/one-biometric-api-over-all-android.html",
+      "sponsored": false
+    }
+  ]
+}

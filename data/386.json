@@ -1,0 +1,189 @@
+{
+  "number": 386,
+  "date": "2019-11-03",
+  "href": "/issues/issue-386",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 2 的運算子融合",
+      "summary": "RxJava 透過一系列稱為「運算子融合」的最佳化技術，盡量降低執行開銷。Vasya Drobushkov 介紹這些技術的運作方式。",
+      "url": "https://proandroiddev.com/operator-fusion-in-rxjava-2-dcd6612cffae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 BottomNavigationView 的圖示動起來",
+      "summary": "要讓 Material Components 的 BottomNavigationView 正確播放圖示動畫並不容易。Mark Allison 分享幾個讓動畫順利運作的技巧。",
+      "url": "https://blog.stylingandroid.com/bottomnavigationview-animating-icons/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "熱門 App 為何選擇 Instabug 而非 Crashlytics",
+      "summary": "Instabug 幫你快速找出並解決嚴重的閃退問題。你可以回溯 App 內的事件，精確找出造成閃退的程式碼行，並查看環境資訊、網路紀錄、重現步驟及工作階段效能分析。查看詳細功能比較，免費試用 Instabug。",
+      "url": "https://instabug.com/crashlytics-alternative?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-november",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Gordon 改善 Android 插樁測試",
+      "summary": "Joshua Schriever 介紹 Gordon，這款插樁測試執行器兼顧速度、易用性與可靠性，整合後就不必再為時好時壞的 UI 測試傷腦筋。",
+      "url": "https://proandroiddev.com/gordon-android-testing-49a5448317aa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bitrise：Android App 的 CI / CD 服務",
+      "summary": "無論使用 Java、Kotlin 或其他偏好的框架開發 App，都能用 Bitrise 輕鬆快速地自動化 Android 整合、建置、測試與部署流程。連結你的程式碼儲存庫，其餘交給 Bitrise。立即註冊免費試用！",
+      "url": "https://www.bitrise.io/features/android-features/?utm_source=newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweekly03112019",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scoped Storage 系列：DocumentFile",
+      "summary": "Android 10 大幅限制透過檔案系統 API 存取外部儲存空間，開發者需要改用其他 API 處理內容。系列第 3 篇中，Mark Murphy 從 Storage Access Framework（SAF）開始，探討這些替代 API 的用法。",
+      "url": "https://commonsware.com/blog/2019/11/02/scoped-storage-stories-documentfile.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓圖片旋轉動畫更專業",
+      "summary": "Roi Bareket 分享一個在 UI 中製作圖片旋轉動畫的小技巧。",
+      "url": "https://medium.com/@roibareket_1961/animate-image-rotation-like-a-pro-c08d2bd986c6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "糟了，沒時間測試",
+      "summary": "寫一個測試很容易，要確保整個專案都經過測試卻很難。Paul Blundell 為端對端測試發聲，希望讓這項有爭議的做法成為主流，也說服你加入。",
+      "url": "https://blog.novoda.com/no-time-to-test/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解析 Android 的 View 屬性",
+      "summary": "Ataul Munim 說明如何善用 App 的全域主題，只在必要時自訂 View，讓整個 App 更容易維持一致的設計語言。",
+      "url": "https://ataulm.github.io/2019/10/28/resolving-view-attributes.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 建置系統現代化，第 II 部：付諸實行",
+      "summary": "David Chang 說明團隊如何從自訂建置系統，遷移至以 Gradle 為基礎、較符合慣例的系統。",
+      "url": "https://blogs.dropbox.com/tech/2019/10/modernizing-our-android-build-system-part-ii-the-execution/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose：Text",
+      "summary": "在 Android Studio 4.0 Canary 1 中，已可試用 Jetpack Compose，以宣告式語法建構 Android App 的 UI。Joe Birch 從 Text 元件開始介紹。",
+      "url": "https://joebirch.co/2019/10/30/exploring-jetpack-compose-text/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "D8 的最佳化",
+      "summary": "Jake Wharton 說明 D8 也能執行哪些簡單的最佳化。",
+      "url": "https://jakewharton.com/d8-optimizations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Moshi 1.9",
+      "summary": "Zac Sweers 宣布，歷經一年開發的 Moshi 1.9 已推出，並帶大家深入了解這一版的變更。",
+      "url": "https://www.zacsweers.dev/a-closer-look-at-moshi-1-9/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上管理多個 Fragment 返回堆疊",
+      "summary": "TJ 示範如何運用 Fragment 和 FragmentManager，以相對簡單的模式實作較複雜的導覽行為。",
+      "url": "https://proandroiddev.com/simplifying-the-fragmentmanager-api-multiple-fragment-backstacks-on-android-9b64ddb0d654",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "除了 Gson，還有哪些適合 Android 與 Kotlin 的 JSON 解析器？",
+      "summary": "Rob Pridham 透過基準測試，比較 Jackson、Gson、kotlinx.serialization 和 Moshi 這幾款 JSON 解析函式庫。",
+      "url": "https://medium.com/@robpridham/beyond-gson-evaluating-json-parsers-for-android-kotlin-e7aa4bcc413e",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "一看就懂的 UI 往往是最好的 UI",
+      "summary": "Susanna Zaraysky 鼓勵設計者把心思放在讓互動方式清楚易懂，使用者自然知道該怎麼操作。",
+      "url": "https://medium.com/google-design/the-obvious-ui-is-often-the-best-ui-7a25597d79fd",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "你重視程式碼品質，也認為產品應以使用者的實際需求與體驗為依據嗎？Daresay 就是適合你的公司！",
+      "url": "https://daresay.co/job/android-developer-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin 開發者",
+      "summary": "加入充滿活力的 X-Team 開發者社群。無論身在何處，都能以全職團隊成員的身分，與全球領先品牌長期合作。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "企業級 Android 工程師",
+      "summary": "Symphony 在法國 Sophia Antipolis 招募積極主動、工作有效率且重視團隊合作的資深軟體工程師，加入行動工程團隊，共同開發與維護公司的核心產品：供企業使用的安全協作工具。",
+      "url": "https://symphony.com/company/apply/?gh_jid=1723213&gh_src=a225768f1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "StringPacks",
+      "summary": "從 Android App 擷取本地化字串，並以效率更高的格式儲存。",
+      "url": "https://github.com/WhatsApp/StringPacks",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "moshi-sealed",
+      "summary": "提供反射與程式碼產生兩種實作，透過 Moshi 的多型轉接器序列化 Kotlin 的 sealed class。",
+      "url": "https://github.com/ZacSweers/moshi-sealed",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Croppy",
+      "summary": "適用於 Android 的現代化圖片裁切函式庫。",
+      "url": "https://github.com/lyrebirdstudio/Croppy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Gordon",
+      "summary": "Gordon 是一款兼顧速度、易用性與可靠性的 Android 插樁測試執行器。",
+      "url": "https://github.com/Banno/Gordon",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Actions on Google Console 的分析功能更新",
+      "summary": "Mandy Chan 深入介紹 Actions on Google Console 團隊推出的 3 項改進，幫你更了解使用者如何使用你的 Action。",
+      "url": "https://medium.com/google-developers/actions-on-google-console-analytics-updates-1132a593bff9",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "一套 Biometric API 涵蓋 Android 裝置驗證需求",
+      "summary": "隨著 Android 10（API level 29）推出，開發者現在可使用 AndroidX Biometric Library 的 Biometric API，滿足所有裝置端使用者身分驗證需求。",
+      "url": "https://android-developers.googleblog.com/2019/10/one-biometric-api-over-all-android.html",
+      "sponsored": false
+    }
+  ]
+}

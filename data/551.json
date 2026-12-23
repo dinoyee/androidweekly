@@ -1,0 +1,140 @@
+{
+  "number": 551,
+  "date": "2023-01-01",
+  "href": "/issues/issue-551",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Flow 轉成 LiveData 時要留意的問題",
+      "summary": "Arkadiusz Chmura 示範搭配使用 Flow 與 LiveData 時可能遇到的問題。",
+      "url": "https://arkadiuszchmura.com/posts/be-careful-when-converting-flow-to-livedata/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 之外的 Android 應用程式瘦身方法",
+      "summary": "Aleksandr Pilgun 介紹 ACV 工具，可用來分析 Android 應用程式的指令涵蓋率並縮減程式碼。",
+      "url": "https://proandroiddev.com/android-app-shrinking-beyond-r8-ad41934727dc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫上 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遷移至 Jetpack Compose 的最佳實務與策略",
+      "summary": "Abhishek Saxena 分享遷移過程中的經驗與挑戰、背後的考量，以及他做出的設計決策。",
+      "url": "https://proandroiddev.com/migration-to-jetpack-compose-for-a-legacy-application-3bf256df2ebe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實測更新 JDK 對 Android 專案本機建置的影響",
+      "summary": "Iñaki Villar 展示在 Android 專案中升級 Java 版本可能帶來的改善。",
+      "url": "https://dev.to/cdsap/measuring-jdk-updates-for-local-builds-in-android-projects-3m4g",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將導覽視為狀態",
+      "summary": "TJ Dahunsi 在 Jetpack Compose 中使用 moveableContentOf，為大螢幕實作導覽轉場動畫。",
+      "url": "https://www.tunjid.com/articles/navigation-as-state-implementing-animated-navigation-transitions-for-large-screens-with-moveablecontentof-in-jetpack-compose-63ae8f1b0936b5c68974fb54",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搞懂 Kotlin 密封類別",
+      "summary": "Tomas Michalkevic 簡介 Kotlin 密封類別，並透過多個範例說明用法。",
+      "url": "https://blog.kotlin-academy.com/demystifying-kotlin-sealed-classes-e90f52610d78",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "手動實作多個返回堆疊",
+      "summary": "Hakob Vardanyan 探討如何手動實作導覽元件，搭配自訂工具列與底部導覽來支援多個返回堆疊。",
+      "url": "https://proandroiddev.com/jetpack-navigation-component-manual-implementation-of-multiple-back-stacks-62b33e95795c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何處理路徑複雜的深層連結？",
+      "summary": "Valery Petrov 探討如何使用 Android 12.0 起提供的 pathAdvancedPattern 與 pathSuffix 屬性，處理深層連結中的複雜路徑，並說明使用細節。",
+      "url": "https://proandroiddev.com/how-to-handle-deep-link-with-complex-path-like-this-811216a0c802",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 gRPC 連接 Android 應用程式與伺服器",
+      "summary": "Shaik Ahron 示範如何在應用程式中實作 gRPC，以高效能的方式與伺服器通訊。",
+      "url": "https://proandroiddev.com/connecting-android-apps-with-server-using-grpc-919719bd9a97",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 ViewModel 中使用 StateFlow 與 SharedFlow",
+      "summary": "James Shvarts 分享如何選擇合適的熱 Flow，並舉例說明如何配合生命週期使用，以及如何在 ViewModel 中進行單元測試。",
+      "url": "https://www.valueof.io/blog/stateflow-sharedflow-flow-viewmodel-lifecycle",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Desktop 的正式產品開發經驗",
+      "summary": "Alex Styl 分享使用 Jetpack Compose Desktop 開發檔案分享應用程式的經驗，幫你評估這項技術是否適合自己的業務。",
+      "url": "https://www.composables.co/blog/compose-desktop",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SlackComposeMultiplatform",
+      "summary": "一款使用 gRPC 的跨平台 Slack 用戶端。",
+      "url": "https://github.com/oianmol/SlackComposeMultiplatform",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.8.0 有哪些新功能？",
+      "summary": "Kotlin 1.8.0 已發布，本文整理其中幾項重點更新。",
+      "url": "https://kotlinlang.org/docs/whatsnew18.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "規模化的開發者體驗",
+      "summary": "開發者體驗專家分享他們的觀察，探討開發者需求何時會改變、原因為何，以及如何提前準備並在必要時因應變化。",
+      "url": "https://www.youtube.com/watch?v=0hQ-6cJv1R8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 最常見的 3 個錯誤",
+      "summary": "Philipp Lackner 示範他最常看到開發者在使用 Jetpack Compose 時犯的 3 個錯誤。",
+      "url": "https://www.youtube.com/watch?v=dGu9m4LhYNM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Room 資料庫：測試你的 Room 實作",
+      "summary": "Charfaoui Younes 示範如何測試 Room 實作，並分享在端對端（E2E）測試與整合測試中使用 Room 的最佳實務與注意事項。",
+      "url": "https://www.youtube.com/watch?v=7s69Ma8UmrE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "提高付費牆轉換率",
+      "summary": "想探索應用程式採用付費牆的機會嗎？Google 在這支短片中介紹 5 個簡單步驟。",
+      "url": "https://www.youtube.com/watch?v=4OrzjJ4dTMw",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "我們跟著數千名 Android 開發者加入了 Android 開發者的 Mastodon 伺服器。你也在 Mastodon 上嗎？來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "number": 331,
+  "date": "2018-10-14",
+  "href": "/issues/issue-331",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 將 iOS 應用程式移植到 Android",
+      "summary": "Lisa Luo 示範將 iOS 應用程式移植到 Android 的過程，帶你看 Swift 和 Kotlin 有多相似，以及轉換起來有多簡單。",
+      "url": "https://www.raywenderlich.com/7266-converting-your-ios-app-to-android-using-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何成為更好的軟體開發者",
+      "summary": "會寫程式碼，離成為出色的開發者還有一段距離。如何從稱職走向優秀，再更上一層樓？這本手冊帶你了解、衡量並改善開發者的工作表現。",
+      "url": "https://www.7pace.com/blog/become-a-better-programmer-skills-development",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AndroidJunitRunner 執行 Robolectric 測試",
+      "summary": "iñaki villar 示範如何用 Robolectric 4 搭配 AndroidJunitRunner/Espresso 撰寫簡單的測試，並介紹 Project Nitrogen 即將推出的部分功能。",
+      "url": "https://proandroiddev.com/robolectric-testing-with-androidjunitrunner-86292bceef25",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遇到這些狀況，你的行動應用程式測試方式可能有問題",
+      "summary": "無法在同一平台測試網頁、原生與混合式行動應用程式？看不到本機房與雲端實體裝置的測試資料？無法沿用手邊熟悉的自動化框架或行動工具？是時候看看 Kobiton 了。",
+      "url": "https://goo.gl/Rqrnd1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TextClassification：第 2 篇",
+      "summary": "API 26（Oreo）引進 TextClassification 系統，API 28（Pie）又進一步改良。Mark Allison 在這個短篇系列中介紹系統的用途與用法，以及如何加入自訂行為。",
+      "url": "https://blog.stylingandroid.com/textclassification-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Actions on Google 的回應方式：Simple Response",
+      "summary": "Actions on Google 對話工具支援多種回應方式，可用來向使用者呈現內容。Joe Birch 示範如何用 Simple Response 為對話加入回應。",
+      "url": "https://medium.com/@hitherejoe/exploring-actions-on-google-responses-simple-response-a7f607c34a73",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用巢狀 Builder 模式撰寫 Kotlin DSL",
+      "summary": "DSL 能讓程式碼與設定更容易閱讀，但該如何設計，才能簡潔地接收複雜資料結構，同時維持資料不可變？Vince Delricco 示範做法。",
+      "url": "https://medium.com/@vince.delricco/writing-kotlin-dsls-with-nested-builder-pattern-66452476d5ef",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 中使用 Gradle 的實用技巧",
+      "summary": "Jean-Michel Fayard 分享他在 Android Studio 中使用 Gradle 時發現的實用技巧。",
+      "url": "https://medium.com/@jm_fayard/android-studio-pro-tips-for-working-with-gradle-8a7aa61a8cc4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Kotlin 協程的運作原理",
+      "summary": "隨著非同步程式設計受到關注，Kotlin Coroutines 也成了熱門話題。Ahsen Saeed 深入解析協程的底層運作方式。",
+      "url": "https://codinginfinite.com/exploring-kotlin-coroutine-continuation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MVVM 架構、ViewModel 與 LiveData：第 3 篇",
+      "summary": "Hazem Saleh 在前兩篇探討如何將 Architecture Components 用於採用 MVVM 架構的 Android 應用程式。為跟上 Android 的快速更新，本篇聚焦於將 MVVM 範例應用程式遷移到 AndroidX。",
+      "url": "https://proandroiddev.com/mvvm-architecture-viewmodel-and-livedata-part-3-androidx-upgrade-980c4fdbf9d6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines 入門指南",
+      "summary": "Simon Wirtz 介紹什麼是 Kotlin Coroutines、程式碼寫起來是什麼樣子，以及協程如何運作。",
+      "url": "https://kotlinexpertise.com/kotlin-coroutines-guide/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將多模組 Android 專案的程式碼審查工作自動化",
+      "summary": "程式碼審查不可或缺，卻也可能相當費時。Joe Birch 示範如何用 Danger 和 ktlint 自動處理拼字錯誤等例行檢查，讓團隊專注於更有意義的開發工作。",
+      "url": "https://blog.bitrise.io/automating-code-review-tasks-for-multi-module-android-projects",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登職缺或贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android / FireTV 開發者",
+      "summary": "厭倦了一再開發 REST 應用程式嗎？加入 Waipu 專案團隊，擔任 Android / FireTV 開發者，用最新技術打造頂尖的下一代 IPTV 平台。",
+      "url": "https://uploads.strikinglycdn.com/files/cd2af5b4-f22d-454c-91f7-21661c048e44/Stellenausschreibung_Senior%20Android%20Entwickler.pdf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "SCRUFF 是 Android 上規模最大的男同志社交約會應用程式之一，全球會員超過 14M。我們正在尋找有經驗的 Android 開發者，一起打造下一代核心 UI/UX。",
+      "url": "https://www.scruff.com/en/careers/ase",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AppJoint",
+      "summary": "讓 Android 多模組開發更輕鬆的簡易工具。",
+      "url": "https://github.com/PrototypeZ/AppJoint",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Krate",
+      "summary": "Krate 是封裝 SharedPreferences 的函式庫，透過委派屬性讓你方便地存取 SharedPreferences 的值。",
+      "url": "https://github.com/AutSoft/Krate",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Oboe：用於低延遲音訊的 C++ 函式庫",
+      "summary": "Google 發布了 Oboe 首個可用於正式環境的版本。這個 C++ 函式庫可用於建立即時音訊應用程式，讓盡可能多的 Android 裝置達到各自最低的音訊延遲，並提供多項其他優點。",
+      "url": "https://android-developers.googleblog.com/2018/10/introducing-oboe-c-library-for-low.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Espresso 進階技巧",
+      "summary": "Inaki Villar 分享使用 Espresso 框架的實用技巧，說明如何避開同步、權限及不同環境下的測試情境等常見問題。",
+      "url": "https://www.youtube.com/watch?v=1cKTvIsHGUE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon NYC 2018",
+      "summary": "droidcon NYC 2018 演講影片播放清單已上架部分影片，接下來幾週還會陸續新增更多場次。",
+      "url": "https://www.youtube.com/playlist?list=PLdb5m83JnoaBqMWF-qqhZY_01SNEhG5Qs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KotlinConf 2018",
+      "summary": "KotlinConf 2018 的演講影片播放清單。這是第 2 屆完全聚焦 Kotlin 的研討會，於 2018 年 10 月 3–5 日在阿姆斯特丹舉行。",
+      "url": "https://www.youtube.com/playlist?list=PLQ176FUIyIUbVvFMqDc2jhxS-t562uytr",
+      "sponsored": false
+    }
+  ]
+}

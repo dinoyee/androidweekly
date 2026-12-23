@@ -1,0 +1,189 @@
+{
+  "number": 419,
+  "date": "2020-06-21",
+  "href": "/issues/issue-419",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tinder MotionLayout",
+      "summary": "In this post, Rodrigo Dominguez puts together an animation similar to that of the Tinder App using MotionLayout.",
+      "url": "https://medium.com/@rodrigomartind/tinder-motionlayout-1cb6a7233f9f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Remote logging with Timber and Firebase Realtime Database",
+      "summary": "In this article, Vipin KT explains how to track logs remotely with the help of Timber and Firebase Realtime Database. In the end, you will be able to track the logs of your application in Firebase console.",
+      "url": "https://proandroiddev.com/remote-logging-with-timber-and-firebase-realtime-database-a9dfbe66284c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Deploy Android Chat In Hours With Stream",
+      "summary": "Learn how easy it is to use Stream's Android Java & Kotlin chat SDK. Build real-time chat for Android in hours, not months. Start a free trial now and try out Stream's chat API and SDK Components. See why Stream powers the feeds and chat for over 500 million end-users.",
+      "url": "https://getstream.io/tutorials/android-chat/?utm_campaign=android_weekly&utm_medium=promoted_newsletter&utm_source=androidweekly_promoted#java",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Debugging in Android Studio",
+      "summary": "David Herman gathered together some of the best tips and tricks for speeding up debugging which will save you time and be easy to incorporate into your debugging flow.",
+      "url": "https://medium.com/androiddevelopers/debugging-in-android-studio-dfbbf8a8d03c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Saved State for ViewModel",
+      "summary": "In this tutorial, Ishan Khanna shows how to used the Saved State library from Android Jetpack to preserve the UI state of an Android application.",
+      "url": "https://www.raywenderlich.com/5212210-jetpack-saved-state-for-viewmodel-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making Application class much cleaner: Dagger vs App Startup",
+      "summary": "In this post, Jaewoong Eum looks at how to shrink the size of our Application class using Dagger and App Startup.",
+      "url": "https://proandroiddev.com/making-application-class-much-cleaner-dagger-vs-app-startup-7dd2e3d05066",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger Hilt: Custom Entry Point for FragmentFactory Integration",
+      "summary": "In this post, Vasiliy Zukanov describes a bug he found while using Dagger Hilt, explain why it’s tricky to fix, and then show you how to use Hilt’s custom Entry Points to work around its own limitations",
+      "url": "https://www.techyourchance.com/dagger-hilt-entry-point/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin is so nice – it prevents bugs 🐛 before you add them",
+      "summary": "Marc Reichelt shares a few examples of how Kotlin prevents bugs before you even make them.",
+      "url": "https://dev.to/mreichelt/kotlin-is-so-nice-it-prevents-bugs-before-you-add-them-107l",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What’s New in Android Studio System Trace",
+      "summary": "In Android Studio 4.0, Google overhauled the CPU Profiler UI to provide a more intuitive recording workflow. In this article, Yi Yang highlights what’s new in Android Studio for System Trace,",
+      "url": "https://medium.com/androiddevelopers/whats-new-in-android-studio-system-trace-5841465c5935",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "People Notifications",
+      "summary": "Aaron Labiaga takes a look at a number of factors that can affect a notification’s ranking to help you understand how the notifications your app sends might be prioritized for your users.",
+      "url": "https://medium.com/androiddevelopers/people-notifications-2a2e4fb6ee96",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Custom view from scratch - Part I",
+      "summary": "In this series of articles, Eugene Zubkov will show you how to create a Custom View like an artist, but first, some background on your choices.",
+      "url": "https://medium.com/revolut/custom-view-from-scratch-part-i-931178481903",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reactive apps Part 4 - Use Case layer Implementation",
+      "summary": "Raul Hernandez Lopez continues this series, demonstrating how implementing Clean Architecture use cases can help separate out business logic from your views.",
+      "url": "https://proandroiddev.com/fueled-reactive-apps-with-asynchronous-flow-part-4-use-case-layer-implementation-98737af8130a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using StrictMode to make your Android App ANR free",
+      "summary": "How can you pick up on issues of long blocking operations or disk IO operations on the Android Main thread? Rebecca Franks demonstrates a class in Android called StrictMode that can help you find these issues.",
+      "url": "https://riggaroo.dev/smooth-operator-using-strictmode-to-make-your-android-app-anr-free/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fragment Lifecycles in the Age of Jetpack",
+      "summary": "Fragments have complicated lifecycles, to say the least. Márton Braun takes a look at these, and how they all fit into the world of Jetpack today",
+      "url": "https://zsmb.co/fragment-lifecycles-in-the-age-of-jetpack/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Settling the Async-Await v withContext in Kotlin Coroutines",
+      "summary": "Ferdinand Bada tries to settle the Kotlin Coroutines debate: use Async-Await or withContext to perform background work. So what are these two concepts and which one should you opt for?",
+      "url": "https://blog.usejournal.com/settling-the-async-await-v-withcontext-in-kotlin-coroutines-a1f2529fbca5",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CornerSheet",
+      "summary": "Behavior to make a view expand from the corner",
+      "url": "https://github.com/HeyAlex/CornerSheet",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "prefiller",
+      "summary": "Prefiller is a Gradle plugin that generates pre-filled Room databases at compile time.",
+      "url": "https://github.com/simonschiller/prefiller",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Balloon",
+      "summary": "A lightweight popup like tooltips, fully customizable with arrow and animations.",
+      "url": "https://github.com/skydoves/balloon",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "New improvements to platform and tools for Google Assistant",
+      "summary": "Google is releasing Actions Builder, a new web-based IDE that provides a graphical interface to show the entire conversation flow instead of moving back and forth between Actions Console and Dialogflow.",
+      "url": "https://developers.googleblog.com/2020/06/voice-global-2020-new-improvements-to-core-platform.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "New tools optimized for the Google Assistant",
+      "summary": "Google introduces a suite of new and improved developer tools: Actions Builder and Actions SDK. These tools make building Conversational Actions for the Assistant easier and more streamlined than ever.",
+      "url": "https://developers.googleblog.com/2020/06/announcing-actions-builder-actions-sdk.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Bringing @Twitter's DMs into Android 11’s Conversation API",
+      "summary": "With Android 11’s Conversation APIs, here's an example of surfacing Twitter’s Direct Messages to the conversation space.",
+      "url": "https://android-developers.googleblog.com/2020/06/bringing-twitters-dms-into-android-11s.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "What's the equivalent of in Jetpack Compose?",
+      "summary": "Here's a handy tool that lets you input a traditional Android view type, and it tells you what the equivalent Jetpack Compose component is.",
+      "url": "https://jetpackcompose.app/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Learning Machine Learning: Adding ML Capabilities",
+      "summary": "Aniedi Udo-Obong discusses with GDE Rebecca Franks about bringing Google's machine learning capabilities & expertise to Android and iOS apps via powerful yet easy-to-use mobile SDKs",
+      "url": "https://www.youtube.com/watch?v=Qclal4dEJiI&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Catching up with Data Science at JetBrains",
+      "summary": "Hadi Hariri chats with Roman Belov about the work he's doing at JetBrains with Kotlin for Data Science.",
+      "url": "https://talkingkotlin.com/catching-up-with-data-science-at-jetbrains/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Discussing Conversations",
+      "summary": "In this episode, Tor, Chet, and Romain are joined by Julia Reynolds and Stefan Franks from the System UI team to have a discussion about conversations. They also converse about things unrelated to conversations.",
+      "url": "http://androidbackstage.blogspot.com/2020/06/episode-141-discussing-conversations.html",
+      "sponsored": false
+    }
+  ]
+}

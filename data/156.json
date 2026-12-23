@@ -1,0 +1,175 @@
+{
+  "number": 156,
+  "date": "2015-06-07",
+  "href": "/issues/issue-156",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Design Support Library",
+      "summary": "透過新的 Android Design Support Library，Google 讓所有開發者都能在 Android 2.1 以上裝置使用多個重要的 Material Design 元件。",
+      "url": "http://android-developers.blogspot.com/2015/05/android-design-support-library.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google I/O 重點整理：Android 開發工具新功能",
+      "summary": "RoboVM 團隊整理了 Android 開發工具的最新功能。",
+      "url": "http://robovm.com/google-io-summary-whats-new-in-android-development-tools/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Cloud Test Lab",
+      "summary": "Google Cloud Test Lab 提供隨時可用的裝置測試環境，支援自動產生報告與擴充測試規模。測試可在模擬器與實體裝置上執行，是提升 Android 應用程式品質的一大進展。",
+      "url": "https://developers.google.com/cloud-test-lab/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Design Support Library 第 I 篇：Navigation View",
+      "summary": "Antonio Leiva 深入介紹 Navigation View。",
+      "url": "http://antonioleiva.com/navigation-view/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 'M' 權限與舊版應用程式",
+      "summary": "Google 宣布即將推出的 Android 'M' 將加入執行階段權限機制。Dave Smith 根據目前公布的資訊進一步說明。",
+      "url": "https://newcircle.com/s/post/1737/2015/05/31/the-new-android-m-permissions-model",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入解析 Android M 的 App Links 實作",
+      "summary": "Google I/O 2015 發表的 App Links 讓開發者能將應用程式與自己擁有的網域建立關聯。本文示範如何實作。",
+      "url": "https://chris.orr.me.uk/android-app-linking-how-it-works/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何為圖片加上墨水漣漪觸控回饋",
+      "summary": "Nick Butcher 分享幾種為圖片加入墨水漣漪觸控回饋的方法，無須在檢視階層中新增 View，可避免影響效能或增加記憶體用量。",
+      "url": "https://plus.google.com/+NickButcher/posts/azEU6s4APbu",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用於測試的新註解",
+      "summary": "最新版支援函式庫 22.2.0 在 support-annotations 加入 @VisibleForTesting。這個註解表示，某個類別、方法或欄位為了方便測試，採用了比原本所需更寬鬆的可見性。",
+      "url": "https://plus.google.com/+StephanLinzner/posts/GBdq6NsRy6S",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "手動實作版面轉場動畫（第 4 篇）",
+      "summary": "版面轉場系列第 4 篇中，Mark Allison 示範如何解除範例應用程式的限制，讓起始版面中的 View 無須在目標版面中一一對應。",
+      "url": "https://blog.stylingandroid.com/manual-layout-transitions-part-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 參照計數機制入門",
+      "summary": "開發 Android 原生框架時，總會碰上幾個原生 C++ 程式碼四處都會用到的工具類別，sp（StrongPointer）就是其中之一。",
+      "url": "http://pierrchen.blogspot.com/2015/06/introduction-to-android-reference.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "還在用老方法回報錯誤？該換了！",
+      "summary": "收件匣塞滿缺乏上下文的錯誤報告？手動記錄錯誤太耗時？Instabug 可擷取應用程式畫面，讓測試人員直接加註，並追蹤使用者的操作步驟，連同裝置、作業系統與記錄檔等資訊一併送出。只要一行程式碼就能整合 Instabug SDK！",
+      "url": "http://www.instabug.com/Android?utm_source=AndroidWeekly&utm_medium=Newsletter&utm_content=AndroidWeekly-Issue156&utm_campaign=Q2-2015",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "最強大的輕量級 NDK 崩潰回報工具",
+      "summary": "要修復原生程式碼崩潰，你需要能全面掌握應用程式效能、又容易整合的工具。Path、Rdio 等 Google Play 熱門應用程式都信賴我們，開發者席次不限，完全免費！",
+      "url": "http://try.crashlytics.com/sdk-android/#ndk?utm_source=sponsor&utm_medium=androidweekly&utm_campaign=androidweekly_5.31.2015&utm_content=sponsor_link",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "一週內接觸 2,000+ 家公司！",
+      "summary": "不論你正在找新工作，還是只想試試水溫，Hired 都能幫上忙。1 週內就能收到來自美國與英國各地頂尖科技公司的 5+ 份工作邀約。想了解更多？今天就上 Hired 看看！",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-q2_15-androidweeklyspons",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "重新設計 Android 版 Chrome",
+      "summary": "如何讓 UI 精簡到幾乎感覺不到它的存在，又能展現全新的視覺風格，同時讓內容始終是主角？",
+      "url": "https://medium.com/google-design/redesigning-chrome-android-11eab15dc7ee",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Material Design：為什麼 Floating Action Button 是糟糕的 UX 設計",
+      "summary": "在理想條件下，FAB 似乎能提供良好的使用者體驗，但實務上，廣泛採用 FAB 可能有損應用程式的整體體驗。本文說明其中的原因。",
+      "url": "https://medium.com/tech-in-asia/material-design-why-the-floating-action-button-is-bad-ux-design-acd5b32c5ef",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "LivingSocial 正在招募經驗豐富的 Android 工程師，加入才華洋溢的團隊，一起持續交付有價值的成果，帶來實際改變。",
+      "url": "https://hire.jobvite.com/j?cj=odbLZfwS&s=basecamp",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "ustwo 徵 Android 開發者",
+      "summary": "我們正在尋找兼具技術與熱忱的資深 Android 開發者，為各類客戶打造創新的數位產品，也開發自家的產品與服務。我們重視合作，希望大家工作愉快，一起做出能帶來實際改變的產品。",
+      "url": "https://ustwo.workable.com/jobs/8417",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Bottomsheet",
+      "summary": "BottomSheet 是從螢幕底部顯示可關閉 View 的 Android 元件。它可取代對話框與選單，也能容納任何 View，用途廣泛。",
+      "url": "https://github.com/Flipboard/bottomsheet",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EventBus 3 beta 在 droidcon 發表",
+      "summary": "EventBus 3 beta 採用全新、以註解為基礎的 API，現已上架 Maven Central。",
+      "url": "http://androiddevblog.com/eventbus-3-droidcon/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Idea-live-templates",
+      "summary": "一組實用的 Live Templates，可在 Android Studio 或 IntelliJ IDEA 中使用。",
+      "url": "https://github.com/keyboardsurfer/idea-live-templates",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Support Annotations",
+      "summary": "Android Support Annotations 函式庫文件已更新，涵蓋所有最新註解。",
+      "url": "http://tools.android.com/tech-docs/support-annotations",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Voice Interaction API 入門",
+      "summary": "無論應用程式採用系統或自訂語音動作（https://g.co/VoiceActions），有時都需要在執行動作前，先向使用者追問細節。",
+      "url": "https://www.youtube.com/watch?v=OW1A4XFRuyc&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "調查：你使用哪些工具？",
+      "summary": "Developer Economics 研究計畫追蹤各平台、營收級距、應用程式、工具、API、市場區隔與地區的開發者觀點。這是迄今規模最大的開發者調查，橫跨行動裝置、IoT、桌面與雲端。主要調查結果將於 7 月下旬開放社群免費下載。",
+      "url": "http://vmob.me/DE3Q15AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "AnDevCon 波士頓場，7 月 29–31 日",
+      "summary": "全球頂尖的 Android 應用程式盛會 AnDevCon 將於 7 月 29–31 日在波士頓舉行。展覽免費入場，使用優惠碼 ANDROID 可折抵 200 美元。",
+      "url": "http://www.andevcon.com",
+      "sponsored": false
+    }
+  ]
+}

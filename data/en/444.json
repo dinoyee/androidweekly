@@ -1,0 +1,224 @@
+{
+  "number": 444,
+  "date": "2020-12-13",
+  "href": "/issues/issue-444",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "How To Write Better Tests With JUnit 5 Android",
+      "summary": "JUnit5 in Android brings a couple of exciting features over the standard JUnit4. In this article, Vlad Sonkin shows how to introduce JUnit 5 to your project and how to write better tests.",
+      "url": "https://vladsonkin.com/how-to-write-better-tests-with-junit-5-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Certificate pinning with OkHttp",
+      "summary": "Certificate pinning ensures that your app will only connect to a server that has a specific certificate, not just a valid certificate. Bevan Steele shows how to do this when using OkHttp.",
+      "url": "https://www.rockandnull.com/certificate-pinning-android/amp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "GamesBoost42 - funding for your apps done right",
+      "summary": "Need money to scale, launch in a different country or just looking to publish an app yourself? You don’t need to look for investors or beg publishers just use GamesBoost42! If you ever need funding for your app - visit GamesBoost42.com to get up to $2M in funding for your existing apps and games.",
+      "url": "https://gamesboost42.com/?utm_source=newsletter&utm_medium=article&utm_campaign=adnrweekly&utm_content=ad",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Declarative UIs with Kotlin MultiPlatform",
+      "summary": "A 3-part article by Daniele Baroncelli explaining the new D-KMP architecture, based on DeclarativeUIs, Kotlin MultiPlatform, and MVI pattern.",
+      "url": "https://danielebaroncelli.medium.com/the-future-of-apps-declarative-uis-with-kotlin-multiplatform-d-kmp-part-1-3-c0e1530a5343",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Out Now: New Kotlin Chat Tutorial",
+      "summary": "Build a fully-featured chat experience for your app in hours using Stream’s Kotlin Chat SDK. See why Stream powers activity feeds and chat for over a billion end-users. The Kotlin Chat Tutorial explains how to build a messaging interface with reactions, threads, offline support, typing indicators, and read state.",
+      "url": "https://getstream.io/tutorials/android-chat/#kotlin?utm=android_weekly_promoted",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger in Multi-Module Clean Applications",
+      "summary": "In this tutorial, Pablo L. Sordo Martinez shows how to integrate Dagger in an Android multi-module project built using the clean architecture paradigm",
+      "url": "https://www.raywenderlich.com/12275430-dagger-in-multi-module-clean-applications",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to make a RecyclerView in Jetpack Compose",
+      "summary": "Making a RecyclerView involves a messy pile of boilerplate and complexity even for basic tasks, like headers, item callbacks, and multiple item types. Ian Alexander shows how Jetpack Compose makes lists simpler.",
+      "url": "https://proandroiddev.com/how-to-make-a-recyclerview-in-jetpack-compose-bf4751abee80",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Apollo Android GraphQL Flow Bindings",
+      "summary": "Mohit explores how the Apollo-Android library gives you the ability to use Flows when making queries.",
+      "url": "https://codingwithmohit.com/coroutines/graphql/apollo-graphql-flow-bindings/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Handling backpressue in Rx Java 2",
+      "summary": "Ninad MG defines what backpressure is and takes a look at how to handle it in RxJava 2.",
+      "url": "https://ninadmg.medium.com/handling-backpressue-in-rxjava-4d6383113688",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Machine Learning with Android 11: What’s new",
+      "summary": "Rishit Dagli demonstrates how you can get started with on-device ML with tools or plugins specifically launched with Android 11.",
+      "url": "https://proandroiddev.com/machine-learning-with-android-11-whats-new-1a8d084c7398",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App Startup, Part 1",
+      "summary": "Chet Haase shows how the AndroidX App Startup library is specifically aimed at minimizing the impact of initialization that happens automatically because of content providers.",
+      "url": "https://medium.com/androiddevelopers/app-startup-part-1-34f57b65cacd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adapting to ListAdapter",
+      "summary": "Meghan Mehta shows how it only takes a few steps to convert your RecyclerView to use ListAdapter. Now your application can automatically get better performance and a better user experience by using ListAdapter",
+      "url": "https://medium.com/androiddevelopers/adapting-to-listadapter-341da4218f5b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Retrofit and Alamofire with Kotlin Serialization on KMP",
+      "summary": "Marco Gomiero shows how to implement a Kotlin Multiplatform Mobile application that performs a network call on the native side with Retrofit (on Android) and Alamofire (on iOS) but the DTOs are defined on KMP side as well as the information about deserialization.",
+      "url": "https://www.marcogomiero.com/posts/2020/kotlin-serialization-alamofire/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Converting Firebase API Callbacks to Kotlin Flows",
+      "summary": "Nick Skelton's short guide on when and why to use the callbackFlow builder function in Android.",
+      "url": "https://nickskelton.medium.com/converting-firebase-api-callbacks-to-kotlin-flows-3eea87429ee9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KTX: Graphics",
+      "summary": "Mark Allison examines some of the KTX extensions for the Android graphics APIs. Combining these can have a significant impact on the size and readability of code performing complex drawing operations.",
+      "url": "https://blog.stylingandroid.com/ktx-graphics/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Views as a Function of State with ViewBinding Case Study",
+      "summary": "This post by TJ is part of a series that shows how Views in android can be represented purely as a function of some state with no side effects helping to build a robust, easy to scale and maintain app with the help of ViewBinding.",
+      "url": "https://proandroiddev.com/android-views-as-a-function-of-state-with-viewbinding-case-study-1-the-live-game-stream-c8367ac13ace",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating Your Design System to Jetpack Compose: Part 2",
+      "summary": "In Part 2 of this series on migrating design systems to Jetpack Compose, Adam Bennett talks about custom theming, building on top of existing APIs, how to minimize risk from relying on a rapidly changing library, and poses a question about API design.",
+      "url": "https://adambennett.dev/2020/12/migrating-your-design-system-to-jetpack-compose-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "10 Engineering Challenges Due to the Nature of Mobile Applications",
+      "summary": "This series of articles by Gergely Orosz collects challenges engineers face when building native iOS and Android apps at scale.",
+      "url": "https://blog.pragmaticengineer.com/10-engineering-challenges-due-to-the-nature-of-mobile-applications/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Swift’s Guard Statement for Kotlin",
+      "summary": "A convenient Swift keyword is the guard statement, a really nice tool Swift developers have that we are missing. Danny Preussler asks (and answers): Can we bring it to Kotlin?",
+      "url": "https://medium.com/swlh/swifts-guard-statement-for-kotlin-967ba580443f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android ADB Tricks for your shell to boost your productivity",
+      "summary": "Here's an overview of different scripts Mike Penz uses on a daily basis.",
+      "url": "https://blog.mikepenz.dev/a/adb-tricks",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "The ioki Design Days",
+      "summary": "As a mobile app developer or app designer, you start noticing that the published app starts to look different than the designs. Stefan shares a good idea of how developers and designers can work together to improve this.",
+      "url": "https://medium.com/@StefMa/the-ioki-design-days-580f040847b6",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "We are looking for a Senior Android Engineer who possesses a passion for pushing mobile technologies to the limits. This Android app developer will work with our team of engineers to design and build the next generation of our mobile applications. Take a look at our job spec for more information.",
+      "url": "https://chip.teamtailor.com/jobs/997685-senior-android-engineer-remote-within-the-uk",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Gradle Doctor",
+      "summary": "Gradle doctor helps you fix performance problems and errors in your Gradle build",
+      "url": "https://runningcode.github.io/gradle-doctor/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Dual-screen library update with Jetpack Window Manager",
+      "summary": "Andrei announces version 1.0.0-beta1 of Microsoft's dual-screen libraries for Microsoft Surface Duo, which integrates Google’s Jetpack Window Manager support",
+      "url": "https://devblogs.microsoft.com/surface-duo/dual-screen-jetpack-window-manager-update/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Improving urban GPS accuracy for your app",
+      "summary": "In addition to 3D mapping aided corrections, Google continues to work hard to make location as accurate and useful as possible.",
+      "url": "https://android-developers.googleblog.com/2020/12/improving-urban-gps-accuracy-for-your.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Material Design Components: Community tip",
+      "summary": "Google Developer Expert (GDE) for Android Zarah Dominguez gives us a tip on how to use the MDC catalog app to explore features of Material Components, and how building your own catalog can give an overview of your design system.",
+      "url": "https://www.youtube.com/watch?v=qd_qN-QHRas",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Ok, Ok, Ok",
+      "summary": "Romain, Tor, and Chet talked with Jesse Wilson from Square.",
+      "url": "http://androidbackstage.blogspot.com/2020/12/episode-153-ok-ok-ok.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Understanding Continuous Integration",
+      "summary": "In this week's episode, Nate Ebel chats about a topic near and dear to his heart; continuous integration, or CI, as it's more commonly referred to.",
+      "url": "https://www.youtube.com/watch?v=l8nqNkNXBj4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking Freelancing with Mark Alison",
+      "summary": "In this episode of Talking with Apples, Peter-John Welcome talks to Mark Alison, an experienced Freelance Engineer about being a mobile freelance engineer, how community contributions help with finding work, some pro's and cons about freelancing, and how freelancing can make you a little more money than being a permanent employee.",
+      "url": "https://anchor.fm/talkingwithapples/episodes/Talking-Freelancing-with-Mark-Alison-eng4et",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gradle Doctor with Nelson Osacky",
+      "summary": "In this episode, The Developers' Bakery talks about Gradle Doctor with its author Nelson Osacky. Gradle doctor helps you fix performance problems and errors in your Gradle build. The tool works as a Gradle plugin - emitting prescriptions for all the problems found.",
+      "url": "https://thebakery.dev/01/",
+      "sponsored": false
+    }
+  ]
+}

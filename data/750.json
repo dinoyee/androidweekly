@@ -1,0 +1,196 @@
+{
+  "number": 750,
+  "date": "2026-10-25",
+  "href": "/issues/issue-750",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "AI 寫的行動應用程式碼，誰來審查？",
+      "summary": "受訪的行動開發工程主管中，75% 要求 AI 撰寫的程式碼在發布前多做一次審查。每次發布的程式碼有越來越多出自 AI，審查者可能成為瓶頸，也可能只是照單放行。Thomson Reuters、Mercado Libre 和 Salesforce 的主管將分享各自的做法。11 月 12 日美東時間下午 1 點直播。",
+      "url": "https://www.runway.team/webinar/the-new-mobile-bottleneck-shipping-ai-written-code?utm_source=android-weekly&utm_medium=newsletter&utm_campaign=bottleneck-webinar&utm_content=2026-10-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android Compose 畫面更流暢",
+      "summary": "rayford 探討如何在編譯時用 ASM 插入監測程式碼，追蹤觸發 Compose 重組的原因。",
+      "url": "https://medium.com/@ruyouwei/improving-the-smoothness-of-android-compose-screens-47607da631c8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 AI 與應用程式互動：Android AppFunctions",
+      "summary": "Katie Barnett 示範如何實作 Android AppFunctions，讓應用程式在裝置上充當 MCP 伺服器。",
+      "url": "https://proandroiddev.com/ai-meet-app-android-appfunctions-30bb845a4787",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "擴大 Android 測試規模，不必再添購硬體",
+      "summary": "Anbox Cloud 1.30 新增完全虛擬化的 Android 環境。可匯入自己的 AOSP、AAOS 或 Cuttlefish 映像檔，依需求擴充 GPU 加速執行個體，執行 CTS/VTS 測試，並享有 24/7 支援。無須實體裝置或模擬器，即可透過 Anbox Cloud 在 Arm 和 x86 上執行容器化 Android，串流及測試應用程式。",
+      "url": "https://canonical.com/anbox-cloud?utm_source=newsletter&utm_medium=social",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "叫「前翼」，別叫「小翼」：KMP 原生 UI 的設計權杖",
+      "summary": "KMP Bits 主張依用途為形狀設計權杖命名，並從同一份檔案產生相對應的 Compose 和 SwiftUI 形狀。",
+      "url": "https://medium.com/@kmpbits/front-wing-not-small-wing-design-tokens-for-native-ui-in-kmp-kmp-bits-3595b281d1b4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Grab 透過 R8 與設定檔導向最佳化，讓 ANR 減少 32%、啟動時間縮短 35%",
+      "summary": "Ajesh Pai、Nguyen Van Minh 和 Tracy Agyemang 介紹 Grab 如何利用 R8 和 Baseline Profiles 減少 ANR。",
+      "url": "https://developer.android.com/blog/posts/grab-r8-profile-guided-optimization-anr-startup-time",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Google ADK 在 Android 上打造裝置端 AI 代理程式，第 6 篇：進階代理架構",
+      "summary": "Pankaj Rai 探討 Android 裝置端 AI 的多代理協作架構，加入由監督代理分派任務的機制，並在執行前設置核准關卡。",
+      "url": "https://medium.com/google-developer-experts/building-on-device-ai-agents-on-android-with-google-adk-part-6-advanced-agent-architectures-b4b2bffbf1ba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "緩解 OkHttp 中 CVE-2026-111943 的影響",
+      "summary": "憑證授權單位的金鑰外洩，影響 OkHttp 使用者。Jesse Wilson 分享修補版本推出前可採取的暫行措施。",
+      "url": "https://publicobject.com/2026/10/20/mitigating-bad-roots-in-okhttp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我用 Kotlin Multiplatform 推出跑步應用程式的心得",
+      "summary": "Steven Rogers 分享運用 Kotlin Multiplatform、Compose 和手錶原生程式碼開發並推出跑步應用程式的經驗。",
+      "url": "https://fluxrunai.com/blog/kotlin-multiplatform-running-app",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Kotlin Flow 測試不再時好時壞：強化協程測試",
+      "summary": "Kevin Schildhorn 說明如何控制協程的調度器與排程器，避免 Kotlin Flow 測試結果不穩定。",
+      "url": "https://touchlab.co/flake-free-flow-tests-pt1-coroutines",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DTO → 領域模型 → UI 模型：何時值得逐層轉換？",
+      "summary": "Ravi Rawal 探討在 Clean Architecture 中，為 DTO、領域模型和 UI 模型設置轉換層，是否值得付出相應成本。",
+      "url": "https://ravirawal13.medium.com/dto-domain-ui-model-mapping-clean-architecture-2603f0010fcf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gemini Nano 的提示詞預算：輸入上限為 4,000 個 token",
+      "summary": "Sai Ram Kotha 探討 Gemini Nano 的 4,000 個 token 輸入上限，如何影響 Android 裝置端提示詞的預算分配。",
+      "url": "https://sairamkotha.hashnode.dev/gemini-nano-4-is-in-preview-your-prompt-budget-still-has-to-fit",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Google Play 發布 584 MB 的 Gemma 模型",
+      "summary": "Kevin Desai 示範如何透過 Play for On-Device AI 發布 584 MB 的 Gemma 模型。",
+      "url": "https://androidadventures.dev/shipping-a-584-mb-gemma-model-through-google-play-b4df1825c6b8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Xiaomi、Oppo、Vivo 和 Realme 手機收不到推播通知",
+      "summary": "Rushi Patel 說明 Xiaomi、Oppo、Vivo 和 Realme 的省電機制如何阻擋推播，以及開發者能做哪些調整。",
+      "url": "https://signops.dev/blog/push-notifications-xiaomi-oppo-vivo/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose Multiplatform 中讓浮動動作按鈕變形成對話框",
+      "summary": "Joe Birch 示範如何在 Compose Multiplatform 中，讓浮動動作按鈕以變形動畫展開為對話框。",
+      "url": "https://joebirch.co/uncategorized/morphing-a-floating-action-button-into-a-dialog-in-compose-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hacktoberfest：Kotlin AI 代理函式庫的 13 個小任務，說明清楚、方便上手",
+      "summary": "Manuel Alejandro Hermoso 介紹 Kotlin AI 代理函式庫 Telar 為 Hacktoberfest 準備的 13 個貢獻任務，每個任務範圍小、說明清楚。",
+      "url": "https://dev.to/cuento3yllevo2/hacktoberfest-13-small-well-described-issues-in-a-kotlin-library-for-ai-agents-3b8c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AI 能幫我寫 Kotlin，凌晨 2 點誰來除錯？",
+      "summary": "Mayank Kumar 探討為什麼即使通過 AI 產生的 Android 測試，也無法證明應用程式能在實機上正常運作。",
+      "url": "https://imayankkumar.com/blog/ai-can-write-my-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報和社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發相關服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Event Box",
+      "summary": "浮在畫面上的記錄視窗，可即時顯示 Android 裝置上的分析事件，測試人員無須查看 logcat。",
+      "url": "https://github.com/JpOriginDev/event-box",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeStateMonitor",
+      "summary": "Compose 編譯器外掛，可記錄 composable 重組的原因，逐一列出發生變動的參數或狀態值。",
+      "url": "https://github.com/hellsong/ComposeStateMonitor",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CmpDevicePreview：Compose Multiplatform 裝置預覽函式庫",
+      "summary": "這個 Compose Multiplatform 函式庫可將應用程式顯示在模擬裝置外框中，供網頁預覽。",
+      "url": "https://github.com/Apadmi-Engineering/CMPDevicePreview",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MorphingFab",
+      "summary": "Compose Multiplatform 函式庫，可讓浮動動作按鈕變形成警示對話框。",
+      "url": "https://github.com/hitherejoe/MorphingFab",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Tellyscope",
+      "summary": "以 Kotlin 開發的應用程式，可移除 Android 電視上多餘的預載軟體，也能從手機傳送檔案，無須 root 或電腦。",
+      "url": "https://github.com/man15h/tellyscope",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "在 Android 上新增與編輯聯絡人的更可靠做法",
+      "summary": "Google 宣布應用程式必須改用聯絡人 Intent，取代 WRITE_CONTACTS。Android 17 QPR2 將推出 MANAGE_CONTACTS。",
+      "url": "https://developer.android.com/blog/posts/reliable-way-to-add-and-edit-contacts-android",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "深入 Airbnb 的 UI 動畫架構",
+      "summary": "了解 Airbnb 工程師如何打造流暢又省電的 UI 動畫與文字動畫。",
+      "url": "https://www.youtube.com/watch?v=jXpGFIt7AgQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "代理程式能把我們的 Android 應用程式移植到 iOS 嗎？Code, Commit, Deploy, Repeat（S2E4）",
+      "summary": "Firebase 讓代理程式嘗試將一款 Android 書籍問答應用程式移植到 iOS，看看能否成功。",
+      "url": "https://www.youtube.com/watch?v=xRryePAlo9w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "這項技能如何幫我讀懂 AI 寫的程式碼",
+      "summary": "Philipp Lackner 示範如何將 AI 出題功能整合到 CI，在 pull request 中加入小測驗，幫助審查者理解 AI 撰寫的程式碼。",
+      "url": "https://www.youtube.com/watch?v=5sz5YywkMcE",
+      "sponsored": false
+    }
+  ]
+}

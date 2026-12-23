@@ -1,0 +1,231 @@
+{
+  "number": 494,
+  "date": "2021-11-28",
+  "href": "/issues/issue-494",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "NFC payment experience with MotionLayout on Android",
+      "summary": "Rodrigo Dominguez shares an example of how MotionLayout enabled a wonderful animated experience for users when scanning NFC payments.",
+      "url": "https://medium.com/mercadolibre-tech/our-experience-using-motionlayout-in-nfc-payments-ec4d92205d98",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Get recognized as an ML Expert",
+      "summary": "Elyes Manai shares the steps to earn the Google Professional ML Engineer Certificate!",
+      "url": "https://medium.com/google-developer-experts/get-recognized-as-an-ml-expert-with-the-google-professional-ml-engineer-certificate-c85a67e9270d?source=rss----a67bd6fa7d58---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Solve ANRs Easily with Stack Trace Flame Graphs",
+      "summary": "Get your team the right data to prioritize and solve ANRs based on their business impact. Identify the packages and third-party SDKs that are hurting your Google Play Store ranking. Inspect stack trace flame graphs to find commonalities and point to root causes faster and without guesswork!",
+      "url": "https://go.embrace.io/WBNR-How-to-Solve-ANRs-and-Boost-Google-Play-Store-Ranking_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-494",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose for Desktop: Get Your Weather!",
+      "summary": "Roberto Orgiu shows how to build a desktop weather app with Compose for Desktop! You’ll get user input, fetch network data and display it all with the Compose UI toolkit.",
+      "url": "https://www.raywenderlich.com/26791460-compose-for-desktop-get-your-weather",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Two mutables don’t make a right",
+      "summary": "Zach Klippenstein looks at why you shouldn't put mutable collections inside mutable state holders.",
+      "url": "https://dev.to/zachklipp/two-mutables-dont-make-a-right-2kgp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Forget writing testing scripts, use Waldo.",
+      "summary": "Waldo is the first fully no-code mobile testing solution. Now, anyone on your team can create reliable automated tests and help you fix bugs before your users find them. Try Waldo now, for free.",
+      "url": "https://www.waldo.io/?utm_source=android+dev+weekly+nov+28+issue&utm_medium=web&utm_id=android+dev+weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "It's never been easier to write Unit Tests on Android — Part 1",
+      "summary": "In this article, Begüm Yazıcı explains what Unit tests are, why we should write them, and how to write them.",
+      "url": "https://blog.kotlin-academy.com/it-has-never-been-easier-to-understand-how-to-write-unit-tests-on-android-part-1-5ed1e5d8112b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The “misbehaving” foreground service in Android",
+      "summary": "Leon Chiver encountered random crashes on starting a foreground service. Here's how he tracked down the issue and fixed it.",
+      "url": "https://proandroiddev.com/when-your-app-makes-android-foreground-services-misbehave-8dbcc57dd99c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Keep your App secure with dependencyCheck",
+      "summary": "Cédric writes about dependencyCheck, a tool to verify third-party libraries don’t have security holes.",
+      "url": "https://proandroiddev.com/keep-your-app-secure-with-dependencycheck-585d61aff3c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Perfectionism vs excellence",
+      "summary": "Hannes Dorfmann's musings about perfectionism vs striving for excellence.",
+      "url": "https://hannesdorfmann.com/perfectionism-vs-excellence/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to create a Bottom Sheet with Jetpack Compose",
+      "summary": "In Jetpack Compose, we have two types of bottom sheets, the BottomSheetScaffold and the ModalBottomSheetLayout. John Codeos shows examples of how to use both.",
+      "url": "https://johncodeos.com/how-to-create-a-bottom-sheet-with-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hacking the hinge",
+      "summary": "Thomas Künneth shows how to tune your application to look great on devices with a hinge obscuring some of the screen content.",
+      "url": "https://dev.to/tkuenneth/hacking-the-hinge-4a5m",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Workaround for nested scrolling view interop in Compose",
+      "summary": "Chris Banes shares this workaround for nested scrolling view interop in JetpackCompose. It allows you to use nested scrolling layouts in a ComposeView, so that they dispatch the correct calls to view parents (AppBarLayout, etc).",
+      "url": "https://twitter.com/chrisbanes/status/1464212757952217090?s=27",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The famous and unthought MVI \"misconception\" alongside MVVM",
+      "summary": "You might have heard of MVC, then we have MVP, MVVM, MVI etc… if you add any letter after MV it might exist already. FunkyMuse ponders some misconceptions around these patterns.",
+      "url": "https://funkymuse.dev/posts/the-story-of-mvi/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lazy dev: Indexed Branch Switching",
+      "summary": "Zarah Dominguez expands on her last article with this quick tip. She shows how to make it easier to switch branches among the last several used.",
+      "url": "https://zarah.dev/2021/11/15/co-branch-alias.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle and AGP build APIs: How to write a plugin",
+      "summary": "In this article, Murat Yener shows how to extend your build by writing your own plugin.",
+      "url": "https://medium.com/androiddevelopers/gradle-and-agp-build-apis-how-to-write-a-plugin-1695b590e4ec?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Konrad is looking for Android developers of all experience levels to join our mobile team building native apps for the world’s most exciting companies. Our team of 200+ developers is always looking to solve challenging problems, learn, and have fun!",
+      "url": "https://grnh.se/72f3d9503us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Software Engineer - Android",
+      "summary": "Squarespace is looking for a Senior Software Engineer - Android to join our small, collaborative team responsible for the end-to-end development of our Android applications and the long-term vision of Squarespace on mobile devices. You will report to our Engineering Manager in New York City.",
+      "url": "https://grnh.se/3b73d1d61us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "We are seeking android software developer candidates with different levels of experience ranging from junior to senior. Design and develop the world’s best in-vehicle applications for GM Infotainment systems Responsible for the entire software development process of your domain.",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Markham-Ontario-Canada/Intermediate-Android-Developer_JR-000050534",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "mockative",
+      "summary": "Mocking for Kotlin/Native and Kotlin Multiplatform using the Kotlin Symbol Processing API (KSP)",
+      "url": "https://github.com/mockative/mockative",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "swiftpoet",
+      "summary": "SwiftPoet is a Kotlin and Java API for generating .swift source files. Source file generation can be useful when doing things such as annotation processing or interacting with metadata files.",
+      "url": "https://github.com/outfoxx/swiftpoet",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Dokka Is In Beta – Try It Now and Share Your Feedback!",
+      "summary": "JetBrains announced that Dokka has reached Beta. They are close to making it Stable, but they need your feedback about the major new feature delivered in Beta – the new HTML output format.",
+      "url": "https://blog.jetbrains.com/kotlin/2021/11/dokka-beta/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KMM Plugin for Android Studio 0.3.0 Released",
+      "summary": "The KMM Plugin for Android Studio 0.3.0 was recently released! It comes with lots of new features and improvements that simplify the creation of new KMM projects and improve the process of developing iOS applications based on Kotlin Multiplatform Mobile.",
+      "url": "https://blog.jetbrains.com/kotlin/2021/11/kmm-plugin-for-android-studio-0-3-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.6.0 Multiplatform warning for library developers",
+      "summary": "Authors of Kotlin Multiplatform libraries with Android targets please be aware that JetBrains recently discovered a couple of issues affecting the compatibility of libraries published in setups that use the most recent versions of Kotlin, Gradle, and the Android Gradle plugin",
+      "url": "https://twitter.com/kotlin/status/1463129142627553289?t=qN4OWPjPD0Y-fGxFIgNBKQ&s=03",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Panel Discussion",
+      "summary": "A virtual panel discussion with expert Android engineers Zarah Dominguez, Kaushik Gopal, Chet Haase, and Emily Kager",
+      "url": "https://www.youtube.com/watch?v=zzgFrNopu40",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Mastering Git Essentials for Beginners (the 80/20 of Git)",
+      "summary": "In this video you will learn the 20% of Git commands that will give you 80%+ of the benefit. This course starts from the ground up. No prior git experience is necessary. I'll show you how to create a repository, add commits, review the repository, branch, merge, push to remotes on GitHub and much much more.",
+      "url": "https://www.youtube.com/watch?v=JOIL6gof2BA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Roadmap Highlights November 2021",
+      "summary": "JetBrains has updated the Kotlin public roadmap to reflect plans for Kotlin 1.7 and beyond! In this video, Egor Tolstoy talks about the seven exciting highlights from this update!",
+      "url": "https://www.youtube.com/watch?v=zcpUt5q8ihw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gradle and Build APIs: How to write a plugin",
+      "summary": "On this episode of Gradle and Build APIs for MAD Skills, you will learn how to extend your build by writing your own plugin.",
+      "url": "https://www.youtube.com/watch?v=LPzBVtwGxlo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Release Notes November ‘21",
+      "summary": "In this video, Frank van Puffelen discusses updates from the Firebase Summit 2021, run unified messaging campaigns with FCM and FIAM, automated pre-releasing testing with the App Distribution REST API, and more!",
+      "url": "https://www.youtube.com/watch?v=7KaNHpOPYTs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Latest Book Recommendations from Fragmented",
+      "summary": "In this episode, Donn and Kaushik talk about some of the books that they’re reading and thoughts and recommendations on each.",
+      "url": "https://fragmentedpodcast.com/episodes/224/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Dangers of Jetpack Compose",
+      "summary": "In this episode, Gabor Varadi shares his experiences in using Jetpack Compose in real-world Android applications and explains problems we have to watch out for. He also shares his opinions on MVVM vs MVI architecture, reactive programming with Flow vs RxJava, and much more.",
+      "url": "https://www.youtube.com/watch?app=desktop&v=RZLI4_1MZ5E",
+      "sponsored": false
+    }
+  ]
+}

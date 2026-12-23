@@ -1,0 +1,168 @@
+{
+  "number": 682,
+  "date": "2025-07-06",
+  "href": "/issues/issue-682",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🚀 Faster Android app releases with automated QA",
+      "summary": "Manual testing on Android is slow, fragmented, and unreliable—and without broad device coverage, critical bugs slip through. QA Wolf delivers 80% automated coverage in weeks, running tests on high-fidelity Android emulators with full gesture, sensor, and visual support. Tests run in 100% parallel with zero flakes—so you can release faster, with confidence. Schedule a demo.",
+      "url": "https://www.qawolf.com/?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=ACQ_All_Demo_Conversions__NewsletterAudience_-_Newsletter_FasterAndroidAppReleases_20250622-None_Experiment-FALSE&utm_term=cta-ScheduleADemo&utm_content=FasterAndroidAppReleases_ScheduleADemo_None_Headline%3AFasterAndroidAppReleasesWithAutomatedQA____Newsletter-PrimaryPlacement_20250622_v1_",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Alarmee: Schedule Local and Push Notifications in KMP",
+      "summary": "Vivien Mahé presents Alarmee, a KMP library for unified local and push notification scheduling on Android and iOS via a single shared API.",
+      "url": "https://vivienmahe.medium.com/alarmee-schedule-local-and-push-notifications-in-kmp-44ea47972ae7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How I Optimize My Android App from 15MB to under <2MB",
+      "summary": "Mubarak Basha shrank his app from 15 MB to 1.7 MB via osmdroid replacement, R8/ProGuard with resource shrinking, and WebP asset conversion.",
+      "url": "https://mubaraknative.medium.com/how-i-optimize-my-android-app-from-15mb-to-under-2mb-2612c759362a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Current Status of Test Fixtures Support in Android",
+      "summary": "Andrzej Zabost highlights that AGP 8.5 now supports Kotlin in Android test fixtures behind an experimental flag, improving shared test utility setup despite limited documentation.",
+      "url": "https://brightinventions.pl/blog/current-test-fixtures-support-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Kotlin Flow Operator Cheat Sheet",
+      "summary": "Omar offers a practical Kotlin Flow operator cheat sheet with real-world Android coroutine use cases covering essential transform, flatten, combine, buffering, and error-handling operators.",
+      "url": "https://omaroid.medium.com/the-kotlin-flow-operator-cheat-sheet-01a4cf8978a2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Deep Dive into Jetpack Compose Text Views : The Secret Life of Composable",
+      "summary": "Richa Sharma reveals how Compose optimizes Text() via compiler-generated parameters, slot tables, bitmask checks, and direct Canvas rendering.",
+      "url": "https://sharmaricha7724.medium.com/deep-dive-into-jetpack-compose-text-views-the-secret-life-of-composable-dea4b12bd725",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "When Kotlin object Stops Being a Singleton",
+      "summary": "Anatolii Frolov highlights that Kotlin object singletons can be duplicated by libraries like Gson, so custom adapters are necessary to preserve true singleton behavior when deserializing.",
+      "url": "https://proandroiddev.com/when-kotlin-object-stops-being-a-singleton-604a3354e4ec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a Compose Multiplatform app: Part 3",
+      "summary": "Domen Lanišnik enables offline caching and error handling in a Compose Multiplatform news app using SQLDelight and retry logic.",
+      "url": "https://proandroiddev.com/building-a-space-flight-news-app-with-compose-multiplatform-for-android-ios-and-desktop-part-3-1efe6545f885",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Managing state across navigation in Jetpack Compose",
+      "summary": "Dmitry Glazunov explains state management in Jetpack Compose using ViewModels, SavedStateHandle, CompositionLocal, rememberSaveable, and Navigation 3’s rememberNavBackStack for robust navigation and config-change handling.",
+      "url": "https://proandroiddev.com/managing-state-across-navigation-in-jetpack-compose-7ff5a9f49864",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating to Jetpack Compose Navigation 3",
+      "summary": "Stefano Natali outlines migrating to Nav3 by adopting NavKey for screen types, custom back stack management, NavDisplay, and direct back‐stack manipulation in navigation actions.",
+      "url": "https://proandroiddev.com/migrating-to-navigation-3-in-jetpack-compose-34b0389a9aea",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Firebase Studio — Your ultimate product development toolkit",
+      "summary": "Abhishek Doshi showcases Firebase Studio, a VS Code–based AI development workspace that streamlines full-stack app creation and deployment from the browser using Gemini.",
+      "url": "https://medium.com/google-developer-experts/firebase-studio-fa51e6ad6116",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Don't use Type-safe Project Accessors with Kotlin Gradle DSL",
+      "summary": "Zac Sweers cautions that using type-safe project accessors in Kotlin Gradle DSL can break incremental builds due to ABI changes, recommending disabling them for better build performance.",
+      "url": "https://www.zacsweers.dev/dont-use-type-safe-project-accessors-with-kotlin-gradle-dsl/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Curious case of missing Bottom Sheet Previews",
+      "summary": "Saurabh Arora shows how using rememberStandardBottomSheetState makes modal bottom sheet previews visible, fixing hidden sheet issues during Jetpack Compose screenshot tests.",
+      "url": "https://saurabharora.dev/posts/curious-case-of-missing-bottom-sheet-previews/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "alarmee",
+      "summary": "A Kotlin/Compose Multiplatform library to schedule alarms, display local notifications, and handle push notifications on Android and iOS.",
+      "url": "https://github.com/Tweener/alarmee",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play's Indie Games Fund in Latin America returns for its 4th year",
+      "summary": "Google announces a $2M Indie Games Fund in Latin America supporting 10 studios ($150K–$200K each); apply by July 31, 2025, early entries by July 15 preferred.",
+      "url": "https://android-developers.googleblog.com/2025/07/google-plays-indie-games-fund-latin-america-returns-2025.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Get ready for the next generation of gameplay powered by Play Games Services",
+      "summary": "Google introduces Play Games Services v2 with improved achievements, promotions, seamless sign‑in, and AI avatars, urging developers to migrate by May 2026.",
+      "url": "https://android-developers.googleblog.com/2025/06/get-ready-for-next-generation-gameplay-play-games-services.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Embedded Layout Inspector | Jetpack Compose Tips",
+      "summary": "This walkthrough breaks down how to access the Embedded Layout Inspector in Android Studio, navigate its features like the Component Tree and Attributes Panel, and make the most of tools like Deep Inspect.",
+      "url": "https://www.youtube.com/watch?v=HxCHwExm9rM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "FFmpeg-Kit + 16 KB Page Size In Android*🚀",
+      "summary": "Agam Koradiya details building and integrating a 16 KB-compatible FFmpeg‑Kit .aar to meet Google Play’s Android 15+ page size requirement.",
+      "url": "https://proandroiddev.com/ffmpeg-kit-16-kb-page-size-in-android-d522adc5efa2",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "June 2025: Updates to SDK and CLI, Firebase Crashlytics, and more",
+      "summary": "Catch up on the latest Firebase releases from June 2025 with Cynthia, covering new ways to test your app, Firebase Crashlytics, CLI and SDK updates, and much more!",
+      "url": "https://www.youtube.com/watch?v=0c8pKtWObDY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Devs Live Stream - Coupling & Cohesion",
+      "summary": "Jov Mit's live-coding stream covering architecture, rules & principles and coupling & cohesion.",
+      "url": "https://www.youtube.com/watch?v=JNGPZezLpdU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "New Stable Android Studio, Firebender AI & More - Android News July 2025",
+      "summary": "Philipp Lackner goes over the most relevant changes of Android & KMP from June.",
+      "url": "https://www.youtube.com/watch?v=R08ggLxcNVY",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Software engineering with LLMs in 2025: reality check",
+      "summary": "How are devs at AI startups and in Big Tech using AI tools, and what do they think of them? A broad overview of the state of play in tooling, with Anthropic, Google, Amazon, and others",
+      "url": "https://newsletter.pragmaticengineer.com/p/software-engineering-with-llms-in-2025",
+      "sponsored": false
+    }
+  ]
+}

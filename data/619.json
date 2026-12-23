@@ -1,0 +1,189 @@
+{
+  "number": 619,
+  "date": "2024-04-21",
+  "href": "/issues/issue-619",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "互動示範：使用者在哪裡遇到應用程式問題？",
+      "summary": "透過自助導覽，體驗如何快速找出並解決影響使用者的問題。Embrace 可將任何錯誤與滑鼠點擊、觸控點按、網路呼叫、操作足跡等技術與行為事件放在一起檢視。完整呈現使用者工作階段的事件時間軸，幫助你更快解決問題。",
+      "url": "https://get.embrace.io/user-impacting-issue-product-demo/?utm_source=newsletter&utm_medium=email&utm_campaign=android-weekly-4-21-24&campaign_id=701Ux000009V4YRIA0",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose 中使用 XML View",
+      "summary": "Donovan LaDuke 上一篇介紹如何在既有的 XML View 中使用 Compose，這篇則詳細說明如何反過來，在 Compose 中使用 XML View。",
+      "url": "https://dladukedev.com/articles/034_xml_views_in_compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我從應用程式中移除了（一小部分）Jetpack Compose",
+      "summary": "Donn Felker 說明為什麼 XML Toolbar 比放在 ComposeView 裡的 AppBar 簡單得多，需要的程式碼也更少。",
+      "url": "https://www.donnfelker.com/i-removed-jetpack-compose-from-my-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式發版流程出了問題，該怎麼改善？",
+      "summary": "發版流程混亂又耗時。其他領域的軟體工程師通常有基礎架構支援，行動開發工程師卻得自己寫指令碼，每次發版還得花上好幾個小時回想上次的做法。從開發到把應用程式交到使用者手中，種種繁雜又乏味的工作占去大量時間，讓工程師無暇處理更重要的事。該怎麼改善？",
+      "url": "https://www.runway.team/blog/mobile-releases-are-broken-for-engineers-why-are-we-ok-with-this?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=aprilsponsors",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "組合 Flow 操作的一種模式",
+      "summary": "Renato Costa 探討 Kotlin Flow 如何透過可暫停的操作處理資料串流。",
+      "url": "https://kt.academy/article/pattern_for_composing_flows",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我剛把 N8 開源了",
+      "summary": "Eric Donovan 介紹 N8，這是以純 Kotlin 撰寫、以狀態驅動的導覽函式庫。",
+      "url": "https://dev.to/erdo/ive-just-open-sourced-n8-4foe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Ktor 與 SQLDelight 建立跨平台應用程式",
+      "summary": "本教學示範如何在 Android Studio 中使用 Kotlin Multiplatform，開發適用於 iOS 與 Android 的進階行動應用程式。",
+      "url": "https://www.jetbrains.com/help/kotlin-multiplatform-dev/multiplatform-ktor-sqldelight.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 中的巢狀 LazyColumn",
+      "summary": "Narayan Panthi 示範如何在 Jetpack Compose 中建立巢狀 LazyColumn。",
+      "url": "https://blog.kotlin-academy.com/nested-lazycolumn-in-jetpack-compose-79cc5d56c603",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ML Kit Document Scanner 實作",
+      "summary": "Julien Salvi 探索並整合 ML Kit 的新函式庫，讓使用者能直接在 Android 應用程式中將紙本文件數位化。",
+      "url": "https://juliensalvi.medium.com/ml-kit-document-scanner-in-action-1c3a49ef5a33",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "留意不斷拉長的建置時間",
+      "summary": "Kevin Schildhorn 探討為何許多團隊採用的架構超出實際需求或原先規劃，以致 Kotlin Multiplatform 的建置時間可能變長。",
+      "url": "https://touchlab.co/touchlab-build-only-what-you-need",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 ClickableText 可組合函式遷移至 LinkAnnotation",
+      "summary": "ClickableText 可組合函式已標示為棄用。Joe Birch 示範如何改用較新的 LinkAnnotation。",
+      "url": "https://joebirch.co/android/migrating-from-the-clickabletext-composable-to-linkannotation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 KMP 中設定 Firebase",
+      "summary": "Firebase 尚未正式支援 Kotlin Multiplatform（KMP）。FunkyMuse 示範如何使用支援 KMP 的開源 SDK 封裝函式庫。",
+      "url": "https://funkymuse.dev/posts/kmp-firebase/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。來這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "n8",
+      "summary": "以狀態驅動的導覽函式庫。",
+      "url": "https://github.com/erdo/n8",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "firebase-kotlin-sdk",
+      "summary": "Firebase Kotlin SDK 是以 Kotlin 為優先的 Firebase SDK。它的 API 類似官方 Firebase Android SDK Kotlin Extensions，也支援跨平台專案。",
+      "url": "https://github.com/GitLiveApp/firebase-kotlin-sdk",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Playground 使用者調查",
+      "summary": "你有在用 Kotlin Playground 嗎？填寫 JetBrains 的問卷，一起決定 Kotlin Playground 未來的發展方向！",
+      "url": "https://surveys.jetbrains.com/s3/kt-play-twi",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "行內函式：inline、crossinline 與 noinline",
+      "summary": "Dave Leeds 介紹行內函式的基礎與細節，並說明如何用 crossinline 與 noinline 得到預期的行為。",
+      "url": "https://www.youtube.com/watch?v=T9sAlxqYFYc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為 Jetpack Compose UI 的重組除錯的 4 種方法",
+      "summary": "Charfaoui Younes 示範在 Jetpack Compose UI 中處理重組的四種方法。",
+      "url": "https://www.youtube.com/watch?v=Az9wDPMX92g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin Multiplatform 在 Android 與 iOS 上輕鬆從網址載入圖片 🌼",
+      "summary": "Stevdza-San 示範如何在 Android 與 iOS 上輕鬆從網址載入圖片。",
+      "url": "https://www.youtube.com/watch?v=8y65xBHDHK0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 15 Beta、Android Studio 中的 Gemini、Google Drive 改進等消息",
+      "summary": "認識 Android 15 Beta，了解 Android Studio 如何用 Gemini Pro 簡化並加快 Android 開發、Google Drive 如何將程式碼量與開發時間減半，以及如何在 Compose 中使用依賴注入。",
+      "url": "https://www.youtube.com/watch?v=DOvKN5tXIWg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "程式設計直播：繼續開發我們的 Android 應用程式！",
+      "summary": "Code with the Italians 深入介紹他們開發的開源 Android 應用程式，讓使用者能以隱私優先的方式分享照片。",
+      "url": "https://www.youtube.com/watch?v=Hd-J8o3Gkd4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "MVVM 與 MVI：一次搞懂兩者的差異",
+      "summary": "Philipp Lackner 帶你了解 MVVM 與 MVI 的差異。",
+      "url": "https://www.youtube.com/watch?v=b2z1jvD4VMQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 專案遷移至 Version Catalogs 完整指南",
+      "summary": "Daniel Atitienei 介紹新的 Version Catalogs，說明採用它的好處及遷移方式。",
+      "url": "https://www.youtube.com/watch?v=i1o3kdb6lkA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Firebase Device Streaming 在實體裝置上測試 Android 應用程式",
+      "summary": "Yanneck Reiß 探討由 Firebase 提供支援的 Android Studio Device Streaming 功能。",
+      "url": "https://www.youtube.com/watch?v=hnEgThgsI8Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Pavlo Stavytskyi 一起用自動化推動 Android 專案採用 Bazel",
+      "summary": "這場演講介紹 Bazel 如何幫助你縮短專案的建置時間。",
+      "url": "https://www.youtube.com/watch?v=xkGcrLn2yIs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "2024 年將應用程式上架到 Google Play 的 14 個步驟",
+      "summary": "Dmitri Chernysh 帶你逐步完成將應用程式上架到 Google Play 的流程。",
+      "url": "https://www.youtube.com/watch?v=H4JqiOQ1VNU",
+      "sponsored": false
+    }
+  ]
+}

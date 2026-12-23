@@ -1,0 +1,182 @@
+{
+  "number": 312,
+  "date": "2018-06-03",
+  "href": "/issues/issue-312",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "重整 Litho 的 CircleCI 設定以支援 Workflows",
+      "summary": "Pavlos-Petros Tournaris 說明他如何改善開源專案 Litho 在 CircleCI 上的自動化建置流程。",
+      "url": "https://medium.com/@p.tournaris/restructuring-lithos-circeci-config-for-workflows-38bb9e28f56a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation Architecture Components",
+      "summary": "Navigation 元件包含一組工具、API 與資源，讓你能以宣告式、視覺化的方式建構 App 導覽。Eric Maxwell 概述其運作方式。",
+      "url": "https://www.bignerdranch.com/blog/navigation-architecture-components/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓螢幕瀏海融入設計",
+      "summary": "Android P 的新功能之一是支援螢幕缺口。Cyril Mottier 分享幾個巧妙的技巧，將缺口融入 App 的視覺設計。",
+      "url": "https://cyrilmottier.com/2018/05/31/fun-with-cutouts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Android Go 最佳化要訣",
+      "summary": "了解如何針對 Android (Go edition) 最佳化 App 或遊戲，提升使用體驗。",
+      "url": "https://medium.com/googleplaydev/how-to-optimize-your-app-for-android-go-edition-f0d2bedf9e03",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "機器人會夢見 UI 測試嗎？",
+      "summary": "Artur Dryomov 詳細介紹各個測試層級，以及如何將它們運用在 Android 開發上。",
+      "url": "https://arturdryomov.online/posts/do-androids-dream-of-ui-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "可維護的架構：關注點分離",
+      "summary": "打造易於維護、有彈性的程式碼庫並不容易，卻是軟體工程的重要環節。Mark Allison 在這個系列中檢視一款簡單可用的天氣 App，探討其設計問題。",
+      "url": "https://blog.stylingandroid.com/maintainable-architecture-introduction-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Store + Room：反應式 Repository",
+      "summary": "Mike Nakhimovich 介紹開源函式庫 Store 如何透過更新，新增對 Room 資料持久化函式庫的支援。",
+      "url": "https://medium.com/s23nyc-tech/storeroom-a8d6391bccb7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Airbnb 如何整合 GraphQL 與 Thrift",
+      "summary": "Airbnb 前端工程師看重 GraphQL 快速迭代的能力與彈性，後端工程師則看重 Thrift 的穩定性與明確規格。本文分享兩個團隊如何展開對話，打造雙方都適用的方案。",
+      "url": "https://medium.com/airbnb-engineering/reconciling-graphql-and-thrift-at-airbnb-a97e8d290712",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google I/O 2018 的 Android 測試新知（第 1 篇）",
+      "summary": "Bart Ziemba 與 Jonathan Taylor 分享並整理他們在 Google I/O 2018 最喜歡的演講。",
+      "url": "https://blog.novoda.com/whats-new-in-android-testing-google-i-o-2018-sum-up/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Dagger 改善 Retrofit 的初始化流程",
+      "summary": "Warren Smith 分享他喜愛的一種模式：利用 Dagger 延遲初始化 OkHttpClient，直到首次發出網路請求時，才在背景執行緒建立它。",
+      "url": "https://medium.com/@naturalwarren/sharpening-retrofit-with-dagger-7a6063e9d286",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Sceneform 開發 ARCore App（第 1 篇）",
+      "summary": "Hari Vignesh Jayapalan 在這個系列中以簡單範例介紹 AR、ARCore SDK 與 Sceneform Framework 的基礎。讀完整個系列，你就能完成一款 AR App。",
+      "url": "https://proandroiddev.com/building-arcore-apps-using-sceneform-part-1-b9e57d1057e6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "動態功能模組：Android 隨需模組",
+      "summary": "Saurabh Patel 延續 Dynamic App Bundles 系列，逐步解說如何在 App 中實作隨需功能模組。",
+      "url": "https://proandroiddev.com/dynamic-feature-module-android-ondemand-module-android-app-bundle-ea0d872b32d",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 64k 名 Android 開發者",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "雕塑軟體動畫",
+      "summary": "設計動畫就是雕塑時間，掌握時機與節奏至關重要。Pasquale D’Silva 說明為何設計動畫一定得考量時間安排。",
+      "url": "https://medium.com/@pasql/sculpting-software-animation-7d818ddcd40a",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "分頁列成了新的漢堡選單",
+      "summary": "Fabian Sebastian 探討一種被過度使用的導覽模式。提示：就是分頁列。",
+      "url": "https://uxplanet.org/tab-bars-are-the-new-hamburger-menus-9138891e98f4",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "無論身在何處，都能以 Android 開發者的身分參與精彩專案。加入領先的遠端開發者社群 X-Team，一起學習、成長並發揮潛力。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad&utm_campaign=androidweekly-q4-18",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "你將主導原生行動閱讀與投稿工具的架構設計及開發。這個備受矚目的職位，讓你在一家致力於改善媒體現況的新創公司，參與形塑開發文化與產品架構。",
+      "url": "https://grnh.se/d23srxg11",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "swarmer",
+      "summary": "可平行建立並啟動多個 Android 模擬器的反應式工具。",
+      "url": "https://github.com/gojuno/swarmer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PhotoEditor",
+      "summary": "簡單易用的照片編輯函式庫，能像製作限時動態一樣，用畫筆、文字、emoji 與貼圖編輯圖片。",
+      "url": "https://github.com/burhanrashid52/PhotoEditor",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Jetpack：ViewModel",
+      "summary": "深入認識 Jetpack 的 ViewModel。它是 Lifecycle 函式庫的一部分，協助你解決 Android 常見的生命週期問題，讓 App 更容易維護與測試。",
+      "url": "https://www.youtube.com/watch?v=5qlIPTDE274&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Jetpack：自動調整字級的 TextView",
+      "summary": "為提升文字閱讀體驗，Material Design 建議採用動態字級，避免一律使用小字或截斷較大字級的文字。",
+      "url": "https://www.youtube.com/watch?v=JYrpEAz_A1U&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：WorkManager",
+      "summary": "本集 Chet 與 Tor 訪問 Sumir Kataria，暢談在 Google I/O 發表的新函式庫 WorkManager。",
+      "url": "http://androidbackstage.blogspot.com/2018/06/episode-93-workmanager.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fragmented：與 GDE Mike Nakhimovich 談 GraphQL 和 Apollo（第 1 集）",
+      "summary": "本集團隊與 GDE Mike Nakhimovich 暢談 GraphQL。他參與開發的 Apollo for Android，已成為 Android 上公認的 GraphQL 官方用戶端。",
+      "url": "http://fragmentedpodcast.com/episodes/125/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "學 Android：開發者希望初學時就知道的事",
+      "summary": "剛開始學 Android 時，有哪些事是開發者希望早點知道的？Nate Ebel 向廣大 Android 社群提問，並整理大家的回答。",
+      "url": "https://www.youtube.com/watch?v=T-TjgGM3U2I&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "2018 年 Q2 開發者經濟調查",
+      "summary": "",
+      "url": "http://vmob.me/DE2Q18AndroidWeekly",
+      "sponsored": false
+    }
+  ]
+}

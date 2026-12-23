@@ -1,0 +1,203 @@
+{
+  "number": 346,
+  "date": "2019-01-27",
+  "href": "/issues/issue-346",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android 設定 Material Components 主題",
+      "summary": "Nick Rout 示範如何在 AndroidX 專案中設定 Material Components 主題。",
+      "url": "https://medium.com/over-engineering/setting-up-a-material-components-theme-for-android-fbf7774da739",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用輕彈動畫引導 Android 新手",
+      "summary": "efe budak 示範如何用細微的彈跳動畫，引導使用者發現隱藏的手勢操作。",
+      "url": "https://android.jlelse.eu/android-onboarding-hop-animation-1d1651b87e2c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "推播有問題？GCM 即將停用？試試 Smart Notifications",
+      "summary": "透過儀表板與 API 即時管理本機通知，讓行動訊息可靠送達。還能依據裝置上的 200+ 項資料決定傳送時機，使用者資料全程留在手機上。GCM 即將於 4 月停用，裝置端智慧推播是強而有力的替代方案。",
+      "url": "https://www.openback.com/migrating-from-gcm-upgrade-to-smart-push/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入認識 Kotlin 的 Coroutines 與 Channels",
+      "summary": "Jag Saund 透過圖解介紹 Coroutines 與 Channels 的概念。",
+      "url": "https://medium.com/@jagsaund/kotlin-coroutines-channels-csp-android-db441400965f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Hired 找到下一份 Android 工作",
+      "summary": "Hired 是排名第 1 的 Android 開發者求職平台，運用先進技術，為你媒合全球最具創新力的公司。只要建立 1 份個人檔案，就能探索數千個工作機會。",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "recyclerview-selection 使用指南",
+      "summary": "Marcos Holgado 試用 recyclerview-selection 函式庫，分享實作方式與過程中遇到的問題。",
+      "url": "https://proandroiddev.com/a-guide-to-recyclerview-selection-3ed9f2381504",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "WorkManager 入門",
+      "summary": "Lyla Fujiwara 介紹如何運用較新的 WorkManager，以多種方式執行背景工作。",
+      "url": "https://medium.com/androiddevelopers/workmanager-basics-beba51e94048",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Gradle 的 includeGroup 節省時間、降低風險",
+      "summary": "Jeb Ware 示範 Gradle 5.1 一項容易忽略的實用新功能，讓你指定各項依賴套件的下載來源。",
+      "url": "https://jebware.com/blog/?p=573",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 vararg 與展開運算子",
+      "summary": "Tibi Csabai 從 vararg 與展開運算子的基本用法談起，再探討較複雜的情境，並分析背後的運作方式。",
+      "url": "https://medium.com/@tibi.csabai/kotlins-vararg-and-spread-operator-4200c07d65e1?fbclid=IwAR3X04cokkZQoufzt-M16GC2KnIrTHS3vrgl82fCv2bXQVOGtmdG26fTZIg",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 上的 Firebase UI 身分驗證元件",
+      "summary": "Firebase UI 提供一組工具，讓開發者更容易在應用程式中實作常見的 UI 元件。Joe Birch 帶你認識其中的身分驗證元件。",
+      "url": "https://medium.com/@hitherejoe/exploring-firebase-ui-on-android-authentication-7a6fc6b7e35",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何撰寫演講摘要",
+      "summary": "Victoria Gonda 在籌備 Chicago Roboto 期間讀了許多演講摘要。她分享常見的寫法與問題，供你準備下一份演講提案時參考。",
+      "url": "https://medium.com/victoriagonda/advice-for-writing-abstracts-8ef259498676",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 最佳化：假設值",
+      "summary": "Jake Wharton 繼續深入探討 R8 最佳化，這次介紹新的 -assumevalues 選項及其運作方式。",
+      "url": "https://jakewharton.com/r8-optimization-value-assumption/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Fastlane 自動化 Android 建置與發布流程（第 I 篇）",
+      "summary": "Fastlane 能將發布流程自動化，大幅縮短發布週期。Roger Taracha 在系列首篇示範如何在專案中設定 fastlane。",
+      "url": "https://medium.com/@thedancercodes/automating-the-android-build-and-release-process-using-fastlane-part-i-fb3ce61b678",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Stetho 監控 WebSockets",
+      "summary": "Alex 示範如何擴充 Facebook 的 Stetho 函式庫，在 Android 上為 WebSockets 連線除錯。",
+      "url": "http://zenandroid.io/monitoring-websockets-with-stetho/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不必重新整理資料也能更新 RecyclerView 內容",
+      "summary": "Miguel J. Sesma 示範如何只修改特定的 ViewHolder 項目，省去重繪，避免 RecyclerView 出現顯示異常。",
+      "url": "https://medium.com/@MiguelSesma/update-recycler-view-content-without-refreshing-the-data-bb79d768bde8",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Lyft 徵 Android 工程師",
+      "summary": "如果你熱愛開發應用程式，希望再精進技術，歡迎加入 Lyft。我們的應用程式有數百萬人使用，團隊也以自己的作品為榮。我們重視良好的開發實務，仔細規劃程式碼架構，並以快速發布為目標安排團隊運作。",
+      "url": "https://boards.greenhouse.io/lyft/jobs/4015202002?gh_jid=4015202002",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "刊登職缺，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "InternalAppStore",
+      "summary": "管理自己的內部 Android 應用程式商店。",
+      "url": "https://github.com/SimonMarquis/InternalAppStore",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "flank",
+      "summary": "為 Firebase Test Lab 設計的 Android 與 iOS 測試執行工具，支援大規模平行測試。",
+      "url": "https://github.com/TestArmada/flank",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Lives",
+      "summary": "提供 Kotlin 與 Java 使用的 Android LiveData 擴充功能。",
+      "url": "https://github.com/adibfara/Lives",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Coiny",
+      "summary": "這款加密貨幣應用程式介面精美，採用 Kotlin、MVP、RxJava2、Retrofit 與 Room，可藉此看看這些函式庫的實際用法。",
+      "url": "https://github.com/pranayairan/coiny",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidRibbon",
+      "summary": "簡單美觀、帶有閃光效果的緞帶檢視元件。",
+      "url": "https://github.com/skydoves/AndroidRibbon",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google I/O 2019 公布活動日期與地點",
+      "summary": "今年的 Google I/O 將於 5 月 7 至 9 日在 Shoreline Amphitheatre 舉行。",
+      "url": "https://twitter.com/sundarpichai/status/1088935342382534656?s=03",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Mobile Developer Day 將在 GDC 2019 登場",
+      "summary": "Google 將在 Game Developers Conference 舉辦 Google Mobile Developer Day，以一整天的議程介紹工具與最佳實務，幫助開發者在 Google Play 成功經營手機遊戲業務。可到場參加或觀看直播。",
+      "url": "https://android-developers.googleblog.com/2019/01/google-mobile-developer-day-is-coming.html",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "開發一款應用程式要花多少錢？",
+      "summary": "本文估算開發一款應用程式需要多少時間與金錢。費用可能因國家而異，工時估算則相當準確。",
+      "url": "https://mlsdev.com/blog/53-how-much-does-it-cost-to-develop-a-mobile-app",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "學 Kotlin：for 迴圈的 6 種用法",
+      "summary": "Nate Ebel 介紹 Kotlin 的 for 迴圈基礎，並示範 6 種不同用法。",
+      "url": "https://www.youtube.com/watch?v=9j7lQhMl3Lc&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Droidcon Boston，2019 年 4 月 8 至 9 日",
+      "summary": "Droidcon Boston 回來了！2019 年 4 月 8 至 9 日，加入活躍的新英格蘭 Android 社群，與來自世界各地的 30+ 位講者一起深入探討技術。想上台分享，請在 2019 年 1 月底前投稿：http://bit.ly/dcbos-19-cfp。想參加活動，購票時輸入 ANDROID-WEEKLY-10-OFF 即可折抵 10%。",
+      "url": "https://www.eventbrite.com/e/droidcon-boston-2019-tickets-51797973132?discount=ANDROID-WEEKLY-10-OFF",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "number": 435,
+  "date": "2020-10-11",
+  "href": "/issues/issue-435",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Sharesheet: Old Dog, New Tricks",
+      "summary": "Vlad Sonkin explores the most recent share sheet updates and some new tricks.",
+      "url": "https://vladsonkin.com/android-sharesheet-old-dog-new-tricks/?utm_source=feedly&utm_medium=rss&utm_campaign=android-sharesheet-old-dog-new-tricks",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Don’t argue with default arguments",
+      "summary": "Short and easy to use, default arguments allow you to implement function overloads without the boilerplate. Read on and let Florina Muntenescu describe how default arguments work under the hood.",
+      "url": "https://medium.com/androiddevelopers/dont-argue-with-default-arguments-2245b2c752c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kobiton’s ITA declares war against flaky tests",
+      "summary": "Say goodbye to “NoSuchElement” exceptions, and hello to Intelligent Test Automation. Our Appium Anywhere technology puts an end to brittle and flaky test scripts with machine learning and a self-healing scripting engine for easy reuse across device manufacturers. Learn more today!",
+      "url": "https://kobiton.com/intelligent-test-automation/?utm_campaign=ita-android-weekly&utm_source=android-weekly&utm_medium=email&utm_content=flaky-tests",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines in Android Summary",
+      "summary": "Roman Kamyshnikov's concise summary of various articles and talks about the use of Kotlin coroutines in Android.",
+      "url": "https://medium.com/swlh/kotlin-coroutines-in-android-summary-1ed3048f11c3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Kotlin implement lambda under the hood",
+      "summary": "In this post, Yawei talks about how Kotlin implements and optimizes lambda expression from a bytecode level.",
+      "url": "https://medium.com/@yangweigbh/how-kotlin-optimize-lambda-under-the-hood-3f7eb286736c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Model-View-Intent with Unit Tests",
+      "summary": "Adam Hurwitz shows how using the Model-View-Intent pattern (MVI) provides the ability to test built-in to the pattern following the best practice of Test Driven Development (TDD).",
+      "url": "https://proandroiddev.com/android-model-view-intent-with-unit-tests-260e9a0cdd64",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow in Android — Process asynchronous stream",
+      "summary": "In this post, Gaurav Goyal considers Kotlin Flow, its advantages, and use cases.",
+      "url": "https://medium.com/android-microsoft/kotlin-flow-in-android-process-asynchronous-stream-8ece82e857df",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tracking side effects at compile time with suspend",
+      "summary": "In this article, Jorge Castillo considers what it means to think of suspend as a Kotlin stdlib mechanism for flagging and tracking effects at compile time.",
+      "url": "https://jorgecastillo.dev/tracking-side-effects-with-suspend",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Paging Library for Android With Kotlin: Creating Infinite Lists",
+      "summary": "In this tutorial, Harun Wangereka builds a simple Reddit clone that loads pages of information gradually into an infinite list using Paging 3.0 and Room.",
+      "url": "https://www.raywenderlich.com/12244218-paging-library-for-android-with-kotlin-creating-infinite-lists",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Accessing an Android app secret from GitHub Actions using Gradle",
+      "summary": "Often an open-source project will have API keys, auth tokens, and other secrets that definitely shouldn’t end up in source code. Jake Lee shows how to handle these secrets when building via GitHub Actions.",
+      "url": "https://blog.jakelee.co.uk/accessing-android-app-secret-from-github-actions-using-gradle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Github Actions to Automate Our Release Process",
+      "summary": "Rebecca Franks decided to use Github Actions to automate as much of the application release process as possible. Here's how she did it.",
+      "url": "https://riggaroo.dev/using-github-actions-to-automate-our-release-process/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Biometric Authentication on Android — Part 2",
+      "summary": "In this second part, Isai Damier covers how to design your code to handle the different aspects of biometric authentication.",
+      "url": "https://medium.com/androiddevelopers/biometric-authentication-on-android-part-2-bc4d0dae9863",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Biometric Authentication on Android — Part 1",
+      "summary": "Isai Damier covers how to invoke BiometricPrompt with or without encryption and the difference between auth-per-use vs time-bound encryption keys.",
+      "url": "https://medium.com/androiddevelopers/biometric-authentication-on-android-part-1-264523bce85d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Easy Navigation with Bookmarks",
+      "summary": "Zarah Dominguez finds a challenging part of learning a new codebase is navigating through the data flow. She shows how setting and navigating via bookmarks can help!",
+      "url": "https://zarah.dev/2020/10/03/as-bookmarks.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Delegating Delegates to Kotlin",
+      "summary": "Murat Yener shows how Kotlin makes delegation easier by providing support for class and property delegates and even containing some built-in delegates of its own.",
+      "url": "https://medium.com/androiddevelopers/delegating-delegates-to-kotlin-ee0a0b21c52b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "An Updated Look at Launching a Splash Screen",
+      "summary": "Brian Gardner updates and adds a modern touch to an earlier article on adding a Launch/Splash screen to your app.",
+      "url": "https://www.bignerdranch.com/blog/an-updated-look-at-launching-a-splash-screen/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Freelancing",
+      "summary": "Mark Allison shares his experiences and some insights on being a freelance developer to help decide if it is the right path for you.",
+      "url": "https://blog.stylingandroid.com/freelancing/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KtRssReader",
+      "summary": "KtRssReader is a Kotlin library for parsing RSS feed on Android",
+      "url": "https://github.com/ivanisidrowu/KtRssReader",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Orchestra",
+      "summary": "Orchestra is a collection of Android custom view compatible libraries for Jetpack Compose",
+      "url": "https://github.com/skydoves/Orchestra",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "New Release Cadence for Kotlin and the IntelliJ Kotlin Plugin",
+      "summary": "JetBrains announces they will release Kotlin 1.X every six months. These releases will be date-driven, not feature-driven.",
+      "url": "https://blog.jetbrains.com/kotlin/2020/10/new-release-cadence-for-kotlin-and-the-intellij-kotlin-plugin/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Roadmap",
+      "summary": "JetBrains shares the Kotlin roadmap for the next six months.",
+      "url": "https://kotlinlang.org/roadmap.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "kotlinx.serialization 1.0 released",
+      "summary": "JetBrains released version 1.0 of the multiplatform serialization library, kotlinx.serialization",
+      "url": "https://blog.jetbrains.com/kotlin/2020/10/kotlinx-serialization-1-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Improved version targeting in Remote Config",
+      "summary": "Firebase introduced two improvements to Remote Config’s app version targeting functionality - New semantic version number targeting and improved iOS version number targeting",
+      "url": "https://firebase.googleblog.com/2020/10/improved-version-targeting-in-remote.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Assistant Developer Day 2020 (GADD)",
+      "summary": "Playlist for Google Assistant Developer Day (GADD) with all the latest product announcements, newest features and tools, and Google Assistant DevRel answering all your questions!",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsILpqBa1Xpzr3EkMdkMRsi6T",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Serverless Programming",
+      "summary": "In Kaushik & Donn's 200th episode, they talk about Serverless Programming. 🎉 A huge congratulations to them for reaching the 200 episode mark! 🎉",
+      "url": "https://fragmentedpodcast.com/episodes/200/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Extend your Android application with Google Assistant and App Actions",
+      "summary": "App Actions is how developers can integrate Google Assistant into their Android App. Dan Myers explains key concepts and implementation steps for App Actions.",
+      "url": "https://www.youtube.com/watch?v=fV54rTntWX4&feature=emb_title",
+      "sponsored": false
+    }
+  ]
+}

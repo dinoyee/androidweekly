@@ -1,0 +1,175 @@
+{
+  "number": 195,
+  "date": "2016-03-06",
+  "href": "/issues/issue-195",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 建立專案（1/2）",
+      "summary": "學新語言最好的方式，就是實際拿來解決問題。Ciro Rizzon 的新系列將帶你用 Kotlin 建立完整的 Android 專案。",
+      "url": "http://cirorizzo.net/2016/03/04/building-a-kotlin-project/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 建立專案（2/2）",
+      "summary": "上一篇中，Ciro Rizzo 從零建立了新專案。本篇接著動手實作 App 的各個部分。",
+      "url": "http://www.cirorizzo.net/2016/03/04/building-a-kotlin-project-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MediaBrowserServiceCompat 與現代媒體播放 App",
+      "summary": "MediaBrowserServiceCompat 和 MediaBrowserCompat 提供現成的通訊協定，讓媒體播放 Service 能與其他元件溝通。Ian Lake 說明其運作方式。",
+      "url": "https://medium.com/google-developers/mediabrowserservicecompat-and-the-modern-media-playback-app-7959a5196d90#.nmrwyouw8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "快速清除 App 資料",
+      "summary": "開發 App 時，難免需要清空資料目錄。Sebastiano Poggi 分享一個快速完成清理的技巧。",
+      "url": "https://medium.com/sebs-top-tips/clear-the-app-data-quickly-android-studio-protips-1-ebc47ea06286#.3c810hgsl",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Loader 在螢幕轉向後保留 Presenter",
+      "summary": "Antonio Gutierrez 示範如何透過 Loader 保留同一個 Presenter 執行個體，讓它在螢幕轉向後仍可使用。",
+      "url": "https://medium.com/@czyrux/presenter-surviving-orientation-changes-with-loaders-6da6d86ffbbf#.ipv7yt763",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxAndroid 入門，第 2 部分",
+      "summary": "Kurtis Nusbaum 延續 RxJava 入門系列，這次聚焦於 Subject 與 map() 運算子。",
+      "url": "https://medium.com/@kurtisnusbaum/rxandroid-basics-part-2-6e877af352#.2v1h42plu",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不定進度指示器，第 4 部分",
+      "summary": "上一篇中，Mark Allison 建立了能繪製圓弧的自訂 Drawable。接下來要建立一組物件動畫器，讓這些數值隨時間變化，產生所需的動畫效果。",
+      "url": "https://blog.stylingandroid.com/indeterminate-part-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 Model View Presenter（MVP），第 1 部分",
+      "summary": "Tin Megali 在第 1 部分探討 MVC（Model View Controller）與 MVP（Model View Presenter）的主要差異、逐漸捨棄 MVC 的原因，以及 MVP 如何搭配 Android SDK 和它的主要優點。",
+      "url": "http://www.tinmegali.com/en/model-view-presenter-android-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配 Mosby 與 Flow，打造 Fragment 的替代方案",
+      "summary": "在部分開發者社群中，Android App 是否該使用 Fragment 頗具爭議。Hannes Dorfmann 簡介如何用 Mosby 3.0 (SNAPSHOT) 建立以 MVP 為基礎的畫面，並以 Square 的 Flow 函式庫取代導覽堆疊。",
+      "url": "http://hannesdorfmann.com/android/let-mosby-flow",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 buddybuild 更快推出更好的 App",
+      "summary": "Buddybuild 可輕鬆自動建置、部署 Android App 並收集意見。透過內建的電子郵件與 Slack 部署系統，就能立刻將建置版本送到使用者手上。使用者只需一張螢幕截圖，就能連同重要的裝置中繼資料送出回饋，讓你掌握他們遇到的錯誤。用 buddybuild 更快推出更好的 App，免登入即可試用示範版！",
+      "url": "https://buddybuild.com/?ref=androidweekly0307",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired：Android 開發者求職平台",
+      "summary": "Android 開發者正搶手，何不讓公司主動找你？在 Hired，只要申請 1 次，就能收到 Uber、Stripe、Facebook 等公司提供的 5+ 份工作邀約。現在加入 Hired，找到工作還可獲得 1k 獎金！",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "再小的設計細節都值得留意",
+      "summary": "Taylor Ling 檢視新版 IMDb App，指出其中的設計問題，並逐一說明 Material Design 指南的哪些規範正是為了解決這些問題。",
+      "url": "http://androiduiux.com/2016/03/02/no-detail-is-too-small/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Yammer（Microsoft）Android 開發者",
+      "summary": "世界各地的企業使用 Yammer，讓員工開放溝通與協作。我們正在尋找希望發揮影響力的優秀開發者。Microsoft 致力於為各種情境提供合適的工具，幫助全球使用者達成更多目標。",
+      "url": "http://aka.ms/Qr0ys3",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "MJD Interactive 正在打造未來的產品，並招募資深行動工程師，一起確保這些產品順利運作。",
+      "url": "http://www.mjdinteractive.com/job/senior-software-engineer-android-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "適用於 Java 與 Android 的編譯期 ORM 與 SQL 查詢函式庫",
+      "summary": "輕巧而強大的 Java／Android ORM 與 SQL 查詢產生器，支援 RxJava 和 Java 8。",
+      "url": "https://github.com/requery/requery",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "bansa：受 Elm 與 Redux 啟發的 Kotlin 與 Java 狀態容器",
+      "summary": "這個專案重新詮釋了 JavaScript App 的狀態容器 Redux，專為喜愛 RxJava 與 Kotlin 的開發者設計。",
+      "url": "https://github.com/brianegan/bansa",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxFit：適用於 Android 與 RxJava 的反應式 Fitness API 函式庫",
+      "summary": "這個函式庫將 Fit API 封裝成 RxJava 的 Observable，免去自行管理 GoogleApiClient 的麻煩，也會處理存取健身資料所需的授權流程。",
+      "url": "https://github.com/patloew/RxFit",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android App 除錯技巧",
+      "summary": "Zarah Dominguez 在 Android UG 聚會上聊了幾個主題，其中以除錯為主。這份投影片整理了使用 Android Studio 除錯器的實用技巧。",
+      "url": "https://goo.gl/MxR1vA",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "AndroidDevMetrics：Android 開發指標",
+      "summary": "Dagger2Metrics 能顯示 Dagger 2 初始化特定物件所需的時間，幫助開發者找出 Android App 的效能問題。如今這項工具已成為更大專案的一部分。",
+      "url": "http://frogermcs.github.io/AndroidDevMetrics-dagger2metrics-evolved-into-metrics-for-android-development/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "「Android 工程師之路」技術分享",
+      "summary": "John Rodriguez、Effie Barak、Eric Burke 和 Christina Lee 近日在 Square 舊金山辦公室舉辦的「Journey of Android Engineers」活動中發表閃電演講，並參與座談。",
+      "url": "https://corner.squareup.com/2016/03/android-journey-videos.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Clean Architecture",
+      "summary": "Uncle Bob 談軟體架構失落的歲月、為何 Web 只是實作細節，以及什麼樣的架構最適合你的應用程式。",
+      "url": "https://vimeo.com/43612849",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "GDE Mike Wolfson 與開發者談 Material Design",
+      "summary": "本集訪問 Material Design 大師、Google Developer Expert Mike Wolfson。",
+      "url": "http://fragmentedpodcast.com/episodes/30/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Hiroshi Kurokawa",
+      "summary": "趁 DroidKaigi 工作人員 Hiroshi Kurokawa 的工作空檔，Huyen 和他聊了這場大會，以及 RxJava 的自訂運算子與 Observable。",
+      "url": "https://www.youtube.com/watch?v=nKc-bPp9hE8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Studio 問卷調查",
+      "summary": "Android Studio 團隊想聽聽你的意見。",
+      "url": "https://goo.gl/JSG6lp",
+      "sponsored": false
+    }
+  ]
+}

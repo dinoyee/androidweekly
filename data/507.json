@@ -1,0 +1,210 @@
+{
+  "number": 507,
+  "date": "2022-02-27",
+  "href": "/issues/issue-507",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的 pull request 不一定需要審查",
+      "summary": "過去幾年，Jeroen Mols 對 pull request 審查的看法有了很大轉變。他說明何時該建立 pull request，以及哪些 pull request 需要程式碼審查。",
+      "url": "https://jeroenmols.com/blog/2022/02/23/pull-request-reviews/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "參加 Mobile March Madness，最高可贏得 $1000",
+      "summary": "Embrace 為辛勤的行動開發從業者舉辦 NCAA 錦標賽賽果預測活動。免費參加，冠軍可獲得 $1000，亞軍 $500。來考驗你預測大學籃球賽果的眼光！",
+      "url": "https://go.embrace.io/EVNT-Mobile-March-Madness_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-507",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 富文字完整指南",
+      "summary": "Dmytro Shuba 示範如何在 Jetpack Compose 中自訂文字內容，從基本用法談起，再深入介紹調整文字外觀的進階技巧。",
+      "url": "https://dmytroshuba.com/blog/complete-guide-to-rich-text-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SharedFlow 與 StateFlow",
+      "summary": "Marcin Moskała 逐步解說 SharedFlow 和 StateFlow。",
+      "url": "https://kt.academy/article/cc-sharedflow-stateflow",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用於即時通訊的 Compose Chat SDK",
+      "summary": "體驗以 Jetpack Compose 打造、可高度自訂的 UI 元件，內建佈景主題、從右至左的排版、自訂訊息反應、附件、資料格式化等功能。",
+      "url": "https://getstream.io/chat/sdk/compose/?utm_source=AndroidWeekly&utm_medium=Newsletter_Content_Ad&utm_content=Developer&utm_campaign=AndroidWeekly_Mar2022_JetpackCompose",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "升級至 Compose 1.1.0 前該知道的事",
+      "summary": "Google 近期發布 Compose 1.1.0 穩定版。Alexander Zaitsev 整理升級前應考量的事項。",
+      "url": "https://medium.com/@alexzaitsev/what-do-you-need-to-know-before-upgrading-to-android-compose-1-1-0-942cf4545ac9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 打造大型表單",
+      "summary": "Heba Mekawi 整理常見表單欄位元件的簡明參考，涵蓋 IME 動作、可切換顯示與隱藏的密碼欄位、含國碼選擇器的手機號碼欄位、日期選擇器，以及從相簿選圖或用相機拍照的圖片選擇器。",
+      "url": "https://thecandyapp.dev/the-big-form-with-jetpack-compose-7bec9cde157e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AvatarView 打造更有特色的頭像",
+      "summary": "Jaewoong Eum 示範如何使用 AvatarView，在下一個 Android 專案中實作自己的頭像樣式。",
+      "url": "https://proandroiddev.com/avatarview-for-android-take-your-profile-images-to-the-next-level-2c0c6e06911c?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "簡潔地等待多個協程完成",
+      "summary": "Matt Robertson 介紹一種簡潔的實作方式，用來等待多個協程呼叫完成。",
+      "url": "https://proandroiddev.com/awaiting-multiple-coroutines-the-clean-way-75469f8df160?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 CameraX VideoCapture API 錄影",
+      "summary": "CameraX 的全新 VideoCapture API 能將數千個連續畫面拍成影片，說出更引人入勝的故事。Gerry Fan 介紹這套新 API，並示範如何在 App 中使用。",
+      "url": "https://medium.com/androiddevelopers/recording-video-with-camerax-videocapture-api-a36cfd8a48c8?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Android 專案的各種 Gradle 快取：第 3 部分",
+      "summary": "Jason Atwood 在第 3 部分說明 Android 建置快取如何走向淘汰並移除，並介紹 Gradle 的設定快取。",
+      "url": "https://jasonatwood.io/archives/2127",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（美國遠端）",
+      "summary": "我們開發全原生 Android App，協助醫療專業人員提升日常工作效率與病患照護品質。App 採用 100% Kotlin 和最新的 Jetpack 函式庫，目前正轉用 Jetpack Compose。歡迎加入全面遠端工作的 Android 團隊！",
+      "url": "https://grnh.se/10c6adfb1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（美國）",
+      "summary": "GoPro 的 Android 軟體工程師負責開發、實作與測試 Android 裝置上的軟體，讓裝置成為串連相機、雲端、手機與使用者的生態系統一環。",
+      "url": "https://grnh.se/4f91616b1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（安大略省多倫多、卑詩省溫哥華）",
+      "summary": "Konrad 招募各種資歷的 Android 開發者，加入行動團隊，為全球備受矚目的企業開發原生 App。我們的團隊有 200+ 名開發者，樂於解決難題、持續學習，也享受開發的樂趣！",
+      "url": "https://grnh.se/288422e83us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 架構師（遠端）",
+      "summary": "你將參與 Android 版 PhotoEditor SDK 和 VideoEditor SDK 的開發，涵蓋架構、編碼、解碼、算繪到 UI。這些工具是為和你一樣的開發者打造，因此每個環節都重視開發者體驗。",
+      "url": "https://imgly.jobs.personio.de/job/399317?_pc=517328#apply",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（德國柏林）",
+      "summary": "我們的工程師全權負責自己開發的產品，從開發到維運一手包辦。你在意自己打造的產品，也能開發出色的 Android App 嗎？想在開放、健康的工作環境中解決大規模系統的難題嗎？歡迎應徵。",
+      "url": "https://bit.ly/3rdiJfd",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sketchbook-compose",
+      "summary": "Jetpack Compose 畫布函式庫，提供選色器和調色盤，方便在畫布上繪製路徑與圖片。",
+      "url": "https://github.com/getStream/sketchbook-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "用 Jetpack Compose 設計介面",
+      "summary": "一系列精心設計的 Android 元件。",
+      "url": "https://jetpackcompose.design/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DailyTags",
+      "summary": "DailyTags 是一套彈性十足的 Markdown 函式庫，支援自訂標籤與標記語法，可將標記內容解析為 Jetpack Compose 富文字。預設支援 Markdown 與 HTML。",
+      "url": "https://github.com/DmytroShuba/DailyTags",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Lottie Android 5.0",
+      "summary": "Lottie 迎來 5 週年，Lottie Android 5.0 也即將發布。除了幾項新功能，底層還新增多項重要算繪能力，並改善效能、修正錯誤。",
+      "url": "https://gpeal.medium.com/lottie-android-5-0-7d468e36d882",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google for Games Developer Summit 將於 3 月 15 日回歸",
+      "summary": "Google for Games Developer Summit 將於太平洋時間 2022 年 3 月 15 日上午 9 點在線上登場。從行動裝置到雲端，了解 Google 如何透過新方案，讓遊戲開發者更容易打造高品質遊戲並觸及全球玩家。",
+      "url": "https://android-developers.googleblog.com/2022/02/google-for-games-developer-summit-returns.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google for Games Developer Summit",
+      "summary": "太平洋時間 3 月 15 日上午 9 點收看，了解 Google 最新的遊戲解決方案。",
+      "url": "https://gamedevsummit.withgoogle.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "5 分鐘學會 Kotlin 擴充函式",
+      "summary": "Bhavna Thacker 簡介 Kotlin 擴充函式，接著用實際案例說明何時適合將工具函式改寫為擴充函式，以及如何改寫。",
+      "url": "https://www.youtube.com/watch?v=KCcVW5JXj60",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Baseline Profiles",
+      "summary": "Android 工具套件團隊的 Rahul 和 Leland 介紹 Baseline Profiles。這項新機制讓 App 能隨附效能剖析中繼資料，供系統在安裝時使用，以加快 App 啟動速度。",
+      "url": "https://adbackstage.libsyn.com/episode-183-baseline-profiles",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "和 John O'Reilly 聊多平台與跨平台開發",
+      "summary": "Peter-John Welcome 與 John O'Reilly 對談，探討跨平台開發與 Kotlin Multiplatform。",
+      "url": "https://anchor.fm/talkingwithapples/episodes/Talking-MultiplatformCross-Platform-with-John-OReilly-e1eorao",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "和 Filip Babić 聊 Stream SDK",
+      "summary": "現場專訪 Stream 的 Android UI 團隊主管 Filip Babić，由他帶大家認識 Stream 的 Android SDK。",
+      "url": "https://thebakery.dev/28/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "程式碼審查最佳實務",
+      "summary": "Krzysztof Zabłocki 的工作包括組建團隊，並建立能提升效率、促進協作的工作方式。本文分享其中適用於程式碼審查的做法。",
+      "url": "https://merowing.info/2022/02/code-review-best-practices/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "給初階 Android 開發者的 Git 指南",
+      "summary": "Diogo Fernandes 示範如何只用 Android Studio 執行日常工作所需的大部分 Git 指令，讓你自行判斷這種做法是否適合自己。",
+      "url": "https://blog.novoda.com/git-for-junior-android-developers/",
+      "sponsored": false
+    }
+  ]
+}

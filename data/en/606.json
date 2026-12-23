@@ -1,0 +1,196 @@
+{
+  "number": 606,
+  "date": "2024-01-21",
+  "href": "/issues/issue-606",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improving unit test performance",
+      "summary": "This post examines an effort in auditing and inventing a “lite” test configuration — a configuration for disabling unnecessary Gradle tasks, resulting in faster unit test compilation time.",
+      "url": "https://medium.com/@mega-blog/improving-unit-test-performance-in-mega-android-bc9bb650d907",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "[New] eBook: 5 Ways to Prioritize & Resolve ANRs",
+      "summary": "Mobile engineers need a better way to address ANRs! Grab your copy of this ebook to discover strategies to accurately detect and swiftly resolve ANRs before they impact users.",
+      "url": "https://get.embrace.io/prioritize-resolve-anrs/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-01-21-2024",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Better Hash Map: Part 1",
+      "summary": "Romain Guy examines how HashMap can be better optimized when used in a library such as Jetpack Compose that needs high performance and efficiency.",
+      "url": "https://www.romainguy.dev/posts/2024/a-better-hashmap/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "nowinandroid builds with Gradle 8.5 and JDK 21",
+      "summary": "Iñaki Villar examines build speed improvements with Gradle 8.5, which fully supports compiling, testing and running on Java 21.",
+      "url": "https://dev.to/cdsap/nowinandroid-builds-with-gradle-85-and-jdk-21-7fp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Level Up Your Daily Coding: Four Lesser-Known Tools in Android Studio",
+      "summary": "Hadi Dortaj introduces four valuable editor-based tools in Android Studio/IntelliJ IDEA that might not be widely known among developers.",
+      "url": "https://proandroiddev.com/level-up-your-daily-coding-unveiling-four-lesser-known-tools-in-android-studio-df58f152de62",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose: Passing data implicitly in Composable screens",
+      "summary": "Saqib shows how CompositionLocal is used to pass data through Composables implicitly.",
+      "url": "https://proandroiddev.com/jetpack-compose-passing-data-implicitly-in-ui-tree-73d88b7559c3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What's new with Google Cast?",
+      "summary": "Google announced the launch of new features that make it more seamless to cast on Android.",
+      "url": "https://android-developers.googleblog.com/2024/01/whats-new-with-google-cast.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unlock the Power of Generative AI in Your Applications with Gemini",
+      "summary": "Jay Whitsitt shows how it's easier than ever to integrate purpose-built machine learning into your applications.",
+      "url": "https://medium.com/firebase-developers/unlock-the-power-of-generative-ai-in-your-applications-with-gemini-3117a64fbd5e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Automating Baseline Profile end-to-end on CI",
+      "summary": "Keeping a baseline profile up to date is only half of the problem. You also need to make sure the profile is working as expected. Sagar Viradiya shows how to automate this process.",
+      "url": "https://medium.com/google-developer-experts/automating-baseline-profile-end-to-end-on-ci-fc11f8389c0b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to use A/B tests to maximize your app’s revenue",
+      "summary": "Annyce Davis shows why you should use A/B tests to prove or disapprove assumptions about any changes to your app’s experience.",
+      "url": "https://annycedavis.com/2024/01/how-to-use-a-b-tests-to-maximize-your-apps-revenue.html?utm_source=rss&utm_medium=rss&utm_campaign=how-to-use-a-b-tests-to-maximize-your-apps-revenue",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Health Connect Pt. 2 - Reading and Writing Data",
+      "summary": "Eevis Panula continues the series, this time looking into reading and writing data with Health Connect.",
+      "url": "https://eevis.codes/blog/2024-01-19/exploring-health-connect-pt-2-reading-and-writing-data/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adding Custom Actions to Share Sheets in Android 14",
+      "summary": "Joe Birch explores custom actions and shows how we can add them to our own share sheets.",
+      "url": "https://joebirch.co/android/adding-custom-actions-to-share-sheets-in-android-14/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unlocking New Possibilities with Maestro: Beyond Automated Testing",
+      "summary": "Dennis Bordet looks at using Maestro for application development checking in the deepest screen of your app.",
+      "url": "https://www.bam.tech/article/unlocking-new-possibilities-with-maestro-beyond-automated-testing",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Boolean Infix Functions and Short Circuiting",
+      "summary": "Donovan LaDuke examines two ways to perform boolean operations in Kotlin, and how they are mostly the same with one key difference.",
+      "url": "https://dladukedev.com/articles/028_boolean_infix_ops/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sealed Types",
+      "summary": "Dave Leeds presents Chapter 16 of Kotlin: An Illustrated Guide, looking at Sealed Types. Learn all of the essential concepts behind sealed classes and sealed interfaces!",
+      "url": "https://typealias.com/start/kotlin-sealed-types/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose: The Android Developer Roadmap - Part 5",
+      "summary": "Jaewoong explores the key components of Jetpack Compose, such as Compose UI, State, Side-effects, and CompositionLocal, along with strategies for migrating to Compose.",
+      "url": "https://getstream.io/blog/android-developer-roadmap-part-5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DIY: your own Dependency Injection library!",
+      "summary": "Pierre-Yves Ricau demystifies the internals of DI libraries.",
+      "url": "https://blog.p-y.wtf/diy-your-own-dependency-injection-library",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "A New Approach to Real-Money Games on Google Play",
+      "summary": "Based on the learnings from the pilots and positive feedback from users and developers, Google Play will begin supporting more RMG apps this year, including game types and operators not covered by an existing licensing framework.",
+      "url": "https://android-developers.googleblog.com/2024/01/a-new-approach-to-real-money-games-on-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "How This Indie Game Studio Launched Their First Game on Google Play",
+      "summary": "A look at indie game developers Geoffrey Mugford and Samuli Pietikainen.",
+      "url": "https://android-developers.googleblog.com/2024/01/how-this-indie-game-studio-launched-their-first-game-on-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Setup Gradle Version Catalog & Ktor Routing Basics",
+      "summary": "Nate Ebel sets up a Gradle Version Catalog for Gradle dependency management and then walks through Ktor routing basics.",
+      "url": "https://www.youtube.com/watch?v=RNq0z7kald8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "lateinit vs lazy in Kotlin",
+      "summary": "Amit Shekhar discusses the lateinit and lazy properties in Kotlin.",
+      "url": "https://www.youtube.com/watch?v=IU2ZktdM-fo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Point-in-time recovery in Firestore",
+      "summary": "Protect your data against accidental deletion or writes in your database with Point-in-time recovery in Firestore that just became generally available.",
+      "url": "https://www.youtube.com/watch?v=ViEnpfM19nQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "App Performance Analysis with the Android Studio Profiler",
+      "summary": "Philipp Lackner shows how to do an App Performance Analysis with the Android Studio Profiler.",
+      "url": "https://www.youtube.com/watch?v=CQc-QDTmCoQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Top 3 Google Cloud tips for Firebase developers",
+      "summary": "Frank van Puffelen and Martin Omander discuss the top Google Cloud tips for Firebase developers.",
+      "url": "https://www.youtube.com/watch?v=AX_JInDfhc0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "internal visibility modifier in Kotlin",
+      "summary": "Amit Shekhar explains the internal visibility modifier in Kotlin with an example.",
+      "url": "https://www.youtube.com/watch?v=wOHpuf74-cI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "List Detail Layout in Jetpack Compose",
+      "summary": "Daniel Atitienei's quick look at some new adaptive layouts in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=4UCZbxyCGi0",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "number": 173,
+  "date": "2015-10-04",
+  "href": "/issues/issue-173",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Redex 最佳化 Android 位元組碼",
+      "summary": "Facebook 分享為 Android 最佳化 Java 位元組碼的經驗，並介紹 Redex 專案如何透過一連串處理步驟最佳化 Android 的 .dex 檔案。",
+      "url": "https://code.facebook.com/posts/1480969635539475?refid=8&_ft_=qid.6200742327944805904:mf_story_key.6249203789055394671:eligibleForSeeFirstBumping.1&__tn__=H",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "專業開發者的 Android 開發實務",
+      "summary": "這份投影片從實務角度比較特定 Android API、策略與函式庫的優缺點，說明如何讓 App 易於擴充、程式碼清晰、效能更好，並保持 UI 簡潔。",
+      "url": "https://speakerdeck.com/rallat/android-development-like-a-pro",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 非同步程式設計",
+      "summary": "James McDonald 探討 Android 對執行緒的抽象設計，並說明為什麼 RxJava 的 API 能更順手地表達非同步操作。",
+      "url": "http://jdam.cd/async-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Google 助理最佳化內容",
+      "summary": "Android 6.0 Marshmallow 讓使用者能透過助理（也就是 Now On Tap）與 App 互動。",
+      "url": "http://developer.android.com/training/articles/assistant.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何提高通知的排序順位",
+      "summary": "通知要夠醒目，又不能讓人覺得受到騷擾。改善外觀、寫清楚重點，並提供使用者可直接執行的操作，就能讓通知脫穎而出。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/MK6d4bukpm7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的集合操作",
+      "summary": "lambda 是許多函數式功能的基礎，集合操作就是一例。Kotlin 提供一系列實用的集合操作，在不支援 lambda 的語言中，有些操作無法實作，有些則得寫得很冗長。",
+      "url": "http://antonioleiva.com/collection-operations-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解決 Android 方法數量上限問題，第 1 篇",
+      "summary": "Matthias Käppler 詳述團隊如何因應 Android 的方法數量上限、哪些做法成效好、哪些不理想，以及你能如何改善 App 的大小。",
+      "url": "https://developers.soundcloud.com/blog/congratulations-you-have-a-lot-of-code-remedying-androids-method-limit-part-1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用不同的 keystore 為多個 flavor 簽署",
+      "summary": "如果專案有多個建置 flavor，這裡介紹如何為每個 flavor 設定各自的簽署金鑰。",
+      "url": "http://blog.tunebrains.com/2015/10/02/gradle-multi-flavors-signing.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Data Binding，第 4 篇",
+      "summary": "在系列第 4 篇中，Mark Allison 示範如何透過 Data Binding 修改版面配置中 View 的其他屬性。",
+      "url": "https://blog.stylingandroid.com/data-binding-part-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Cloud Messaging 如何因應 Android 6.0 的 Doze 模式",
+      "summary": "如果你的 App 使用 Google Cloud Messaging（GCM），就得考量使用者裝置進入 Doze 模式後的行為。",
+      "url": "http://android-developers.blogspot.com/2015/10/how-google-cloud-messaging-handles-doze.html?linkId=17513523",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用註解表達 API 契約",
+      "summary": "認識支援函式庫提供的註解，以及值得使用它們的原因。",
+      "url": "https://medium.com/sebs-top-tips/annotations-to-support-your-contracts-609ff259d5df",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "全新 Android 地理圍欄 SDK：速度與準確度皆為 2 倍",
+      "summary": "免費的 PathSense Android Geofencing SDK 可消除誤判，讓 App 的地理圍欄速度與準確度都達到原來的 2 倍。它可直接完整取代 Google Play Services 的 GeofencingApi，立即加入 Beta 測試。",
+      "url": "http://www.pathsense.com/geofence/",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "輕鬆為原生 App 導入持續整合",
+      "summary": "厭倦設定 Jenkins 了嗎？Greenhouse 為 Android 與 iOS App 提供雲端持續整合服務。只要點幾下就能啟用，每次提交程式碼都會建置、測試並發布 App，省去繁瑣設定。最多 2 個 App 免費！",
+      "url": "http://greenhouseci.com/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "不用自己解讀數據的行動 App 分析服務",
+      "summary": "Answers 讓你即時掌握使用者在 App 中的行為，看出資料中真正重要的資訊。Spotify、Buzzfeed 等 Google Play 熱門 App 都信賴 Answers，每天處理的事件超過 50 億筆。立即免費使用！",
+      "url": "https://answers.io?utm_source=sponsor&utm_medium=androidweekly&utm_campaign=androidweekly_10.4.2015&utm_content=sponsor_link",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "深入了解 Material Design",
+      "summary": "Material Design 究竟是什麼？它在 Android 以外的平台也有發展空間嗎？未來又會如何成長與演變？",
+      "url": "https://medium.com/@protoio/material-design-an-in-depth-look-d4f4055a5ecf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師：開發 SDK",
+      "summary": "想和積極、有才華的團隊一起運用尖端技術嗎？你熟悉 Java，也樂於碰 C++ 嗎？喜歡反應式程式設計、設計 API，以及打造數百萬人使用的產品嗎？加入我們吧！",
+      "url": "https://pspdfkit.com/jobs/#android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ExplosionField",
+      "summary": "讓 View 炸成粉塵的特效。",
+      "url": "https://github.com/tyrantgit/ExplosionField",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Effective Android",
+      "summary": "這個範例專案示範如何在 Android App 中採用 MVP 與 Clean Architecture。",
+      "url": "https://github.com/rallat/EffectiveAndroid",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Paper",
+      "summary": "Paper 是快速的 Android NoSQL 資料儲存工具，透過高效率的 Kryo 序列化儲存與還原 Java 物件，並自動處理資料結構變更。",
+      "url": "https://github.com/pilgr/Paper",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Vulnerability Test Suite 正式公開",
+      "summary": "NowSecure 公開釋出開放原始碼的 Android Vulnerability Test Suite（Android VTS）。",
+      "url": "https://www.nowsecure.com/blog/2015/09/14/announcing-android-vulnerability-test-suite/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 支援 100MB 的 APK",
+      "summary": "為支援越來越多在 Google Play 打造豐富 App 與遊戲的開發者，Google 將 APK 檔案大小上限從 50MB 提高到 100MB。",
+      "url": "http://android-developers.blogspot.com/2015/09/support-for-100mb-apks-on-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 1.4",
+      "summary": "Google 已透過穩定版發布管道推出 Android Studio 1.4。這次更新多半是內部改進，也加入了幾項新功能。",
+      "url": "http://android-developers.blogspot.com/2015/09/android-studio-14.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 NotificationCompat 打造美觀的通知",
+      "summary": "NotificationCompat 提供單一 API，讓你為 Android App 建立通知，也支援 Android Wear 與 Android Auto 擴充功能。",
+      "url": "https://www.youtube.com/watch?v=-iog_fmm6mE&linkId=17516958",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Marshmallow 6.0：如何向使用者要求權限",
+      "summary": "Nick Butcher 說明 Android 的執行階段權限模型，以及向使用者要求權限的正確做法。",
+      "url": "https://www.youtube.com/watch?v=iZqDdvhTZj0&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Jake Wharton",
+      "summary": "Droidcon NYC 2015 開幕前，Huyen 向 Jake Wharton 請教 Reactive Extensions、RxAndroid 與最佳化。",
+      "url": "https://www.youtube.com/watch?v=qGM04LcSCmo&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Yash Prabhu",
+      "summary": "Yash 在 Droidcon NYC 登台演講前，與 Chiu-Ki 聊聊 App 內購買。",
+      "url": "https://www.youtube.com/watch?v=ADIpLtGI5YY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio 支援 VectorDrawable",
+      "summary": "在 Android Studio 1.4 中，開發者可從 Material 素材庫建立 VectorDrawable 資源，也可從 SVG 檔案轉換。為了回溯相容，建置時會自動將所有 VectorDrawable 資源轉成 PNG 檔案。",
+      "url": "https://www.youtube.com/watch?v=8e3I-PYJNHg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Marshmallow 6.0：App Links",
+      "summary": "Android Marshmallow 的新功能 App Links 能更快開啟自有網域的網站連結。Wojtek Kaliciński 示範如何驗證網站擁有權，讓已安裝 App 的使用者點選連結時，不必再從對話方塊選擇開啟方式。",
+      "url": "https://www.youtube.com/watch?v=LQoohRwojmw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dalvik 創作者 Dan Bornstein 影音問答",
+      "summary": "Android Dalvik VM 的創作者 Dan Bornstein 造訪 SF Android User Group，與大家交流並回答現場提問。",
+      "url": "https://newcircle.com/s/post/1765/2015/09/25/q-and-a-with-dan-bornstein-the-creator-of-dalvik-video",
+      "sponsored": false
+    },
+    {
+      "section": "Books",
+      "title": "用 RxJava 開發 Android App",
+      "summary": "在這本免費的 O’Reilly 電子書中，行動軟體工程師 Matt Dupree 先介紹 RxJava 基礎，再用實務情境示範如何透過這個函式庫，俐落處理容易變得混亂又難以調整的工作。",
+      "url": "http://www.oreilly.com/programming/free/rxjava-for-android-app-development.csp",
+      "sponsored": false
+    }
+  ]
+}

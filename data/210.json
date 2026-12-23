@@ -1,0 +1,203 @@
+{
+  "number": 210,
+  "date": "2016-06-19",
+  "href": "/issues/issue-210",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "像高手一樣用 Android Studio",
+      "summary": "幾個實用技巧，讓你更熟練地使用 Android Studio。",
+      "url": "https://stanfy.com/blog/use-android-studio-like-a-pro/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "反應式程式設計筆記 I：全貌",
+      "summary": "反應式程式設計再度成為熱門話題，但對剛接觸這個領域的 Java 開發者來說，許多討論並不容易理解。系列首篇帶你釐清大家究竟在談什麼。",
+      "url": "https://spring.io/blog/2016/06/07/notes-on-reactive-programming-part-i-the-reactive-landscape",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "反應式程式設計筆記 II：動手寫程式",
+      "summary": "延續反應式程式設計系列，這篇透過實際程式碼範例解說幾個概念。",
+      "url": "https://spring.io/blog/2016/06/13/notes-on-reactive-programming-part-ii-writing-some-code",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Java 中簡潔地實作不可變類別",
+      "summary": "不可變類別的實例一旦建立就無法修改。Alexandru Simonescu 說明使用這類別的理由，並介紹幾個能簡化實作的函式庫。",
+      "url": "http://blog.alexsimo.com/clean-java-immutability/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "什麼都能注入：ViewHolder 與 Dagger 2",
+      "summary": "本系列介紹如何在 Android 上用 Dagger 2 實作依賴注入。這篇探討 Multibinding 與 Autofactory，並用 Dagger 2 實作 ViewHolder 模式。",
+      "url": "https://medium.com/@froger_mcs/inject-everything-viewholder-and-dagger-2-e1551a76a908#.itgywmvbk",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout 第 3 篇",
+      "summary": "掌握 ConstraintLayout 的基本概念後，接著看看如何在視覺化編輯器中建立約束條件。",
+      "url": "https://blog.stylingandroid.com/constraintlayout-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Mockito 讓測試更輕鬆",
+      "summary": "Jeroen Mols 在 Droidcon Berlin 2016 的演講投影片。",
+      "url": "https://speakerdeck.com/jeroenmols/testing-made-sweet-with-a-mockito",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "N Developer Preview 4 隨筆",
+      "summary": "Mark Murphy 深入檢視 N Developer Preview 4 的變更。",
+      "url": "https://commonsware.com/blog/2016/06/16/random-musings-n-developer-preview-4.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Droidcon Berlin 回顧",
+      "summary": "Jeroen Mols 分享參加 Droidcon Berlin 的見聞。",
+      "url": "http://jeroenmols.com/blog/2016/06/18/droidconde/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "無法覆寫 Home 鍵？其實也不必！",
+      "summary": "Philippe Breault 示範如何為 Application 補上原本沒有的 onStart() 和 onStop()。",
+      "url": "http://www.developerphil.com/no-you-can-not-override-the-home-button-but-you-dont-have-to/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "幫 App 瘦身不只是一時風潮",
+      "summary": "Mikhail Nakhimovich 從 APK 大小談效能最佳化。縮小 APK 能加快資源查找和反射操作。",
+      "url": "http://blog.nimbledroid.com/2016/06/15/app-diets-not-a-fad.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 的多播機制",
+      "summary": "多播是 RxJava 減少重複工作的重要方式。透過多播，同一個事件會傳給所有下游運算子與訂閱者。",
+      "url": "http://blog.danlew.net/2016/06/13/multicasting-in-rxjava/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "找工作最輕鬆的方式",
+      "summary": "在 Hired 填妥個人資料，就能立即向平台上的 3,500+ 家公司應徵，等企業主動提供工作邀約，一開始就列明薪資與股權。今天就試試。",
+      "url": "https://hired.com/?utm_source=newsletter&utm_medium=androidweekly&utm_term=cat-tech-android&utm_campaign=q2-16&utm_location=us&utm_content=easiest",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "在 Android Weekly 刊登贊助文章",
+      "summary": "想推廣能幫 Android 開發者工作的產品嗎？在 Android Weekly 刊登贊助文章，就能觸及全球超過 42000 名 Android 開發者。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "行動 UX 設計：商品頁",
+      "summary": "在行動 App 中，商品頁最能左右轉換率。本文探討商品頁設計，點出每個商品頁都值得留意的幾個要素。",
+      "url": "https://uxplanet.org/mobile-ux-design-product-screen-5fec660f2e84#.xfq1boyku",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發工程師",
+      "summary": "我們的 6 人團隊正在招募實力扎實的中高階 Android 工程師。我們持續精進技術、改善程式碼庫，重視工作與生活平衡，也認為把事情做對比求快更重要。期待你認同這些理念，熱衷於撰寫高品質程式碼。",
+      "url": "https://boards.greenhouse.io/scribd/jobs/74217#.V2SA1uYrIUE",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 行動開發工程師",
+      "summary": "加入東南亞最大的行動科技公司，從今天起發揮影響力！我們計畫大幅擴編行動工程團隊，招募多名熟練的 Android 開發者，讓數百萬人隨時隨地都能使用我們獨特的隨叫隨到交通服務。",
+      "url": "https://jobs.lever.co/grab/21eef24d-cf21-4af8-817f-3ab26f6d7488",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（不限性別）",
+      "summary": "FlixBus Android 團隊負責廣受歡迎的消費者 App 與內部 App。團隊規模小，每位成員都在規劃與打造理想乘客體驗的過程中扮演要角。歡迎加入，一起開發改變歐洲運輸業的行動 App。",
+      "url": "https://jobs.flixmobility.com/job/job-android-engineer-f-m-_10.aspx",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Microsoft Android 工程師",
+      "summary": "我們正在招募有經驗的 Android 工程師，為數百萬人重新設計行動裝置上的電子郵件與行事曆體驗。你將在舊金山或紐約加入 Outlook for Android 團隊，與伺服器及設計團隊攜手打造最佳使用者體驗。",
+      "url": "https://aka.ms/d9nqhi",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxGroups",
+      "summary": "RxGroups 能將 RxJava Observable 分組，並將各組繫結至 Android 生命週期，搭配 Retrofit 時尤其實用。",
+      "url": "https://github.com/airbnb/RxGroups",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android N API 正式定案",
+      "summary": "Google 已推出 Android N 第 4 版開發者預覽版，內含最終版 Android N SDK。現在就該讓你的 App 為 Android N 做好準備。",
+      "url": "http://android-developers.blogspot.de/2016/06/android-n-apis-are-now-final.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Dave Smith 聊 Bluetooth (LE)",
+      "summary": "本集 Fragmented 邀請嵌入式技術專家、才華洋溢的 Android 開發者 Dave Smith，也就是大家熟悉的 devunwired。",
+      "url": "http://fragmentedpodcast.com/episodes/45/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "不用 Fragment 的日子",
+      "summary": "Eugenio Marletti 與 Sebastiano Poggi 在 MCE^3 大會上分享的 Fragment 主題簡報。",
+      "url": "https://www.youtube.com/watch?v=jl1HRiCaAP4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon Berlin 2016 演講集",
+      "summary": "錯過 Droidcon Berlin 2016？所有演講都能點開來看，包括〈再說一次 Kotlin〉、〈擷取整個 App 的畫面〉、〈不用 Robolectric 做單元測試〉、〈Toothpick 與依賴注入〉等。",
+      "url": "https://voicerepublic.com/users/droidcon-berlin",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Retrofit 2：啟用離線快取",
+      "summary": "本課示範如何透過 OkHttp 在 Retrofit 啟用離線快取，讓 App 在沒有網路連線時也能運作。",
+      "url": "https://caster.io/episodes/retrofit-2-offline-cache/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "義大利 Space App Camp",
+      "summary": "立即報名，到歐洲太空總署（ESA）待一週，展示你至今開發過最出色的 App。想入選 Space App Camp，過往作品必須在內容創意、易用性、設計與背後的商業構想上脫穎而出。這可能就是你的好機會！",
+      "url": "http://www.app-camp.eu/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "#WearablesTechCon，7 月 18–20 日，聖荷西",
+      "summary": "#WearablesTechCon 將於 7 月 18–20 日在聖荷西舉行，是穿戴式 App 與硬體的頂尖盛會。使用優惠碼 WEARIT 可折抵 $100。",
+      "url": "http://www.wearablestechcon.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "#AnDevCon，8 月 1–4 日，波士頓",
+      "summary": "#AnDevCon 將於 8 月 1–4 日在波士頓舉行，是全球頂尖的 Android App 盛會，有 35+ 家廠商參展。使用優惠碼 ANDROID 可折抵 $200。",
+      "url": "http://www.andevcon.com",
+      "sponsored": false
+    }
+  ]
+}

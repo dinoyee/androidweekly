@@ -1,0 +1,147 @@
+{
+  "number": 700,
+  "date": "2025-11-09",
+  "href": "/issues/issue-700",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sweep is the best autocomplete for Android Studio",
+      "summary": "Sweep is like Cursor Tab for Android Studio. Sweep Tab uses your recent edits and Kotlin types to suggest context-aware code changes. Sweep is trusted by engineers at companies like Ramp and Amplitude.",
+      "url": "https://sweep.dev/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "You are using Entry Points wrong",
+      "summary": "Zsolt Bertalan explains proper and limited use of Dagger Hilt Entry Points to avoid performance issues and misuse in modern Android projects.",
+      "url": "https://herrbert74.github.io/posts/you-are-using-entry-points-wrong/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating a CRT Screen Effect in Jetpack Compose",
+      "summary": "sinasamaki demonstrates using a graphics layer, gradients, and blur to create a nostalgic visual effect.",
+      "url": "https://www.sinasamaki.com/creating-a-crt-screen-effect-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "GPU-Accelerated Effects: Glitch at Scale",
+      "summary": "Konstantin Zolotov demonstrates recreating a Compose glitch effect with AGSL shaders to achieve scalable GPU-accelerated visual performance.",
+      "url": "https://medium.com/@konstantinzolotov/gpu-accelerated-effects-glitch-at-scale-e59216afd1e8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding the native SDK wrapper pattern in Kotlin Multiplatform",
+      "summary": "Jaewoong Eum explores how RevenueCat’s delegation pattern wraps native Android and iOS SDKs, enables effortless bidirectional conversion, and minimizes wrapper overhead.",
+      "url": "https://www.revenuecat.com/blog/engineering/kmp-wrapper-pattern/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Gap Buffers in Jetpack Compose",
+      "summary": "Akshay Nandwana reveals that Compose’s slot table uses a gap-buffer to optimise UI composition and updates.",
+      "url": "https://proandroiddev.com/understanding-gap-buffers-in-jetpack-compose-the-60-year-old-algorithm-powering-modern-android-ui-a07ca2013e64",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Inside Kotlin Coroutines: State Machines, Continuations, and Structured Concurrency",
+      "summary": "Ioannis Anifantakis dives deep into the Finite-State-Machine (FSM) transformation that powers Kotlin Coroutines, from Compiler Mechanics to Structured Concurrency.",
+      "url": "https://proandroiddev.com/inside-kotlin-coroutines-state-machines-continuations-and-structured-concurrency-b8d3d4e48e62",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Kotlin Coroutines: Dispatchers, Jobs, and Structured Concurrency",
+      "summary": "Ignacio Carrión explains proper use of Dispatchers, Jobs, and structured concurrency to manage coroutine context, lifecycle, and error isolation in Kotlin.",
+      "url": "https://carrion.dev/en/posts/kotlin-coroutines-dispatchers-jobs/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Combot",
+      "summary": "Combot is a Compose testing library designed to simplify testing and automation of UI components in Jetpack Compose. It allows developers to easily write tests for Compose components.",
+      "url": "https://gabrielbrasileiro.dev/combot",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DevAnalyzer",
+      "summary": "DevAnalyzer helps developers analyze, understand, and optimize their entire development setup — from project structure to SDK and IDE storage — all in one unified tool.",
+      "url": "https://github.com/Coding-Meet/DevAnalyzer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "QmBlurView",
+      "summary": "QmBlurView is an Android UI component library that integrates a variety of blur effects, including BlurView, BlurButtonView, ProgressiveBlurView, BlurTitleBarView, BlurSwitchButtonView, and BlurFloatingButtonView",
+      "url": "https://github.com/QmDeve/QmBlurView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-stability-analyzer",
+      "summary": "Real-time analysis of Jetpack Compose composable functions' stability directly within Android Studio or IntelliJ.",
+      "url": "https://github.com/skydoves/compose-stability-analyzer",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developers Blog: Health Connect Jetpack v1.1.0 is now available!",
+      "summary": "Google releases Health Connect Jetpack 1.1.0 stable with expanded data types and device support for more accurate health app integration.",
+      "url": "https://android-developers.googleblog.com/2025/11/health-connect-jetpack-v110-is-now.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Your feedback shapes the future of Ktor 🚀",
+      "summary": "Calling all Ktor users! JetBrains would love your input! Take the annual survey and share your thoughts, challenges, and ideas to help them make the framework even better.",
+      "url": "https://surveys.jetbrains.com/s3/05ddc3ebe003",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Do This NOW or You Won't Be Able to Update Your App",
+      "summary": "Philipp Lackner explains how you can make your app support the new 16Kb page size requirement.",
+      "url": "https://www.youtube.com/watch?v=Ng-n8GDIic0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Phone Number Verification, AI monitoring, & more!",
+      "summary": "Learn about exciting new features in Firebase AI Logic, including broader Gemini Developer API support and advanced AI Monitoring.",
+      "url": "https://www.youtube.com/watch?v=-t0ZvgkWDk4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "All Material3 Expressive Loading Indicators Explained",
+      "summary": "Philipp Lackner shows you all the different loading and progress indicators you can use with the new Material3 Expressive update.",
+      "url": "https://www.youtube.com/watch?v=lag_takit_k",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Growing Kotlin Adoption in Your Company",
+      "summary": "Urs Peter advises on expanding Kotlin adoption within Java-dominated teams by emphasizing Kotlin’s safety and readability, fostering developer support networks, and building internal Kotlin communities.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/11/growing-kotlin-adoption-in-your-company-2/",
+      "sponsored": false
+    }
+  ]
+}

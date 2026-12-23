@@ -1,0 +1,189 @@
+{
+  "number": 672,
+  "date": "2025-04-27",
+  "href": "/issues/issue-672",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "保護數位錢包與 SoftPOS 免於攻擊",
+      "summary": "隨著數位支付快速成長，攻擊者將目標轉向行動 App，利用其執行環境、通訊與資料儲存的弱點。這場線上技術研討會深入剖析針對 HCE 數位錢包、SoftPOS 等行動支付 App 的攻擊手法。立即報名。",
+      "url": "https://hubs.la/Q03hVQj70",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 打造全 App 共用的網路狀態指示器",
+      "summary": "Anil Kumar Beesetti 示範如何運用 Android 的 ConnectivityManager，在 Jetpack Compose 實作整個 App 共用的網路狀態指示器。",
+      "url": "https://www.paleblueapps.com/rockandnull/jetpack-compose-app-wide-network-status-indicator/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Kotlin 2.2.0 的上下文參數",
+      "summary": "Ignacio Carrión 介紹 Kotlin 2.2.0 新增的上下文參數（context parameters），可在函式呼叫間以型別安全的方式隱式傳遞上下文，取代已棄用的 context receivers，讓程式碼更清楚、更易維護。",
+      "url": "https://carrion.dev/en/posts/context-parameters-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "立即試用全新的 RevenueCat Paywalls 建置工具！",
+      "summary": "試用 RevenueCat 全新付費牆 UI 框架的 Beta 版，享有靈活配置與原生繪製。透過 RevenueCat Paywalls，你可以遠端設定及編輯整個付費牆畫面，無須等待 App Review。來看看實際操作方式。",
+      "url": "https://www.revenuecat.com/docs/tools/paywalls-v2?utm_medium=sponsored&utm_source=AndroidWeekly&utm_campaign=newsletter",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🌐 為 Compose Multiplatform 加入在地化支援",
+      "summary": "Darshan Bhanushali 示範如何在 Compose Multiplatform 中使用共用字串資源、平台專屬的 changeLanguage 函式與 CompositionLocalProvider，實作在地化並動態切換語言。",
+      "url": "https://proandroiddev.com/adding-localization-support-in-compose-multiplatform-1792e4950c19",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Maven Local 在本機測試 Android 或 KMP 函式庫",
+      "summary": "Ioannis Anifantakis 說明如何用 Gradle 的 publishToMavenLocal 發布函式庫，或透過 Composite Builds 在本機測試 Android 與 Kotlin Multiplatform 函式庫。無須備妥完整的 Maven Central 發布設定，就能加快修改與驗證。",
+      "url": "https://proandroiddev.com/how-to-locally-test-your-android-or-kmp-library-using-maven-local-b1283824d628",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何降低 Android Studio 的記憶體用量",
+      "summary": "Shahinoor Shahin 分享降低 Android Studio 記憶體用量的實用技巧，包括調整 IDE 的堆積記憶體大小、最佳化 Gradle Daemon 設定，以及啟用專案平行建置，兼顧效能與穩定性。",
+      "url": "https://proandroiddev.com/how-to-reduce-android-studio-memory-usage-339bc6e78850",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin ViewModel 之間共用 UI 操作",
+      "summary": "Vaibhav Jaiswal 說明如何透過提供預設函式實作的介面，管理多個 ViewModel 共用的 UI 操作。行為可以重用或覆寫，程式碼保持簡潔，也能完整使用 ViewModel 的功能。",
+      "url": "https://proandroiddev.com/handling-ui-actions-the-right-way-in-kotlin-viewmodels-119a06bb43ef",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "運用 Kotlin Multiplatform 的 expect/actual 提供原生實作",
+      "summary": "Ignacio Carrión 說明 Kotlin Multiplatform 的 expect/actual 機制如何讓共用程式碼搭配平台專屬實作，使開發者能撰寫共用 API，同時運用原生功能。",
+      "url": "https://carrion.dev/en/posts/expect-actual-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Certificate Transparency 強化 Android App 安全性",
+      "summary": "Ed Holloway-George 說明 Android 16 對 Certificate Transparency 的官方支援，如何協助 App 更可靠地驗證伺服器憑證，提升安全性。",
+      "url": "https://www.spght.dev/articles/21-04-2025/crystal-clear-certs",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Android 16 最後一個 Beta 版發布",
+      "summary": "Google 發布 Android 16 第四個也是最後一個 Beta 版。平台已達穩定階段，API 與影響 App 的行為均已定案。Google 呼籲開發者在 2025 年第 2 季正式發布前完成相容性測試，備妥 App、SDK 與工具。",
+      "url": "https://android-developers.googleblog.com/2025/04/the-fourth-beta-of-android-16.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Now in Android #115",
+      "summary": "Daniel Galpin 整理 Android 16 Beta 3 達到平台穩定階段、Android Studio 的 Gemini 企業功能與多模態輸入改進，以及 One UI 7 擴大支援小工具等消息。遊戲開發方面則涵蓋 GDC 2025 的 Vulkan 採用進展與 Android Vitals 新指標。",
+      "url": "https://medium.com/androiddevelopers/now-in-android-115-d13a60cbf092",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "提升 App 效能與電池續航力：Android Vitals 推出新指標",
+      "summary": "Google 推出新的 Android Vitals 指標，率先開放「過度使用喚醒鎖」Beta 版，幫助開發者找出並減少耗用大量資源的行為，提升 App 效能與電池續航力。2025 年稍後還計畫新增指標並整合 Play Store。",
+      "url": "https://android-developers.googleblog.com/2025/04/boost-app-performance-and-battery-life-android-vitals-metrics.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google I/O 2025 議程揭曉",
+      "summary": "Google 公布 Google I/O 2025 議程，將介紹 Gemini 模型的 AI 進展、調適型 Android App 開發及網頁新技術。5 月 20–21 日將直播議程，之後也會提供隨選內容。",
+      "url": "https://android-developers.googleblog.com/2025/04/google-io-program-lineup-revealed.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack Compose 2025 年 4 月版有哪些更新？",
+      "summary": "Google 發布 Jetpack Compose 1.8，整合自動填入功能，支援自動調整文字大小及新的文字溢位處理選項。開發者也能用 onLayoutRectChanged 追蹤可見性、用 animateBounds 自動為邊界變化加上動畫。多項實驗性 API 也趨於穩定。",
+      "url": "https://android-developers.googleblog.com/2025/04/whats-new-in-jetpack-compose-april-25.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "從資訊主頁到深入分析，改善 App 品質與效能",
+      "summary": "Google 推出新的 Play Console 分析功能，包括以開發者主要目標為核心重新設計的 App 資訊主頁、強化的通知，以及記憶體不足導致程序終止的比率、過度使用喚醒鎖等新指標。開發者也能透過品質工具改善 App 在各種裝置上的效能與使用者體驗。",
+      "url": "https://android-developers.googleblog.com/2025/04/play-console-insights.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "雙重分派：訪客模式的前奏",
+      "summary": "在深入訪客模式前，Dave Leeds 先介紹何謂雙重分派、單一分派語言傳統上如何實作，以及哪些 Kotlin 語言特性能大幅簡化做法。",
+      "url": "https://www.youtube.com/watch?v=4cUQR7-YV5U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "我在 Android 專案中犯過的 3 大程式設計錯誤",
+      "summary": "有些寫法要到後來才發現不理想。Philipp Lackner 分享自己過去犯過、日後引發問題的錯誤，讓你少走冤枉路。",
+      "url": "https://www.youtube.com/watch?v=5W6FI3zKQ3k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Ktor MockEngine 測試 Android 與 KMP API 的完整指南",
+      "summary": "Philipp Lackner 示範如何在測試中使用 Ktor MockEngine 模擬 API 呼叫，並介紹整合測試的一般做法。",
+      "url": "https://www.youtube.com/watch?v=mKwPoGvkjSw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從 Retrofit 遷移至 Ktor",
+      "summary": "Jov Mit 逐步示範如何從 Retrofit 遷移至 Ktor。",
+      "url": "https://www.youtube.com/watch?v=z46SFR_G2js",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如果 IDE 能回話，還能幫你一把呢？",
+      "summary": "Junie 是 JetBrains 推出的 AI 代理，可直接在 IDE 中運作。本集與來賓 Sebastian Aigner 探討 Junie 能為開發者做什麼、有哪些限制、如何運作，以及它對 AI 輔助程式設計未來的意義。",
+      "url": "https://www.youtube.com/watch?v=q9XhXraYsek",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為 SDK Runtime 進行開發",
+      "summary": "SDK Runtime 是 Android 14 的新技術，將第三方程式碼隔離在安全的沙箱中，藉此建立信任。這段影片說明 SDK Runtime 的開發要求、背後原因與實際運用方式。",
+      "url": "https://www.youtube.com/watch?v=uzy1pWzWPfc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "將 Android App 移植到網頁：第 3 部分",
+      "summary": "系列最終篇介紹如何使用 Kotlin/Wasm 與 Compose Multiplatform，完成將原生 Android App 移植到網頁的最後步驟。",
+      "url": "https://www.youtube.com/watch?v=Ub-CGpLOH4E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Aayush Gupta 聊 Aurora Store",
+      "summary": "Nicola Corti 訪問 Aurora Store 維護者 Aayush Gupta，聊聊這款熱門的 Google Play Store 替代商店。",
+      "url": "https://thebakery.dev/96/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio 中的 Gemini、安全防護改進與更多更新！",
+      "summary": "了解 Android 16 Beta 3、Android Studio 中 Gemini 的企業版與多模態功能，以及 Android XR、媒體與相機等更新。",
+      "url": "https://www.youtube.com/watch?v=yZydIvw078s",
+      "sponsored": false
+    }
+  ]
+}

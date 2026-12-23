@@ -1,0 +1,196 @@
+{
+  "number": 492,
+  "date": "2021-11-14",
+  "href": "/issues/issue-492",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines racing! Why, and how.",
+      "summary": "Louis CAD shows how to run multiple related coroutines (i.e. asynchronous operations), and when one completes, cancel/stop the other ones.",
+      "url": "https://blog.louiscad.com/coroutines-racing-why-and-how",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Beginner’s Guide to Kotlin Coroutine Internals",
+      "summary": "Sonic Wang discusses what coroutines are, shares an overview of language, library, and scheduling components of Kotlin coroutines, and then deep dives into these components.",
+      "url": "https://doordash.engineering/2021/11/09/the-beginners-guide-to-kotlin-coroutine-internals/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "100,000+ Mobile App Security Findings with AppSweep",
+      "summary": "In the first 45 days, AppSweep, our free, developer-oriented mobile app security testing tool, captured over 100,000 findings across the scanned mobile apps. Three common security issues stood out. Learn more.",
+      "url": "https://www.guardsquare.com/blog/first-45-days-of-mobile-application-security-findings-with-appsweep?utm_source=androidweekly&utm_medium=email&utm_campaign=appsweep",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Evaluating the impact of different Android UI libraries",
+      "summary": "In this article, Chao Zhang attempts to fairly evaluate Compose build times against the existing UI layer technologies, such as Data Binding and View Binding",
+      "url": "https://chao2zhang.medium.com/fairly-evaluating-the-impact-of-different-android-ui-libraries-on-gradle-build-6301de5e0e60",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Forget writing testing scripts, use Waldo.",
+      "summary": "Waldo is the first fully no-code mobile testing solution. Now, anyone on your team can create reliable automated tests and help you fix bugs before your users find them Try Waldo now, for free.",
+      "url": "https://www.waldo.io/?utm_source=android+dev+weekly+nov+14+issue&utm_medium=web&utm_id=android+dev+weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Support Modern Emoji",
+      "summary": "Emojis are not only great, but also an essential part of our language. Meghan Mehta shows how to give your users the best experience including modern emojis using AppCompat 1.4",
+      "url": "https://medium.com/androiddevelopers/support-modern-emoji-99f6dea8e57f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ExpandableText in Jetpack Compose",
+      "summary": "Alican Tipi shows how to dynamically add a Show More string to a clickable-expanding Text when it exceeds a certain number of lines.",
+      "url": "https://proandroiddev.com/expandabletext-in-jetpack-compose-b924ea424774",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigating through multi-module Jetpack Compose applications",
+      "summary": "Jetpack Compose, navigation, multi-module architecture, API and Impl modules, dependency injection — in this blog post, Pavlo Stavytskyi shows how these components can be combined into a scalable multi-module architecture.",
+      "url": "https://proandroiddev.com/navigating-through-multi-module-jetpack-compose-applications-6c9a31fa12b6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose: Tabs with swiping",
+      "summary": "A quick post from Bevan Steele shows how to implement swipeable tabs in Jetpack Compose using the Accompanist libraries.",
+      "url": "https://www.rockandnull.com/jetpack-compose-swipe-pager/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Phases",
+      "summary": "Like most other UI toolkits, Compose renders a frame through several distinct phases. Read this new guide from the Android team to learn more.",
+      "url": "https://developer.android.com/jetpack/compose/phases",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The state of managing state (with Compose)",
+      "summary": "Jake Wharton describes an interesting way to manage state in Compose,",
+      "url": "https://code.cash.app/the-state-of-managing-state-with-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Journey with State Management and MVI on Android",
+      "summary": "Rebecca Franks and Kamil Ślesiński write about evaluating a few MVI implementations, and how they settled on using the Spotify Mobius Framework, with a dive into the reasons.",
+      "url": "https://www.godaddy.com/engineering/2021/11/05/android-state-management-mvi/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Solve ANRs and Boost Google Play Store Ranking",
+      "summary": "Discover commonalities among ANRs through Embrace’s unique stack trace flame graph functionality. Instead of trying to solve ANRs individually and with limited data, give your teams comprehensive data on every ANR, including better grouping and prioritization based on true business impact.",
+      "url": "https://go.embrace.io/WBNR-How-to-Solve-ANRs-and-Boost-Google-Play-Store-Ranking_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-492",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer at elvah",
+      "summary": "At elvah, we are aiming to make e-mobility better and easier for everyone. So join our development team and help us to build the most convenient charging solution for electric vehicles.",
+      "url": "https://elvah.jobs.personio.de/job/401884?display=en",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "We're looking for an Android Software Engineer to help create the premier Android real estate investor experience. Our Android app is a flagship product for Fundrise so you will have a chance to have a significant and immediate impact on our growing user base and the overall success of our business.",
+      "url": "https://jobs.lever.co/fundrise/b375e1be-edd4-482b-b7fd-10561771f6a6",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Software Engineer - Android",
+      "summary": "Squarespace is looking for a Senior Software Engineer - Android to join our small, collaborative team responsible for the end-to-end development of our Android applications and the long-term vision of Squarespace on mobile devices. You will report to our Engineering Manager in New York City.",
+      "url": "https://grnh.se/3b73d1d61us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Architect",
+      "summary": "IMG.LY is looking for an experienced Android Architect to own new features and playing a vital role in the whole process. You work on all layers of the SDK and work with customers to understand their needs, and collaborate with our creative and technically adept team of designers and developers.",
+      "url": "https://imgly.jobs.personio.de/job/399317?_pc=517328#apply",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "We are seeking android software developer candidates with different levels of experience ranging from junior to senior. Design and develop the world’s best in-vehicle applications for GM Infotainment systems Responsible for the entire software development process of your domain.",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Markham-Ontario-Canada/Intermediate-Android-Developer_JR-000050534",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "molecule",
+      "summary": "Build a StateFlow stream using Jetpack Compose",
+      "url": "https://github.com/cashapp/molecule/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "On-device training in TensorFlow Lite",
+      "summary": "TensorFlow Lite now supports training your models on-device, in addition to running inference. On-device training enables interesting personalization use cases where models can be fine-tuned based on user needs.",
+      "url": "https://blog.tensorflow.org/2021/11/on-device-training-in-tensorflow-lite.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Automate your pre-release testing with the App Distribution REST API",
+      "summary": "With the Firebase App Distribution REST API, you can build custom logic into your team's tools and services to add and remove testers, upload new app binaries, distribute your releases, update release notes, deleting releases, and more.",
+      "url": "https://firebase.googleblog.com/2021/11/app-distribution-rest-api.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new at Firebase Summit 2021",
+      "summary": "Kristen Richards lists all the changes announced at Firebase Summit 2021.",
+      "url": "https://firebase.googleblog.com/2021/11/whats-new-at-Firebase-Summit-2021.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose vs SwiftUI with Mohit Sarveiya",
+      "summary": "Mohit Sarveiya compares managing state, concurrency, testing, and scaffolding with Jetpack Compose and SwiftUI",
+      "url": "https://www.youtube.com/watch?v=Pf6_aWsBR7g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What goes into a Kotlin Release",
+      "summary": "Marina Shishkina describes everything that goes into a successful release of Kotlin",
+      "url": "https://www.youtube.com/watch?v=zHa9_X5HCPU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Summit 2021",
+      "summary": "Catch up on highlights from Firebase Summit 2021",
+      "url": "https://www.youtube.com/playlist?list=PLl-K7zZEsYLmK7Y_euagUdfKe1YXpAvxN",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "3 ways to get your Kotlin JVM code ready for Kotlin Multiplatform Mobile KMM",
+      "summary": "Multiplatform Developer Brady Aeillo walks through a few ways to take your existing codebase and get it ready for KMM",
+      "url": "https://www.youtube.com/watch?v=X6ckI1JWjqo&t=1s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon Berlin 2021",
+      "summary": "Check out videos of all the presentations from droidcon Berlin 2021",
+      "url": "https://www.droidcon.com/content/?filter_postyear=2021&filter_post_event_tag=droidcon-berlin",
+      "sponsored": false
+    }
+  ]
+}

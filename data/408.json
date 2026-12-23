@@ -1,0 +1,189 @@
+{
+  "number": 408,
+  "date": "2020-04-05",
+  "href": "/issues/issue-408",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons：郵件",
+      "summary": "Mark Allison 這次製作郵件圖示動畫：信封的封口掀開，一張信紙隨之露出。",
+      "url": "https://blog.stylingandroid.com/animatedicons-mail/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 App Standby Buckets",
+      "summary": "Deepanshu 介紹 Android 9 推出的 App Standby Buckets 功能，說明它如何改善電源管理。",
+      "url": "https://medium.com/mindorks/app-standby-buckets-in-android-ada2d2929350",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Stream 在幾小時內部署 Android 聊天功能",
+      "summary": "Stream 的 Android Java 與 Kotlin 聊天 SDK 簡單易用，讓你在幾小時內就能打造 Android 即時聊天功能，無須耗費數月。立即免費試用 Stream 的聊天 API 與 SDK 元件，了解為何超過 500 million 名終端使用者的動態消息與聊天功能都由 Stream 支援。",
+      "url": "https://getstream.io/tutorials/android-chat/?utm_campaign=android_weekly&utm_medium=promoted_newsletter&utm_source=androidweekly_promoted#java",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Kotlin/Native（第 1 篇）",
+      "summary": "Jamie Lee 在這個系列中深入探討什麼是 Kotlin/Native、它能做什麼，以及有哪些限制。",
+      "url": "https://www.bignerdranch.com/blog/exploring-kotlin-native-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android App 的 GPS 定位精準貼合道路",
+      "summary": "PathSense TruePath 直接在手機上即時將 GPS 定位點貼合道路曲線。資料全程留在手機上，保障隱私，也無須使用 Google Roads API。立即在自己的 App 中免費試用 SDK！",
+      "url": "https://pathsense.com/android-truepath.html?utm_source=androidweekly&utm_medium=email&utm_content=android_truepath",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "螢幕方向、跨螢幕顯示與 Insets",
+      "summary": "Meir Ben Itay 探討 Android App 在 Surface Duo 上的表現。",
+      "url": "https://devblogs.microsoft.com/surface-duo/orientation-spanning-and-insets/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "初始化 Jetpack ViewModel",
+      "summary": "Bevan Steele 示範如何使用 Android Jetpack 的 ViewModel，輕鬆將商業邏輯與 Activity、Fragment 分離。",
+      "url": "https://www.rockandnull.com/jetpack-viewmodel-initialization/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 多模組與 Dagger：實際案例",
+      "summary": "Julián Ezequiel Picó 逐步說明如何用 Dagger 整合專案中不同模組的依賴項目。",
+      "url": "https://proandroiddev.com/android-multi-module-dagger-a-real-use-case-step-by-step-bbc03500f2f9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android：Clean Architecture 的錯誤處理",
+      "summary": "採用 Clean Architecture 開發 App 時，該如何在各層之間傳遞錯誤？Duy Phạm 以範例說明做法。",
+      "url": "https://proandroiddev.com/android-error-handling-in-clean-architecture-844a7fc0dc03",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 Kotlin 撰寫使用案例（Interactors）",
+      "summary": "使用案例類別也稱為 Interactors，可能是 Clean Architecture 最具代表性的概念。Vasiliy 介紹如何用 Kotlin 實作使用案例。",
+      "url": "https://www.techyourchance.com/how-to-use-case-interactor-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 ViewModel 在設定變更後繼續存在",
+      "summary": "Charles Muchene 追蹤 ViewModel 的建立過程，說明為何設定變更後仍能保留同一個 ViewModel。",
+      "url": "https://charlesmuchene.hashnode.dev/surviving-configuration-change-viewmodel-ck8cyte8u00nfxes1o6s76r1m",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Layout Inspector",
+      "summary": "Android Studio 4.0 更新了 Layout Inspector，讓你能為 Android App 的 UI 除錯。Murat Yener 逐一介紹各項功能與用途。",
+      "url": "https://medium.com/androiddevelopers/layout-inspector-1f8d446d048",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 程式碼產生速查表",
+      "summary": "想知道 Dagger 在背後做了什麼嗎？Manuel Vivo 分享一組速查表，解釋 Dagger 產生的程式碼各有什麼作用。",
+      "url": "https://medium.com/androiddevelopers/dagger-code-generation-cheat-sheets-6b4fa2da4e7a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Android 檔案儲存機制（第 2 篇）",
+      "summary": "Luka Kordić 在系列最終篇解說較新版 Android 檔案儲存機制的細節。",
+      "url": "https://cobe.tech/blog/post/taming-file-storage-on-android-part2?fbclid=IwAR0NsfEiMuY4X-rNJUj0cEr7JQvp9xlEDBayF_tzUazjKRo6J4SoFlWoqyA",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MergeAdapter 依序合併配接器",
+      "summary": "Florina Muntenescu 介紹新類別 MergeAdapter，讓你依序組合多個配接器，在同一個 RecyclerView 中顯示內容。",
+      "url": "https://medium.com/androiddevelopers/merge-adapters-sequentially-with-mergeadapter-294d2942127a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "徹底解決 Kotlin 物件的序列化問題",
+      "summary": "Andrei Shikov 解說如何實作編譯器外掛程式，自動為每個實作 java.io.Serializable 的物件產生 readResolve 方法。",
+      "url": "https://badootech.badoo.com/fixing-serialization-of-kotlin-objects-once-and-for-all-95886fddba7a",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Bosch eBike / COBI.Bike 軟體團隊正在招募經驗豐富、對聯網交通充滿熱忱的 Android 開發者，在快速成長的新創團隊中承擔新 App 的開發工作。",
+      "url": "https://cobibike.recruitee.com/o/senior-android-developer-fmx-frankfurt-am-main",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Material Design 得獎團隊 Fabulous 招募資深 Android 開發者",
+      "summary": "加入曾入圍 Google Play Awards 最佳 App 的 Fabulous，運用行為改變技巧，為人們的生活帶來正面影響。",
+      "url": "https://blog.thefabulous.co/jobs-opening/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FloorPlan",
+      "summary": "將 Room 資料庫結構描述轉換成 Database Markup Language（DBML）。",
+      "url": "https://github.com/julioz/FloorPlan",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "chip-navigation-bar",
+      "summary": "結合 Google Bottom Navigation 與 Chips 元件設計的導覽列控制項。",
+      "url": "https://github.com/ismaeldivita/chip-navigation-bar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PowerPermission",
+      "summary": "PowerPermission 是簡化 RuntimePermission 請求流程的函式庫。",
+      "url": "https://github.com/underwindfall/PowerPermission",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "認識 Google Play Indie Games Festival 決選入圍者",
+      "summary": "查看 2020 年 Google Play Indie Games Festival 的決選入圍名單。",
+      "url": "https://android-developers.googleblog.com/2020/03/meet-finalists-of-google-play-indie.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AoG Pro Tips：分享你的 Action",
+      "summary": "這集 AoG Pro Tips 由 Jessica Dene Earley-Cha 介紹如何運用 Action 連結，讓更多使用者找到你的 Action。",
+      "url": "https://www.youtube.com/watch?v=489HeFLy8D0&list=PLOU2XLYxmsIJaFhu4mKg3LgUpsrxnr1Y-&index=8&linkId=85525075",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "讓 Android App 支援 Google Assistant",
+      "summary": "Eliza Camberogiannis 是熱愛 Android 開發的 Google Assistant 領域 GDE，最近剛加入 Google Developer Experts 團隊。這集介紹如何讓 Android App 支援 Google Assistant。",
+      "url": "http://actionsongoogle.googledevelopers.libsynpro.com/extend-your-android-app-to-the-google-assistant?linkId=85540480",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：聊聊音訊開發",
+      "summary": "這是節目首次全員遠端錄製。Tor 與 Chet 邀請 Android DevRel 團隊的 Don Turner 和 Android Audio Framework 團隊的 Phil Burk，一起聊音訊程式設計。",
+      "url": "https://androidbackstage.blogspot.com/2020/04/episode-135-audio-podcast.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Vocabulary：行內函式",
+      "summary": "了解將 lambda 函式當作參數傳遞時會發生什麼事、inline 在背後如何運作，以及使用行內函式時該注意哪些細節。",
+      "url": "https://www.youtube.com/watch?v=wAQCs8-a6mg&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

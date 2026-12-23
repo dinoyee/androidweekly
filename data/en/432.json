@@ -1,0 +1,182 @@
+{
+  "number": 432,
+  "date": "2020-09-20",
+  "href": "/issues/issue-432",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Write Memorable Functions",
+      "summary": "Denis Crăciunescu shows how Jetpack Compose natively supports the concept of State. The state is no longer internalized in the views and a single source of truth is exposed.",
+      "url": "https://proandroiddev.com/how-to-write-memorable-functions-5ee4e2ba976b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Automating Code Reviews",
+      "summary": "Damian Burke posts about Automating Code Reviews taking a deeper look at tools and first steps to make code reviews faster and easier",
+      "url": "https://proandroiddev.com/automating-code-reviews-f586f2281a2e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Personal “Request changes” Materials Starter Pack - Part 1",
+      "summary": "Six tips by Erick Sumargo to help improve your Kotlin code.",
+      "url": "https://proandroiddev.com/personal-request-changes-materials-starter-pack-kotlin-ver-part-1-9a938f3768ad",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Biometrics in Android",
+      "summary": "Husayn Hakeem gives an overview of how Android’s biometric APIs allow for secure authentication on the Android platform.",
+      "url": "https://proandroiddev.com/biometrics-in-android-50424de8d0e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Texture Counters in the Android GPU Inspector",
+      "summary": "Francesco Carucci shows how the Android GPU Inspector can monitor texture-related GPU workloads by capturing texture GPU Performance counters in three categories: bandwidth, cache behavior, and filtering.",
+      "url": "https://medium.com/androiddevelopers/using-texture-counters-in-the-android-gpu-inspector-cc0f0dd4a798",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DataStore: Wire",
+      "summary": "In previous articles, Mark Allison has examined the use of the Jetpack library named DataStore, specifically the Protobuf version. Here he compares Square's Wire tools for generating Kotlin classes (vs Google's tools generating Java).",
+      "url": "https://blog.stylingandroid.com/datastore-wire/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R.I.P. Device Farm",
+      "summary": "Jason Atwood describes how Firebase Test Lab can replace a company's device farm.",
+      "url": "https://jasonatwood.io/archives/2055",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "7 Steps to Technical Leadership",
+      "summary": "Magda Miu knows that awesome teams build awesome products. In order to achieve this objective, it’s necessary to combine tech skills with people skills using some, or all of these 7 steps.",
+      "url": "https://magdamiu.com/2020/09/12/7-steps-to-technical-leadership/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Demystifying the new Play In-App Review API",
+      "summary": "Marcel Pintó explains some of the decisions taken in the Play In-App Review API and provides some further guidance to make the most of it.",
+      "url": "https://medium.com/googleplaydev/demystifying-the-new-play-in-app-review-api-1a78e351db7a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jump Into Chrome Custom Tabs",
+      "summary": "Interested in using Chrome Custom Tabs to view web pages in your app? Check out this overview by Vlad Sonkin.",
+      "url": "https://vladsonkin.com/jump-into-chrome-custom-tabs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Proto DataStore (and Protocol Buffers intro)",
+      "summary": "The new Jetpack Datastore has two storage destinations: SharePreferences and Protobuffers. Bevan Steele examines the second type, which solves the type-safety issue using Protobuffers.",
+      "url": "https://www.rockandnull.com/proto-datastore/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "People-First Principles for Digital Wellbeing",
+      "summary": "A sneak peek at the UX foundations grounding Google's Digital Wellbeing Toolkit",
+      "url": "https://material.io/blog/digital-wellbeing-ux-principles",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "What “Digital Wellbeing” Means to Material Design",
+      "summary": "Promote wellbeing by focusing on fundamental needs, not just clicks",
+      "url": "https://material.io/blog/digital-wellbeing-design-systems",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer at Big Nerd Ranch",
+      "summary": "Big Nerd Ranch specializes in developing business-building mobile apps for our clients, teaching fellow developers, and writing our best selling Big Nerd Ranch Guides. We are looking for Android Engineers to join our team. Learn more about us: https://www.bignerdranch.com/about-us/careers/",
+      "url": "https://bignerdranch.applytojob.com/apply/7F7KvYn0Mg/Android-Developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GloballyDynamic",
+      "summary": "A set of tools geared towards making Dynamic Delivery universally available, regardless of underlying App Store / distribution platform, while also providing a single unified Android client API and a streamlined developer experience.",
+      "url": "https://github.com/jeppeman/GloballyDynamic",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-emulator-container-scripts",
+      "summary": "This is a set of minimal scripts to run the Android emulator in a container on Linux machines for various systems such as Docker.",
+      "url": "https://github.com/google/android-emulator-container-scripts",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "fladle",
+      "summary": "Easily scale your Android Instrumentation Tests across Firebase Test Lab with Flank",
+      "url": "https://github.com/runningcode/fladle",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Continuous Testing with Android Emulator Containers",
+      "summary": "Setting up and running the Android Emulator on continuous integration (CI) or deployment (CD) is now easier than ever before with our pre-built Android Emulator Containers",
+      "url": "https://medium.com/androiddevelopers/continuous-testing-with-android-emulator-containers-95d89a3ea270",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new in TensorFlow Lite for NLP",
+      "summary": "With the latest update of TensorFlow Lite, developers can easily create, convert and deploy NLP models on-device.",
+      "url": "https://blog.tensorflow.org/2020/09/whats-new-in-tensorflow-lite-for-nlp.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introduction to TFLite On-device Recommendation",
+      "summary": "The Tensorflow team has open-sourced an end-to-end solution for TFLite on-device recommendation tasks that provides personalized, low-latency, and high-quality recommendations while preserving users’ privacy.",
+      "url": "https://blog.tensorflow.org/2020/09/introduction-to-tflite-on-device-recommendation.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android GPU Inspector Open Beta",
+      "summary": "With the rollout of Android 11 on Pixel, Android GPU Inspector (AGI) has graduated from a limited developer preview to an open beta",
+      "url": "https://android-developers.googleblog.com/2020/09/android-gpu-inspector-open-beta.html?linkId=99600199&m=1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Using texture counters with Android GPU Inspector",
+      "summary": "This episode covers the GPU performance counters related to texturing in the context of game engines.",
+      "url": "https://www.youtube.com/watch?v=Oeg5BskSjvw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: [Constraint|Motion][Layout|Editor]",
+      "summary": "Chet and Sean talk extensively with Nicolas Roard and John Hoford about MotionLayout in general as well as ConstraintLayout, new features like Flow, the difficulties of animating text properties, and more.",
+      "url": "http://androidbackstage.blogspot.com/2020/09/adb-148-constraintmotionlayouteditor.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Leland Richardson - Compose Livestreams",
+      "summary": "Leland Richardson, Software Engineer at Google working on Jetpack Compose, has been livestreaming tutorials on Compose.",
+      "url": "https://www.twitch.tv/intelligibabble",
+      "sponsored": false
+    }
+  ]
+}

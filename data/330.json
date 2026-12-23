@@ -1,0 +1,189 @@
+{
+  "number": 330,
+  "date": "2018-10-07",
+  "href": "/issues/issue-330",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "聰明運用非同步處理",
+      "summary": "非同步處理是個老話題。本文從底層執行緒談起，接著介紹 AsynTank，最後說明抽象層級最高的做法：搭配 IntentServices 與 ContentProviders。",
+      "url": "https://medium.com/mindorks/do-it-asynchronously-but-intelligently-35004312c291",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MaterialShapeDrawable 畫出漂亮的形狀",
+      "summary": "Pavel Skala 示範如何用自訂 Drawable 美化 Material UI 元件，以及如何為圖形加上切角、三角形邊緣等效果。",
+      "url": "https://medium.com/@skalapav/create-beautiful-shapes-with-materialshapedrawable-874dd46e0fd5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓使用者直接在 App 內提交完整的錯誤報告",
+      "summary": "Android App 除錯太花時間嗎？Instabug SDK 會在每份錯誤報告附上完整的裝置資訊、網路紀錄及圖解重現步驟，讓你省下重現問題的時間，專心修正錯誤。只要一行程式碼，就能將 Instabug 整合到 Android App。",
+      "url": "https://dashboard.instabug.com/signup?utm_source=androidweekly&utm_medium=email&utm_campaign=newsletter-androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用流暢動畫回應 Android 鍵盤的顯示與隱藏",
+      "summary": "Saket Narayan 示範如何在鍵盤出現或收起時，讓畫面以流暢的動畫回應。",
+      "url": "https://saket.me/smoothly-reacting-to-keyboard/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "跟著 JetBrains 認證夥伴 Big Nerd Ranch 學 Kotlin",
+      "summary": "Big Nerd Ranch 將於 10/29 在加州聖荷西開設 Kotlin 認證培訓課程，限額 20 人，歡迎立即報名。",
+      "url": "https://www.eventbrite.com/e/kotlin-certification-2-day-training-tickets-50715843453",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼要貢獻開源專案",
+      "summary": "許多開發者習慣在正式環境的軟體中免費使用各種函式庫與擴充套件。根據 2018 年 Stack Overflow 調查，只有 40% 的開發者曾為開源專案貢獻心力。Nick Mowen 認為這個比例應該更高。",
+      "url": "https://medium.com/@nickm_27/the-importance-of-contributing-to-open-source-909161cac63f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "考慮將 App 開發委外嗎？",
+      "summary": "這個系列分為三篇，帶你評估開發委外是否適合自己的業務、如何挑選合作公司，以及如何從頭到尾管理專案，順利完成 Android App 開發。",
+      "url": "https://medium.com/googleplaydev/outsourcing-app-development-laying-the-foundations-5167b43b23d1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation Architecture Component 教學",
+      "summary": "學習使用 Navigation Architecture Component，簡化 Android App 導覽功能的實作。",
+      "url": "https://www.raywenderlich.com/6014-the-navigation-architecture-component-tutorial-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "像 Uber 一樣在固定標記下拖曳地圖",
+      "summary": "Baraa Abuzaid 仿照 Uber 與 Lyft 的 App，實作可拖曳的地圖。標記固定在畫面上，只有拖動地圖時，標記所指的位置才會改變。",
+      "url": "http://baraabytes.com/how-to-move-a-map-under-a-marker-like-uber/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Kotlin Contracts",
+      "summary": "Kotlin 1.3 即將推出，讓 Nicola Corti 相當期待。他介紹了 Kotlin contracts 這項新功能，說明它如何幫助函式庫開發者寫出更簡潔、更好的程式碼。",
+      "url": "https://ncorti.com/blog/discovering-kotlin-contracts",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "現在如何學 Android 開發",
+      "summary": "Roberto Orgiu 深知學習 Android 開發並不容易，因此整理了一份來自開發者社群的學習資源清單。",
+      "url": "https://medium.com/@_tiwiz/learning-android-today-6e1db3c49bf3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上適時取消訂閱",
+      "summary": "本文說明為什麼要在適當時機取消 rxJava 訂閱，以免記憶體洩漏，也介紹如何使用 disposer 函式庫，輕鬆指定在哪些回呼中釋放物件。詳見「函式庫與程式碼」。",
+      "url": "https://medium.com/@sellmair/disposing-on-android-the-right-way-97bd55cbf970",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Coroutines 實作單向資料流",
+      "summary": "Fabio Collini 說明如何用 Coroutines 實作單向資料流架構，涵蓋不可變狀態，以及如何產生與分派多個動作。",
+      "url": "https://proandroiddev.com/unidirectional-data-flow-using-coroutines-f5a792bf34e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MVVM 與單一資料來源模式",
+      "summary": "Pedro Massango 示範如何在 MVVM 中套用單一資料來源模式，讓 ViewModels 只從一個來源取得資料，例如 Room 資料庫或 SQLite。",
+      "url": "https://blog.usejournal.com/android-studio-mvvm-single-source-of-truth-pattern-2e0bea70b747",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼該用自己的抽象層封裝 LiveData",
+      "summary": "Ronen Sabag 從可測試性與使用者體驗兩個角度，說明用自己的抽象層封裝 LiveData 有什麼好處。",
+      "url": "https://proandroiddev.com/why-should-you-wrap-livedata-with-your-own-abstraction-e738d94cc745",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android / FireTV 開發者",
+      "summary": "厭倦了開發一個又一個 REST App 嗎？加入 Waipu 專案擔任 Android / FireTV 開發者，與團隊運用最新技術，一起打造頂尖的新一代 IPTV 平台。",
+      "url": "https://uploads.strikinglycdn.com/files/cd2af5b4-f22d-454c-91f7-21661c048e44/Stellenausschreibung_Senior%20Android%20Entwickler.pdf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們正在尋找熟悉 Android 框架、懂得以漂亮的程式碼打造出色 App 體驗的開發者。你將負責主要功能的架構設計，讓全球使用者都能用到你的程式碼。",
+      "url": "https://jobs.lever.co/signal/cc2a16be-b9aa-496e-ba2c-cf8ba3672267",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "加入充滿活力的遠端開發者社群，與全球頂尖品牌合作開發精彩的 Android 專案。成為數位遊牧社群的一員，無論身在何處都能提交程式碼。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "SCRUFF 是 Android 上規模最大的男同志社交約會 App 之一，全球會員超過 14M 人。我們正在招募有經驗的 Android 開發者，一起打造 App 的新一代核心 UI/UX。",
+      "url": "https://www.scruff.com/en/careers/ase",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "Over-C 正在招募優秀的軟體工程師，一起開發以位置為基礎的 App。我們全面採用 Kotlin，歡迎來聊聊，了解我們為何看好它的未來。",
+      "url": "https://my.hirehive.io/over-c/jobs/26909/android-application-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Protein",
+      "summary": "Protein 是以 Swagger 為基礎的 Kotlin 程式碼產生器，適用於 Retrofit 2 與 RxJava 2。",
+      "url": "https://github.com/SchibstedSpain/Protein",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "disposer",
+      "summary": "利用 Android 的 Lifecycle，輕鬆取消 rxJava 串流訂閱。",
+      "url": "https://github.com/sellmair/disposer",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Game Developer Day",
+      "summary": "Melbourne International Games Week 結束後，Google 邀請你到墨爾本新辦公室參加為期半天的 Google Play Game Developer Day 工作坊。",
+      "url": "https://events.withgoogle.com/game-developer-day/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 在 Android 與其他領域的新進展",
+      "summary": "整理 Google 在 KotlinConf 期間發布的幾項 Kotlin 消息。",
+      "url": "https://android-developers.googleblog.com/2018/10/kotlin-momentum-for-android-and-beyond.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ADB：來聊聊無障礙功能",
+      "summary": "本集 Chet 和 Tor 邀請 Phil Weaver 聊聊 Android 的無障礙功能。",
+      "url": "https://androidbackstage.blogspot.com/2018/10/episode-99-accessibility-time.html",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "number": 476,
+  "date": "2021-07-25",
+  "href": "/issues/issue-476",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 程式碼重構的陷阱",
+      "summary": "Martin Sumera 舉例說明，即使是簡單的重構，也可能因副作用而引發意料之外的問題。",
+      "url": "https://blog.thefuntasty.com/tricky-refactoring-of-jetpack-compose-code-be-careful-with-side-effects-13768275b3db",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "寫出更好測試的準則",
+      "summary": "本篇彙整多年來累積的重要測試撰寫準則，方便集中查閱。",
+      "url": "https://www.rockandnull.com/guidelines-for-writing-better-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OWASP Top 10 為何對開發者很重要？",
+      "summary": "OWASP Mobile Top 10 是值得信賴的實用資源，可協助開發者學習如何防範行動應用程式攻擊。立即了解保護應用程式所需的安全技術！",
+      "url": "https://www.guardsquare.com/owasp-mobile-top-10-and-why-it-matters-for-app-developers?utm_source=newsletter&utm_medium=paid-social&utm_campaign=newsletter&utm_term=androidweekly&utm_content=owasp",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "最佳化 Kotlin 建置流程",
+      "summary": "Kotlin 建置往往耗時。Zac Sweers 列出許多常見問題，說明哪些可以改善、哪些目前無能為力。",
+      "url": "https://www.zacsweers.dev/optimizing-your-kotlin-build/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "在週報刊登贊助文章，向超過 66k 名 Android 開發者推廣能幫助他們完成工作的產品或服務。你也可以刊登職缺，為專案招募 Android 開發者。",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解偏好設定",
+      "summary": "Thomas Künneth 深入探討全新 Jetpack Preferences 函式庫的用法。",
+      "url": "https://dev.to/tkuenneth/beyond-preferences-1fh2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 LazyColumn 中使用 Exoplayer",
+      "summary": "Shashank Mishra 說明如何在 Compose 清單中實作影片播放功能。",
+      "url": "https://proandroiddev.com/using-exoplayer-in-lazycolumn-65c47e0ceed5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "QA 做到什麼程度才算過頭？",
+      "summary": "Ash Davies 探討如何透過良好設計，幫助工程師快速、有效且精準地找出故障原因，減少副作用並縮短回饋週期。",
+      "url": "https://medium.com/@ashdavies/how-much-qa-is-too-much-qa-c5a25c9b9bcb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Android Jetpack 的生命週期感知元件",
+      "summary": "Rodrigo Guerrero 介紹生命週期感知元件的概念與運作方式，以及如何實作和測試自己的元件。",
+      "url": "https://www.raywenderlich.com/22025947-lifecycle-aware-components-using-android-jetpack",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack 可組合函式建立點陣圖",
+      "summary": "Johann Blake 說明如何使用 Jetpack 可組合函式建立複雜的點陣圖。",
+      "url": "https://proandroiddev.com/create-bitmaps-from-jetpack-composables-bdb2c95db51",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何撰寫 Kotlin 符號處理器（KSP）？",
+      "summary": "Pavlo Stavytskyi 逐步示範如何用 KSP 建立註解處理器，讓你能依自己的需求運用 KSP。",
+      "url": "https://proandroiddev.com/so-how-do-i-write-a-kotlin-symbol-processor-ksp-b9606e9e3818",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android 12 更新應用程式小工具",
+      "summary": "Murat Yener 透過一系列短文，探討如何為 Android 12 更新應用程式小工具。",
+      "url": "https://medium.com/androiddevelopers/updating-your-widget-for-android-12-92e7de87424c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的焦點管理",
+      "summary": "Compose 的焦點管理與傳統 Android 開發略有不同，Jamie Sanson 帶你了解其中的差異。",
+      "url": "https://medium.com/google-developer-experts/focus-in-jetpack-compose-6584252257fe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Code Transparency：驗證流程",
+      "summary": "Mark Murphy 上週探討了 Code Transparency 流程產生的 JWT 檔案內容，本篇接著介紹如何驗證這份檔案。",
+      "url": "https://commonsware.com/blog/2021/07/18/inside-code-transparency-verification-process.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 建立導覽抽屜",
+      "summary": "John Codeos 示範如何使用 Compose UI 建立導覽抽屜。",
+      "url": "https://johncodeos.com/how-to-create-a-navigation-drawer-with-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android 開發者打造企業級 IntelliJ 外掛程式",
+      "summary": "Pierce Johnson 整理了開始撰寫企業級外掛程式所需的資訊。",
+      "url": "https://eng.lyft.com/building-an-enterprise-intellij-plugin-for-android-developers-e265c0038203",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的解構宣告",
+      "summary": "Arjuna sky Kok 示範如何利用 Kotlin 的解構宣告，簡潔地從集合中取出資料。",
+      "url": "https://www.raywenderlich.com/22178807-destructuring-declarations-in-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "SwingAI, Inc 是一家新創公司，正在開發將改變高爾夫球教學方式的應用程式與平台。我們徵求具備 5+ 年經驗的資深 Android 開發者，協助開發與維護應用程式。請將履歷寄至 info@swingindex.golf。",
+      "url": "https://swingindex.golf/job.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Automattic 致力於讓網路變得更好。我們正在招募多位 Android 專家，一起改進 WordPress、WooCommerce、Tumblr 和 Simplenote 的原生應用程式。",
+      "url": "https://grnh.se/4e6b5cae1us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PixImagePicker",
+      "summary": "Pix 仿照 Whatsapp 的圖片選取器，重現其操作風格。",
+      "url": "https://github.com/akshay2211/PixImagePicker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "voyager",
+      "summary": "Voyager 是專為 Jetpack Compose 打造的實用導覽函式庫，可與 Jetpack Compose 無縫整合。",
+      "url": "https://github.com/adrielcafe/voyager",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FigmaToCompos",
+      "summary": "將 Figma 設計轉換成 Jetpack Compose 程式碼的外掛程式與後端。",
+      "url": "https://github.com/CaelumF/FigmaToCompose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.5.30 搶先看",
+      "summary": "Kotlin 1.5.30 新增 Apple Silicon 原生支援，改進 CocoaPods Gradle Plugin 的 Kotlin DSL，還有更多更新。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/07/kotlin-1-5-30-m1-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "MOBCAST：Android 的 UI 測試",
+      "summary": "本集介紹一款 Android 應用程式採用的 UI 測試策略，以及如何藉此為使用者提供最佳體驗。",
+      "url": "https://www.youtube.com/watch?v=LPHJqTR_0U0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "onActivityResult 與 startActivityForResult 已淘汰",
+      "summary": "onActivityResult 與 startActivityForResult 已標示為淘汰，這部影片示範如何改用 Activity Result APIs。",
+      "url": "https://www.youtube.com/watch?v=VfGHsQrOoPs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "使用者屬性與使用者範圍的自訂維度",
+      "summary": "Rachel Collins 在本集介紹 Firebase 控制台介面的更新，以及使用者屬性與使用者範圍的自訂維度。",
+      "url": "https://www.youtube.com/watch?v=DPWlIhiV2Jw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用道地的 Kotlin 解 Advent of Code 謎題：第 2 天",
+      "summary": "繼續透過 Advent of Code 2020 題目學習道地的 Kotlin 寫法！第 2 天探討字串工具函式、正規表示式與集合操作，以及如何用 let 函式將運算式簡潔地轉換成所需的形式。",
+      "url": "https://www.youtube.com/watch?v=MyvJ7G6aErQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google for Games 2021 開發者峰會回顧",
+      "summary": "從 3 大重點回顧 Google for Games Developer Summit 2021 發布的工具、功能與產品。",
+      "url": "https://www.youtube.com/watch?v=oRuEF3Iw554",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 圖形與動畫",
+      "summary": "本集 Nick 和 Chet 邀請 Dois Liu 與 Nader Jawad，討論 Compose 的動畫與圖形系統。",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-170-jetpack-compose-graphics-animation",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "效能分析入門",
+      "summary": "Android 效能工程師 Carmen Jackson 帶你初步了解如何運用系統追蹤與取樣分析，找出應用程式的效能問題，並預覽其他相關主題。",
+      "url": "https://www.youtube.com/watch?v=_5LgIrd4O5g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "修改既有程式碼的演算法",
+      "summary": "Donn 在本集深入介紹他最喜愛的軟體開發書籍《Working Effectively with Legacy Code》，並探討書中的入門主題：修改既有程式碼的演算法。",
+      "url": "https://fragmentedpodcast.com/episodes/219/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 打造書籍應用程式",
+      "summary": "Spikey Sanju 在影片中示範如何運用簡潔且功能強大的 Android Jetpack Compose UI 工具組，打造一款書籍應用程式。",
+      "url": "https://www.youtube.com/watch?v=oyndMABxkD8",
+      "sponsored": false
+    }
+  ]
+}

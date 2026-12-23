@@ -1,0 +1,133 @@
+{
+  "number": 89,
+  "date": "2014-02-16",
+  "href": "/issues/issue-89",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Protip: A smoother app launch experience",
+      "summary": "On app launch, Android displays a simple preview window (based on your activity theme) as an immediate response to the user action. To ensure a smooth visual transition, your activity theme should match your full UI as closely as possible.",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/VVpjo7KDx4H",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nested Fragments and the Backstack - Part 3",
+      "summary": "Kiran Rao continues his series of articles on dealing with nested Fragments and properly restoring state.",
+      "url": "http://curioustechizen.blogspot.com/2014/02/nested-fragments-and-backstack-part-3.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MATCH_PARENT vs FILL_PARENT: The dos and don'ts",
+      "summary": "An interesting look at why the naming of the FILL_PARENT attribute was changed to MATCH_PARENT.",
+      "url": "http://randomlytyping.com/blog/2014/2/9/matchparent-vs-fillparent",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Make Your First Android App: Part 1/3",
+      "summary": "Here's a new, up-to-date article on getting started with Android development.",
+      "url": "http://www.raywenderlich.com/56107/make-first-android-app-part-1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Keeping Google Cloud Messaging For Android Working Reliably",
+      "summary": "This post focuses on using Google Cloud Messaging to deliver push messages. If you’re thinking instead of polling for updates while your app is in the background, please abandon those thoughts now.",
+      "url": "http://blog.pushbullet.com/2014/02/12/keeping-google-cloud-messaging-for-android-working-reliably-techincal-post/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fast, Effective, Double-Checked Locking in Android and Java Apps",
+      "summary": "Designing around and later debugging race conditions can be extremely time consuming and frustrating so it’s not uncommon to become a little overzealous with locking. Fortunately, there are a few simple patterns that make locking effective without unnecessarily impacting performance.",
+      "url": "http://blog.newrelic.com/2014/02/03/fast-effective-double-checked-locking-android-java-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "New sample code, including Play Store-style tabs",
+      "summary": "Google has just published a bunch of new samples to the repository at developer.android.com/samples! If you're interested in NFC/HCE, UI patterns, Renderscript, or step counters, make sure to check out the repository.",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/X8fg63wK6S8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering ProGuard for Building Lightweight Android Code",
+      "summary": "ProGuard, a code optimization and obfuscation tool provided as part of the Android SDK, can be a double edge sword — it presents bootstrapping challenges but when applied correctly, provides tremendous benefits!",
+      "url": "http://www.crashlytics.com/blog/mastering-proguard-for-building-lightweight-android-code/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Get up to $2,000 on top of your app revenue",
+      "summary": "appnext offers extraordinary bonuses throughout February. Reach your first 100K impressions monetizing your Android apps and get additional $100. Do you want to set the bar even higher? We have something special for you too: hit 20K installs and get rewarded with $2,000 champion bonus.",
+      "url": "http://appnext.com/?ref=andrw&utm_source=Android_Weekly&utm_medium=email&utm_campaign=andrweekly-9-02",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Speeding Up the Android* Emulator on Intel® Architecture",
+      "summary": "In this article Costas Styliano will explain all the steps required to accelerator the Android Emulator on Intel® and how to work with it.",
+      "url": "http://intel.ly/1gpCdA9",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Freelance w/Companies like Airbnb, IDEO & Life360",
+      "summary": "Work on special projects with great companies through Toptal. Set your weekly/hourly rate, and work from anywhere in the world as an Elite Android Developer. Apply today!",
+      "url": "http://www.toptal.com/developer/?utm_source=Android_Weekly&utm_medium=cpm%24%24%24newsletter&utm_campaign=Jobs&utm_content=aw_a&network=d",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Muzei Live Wallpaper",
+      "summary": "Roman Nurik open sources his latest creation, the Muzei Live Wallpaper. It's a live wallpaper that gently refreshes your home screen each day with famous works of art. It also recedes into the background, blurring and dimming artwork to keep your icons and widgets in the spotlight.",
+      "url": "https://github.com/romannurik/muzei",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SuperToasts",
+      "summary": "The SuperToasts library is an enhancement of the stock Android Toast class. This library offers developers new ways of communicating with their users. The idea for this library came from the UndoBar Library and the Crouton Library.",
+      "url": "https://github.com/JohnPersano/SuperToasts",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Be a part of Creating What’s Next at MWC 2014",
+      "summary": "GSMA Mobile World Congress is the place for mobile leaders to network and conduct business. This senior-level conference and technology exhibition brings together over 72,000 industry professionals, operators, application developers who are Creating What’s Next.",
+      "url": "http://www.mobileworldcongress.com",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Animated graph of Android platform stats",
+      "summary": "Here's a nice animated gif chart of the changes in platform versions over the years.",
+      "url": "https://plus.google.com/+AkeExorcist/posts/B3cNniUNcPx",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "NinjaMock",
+      "summary": "NinjaMock is a new free tool for mobile app wireframes and website mockups.",
+      "url": "http://ninjamock.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Drawable Factory",
+      "summary": "This is an open source Java application to help create and resize appropriate Drawable resources for your Android application",
+      "url": "https://github.com/tizionario/AndroidDrawableFactory",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "AnDevCon Boston",
+      "summary": "AnDevCon, May 27-30 in Boston, is the world's top Android apps event. Free expo. Use code ANDROID for $200 discount. www.andevcon.com",
+      "url": "http://www.andevcon.com",
+      "sponsored": false
+    }
+  ]
+}

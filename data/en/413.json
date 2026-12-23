@@ -1,0 +1,203 @@
+{
+  "number": 413,
+  "date": "2020-05-10",
+  "href": "/issues/issue-413",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Concurrency Frameworks in Android are Overrated",
+      "summary": "In this follow-up post, Vasiliy Zukanov shows you how he writes complex and clean concurrent code without frameworks. This demonstration should cover both the questions about more complex scenarios and concerns about the feasibility of this approach.",
+      "url": "https://www.techyourchance.com/concurrency-frameworks-overrated-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Customizing your bottom sheet's corners",
+      "summary": "Bryan Herbst recently found himself struggling to get bottom sheets to show rounded corners properly, so he created this guide to getting them shaped properly!",
+      "url": "https://bryanherbst.com/2020/05/04/bottom-sheet-corners/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build and operate Android apps faster with Bitrise",
+      "summary": "From Android-specific solutions to full cross-platform support, we aim to streamline your development process through one, easy-to-use service. Whether you work in Kotlin, React Native, or any other framework, Bitrise is the way to go. Sign up for a free trial today!",
+      "url": "https://www.bitrise.io/features/android-features?utm_source=sponsorship_newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweeklyQ22020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Restore RecyclerView scroll position",
+      "summary": "Florina Muntenescu shows how RecyclerView now offers a new API to let the Adapter block layout restoration until it is ready. Read on to learn how to use this new API and how it works.",
+      "url": "https://medium.com/androiddevelopers/restore-recyclerview-scroll-position-a8fbdc9a9334",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Deploy Android Chat In Hours With Stream",
+      "summary": "Learn how easy it is to use Stream's Android Java & Kotlin chat SDK. Build real-time chat for Android in hours, not months. Start a free trial now and try out Stream's chat API and SDK Components. See why Stream powers the feeds and chat for over 500 million end-users.",
+      "url": "https://getstream.io/tutorials/android-chat/?utm_campaign=android_weekly&utm_medium=promoted_newsletter&utm_source=androidweekly_promoted#java",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Expressing Relationships Between Nullable Parameters In Kotlin",
+      "summary": "Stuart Kent describes ways to ensure safety when there are relationships between nullable parameters in a function.",
+      "url": "https://www.stkent.com/2020/05/07/expressing-relationships-between-nullable-parameters-in-kotlin.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Refactoring Android Themes with Style",
+      "summary": "In this second part, Ataul Munim shows how default styles help us remove unnecessary configuration by moving style declarations to our theme.",
+      "url": "https://medium.com/monzo-bank/refactoring-android-themes-with-style-default-styles-a25a9e0e4c69",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Conditionals: When and If",
+      "summary": "Dave Leeds' illustrated look at When and If commands in Kotlin.",
+      "url": "https://typealias.com/start/kotlin-conditionals/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unlocking Biometric Prompt – Fingerprint & Face Unlock",
+      "summary": "Sam Edwards does a side-by-side comparison of what the biometric prompt looks like on the Pixel 4, Pixel 3, and an API 26 Emulator to show you what it looks like on different devices, hardware, and different builder configurations.",
+      "url": "https://handstandsam.com/2020/05/07/unlocking-biometric-prompt-fingerprint-face-unlock/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Shape: ShapeAppearance",
+      "summary": "One of the foundations of Material Design 2.0 is the ability to define shapes to reinforce the branding being applied to our apps. In this short series Mark Allison will go deeper down the rabbit hole to explore some of the more subtle things that we can do with material shape.",
+      "url": "https://blog.stylingandroid.com/material-shape-shapeappearance/?utm_source=feedly&utm_medium=rss&utm_campaign=material-shape-shapeappearance",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow benefits over RxJava",
+      "summary": "Antoni Castejón García is quite familiar with using RxJava for reactive flows, but has recently found benefits to using Kotling Coroutines' Flow instead.",
+      "url": "https://proandroiddev.com/kotlin-flow-benefits-over-rxjava-b220658f1a92",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using GitHub Actions for Android Continuous Integration and Delivery",
+      "summary": "Joe Birch shows how to set up your continuous integration for your GitHub repo using the relatively new GitHub Actions.",
+      "url": "https://overflow.buffer.com/2020/05/07/using-github-actions-for-android-continuous-integration-and-delivery/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines And Threading Fundamentals",
+      "summary": "In this article, Animesh Roy teaches the fundamentals of threading, background processing, and of course Kotlin coroutines with a simple android specific practical example",
+      "url": "https://proandroiddev.com/kotlin-coroutines-and-threading-fundamentals-9fd0130437ae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Handling network HTTP response of success data and failure",
+      "summary": "In this post, Jaewoong Eum shows how to build a network structure and handle success, failure data from the responses using the new Sandwich library.",
+      "url": "https://medium.com/@skydoves/handling-network-http-response-of-success-data-and-failure-for-your-android-project-using-sandwich-36db824bd82d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating the Twitter splash screen in the simplest way possible",
+      "summary": "Waseef Akhtar shows how to achieve an animated splash screen using the latest version of MotionLayout.",
+      "url": "https://proandroiddev.com/android-motionlayout-twitter-splash-screen-b5755ed56ee8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigating your way around customizable delivery",
+      "summary": "Wojtek Kaliciński describes how to modularize your app and take advantage of Android App Bundles conditional delivery features.",
+      "url": "https://medium.com/androiddevelopers/navigating-your-way-around-customizable-delivery-e7a882390aa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "When to use Internal App Sharing on Google Play or Firebase App Distribution",
+      "summary": "Two options for internal app distribution are available to Android developers. Peter-John Welcome explores both of these options to see which one suits us best.",
+      "url": "https://proandroiddev.com/when-to-use-internal-sharing-on-google-play-or-firebase-app-distribution-3b244d4590ca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Clean Dagger",
+      "summary": "Danny Preussler's pragmatic guide to dependency injection on Android.",
+      "url": "https://proandroiddev.com/clean-dagger-f248eda5790b",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "Are you an Android nerd? A Kotlin enthusiast who wants to connect millions of users encouraging them on their fitness journey via several social features? Join us, to work in an international team that shapes the direction of our users' engagement and gives them the best app experience.",
+      "url": "https://www.runtastic.com/career/job/?job=341510&no-cache=1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Instant-Weather",
+      "summary": "An Android weather application implemented using the MVVM pattern, Retrofit2, LiveData, ViewModel, Coroutines, Room, Navigation Components, Data Binding and some other libraries from the Android Jetpack.",
+      "url": "https://github.com/mayokunthefirst/Instant-Weather",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Sandwich",
+      "summary": "A lightweight Android network response API for handling data and error response with transformation extensions.",
+      "url": "https://github.com/skydoves/sandwich",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "COVID-19-app-Android-BETA",
+      "summary": "The UK's NHS has released the source code of the Beta of the NHS COVID-19 Android app",
+      "url": "https://github.com/nhsx/COVID-19-app-Android-BETA",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GeckoView",
+      "summary": "Mozilla offers GeckoView, a full-featured replacement for Android's WebView.",
+      "url": "https://mozilla.github.io/geckoview/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Improving the update process with your feedback",
+      "summary": "Google has heard your requests for improvement as well as some frustration, so here are some steps they're taking to improve the Google Play developer site and processes.",
+      "url": "https://android-developers.googleblog.com/2019/04/improving-update-process-with-your.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 11 Beta Launch Show - June 3, 2020",
+      "summary": "Join Google as they unveil new features packed inside the next release, Android 11, as well as updates for developers to help them get the most out of modern Android development.",
+      "url": "https://developer.android.com/android11",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Kotlin Programming Language",
+      "summary": "In this 100% FREE course by Donn Felker, you'll learn the Kotlin Programming Language. Clocking in at over 9 hours of content - over 130 lessons ... all 100% FREE. Many thanks to Donn for making it available to everyone!",
+      "url": "https://caster.io/courses/kotlin-programming-language",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Stay Up To Date As A Mobile Developer?",
+      "summary": "When asked about career advice for software developers, how to stay up to date is by far one of the most asked questions. Nate Ebel highlights some recent Q&A focused on how to stay up to date as a mobile developer, and even more specifically how to stay up to date as an Android developer",
+      "url": "https://www.youtube.com/watch?v=BvOn4fAIS34",
+      "sponsored": false
+    }
+  ]
+}

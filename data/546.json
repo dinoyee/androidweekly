@@ -1,0 +1,189 @@
+{
+  "number": 546,
+  "date": "2022-11-27",
+  "href": "/issues/issue-546",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly x Mastodon",
+      "summary": "我們跟著數千位 Android 開發者加入了 Android 開發者的 Mastodon 伺服器。你也在 Mastodon 上的話，來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RenderNode 做出範圍更大、效果更好的模糊",
+      "summary": "Chet Haase 示範如何透過 RenderNode 使用系統模糊功能，讓模糊效果更好、速度更快，也讓 AGSL 著色器只需處理毛玻璃效果。",
+      "url": "https://medium.com/androiddevelopers/rendernode-for-bigger-better-blurs-ced9f108c7e2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Lint 中發出網路請求的最佳實務",
+      "summary": "Android Lint 提供發出網路請求的 API，Zac Sweers 說明何時、何處適合使用。",
+      "url": "https://www.zacsweers.dev/network-calls-in-lint-best-practices/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫助 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Camposer：專為 Android 打造的 Jetpack Compose 相機函式庫",
+      "summary": "Lucas Yuji Yoshimine 介紹完全以 Jetpack Compose 開發的相機函式庫 Camposer。",
+      "url": "https://medium.com/@lucasyujideveloper/camposer-camera-library-using-jetpack-compose-for-android-3af63220fa00",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "展開你的 UI",
+      "summary": "這是 Thomas Künneth「認識摺疊裝置」系列文章的首篇。",
+      "url": "https://dev.to/tkuenneth/unfold-your-ui-dkh",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Developers Blog：個別應用程式的語言偏好設定，第 1 篇",
+      "summary": "從 Android 13 起，使用者可以為個別應用程式設定偏好的語言。本文概述如何讓應用程式支援這項功能。",
+      "url": "https://android-developers.googleblog.com/2022/11/per-app-language-preferences-part-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓水母在 Compose 中動起來",
+      "summary": "Rebecca Franks 分享如何在 Jetpack Compose 中為水母向量圖製作動畫，並套用 AGSL RenderEffects。",
+      "url": "https://medium.com/androiddevelopers/making-jellyfish-move-in-compose-animating-imagevectors-and-applying-agsl-rendereffects-3666596a8888",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（柏林，混合辦公）",
+      "summary": "Berliner Philharmoniker 正在招募資深 Android 開發者。Digital Concert Hall（digitalconcerthall.com）是國際領先的古典音樂影音串流平台，提供音樂會、紀錄片與訪談。你將負責我們廣受好評的 Android 應用程式。",
+      "url": "https://berlin-phil-media-gmbh.jobs.personio.de/job/783119",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Camposer",
+      "summary": "完全以 Jetpack Compose 開發的相機函式庫，支援拍照、錄影、閃光燈模式、變焦倍率等功能。",
+      "url": "https://github.com/ujizin/Camposer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "用 Jetpack Compose 製作水母動畫",
+      "summary": "使用 ImageVector 與 RenderEffect 在 Jetpack Compose 中製作水母動畫。",
+      "url": "https://gist.github.com/riggaroo/b139b0dfbf1fee932862dc52d1b08950",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FluidBg.kt",
+      "summary": "用 Jetpack Compose 呈現流暢好看的漸層動畫效果。",
+      "url": "https://gist.github.com/KlassenKonstantin/d5f6ed1d74b3ddbdca699d66c6b9a3b2",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "paparazzi-plugin",
+      "summary": "適用於 IntelliJ iDEA / Android Studio 的外掛程式，供使用 Paparazzi 函式庫的 Android 專案使用。",
+      "url": "https://github.com/getyourguide/paparazzi-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-blex",
+      "summary": "封裝 Android 上的 Bluetooth GATT API。",
+      "url": "https://github.com/ErikHellman/android-blex",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MastodonCompose",
+      "summary": "想和大家一起打造自由開放的 Mastodon 用戶端嗎？這裡有參與方式。",
+      "url": "https://github.com/AndroidDev-social/MastodonCompose/blob/main/CONTRIBUTING.md",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google TV 與 Android TV 的 App Bundles",
+      "summary": "從 2023 年 5 月起，Google TV 與 Android TV 將要求使用支援封存的 Android App Bundles，為使用者節省儲存空間。",
+      "url": "https://android-developers.googleblog.com/2022/11/app-bundles-for-google-tv-and-android-tv.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "我們正在招募 EAP Champions！",
+      "summary": "JetBrains 即將啟動 EAP Champions 計畫，邀請你加入！EAP Champions 的成員都是參與大型正式環境專案的開發者。",
+      "url": "https://blog.jetbrains.com/kotlin/2022/11/eap-champions/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Camera Viewfinder 登場",
+      "summary": "CameraViewfinder 是 Jetpack 函式庫的新套件，只需少量程式碼就能快速實作相機預覽。",
+      "url": "https://android-developers.googleblog.com/2022/11/introducing-camera-viewfinder.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "原生 iOS 與 Android 開發日益趨同",
+      "summary": "John O’Reilly 在這場演講中探討原生 iOS 與 Android 行動開發日益趨同的現象。",
+      "url": "https://www.youtube.com/watch?v=BOza1SgeNBE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin、Realm 與 @MongoDB 實現多平台同步",
+      "summary": "來自 @MongoDB 與 Realm 的 Sudarshan Muralidhar 和 Christian Melchior 介紹全新的多平台產品，說明如何整合各裝置與後端的資料，並維持資料一致。",
+      "url": "https://www.youtube.com/watch?v=IxGnRRQMkDk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play Games for PC",
+      "summary": "本集 Android Game Dev Show 中，Patrick 介紹 Android 遊戲支援的全新裝置類型：PC。",
+      "url": "https://www.youtube.com/watch?v=UIGpF36EnZQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "被裁員或剛入行，該怎麼找到工作？",
+      "summary": "本集中，Donn 分享過去 20 年擔任顧問、自由接案及全職工作期間，用來尋找工作與新機會的技巧。",
+      "url": "https://fragmentedpodcast.com/episodes/238/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "古怪又大膽的多平台開發嘗試",
+      "summary": "Cash App 的 Jake Wharton 與 Jessie Wilson 聊聊「古怪又大膽的多平台開發嘗試」，分享在全球最多人使用的金融科技應用程式之一採用 Kotlin Multiplatform 的經驗。",
+      "url": "https://www.youtube.com/watch?v=R2HAxIYhcBE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 建立自訂版面配置",
+      "summary": "本集中，Ivan Morgillo 與 Sebastiano Poggi 向 Google 的 Android 開發者關係工程師 Simona Stojanovic 學習如何打造吸睛的自訂版面配置。",
+      "url": "https://www.youtube.com/watch?v=0d-E--Q9g8k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "比較 Kotlin 的 for 迴圈與 forEach：程式碼與效能",
+      "summary": "Charfaoui Younes 比較 Kotlin 兩種迴圈的寫法，做了簡單的效能比較，也示範如何在 forEach 中達到 break 與 continue 的效果。",
+      "url": "https://www.youtube.com/watch?v=8ebeWLWBIDs",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly 商店與貼紙",
+      "summary": "我們在 Etsy 開店了，準備推出周邊商品。第一波是可貼在手機、筆電和其他物品表面的酷貼紙，全由 Android Weekly 共同創辦人 Martin 手工製作。",
+      "url": "https://www.etsy.com/shop/androidweekly",
+      "sponsored": false
+    }
+  ]
+}

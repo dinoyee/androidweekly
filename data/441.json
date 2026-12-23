@@ -1,0 +1,203 @@
+{
+  "number": 441,
+  "date": "2020-11-22",
+  "href": "/issues/issue-441",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 sealed class 沒有 copy 方法！",
+      "summary": "Ivan Morgillo 示範如何運用 ArrowKt 的工具，簡化巢狀 sealed class 的程式碼。",
+      "url": "https://ivanmorgillo.com/2020/11/19/doh-there-is-no-copy-method-for-sealed-classes-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2020 年 5 款新的 Android 自動化測試框架",
+      "summary": "年末將至，正適合回顧自動化測試框架的新發展。Petzl Stephan 整理了 5 款你可能還沒聽過的新框架。",
+      "url": "https://medium.com/@stoefln/5-new-test-automation-frameworks-for-android-2020-a8151535b8cc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 應用程式國際化（I18n）與在地化（L10n）完整指南",
+      "summary": "你的應用程式有機會影響全球數百萬人嗎？善用 Android 應用程式國際化（i18n）與在地化（l10n）的最佳實務，觸及更多使用者。",
+      "url": "https://proandroiddev.com/the-ultimate-guide-to-android-app-internationalization-and-localization-89b6c33fe741",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 Jetpack Compose 入門教學",
+      "summary": "Alex Sullivan 帶你製作食譜應用程式，學習使用 Android 團隊正在開發的新一代宣告式 UI 框架 Jetpack Compose。",
+      "url": "https://www.raywenderlich.com/15361077-jetpack-compose-tutorial-for-android-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 打造幾乎完全跨平台的應用程式",
+      "summary": "Arkadii Ivanov 示範如何搭配 Decompose 與 JetBrains Compose 函式庫，在多個平台共用大部分程式碼，包括導覽與 UI。",
+      "url": "https://proandroiddev.com/fully-cross-platform-kotlin-applications-almost-29c7054f8f28",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 MotionLayout 打造 SwipeView",
+      "summary": "MotionLayout 內建依使用者互動控制 View 複雜動作的功能，也能自動反向播放。Balarka 示範如何實作。",
+      "url": "https://proandroiddev.com/building-swipeview-using-motionlayout-7a80fd06401c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "取代 LiveData：該用 StateFlow 還是 SharedFlow？",
+      "summary": "Kotlin Coroutines 引入 SharedFlow 與 StateFlow 兩種 Flow 型別。Patrick Steiger 說明如何擇一使用或搭配兩者來取代 LiveData。",
+      "url": "https://proandroiddev.com/should-we-choose-kotlins-stateflow-or-sharedflow-to-substitute-for-android-s-livedata-2d69f2bd6fa5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 範圍入門指南",
+      "summary": "Alex Zhukovich 探討 Kotlin 的範圍如何簡化開發，並示範如何依餐廳的開店與打烊時間，自訂可外送的時段範圍。",
+      "url": "https://alexzh.com/guide-ranges-and-progressions-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ShapedBottomNavigationView（第 2 篇）",
+      "summary": "有些設計無法直接用 Framework 或 Material Components 的現成元件實作。Mark Allison 以實例說明他如何克服實作上的困難。",
+      "url": "https://blog.stylingandroid.com/shapedbottomnavigationview-part-2/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "型別何時看起來不像型別？談 IDE 裡的 Kotlin",
+      "summary": "Paul Blundell 介紹 IntelliJ 的「顯示型別提示」功能。",
+      "url": "https://blog.blundellapps.co.uk/when-is-a-type-not-a-type-kotlin-in-the-ide/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android LiveData 與 Passive View 的 3 個實用技巧",
+      "summary": "LiveData 是 Android Architecture Components 中可觀察且能感知生命週期的元件。Vlad Sonkin 說明 LiveData 在架構中扮演的角色，並分享 3 個善用它的技巧。",
+      "url": "https://vladsonkin.com/android-livedata-and-passive-views-3-simple-tips/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓應用程式為 Jetpack Compose 做好準備",
+      "summary": "現在就能開始或持續採取一些做法，讓日後轉用 Compose 更順利。Joe Birch 說明如何讓應用程式提前做好準備。",
+      "url": "https://joebirch.co/android/getting-our-apps-ready-for-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 中的 ViewModel",
+      "summary": "你可能已經熟悉 Jetpack 的 ViewModel 與單向資料流。Bevan Steele 說明兩者如何與新的 Jetpack Compose 搭配使用。",
+      "url": "https://www.rockandnull.com/jetpack-compose-viewmodel/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的副作用處理機制",
+      "summary": "Jorge Castillo 示範如何讓副作用配合 @Composable 的生命週期執行。",
+      "url": "https://jorgecastillo.dev/jetpack-compose-effect-handlers",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Lint 落實團隊規範：測試篇 🧐",
+      "summary": "Zarah Dominguez 在自訂 lint 規則系列的最後一篇，示範如何為規則撰寫單元測試。",
+      "url": "https://zarah.dev/2020/11/20/todo-test.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "共享 Flow 與廣播通道",
+      "summary": "Roman Elizarov 介紹 Kotlin Flow、SharedFlow 與 StateFlow，並說明它們如何讓 Coroutines 更容易使用。",
+      "url": "https://elizarov.medium.com/shared-flows-broadcast-channels-899b675e805c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的網路實務（第 1 篇）",
+      "summary": "Dinorah Tovar 的 Android 開發者網路實務系列，將從 HTTP 和網路層一路談到測試、模擬物件與整合。",
+      "url": "https://medium.com/knowing-android/practical-network-for-android-developers-part-1-e74944f57a85",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（Java／Kotlin）",
+      "summary": "參與開發全球最受歡迎的食譜應用程式之一。FitMenCook 在 Google Play Store 的平均評分為 4.7。這份兼職工作讓你自主掌管以 Java 和 Kotlin 撰寫的程式碼，並參與多項已規劃的新功能開發。",
+      "url": "https://nibbleapps.com/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "加入 DuckDuckGo，參與打造支援搜尋體驗的技術。你將與成長中團隊的各層級成員合作，找出並補足產品的重大缺口。",
+      "url": "https://duckduckgo.applytojob.com/apply/kRBTdGBZXp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Landscapist",
+      "summary": "Jetpack Compose 圖片載入函式庫，可透過 Glide、Coil 或 Fresco 擷取並顯示網路圖片。",
+      "url": "https://github.com/skydoves/Landscapist",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Decompose",
+      "summary": "可感知生命週期的 Kotlin Multiplatform 業務邏輯元件（又稱 BLoCs），具備路由功能，並可插接 Jetpack Compose 等 UI。",
+      "url": "https://github.com/arkivanov/Decompose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "如何取得應用程式的背景位置存取核准",
+      "summary": "如果應用程式會使用背景位置資料，你必須提交表單供審查，並在 2021 年 1 月 18 日前取得核准，才能繼續在 Google Play 上架。",
+      "url": "https://android-developers.googleblog.com/2020/11/tips-for-getting-your-app-approved-for-background-location-access.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Roman Elizarov 接任 Kotlin 專案負責人",
+      "summary": "Andrey Breslav 將卸下 Kotlin 專案負責人一職，由 Roman Elizarov 接任。",
+      "url": "https://blog.jetbrains.com/kotlin/2020/11/roman-elizarov-is-the-new-project-lead-for-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "2021 年 Android App Bundle 與目標 API 級別新規定",
+      "summary": "Google 將在 2021 年持續年度目標 API 級別更新。新應用程式自 8 月起、所有應用程式更新自 11 月起，都必須以 API 級別 30（Android 11）為目標。",
+      "url": "https://android-developers.googleblog.com/2020/11/new-android-app-bundle-and-target-api.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Flow",
+      "summary": "Android Developers 推出新的 Kotlin Flow 文件。",
+      "url": "https://developer.android.com/kotlin/flow",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "內建委派",
+      "summary": "Kotlin 讓委派容易實作，函式庫中也提供多種內建委派。這部影片逐一介紹這些委派及其運作方式。",
+      "url": "https://www.youtube.com/watch?v=s5qn5QhFntY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Summit 2020",
+      "summary": "Android Summit 2020 所有演講的影片。",
+      "url": "https://www.youtube.com/playlist?list=PLzJZrgVJE8BYZvsHFe2M3FjjTmjbcT6hH",
+      "sponsored": false
+    }
+  ]
+}

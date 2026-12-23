@@ -1,0 +1,189 @@
+{
+  "number": 348,
+  "date": "2019-02-10",
+  "href": "/issues/issue-348",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 ChromeOS 打造能隨視窗大小調整的 Android UI",
+      "summary": "Rebecca Franks 示範如何運用 ViewModels，讓 Android 應用程式在 ChromeOS 上也有出色的使用者體驗。",
+      "url": "https://medium.com/over-engineering/building-responsive-resizable-android-uis-for-chromeos-12ccbef1cbce",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "改進 PR 的提交流程",
+      "summary": "Ataul Munim 示範如何改善 pull request 流程，在提交時補上重要資訊，幫助審查者更快理解程式碼的變更。",
+      "url": "https://medium.com/@ataulm/perfecting-process-for-presenting-prs-7b3c63cd2848",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Hired 找到下一份 Android 工作",
+      "summary": "Hired 是排名第 1 的 Android 開發者求職平台，運用先進技術，為你媒合全球最具創新力的公司。建立 1 份個人檔案，就能在 Hired 探索數千個工作機會，簡化求職流程。",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 空值安全教學：最佳實務",
+      "summary": "Collin Stuart 介紹 Kotlin 處理可空型別的最佳實務，帶你了解 Kotlin 的空值安全機制，以及如何避免 NPE。",
+      "url": "https://www.raywenderlich.com/436090-null-safety-tutorial-in-kotlin-best-practices",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "收集完整的使用者回饋，打造更好的應用程式",
+      "summary": "Instabug 透過詳細的錯誤回報、自動產生的當機報告及應用程式內問卷收集使用者回饋，讓你更快改版，提升 Play 商店評分。只需一行程式碼即可免費開始使用，輸入優惠碼 AndroidWeekly2019，任一方案皆可折抵 20%。",
+      "url": "https://try.instabug.com/androidweekly?utm_source=androidweekly&utm_medium=email&utm_campaign=androidweekly-newsletter-feb10",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Room 的新增或更新操作拯救貓咪",
+      "summary": "用過 Realm 和 ORMLite 的人可能已習慣「新增或更新」（Upsert）操作。Room 沒有對應的操作，Joseph Jreij 分享一個簡單的替代做法，實現類似功能。",
+      "url": "https://tech.bakkenbaeck.com/post/room-insert-update",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "多模組專案中的導覽",
+      "summary": "應用程式拆成功能模組後，要如何解除 Fragment 之間的相依關係，讓它們也不必知道路由器的存在？Valery Ponomarenko 分享他的做法。",
+      "url": "https://medium.com/@valeroncho/navigation-in-multi-module-projects-9a5c53ad219",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Grox 在 View 之間通訊",
+      "summary": "Grox 是開放原始碼函式庫，能簡化複雜應用程式的內部狀態管理。Pratyush Kshirsagar 著重介紹如何用 Grox 改善 View 之間的通訊。",
+      "url": "https://medium.com/groupon-eng/cross-view-communication-using-grox-193b3bede33a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上自訂影片 SeekBar",
+      "summary": "Joe Birch 開發的新功能需要用到影片縮圖選擇器。他分享嘗試與改進的過程，從重用框架既有的類別，到自行打造開放原始碼方案。",
+      "url": "https://overflow.buffer.com/2019/02/08/creating-a-custom-video-seekbar-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 應用程式模組化做法調查",
+      "summary": "Emma Vanbrabant 邀請開發多模組 Android 應用程式的人花幾分鐘填寫問卷，分享自己的做法。她承諾公開結果，讓整個 Android 社群都能受益。",
+      "url": "https://bit.ly/a-mod",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Muselee 7：從網路取得熱門藝人名單",
+      "summary": "Mark Allison 的系列文章進入第一個功能模組，將列出 last.fm 上最受歡迎的藝人。",
+      "url": "https://blog.stylingandroid.com/muselee-7-top-artists-network/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "動手使用 ViewPager2",
+      "summary": "Google 推出了 ViewPager2 的 alpha 版，Michael Evans 帶你實際操作這個更新後的元件。",
+      "url": "http://michaelevans.org/blog/2019/02/07/hands-on-with-viewpager2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google 誤停權，斷送了我們的新事業",
+      "summary": "作者呼籲所有 Android 應用程式開發者與小型科技新創公司的經營者團結起來，要求 Google 改變自動停權政策。",
+      "url": "https://blog.usejournal.com/google-wrongly-terminated-our-new-business-via-our-google-play-developer-account-5f5b7b742542",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Room 與 Coroutines",
+      "summary": "Room 2.1（目前為 alpha 版）新增 Kotlin coroutines 支援。Florina Muntenescu 示範這項新功能的用法、底層運作原理與測試方式。",
+      "url": "https://medium.com/androiddevelopers/room-coroutines-422b786dc4c5",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "iOS 與 Android 的 UI/UX 設計靈感圖集",
+      "summary": "看看這些從現有行動應用程式擷取的 UI/UX 設計模式，以動畫呈現的實例尋找設計靈感。",
+      "url": "https://mobile-patterns.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（工時比例 80–100%）",
+      "summary": "想參與不同產業的知名品牌專案，為每天數百萬名使用者開發 SBB Mobile、MeteoSchweiz、DWD Warnwetter 等應用程式嗎？我們正在招募 Android 開發者，可立即到職或另議日期。詳情請見網站。",
+      "url": "https://www.ubique.ch/jobs/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Scalable 徵 Android 工程師",
+      "summary": "你可以自主提出、實作、改善或修正任何看好的點子，並嘗試 OCR、NFC 等新技術，充分發揮 Android 平台的能力。對 Kotlin、RxJava 和 GraphQL 有興趣嗎？今天就聯絡我們！",
+      "url": "https://scalablecapital.recruitee.com/o/android-engineer-mfx",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "SeatGeek 徵資深 Android 工程師",
+      "summary": "SeatGeek 正在擴編 Android 工程團隊，成員活躍於紐約及全球 Android 社群。我們的 Android 應用程式下載量已超過百萬，每月有數十萬名使用者。我們正在塑造 Android 上的現場活動體驗，希望你能加入。",
+      "url": "https://seatgeek.com/jobs/senior-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Lyft 徵 Android 工程師",
+      "summary": "對應用程式開發充滿熱情，想在 Lyft 進一步磨練技術嗎？我們打造數百萬人使用的應用程式，也為自己的作品感到自豪。我們重視優良的開發實務、精心設計的程式碼架構，團隊的運作方式也以快速發布為核心。",
+      "url": "https://boards.greenhouse.io/lyft/jobs/4015202002?gh_jid=4015202002",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "StfalconImageViewer",
+      "summary": "簡單且可自訂的全螢幕圖片檢視器，支援共用圖片轉場、雙指縮放和滑動關閉手勢。相容於 Picasso、Glide 等主流圖片處理函式庫，以 chrisbanes 的 PhotoView 為基礎。",
+      "url": "https://github.com/stfalcon-studio/StfalconImageViewer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "grox",
+      "summary": "Grox 協助管理 Java／Android 應用程式的狀態。",
+      "url": "https://github.com/groupon/grox",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Navigation Library 正式進入 Beta！",
+      "summary": "Android Jetpack Navigation Library 正式進入 Beta！在 Android Studio 的 Navigation Editor 中建立視覺化導覽圖，用一行程式碼串接常用 UI 元件，再呼叫 navigate() 前往目的地。",
+      "url": "https://mobile.twitter.com/androiddev/status/1093577118745878528",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 架構的演進（第 2 篇）",
+      "summary": "Kaushik 與 Donn 延續第 148 集對 Android 架構演進的討論，試著回答從社群收集到的幾個問題。",
+      "url": "https://fragmentedpodcast.com/episodes/151/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：立即重新執行",
+      "summary": "Esteban de la Canal 在本集詳談 Android Studio 3.5 Canary 的新功能 Apply Changes，它將接替 Instant Run。",
+      "url": "http://androidbackstage.blogspot.com/2019/02/episode-108-instant-re-run.html",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Droidcon Boston，2019 年 4 月 8–9 日",
+      "summary": "Droidcon Boston 回來了！2019 年 4 月 8–9 日，加入活躍的新英格蘭 Android 社群，與來自全球的 30+ 位講者一起深入探討技術，活動為期兩天。想參加嗎？購票時輸入 ANDROID-WEEKLY-10-OFF 即可折抵 10%。",
+      "url": "https://www.eventbrite.com/e/droidcon-boston-2019-tickets-51797973132?discount=ANDROID-WEEKLY-10-OFF",
+      "sponsored": false
+    }
+  ]
+}

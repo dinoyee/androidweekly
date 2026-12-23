@@ -1,0 +1,168 @@
+{
+  "number": 631,
+  "date": "2024-07-14",
+  "href": "/issues/issue-631",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "「全端」可觀測性工具的迷思",
+      "summary": "為什麼行動開發團隊無法單靠一套整合工具達成全端可觀測性？本文探討團隊真正需要什麼，才能掌握行動應用程式的運作狀況，並持續提供最佳效能。",
+      "url": "https://www.instabug.com/blog/the-fallacy-of-full-stack-observability-tools?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q224-jul-fallacy-of-full-stack-observability",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的超出邊界捲動動畫",
+      "summary": "sinasamaki 示範如何為所有可捲動元件加入回彈動畫，讓內容捲到邊界時帶有彈性效果。",
+      "url": "https://www.sinasamaki.com/overscroll-animations-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin 開發藍圖更新：從 3.6 到 4.0",
+      "summary": "Arnaud Giuliani 分享 Koin 未來發展的重要更新。",
+      "url": "https://blog.insert-koin.io/koin-roadmap-update-from-3-6-to-4-0-c37c51586a51",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Embrace 與 Grafana 攜手合作",
+      "summary": "Embrace 與 Grafana Labs 合作，透過 OpenTelemetry 強化行動應用程式的可觀測性。工程師可以將 Embrace 的行動端遙測資料與 Grafana 中的後端效能資料整合，全面掌握應用程式的健康狀況與使用者體驗。",
+      "url": "https://embrace.io/blog/embrace-grafana-labs-partnership/?utm_source=newsletter&utm_medium=email&utm_campaign=android-weekly-7-14-24",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlinx DateTime 掌握日期與時間管理",
+      "summary": "Tom Sabel 逐步說明如何在 iOS 上使用 Kotlinx DateTime 處理日期與時間，協助開發者順利轉換。",
+      "url": "https://proandroiddev.com/mastering-date-and-time-management-in-ios-with-kotlinx-datetime-a-step-by-step-guide-ba1fe3bc32fe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中實作型別安全的底部導覽列",
+      "summary": "許多文章已介紹新版 Compose Navigation 的基礎用法，Konstantin Merenkov 則進一步探討型別安全的 BottomBar 路由。",
+      "url": "https://proandroiddev.com/type-safe-bottom-navigation-in-jetpack-compose-d18c4d76ac1a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從堆疊與堆積了解 Kotlin 的記憶體",
+      "summary": "Sandeep Kella 用有趣的生活比喻，帶你了解堆疊（stack）與堆積（heap）記憶體。",
+      "url": "https://proandroiddev.com/stack-vs-heap-in-kotlin-understanding-memory-5fc08e975ef2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "改善 Jetpack Compose 穩定性的新方法",
+      "summary": "Tomáš Mlynarič 說明 strong skipping mode 能處理哪些情況，以及哪些部分仍需手動控制。",
+      "url": "https://medium.com/androiddevelopers/new-ways-of-optimizing-stability-in-jetpack-compose-038106c283cc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 和貓咪打造堆疊卡片版面",
+      "summary": "Eevis Panula 在 Compose 中打造自訂的堆疊卡片版面。",
+      "url": "https://eevis.codes/blog/2024-07-11/stacked-cards-layout-with-compose-and-cats/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從基本原理理解可重新啟動的函式",
+      "summary": "Zach Klippenstein 深入探討 Jetpack Compose 的核心概念之一：可重新啟動的函式。",
+      "url": "https://blog.zachklipp.com/restartable-functions-from-first-principles/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的共用元素轉場",
+      "summary": "Victor Brandalise 示範如何在 Jetpack Compose 中使用共用元素轉場。",
+      "url": "https://victorbrandalise.com/shared-element-transitions-in-jetpack-compose/?utm_source=rss&utm_medium=rss&utm_campaign=shared-element-transitions-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "remember 與 rememberSaveable 的差異",
+      "summary": "Amit Shekhar 探討 Jetpack Compose 中 remember 與 rememberSaveable 的差異。",
+      "url": "https://outcomeschool.com/blog/remember-vs-remembersaveable",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。來這裡推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Film-Time",
+      "summary": "這款電影與影集追蹤應用程式示範如何使用 Jetpack Compose 實踐 Android 開發的最佳做法。",
+      "url": "https://github.com/moallemi/Film-Time",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓生成式 AI 更能保護隱私",
+      "summary": "本文說明如何使用近期發布的開源專案 GenC，結合機密運算、Gemma 開源模型與行動平台，動手嘗試打造自己的生成式 AI 應用程式。",
+      "url": "https://developers.googleblog.com/en/enabling-more-private-gen-ai/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 2.0.20-Beta2 有哪些更新？",
+      "summary": "本文介紹 Kotlin 2.0.20-Beta2 的新功能。",
+      "url": "https://kotlinlang.org/docs/whatsnew-eap.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Marcello Galhardo 聊 Google I/O 上的 Kotlin Multiplatform",
+      "summary": "Nicola Corti 訪問 Google 軟體工程師 Marcello Galhardo。Marcello 所屬的 AndroidX 團隊負責為多個熱門 AndroidX 函式庫加入 Kotlin Multiplatform 支援。",
+      "url": "https://thebakery.dev/85/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 在應用程式中整合 Firebase Firestore",
+      "summary": "Daniel Atitienei 示範如何在 Firestore 資料庫中讀取、寫入及更新文件。",
+      "url": "https://www.youtube.com/watch?v=MTs0yf8URps",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KMP 入門：在 Kotlin Multiplatform 中用 Ktor 發送 HTTP 請求",
+      "summary": "Philipp Lackner 示範如何在 Kotlin Multiplatform 中使用 Ktor 發送 HTTP 請求。",
+      "url": "https://www.youtube.com/watch?v=Z1WoLYF-b14",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 應用程式中使用 Crashlytics",
+      "summary": "Kevin Morales 介紹 Firebase 的 Crashlytics 服務，以及如何用 Kotlin 將它整合到 Android 應用程式。",
+      "url": "https://www.youtube.com/watch?v=bnhkYkr1_1k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 程式碼重用：像使用繼承一樣運用組合",
+      "summary": "Dave Leeds 探討優先採用組合而非繼承的意義，以及這項選擇會影響哪些程式特性，並介紹一項容易被低估、可能改變你對組合看法的 Kotlin 功能。",
+      "url": "https://www.youtube.com/watch?v=6IPNt8ZsWeU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "iOS 與 Android 的應用程式圖示和啟動畫面",
+      "summary": "Stevdza-San 示範如何在 Compose Multiplatform 中為兩個平台設定共用的應用程式圖示與啟動畫面。",
+      "url": "https://www.youtube.com/watch?v=w3TNCRwXaXM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 上保護 API 金鑰的唯一方法！",
+      "summary": "Charfaoui Younes 探討在 Android 專案中保護 API 金鑰的挑戰，並介紹能讓金鑰免受各類攻擊的唯一做法。",
+      "url": "https://www.youtube.com/watch?v=bY0yvrAtbKM",
+      "sponsored": false
+    }
+  ]
+}

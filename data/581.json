@@ -1,0 +1,203 @@
+{
+  "number": 581,
+  "date": "2023-07-30",
+  "href": "/issues/issue-581",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "設計函數式函式庫",
+      "summary": "Uberto Barbini 透過上下兩篇文章，帶你從零開始建立函數式函式庫。",
+      "url": "https://medium.com/pragmatic-programmers/designing-a-functional-library-4d6b94a4449a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 安全：保護 Gradle 建置流程免受攻擊",
+      "summary": "Ed Holloway-George 為近期在 Droidcon Berlin 2023 的演講〈如何阻擋 Gradle 劫匪，保護建置流程免受攻擊〉撰寫的配套文章。",
+      "url": "https://www.spght.dev/articles/23-07-2023/gradle-security",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 開發地圖介面",
+      "summary": "Google Maps 團隊跟上腳步，推出自家的 Compose 函式庫，讓 Darryl Bayliss 頗為驚喜。他在文中介紹這個函式庫的用法。",
+      "url": "https://www.darrylbayliss.net/jetpack-compose-for-maps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "再次愛上 Android Studio ❤️",
+      "summary": "為慶祝 Android Studio 十週年，Annyce Davis 列出十項讓你再次愛上 Android Studio 的功能 ❤️。",
+      "url": "https://adavis.info/2023/07/fall-in-love-with-android-studio-all-over-again.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Jetpack Compose UI 的 Live Edit",
+      "summary": "深入探討 Android Studio 團隊如何打造 Live Edit。這項功能會隨著程式碼變更持續更新執行中的應用程式，加快 Compose 開發速度。",
+      "url": "https://android-developers.googleblog.com/2023/07/deep-dive-into-live-edit-for-jetpack-compose-ui.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android 上使用 Firebase Firestore 與 PaLM 建立聊天機器人",
+      "summary": "Alex Mamo 分享一種簡單做法，在 Android 上使用 Jetpack Compose 整合 Cloud Firestore 與 PaLM API。",
+      "url": "https://medium.com/firebase-developers/how-to-create-a-chatbot-with-firebase-firestore-and-palm-on-android-e78549814aa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "以可組合的 Use Case 為領域層建模",
+      "summary": "Rafa Garcia 示範如何用可組合的 Use Case 有效描述領域邏輯，並說明這個做法如何隨 Use Case 數量增加而擴充。",
+      "url": "https://rafagarcia.dev/modelling-the-domain-layer-using-composables-use-cases/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Jetpack Compose 為 Android TV 建立 Lazy Grid",
+      "summary": "Joe Birch 探討專為電視應用程式設計的 Lazy Composable，介紹其用法，並說明為何應優先選用這些元件，而非傳統的 Lazy API。",
+      "url": "https://joebirch.co/android/lazy-grids-for-android-tv-using-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用這個 Git pre-push hook 節省時間",
+      "summary": "Ivan Morgillo 示範如何結合 Git hooks 與 Detekt，確保每次推送的程式碼都符合品質標準。",
+      "url": "https://www.ivanmorgillo.com/2023/07/23/you-wont-believe-how-much-time-you-will-save-with-this-git-pre-push-hook/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 打造更無障礙的圖表，第 1 篇",
+      "summary": "Eeva-Jonna Panula 正在撰寫系列文章，協助你用 Jetpack Compose 打造更無障礙的圖表。",
+      "url": "https://eevis.codes/blog/2023-07-24/more-accessible-graphs-with-jetpack-compose-part-1-adding-content/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "摺疊裝置開發後續談",
+      "summary": "為了讓開發者輕鬆打造在摺疊裝置與大螢幕上都能妥善呈現的應用程式，Thomas Künneth 建立了開源函式庫 compose_adaptive_scaffold。",
+      "url": "https://dev.to/tkuenneth/following-up-on-foldables-2ghe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2023 年採用 Kotlin Multiplatform（KMP）的熱門應用程式",
+      "summary": "Jacob Ras 整理採用 Kotlin Multiplatform（KMP）的熱門應用程式，以及開發團隊分享的相關資源。",
+      "url": "https://medium.com/@jacobras/popular-apps-using-kotlin-multiplatform-kmp-in-2023-and-what-you-can-learn-from-them-1f94d86489b7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 實踐流暢又有趣的 Clean Architecture，第 1 篇（2023）",
+      "summary": "Stephen Siapno 重溫 Clean Architecture 的基礎，並深入探討幾個能改善、簡化程式碼，也可能讓程式碼變得過於複雜的概念。",
+      "url": "https://proandroiddev.com/fluent-and-fun-clean-architecture-using-kotlin-2023-85b7ed4451a5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "統一影片播放器：以 Compose Multiplatform 支援 iOS、Android 與桌面平台",
+      "summary": "Kashif Mehmood 示範如何用 Compose Multiplatform 為 iOS、Android 與桌面平台實作影片播放器。",
+      "url": "https://proandroiddev.com/unifying-video-players-compose-multiplatform-for-ios-android-desktop-aa920d29bbf3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 快取：建置的好幫手",
+      "summary": "Alexey Bykov 簡介 Gradle 的快取機制，並釐清常見疑問。",
+      "url": "https://proandroiddev.com/gradle-cache-your-builds-best-friend-4970ad32420e",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫上 Android 開發者，歡迎與我們聯絡，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 團隊主管（EMEA 遠端）",
+      "summary": "加入 komoot 擔任 Android 團隊主管，帶領、培育並擴編一支目前由五位積極投入的 Android 開發者組成的團隊，共同規劃 Android 應用程式的未來方向。",
+      "url": "https://www.komoot.de/jobs/5E0934A98B/android-team-lead",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose_adaptive_scaffold",
+      "summary": "輕鬆支援大螢幕與摺疊裝置。",
+      "url": "https://github.com/tkuenneth/compose_adaptive_scaffold",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-stable-marker",
+      "summary": "透過 Compose 穩定性標記，向 Compose 編譯器說明程式碼提供哪些穩定性保證。",
+      "url": "https://github.com/skydoves/compose-stable-marker",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Giraffe 穩定版推出",
+      "summary": "Google 宣布推出 Android Studio Giraffe 🦒 穩定版。Android Studio 是開發 Android 應用程式的官方 IDE。",
+      "url": "https://android-developers.googleblog.com/2023/07/android-studio-giraffe-is-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play services 將停止為 KitKat 提供更新",
+      "summary": "Google Play services 後續版本將不再支援 KitKat。",
+      "url": "https://android-developers.googleblog.com/2023/07/google-play-services-discontinuing-updates-for-kitkat.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "全新大螢幕版 Play 商店登場",
+      "summary": "Google 推出四項重大更新，讓使用者更容易在 Play 找到優質的大螢幕應用程式，包括改版的商店資訊頁面、排名與品質改進、更簡潔的商店導覽，以及分割畫面搜尋體驗。",
+      "url": "https://android-developers.googleblog.com/2023/07/introducing-new-play-store-for-large-screens.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓應用程式支援 Samsung 新款平板、摺疊裝置與手錶",
+      "summary": "Google 再列出四個理由，說明為何要讓應用程式在使用者喜愛的各種螢幕上都能妥善呈現。",
+      "url": "https://android-developers.googleblog.com/2023/07/prepare-your-app-for-new-samsung-tablets-foldables-watches.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Credential Manager 測試版：在 Android 上用通行金鑰輕鬆、安全地驗證身分",
+      "summary": "Google 宣布推出 Credential Manager 測試版。API 介面已定案，適合在正式環境中使用。",
+      "url": "https://android-developers.googleblog.com/2023/07/credential-manager-beta-easy-secure-authentication-with-passkeys-on-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon San Francisco 2023",
+      "summary": "droidcon San Francisco 2023 全部演講。",
+      "url": "https://www.droidcon.com/content/?filter_postyear=2023&filter_post_event_tag=droidcon_san_francisco",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Android Studio 與 Kotlin 防止截圖和螢幕錄影",
+      "summary": "Breens Robert 示範 Netflix、Amazon 和 Apple TV 等應用程式如何限制使用者對受著作權保護的電影與節目截圖或錄影。",
+      "url": "https://www.youtube.com/watch?v=WfMT52hCWYA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Boris Farber、Tomáš Mlynarič 聊現代 Android 開發",
+      "summary": "Nicola Corti 邀請 Google 的 Boris Farber 與 Tomáš Mlynarič 上台，分享 Android 的最新動態。",
+      "url": "https://thebakery.dev/63/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Worldwide July 2023",
+      "summary": "Android Worldwide July 2023 全部演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLjQD4n5Df70GCaX0Uv-8hbWTfjZF47BxP",
+      "sponsored": false
+    }
+  ]
+}

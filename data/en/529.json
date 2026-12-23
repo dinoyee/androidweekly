@@ -1,0 +1,217 @@
+{
+  "number": 529,
+  "date": "2022-07-31",
+  "href": "/issues/issue-529",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Snapshot Testing in Kotlin and Android",
+      "summary": "Balazs Toth examines how snapshot testing solves regression testing by automatically comparing the previous and the new build.",
+      "url": "https://quickbirdstudios.com/blog/snapshot-testing-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Better Mobile Data for Better Android Apps",
+      "summary": "Basic monitoring solutions can only take you so far before they become a liability. In mobile, you need to move fast, instantly spot regressions, and shore up performance gaps before users leave for good. Join this webinar and learn what true mobile-first visibility can do for your team.",
+      "url": "https://go.embrace.io/WBNR-The-10-Fundamentals-of-Mobile-First-Visibility_1GET.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-7-31",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Strings, Please! Eliminating Data Leaks Caused by Kotlin Assertions",
+      "summary": "Carlo Alberto Pozzoli takes an in-depth look at an information leak in Kotlin assertions.",
+      "url": "https://www.guardsquare.com/blog/eliminating-data-leaks-caused-by-kotlin-assertions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "State production with unidirectional data flow and Kotlin Flows",
+      "summary": "Tunji Dahunsi has been experimenting with a visual and interactive website that explains unidirectional data flow (UDF) with Kotlin coroutines. It renders a UDF visualizer in real-time as you poke around!",
+      "url": "https://tunjid.github.io/Mutator/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scalable Apple silicon in the cloud, for iOS CI/CD",
+      "summary": "Accelerate your transition to Apple Silicon through our fully virtualized, scalable M1 compute options, and build and test faster than ever.",
+      "url": "https://www.bitrise.io/why/technologies/virtualized-m1-environment?utm_source=sponsorship&utm_medium=cpc&utm_campaign=androidweekly_m1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating a 1M users app to Android 12 — Challenges & Solutions",
+      "summary": "Monika Kumar Jethani examines some of the new features of Android 12 and shares a step-by-step process to migrate apps to it as well as combating challenges while upgrading the app's codebase.",
+      "url": "https://medium.com/walmartglobaltech/migrating-a-1m-users-app-to-android-12-challenges-solutions-cfc00b0e36b3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin function references",
+      "summary": "Marcin Moskała writes about the different kinds of function references, and how they might be used in practice.",
+      "url": "https://kt.academy/article/fk-function-references",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Case study: Mosaic for Jetpack Compose",
+      "summary": "Jorge Castillo's overview on how to write a client library for the Compose compiler and runtime",
+      "url": "https://effectiveandroid.substack.com/p/case-study-mosaic-for-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Multik 0.2: Multiplatform, With Support for Android and Apple Silicon",
+      "summary": "Pavel Gorgulov looks at Multik 0.2.0! Now a multiplatform library, it allows you to use multidimensional arrays in your favorite multiplatform projects.",
+      "url": "https://blog.jetbrains.com/kotlin/2022/07/multik-0-2-multiplatform-with-support-for-android-and-apple-silicon/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Brushing up on Compose Text coloring",
+      "summary": "Alejandra Stamato explore some general strategies to implement a gradient text in Compose, and new apis in 1.2 that make it a lot easier.",
+      "url": "https://medium.com/androiddevelopers/brushing-up-on-compose-text-coloring-84d7d70dd8fa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Drag and drop library for Jetpack Compose",
+      "summary": "Joy Liu announces the release of DragAndDrop, a new utility library that will help you easily add interactive drag and drop capabilities to your app in Compose.",
+      "url": "https://devblogs.microsoft.com/surface-duo/jetpack-compose-drag-and-drop/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 1.2.0 & Jetpack Compose Wear 1.0.0 are out",
+      "summary": "Jetpack Compose 1.2.0 and Jetpack Compose Wear 1.0.0 have been released, so here's Alex Styl's summary of what changed.",
+      "url": "https://www.composables.co/blog/compose-1.2.0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "When Compose remember cannot forget",
+      "summary": "Vasya Drobushkov faced an issue in Compose that remember didn’t want to forget the state. He describes the simple reason and how he managed to fix it.",
+      "url": "https://krossovochkin.com/posts/2022_07_23_when_compose_remember_cannot_forget/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Grow as a Software Engineer",
+      "summary": "Ishan Khanna shares a helpful framework to assess yourself and grow as a software engineer.",
+      "url": "https://www.droidchef.dev/how-to-grow-as-a-software-engineer/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A single place to simplify and speed up Android releases",
+      "summary": "Runway connects with all your existing tools (think GitHub, CI, Play Console, etc.) to automate kickoff, submit, and release — and even a hands-free, customizable staged rollout — so you can avoid the usual cat-herding and focus on real work.",
+      "url": "https://www.runway.team/integrations/app-store/google-play?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=july_31",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a job post & reach over 70k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer @ GoDaddy Studio (Remote: UK, India, South Africa, Spain, Germany)",
+      "summary": "We focus on easy to use, but powerful features that allows everyone to be able to create the content that they need to grow their side hustle into a success. If you want make a real impact on people’s livelihood and build a great mobile experience at the same time we would love to hear from you!",
+      "url": "https://grnh.se/d580bcd03us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer (Toronto, Ontario or Vancouver, British Columbia)",
+      "summary": "Konrad is looking for Android developers of all experience levels to join our mobile team building native apps for the world’s most exciting companies. Our team of 200+ developers is always looking to solve challenging problems, learn, and have fun!",
+      "url": "https://grnh.se/daa0ecad3us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DragAndDrop",
+      "summary": "DragAndDrop is a component for Jetpack Compose that helps you easily add interactive drag and drop capabilities to your app, following Google Drag and drop guideline. With the drag and drop feature, dual-screen and foldable devices can be leveraged to share information in between easily.",
+      "url": "https://github.com/microsoft/surface-duo-compose-sdk/tree/main/DragAndDrop",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Celebrating 10 years of Google Play. Together.",
+      "summary": "This week Google is celebrating ten years of Google Play.",
+      "url": "https://android-developers.googleblog.com/2022/03/celebrating-10-years-of-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KotlinConf returns to Amsterdam in April 2023!",
+      "summary": "The next KotlinConf will take place in person in Amsterdam on April 12–14, 2023. Finally we’ll be able to get together again and share the exciting things going on with Kotlin.",
+      "url": "https://blog.jetbrains.com/kotlin/2022/07/kotlinconf-2023/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack Compose 1.2 is now stable!",
+      "summary": "Google has released version 1.2 of Jetpack Compose, Android's modern, native UI toolkit, continuing to build out its roadmap.",
+      "url": "https://android-developers.googleblog.com/2022/07/jetpack-compose-1-2-is-now-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose for Wear OS is now 1.0: time to build wearable apps with Compose!",
+      "summary": "Google has launched version 1.0 of Compose for Wear OS, the first stable release of the modern declarative UI toolkit designed to help developers create beautiful, responsive apps for Google’s smartwatch platform.",
+      "url": "https://android-developers.googleblog.com/2022/07/compose-for-wear-os-10-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Prepare your app to support predictive back gestures",
+      "summary": "Google is making an early version of the predictive navigation UI available as a developer option for testing starting in Beta 4.",
+      "url": "https://android-developers.googleblog.com/2022/07/prepare-your-app-to-support-predictive-back-gestures.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Worldwide July 2022",
+      "summary": "The playlist for all the presentations from Android Worldwide for the month of July.",
+      "url": "https://www.youtube.com/playlist?list=PLjQD4n5Df70FPKs5CaG_fT65eHut1J7ht",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "System UI: A Retrospective",
+      "summary": "In this episode, listen to Dan Sandler and Adam Cohen from the SystemUI team.",
+      "url": "https://adbackstage.libsyn.com/episode-187-system-ui-a-retrospective",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Sealed Classes VS. Enum Classes VS. Sealed Interfaces",
+      "summary": "Philipp Lackner clears up the confusion between the different ways in Kotlin to combine related options together.",
+      "url": "https://www.youtube.com/watch?v=kLJRZpRhX1o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play PolicyBytes - July 2022 policy updates",
+      "summary": "Theresa, Product Marketing Manager for Android and Google Play, shares important updates from our July 2022 Google Play policy announcements",
+      "url": "https://www.youtube.com/watch?v=J_mQc_nYPjk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android interview — Philipp Lackner",
+      "summary": "Mohsen Mirhoseini interviews Philipp Lackner, an Android YouTuber currently focusing mostly on his channel and training Android developers.",
+      "url": "https://www.youtube.com/watch?v=2_aijy6GHG8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ANIMATIONS WITH COMPOSE! Doris Liu answering all your questions!",
+      "summary": "Two Italian coders live-stream their attempts at coding stuff and learning Jetpack Compose, with guest Doris Liu sharing her knowledge of animations.",
+      "url": "https://www.youtube.com/watch?v=1o5Tzl5dnbM",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "number": 723,
+  "date": "2026-04-19",
+  "href": "/issues/issue-723",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發相關服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotzilla SDK 觀測 Kotlin Multiplatform App",
+      "summary": "Miguel Valdes Faura 示範如何在 CMP 專案中使用 Kotzilla SDK，統一收集 Android、iOS、桌面與網頁平台的當機報告及 App 健康指標。",
+      "url": "https://medium.com/kotzilla/kotlin-multiplatform-observability-with-kotzilla-sdk-and-the-kotlinconf-app-170fcdc80845",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Koin 在編譯期把關",
+      "summary": "Arnaud Giuliani 推出全新的 Koin Compiler Plugin，並撰文深入介紹這個外掛帶來的各項新功能。",
+      "url": "https://blog.insert-koin.io/unlocking-koin-compile-safety-6278840ab171",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gemini Nano 裝置端 AI 實作指南",
+      "summary": "Yassine Beldi 示範如何透過 ML Kit 整合 Gemini Nano，並以協調器模式在裝置端與雲端推論之間分派請求。",
+      "url": "https://medium.com/@Y4583L/supercharge-your-android-app-with-on-device-ai-a-practical-guide-to-gemini-nano-d9f6cccb39e6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Navigation 3 中的 ViewModel 作用域",
+      "summary": "Domen Lanišnik 說明 Navigation 3 與 Navigation 2 在 ViewModel 作用域上的差異，以及如何用生命週期擴充函式庫，讓每個導覽項目重新擁有獨立作用域。",
+      "url": "https://medium.com/@domen.lanisnik/scope-of-viewmodels-in-compose-navigation-3-fb0de3aa84e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動 App 出問題的方式有何不同？",
+      "summary": "Anup Cowkur 探討行動端與後端在可觀測性上的根本差異。",
+      "url": "https://blog.measure.sh/p/mobile-breaks-differently",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 製作 Airbnb 月份選擇轉盤",
+      "summary": "sinasamaki 示範如何在 Jetpack Compose 中使用 ChromaDial 函式庫，重現 Airbnb 趣味十足的月份選擇轉盤。",
+      "url": "https://www.sinasamaki.com/made-in-compose-airbnb-month-picker-dial/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深行動開發工程師（KMP，西班牙／葡萄牙／德國／英國遠端工作）",
+      "summary": "Yazio 的產品團隊致力於幫助人們活得更健康。我們正在招募具備產品思維的資深行動開發工程師，為數百萬人打造實用功能。你將與產品、工程及設計團隊密切合作，用 Kotlin Multiplatform 為 iOS 與 Android 推出功能。",
+      "url": "https://www.yazio.com/de/open-positions?ashby_jid=e73a1b14-08a5-4691-8def-29d2480a0635",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Halogen",
+      "summary": "這個 Compose Multiplatform 函式庫可在執行時依自然語言提示產生完整的 Material 3 主題。",
+      "url": "https://github.com/himattm/halogen",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Skills MCP",
+      "summary": "這個 MCP 伺服器封裝 Google 的 android/skills，讓任何支援 MCP 的 AI 程式開發助理都能直接取得 Android 開發指引，省去複製貼上的步驟。",
+      "url": "https://github.com/skydoves/android-skills-mcp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FinalRun Agent",
+      "summary": "這個 AI 命令列工具能依照以日常英文撰寫的 YAML 規格測試 Android 與 iOS App，像 AI 代理一樣操作模擬器，並產生附有錄影紀錄的測試通過或失敗報告。",
+      "url": "https://github.com/final-run/finalrun-agent",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "holo",
+      "summary": "專為 Android 開發打造的終端機 UI，可直接管理 App 資料、瀏覽日誌、執行 SQL 查詢、錄製 Perfetto 追蹤資料及控制裝置。",
+      "url": "https://github.com/measure-sh/holo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "App Screenshot Generator Skill",
+      "summary": "這項可重複使用的代理技能可自動製作精緻的 Google Play 螢幕截圖組與主打圖片，省去手動設計。",
+      "url": "https://github.com/abhishekdubey331/google-play-screenshot-skill",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shader Animation CMP",
+      "summary": "這個 Compose Multiplatform 範例透過 Kotlin 的 expect/actual 抽象層，在 Android、iOS、桌面與網頁平台展示 24 種著色器效果。",
+      "url": "https://github.com/Coding-Meet/Shader-Animation-CMP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Skills",
+      "summary": "Google 官方程式碼庫提供針對 AI 最佳化的模組化 Android 開發指引與資源，供以 LLM 為基礎的代理使用。",
+      "url": "https://github.com/android/skills",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Material 3 Skill",
+      "summary": "這項 Claude Code 技能可協助實作 Google 的 Material Design 3 設計系統，涵蓋 30+ 個 Compose 元件、主題設定，以及檢查是否符合 MD3 規範的稽核模式。",
+      "url": "https://github.com/hamen/material-3-skill",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 17 第 4 個 Beta 版",
+      "summary": "Google 推出 Android 17 Beta 4，這是預定的最後一個 Beta 版，也是測試 App 相容性與平台穩定性的重要里程碑。",
+      "url": "http://android-developers.googleblog.com/2026/04/the-fourth-beta-of-android-17.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Android Emulator 測試多裝置互動",
+      "summary": "Google 為 Android Emulator 推出全新的網路堆疊，讓 AVD 之間無須設定即可點對點連線，省去複雜的連接埠轉送設定。",
+      "url": "http://android-developers.googleblog.com/2026/04/Test-Multi-Device-Interactions-with-the-Android-Emulator.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "準備迎接 Google I/O：直播議程公布",
+      "summary": "Google 公布 5 月 19–20 日舉行的 Google I/O 2026 議程，主題演講涵蓋 AI、Android、Chrome 與 Cloud 開發。",
+      "url": "http://android-developers.googleblog.com/2026/04/get-ready-for-google-io-livestream-schedule-revealed.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android CLI 與 Skills：用任何代理以 3 倍速度開發 Android App",
+      "summary": "Google 推出 Android CLI、Android Skills 與 Android Knowledge Base，改善在 Android Studio 之外使用代理開發 Android App 的流程。",
+      "url": "http://android-developers.googleblog.com/2026/04/build-android-apps-3x-faster-using-any-agent.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "更新 Play 政策，加強使用者隱私與商家保障",
+      "summary": "Google 公布 Play 政策更新，包括重視隱私的 Contact Picker API 與位置權限變更，相關規定的實施期限為 2026 年 10 月。",
+      "url": "http://android-developers.googleblog.com/2026/04/giving-users-clearer-choice-and-everyone-a-safer-more-trusted-app-ecosystem.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 的實驗性混合推論與全新 Gemini 模型",
+      "summary": "Google 宣布為 Android 推出實驗性混合推論，可透過統一的 Firebase API，將推論請求分派給裝置端的 Gemini Nano 或雲端 Gemini 模型。",
+      "url": "http://android-developers.googleblog.com/2026/04/Hybrid-inference-and-new-AI-models-are-coming-to-Android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "讓開發效率提升 10 倍的關鍵工具，可能出乎你意料",
+      "summary": "Marcin Moskała 介紹 IntelliJ／Android Studio 中一項能大幅加快開發流程的生產力工具。",
+      "url": "https://www.youtube.com/watch?v=gM9qyerFyhs",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "mDevCamp：頂尖 Android 開發者齊聚布拉格",
+      "summary": "主題涵蓋 KMP、Compose、自訂 UI、著色器等，講者包括 Márton Braun（JetBrains）、Arkadii Ivanov（xAI）與 Sinasamaki。6 月 3 日舉辦工作坊，6 月 4 日舉行大會，全天充滿慶典氣氛。6 月 4 日限量社群票為 179 €，另加 VAT。",
+      "url": "https://ti.to/mdevcamp/2026/with/ijb-ms5y83a",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "KotlinConf’26 值得做的 15 件事",
+      "summary": "正準備參加 KotlinConf’26 嗎？這份實用指南整理了會前、會中與會後的 15 個建議，幫你充分把握這次參會機會。",
+      "url": "https://kotl.in/v70u66",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "number": 69,
+  "date": "2013-09-19",
+  "href": "/issues/issue-69",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Optimizing Hardware Layers",
+      "summary": "Romain Guy discusses how you can quickly ensure you are not using hardware layers in a way that negatively affects performance.",
+      "url": "http://www.curious-creature.org/2013/09/13/optimizing-hardware-layers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewPager and Hardware acceleration",
+      "summary": "Udi Cohen noticed some ViewPager performance issues with Hardware acceleration enabled. Here's a post about his workarounds.",
+      "url": "http://udinic.wordpress.com/2013/09/16/viewpager-and-hardware-acceleration/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RenderScript in the Android Support Library",
+      "summary": "Tim Murray from the Android team announces the new RenderScript support library that lets you take advantage of RenderScript on plaform versions all the way back to Android 2.2",
+      "url": "http://android-developers.blogspot.com/2013/09/renderscript-in-android-support-library.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android developer interview: Mariusz Płaskowicki",
+      "summary": "Next in a series of interviews with Android developers, this one focuses on a one man game development shop and has some great tips.",
+      "url": "http://androiddreamrevised.blogspot.com/2013/09/android-developer-interview-mariusz.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A case for XXHDPI and UHDPI Android resources",
+      "summary": "Radley Marx argues for the Android team to start including xxhdpi resources in the platform, and to rename the upcoming xxxhdpi to uhdpi.",
+      "url": "http://radleymarx.com/blog/a-case-for-xxhdpi-and-uhdpi-android-resources/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ActionBarCompat – Part 2",
+      "summary": "Mark Allison continues his series on how to use the new ActionBarCompat library from Google. In this article he dives into how to set up themes and styles.",
+      "url": "http://blog.stylingandroid.com/archives/2026",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AndroidSerialSQL - solving some problems with SQLite in Android",
+      "summary": "E. John Feig discusses an issue and his workaround for dealing with accessing SQLite databases from multiple threads.",
+      "url": "http://www.recursiverobot.com/post/60276620485/androidserialsql-solving-some-problems-with-sqlite-in",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "An Insider’s View of Mobile-First Design",
+      "summary": "Luke Wroblewski writes about design issues to avoid when moving from web to mobile design.",
+      "url": "http://www.wired.com/opinion/2013/09/designing-for-mobile-means-ditching-deeply-ingrained-pc-instincts",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PaymentKit-Droid",
+      "summary": "Brendan Weinstein announces PaymentKit-Droid, a library that allows developers to create sleek payment forms like those made popular by StubHub, Stripe, Uber, and Postmates.",
+      "url": "http://www.brendanweinstein.me/2013/09/16/paymentkit-droid/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 0.2.9 Released",
+      "summary": "Google just released Android Studio 0.2.9. This release contains numerous bug fixes and improvements.",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudio029released",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "number": 107,
+  "date": "2014-06-22",
+  "href": "/issues/issue-107",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何製作簡單的 View 分隔線",
+      "summary": "這篇短文示範如何輕鬆做出好看的 View 分隔線，例如用來隔開同一排的按鈕。",
+      "url": "http://envyandroid.com/archives/1193/view-separators",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 執行緒與 Handler 入門",
+      "summary": "本文介紹執行緒的概念、Java 如何使用執行緒，以及 Android 的 Handler 如何協助處理執行緒工作。",
+      "url": "http://nerds.weddingpartyapp.com/tech/2014/06/20/primer-threading-handlers-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger：具作用域的物件圖（第 3 篇）",
+      "summary": "Antonio Leiva 介紹 Android 上的 Dagger 與依賴注入，三篇系列文章的最後一篇聚焦於具作用域的物件圖。",
+      "url": "http://antonioleiva.com/dagger-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App UI / UX：第 5 篇",
+      "summary": "Mark Allison 為 ActionBar 的重新整理項目加入簡單動畫，讓使用者看出 App 正在掃描附近的藍牙裝置。",
+      "url": "http://blog.stylingandroid.com/archives/2644",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ART 的垃圾回收機制",
+      "summary": "Mark Murphy 簡介 ART 執行環境可能引入的壓縮式垃圾回收器，以及這項改變的意義。",
+      "url": "http://commonsware.com/blog/2014/06/16/art-garbage-collection.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "滑動更新，而非下拉更新",
+      "summary": "Zarah Dominguez 最近在支援函式庫中發現 SwipeRefreshLayout，能讓 App 內建滑動更新功能，並示範了它的用法。",
+      "url": "http://droidista.blogspot.com/2014/06/swipe-not-pull-to-refresh.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 需要的是 Simulator，而非 Emulator",
+      "summary": "Jake Wharton 分享他的看法，說明更好的 Emulator 或改用 Simulator 能如何改善開發體驗。",
+      "url": "http://jakewharton.com/android-needs-a-simulator/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 App 連上雲端的新方法",
+      "summary": "現在可以使用 Android Studio 0.6.1+ 的多項內建功能，快速為 Android App 加入 Google Cloud Platform 後端。",
+      "url": "http://android-developers.blogspot.com/2014/06/new-ways-to-connect-your-app-to-the-cloud-android-studio.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "在 Android Weekly 刊登贊助文章",
+      "summary": "想推廣你的專案、函式庫或公司嗎？在 Android Weekly 刊登贊助文章，就能觸及全球超過 12.000 名 Android 開發者。詳情請聯絡 Martin：martin(at)androidweekly.net",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "我會如何進一步改良 TuneIn Radio App",
+      "summary": "Taylor Ling 重新設計 TuneIn Radio App，探討無論採用哪種視覺風格，如何透過一致的設計讓產品整體更協調。",
+      "url": "http://androiduiux.com/2014/06/19/tunein/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深軟體工程師（Android/ 74-030414A）",
+      "summary": "全球居家自動化領導廠商 Control4 Corporation 急徵專精 Android 的資深軟體工程師，負責打造優質的消費型手機與平板 App、設計與開發新功能，並撰寫可供多個團隊共用的穩健基礎程式碼。",
+      "url": "https://www.smartrecruiters.com/control4/77116180-sr-software-engineer-android-74-030414a-",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Pinterest 徵 Android 工程師",
+      "summary": "我們正在尋找 Android 工程師，一起打造市面上最出色的 Android App 之一。希望你有推出優質 App 的經驗，也熱愛為行動裝置撰寫高效能程式碼。這是位於美國加州舊金山的全職職缺。",
+      "url": "http://about.pinterest.com/en/careers/android-software-engineer_3879",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DesarrolloAntonio/FragmentTransactionExtended",
+      "summary": "FragmentTransactionExtended 函式庫提供一組自訂動畫，可用於 Fragment 之間的轉場。",
+      "url": "https://github.com/DesarrolloAntonio/FragmentTransactionExtended",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Philm 開放原始碼",
+      "summary": "Philm 是一款使用 Trakt 與 TMDB API 的 Android 電影收藏與資訊 App。Chris Banes 今天早上將 Philm 原始碼上傳至 GitHub，以 Apache v2.0 授權釋出。",
+      "url": "http://chris.banes.me/2014/06/18/philm-is-now-open-source/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MoshDev/ILog",
+      "summary": "適用於 Android 與 Java 平台的簡易日誌工具。",
+      "url": "https://github.com/MoshDev/ILog",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 的歷史",
+      "summary": "Ron Amodeo 以 40000 字回顧 Android 的歷史。",
+      "url": "http://arstechnica.com/gadgets/2014/06/building-android-a-40000-word-history-of-googles-mobile-os/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "adb 的 Shell 指令稿",
+      "summary": "這支 Shell 指令稿封裝了 Android adb 指令。偵測到連接多部裝置或模擬器時，指令稿會提示你選擇要在哪一部執行指令。",
+      "url": "https://gist.github.com/bc-tparsons/06cb52a7a99b3f723c1e",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Vektah/CodeGlance · GitHub",
+      "summary": "這款 IntelliJ IDEA 外掛程式可顯示類似 Sublime 的程式碼縮圖。",
+      "url": "https://github.com/Vektah/CodeGlance",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Android Wear 入門",
+      "summary": "Timothy Jordan 介紹目前的 Android Wear 開發者預覽版。",
+      "url": "https://www.youtube.com/watch?v=Bl4Qne-RpcM",
+      "sponsored": false
+    }
+  ]
+}

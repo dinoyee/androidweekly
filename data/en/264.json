@@ -1,0 +1,175 @@
+{
+  "number": 264,
+  "date": "2017-07-02",
+  "href": "/issues/issue-264",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin's hidden costs - Benchmarks",
+      "summary": "A series of blog posts called Exploring Kotlin’s hidden costs , demonstrated how certain Kotlin constructs have a hidden cost. Here Renato Athaydes wrote some benchmarks to reveal the actual cost.",
+      "url": "https://sites.google.com/a/athaydes.com/renato-athaydes/posts/kotlinshiddencosts-benchmarks",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why use Facebook’s Android Device Year Class Library?",
+      "summary": "Do you sometimes want to disable animations on older devices? With Facebook’s Android Device Year Class Library you can. But always remember with great power, comes great responsibility. So use it in the best way.",
+      "url": "https://blog.mindorks.com/why-use-facebooks-android-device-year-class-library-e5f38a14a3b9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedStateListDrawable",
+      "summary": "In this article, Mark Allison takes a look at how we can implement our own animated drawable transitions. It’s a lot easier than you might think!",
+      "url": "https://blog.stylingandroid.com/animatedstatelistdrawable/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Set up a CI for modern Android apps with CircleCI",
+      "summary": "This is the second part of a two-parts series. Here Sebastiano Poggi gets into the nitty-gritty of how to configure CircleCI to get the most out of it.",
+      "url": "https://tips.seebrock3r.me/set-up-a-ci-for-modern-android-apps-with-circleci-905f8ab5ddce",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Beginning Android Development Part One: Installing Android Studio",
+      "summary": "Interested in getting started with Android development? Eunice Obugyei shows the very first steps you'll need to take.",
+      "url": "https://www.raywenderlich.com/161318/beginning-android-development-part-one-installing-android-studio",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "LocationServices",
+      "summary": "Things have become a whole lot easier with the LocationServices APIs, and in this article Mark Allison looks at the new APIs to see how to use them, but also check out the performance impact we can expect.",
+      "url": "https://blog.stylingandroid.com/locationservices/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava — The first 3 patterns",
+      "summary": "Andrew Kelly covers the first 3 patterns you’ll need when building an Android app and choosing to use RxJava as part of your architecture, specifically around making network requests to an API.",
+      "url": "https://medium.com/@andrew.kelly/rxjava-the-first-3-patterns-4c112a85b689",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Architecture Components",
+      "summary": "In this blog post, Hannes Dorfmann shares his thoughts about ViewModel and some pitfalls you might stumble upon when using ViewModel and LiveData by taking a look at the official Google samples.",
+      "url": "http://hannesdorfmann.com/android/arch-components-purist",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lessons learned while converting to Kotlin with Android Studio",
+      "summary": "This is Benjamin Baxter's story about how he converted an Android app to Kotlin.",
+      "url": "https://medium.com/google-developers/lessons-learned-while-converting-to-kotlin-with-android-studio-f0a3cb41669",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The little secret of android:animateLayoutChanges",
+      "summary": "In this post Benjamin Monjoie explains the secret about how to make animateLayoutChanges work via enableTransitionType.",
+      "url": "https://medium.com/@xzan/the-little-secret-of-android-animatelayoutchanges-e4caab2fddec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using bound and started service to wrap MediaPlayer in Android",
+      "summary": "In this post by Nazmul Idris you'll learn how to create a MediaPlayer that is wrapped in a Service so that it can run in the background and not be tied to Activity or Fragment lifecycle.",
+      "url": "https://developerlife.com/2017/06/29/using-bound-and-started-service-to-wrap-mediaplayer-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Advertise your service in Android Weekly",
+      "summary": "Reach more than 57000 Android developers directly in their inbox and advertise your Android development service or product which makes the life of every Android developer easier.",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Material Design, Learning the Rules and Breaking Them",
+      "summary": "While apps differ in the problems meant to solve, and the solutions necessary to solve these problems, Dana Fridman suggests some ways to apply Material Design guidelines.",
+      "url": "https://medium.com/@creatrixx/material-design-learning-the-rules-and-breaking-them-1787ee364094",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Find new Android development employees",
+      "summary": "Place a job posting in Android Weekly and sent your job offer to more than 57000 Android developers around the world!",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Material-Calendar-View",
+      "summary": "Material-Calendar-View is a simple and customizable calendar widget for Android based on Material Design. The widget has two funcionalities: a date picker to select dates and a classic calendar.",
+      "url": "https://github.com/Applandeo/Material-Calendar-View",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Alligator",
+      "summary": "Alligator is a modern Android navigation library that will help to organize your navigation code in clean and testable way.",
+      "url": "https://github.com/aartikov/Alligator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "composer",
+      "summary": "Composer is a modern reactive Android Instrumentation Test Runner and a replacement for square/spoon.",
+      "url": "https://github.com/gojuno/composer",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Things Console Preview",
+      "summary": "Google is launching a preview of the Android Things Console.",
+      "url": "https://plus.google.com/+WaynePiekarski/posts/9d1o7bTJMfp",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.0 Canary 5 is now available",
+      "summary": "Google released Android Studio 3.0 Canary 5 to the Canary and Dev Channels. This release includes a few improvements and fixes a variety of bugs.",
+      "url": "https://androidstudio.googleblog.com/2017/06/android-studio-30-canary-5-is-now.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What Kotlin Does to Your Java",
+      "summary": "Kotlin does a lot for us in the way of reducing boilerplate. But what is it really doing? Victoria Gonda will be inspecting some decompiled Kotlin to discover how it does its job.",
+      "url": "https://news.realm.io/news/kotlin-does-java-droidcon-boston-2017-gonda/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Understanding Dagger 2 on Android",
+      "summary": "Valentin Hinov gave a talk at the Edinburgh Mobile Dev Meetup on June 20th 2017 about how Dagger 2 Dependency Injection works on Android.",
+      "url": "https://www.youtube.com/watch?v=hjHZkZr3GZw&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 72: Architecture Components 1 - Lifecycle",
+      "summary": "In this episode, Chet and Tor talk with Yigit Boyar and Sergei Vasilinetc about the new Architecture Components project. In particular, we talk about the Lifecycle part of Architecture Components.",
+      "url": "http://androidbackstage.blogspot.com/2017/06/episode-72-architecture-components-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Call For Papers for droidcon NYC 2017",
+      "summary": "Call for Papers for droidcon NYC 2017 is open! Every year droidcon NYC draws top Android speakers and sets a benchmark on content quality. Submit your talk now, CFP ends 11:59PM EST on Sunday, July 9th. Confirmed speakers get a free ticket ;)",
+      "url": "https://droidcon-server.herokuapp.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "ESA Space App Camp",
+      "summary": "Mobile apps with big data from space: Be a contestant at the free ESA Space App Camp 2017 in Frascati with your mobile app idea using Earth observation data. Meet like-minded people, create mobile applications using satellite data und gain insight into ESA's work.",
+      "url": "http://www.app-camp.eu/media/",
+      "sponsored": false
+    }
+  ]
+}

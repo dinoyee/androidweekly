@@ -1,0 +1,217 @@
+{
+  "number": 653,
+  "date": "2024-12-15",
+  "href": "/issues/issue-653",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Genius Scan SDK: a document scanner in your app",
+      "summary": "Embed a reliable document scanner with OCR in your app, enabling your customers to capture high-quality, legible documents that you can process effortlessly. Hundreds of companies and millions of users trust the Genius Scan technology. Supports Android, iOS, and cross-platform frameworks.",
+      "url": "https://geniusscansdk.com/?utm_source=android_weekly&utm_medium=referral&utm_campaign=android_weekly_2024_12_15",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Debugging Kotlin in Xcode with SPM Builds",
+      "summary": "Kevin Galligan writes about how Touchlab fixed debugging Kotlin Multiplatform code in Xcode.",
+      "url": "https://touchlab.co/spm-kotlin-debugging",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Let’s build an Android camera app! CameraX + Compose",
+      "summary": "Tom Colvin builds a camera app with a preview use case, selfie/rear camera selection, zoom, and image capture, using CameraX.",
+      "url": "https://proandroiddev.com/lets-build-an-android-camera-app-camerax-compose-9ea47356aa80",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Get started with OpenTelemetry for Android",
+      "summary": "In this tutorial, learn how to integrate the OpenTelemetry SDK for Android and start collecting observability data. Instrument spans with attributes and attach metadata to the resources object to address network latency issues, OS version or device-specific issues, and unexpected user behavior.",
+      "url": "https://embrace.io/blog/solving-android-app-issues-with-opentelemetry/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-12-15-2024",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SDK Development; The Good, The Bad, The Ugly",
+      "summary": "Through a decade of working with SDKs, Javad Arjmandi has seen the good, the bad, and the downright ugly when it comes to SDKs.",
+      "url": "https://proandroiddev.com/sdk-development-the-good-the-bad-the-ugly-9e9ab2a81697",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding ViewModel Persistence Across Configuration Changes",
+      "summary": "Sandeep Kella dive deep into the mechanics and internal implementation of the ViewModel system to understand persistence across configuration changes.",
+      "url": "https://proandroiddev.com/understanding-viewmodel-persistence-across-configuration-changes-in-android-4dc26fa8ae59",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Automate Android Feature Creation with Gradle",
+      "summary": "Learn how to streamline the process of generating files with reusable templates using a Gradle Task.",
+      "url": "https://proandroiddev.com/automate-android-feature-creation-with-gradle-cfd51373e167",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin’s Isolated Context",
+      "summary": "Stefano Natali shows how to create a separate dependency injection container for your libraries and SDKs.",
+      "url": "https://proandroiddev.com/koins-isolated-context-803e8047b358",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin IDE Plugin: A Koin Configuration Tree",
+      "summary": "Art Shendrik shares a sneak peek of the Koin IDE Plugin currently under development and targeting Q1 2025.",
+      "url": "https://blog.kotzilla.io/koin-plugin-configuration-tree",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reddit improved app startup speed using Baseline Profiles and R8",
+      "summary": "An overview of how the Reddit team optimized its Android app to reduce startup times and improve rendering performance using Baseline Profiles",
+      "url": "https://android-developers.googleblog.com/2024/12/reddit-improved-app-startup-speed-using-baseline-profiles-r8.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adaptive Layouts in Compose Multiplatform",
+      "summary": "Kevin Schildhorn looks at adaptive layouts for adapting your UI to fit different display sizes on Android, and it's now available for Compose Multiplatform.",
+      "url": "https://touchlab.co/adaptive-layouts-cmp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "You Are Going to Need It",
+      "summary": "Romain Guy focuses on one of the (numerous) benchmarking traps encountered regularly.",
+      "url": "https://www.romainguy.dev/posts/2024/you-are-going-to-need-it/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "LLM Based Android UI Testing – “Journeys with Gemini”",
+      "summary": "Sam Edwards takes a closer look at LLM-based Android UI testing.",
+      "url": "https://handstandsam.com/2024/12/09/llm-based-android-ui-testing-journeys-with-gemini/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Maps in Jetpack Compose: Polygons",
+      "summary": "Joe Birch dives into the Polygon composable and learn how we can draw coordinate-based shapes on our map.",
+      "url": "https://joebirch.co/android/google-maps-in-jetpack-compose-polygons/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (New York, NY)",
+      "summary": "Behance gives creatives everything they need to showcase their work, find opportunities, and get paid. You will join an agile team of mobile engineers shipping native apps, quickly integrating new technologies like Jetpack Compose, and shepherding the Adobe app ecosystem into the future.",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/New-York/Senior-Software-Development-Engineer_R150484-1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "logcat",
+      "summary": "A tiny Kotlin API for cheap logging on top of Android's normal Log class.",
+      "url": "https://github.com/square/logcat",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The next chapter of the Gemini era for developers",
+      "summary": "Google announced Gemini 2.0 Flash Experimental to enable even more immersive and interactive applications, as well as new coding agents that will enhance workflows by taking action on behalf of the developer.",
+      "url": "https://developers.googleblog.com/en/the-next-chapter-of-the-gemini-era-for-developers/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Notes from Google Play: The next phase of Play",
+      "summary": "Google shares a vision for the next phase of Play where Play leans into being more than a store and becomes a dynamic platform that connects people with your content.",
+      "url": "https://android-developers.googleblog.com/2024/12/notes-from-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing Android XR SDK Developer Preview",
+      "summary": "Google has launched the developer preview of the Android XR SDK - a comprehensive development kit for Android XR.",
+      "url": "https://android-developers.googleblog.com/2024/12/introducing-android-xr-sdk-developer-preview.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Modularization of large Android apps",
+      "summary": "Lajos Nyéki explores the challenges faced in large Android applications, including longer build times and coordination issues among multiple development teams.",
+      "url": "https://www.youtube.com/watch?v=d4Wqj6FQocI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Top 3 Custom Loading Animations In Jetpack Compose",
+      "summary": "Philipp Lackner shows 3 cool custom loading animations you can implement with Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=Ji3hsOnh3es",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building a Clean Architecture App using MVVM & Jetpack Compose",
+      "summary": "Daniel Atitienei shows you how to build a Clean Architecture app based on League of Legends.",
+      "url": "https://www.youtube.com/watch?v=_WSes3tajQk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Notes from Google Play: The next phase of Play",
+      "summary": "Sam Bright takes a look back at some of the key features and programs launched this year to help you build successful apps and games businesses.",
+      "url": "https://www.youtube.com/watch?v=51OUvg6vNpw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "logcat - a new look at logging with Piwai from Square",
+      "summary": "Kaushik looks at a new logging library from Square called logcat.",
+      "url": "https://fragmentedpodcast.com/episodes/253/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Remind users to Rate your App - Compose Multiplatform",
+      "summary": "Remind users to Rate your App - Compose Multiplatform",
+      "url": "https://www.youtube.com/watch?v=GqWhvZpb3Do",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 16 Developer Preview 1, Passkeys Spotlight Week, and more!",
+      "summary": "Learn more about the First Developer Preview of Android 16, Spotlight Week on Passkeys, Stability and Performance Improvements to the Android Emulator and more!",
+      "url": "https://www.youtube.com/watch?v=OjcdophFcTE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Expanding Jewel: Markdown-to-Compose Magic",
+      "summary": "In this live-coding episode, Ivan and Seb roll up their sleeves and dive into Jewel, adding new features to its Markdown-to-Compose rendering engine.",
+      "url": "https://www.youtube.com/watch?v=5_RpR0tjBn0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Going from Swift to Kotlin with Skip",
+      "summary": "Sebastian and Márton talk to the founders of Skip, an iOS-to-Android, Swift-to-Kotlin transpiler solution.",
+      "url": "https://www.youtube.com/watch?v=mig81rSWVqM",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Start More Projects",
+      "summary": "Whether you think you’ll be able to finish them or not, Ryan Harter thinks you should start more projects.",
+      "url": "https://ryanharter.com/blog/2024/12/start-more-projects/",
+      "sponsored": false
+    }
+  ]
+}

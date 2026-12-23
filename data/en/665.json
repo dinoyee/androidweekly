@@ -1,0 +1,210 @@
+{
+  "number": 665,
+  "date": "2025-03-09",
+  "href": "/issues/issue-665",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Discover How AI Enables Zero-Maintenance Apps",
+      "summary": "Watch Instabug’s CPO, Kenny Johnston in this recorded webinar as he showcases how cutting-edge AI is changing the mobile observability and app quality game. Discover how AI automates the detection and fixing of app quality issues, leaving mobile teams to focus on new features and innovation.",
+      "url": "https://www.instabug.com/blog/webinar-how-ai-transforms-mobile-observability-to-deliver-zero-maintenance-mobile-apps?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-q424-webinar-7-nov-24",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TrustedTime API: A Reliable Approach to Time Keeping in Android",
+      "summary": "Victor Brandalise describes the TrustedTime API, which provides Android applications with a tamper-resistant time source derived from secure sources like GPS and NTP, ensuring accurate timekeeping even if the system clock is altered.",
+      "url": "https://victorbrandalise.com/trustedtime-api-a-reliable-approach-to-time-keeping-in-android-apps/?utm_source=rss&utm_medium=rss&utm_campaign=trustedtime-api-a-reliable-approach-to-time-keeping-in-android-apps",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Strong skipping does not fix Kotlin collections in Jetpack Compose",
+      "summary": "Jorge Castillo explains why strong skipping in Jetpack Compose doesn’t fully solve recomposition issues with Kotlin collections and suggests better state management practices.",
+      "url": "https://newsletter.jorgecastillo.dev/p/strong-skipping-does-not-fix-kotlin-collections",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Is Your Testing Stack Holding You Back?",
+      "summary": "Tired of slow test cycles, scattered tools, endless context switching? Meet BrowserStack Test Platform—an open, flexible solution with AI-driven workflows, 20,000+ real devices, & real-time insights. Deliver high-quality software up to 50% faster. Let’s build the test stack your team wants. Try now!",
+      "url": "https://www.browserstack.com/test-platform?utm_source=newsletter&utm_medium=email&utm_platform=&utm_content=product-updates&utm_campaign=Newsletter-to-landing-page-10-Feb-2025-GA-Launch-Test-Platform&utm_campaigncode=701OW00000JYOElYAP&utm_term=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Composing with Accessibility in Mind: Because Every User Matters! — Part 1",
+      "summary": "Bhoomi Vaghasiya Gadhiya emphasizes the importance of accessibility in app development, encouraging developers to create inclusive applications that cater to all users.",
+      "url": "https://medium.com/@bhoomigadhiya/composing-with-accessibility-in-mind-because-every-user-matters-part-1-6a4647449191",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing the Magic Eraser Feature in the ProperShot android app",
+      "summary": "Guillaume Béranger explains how the ProperShot Android app’s Magic Eraser feature allows users to remove unwanted objects with precision tools and automation.",
+      "url": "https://medium.diffuse.ly/implementing-the-magic-eraser-feature-in-the-propershot-android-app-0a1dc5296ee4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin runCatching vs try-catch: A Cleaner Way to Handle Exceptions",
+      "summary": "Elena van Engelen - Maslova introduces Kotlin’s runCatching function as a cleaner alternative to traditional try-catch blocks for exception handling, highlighting how it encapsulates operations and returns a Result object, thereby enhancing code readability and safety",
+      "url": "https://proandroiddev.com/kotlin-tips-and-tricks-you-may-not-know-7-goodbye-try-catch-hello-trycatching-7135cb382609",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Use Swift Packages in Kotlin Multiplatform using Koin",
+      "summary": "Mirzamehdi Karimov explains how to integrate Swift packages into Kotlin Multiplatform using Koin for dependency management.",
+      "url": "https://proandroiddev.com/how-to-use-swift-packages-in-kotlin-multiplatform-using-koin-c7d24fdbbbd7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Accelerating Android UI Testing Through Parallelization",
+      "summary": "Mohamed Fotouh Shalan explains how test sharding in Firebase Test Lab and Flank can significantly reduce Android UI test execution time.",
+      "url": "https://proandroiddev.com/accelerating-android-ui-testing-through-parallelization-da40dc03fdb2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Automotive OS Architecture: Definitive Guide",
+      "summary": "Rashik explores Android Automotive OS architecture, explaining its key layers and how it integrates with vehicle hardware for in-car infotainment.",
+      "url": "https://proandroiddev.com/mastering-android-automotive-os-architecture-expert-guide-33b7fa73bf8c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Display Styled Strings in Jetpack Compose",
+      "summary": "Joseph James demonstrates how to display styled text from strings.xml in Jetpack Compose by using an AnnotatedString using a custom toAnnotatedString() extension function.",
+      "url": "https://proandroiddev.com/how-to-display-styled-strings-in-jetpack-compose-decd6b705746",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Design with Widget Canonical Layouts",
+      "summary": "A review of Widget Canonical Layouts which are common layout patterns that works for various screen sizes.",
+      "url": "https://android-developers.googleblog.com/2025/03/design-with-widget-canonical-layouts.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Common media processing operations with Jetpack Media3 Transformer",
+      "summary": "Jetpack Media3’s Transformer APIs provide native Android solutions for efficient media editing tasks such as transcoding, trimming, muting, and resizing.",
+      "url": "https://android-developers.googleblog.com/2025/03/media-processing-performance-jetpack-media3-transformer.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bridging Compose and View: Seamless Interop Communication",
+      "summary": "Julien Salvi demonstrates how to utilize Jetpack Compose’s CompositionLocal to facilitate seamless interoperability and communication between Compose and traditional Android Views.",
+      "url": "https://juliensalvi.medium.com/bridging-compose-and-view-seamless-interop-communication-with-compositionlocal-4b0a273bf15f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Hot and Cold Flows in Kotlin",
+      "summary": "Ignacio Carrión explains the differences between hot and cold flows in Kotlin.",
+      "url": "https://carrion.dev/en/posts/kotlin-flows-hot-cold/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Widgets on lock screen: FAQ",
+      "summary": "Google has announced that widgets are now available on your Pixel Tablet lock screens!",
+      "url": "https://android-developers.googleblog.com/2025/03/widgets-on-lock-screen-faq.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Koin Annotations 2.0 — Release is out!",
+      "summary": "Arnaud Giuliani announces Koin Annotations 2.0, featuring an improved compiler, better code generation, and full Kotlin Multiplatform support.",
+      "url": "https://blog.insert-koin.io/koin-annotations-2-0-release-is-out-445c27a569b9",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play enhances widget discovery to drive engagement with your app",
+      "summary": "Google encourages you to revisit your app strategy and consider the potential of widgets.",
+      "url": "https://android-developers.googleblog.com/2025/03/google-play-enhances-widget-discovery.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing Widget Quality Tiers",
+      "summary": "In order to help you achieve a great widget, Google is pleased to introduce Android Widget Quality Tiers.",
+      "url": "https://android-developers.googleblog.com/2025/03/introducing-widget-quality-tiers.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Generate Stunning Visuals in Your Android Apps with Imagen 3",
+      "summary": "Imagen 3, Google's most advanced image generation model, is now available through Vertex AI in Firebase, making it even easier to integrate it to your Android apps.",
+      "url": "https://android-developers.googleblog.com/2025/03/imagen3-via-vertex-ai-in-firebase.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Future of AndroidDev in an AI world with Vinay Gaba",
+      "summary": "Vinay Gaba shares insights from interviews with top Android devs on their three-year predictions, and offers his own perspective.",
+      "url": "https://fragmentedpodcast.com/episodes/257/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Genkit is GA, Imagen 3 support in Vertex AI SDKs, and Apple SDK updates!",
+      "summary": "Welcome to the February 2025 edition of Firebase Release Notes.",
+      "url": "https://www.youtube.com/watch?v=YUgXJkNqH9Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose runtime and performance",
+      "summary": "Tor and Romain chat with Leland and Chuck from the Compose team about performance -- recent optimizations, upcoming optimizations, and challenges.",
+      "url": "https://www.youtube.com/watch?v=Fr_e7jwTpk0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Is It Worth to Learn Native Android as a Beginner In 2025?",
+      "summary": "Philipp Lackner shares recommendations on what to do to dive into native Android development nowadays.",
+      "url": "https://www.youtube.com/watch?v=_tqvevHzom0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Widgets",
+      "summary": "This week's Spotlight Series dives deep into widget benefits, design, implementation and discovery.",
+      "url": "https://www.youtube.com/watch?v=tdV6OPC5lEc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Coding Widget layouts",
+      "summary": "Writing a widget that takes advantage of the rich visual design available in Android can be daunting. Code-along with Developer Relations Engineer Summers Pittman.",
+      "url": "https://www.youtube.com/watch?v=I9LmiasL104",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Chris Sinco shows us how Mesh simplifies gradient design in Compose",
+      "summary": "Chris Sinco introduces Mesh, his latest tool for creating and editing mesh gradients with ease.",
+      "url": "https://www.youtube.com/watch?v=mKu7LGqssF8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How Koin's Plugin for Android Studio Helps You Spot Kotlin App Issues",
+      "summary": "Arnaud Giuliani and Miguel Valdes-Faura demonstrate how Koin's official plugin for IntelliJ and Android Studio helps you catch issues in your Kotlin applications directly in your IDE.",
+      "url": "https://www.youtube.com/watch?v=uD2KUySdkNY",
+      "sponsored": false
+    }
+  ]
+}

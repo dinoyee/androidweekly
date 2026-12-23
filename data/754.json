@@ -1,0 +1,175 @@
+{
+  "number": 754,
+  "date": "2026-11-22",
+  "href": "/issues/issue-754",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "下一次登上頭版的服務中斷，會發生在你的團隊嗎？",
+      "summary": "75% 的行動開發工程主管最擔心上線後的品質，這也是其他部門主管對行動開發失去信心的主因之一。閱讀《2026 年行動應用發布管理現況報告》，了解你的團隊面臨哪些風險。",
+      "url": "https://www.runway.team/state-of-mobile-release-management?utm_source=android-weekly&utm_medium=newsletter&utm_campaign=mrm-report&utm_content=2026-11-20",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Swift 解析 Koin 相依項",
+      "summary": "Daniel Bertoldi 示範如何在 KMP 專案中從 Swift 解析 Koin 相依項。",
+      "url": "https://touchlab.co/resolving-koin-dependencies-from-swift",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一個 composable 的參數太多了嗎？",
+      "summary": "Kai Zhu 說明為什麼在 Navigation 3 中傳入多個導覽回呼參數並無不妥，以及為什麼 CompositionLocal 只是把這些參數藏起來。",
+      "url": "https://rengwuxian.com/blog/nav-3-multi-out-en/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用除錯：不抽樣，掌握完整脈絡",
+      "summary": "行動應用除錯常遇到網路時斷時續、使用者在新手引導途中離開，或從未測試過的裝置出現罕見狀況。bitdrift 不抽樣，即時擷取 100% 的資料，讓工程師與 AI 代理立即查詢。試用 bitdrift，掌握行動應用在實際使用時的狀況。",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "更精準的保留規則：函式庫提供者如何讓應用程式順利最佳化 DEX 程式碼",
+      "summary": "Breana Tate 說明函式庫提供者如何為使用端撰寫範圍精準的 R8 保留規則，讓應用程式能充分最佳化 DEX 程式碼。",
+      "url": "https://developer.android.com/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 ML Kit GenAI agent API 與 AppFunctions 為 BikeShare 打造裝置端代理",
+      "summary": "John O'Reilly 示範如何使用 ML Kit GenAI agent API 與 AppFunctions，為 BikeShare 打造裝置端聊天代理。",
+      "url": "https://johnoreilly.dev/posts/bikeshare-mlkit-agent/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中製作角度動畫",
+      "summary": "Sinasamaki 示範如何讓 Jetpack Compose 的角度動畫平順跨過 0°。",
+      "url": "https://www.sinasamaki.com/animate-degree-as-state-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Compose Multiplatform 應用程式成為網站",
+      "summary": "Vladislav Kochetov 分享將 Compose Multiplatform 應用程式轉成網站時，哪些功能出了問題，以及做了哪些調整。",
+      "url": "https://vladleesi.dev/posts/2026-11-19-teaching-a-compose-multiplatform-app-to-be-a-website.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一套程式碼，六款 Play Store 應用程式：架構解析",
+      "summary": "Shiva Thapa 解析一個 Kotlin Multiplatform 單一儲存庫，看它如何用同一套程式碼發布六款 Android 應用程式。",
+      "url": "https://medium.com/@shivathapaa/one-codebase-six-apps-on-the-play-store-an-architecture-deep-dive-bdeb266a73ab?sharedUserId=shivathapaa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別耗盡請求配額：在 Compose Multiplatform 實作自動完成",
+      "summary": "Roland Mostoha 示範如何在 Compose Multiplatform 中使用 LocationIQ，為地點搜尋實作節省 token 的自動完成功能。",
+      "url": "https://medium.com/@RolandMostoha/how-to-avoid-burning-your-rate-limit-autocomplete-in-compose-multiplatform-4e57e28b7c32",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform 的 Swift 匯出如何改變與 Swift 對接的方式",
+      "summary": "Ravi Rawal 探討 Swift 匯出如何改變 Kotlin Multiplatform 與 Swift 的互通方式，涵蓋 async 與 sealed 型別。",
+      "url": "https://medium.com/proandroiddev/kotlin-swift-export-multiplatform-9ffb4dccc23a",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向全球超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "mallet-ui",
+      "summary": "以 Kotlin 打造、講究觸感的 Android Views 設計系統，提供 55 個元件，支援主題設定與動態效果，無須使用 Compose。",
+      "url": "https://github.com/AvalonskyAfar/mallet-ui",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 開發者驗證將於 2027 年擴大推行",
+      "summary": "Google 宣布自 2027 年 1 月起，與七家應用程式發行商合作，在全球推行 Android 開發者驗證。",
+      "url": "https://developer.android.com/blog/posts/android-developer-verification-2027",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "走出應用程式：透過 Google Play 在更多管道觸及買家",
+      "summary": "Google Play 推出新的 Merchandising 與最佳化工具，讓使用者透過 Play Store 搜尋、網頁與 Gemini 發現商品。",
+      "url": "https://developer.android.com/blog/posts/beyond-the-app-google-play-buyer-reach",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Toolchain 0.14：AI 代理開發與 iOS 發布",
+      "summary": "JetBrains 推出 Kotlin Toolchain 0.14，新增透過 TestFlight 發布 iOS 應用程式的功能，並支援 AI 代理開發。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/11/kotlin-toolchain-0-14-agentic-development-and-ios-publishing/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "提升應用程式品質：Google Play 推出新的自適應品質標準",
+      "summary": "Google Play 公布自適應品質要求，應用程式須在 2027 年 4 月前符合 Tier 3 標準，並提供摺疊裝置螢幕截圖。",
+      "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "提升遊戲品質：Google Play 推出大螢幕與摺疊裝置新品質標準",
+      "summary": "Google Play 為遊戲訂定大螢幕與摺疊裝置的新品質要求，2027 年起先實施螢幕截圖要求。",
+      "url": "https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack Compose '26 年 11 月版有哪些新功能？",
+      "summary": "Google 釋出 Jetpack Compose '26 年 11 月穩定版更新，包含支援漸進式模糊與多邊形形狀的 Compose 1.13，以及 Material 3 1.5.0。",
+      "url": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "不用 StateFlow 了嗎？認識全新的 Compose AppState API",
+      "summary": "Philipp Lackner 探討如何用新的 Compose AppState API 取代 StateFlow 來管理 UI 狀態。",
+      "url": "https://www.youtube.com/watch?v=i4PPrVAd0DI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin Toolchain 與 Multiplatform 實現你的應用程式構想",
+      "summary": "Kotlin by JetBrains 示範如何使用 Kotlin Toolchain 與 Kotlin Multiplatform 建置跨平台應用程式。",
+      "url": "https://www.youtube.com/watch?v=zsnSF5vqFr8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 與 KMP 有了新的狀態管理模式，我為什麼會採用？",
+      "summary": "Philipp Lackner 介紹 Jetpack Compose 新的 AppState API，說明如何在無須 RxJava 或 Flow 的情況下管理狀態。",
+      "url": "https://www.youtube.com/watch?v=b181Ay1DDg0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Coroutines：4 小時完整課程",
+      "summary": "Kotlin by JetBrains 在這門免費的 4 小時課程中，介紹如何用協同程式建置高效率的並行系統。",
+      "url": "https://www.youtube.com/watch?v=2kkvXR-J45E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "打造 ReelRoom：使用 Gemini 4 Neon、支援 1M token 的 Android 影片編輯器",
+      "summary": "Android Developers 示範由 Gemini 4 Neon 驅動的 Android 影片編輯器 ReelRoom，能將約 1K 個影片片段載入同一個上下文視窗。",
+      "url": "https://www.youtube.com/watch?v=zW-bDDKycmU",
+      "sponsored": false
+    }
+  ]
+}

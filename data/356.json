@@ -1,0 +1,168 @@
+{
+  "number": 356,
+  "date": "2019-04-07",
+  "href": "/issues/issue-356",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "把 Tools Attributes 加入開發工具箱",
+      "summary": "Eric Maxwell 指出，對於採用 Data Binding、RecyclerView，或使用 Navigation Drawer、Bottom Navigation View 等頂層導覽方式的應用程式，Android Tools Attributes 是良好設計的重要一環。",
+      "url": "https://www.bignerdranch.com/blog/adding-tools-attributes-to-your-toolbox/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Q 來救援！",
+      "summary": "Wojciech Dziemianczyk 深入介紹 Android Q 新增的 RoleManager。",
+      "url": "https://proandroiddev.com/android-q-to-the-res-q-9a88733aedda",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 行內類別",
+      "summary": "Simon Wirtz 說明 Kotlin 行內類別的運作方式，以及適合使用的時機。",
+      "url": "https://kotlinexpertise.com/kotlin-inline-classes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Hired 找到下一份 Android 工作",
+      "summary": "Hired 是排名第 1 的 Android 開發者求職平台。我們用先進技術為你媒合全球最具創新力的公司。只要建立 1 份履歷，就能在 Hired 探索數千個工作機會，讓求職更簡單。",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在自訂 View 中使用物理動畫",
+      "summary": "Rebecca Franks 示範如何在自訂 View 中運用物理動畫，讓應用程式裡的動態效果更自然。",
+      "url": "https://medium.com/over-engineering/android-using-physics-based-animations-in-custom-views-springanimation-5c3a70c0dd0d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 輔助注入",
+      "summary": "Fred Porciúncula 簡明介紹可搭配 Dagger 2 使用的 AssistedInject 函式庫，並以範例說明其運作方式。",
+      "url": "https://proandroiddev.com/dagger-assisted-injection-2002885b3cba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "模組化實例",
+      "summary": "前幾篇釐清了多模組應用程式的架構設計，這次 Jeroen Mols 以實際案例深入說明。",
+      "url": "https://jeroenmols.com/blog/2019/04/02/modularizationexample/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "管理巢狀協程作用域中的例外",
+      "summary": "協程作用域可將多個協程分組並管理其生命週期。Fabio Collini 說明使用巢狀作用域時，處理例外有哪些細節要留意。",
+      "url": "https://proandroiddev.com/managing-exceptions-in-nested-coroutine-scopes-9f23fd85e61",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "語系變更與 AndroidViewModel 反模式",
+      "summary": "Jose Alcérreca 指出，若透過 ViewModel 對外提供來自資源的資料，就得考量 ViewModel 物件會忽略語系切換等設定變更。",
+      "url": "https://medium.com/androiddevelopers/locale-changes-and-the-androidviewmodel-antipattern-84eb677660d9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "更好地管理 Gradle 建置指令稿",
+      "summary": "Birju Vachhani 示範如何用 Kotlin DSL 整理 Gradle 指令稿。",
+      "url": "https://medium.com/simform-engineering/a-better-way-to-manage-gradle-build-script-784586e8e560",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "調整原始碼以最佳化位元組碼",
+      "summary": "Jake Wharton 延續〈產生程式碼的經濟學〉的觀點，探討為何花時間最佳化產生的程式碼，比在手寫程式碼上做相同的最佳化更值得。",
+      "url": "https://jakewharton.com/optimizing-bytecode-by-manipulating-source-code/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Muselee 16：Q 的網路連線，第 1 部分",
+      "summary": "Mark Allison 探討如何因應 Android Q 淘汰部分 API，以及該如何偵測網路連線狀態。",
+      "url": "https://blog.stylingandroid.com/muselee-q-connectivity-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Mobbin：最新行動介面設計模式",
+      "summary": "Mobbin 從設計出色的應用程式中，精選並收錄最新的行動介面設計模式。",
+      "url": "https://mobbin.design/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "BabylonHealth 資深 Android 工程師",
+      "summary": "我們正招募數名 Android 工程師加入現有的 17 人團隊，讓全世界每個人都能取得負擔得起的醫療服務。團隊採用 MVI 搭配 Clean Architecture，50% 的程式碼使用 Kotlin，重視每項實作的品質。",
+      "url": "https://jobs.lever.co/babylonhealth/29884d44-ff18-41b8-ac38-4ad66a59f585",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Over Android 工程師 🎨 💚 🌈",
+      "summary": "加入我們，幫助數百萬人發揮創意。團隊有許多功能等著開發，包括影片剪輯、濾鏡、混合模式與協作工具。如果這份工作適合你，歡迎聯絡我們，讓我們多認識你！",
+      "url": "https://madewithover.com/work-at-over/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MaterialBanner",
+      "summary": "實作 Material Design 橫幅元件的函式庫。",
+      "url": "https://github.com/sergivonavi/MaterialBanner",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pulkovo",
+      "summary": "方便 Kotlin 開發者測量方法、程式碼區塊與 RxJava 呼叫鏈執行時間的函式庫。",
+      "url": "https://github.com/vanatka/pulkovo",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Q Beta 2 更新",
+      "summary": "Google 發布 Android Q Beta 2 與更新版開發者 SDK，包含 Android Q 最新的錯誤修正、效能最佳化、API 更新及 2019 年 4 月安全性修補程式。",
+      "url": "https://android-developers.googleblog.com/2019/04/android-q-beta-2-update.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Q 意見調查：Scoped Storage",
+      "summary": "向 Google 分享你對 Android Q 隱私功能 Scoped Storage 的看法。問卷共有 7 道簡短問題，只需幾分鐘即可完成。",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhhKVRKp1a7lj5XsQJ6rN9HyJ8d9WGPcdGwmTibWfhPUmj_g/viewform?vc=0&c=0&w=1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ML Kit 拓展至自然語言處理（NLP）",
+      "summary": "Google 宣布 ML Kit 推出兩項新功能：Language Identification 與 Smart Reply。",
+      "url": "https://android-developers.googleblog.com/2019/04/ml-kit-expands-into-nlp-with-language.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "《Effective Java》第 20 條：優先使用介面而非抽象類別",
+      "summary": "Donn 在本集探討 Joshua Bloch 所著《Effective Java》第三版的第 20 條建議。",
+      "url": "https://fragmentedpodcast.com/episodes/157/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Q Beta 2 發布",
+      "summary": "Dan Galpin 整理 Android Q Beta 1 與 Beta 2 的多項變更，包括擴大支援摺疊裝置、加快分享面板速度並更新直接分享功能，以及支援 Vulkan 1.1 等高效能功能。",
+      "url": "https://www.youtube.com/watch?v=hvUH8ZHAq3A&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

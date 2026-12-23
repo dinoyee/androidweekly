@@ -1,0 +1,196 @@
+{
+  "number": 347,
+  "date": "2019-02-03",
+  "href": "/issues/issue-347",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 視覺品質檢查新工具",
+      "summary": "Wojciech Dziemianczyk 介紹新工具 Window 的首個版本。這款應用程式會在畫面上疊加尺規和格線，並顯示各個 View 在階層結構中的位置，藉此縮短視覺品質檢查所需的時間。",
+      "url": "https://medium.com/@wdziemia/a-new-tool-for-vqa-on-android-585e6f45ef40",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 強化 Retrofit",
+      "summary": "Warren Smith 分享一個 Kotlin 小技巧，讓 Retrofit 2 的呼叫方式更簡潔。",
+      "url": "https://blog.coinbase.com/supercharging-retrofit-with-kotlin-f01096ad8aa7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Sketch 設計稿轉成原生 Android 程式碼",
+      "summary": "Supernova 能將 Sketch 設計稿轉成簡潔、可上線的 Android 程式碼。匯入任一設計稿、加入動畫並設定導覽，就能產生運用 Constraint Layout、Data Bindings 等技術的 Java 或 Kotlin 程式碼，為下一個專案省下數十小時！",
+      "url": "https://supernova.io/?ref=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines 速查表",
+      "summary": "Marcin Moskala 先前發布了一份實用的 Kotlin 速查表，現在又推出了 Kotlin Coroutines 版。",
+      "url": "https://blog.kotlin-academy.com/kotlin-coroutines-cheat-sheet-8cf1e284dc35",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Hired 找到下一份 Android 工作",
+      "summary": "Hired 是排名第 1 的 Android 開發者求職平台，運用先進技術，為你媒合全球最具創新力的公司。建立 1 份個人檔案，就能在 Hired 探索數千個工作機會，簡化求職流程。",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Firebase 模擬伺服器",
+      "summary": "Rudy Sonetti 透過一個小範例示範如何用 Firebase Cloud Functions 模擬伺服器，縮短準備 UI 測試的時間。",
+      "url": "https://proandroiddev.com/mocking-a-server-with-firebase-3b4376ce3596",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Java 與 Kotlin 的同步及執行緒安全技巧",
+      "summary": "Adib Faramarzi 透過互動範例，解說 Java 與 Kotlin 中多種同步、鎖定及確保執行緒安全的做法。",
+      "url": "https://proandroiddev.com/synchronization-and-thread-safety-techniques-in-java-and-kotlin-f63506370e6d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Synthetics 的利弊",
+      "summary": "Josh Feinberg 討論 kotlinx.android.synthetic 的優缺點，也探討有哪些替代做法可能更好一些。",
+      "url": "https://medium.com/@joshfein/the-argument-over-kotlin-synthetics-735305dd4ed0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cloud Build 實用做法：遞增建置編號",
+      "summary": "Google Cloud Build 會隨機指派唯一識別碼。Ryan Harter 示範如何改用依序遞增的編號，這些編號也可作為 .apk 的版本號碼。",
+      "url": "https://ryanharter.com/blog/cloud-build-recipes-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play Store 開放上架 Progressive Web Apps",
+      "summary": "Maximiliano Firtman 介紹 Android 版 Chrome 72 新增的 Trusted Web Activity 功能。這項眾所期待的功能讓開發者能在 Google Play Store 發行 PWA。",
+      "url": "https://medium.com/@firt/google-play-store-now-open-for-progressive-web-apps-ec6f3c6ff3cc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "導覽抽屜的現況",
+      "summary": "導覽抽屜似乎終於逐漸退居幕後，但在特定情境下，或用作次要導覽時，仍是可行的選擇。Juhani Lehtimäki 探討幾個適用案例。",
+      "url": "https://androiduipatterns.com/state-of-the-navigation-drawer-1d2c8253de2a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android ConstraintLayout 入門教學",
+      "summary": "Fuad Kamal 帶你用 ConstraintLayout 從零打造登入畫面，學習建立 Android View 的基本技巧。",
+      "url": "https://www.raywenderlich.com/9193-constraintlayout-tutorial-for-android-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遷移至 Kotlin Android Extensions",
+      "summary": "Moyinoluwa Adeyemi 最近已全面從 ButterKnife 遷移至 Kotlin Android Extensions，本文介紹她在遷移過程中遇到的常見使用情境。",
+      "url": "https://tech.offgrid-electric.com/migrating-to-kotlin-android-extensions-3af7086a1285",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "理解非同步作業的 CPU 與 I/O 瓶頸",
+      "summary": "Erik Hellman 解釋受 I/O 限制與受 CPU 限制的作業有何不同，以及為什麼開發用戶端應用程式時需要了解這些差異。",
+      "url": "https://hellsoft.se/https-hellsoft-se-understanding-cpu-and-io-bound-for-asynchronous-operations-6511c70a5685",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 團隊／技術主管 ☕ 💻 💚",
+      "summary": "來和 Google Developer Expert 一起工作！我們喜歡學習新事物，也透過部落格與研討會演講分享所學。團隊使用 100% Kotlin，採用 Coroutines 與反應式設計模式，遵循 Android 最佳實務，福利也很優渥。😃",
+      "url": "http://bit.ly/c1-R62593-4",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Lyft 徵 Android 工程師",
+      "summary": "對應用程式開發充滿熱情，想在 Lyft 進一步磨練技術嗎？我們打造數百萬人使用的應用程式，也為自己的作品感到自豪。我們重視優良的開發實務、精心設計的程式碼架構，團隊的運作方式也以快速發布為核心。",
+      "url": "https://boards.greenhouse.io/lyft/jobs/4015202002?gh_jid=4015202002",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Thumby",
+      "summary": "Android 影片縮圖選擇器。",
+      "url": "https://github.com/bufferapp/Thumby",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "swagger-gradle-codegen",
+      "summary": "可根據 Swagger 產生網路程式碼的 Gradle 外掛。",
+      "url": "https://github.com/Yelp/swagger-gradle-codegen",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ExpandableHintText",
+      "summary": "一款美觀的 Android EditText。",
+      "url": "https://github.com/thomhurst/ExpandableHintText",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "santa-tracker-android",
+      "summary": "Android 版 Google Santa Tracker 兼具教育與娛樂性，每年 12 月佳節都為全球數百萬名孩子和童心未泯的大人帶來歡樂。",
+      "url": "https://github.com/google/santa-tracker-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dagger-reflect",
+      "summary": "Jake Wharton 以反射機制實作的 Dagger 依賴注入函式庫。",
+      "url": "https://github.com/JakeWharton/dagger-reflect",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 版 Santa Tracker 2018 原始碼",
+      "summary": "Google 已公開 Android 版 Santa Tracker 2018 的原始碼，包含 17 款小遊戲、聖誕老人追蹤功能、Wear 應用程式等！",
+      "url": "https://android-developers.googleblog.com/2019/01/google-releases-source-code-of-santa.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Cloud Firestore 正式推出，新增更低價的方案與服務地區等更新",
+      "summary": "Cloud Firestore 是 Firebase 為行動與網頁應用程式提供的雲端 NoSQL 資料庫，現已結束 beta 測試，正式全面開放使用。",
+      "url": "https://firebase.googleblog.com/2019/01/cloud-firestore-in-general-availability.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 TensorFlow 在行動裝置上實作機器學習",
+      "summary": "Margaret Maynard-Reid 介紹深度學習、TensorFlow 與 TensorFlow Lite，並說明如何用預先訓練的 ConvNets 進行遷移學習，以及如何從零訓練模型並部署到 Android 上執行推論。",
+      "url": "https://www.youtube.com/watch?v=fBAEM8lyA6c&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 開發人員選項：模擬螢幕缺口",
+      "summary": "Nate Ebel 在影片中介紹如何透過 Android 開發人員選項模擬螢幕缺口，讓你更容易測試應用程式對螢幕缺口的支援。",
+      "url": "https://www.youtube.com/watch?v=Q-WqZE-xcLA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Droidcon Boston，2019 年 4 月 8–9 日",
+      "summary": "Droidcon Boston 回來了！2019 年 4 月 8–9 日，加入活躍的新英格蘭 Android 社群，與來自全球的 30+ 位講者一起深入探討技術，活動為期兩天。想參加嗎？購票時輸入 ANDROID-WEEKLY-10-OFF 即可折抵 10%。",
+      "url": "https://www.eventbrite.com/e/droidcon-boston-2019-tickets-51797973132?discount=ANDROID-WEEKLY-10-OFF",
+      "sponsored": false
+    }
+  ]
+}

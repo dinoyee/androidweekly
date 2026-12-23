@@ -1,0 +1,91 @@
+{
+  "number": 55,
+  "date": "2013-03-10",
+  "href": "/issues/issue-55",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Dalvik 中自訂類別載入方式",
+      "summary": "想深入了解如何在 Dalvik VM 上自訂類別載入方式，可以參考 Android 開發者官方部落格的這篇文章。",
+      "url": "http://android-developers.blogspot.de/2011/07/custom-class-loading-in-dalvik.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 版 Facebook 的 Dalvik 修補程式",
+      "summary": "Facebook 工程部落格分享了一項很有意思的挑戰：為了讓龐大的程式碼庫在 Android 2.2 上運作，團隊得自訂類別載入方式。這項工程大膽到近乎瘋狂，值得一讀。",
+      "url": "https://www.facebook.com/notes/facebook-engineering/under-the-hood-dalvik-patch-for-facebook-for-android/10151345597798920",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓使用者從系統設定調整應用程式的數據用量偏好",
+      "summary": "Gabriele Mariotti 簡要說明如何讓使用者從系統設定開啟應用程式的數據用量偏好設定。",
+      "url": "http://gmariotti.blogspot.de/2013/02/making-your-applications-data-usage.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "版面配置內的通知",
+      "summary": "Cyril Mottier 發布了 Prixing 開發紀實第 4 篇，介紹如何在版面配置內顯示通知。",
+      "url": "http://android.cyrilmottier.com/?p=773",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 4.2 原生支援 RTL",
+      "summary": "Android 4.1 已完整原生支援由右至左（RTL）的版面配置。",
+      "url": "http://android-developers.blogspot.de/2013/03/native-rtl-support-in-android-42.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tatrick DevCup 2013",
+      "title": "The Tatrick Android Developer Cup",
+      "summary": "Tactrick Android Developer Cup 向才思敏捷的 Android 開發者下戰帖。來證明你是最出色的應用程式開發者！",
+      "url": "http://devcup.tactrick.com?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Spotify Android 平台軟體工程師",
+      "summary": "你也希望從 UI 到後端，跨越整個技術堆疊反覆改進一項功能，能像散步一樣輕鬆嗎？你喜歡 Android 嗎？想和我們一起構思、設計能實現這個願景的基礎架構嗎？來聊聊吧！",
+      "url": "https://www.spotify.com/se/jobs/view/oRh7WfwV?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Spotify Android 功能開發人員",
+      "summary": "我們想大幅改善人們與音樂的關係，打造 Android 上最受喜愛的音樂服務。我們從整體思考，透過指標、A/B 測試、訪談等方式驗證並調整想法。有興趣嗎？",
+      "url": "https://www.spotify.com/se/jobs/vacancies?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Butterknife",
+      "summary": "Jake Wharton 開發的 Butter Knife 是一套 View「注入」函式庫，透過註解處理產生程式碼，直接將 View 指派給對應欄位。",
+      "url": "https://github.com/JakeWharton/butterknife",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Quality-Tools-for-Android",
+      "summary": "Quality Tools for Android 包含 Android 範例應用程式與測試，將用於多個專案，以提升 Android 平台的品質。",
+      "url": "https://github.com/stephanenicolas/Quality-Tools-for-Android",
+      "sponsored": false
+    },
+    {
+      "section": "Screencasts",
+      "title": "DevBytes: RequestDuringLayout",
+      "summary": "DevBytes 推出了一小系列 Android 開發教學短片。",
+      "url": "http://watchlaterapp.com/Covm",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "number": 598,
+  "date": "2023-11-26",
+  "href": "/issues/issue-598",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Preparing for Network Failures this Holiday Season",
+      "summary": "Jesse Wilson discusses why you should make your API idempotent.",
+      "url": "https://publicobject.com/2023/11/20/idempotent-apis/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "If Mystikal wrote a song for Bug Shake by Embrace",
+      "summary": "Shake your app, report it fast / Shake your app, show me what you’re working with! Perfect your app pre-launch with free bug and crash reporting from Embrace. Beta testers report issues with just a quick shake of their device. You see full technical context - watch yourself!",
+      "url": "https://embrace.io/product/bug-shake-reporting/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-11-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gestures in Jetpack compose — All you need to know — Part 2",
+      "summary": "Radhika provides an in-depth guide to Jetpack Compose gesture handling.",
+      "url": "https://blog.canopas.com/gestures-in-jetpack-compose-all-you-need-to-know-part-2-61da0c2bab6f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Have You Truly Used Generics? Understanding Kotlin’s Powerful Type System",
+      "summary": "Nirbhay Pherwani goes beyond the basics with a practical and amusing journey through Kotlin’s generics.",
+      "url": "https://levelup.gitconnected.com/have-you-truly-used-generics-understanding-kotlins-powerful-type-system-25bed1141a31",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What are inline value classes in Kotlin and when you should use them",
+      "summary": "Alex Forrester examines inline value classes in Kotlin.",
+      "url": "https://blog.kotlin-academy.com/what-are-inline-value-classes-in-kotlin-and-when-you-should-use-them-7e1ff4d666f0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Elegant Event Handling in Kotlin — A Refactoring Walkthrough",
+      "summary": "Sven Nähler embarks on an adventure to revamp Kotlin code handling diverse events. All this enhances performance and style, making the code sleeker, more maintainable, and a joy to work with.",
+      "url": "https://proandroiddev.com/elegant-event-handling-in-kotlin-a-refactoring-walkthrough-1289590c3925",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModel: Events as State are an Antipattern",
+      "summary": "Nek.12 expands on a comment about handling one-off events fired from a view model.",
+      "url": "https://proandroiddev.com/viewmodel-events-as-state-are-an-antipattern-35ff4fbc6fb6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Emoji error! Using the latest Compose with compileSDK < 34",
+      "summary": "Want to use the latest versions of Compose, but your app compileSdk is falling behind? Paul Blundell shows how to work around a compile issue.",
+      "url": "https://blog.blundellapps.co.uk/emoji-error-using-the-latest-compose-with-compilesdk-34/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Oh no, another type safe Compose Navigation library for Android",
+      "summary": "FunkyMuse introduces a new type-safe navigation library for Jetpack Compose.",
+      "url": "https://funkymuse.dev/posts/nav-type-safe/#until-next-time",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reactive Programming in Kotlin - StateFlow",
+      "summary": "Donovan LaDuke continues the series, examining the final Flow type: StateFlow, which is a child of SharedFlow.",
+      "url": "https://dladukedev.com/articles/021_kotlin_stateflows/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Women Developer Academy Europe 2023 - My Experience",
+      "summary": "Eevis Panula shares her experiences with the Women Developer Academy Europe program.",
+      "url": "https://eevis.codes/blog/2023-11-24/women-developer-academy-europe-2023-my-experience/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Components for Android TV using Jetpack Compose",
+      "summary": "Joe Birch takes a look at some alternative composables designed specifically for Android TV apps, and why we should be using these over the already available variants.",
+      "url": "https://joebirch.co/android/material-components-for-android-tv-using-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why is Kotlin’s Tail Wagging? It Found a Smarter Way to Loop Around!",
+      "summary": "Nirbhay Pherwani explores tail recursion in Kotlin, with practical insights through real-world examples.",
+      "url": "https://levelup.gitconnected.com/why-is-kotlins-tail-wagging-it-found-a-smarter-way-to-loop-around-2e72c69f885a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Become a Koin Community Lead",
+      "summary": "The Koin developers are actively seeking enthusiastic and knowledgeable Koin enthusiasts who are dedicated to fostering the growth and widespread adoption of Koin. To become a Koin Community Lead, you should check out this article.",
+      "url": "https://blog.cloud-inject.io/koin-champions-program",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "foSho",
+      "summary": "Type-safe navigation library for Jetpack Compose",
+      "url": "https://github.com/FunkyMuse/foSho",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "assertk-lint",
+      "summary": "Lint checks for assertk users",
+      "url": "https://github.com/jzbrooks/assertk-lint",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Release Kotlin 1.9.21",
+      "summary": "Kotlin 1.9.21 is out! This update addresses a variety of issues, including regression problems, as well as a fix for Kotlin Multiplatform libraries. Additionally, Kotlin 1.9.21 introduces kapt compatibility with JDK21.",
+      "url": "https://github.com/JetBrains/kotlin/releases/tag/v1.9.21",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The State of Kotlin Multiplatform",
+      "summary": "Svetlana Isakova and Márton Braun discuss how KMP works, how to apply its flexibility to your diverse projects, and how to get the most out of it.",
+      "url": "https://www.youtube.com/watch?v=bz4cQeaXmsI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Migrate an Android Project to Kotlin Multiplatform (KMP)",
+      "summary": "Philipp Lackner shows how you can take an existing native Android project in Android Studio and migrate it to Kotlin Multiplatform, so you can use the app on iOS as well.",
+      "url": "https://www.youtube.com/watch?v=vb-Pt8SdfEE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build Apps for iOS and Android With Shared Logic and Native UIs",
+      "summary": "Learn about what's involved in configuring your development environment, creating a Multiplatform Mobile project, and progressing to a more elaborate project that shares the data and networking layers.",
+      "url": "https://www.youtube.com/watch?v=zE2LIAUisRI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Room Database - Transactions!",
+      "summary": "Charfaoui Younes teaches how to simplify the usage of transactions with The Room database.",
+      "url": "https://www.youtube.com/watch?v=ZRo2D05jeI0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "A Team of 20 to Publish an App?! - THIS New Google Play Policy Change is CRAZY",
+      "summary": "Philipp Lackner shares what the new Google Play policy is about and why it may be concerning to smaller developers.",
+      "url": "https://www.youtube.com/watch?v=bzhmgkuR0dU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The biggest news from Firebase Demo Day 2023",
+      "summary": "The top six biggest announcements from Firebase Demo Day, including Duet AI in Firebase, AI-powered automated app testing, Firebase Hosting’s integration with Project IDX, and more!",
+      "url": "https://www.youtube.com/watch?v=zFHp6uj3aJ0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Full Guide to Shared Element Transition Animation with Jetpack Compose",
+      "summary": "Learn about shared element transition animations in Android with Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=e_lioXeZV8o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Exploring Molecule and Beyond with Jake Wharton",
+      "summary": "Ever wondered about Molecule in Jetpack Compose? This latest chat with Jake Wharton has you covered!",
+      "url": "https://www.youtube.com/watch?v=O70beCWbSCY",
+      "sponsored": false
+    }
+  ]
+}

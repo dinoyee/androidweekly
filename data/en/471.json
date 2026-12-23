@@ -1,0 +1,252 @@
+{
+  "number": 471,
+  "date": "2021-06-20",
+  "href": "/issues/issue-471",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a Pride Rainbow Easter Egg into our Android App",
+      "summary": "Rebecca Franks shows an example of how to add a delightful easter egg (or a hidden special feature) to your app.",
+      "url": "https://riggaroo.dev/building-a-pride-rainbow-easter-egg-into-the-over-android-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migration to compose",
+      "summary": "hongbeom compares how XML layouts can be rewritten in Compose UI.",
+      "url": "https://proandroiddev.com/migration-to-compose-c6eb63f187f9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "tru.ID SubscriberCheck: A New SMS 2FA Alternative",
+      "summary": "Learn how to embed tru.ID SubscriberCheck into your application as a simpler, stronger alternative to SMS 2FA. You'll verify a mobile number and check for SIM swap fraud at the same time.",
+      "url": "https://developer.tru.id/tutorials/android-sim-card-mobile-auth?utm_source=android_weekly&utm_medium=newsletter&utm_campaign=20210523",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "About DI Frameworks",
+      "summary": "This article mentions some of the options we have to introduce a DI framework in a Kotlin Android project, as well as Mihaly Nagy's personal preference on the subject.",
+      "url": "https://codetwister.medium.com/about-di-frameworks-b617281421e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OWASP Top 10: Why it Matters for Developers",
+      "summary": "The OWASP Mobile Top 10 is a trusted and powerful resource for developers to learn how to defend against mobile application attacks. Learn more about the security techniques you need in order to protect your app today!",
+      "url": "https://www.guardsquare.com/owasp-mobile-top-10-and-why-it-matters-for-app-developers?utm_source=newsletter&utm_medium=paid-social&utm_campaign=newsletter&utm_term=androidweekly&utm_content=owasp",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building assertions with Strikt",
+      "summary": "Jarosław Michalik writes about Strikt, an assertion library built for Kotlin with API which allows building multi assertions and gives us readable assertion errors.",
+      "url": "https://kotlintesting.com/building-assertions-with-strikt/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App Actions",
+      "summary": "This tutorial by Anshdeep Singh teaches you how to implement App Actions for your app so users can interact with your app directly through Google Assistant.",
+      "url": "https://www.raywenderlich.com/21636122-app-actions-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KSP: Fact or kapt?",
+      "summary": "David Rawson takes a look at fast and ergonomic annotation processors for Kotlin using KSP (Kotlin Symbol Processor).",
+      "url": "https://proandroiddev.com/ksp-fact-or-kapt-7c7e9218c575",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Easier object detection on mobile with TensorFlow Lite",
+      "summary": "In this blog post, Khanh LeViet shows you how to leverage the latest offerings from TensorFlow Lite to build a state-of-the-art mobile object detector using your own domain data.",
+      "url": "https://blog.tensorflow.org/2021/06/easier-object-detection-on-mobile-with-tf-lite.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build sophisticated search features with AppSearch",
+      "summary": "Google introduces AppSearch in Jetpack, now available in Alpha. AppSearch is an on-device search library that provides high performance and feature-rich full-text search functionality.",
+      "url": "https://android-developers.googleblog.com/2021/06/sophisticated-search-with-appsearch-in-jetpack.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation: Multiple back stacks",
+      "summary": "In this article, Murat Yener takes a look at a highly requested feature, multiple back stack support for Navigation.",
+      "url": "https://medium.com/androiddevelopers/navigation-multiple-back-stacks-6c67ba41952f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Better physical stories with Google’s Nearby APIs",
+      "summary": "Isai Damier examines the Nearby APIs for developers who want to augment the experience of their end-users by incorporating physical proximity into their stories.",
+      "url": "https://medium.com/androiddevelopers/better-physical-stories-with-googles-nearby-apis-280be707bbf9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Announcing requireKTX",
+      "summary": "Márton Braun announces a simple, new library that's a collection of small utility functions to make it easier to deal with some otherwise nullable APIs on Android.",
+      "url": "https://zsmb.co/announcing-requirektx/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose: List / Detail - Testing part 2",
+      "summary": "Mark Allison continues his series on Compose UI, creating tests for the behaviors of the two distinct UI patterns.",
+      "url": "https://blog.stylingandroid.com/compose-list-detail-testing-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advanced Kotlin Collection Functionality",
+      "summary": "Sebastian Aigner teaches about advanced functions that we can use to work with and manipulate all kinds of Kotlin collections!",
+      "url": "https://dev.to/kotlin/advanced-kotlin-collection-functionality-5e90",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A crash course in classpaths: Run!",
+      "summary": "In this post, Tony Robalik take this a step further and looks at the classpaths involved in compiling and running our applications themselves.",
+      "url": "https://dev.to/autonomousapps/a-crash-course-in-classpaths-run-21go",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Plumbing data with derived state in Compose",
+      "summary": "Zach Klippenstein examines Jetpack Compose's powerful features for managing mutable state and observing state changes implicitly.",
+      "url": "https://dev.to/zachklipp/plumbing-data-with-derived-state-in-compose-53ka",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using the Kotlin standard library from Java",
+      "summary": "Danny Preussler shows that it's possible to integrate Kotlin's standard library functions into Java code in mixed-language projects.",
+      "url": "https://medium.com/google-developer-experts/using-the-kotlin-standard-library-in-java-ea0766deac10",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "Komoot is and app that lets you find, plan, and share outdoors adventures. You’ll team up with 4 world class Android engineers and take over full responsibility for the app.You’ll develop diverse features for navigation, routing, social interaction and content visualization.",
+      "url": "https://www.komoot.com/jobs/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TimeRangePicker",
+      "summary": "A customizable, easy-to-use, and functional circular time range picker library for Android. Use this library to mimic Apple's iOS or Samsung's bedtime picker.",
+      "url": "https://github.com/Droppers/TimeRangePicker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "strikt",
+      "summary": "An assertion library for Kotlin",
+      "url": "https://github.com/robfletcher/strikt",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KMP-NativeCoroutines",
+      "summary": "Library to use Kotlin Coroutines from Swift code in KMP apps",
+      "url": "https://github.com/rickclephas/KMP-NativeCoroutines",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "organicmaps",
+      "summary": "Organic Maps is a better fork of MAPS.ME, an Android & iOS offline maps app for travelers, tourists, hikers, and cyclists based on top of crowd-sourced OpenStreetMap data and curated with love by MAPS.ME founders.",
+      "url": "https://github.com/organicmaps/organicmaps",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "requireKTX",
+      "summary": "A collection of small utility functions to make it easier to deal with some otherwise nullable APIs on Android.",
+      "url": "https://github.com/zsmb13/requireKTX",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Take Part in Kotlin Heroes Coding Contest",
+      "summary": "Starting from June 22, you can polish your Kotlin skills and practice solving algorithmic problems in a dedicated practice round on the Codeforces platform. On June 29, the real challenge begins – take part in Kotlin Heroes: Episode 7, and compete to win prizes!",
+      "url": "https://blog.jetbrains.com/kotlin/2021/06/kotlin-heroes-episode-7/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Improve your app mileage with Android for Cars App library",
+      "summary": "Google announced Android for Cars App Library version 1.1 is in alpha, which brings the new features to developers.",
+      "url": "https://android-developers.googleblog.com/2021/06/improve-your-app-mileage-with-android.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Migrating to Compose: ComposeView",
+      "summary": "When migrating to Compose, it's likely that you won't be converting all of your app in one go. Joe Birch explains ComposeView, allowing you to use Composables directly inside of existing Android layouts.",
+      "url": "https://www.youtube.com/watch?v=BarlWza2QXY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What is new in Kotlin Multiplatform Mobile 2021",
+      "summary": "In this video, Ekaterina Petrova gives an overview of the main KMM ecosystem highlights since going alpha.",
+      "url": "https://www.youtube.com/watch?v=QJqLpTw3vwI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "From Side Project to Full Time with David Whittaker and Ross Manges",
+      "summary": "In this episode, Donn talks to David and Ross from Squeaky Dog Studios about building a business out of a side project.",
+      "url": "https://fragmentedpodcast.com/episodes/215/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose Layout",
+      "summary": "Nick and Romain are joined by Anastasia Soboleva, George Mount and Mihai Popa to talk about Compose’s layout system. They explain how the Compose layout model works and its benefits, introduce common layout composables, discuss how writing your own layout is far simpler than Views and how you can even animate layout.",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-167-jetpack-compose-layout",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigation: Multiple back stacks",
+      "summary": "In this episode, Murat Yener dives into a highly requested feature, multiple back stack support for Navigation.",
+      "url": "https://www.youtube.com/watch?v=Covu3fPA1nQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Apollo GraphQL with Martin Bonnin",
+      "summary": "Martin Bonnin, Android Engineer at Apollo GraphQL, tells us his experience with GraphQL, how he got involved with Apollo, and how it is to work full time on an OSS project.",
+      "url": "https://thebakery.dev/13/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Advanced Collection Operations",
+      "summary": "Sebastian Aigner teaches all about advanced collection functionality!",
+      "url": "https://www.youtube.com/watch?v=N4CpLxGJlq0",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "How to get hired at a remote company like Buffer, Jun 30, 2021",
+      "summary": "How to get hired at a remote company like Buffer? Chat with Buffer’s Senior Engineering Manager, Marcus Wermuth for inside advice & stories.",
+      "url": "https://www.eventbrite.com/e/remote-dev-live-tips-for-getting-hired-at-buffer-registration-159576773425?aff=eno",
+      "sponsored": false
+    }
+  ]
+}

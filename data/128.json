@@ -1,0 +1,147 @@
+{
+  "number": 128,
+  "date": "2014-11-16",
+  "href": "/issues/issue-128",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "將應用程式移植到 Android TV 與 Nexus Player",
+      "summary": "本文介紹如何將應用程式移植到 Android TV 裝置，也談到適用於整個 Android TV 平台的做法。",
+      "url": "http://ph0b.com/porting-android-app-android-tv-nexus-player/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "降低 Android 應用程式耗電量",
+      "summary": "這份簡報整理了 Android 開發者可以採取哪些做法，減少應用程式耗電。",
+      "url": "http://www.slideshare.net/MuratAydn3/battery-optimization-for-android-apps-devoxx14",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "新手入門：成為 Android 開發者",
+      "summary": "本文主要寫給剛從資訊科學相關科系畢業、考慮成為專職 Android 開發者的讀者，整理相關資訊與資源，讓你清楚了解未來的工作範圍。",
+      "url": "https://www.infinum.co/the-capsized-eight/articles/becoming-an-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material 系列第 3 篇",
+      "summary": "Mark Allison 延續 Material 應用程式系列，介紹如何設定文字樣式，也帶讀者認識 CardView。",
+      "url": "https://blog.stylingandroid.com/material-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上開發 Google Cast 傳送端應用程式",
+      "summary": "本文示範如何開發 Android 傳送端應用程式，將影片投放到接收端應用程式，再透過電視播放。完整範例程式碼可在 GitHub 取得。",
+      "url": "http://ptrprograms.blogspot.com/2014/11/building-android-google-cast-sender-app.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "安裝量達 2.5 Million 次後，Downloader for SoundCloud 謝幕",
+      "summary": "SoundCloud 更改服務條款後，客氣地請作者從 Play Store 下架這款 Android 應用程式。作者回顧從構想到成功的歷程，也已在 GitHub 開放原始碼。",
+      "url": "http://passy.svbtle.com/25-million-installs-later-rip-downloader-for-soundcloud",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Year class：Android 裝置分級系統",
+      "summary": "每月有超過 5 億人透過逾 10,000 種 Android 裝置機型使用 Facebook。Facebook 因而設計了一套有趣的裝置分級系統。",
+      "url": "https://code.facebook.com/posts/307478339448736/year-class-a-classification-system-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Expensify 徵 Android 開發者",
+      "summary": "我們打造了採用原生控制項的跨平台行動框架 YAPL。Android 版距離我們的標準還有一段差距，希望借重你的專長改善實作。我們已有超過 2M 名使用者，正招募 Android 開發者，協助我們擴大規模！",
+      "url": "http://we.are.expensify.com/why-work-here/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Trello 徵 Android 開發者",
+      "summary": "Trello 正在尋找優秀開發者，一起改進 Android 應用程式。Trello for Android 採全原生開發，minSdkVersion 為 15，並獲選為編輯精選。如果你熱愛 RxJava，也有開發高度互動應用程式的經驗，歡迎加入！",
+      "url": "https://trello.com/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Centralway 正招募有經驗的 Android 開發者，加入蘇黎世的 Numbrs 團隊，一起改變銀行業。如果你熱愛科技，也能在高強度、快速變動的環境中發揮所長，歡迎應徵。",
+      "url": "https://www.centralway.com/en/careers/o36GZfwy?utm_campaign=hr&utm_source=android-weekly&utm_medium=post&utm_content=android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Foursquare 正在尋找有經驗的 Android 工程師，協助設計架構、開發並管理 Foursquare 與 Swarm 兩款行動應用程式。你將加入步調明快的團隊，在競爭激烈的消費型定位服務市場持續改進產品。",
+      "url": "https://jobs.lever.co/foursquare/e352d75b-487b-4830-a6c5-1c881b81db46?lever-source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 軟體工程師",
+      "summary": "我們的團隊持續成長，成員協力負責手機與平板 Android 應用程式的完整開發流程，朝著讓每部行動裝置都能使用 Etsy 的長期目標邁進。這是位於紐約布魯克林的全職職缺。",
+      "url": "https://hire.jobvite.com/j?cj=otD9WfwV&s=Android_Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RoundedLetterView",
+      "summary": "這個 RoundedLetterView 可呈現類似 Android 5.0 聯絡人應用程式中的圓形字母圖示。",
+      "url": "https://github.com/pavlospt/RoundedLetterView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Tinybus",
+      "summary": "專為 Android 設計的輕量、簡易事件匯流排。",
+      "url": "https://github.com/beworker/tinybus",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-ObservableScrollView",
+      "summary": "這個 Android 函式庫可監聽可捲動 View 的捲動事件。",
+      "url": "https://github.com/ksoichiro/Android-ObservableScrollView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MathFu：為 C++ 遊戲開發者打造的幾何數學函式庫",
+      "summary": "Google 推出 MathFu 1.0，這是一款供 C++ 遊戲開發者使用的跨平台幾何數學函式庫，主要為遊戲設計，著重簡潔與效率。",
+      "url": "http://google.github.io/mathfu/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Asset Studio 啟動器圖示",
+      "summary": "Jeff Gilfelt 從 Android Asset Studio 建立分支，更新啟動器圖示產生器，加入更多 Material 風格的圖示。",
+      "url": "http://jgilfelt.github.io/AndroidAssetStudio/icons-launcher.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Papercraft：Material 設計與實作",
+      "summary": "為設計師與開發者深入介紹 Material 設計系統，從理解設計原則、將原則應用到自己的應用程式，到使用新的 Android-L API 實作。",
+      "url": "https://skillsmatter.com/skillscasts/5627-material-design#video",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Droidcon London 2014 的自訂版面配置演講",
+      "summary": "Lucas Rochas 在 Droidcon London 2014 的演講錄影，附投影片與部落格文章。",
+      "url": "https://plus.google.com/+LucasRocha/posts/fX6Xi8K9wgZ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "軟體開發最佳實務",
+      "summary": "Chet Haase 分享他在 Big Android BBQ 5 對軟體開發最佳實務的見解。",
+      "url": "https://www.youtube.com/watch?v=1cXquTPBpWo&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

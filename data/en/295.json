@@ -1,0 +1,217 @@
+{
+  "number": 295,
+  "date": "2018-02-04",
+  "href": "/issues/issue-295",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Polishing UI: Android StateListAnimator",
+      "summary": "In this post, Mert Şimşek shows how to add some polish with StateListAnimator and show you step by step how I achieved it.",
+      "url": "https://android.jlelse.eu/polishing-ui-android-statelistanimator-7b74a06b85a5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Developing Android Studio plugins with Gradle",
+      "summary": "If you ever wanted to create an Android Studio plugin and didn’t know how to get started, this article by Mihaly Nagy gives you the basic building blocks.",
+      "url": "https://medium.com/groupon-eng/developing-android-studio-plugins-with-gradle-7597d8825d76",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modeling ViewModel States Using Kotlin’s Sealed Classes",
+      "summary": "Kotlin Sealed Classes are useful when modeling state’s within various app workflows. Nate Ebel leveraged this to simplify a few different use cases and wanted to share what he found.",
+      "url": "https://engineering.udacity.com/modeling-viewmodel-states-using-kotlins-sealed-classes-a5d415ed87a7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing in-app purchases on Android",
+      "summary": "Sebastiano Gottardo focuses in on how to test the in-app products in your app.",
+      "url": "https://medium.com/bleeding-edge/testing-in-app-purchases-on-android-a6de74f78878",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Context is The Key To Engage Your Users",
+      "summary": "Game notification at work? E-commerce discounts at the gym? This makes no sense. In Loco Engage leverages location to understand user context and empower App Owners to deliver the message at the right moment. Start for free.",
+      "url": "http://www.inlocoengage.com/push?utm_source=androidweekly&utm_medium=email&utm_campaign=push&utm_content=context",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "An Introduction to Kotlin Multiplatform Projects",
+      "summary": "In this blog post the Novoda team deep dive into JetBrains multiplatform projects feature, why you should consider using it and how you can do so to level up your product development.",
+      "url": "https://www.novoda.com/blog/introduction-to-kotlin-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RecyclerView Animations – Add & Remove Items",
+      "summary": "In this short series, Mark Allison takes a look at the right way to modify the contents of a RecyclerView.Adapter in order to get built-in animations for free.",
+      "url": "https://blog.stylingandroid.com/recyclerview-animations-add-remove-items/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Basic Android Encryption Do’s and Don’ts",
+      "summary": "This article is a collection of things Vincent Huang found useful to know while building an encryption layer within an Android app.",
+      "url": "https://medium.com/@tiensinodev/basic-android-encryption-dos-and-don-ts-7bc2cd3335ff",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing Android UI with Pleasure",
+      "summary": "This article from Jovche Mitrejchevski is focused mainly on UI tests in an Android application using Espresso.",
+      "url": "https://proandroiddev.com/testing-android-ui-with-pleasure-e7d795308821",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How we migrated from RxJava1 to RxJava2",
+      "summary": "To start 2018 on a good note, Nicolas Bridoux decided to take some time to finally do the migration from RxJava1 to RxJava2 in an Android app.",
+      "url": "https://medium.com/lifesum-healthy-living-simplified/how-we-migrated-from-rxjava1-to-rxjava2-bcf0c9eb1a6f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Move content to side in Drawer Layout Android - TheTechnoCafe",
+      "summary": "Have you noticed how some android applications move the content inward when you open the navigation drawer? In this tutorial, Gurleen Sethi shows you exactly how you can achieve the same effect.",
+      "url": "http://thetechnocafe.com/slide-content-to-side-in-drawer-layout-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava Flowables - What, when and how to use it?",
+      "summary": "Aanand Shekhar Roy takes a look at another important part of RxJava: Flowables.",
+      "url": "http://www.aanandshekharroy.com/articles/2018-01/rxjava-flowables",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Service Locator pattern in Android",
+      "summary": "Daniel Novak shows how a Service Locator is a very simple pattern which can be implemented in few lines of code and be a viable alternative or complement to DI frameworks like Dagger.",
+      "url": "https://medium.com/inloop/service-locator-pattern-in-android-af3830924c69",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava Schedulers — What, when and how to use it?",
+      "summary": "In this post, Aanand Shekhar Roy demonstrates the types of schedulers in RxJava and when to use the different types.",
+      "url": "https://android.jlelse.eu/rxjava-schedulers-what-when-and-how-to-use-it-6cfc27293add",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building an Android Thin-Client at OkCupid",
+      "summary": "Brandon John-Freso shows you a top-level walk-through of how he built a complex feature to demonstrate a few design patterns that you can employ in your own app to create remotely configurable layouts and behavior on-the-fly.",
+      "url": "https://tech.okcupid.com/engineering-an-android-thin-client/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reactive Architecture — Deep Dive",
+      "summary": "This is a continuation of Dan Leonardis' previous article on reactive architecture; where this time he talks specifically about the building blocks of code.",
+      "url": "https://android.jlelse.eu/reactive-architecture-deep-dive-90cbc1f2dfcb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Parcelable in Kotlin? Here comes Parcelize",
+      "summary": "In this fifth article, Joao Alves shows how we can have our Kotlin data classes implementing the Parcelable interface.",
+      "url": "https://proandroiddev.com/parcelable-in-kotlin-here-comes-parcelize-b998d5a5fcac",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Custom attributes using BindingAdapters in Kotlin",
+      "summary": "Fabio Collini shows how custom expressions in data binding, combined with Kotlin, are very powerful and can be used to simplify layouts and to avoid complex binding expressions.",
+      "url": "https://proandroiddev.com/custom-attributes-using-bindingadapters-in-kotlin-971ef8fcc259",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "We’re looking for experienced Android developers to help us build the world’s fastest growing online supermarket. Our app boasts a 4.4 star review in Google Play. Join us and help us make it even better!",
+      "url": "http://grnh.se/opvub61",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer @ Scoop",
+      "summary": "Scoop brings co-workers and neighbors together into a smooth carpooling experience. Built around solid engineering principles and standard tools like RxJava and Retrofit, our app needs talented Android engineers to tackle exciting features while we power through rapid growth.",
+      "url": "https://www.takescoop.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer, Retail",
+      "summary": "If you’d like to be in on the ground floor of our newest mobile client experience, join us as an Android engineer. We’ve received substantial interest from Retailers who want to see us expand in that direction, and we’re in need of someone to create and help drive Square for Retail on Android.",
+      "url": "https://jobs.smartrecruiters.com/Square/743999665435769-android-engineer-retail",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Yelp connects consumers with great local businesses. We’re looking for senior Android engineers to support our Android developer community and drive long-term technical initiatives.",
+      "url": "https://jobs.lever.co/yelp/7732ce3c-54f1-455d-881d-01b81093b631?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "We’re looking for Android Developers to work within our highly experienced team, delivering key product features on our global product with over 370 million registered users!",
+      "url": "https://jobs.lever.co/hiring/07e57552-7048-4da5-9045-c4368d394764?lever-origin=applied&lever-source%5B%5D=Android%20Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Big Nerd Ranch specializes in developing business-building mobile apps for our clients, teaching fellow developers, and writing our best selling Big Nerd Ranch Guides. We are looking for Mid-Senior level Android Engineers to join our team in Atlanta.",
+      "url": "https://bignerdranch.theresumator.com/apply/uO96wB1PD4",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kompass",
+      "summary": "A boilerplate free router concept for android, written in Kotlin",
+      "url": "https://github.com/sellmair/kompass",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-Goldfinger",
+      "summary": "Android library to simplify Fingerprint authentication implementation",
+      "url": "https://github.com/infinum/Android-Goldfinger",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KTX",
+      "summary": "Kotlin meets LibGDX; Kotlin support for LibGDX applications.",
+      "url": "https://libktx.github.io/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Preview 3.1 Beta 1 & 3.2 Canary 1",
+      "summary": "Android Studio Preview 3.1 Beta 1 & 3.2 Canary 1 are now available to download.",
+      "url": "https://developer.android.com/studio/preview/index.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Effective Java v3 – Item #5",
+      "summary": "In this mini-fragment episode, Donn talks about Item #5 of the Effective Java (Third Edition) book – Prefer Dependency Injection to Hardwiring Resources.",
+      "url": "http://fragmentedpodcast.com/episodes/111/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How FB News Feed was recently migrated to be powered by Litho",
+      "summary": "Udi Cohen and a team of mobile engineers took advantage of Litho's properties to improve video performance and make it easier for developers to build performant UIs.",
+      "url": "https://www.facebook.com/facebooknyc/videos/10155425215188651/",
+      "sponsored": false
+    }
+  ]
+}

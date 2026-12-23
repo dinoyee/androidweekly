@@ -1,0 +1,210 @@
+{
+  "number": 197,
+  "date": "2016-03-20",
+  "href": "/issues/issue-197",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Writing More Code by Writing Less Code with Live Templates",
+      "summary": "Reto Meier shows a way to guarantee you can avoid common mistakes in your code, and also use fewer keystrokes.",
+      "url": "https://medium.com/google-developers/writing-more-code-by-writing-less-code-with-android-studio-live-templates-244f648d17c7#.q008wh75d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava —RxReplayingShare, Emit only Once",
+      "summary": "Building on a previous article about sharing an Observable with multiple Subscribers, but receiving the emitted data only once, Pavlos-Petros Tournaris analyzes Jake Wharton’s ReplayingShare library.",
+      "url": "https://medium.com/@p.tournaris/rxjava-rxreplayingshare-emit-only-once-b19acd61b469#.10vj9kki2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Analyse data flows without the debugger",
+      "summary": "The most common case you might want to track is how a certain set of data got into a certain block of code. Sebastiano Poggi shows a great way to do this without debugging your application.",
+      "url": "https://medium.com/sebs-top-tips/analyse-data-flows-without-the-debugger-android-studio-protips-3-ef2885aaffd9#.xmr5ez55o",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Learn Kotlin while developing an Android App",
+      "summary": "Juan Ignacio Saravia has released a series of articles on building a Reddit Android app using the Kotlin language.",
+      "url": "https://medium.com/@juanchosaravia/learn-kotlin-while-developing-an-android-app-introduction-567e21ff9664#.wri71frtl",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava - One Observable, Multiple Subscribers, Same Data",
+      "summary": "The problem was fairly simple: Be able to share a Retrofit response as an Observable to multiple subscribers without the side effect of re-executing the Network Call that this Observable was bound to. The solution is in this post.",
+      "url": "https://medium.com/@p.tournaris/rxjava-one-observable-multiple-subscribers-7bf497646675#.ct29kwx28",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin For Tests in Android",
+      "summary": "Many developers are quite optimistic about Kotlin future for Android. Not everyone is ready to take a risk, but what if we’ll use Kotlin only for tests?",
+      "url": "https://medium.com/@sergii/using-kotlin-for-tests-in-android-6d4a0c818776#.iijrhirgt",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advanced Techniques for concurrency and memory management",
+      "summary": "Nabil Hachicha's slides from Droidcon SF 2016.",
+      "url": "https://speakerdeck.com/nhachicha/droidcon-sf-advanced-techniques-for-concurrency-and-memory-management",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin recipes for Android (I): OnGlobalLayoutListener",
+      "summary": "A friend asked Antonio Leiva how to implement a OnGlobalLayoutListener properly without incurring in the need of too much boilerplate. This was a tricky question because of a couple of things, let’s see it a little more deeply.",
+      "url": "http://antonioleiva.com/kotlin-ongloballayoutlistener/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reactive Android UI Programming with RxBinding",
+      "summary": "For most devs, implementing reactive callback chaining yourself will prove a time-consuming and error-prone mess. Thankfully, the easy-to-use RxBinding libraries can help.",
+      "url": "https://realm.io/news/donn-felker-reactive-android-ui-programming-with-rxbinding/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AndroidDevLikeAProDroidconSF",
+      "summary": "Israel Camacho's slides from Droidcon SF 2016.",
+      "url": "https://speakerdeck.com/rallat/androiddevlikeaprodroidconsf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Common RxJava Mistakes",
+      "summary": "Daniel Lew's slides from Droidcon SF 2016.",
+      "url": "https://speakerdeck.com/dlew/common-rxjava-mistakes",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Fit for Android: History API",
+      "summary": "The previous tutorial explored how to use the Google Fit Recording API to store fitness data through Google Play Services. This tutorial expands on the topic by exploring how to access and update data stored in Google Fit using the History API.",
+      "url": "http://code.tutsplus.com/tutorials/google-fit-for-android-history-api--cms-25856",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android N: Introducing Picture-in-Picture for Android TV",
+      "summary": "One of Android N's new features is Picture-in-Picture mode, which leverages the new multi-window APIs in Android N. Joe Birch takes a look at this exciting new feature and how we can implement it into our Android TV applications!",
+      "url": "https://medium.com/@hitherejoe/android-n-introducing-picture-in-picture-for-android-tv-35f2392fb609#.og5eqy650",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild: the world's first mobile iteration platform",
+      "summary": "Buddybuild is the easiest way to automate building and deploying apps, and get feedback you wouldn't otherwise see. Use buddybuild to incorporate user feedback throughout your development cycle, and continuously iterate knowing you're building what users want. Stop cobbling together disparate development systems. Focus on what you do best: creating delightful apps!",
+      "url": "https://buddybuild.com/?ref=androidweekly0320",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired - The Marketplace for Android Developer Jobs",
+      "summary": "Android developers are in demand, so shouldn't companies apply to you? On Hired, that's exactly how it works. Get 5+ job offers from companies like Uber, Stripe, and Facebook with 1 application. Join Hired today and get a 1k bonus when you get a job!",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Project Phoebe: A moonshot concept for mutative design",
+      "summary": "Design shouldn’t just adapt to screen size. Context isn’t all about adding more information. These two ideas are the basis for a far-reaching design exploration that — I hope — will spur further exploration into mutative design.",
+      "url": "https://medium.com/project-phoebe/meet-project-phoebe-a-moonshot-concept-for-mutative-design-88d997f7ff14#.vus38yi2j",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Mobile Engineer - Android",
+      "summary": "We are looking for someone to join us and make an impact right now as we prepare to launch a full blown suite of apps on the mobile platform. If you are fascinated by mobile and its endless possibilities, come join us!",
+      "url": "http://grnh.se/nam4o0",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Yelp connects consumers with great local businesses all across the world. We’re looking for Android developers of all levels who love creating delightful user experiences for millions of people and thrive in taking ownership of the product they work on.",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxEither",
+      "summary": "RxEither is a port of Scala's Either for the RxJava world.",
+      "url": "https://github.com/eleventigers/rxeither",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Passwordview",
+      "summary": "A Material Android password view that toggles password visibility via an eye icon.",
+      "url": "https://github.com/lisawray/passwordview",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxWear",
+      "summary": "This library wraps the Wearable API in RxJava Observables and Singles.",
+      "url": "https://github.com/patloew/RxWear",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxSealedUnions",
+      "summary": "An RxJava backport of Java 8's JavaSealedUnions library.",
+      "url": "https://github.com/pakoito/RxSealedUnions",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "StrictMode for enforcing best practices at runtime",
+      "summary": "StrictMode is your runtime lint checks, helping you catch potential bugs before they are experienced by your users. While StrictMode has a number of performance related checks, it also helps enforce best practices around sharing files by detected File URI exposure and cleartext network traffic.",
+      "url": "https://www.youtube.com/watch?v=BxTfwT7mkB4&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android N with Ty Smith",
+      "summary": "Ty Smith and Chris Lacy dig into all the newly announced features, discuss our impressions of our time using the N Preview, chat about what features didn't make this release that we were hoping to see and more.",
+      "url": "http://theblerg.net/podcast/22",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Making sense of Android Support Library version numbers",
+      "summary": "The Android Support library framework is the biggest boon to Android developers. But how does one makes sense of the different versions and revisions available? In this fragment we try to address that question.",
+      "url": "http://fragmentedpodcast.com/episodes/32/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TheContext Episode 3 (Part 2)",
+      "summary": "More technical questions answered about RxJava. We have covered: Schedulers.computation() in RxJava, Schedulers in RxJava, subscribeOn() and observeOn(), Testing code with RxJava and Extending the Observable",
+      "url": "https://github.com/artem-zinnatullin/TheContext-Podcast/blob/master/show_notes/Episode_3_Part_2.md",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Integrating Robolectric 3 with Android Studio 2",
+      "summary": "Corey Latislaw show how to integrate Robolectric into your testing workflow.",
+      "url": "https://caster.io/episodes/integrating-robolectric-3-with-android-studio-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Live Templates in Android Studio: Using and Creating Them",
+      "summary": "Use and create your own Live Templates in Android Studio to write more code with less keystrokes using Live Templates to insert common, templatized code snippets.",
+      "url": "https://www.youtube.com/watch?v=4rI4tTd7-J8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Keishin Yokomaku",
+      "summary": "At DroidKaigi Huyen stops Keishin Yokomaku, Android developer at Drivemode and DroidKaigi staff member, to talk about starting in Android, take a tour of Drivemode, and discuss design considerations when designing an app for drivers.",
+      "url": "https://www.youtube.com/watch?v=w-cNexhyDmo&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

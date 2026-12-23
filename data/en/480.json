@@ -1,0 +1,210 @@
+{
+  "number": 480,
+  "date": "2021-08-22",
+  "href": "/issues/issue-480",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Becoming a Xoogler",
+      "summary": "Chris Banes take a trip down memory lane to look at some of the people and projects that helped him get to where he is today.",
+      "url": "https://chris.banes.dev/becoming-xoogler/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutine builders",
+      "summary": "There are three essential coroutine builders provided by kotlinx.coroutines library that Marcin Moskała explores in this article.",
+      "url": "https://kt.academy/article/cc-builders",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "Place a job post or sponsored post in our newsletter to reach thousands of Android developers around the world!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 2 complete tutorial for beginner",
+      "summary": "In this series, Tuan Kiet walks you through the very basics of Dagger, hoping also to be the last Dagger tutorial you ever need!",
+      "url": "https://medium.com/@nlg.tuan.kiet/dagger-2-complete-tutorial-for-beginner-e40cd71fe40b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Side-Effects — LaunchedEffect",
+      "summary": "In this series of blog posts, Udit Verma helps you to understand what different ways can we perform a side-effect in Compose. This first part talks about LaunchedEffect",
+      "url": "https://proandroiddev.com/jetpack-compose-side-effects-launchedeffect-59d2330d7834",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Accessibility in the Android world",
+      "summary": "Nav Singh teaches about accessibility in general and how to implement and test it in our applications.",
+      "url": "https://proandroiddev.com/accessibility-in-the-android-world-6e73d687660a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Entity Extraction using Google’s ML Kit on Android",
+      "summary": "Danish Amjad describes Google’s on-device ML Kit which introduced a useful API for Entity Extraction.",
+      "url": "https://proandroiddev.com/entity-extraction-using-googles-ml-kit-on-android-71e3b9ec2b44",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pose estimation and classification with MoveNet and TensorFlow Lite",
+      "summary": "Yuchen Shi writes about MoveNet, the state-of-the-art pose estimation model that can detect 17 body parts from a live camera feed.",
+      "url": "https://blog.tensorflow.org/2021/08/pose-estimation-and-classification-on-edge-devices-with-MoveNet-and-TensorFlow-Lite.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Meet the Firestore Emulator Requests Monitor",
+      "summary": "Yuchen Shi explains the Firestore Emulator Requests Monitor, which allows you to see requests to your local Firestore Emulator in real-time, and drill down to the details of each request, such as method, path, and Firebase Security Rules evaluation.",
+      "url": "https://firebase.googleblog.com/2021/08/firestore-emulator-requests-monitor.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Working Towards Android App Excellence",
+      "summary": "Jacob Lehrbaum lists some best practices behind app excellence.",
+      "url": "https://android-developers.googleblog.com/2021/08/working-towards-android-app-excellence.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Measuring the impact of the app screenshots",
+      "summary": "David Serrano Canales shares a way to improve the store conversion rate of your app by adding beautiful and meaningful screenshots.",
+      "url": "https://reprom.io/measuring-the-impact-of-the-app-screenshots-in-google-play-and-how-it-affects-the-overall-downloads-amount-how-to-improve-the-store-conversion-rate-of-your-app-by-adding-beautiful-and-meaningful-screenshots",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unbundling the WindowManager",
+      "summary": "Pietro Maggi shows how Jetpack WindowManager, now in beta, is a library and API providing capabilities similar to the Android framework WindowManager, including support for responsive UIs, callback adapters for detecting screen changes, and window testing APIs.",
+      "url": "https://medium.com/androiddevelopers/unbundling-the-windowmanager-fa060adb3ce9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why Workflow?",
+      "summary": "Stephen Edwards explains why Square makes its own application framework.",
+      "url": "https://developer.squareup.com/blog/why-workflow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Seamless account transfers with Block Store",
+      "summary": "Meghan Mehta presents the Block Store API to make logging back into the user’s applications on a new device as simple as restoring from a backup in the setup process.",
+      "url": "https://medium.com/androiddevelopers/seamless-account-transfers-with-block-store-987a38517311",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Measuring Render Performance with Jetpack Compose",
+      "summary": "This article by Will Shelor explores his teams' learnings related to the analysis of Jetpack Compose performance.",
+      "url": "https://engineering.premise.com/measuring-render-performance-with-jetpack-compose-c0bf5814933",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Observing live connectivity status in Jetpack Compose",
+      "summary": "In this article, Shreyas Patil implements showing live connectivity status with Jetpack Compose in its own beautiful way.",
+      "url": "https://medium.com/scalereal/observing-live-connectivity-status-in-jetpack-compose-way-f849ce8431c7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform For Android and the Web - Part 1",
+      "summary": "Aleksander Jaworski shares parts of my thesis about Kotlin Multiplatform, based on a project which consists of an Android App, a Kotlin React.JS app and a Ktor server.",
+      "url": "https://akjaw.com/kotlin-multiplatform-for-android-and-the-web-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Supporting different screen sizes on Android with Jetpack Compose",
+      "summary": "In this post, Rahul Sainani discovers the pitfalls of using hard-coded dimensions and shares a way to support different screen sizes.",
+      "url": "https://proandroiddev.com/supporting-different-screen-sizes-on-android-with-jetpack-compose-f215c13081bd",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer, Android",
+      "summary": "Doximity is transforming the healthcare industry. Our mission is to help doctors be more productive, informed, and connected. As an Android engineer, you'll work within cross-functional delivery teams alongside other engineers, designers, and PMs in building software to help improve US healthcare.",
+      "url": "https://grnh.se/10c6adfb1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android App Developer at Univrses",
+      "summary": "You will develop, maintain and design solutions for the Android app that is the heart of Univrses' Smart City platform 3DAI™ City. While collaborating closely with designers, scientists and product owners, you will develop cutting-edge technologies that will change the way people live their lives",
+      "url": "https://career.univrses.com/jobs/1303789-android-app-developer-working-with-smart-city-technology",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Full Stack Android Engineer",
+      "summary": "Scruff & Jack'd, two of the world's largest LGBTQ+ dating apps on Android, are looking for full stack developers to help build experimental features that will shape the next generation of their products.",
+      "url": "https://smrtr.io/54R5k",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "At GoDaddy, you can propel your career. You'll have the ability to do so by enabling small business owners to sell and grow their business via easy-to-use Mobile tools. If you're a self-driven, and strong Android developer, you belong at GoDaddy! Click the link to learn more about the #GoDaddyLife.",
+      "url": "https://boards.greenhouse.io/godaddy/jobs/4548805003?gh_src=89361a263us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "datmusic-android",
+      "summary": "Music search, downloader & player app. WIP v2 with Compose UI and full rewrite/redesign.",
+      "url": "https://github.com/alashow/datmusic-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pose_estimation",
+      "summary": "This is an app that continuously detects the body parts in the frames seen by your device's camera.",
+      "url": "https://github.com/tensorflow/examples/tree/master/lite/examples/pose_estimation/android",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Adopting a Functional Style for Advent of Code Puzzles",
+      "summary": "Take a look at how imperative code can be rewritten in a more functional style. Also discuss how to work with pairs, use ‘reduce’, edit code in column selection mode, and fix integer overflows.",
+      "url": "https://www.youtube.com/watch?v=ounCIclwOAw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build multiplatform projects in Kotlin and learn more about server-driven UI",
+      "summary": "Adit Lal talks server-driven UI and John O'Reilly show how GraphQL can be used in shared code in a Kotlin Multiplatform project.",
+      "url": "https://www.youtube.com/watch?v=TqgnogQG-cc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Coroutines: Important Answers from The Kotlin Team",
+      "summary": "In this episode of 5 Kotlin Questions, Vsevolod Tolstopyatov, the lead of Kotlin libraries team, answers 5 popular questions about the present and the future of Coroutines.",
+      "url": "https://www.youtube.com/watch?v=cpagMN1H9_g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Material Components: Bottom Sheets",
+      "summary": "Learn the 3 types of bottom sheets available and how to pick the one most suitable for your needs.",
+      "url": "https://www.youtube.com/watch?v=v4frprCy5Ho",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "State and performance in Jetpack Compose — with Leland Richardson",
+      "summary": "In this episode, Leland Richardson discusses Measuring Render Performance with Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=eDcGrY_AVlw",
+      "sponsored": false
+    }
+  ]
+}

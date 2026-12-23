@@ -1,0 +1,196 @@
+{
+  "number": 678,
+  "date": "2025-06-08",
+  "href": "/issues/issue-678",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "AI Model Showdown: Who Fixes Android Crashes Best?",
+      "summary": "See how AI models stack up at generating code fixes for Android and iOS crashes. Instabug benchmarks the leading models from OpenAI, Google, Anthropic, and Meta to reveal surprising platform-specific strengths and which models deliver the most accurate solutions for your debugging arsenal.",
+      "url": "https://www.instabug.com/blog/benchmarking-ai-code-fix-mobile-crashes?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-q125-ai-code-fix-benchmarks",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Taking ExoPlayer Further: Reddit's performance techniques",
+      "summary": "Alexey Bykov details how regularly updating ExoPlayer led to faster video startup, fewer playback errors, and improved quality, with measurable gains starting from version 1.5.1.",
+      "url": "https://www.reddit.com/r/RedditEng/comments/1l1e65t/taking_exoplayer_further_reddits_performance/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KotlinConf 2025 Announcements",
+      "summary": "Marcin Moskała summarizes KotlinConf 2025 highlights, including the stable K2 compiler, Compose Multiplatform for iOS, AI tooling via MCP SDK, and major IntelliJ and Gradle improvements.",
+      "url": "https://kt.academy/article/kotlinconf2025-announcements",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material 3 Expressive Design: A New Era Part 2",
+      "summary": "Stefano Natali showcases how Material 3’s Expressive Design enhances Android UIs with dynamic components like floating toolbars, flexible app bars, and FAB menus.",
+      "url": "https://proandroiddev.com/material-3-expressive-design-a-new-era-part-2-6a93483c98b0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unlocking Firebase in a Kotlin Multiplatform App",
+      "summary": "Kevin Block explains how to integrate Firebase into a Kotlin Multiplatform app by setting up Android and iOS environments and initializing Firebase in shared code.",
+      "url": "https://proandroiddev.com/unlocking-firebase-in-a-kotlin-multiplatform-app-9e510a7c71c3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The silent bug that took down my app",
+      "summary": "Serhii Hryshyn recounts two incidents where improper use of MutableStateFlow caused silent failures by preventing emissions, highlighting the importance of using immutable snapshots when updating StateFlow.",
+      "url": "https://proandroiddev.com/the-silent-bug-that-took-down-my-app-98ae3ef76b7c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring On-Device AI for Android",
+      "summary": "Stevan Milovanovic demonstrates how to build an on-device Android app that classifies images, generates captions, and integrates with an LLM—all using local AI models and Compose UI.",
+      "url": "https://proandroiddev.com/exploring-on-device-ai-for-android-image-classification-captioning-llm-integration-23080f965e65",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Avoid using lambda in the data class constructor in Kotlin",
+      "summary": "Anatolii Frolov advises against using lambdas in Kotlin data class constructors, as they break equality and hashCode() due to each lambda being a distinct object.",
+      "url": "https://proandroiddev.com/avoid-using-lambda-in-the-data-class-constructor-in-kotlin-a7d952de25c9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Practical Guide to Jetpack Compose for XR Development",
+      "summary": "Veronica Putri Anggraini shows how to build an XR app using Jetpack Compose for XR, creating spatial UIs with Compose and integrating 3D models via SceneCore and ARCore.",
+      "url": "https://proandroiddev.com/first-xr-app-with-jetpack-compose-for-xr-c23d5ef01ec2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "UseCases: Improving Your Project Architecture",
+      "summary": "Ignacio Carrión explains how using discrete, framework-agnostic UseCase classes improves maintainability, testability, and reusability in clean architecture projects.",
+      "url": "https://carrion.dev/en/posts/usecases-architecture/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing number and currency formaters for KMP",
+      "summary": "Anil Kumar Beesetti introduces in pale‑blue‑kmp‑core NumberFormatter and CurrencyFormatter for Kotlin Multiplatform, plus a type-safe KmmResult wrapper that preserves success/failure semantics across Android and iOS.",
+      "url": "https://www.paleblueapps.com/rockandnull/kmp-currency-number-formatter-kmmresult/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin MCP 💜 Kotlin Multiplatform",
+      "summary": "John O’Reilly demonstrates how to build and expose climate data services using the Kotlin MCP SDK within a Kotlin Multiplatform project, enabling integration with tools like Claude Desktop.",
+      "url": "https://johnoreilly.dev/posts/kotlin-mcp-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Wrapping a Fancy Ribbon around any Composable",
+      "summary": "sinasamaki demonstrates how to create a reusable Modifier.ribbon in Jetpack Compose to draw a looping, animated ribbon around any composable using polar coordinates and path effects for a layered visual effect.",
+      "url": "https://www.sinasamaki.com/wrapping-a-fancy-ribbon-around-any-jetpack-composable/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Celebrate the code you didn't write",
+      "summary": "Ryan Harter encourages developers to “celebrate the code you didn’t write”, emphasizing the value of simple, elegant APIs that reduce complexity and increase flexibility in your codebase.",
+      "url": "https://ryanharter.com/blog/2025/06/celebrate-the-code-you-didnt-write/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google I/O 2025: What busy Execs need to know",
+      "summary": "Annyce Davis highlights that Google I/O 2025 emphasized AI-first experiences across the Android ecosystem, showcasing features like AI Mode in Search, on-device agentic AI, Android XR updates, and tools like Stitch for generating UI from prompts.",
+      "url": "https://annycedavis.com/2025/06/google-i-o-2025-what-busy-execs-need-to-know.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "When ConcurrentHashMap is not concurrent and runBlocking is not blocking",
+      "summary": "This post shows that ConcurrentHashMap.computeIfAbsent is not coroutine-safe, as coroutine suspension inside runBlocking can lead to runtime exceptions by violating synchronization assumptions.",
+      "url": "https://madhead.me/posts/chm-not-concurrent-runblocking-not-blocking/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "triggerx",
+      "summary": "TriggerX is a modular, developer-friendly alarm execution library for Android.",
+      "url": "https://github.com/meticha/triggerx",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pale-blue-kmp-core",
+      "summary": "A Kotlin Multiplatform (KMP) library for shared logic and common utilities across platforms (Android, iOS).",
+      "url": "https://github.com/PaleBlueApps/pale-blue-kmp-core?ref=paleblueapps.com",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Free Webinar — Understanding structured concurrency in Kotlin Coroutines",
+      "summary": "Marcin Moskala is hosting a free live webinar to break down structured concurrency with clear examples — showing both the best practices and the most common pitfalls.",
+      "url": "https://blog.kotlin-academy.com/free-webinar-understanding-structured-concurrency-in-kotlin-coroutines-579795fc7c36",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Get Answers to Your KMP Questions",
+      "summary": "Answers to some of the top Kotlin Multiplatform questions from KotlinConf 2025, covering IDE support, build performance, Compose targets, and improved tooling.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/06/get-answers-to-your-kmp-questions/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Exciting KMP Changes, New Android Studio & More",
+      "summary": "Philipp Lackner goes over the most relevant news for Android & KMP developers from May 2025.",
+      "url": "https://www.youtube.com/watch?v=2fTnRPU4nZk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Right Way To Refactor Legacy Android App",
+      "summary": "Jov Mit considers the right way to refactor a legacy Android app.",
+      "url": "https://www.youtube.com/watch?v=m6T2iDexS-M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Tech Interviews, Talks & More - My Day at KotlinConf 2025 In Copenhagen",
+      "summary": "Philipp Lackner shares impressions from KotlinConf 2025 including interviews with interesting people from the tech community.",
+      "url": "https://www.youtube.com/watch?v=xBETUz10FAM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How do sinasamaki's videos come together? PEEK BEHIND THE CURTAIN!",
+      "summary": "Code with the Italians as they go behind the camera with sinasamaki, the creative powerhouse behind some of the slickest motion design on the internet.",
+      "url": "https://www.youtube.com/watch?v=7OfjAmUfZ8A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Why You're Not Confident As An Android Developer (Easy Fix)",
+      "summary": "Jov Mit considers why you're not confident as an Android developer and shares an easy fix.",
+      "url": "https://www.youtube.com/watch?v=udcy5MxYrHo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What’s new in Android development at Google I/O 2025 (part 1)",
+      "summary": "Dan Galpin covers part one of the biggest announcements from Google I/O 2025.",
+      "url": "https://www.youtube.com/watch?v=Q_ZHnyVFqMc",
+      "sponsored": false
+    }
+  ]
+}

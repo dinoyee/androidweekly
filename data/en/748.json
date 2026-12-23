@@ -1,0 +1,168 @@
+{
+  "number": 748,
+  "date": "2026-10-11",
+  "href": "/issues/issue-748",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Can your mobile release handle AI-generated code?",
+      "summary": "AI multiplied the amount of code your team writes. But the process that delivers it to users hasn’t changed: same release trains, same quality gates, same manual handoffs. Join a live panel w/ mobile engineering leaders on what that volume changes about the release process. Nov 12, 10am PT/1pm ET.",
+      "url": "https://www.runway.team/webinar/the-new-mobile-bottleneck-shipping-ai-written-code?utm_source=android-weekly&utm_medium=newsletter&utm_campaign=bottleneck-webinar&utm_content=2026-10-11",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pixelating Composables in Compose Multiplatform",
+      "summary": "Joe Birch walks through building Pixelate, a Compose Multiplatform library that pixelates composables to mask premium content.",
+      "url": "https://joebirch.co/android/pixelating-composables-in-compose-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Moving from SKIE to Swift export in a Kotlin Multiplatform project",
+      "summary": "John O'Reilly walks through migrating the PeopleInSpace KMP sample from SKIE to Kotlin's new Swift export.",
+      "url": "https://johnoreilly.dev/posts/peopleinspace-swift-export/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Is your mobile app under attack right now?",
+      "summary": "Discover why real-time threat monitoring is crucial to your cybersecurity posture through a simulated attack demo. Join us on Oct 20th to uncover why threat monitoring is essential to the complete, end-to-end protection of your mobile app.",
+      "url": "https://hubs.la/Q04x_hMf0",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Publishing one Kotlin Multiplatform library to six places: Maven Central, SPM, pub.dev, npm, PyPI, and the web",
+      "summary": "Shiva Thapa walks through publishing one Kotlin Multiplatform library across Maven Central, SPM, pub.dev, npm, PyPI, and the web.",
+      "url": "https://medium.com/@shivathapaa/publishing-one-kotlin-multiplatform-library-to-six-places-maven-central-spm-pub-dev-83533a62599a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines Need Your Cooperation",
+      "summary": "Ricardo Costeira explains cooperative coroutine cancellation and common mistakes that silently break it.",
+      "url": "https://ricardocosteira.dev/posts/2026/coroutines-need-your-cooperation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "One Maestro flow in every language, on iOS and Android",
+      "summary": "Manuel Lorenzo Parejo walks through running one Maestro flow across languages on iOS and Android, including common traps.",
+      "url": "https://shotfleet.com/guides/maestro-one-flow-every-language",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Profiling a Compose Multiplatform app in the browser",
+      "summary": "Konstantin Tskhovrebov shows how to profile Compose Multiplatform apps on Wasm, recovering stripped function names for deeper traces.",
+      "url": "https://terrablog.pages.dev/blog/profiling-compose-multiplatform-app-in-browser/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Telemetry: Shared Analytics and Crash Reporting in Kotlin Multiplatform",
+      "summary": "KMP Bits outlines a shared Analytics/CrashReporter contract in commonMain to stop Android and iOS telemetry events from drifting apart.",
+      "url": "https://medium.com/@kmpbits/telemetry-shared-analytics-and-crash-reporting-in-kotlin-multiplatform-kmp-bits-af77f81c153b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Pulse: Firebase's global outage & poor response",
+      "summary": "Gergely Orosz examines Firebase's global outage, Google's poor incident response, and why Android's SDK survived.",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-firebases-global-outage-poor-response/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fine-Tuning Small Models for On-Device Agents: Train, Convert, and Measure What Changed",
+      "summary": "Sasha Denisov builds litetune to verify fine-tuned on-device models after conversion and quantization.",
+      "url": "https://medium.com/google-developer-experts/fine-tuning-small-models-for-on-device-agents-train-convert-and-measure-what-changed-f7f494a044f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Harness Engineering: What I Learned From 24,000 Prompts Building Production Apps",
+      "summary": "Adit Lal shares hard-won lessons on hooks, AI code review, and token costs from running Claude Code on a real Android app.",
+      "url": "https://aditlal.dev/harness-engineering/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "Reach out to more than 80k Android developers around the world through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Pixelate",
+      "summary": "A Compose Multiplatform library that pixelates composable content into a mosaic while preserving layout and data.",
+      "url": "https://github.com/hitherejoe/Pixelate",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dari",
+      "summary": "An Android library that captures and visualizes WebView JavaScript bridge messages in real time, Chucker-style.",
+      "url": "https://github.com/easyhooon/dari",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Prosa.kt",
+      "summary": "A declarative Kotlin code generation API for building Kotlin source code programmatically, written in pure Kotlin.",
+      "url": "https://github.com/alexstyl/ProsaKt",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AsoBeast",
+      "summary": "A self-hosted App Store Optimization toolkit that tracks keyword rankings for Google Play and the App Store.",
+      "url": "https://github.com/AsoBeast/asobeast",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Ketch",
+      "summary": "A Kotlin Multiplatform download manager library with parallel connections, pause/resume, queues, and speed limits.",
+      "url": "https://github.com/linroid/Ketch",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Start Your Next KMP App With Kotlin Toolchain 0.13",
+      "summary": "JetBrains ships Kotlin Toolchain 0.13, now recommended for new KMP projects, with a new `kotlin new` setup flow, SwiftPM support, and Native compiler caching.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/10/start-your-next-kmp-app-with-kotlin-toolchain-0-13/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Discontinuing Swift Language IDE Support in the Kotlin Multiplatform Plugin",
+      "summary": "JetBrains discontinues Swift IDE features (editing, highlighting, navigation) in the Kotlin Multiplatform plugin, citing low usage.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/10/discontinuing-swift-language-ide-support-in-the-kotlin-multiplatform-plugin/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "September 2026: Firebase Spend Caps, Replay Protection, Authentication Event Triggers, & more",
+      "summary": "Firebase's Roger covers September updates: spend caps, Remote Config pricing, AI Logic, auth event triggers, and App Check replay protection.",
+      "url": "https://www.youtube.com/watch?v=uIc811A-KT0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Shopify is smart.",
+      "summary": "Philipp Lackner discusses Shopify's shift from React Native back to native Kotlin and Swift development.",
+      "url": "https://www.youtube.com/watch?v=NgVKneeSovo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Beginner's Guide to Spec-Driven Development (SDD) With OpenSpec",
+      "summary": "Philipp Lackner introduces spec-driven development with OpenSpec for managing AI-assisted coding projects.",
+      "url": "https://www.youtube.com/watch?v=9MImID9o8MQ",
+      "sponsored": false
+    }
+  ]
+}

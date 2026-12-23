@@ -1,0 +1,245 @@
+{
+  "number": 491,
+  "date": "2021-11-07",
+  "href": "/issues/issue-491",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose vs SwiftUI",
+      "summary": "Mohit Sarveiya discusses the similarities and differences between Jetpack Compose and SwiftUI.",
+      "url": "https://codingwithmohit.com/mobile/jetpack_compose_vs_swiftui/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build Awesome Chat Features with Jetpack Compose",
+      "summary": "Try Stream's brand new Chat SDK for Jetpack Compose today! The tutorial shows you how to add an in-app messaging feature with just a few lines of code, as well as the flexibility and customization options available for the components. All open-source, open for feedback and contributions.",
+      "url": "https://getstream.io/chat/compose/tutorial/?utm_source=android_weekly&utm_medium=ne[%E2%80%A6]tm_campaign=androidweekly_oct2021_composechatmessagingtutorial",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android's Codec Support",
+      "summary": "Ian Bird shares a quick overview of Android's MediaCodec API: what they are, how to find out about device support and some general usage tips when integrating within your application.",
+      "url": "https://ianbird.dev/android-mediacodec/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Get All The Insights You Need To Build Quality Apps",
+      "summary": "Is your app slow to launch or load? Are network requests timing out? Are there rendering issues and UI hangs? Get all the insights you need to solve your performance issues with Instabug. Measure and track the quality of your app as perceived by the user. Get started now and ship apps users love.",
+      "url": "https://try.instabug.com/appquality?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q421-oct&utm_content=spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making cold Flows lifecycle-aware",
+      "summary": "With the introduction of SharedFlow and StateFlow, many developers are migrating from LiveData for a more consistent API across all layers, but Hicham Boushaba shows that the migration is complicated when the view's lifecycle enters into the equation.",
+      "url": "https://dev.to/hichamboushaba/making-callback-flows-lifecycle-aware-2dai",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modeling Android Screens as State",
+      "summary": "Gabriel Peal shares thoughts on his approach to modeling screens as state in Android.",
+      "url": "https://gpeal.medium.com/modeling-android-screens-as-state-97aa5511657d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose for Wear OS: Navigation",
+      "summary": "In this blog post, Nikit Bhandari shows how to implement navigation in Wear OS",
+      "url": "https://proandroiddev.com/compose-for-wear-os-navigation-40c42bce9df7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Multi-Theme Screenshot Tests in Jetpack Compose",
+      "summary": "Fábio Carballo writes about a recent challenge to add support to screenshot testing while making it easy to scale for several different themes.",
+      "url": "https://www.fabiocarballo.dev/blog/multi_theme_screenshots_tests_in_compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I spent 3 years writing an Android Contacts API in Kotlin",
+      "summary": "Vandolf Estrellado writes about the open-source Contacts API that he's built, along with the mistakes made and lessons learned from writing \"open source\" code, privately, for three years.",
+      "url": "https://dev.to/vestrel00/i-spent-3-years-writing-an-android-contacts-api-in-kotlin-with-java-interop-what-ive-learned-54hp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Going deeper, paging from network and database",
+      "summary": "TJ shows how your ViewModel can use the Room library to avoid frequent network calls by caching your data.",
+      "url": "https://medium.com/androiddevelopers/going-deeper-paging-from-network-and-database-in-the-mad-skills-series-9c98250b246b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using SwiftUI and Compose to develop App Widgets on iOS and Android",
+      "summary": "John O'Reilly thought it would be interesting to compare SwiftUI and Jetpack Compose approaches to building app widgets and to do so in a project where both widgets consume the same Kotlin Mutliplatform shared code",
+      "url": "https://johnoreilly.dev/posts/ios-android-widget-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Trello Android converted from Gson to Moshi",
+      "summary": "Dan Lew recently converted from using Gson to Moshi for handling JSON and it was a bit tricky, so he's documented the process.",
+      "url": "https://blog.danlew.net/2021/11/01/how-trello-android-converted-from-gson-to-moshi/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Herding Elephants",
+      "summary": "This is a high-level overview of what Tony Robalik and the team at Square did to improve their Gradle builds with more than 3500 modules.",
+      "url": "https://developer.squareup.com/blog/herding-elephants/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose: Modifiers fundamentals",
+      "summary": "In this post, Bevan Steele writes about the biggest differences between XML layout attributes and Compose modifiers.",
+      "url": "https://www.rockandnull.com/jetpack-compose-modifier/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android developers - register for droidcon Italy!",
+      "summary": "droidcon Italy, 11-12 November is all-digital with global Android experts sharing their case studies, techniques and new ideas all in Android. Key topics this year: Jetpack Compose, Kotlin Multiplatform, testing & security. Upskill with the Android community. More information and registration here.",
+      "url": "https://pretix.eu/advento/droidcon21/?utm_source=adweekly&utm_medium=dem&utm_campaign=dc21tix",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Software Engineer - Android",
+      "summary": "Squarespace is looking for a Senior Software Engineer - Android to join our small, collaborative team responsible for the end-to-end development of our Android applications and the long-term vision of Squarespace on mobile devices. You will report to our Engineering Manager in New York City.",
+      "url": "https://grnh.se/3b73d1d61us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "E-commerce sites are 💀 😴 💩. A seismic shift in consumer culture is happening and we're building something amazing to be at the forefront of this. We're looking for our first Android engineer to join us and help build a mind-blowing app that sets the standards for the future.",
+      "url": "https://jobs.ashbyhq.com/retro/778522b4-096a-4e10-bc0a-b6d6f7c58f7b",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Kotlin Multiplatform Mobile Developer",
+      "summary": "Touchlab is expanding the team again and we have some really cool projects lined up! You have Android/Kotlin experience, are eager to dive into KMM development, and ideally have some iOS experience, but we know most Android devs need to learn these skills, and we’re the best place to learn!",
+      "url": "https://touchlab.co/kotlin-multiplatform-mobile-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Architect",
+      "summary": "IMG.LY is looking for an experienced Android Architect to own new features and playing a vital role in the whole process. You work on all layers of the SDK and work with customers to understand their needs, and collaborate with our creative and technically adept team of designers and developers.",
+      "url": "https://imgly.jobs.personio.de/job/399317?_pc=517328#apply",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Konrad is looking for Android developers of all experience levels to join our mobile team building native apps for the world’s most exciting companies. Our team of 200+ developers is always looking to solve challenging problems, learn, and have fun!",
+      "url": "https://grnh.se/72f3d9503us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Konrad is looking for Android developers of all experience levels to join our mobile team building native apps for the world’s most exciting companies. Our team of 200+ developers is always looking to solve challenging problems, learn, and have fun!",
+      "url": "https://grnh.se/ac93d1fa3us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer, Android (Kotlin)",
+      "summary": "We build fully-native Android apps that healthcare professionals use on a daily basis to increase productivity and improve patient care. Our apps are 100% Kotlin utilizing the latest Jetpack libraries and we are currently converting to Jetpack Compose. Join our entirely remote Android team!",
+      "url": "https://grnh.se/10c6adfb1us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PasswordValidationView",
+      "summary": "An animated Android UI component that validates passwords",
+      "url": "https://github.com/kojofosu/PasswordValidationView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "contacts-android",
+      "summary": "Android Contacts API Library written in Kotlin with Java interoperability. No more ContentProviders and cursors. Say goodbye to ContactsContract. Build your own contacts app!",
+      "url": "https://github.com/vestrel00/contacts-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "version-catalog-update-plugin",
+      "summary": "This plugin helps to keep the versions in a Gradle version catalog toml file up to date. The version updates are determined by the versions plugin",
+      "url": "https://github.com/littlerobots/version-catalog-update-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Improving the Google Analytics dashboard in Firebase",
+      "summary": "If you’ve visited the Firebase console’s Analytics section recently, you might have noticed something new… an updated Analytics dashboard, a new Realtime view and a few other UI enhancements.",
+      "url": "https://firebase.googleblog.com/2021/11/updated-google-analytics-dashboard.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Worldwide October 2021",
+      "summary": "Playlist of Android Worldwide presentations for October, including topics around WorkManager, Flow, Compose, Kotlin Multiplatform and code minification.",
+      "url": "https://www.youtube.com/playlist?list=PLjQD4n5Df70GNpn2PDhjxggdbAAzBHkXL",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Does Windows 11 build your Android app faster?",
+      "summary": "Windows 11 releases are out and Microsoft is offering Windows 10 users to upgrade. In this video, you will learn if by migrating to Windows 11 you get a faster build for your Android app.",
+      "url": "https://www.youtube.com/watch?v=Alzd_RNfPxk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Paging: Getting fancy with transformations, separators, and more",
+      "summary": "TJ Dahunsi goes over operations that can be performed with Paging with transformations like inserting separators, when to create a new pager and customization options for consuming PagingData.",
+      "url": "https://www.youtube.com/watch?v=ZARz0pjm5YM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose basics code-along",
+      "summary": "Watch how Android experts go through the Basics of Jetpack Compose and answer audience questions live.",
+      "url": "https://www.youtube.com/watch?v=k3jvNqj4m08",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "K2 Compiler: a Top-Down View",
+      "summary": "JetBrains presentation on the new K2 Kotlin compiler, which is on its way to Preview!",
+      "url": "https://www.youtube.com/watch?v=db19VFLZqJM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "This Is How To Learn A New Codebase FAST",
+      "summary": "Rahul Pandey shares some tactical tips for how to get oriented in a new codebase.",
+      "url": "https://www.youtube.com/watch?v=QLCq91qrMC0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin in 100 Seconds",
+      "summary": "A quick 100 second introduction to everything that Kotlin has to offer.",
+      "url": "https://www.youtube.com/watch?v=xT8oP0wy-A0",
+      "sponsored": false
+    }
+  ]
+}

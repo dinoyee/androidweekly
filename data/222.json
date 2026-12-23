@@ -1,0 +1,175 @@
+{
+  "number": 222,
+  "date": "2016-09-11",
+  "href": "/issues/issue-222",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "強制 Okio 將位元組寫入下層",
+      "summary": "Okio 的 BufferedSink 提供高階介面，可將二進位資料與字元資料以位元組寫出。Jake Wharton 深入探討這個函式庫幾個容易忽略的細節。",
+      "url": "http://jakewharton.com/forcing-bytes-downward-in-okio/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Android Studio 的 Performance Monitors",
+      "summary": "Andrew Orobator 示範如何找出應用程式的效能問題。",
+      "url": "https://medium.com/@andreworobator/debugging-without-a-stacktrace-using-android-studios-performance-monitors-a0d601afd814#.ph02dgwup",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "程式碼涵蓋率的隱藏成本",
+      "summary": "程式碼涵蓋率能鼓勵你和團隊多寫測試。但你知道光是啟用這項功能，就會大幅拖慢建置速度嗎？",
+      "url": "http://jeroenmols.com/blog/2016/09/01/coveragecost/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實用的 Android 開發工具",
+      "summary": "Amit Shekhar 分享幾款實用的 Android 開發工具。",
+      "url": "https://medium.freecodecamp.com/android-development-useful-tools-fd73283e82e3#.67u1igcd3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 自動化測試入門：第 6 篇",
+      "summary": "在系列最後一篇，Rebecca Franks 示範如何為第 5 篇建立的 View 撰寫 Espresso 測試。",
+      "url": "https://riggaroo.co.za/introduction-automated-android-testing-part-6/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2 年 Android 開發教會我的事",
+      "summary": "Aritra Roy 分享過去 2 年的 Android 開發心得，包括哪些事該做，以及更重要的，哪些事該避免。",
+      "url": "https://blog.aritraroy.in/what-my-2-years-of-android-development-have-taught-me-the-hard-way-52b495ba5c51#.u9eqoj1h5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Support Annotations",
+      "summary": "Mayowa Adegeye 介紹 Android Support Annotations Library，並說明它為何值得開發者關注。",
+      "url": "http://mayojava.github.io/android/android-support-annotations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ActivityTestRule：Espresso 測試的「生命週期」",
+      "summary": "本文釐清使用 Espresso 新推出的 ActivityTestRule 撰寫測試案例時，各項操作的執行順序。",
+      "url": "https://jabknowsnothing.wordpress.com/2015/11/05/activitytestrule-espressos-test-lifecycle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "學 Android 程式設計值得關注的人與資源",
+      "summary": "Dan Kim 整理了最喜愛的 Android 社群人物與資源，幫你精進開發能力。",
+      "url": "https://m.signalvnoise.com/my-favorite-people-and-resources-to-learn-android-programming-from-293f249e2b4e#.6j6qqirem",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ThirtyInch：全新的 Android MVP 函式庫",
+      "summary": "ThirtyInch 為 Activity 和 Fragment 提供能在螢幕方向改變後繼續沿用的 Presenter。這個 MVP 函式庫經過 16 個月的內部開發，現已對外開放。",
+      "url": "https://medium.com/@passsy/thirtyinch-a-new-mvp-library-for-android-bd1a27262fd6#.i2v80bexu",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Firebase Analytics 與 Google Analytics 比較",
+      "summary": "隨著 Firebase 正式推出並展開宣傳，本文整理 Google 自家兩套分析工具 Google Analytics 與 Firebase Analytics 的差異。",
+      "url": "https://medium.com/google-developer-experts/firebase-analytics-vs-google-analytics-b2010f34d2bb#.uxh957q66",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "VectorDrawable 的路徑繞向與填色",
+      "summary": "Mark Allison 最近遇到幾個令人費解的 VectorDrawable 填色問題，後來發現原因有跡可循，修正方式也很直接。",
+      "url": "https://blog.stylingandroid.com/vectordrawable-fill-windings/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "立即報名！距離 Amazon App Dev Summit 還有 3 週多",
+      "summary": "10 月 4 日在倫敦，與 Amazon Appstore、AWS、Just Eat、Amazon Lab126 及 500 位開發者一同參與全天演講與工作坊。講者將分享實務經驗、獨到見解與工具，並介紹能讓開發者更貼近客戶的新機會與未來做法。",
+      "url": "http://bit.ly/2ct57rn",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild 讓持續整合與持續交付更輕鬆",
+      "summary": "Buddybuild 是行動應用程式的持續整合與部署平台，幾分鐘就能設定完成。我們的 SDK 讓你輕鬆即時取得使用者意見與當機報告，省去拼湊及維護建置、部署、當機回報與意見回饋系統的工夫，專心打造大家喜愛的應用程式。",
+      "url": "https://buddybuild.com/?ref=androidweekly0717",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired 改變你的求職方式",
+      "summary": "Hired 讓工作邀約主動找上你，省下逐一投履歷的時間。透過 Hired，一次就能向 4,000+ 家公司應徵。",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=endof&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "行動應用程式的基本導覽模式",
+      "summary": "Nick Babich 探討行動應用程式的三種基本導覽模式，並說明各自的優缺點。",
+      "url": "https://uxplanet.org/basic-patterns-for-mobile-navigation-d12a87686efe#.1jleu0y6v",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "設計審查：看得比表面更深入",
+      "summary": "這份簡明指南說明設計流程各階段可以期待哪些成果，幫你充分發揮設計審查的效用。",
+      "url": "https://design.google.com/articles/going-beyond-the-surface/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 行動軟體開發人員",
+      "summary": "Johnson & Johnson 正在招募資深 Android 行動軟體開發人員，加入步調快、重視創新且備受矚目的團隊，為商業與研發部門開發網頁及行動軟體。工作地點為紐澤西州 Raritan 或賓州 Horsham。",
+      "url": "http://www.Click2Apply.net/p6vnfqmmkw",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "green-coffee",
+      "summary": "Green Coffee 是 Android 函式庫，可在 instrumentation 測試中執行 Cucumber 測試情境。詳見專案 wiki。",
+      "url": "https://github.com/mauriciotogneri/green-coffee",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ThirtyInch",
+      "summary": "全新的 Android MVP 函式庫。",
+      "url": "https://github.com/grandcentrix/ThirtyInch/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Exynap",
+      "summary": "Exynap 是 Android Studio 外掛，可幫你迅速找到並實作需要的程式碼。",
+      "url": "http://exynap.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "應用程式開發者的 Git 工作流程",
+      "summary": "Donn 和 Kaushik 討論如何在日常開發流程中使用 Git，也談到語意化版本控制，以及如何有計畫地逐步推出應用程式的新版本。",
+      "url": "http://fragmentedpodcast.com/episodes/054/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Eugenio Marletti",
+      "summary": "在 Droidcon Berlin，Huyen 與 GDE 暨 Clue Android 工程主管 Eugenio Marletti 聊起 Clue 高度客製化的 UI。Clue 最近獲選為 Google Play 的「編輯精選」。",
+      "url": "https://www.youtube.com/watch?v=e-xWYiHAhjI&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Mobicode",
+      "summary": "Mobicode 將於 12 月 3 日在白俄羅斯明斯克舉行，匯集頂尖的 Android、iOS 與跨平台開發者。會後還有交流活動與派對，別錯過和講者及其他參與者交流的機會！",
+      "url": "http://mobicode.by",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "number": 732,
+  "date": "2026-06-21",
+  "href": "/issues/issue-732",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Who ships the release if your lead quits?",
+      "summary": "Only 7% of mobile EMs are confident anyone on their team could run a release end to end. The rest are one resignation away from a stall. Our 2026 Decision Guide shows where release knowledge actually sits and how the fastest teams move it out of a few people's heads. Free read.",
+      "url": "https://www.runway.team/whitepapers/2026-decision-guide-modern-mrm-for-em?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=june-21-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RSS-Parser: Ten Years",
+      "summary": "Marco Gomiero reflects on ten years of his RSS-Parser library, tracing its evolution from Java to Kotlin Multiplatform.",
+      "url": "https://www.marcogomiero.com/posts/2026/rss-parser-ten-years/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Antigravity TagSpotter - KotlinMultiPlatform evolve",
+      "summary": "Maia walks through migrating her Android TagSpotter app to KMP across iOS, Desktop, and Android in a weekend using Antigravity and parallel subagents.",
+      "url": "https://www.maiatoday.net/p/antigravity-tagspotter-kotlinmultiplatform-evolve/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile observability shouldn't suck",
+      "summary": "Mobile reflects reality, and it’s messy: Intermittent connections, mid-onboarding drop-offs, force quits, and more. bitdrift captures 100% of real-time data, unsampled across 1B+ installs, so you and your agents can query reality. Try bitdrift: mobile observability for the real world.",
+      "url": "https://bitdrift.io/signup?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I Was Tired of Testing AGSL Shaders Through a Sample App, So I Built an Android Studio Plugin",
+      "summary": "Ivan Mikhailuts explains how he built an Android Studio plugin offering live AGSL shader preview, uniform controls, and full editor support.",
+      "url": "https://medium.com/@mrdarkavenger/i-was-tired-of-testing-agsl-shaders-through-a-sample-app-so-i-built-an-android-studio-plugin-b069057c9597",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Preview-Driven Screenshot Testing for Locales, Keys, and Font Scale",
+      "summary": "James Cullimore shows how to use Compose Previews as the source of truth for screenshot testing across locales, font scales, and string-key display mode.",
+      "url": "https://medium.com/gitconnected/preview-driven-screenshot-testing-for-locales-keys-and-font-scale-21a73fd95e03",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Compose Works",
+      "summary": "Jaewoong Eum explains Jetpack Compose internals — compiler transformations, the SlotTable, snapshot state, and the single-pass layout pipeline — traced through AOSP source.",
+      "url": "https://www.howcomposeworks.com/en",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Journey Tests with Gemini: CI Setup & 11-Week Review",
+      "summary": "Swapnil Gupta shares an honest 11-week review of Android Journeys powered by Gemini, covering CI setup challenges, test writing lessons, and production results.",
+      "url": "https://www.rea-group.com/about-us/news-and-insights/blog/android-journey-tests-with-gemini-ci-setup-11-week-review/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why phenix is the logo of kt.academy?",
+      "summary": "Marcin Moskała explains why truly learning Kotlin requires letting go of Java preconceptions rather than treating it as syntactic sugar.",
+      "url": "https://kt.academy/article/why_phenix",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Warm Tyres: Image Loading and Caching in Compose Multiplatform with Coil 3",
+      "summary": "KMP Bits shows how Coil 3 simplifies cross-platform image loading and caching in Compose Multiplatform for Android and iOS.",
+      "url": "https://medium.com/@kmpbits/warm-tyres-image-loading-and-caching-in-compose-multiplatform-with-coil-3-kmp-bits-9c7463c2659a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose HotSwan v2 Beta",
+      "summary": "Jaewoong Eum introduces Compose HotSwan v2, which enables full-screen structural hot reloads in native Jetpack Compose without app restarts.",
+      "url": "https://hotswan.dev/blog/compose-hotswan-v2-beta",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer (Monetization) - Utrecht / Groningen",
+      "summary": "Join Chordify as an Android Developer in our Monetization team and build Premium, payment, subscription, and conversion features for musicians worldwide. Work with Kotlin, data, A/B tests, and product impact while improving our Android app.",
+      "url": "https://jobs.chordify.net/android-developer-monetization/en",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kVinInfo",
+      "summary": "A Kotlin Multiplatform library for VIN decoding, validation, and NHTSA API integration, targeting Android, iOS, and JVM.",
+      "url": "https://github.com/kabirnayeem99/kVinInfo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "hydra",
+      "summary": "A Gradle plugin that bakes runtime self-protection into your APK, detecting root, hooks, clones, and tampering entirely on-device.",
+      "url": "https://github.com/iamjosephmj/hydra",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new in Android XR",
+      "summary": "Google announces Android XR Developer Preview 4 with new tooling, Unreal Engine and Godot support, and glasses-focused APIs.",
+      "url": "http://android-developers.googleblog.com/2026/06/what-is-new-android-xr.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 17",
+      "summary": "Google releases Android 17, introducing adaptive-first large-screen requirements, on-device AI via AppFunctions, and next-generation privacy and performance.",
+      "url": "http://android-developers.googleblog.com/2026/06/Android-17.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developer Verification",
+      "summary": "Google announces Android developer verification launches September 2026 in four countries, with new bulk-registration APIs and a 2027 global rollout.",
+      "url": "http://android-developers.googleblog.com/2026/06/android-developer-verification.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android XR Geospatial API and Gemini Tour Guide Demo",
+      "summary": "Google previews the Geospatial API in ARCore for Jetpack XR, demonstrating a Gemini-powered immersive walking tour app.",
+      "url": "http://android-developers.googleblog.com/2026/06/android-xr-geospatial-api-gemini.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Is Maven Central Too Central?",
+      "summary": "Mark Murphy considers whether Maven Central's dominance over artifact distribution creates unhealthy ecosystem centralization.",
+      "url": "https://commonsware.com/blog/2026/06/20/is-maven-central-too-central.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The Lysine Contingency",
+      "summary": "Jake Wharton announces Retrofit, OkHttp, Okio, and SQLDelight are moving to the Commonhaus Foundation under the new lysine.dev organisation.",
+      "url": "https://jakewharton.com/the-lysine-contingency/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "We've Been Looking Forward to This One...",
+      "summary": "Dave Leeds covers Kotlin 2.4's new Collection Literals, letting you declare collections with bracket syntax.",
+      "url": "https://www.youtube.com/watch?v=cXg4ijiK-Ko",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The latest in Android XR",
+      "summary": "Android Developers rounds up the latest Android XR development updates, tools, and resources for building immersive apps.",
+      "url": "https://www.youtube.com/watch?v=otzSN5pSNZk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to build apps for Android XR without hardware",
+      "summary": "Android Developers shows how to build and test Android XR apps without any physical hardware.",
+      "url": "https://www.youtube.com/watch?v=saRE0t11KJY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Kotlin Effect in Real Life",
+      "summary": "Kotlin by JetBrains marks 15 years of Kotlin by showing how its principles of conciseness and efficiency play out in everyday situations.",
+      "url": "https://www.youtube.com/watch?v=4Qey8yExPNg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build for Android XR with your preferred 3D engine",
+      "summary": "Android Developers covers building Android XR apps with Unity, Unreal Engine, and Godot using the new XR Engine Hub and Interaction Framework.",
+      "url": "https://www.youtube.com/watch?v=nmbBWSX8l54",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Why AI Will Likely Make Your Codebase BETTER",
+      "summary": "Philipp Lackner discusses why AI tooling is likely to improve rather than degrade overall codebase quality.",
+      "url": "https://www.youtube.com/watch?v=rcoONGJiGx0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Fix ANRs and Slow Screens in Android. Live with the Kotzilla MCP Server.",
+      "summary": "Kotzilla demonstrates diagnosing and fixing Android ANRs and slow screens using their MCP server with session data.",
+      "url": "https://www.youtube.com/watch?v=vT5zQ0qpvQY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Android XR development",
+      "summary": "Android Developers summarizes the latest updates and tools for building Android XR apps in 2026.",
+      "url": "https://www.youtube.com/watch?v=WDoxljZc5QM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building androidskills.dev - Episode 2",
+      "summary": "Code with the Italians live-streams building an Android app and learning Jetpack Compose from scratch.",
+      "url": "https://www.youtube.com/watch?v=70k9MHPvDgw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 17 AOSP is here",
+      "summary": "Android Developers covers the five key AOSP updates landing with Android 17, from adaptive layouts to granular privacy pickers.",
+      "url": "https://www.youtube.com/watch?v=8rbub6oDBtg",
+      "sponsored": false
+    }
+  ]
+}

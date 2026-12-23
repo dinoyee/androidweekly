@@ -1,0 +1,196 @@
+{
+  "number": 336,
+  "date": "2018-11-18",
+  "href": "/issues/issue-336",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Robolectric 測試算繪結果",
+      "summary": "Tomas Surin 說明 PSPDFKit 團隊如何用 Robolectric 框架，將原本透過 instrumentation 執行的 PDF 算繪測試改寫為單元測試。",
+      "url": "https://pspdfkit.com/blog/2018/rendering-tests-using-robolectric/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android 的新工具 WorkManager 在背景更新資料",
+      "summary": "Rahul Chowdhury 詳細說明如何用新的 WorkManager 實作背景資料更新任務。",
+      "url": "https://android.jlelse.eu/how-we-do-automatic-token-refreshing-using-androids-new-work-manager-a0347f506117",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Academy for App Success：Android 開發者培訓",
+      "summary": "這套免費課程提供新的學習方式，帶你熟悉 Google Play Console 功能與最新最佳實務。你可以隨時隨地上互動課程，完成評量並取得成就徽章，提升 App 品質與業務表現。",
+      "url": "https://playacademy.exceedlms.com",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遷移到 AndroidX 的實際經驗",
+      "summary": "Dan Lew 分享將專案升級至改名後的支援函式庫時遇到的種種難題，當中涉及 Android Jetpack 與 AndroidX。",
+      "url": "https://blog.danlew.net/2018/11/14/the-reality-of-migrating-to-androidx/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Vettery 找 Android 工作",
+      "summary": "Vettery 專注於開發者職缺，對求職者完全免費。提交個人資料並通過審核後，就有機會直接收到正在擴編行動開發團隊的頂尖企業邀請面試。",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hijckr：Android XML 標籤路由函式庫",
+      "summary": "Justin Angel 介紹新的 Android 函式庫 Hijckr。它能攔截 XML 版面配置轉成 View 的過程，將 XML 元素導向其他元件，讓開發者沿用現有版面配置檔，又能調整元件的行為與外觀。",
+      "url": "https://medium.com/justinangel-com/introducing-hijckr-android-xml-tags-router-866d2c7d856",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Twitter 上輕鬆學 Kotlin",
+      "summary": "Marcin Moskala 整理的 Kotlin 語言技巧與訣竅。",
+      "url": "https://blog.kotlin-academy.com/kotlin-fun-and-education-on-twitter-5ad5ded8f067",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別總是依賴 @JvmOverloads",
+      "summary": "Mateusz Młodawski 用 @JvmOverloads 為自訂 View 定義多載建構子時，遇到了一個特殊問題。",
+      "url": "https://medium.com/@mmlodawski/https-medium-com-mmlodawski-do-not-always-trust-jvmoverloads-5251f1ad2cfe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "撰寫 Android Studio 外掛程式，第 1 篇：建立基本外掛程式",
+      "summary": "Marcos Holgado 開始撰寫系列文章，詳解如何開發 Android Studio 外掛程式，打造自己的工作流程。",
+      "url": "https://medium.com/@marcosholgado/write-an-android-studio-plugin-part-1-creating-a-basic-plugin-af956c4f8b50",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnnotationSpans，第 1 篇",
+      "summary": "Mark Allison 在新系列中探討 Spanned 字串與字串資源裡鮮為人知的功能 AnnotationSpans。",
+      "url": "https://blog.stylingandroid.com/annotationspans-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 進階，第 1 篇：屬性",
+      "summary": "Pablisco 推出系列文章，詳解 Kotlin 的獨特功能，特別適合從其他程式語言轉來的開發者。",
+      "url": "https://proandroiddev.com/moving-forward-part-1-properties-d8f695b3c812",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Android 專案遷移至 Kotlin 1.3",
+      "summary": "Ta Tonthongkam 說明，如果專案使用實驗版協程函式庫，升級 Kotlin 1.3 時還要多做哪些調整。",
+      "url": "https://medium.com/ta-tonthongkam/migrate-your-android-project-to-kotlin-1-3-7cfd32246f58",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Tilda Publishing 免費圖示集",
+      "summary": "這套精心設計的圖示可用於 App 或 App 的宣傳頁面，只需標示出處。",
+      "url": "https://tilda.cc/free-icons/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "X-Team 徵 Android 開發者",
+      "summary": "加入充滿活力的遠端開發者社群，與全球領先品牌合作開發精彩的 Android 專案。成為數位遊牧社群的一員，隨時隨地都能提交程式碼。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android App 開發者",
+      "summary": "我們正在招募資深 Android 開發者，一起重新定義數位時代的隱私與安全。我們正開發一系列 App，讓每個人都能輕鬆保護隱私與安全。歡迎有豐富遠端工作經驗、想與舊金山團隊合作的你加入。",
+      "url": "https://jobs.lever.co/keepsafe/52bc8ef9-112e-4723-b4d2-55bc94d22381?lever-origin=applied&lever-source%5B%5D=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（Kotlin）",
+      "summary": "我們正在招募 Android 開發者，一起重新定義數位時代的隱私與安全。我們正開發一系列 App，讓每個人都能輕鬆保護隱私與安全。使用者已超過 70m 人，而我們才剛起步。歡迎加入經驗豐富的原生行動開發團隊。",
+      "url": "https://jobs.lever.co/keepsafe/fe098118-6494-4381-8298-2c3d0fa58a6f?lever-origin=applied&lever-source%5B%5D=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "我們正在尋找有經驗的 Android 工程師，為 Grammarly Keyboard 及其配套 App 打造世界級的使用者體驗。你將從構想階段就與設計團隊密切合作，一路把想法化為實際功能。",
+      "url": "https://www.grammarly.com/jobs/engineering/software-engineer-android?gh_jid=1036676",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Hijckr",
+      "summary": "這個 Android 函式庫可在載入版面配置檔並建立 View 時，將一個 XML 標籤導向另一個標籤。",
+      "url": "https://github.com/JustinAngel/Hijckr",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidTestXRunner",
+      "summary": "這個函式庫讓你只需啟動一次 instrumentation，就能多次執行 Android UI 測試。",
+      "url": "https://github.com/stepstone-tech/AndroidTestXRunner",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "simplegraph",
+      "summary": "Simplegraph 是用來在 Android 上顯示簡易迷你趨勢圖的函式庫。",
+      "url": "https://github.com/franticnick/simplegraph",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "slidetoact",
+      "summary": "以 Kotlin 撰寫的簡易 Android Material「滑動解鎖」元件。",
+      "url": "https://github.com/cortinico/slidetoact",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ElasticViews",
+      "summary": "用來實作彈性觸控動畫的函式庫。",
+      "url": "https://github.com/skydoves/ElasticViews",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Cloud Functions 近乎即時更新 Remote Config",
+      "summary": "Google 為 Cloud Functions for Firebase 新增了幾項功能，讓使用者每次開啟 App 時都能取得最新的 Remote Config 值。",
+      "url": "https://firebase.googleblog.com/2018/11/using-cloud-functions-to-update-remote.html",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "如何打造出色的訂房 App",
+      "summary": "這份完整指南涵蓋從構想、開發到 App 商店上架的所有環節。",
+      "url": "https://www.cleveroad.com/blog/how-to-create-a-hotel-booking-application",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Mobiconf 2018: Miroslaw Stanek",
+      "summary": "Miroslaw Stanek 分享將好點子與壞點子付諸實行的經驗，包括如何快速交付、從錯誤中學習，以及讓使用者用得開心、免受 App 當機之苦。",
+      "url": "https://www.youtube.com/watch?v=c8v4u7BC8aw&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "使用條件式中斷點",
+      "summary": "Nate Ebel 再度推出 #TwoMinuteToolsAndTipsTuesday 影片，這次介紹條件式中斷點，讓你更精準地控制觸發中斷點的時機。",
+      "url": "https://www.youtube.com/watch?v=8kEdy97jBlk&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

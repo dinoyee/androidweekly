@@ -1,0 +1,168 @@
+{
+  "number": 127,
+  "date": "2014-11-09",
+  "href": "/issues/issue-127",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "ListPopupWindow 正式成為 appcompat-v7 公開元件",
+      "summary": "Chris Banes 在最新版 appcompat-v7 中，將 android.support.v7.widget.ListPopupWindow 從內部套件移出。在舊版 Android 上，也不必再自訂對話方塊的樣式與位置來模擬彈出視窗。",
+      "url": "https://plus.google.com/+KirillGrouchnikov/posts/dKytdkK42hH",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的應用程式已納入 Google 索引了嗎？",
+      "summary": "Google Play 有超過 1 百萬款應用程式，越來越多已納入 Google 索引，讓使用者更容易找到應用程式，也能提高參與度。跟著連結中的程式實作課程，在應用程式中加入深層連結，再看 Jarek Wilkiewicz 在影片中介紹應用程式索引的好處。",
+      "url": "https://plus.google.com/+GoogleDevelopers/posts/C8TDJ2G55gR",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "把 Rx 用在每個專案",
+      "summary": "你是否遇過設計糟糕的 API，或為了因應 API 更新而花好幾個小時重構程式碼？聽過 RxJava，卻不確定它對專案有什麼幫助？這份演講投影片以複雜的 API 為實例，說明如何在各種專案中運用 RxJava 與函數式反應式程式設計（FRP），讓開發更輕鬆。",
+      "url": "https://speakerdeck.com/dorvaryn/rxfy-all-the-things",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓你的應用程式登上 Android TV！",
+      "summary": "Google 推出 Nexus Player，這是首款搭載 Android TV 的消費型串流媒體播放器。Android TV 提供個人化的電影、節目與遊戲等娛樂體驗。你可以在全球最大的應用程式與遊戲數位商店 Google Play 發布 Android TV 應用程式。本文提供入門指引，帶你為 Android TV 打造出色的應用程式。",
+      "url": "http://android-developers.blogspot.com/2014/11/your-chance-to-be-on-tv.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material 系列第 2 篇",
+      "summary": "Mark Allison 探討如何將 Material Design 的部分原則應用到應用程式中，並嘗試使用 appcompat 函式庫支援舊版 Android。",
+      "url": "https://blog.stylingandroid.com/material-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式在 Google Play 上的成功秘訣",
+      "summary": "在 Google Play 發布應用程式，是建立可長久經營事業的第一步。Google 因此撰寫《The Secrets to App Success on Google Play》，詳細介紹如何運用最佳實務與工具，讓新應用程式觸及更多人，並盡可能提高留存率與營收。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/1CG8UZyLtBC",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式元件的通訊模式",
+      "summary": "Achin Kumar 介紹類別之間彼此通訊的各種方式。",
+      "url": "http://vinsol.com/blog/2014/11/04/communication-patterns-for-application-components/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "使用 Sinch 為應用程式加入通話與訊息功能",
+      "summary": "使用我們功能強大又易用的通話與訊息 SDK，幾分鐘內就能為應用程式加入即時通訊。使用者可直接在 Android 應用程式內撥打全球超過 230 個國家的電話，也能透過網路與其他應用程式使用者通話。歡迎註冊試用！",
+      "url": "http://bit.ly/13i0rLW",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "用紙藝重新設計 Unclouded 啟動器圖示",
+      "summary": "設計師 Taylor Ling 以重新設計應用程式圖示為練習，實際運用 Material Design 指南。",
+      "url": "http://androiduiux.com/2014/11/05/papercrafting-the-unclouded-launcher-icon/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "用流暢的觸控手勢省去反覆點按",
+      "summary": "在多數行動應用程式中，完成一件事往往得點按許多次。由於使用者不容易發現其他手勢，設計師通常也少在介面中採用。最近 Ralph Thomas 展示的流暢觸控手勢，讓 Luke W. 再度對行動裝置上的手勢操作感到興奮。",
+      "url": "http://www.lukew.com/ff/entry.asp?1932",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Material Design 指南再添新內容",
+      "summary": "幾週前，Google 首度大幅更新 Material Design 指南。如今規範再次改版，回應更多使用者提供的意見與建議。",
+      "url": "http://googledevelopers.blogspot.com/2014/11/material-design-gets-more-material.html?utm_campaign=md-update-1114&utm_source=gdbc&utm_medium=plus",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Centralway 正招募有經驗的 Android 開發者，加入蘇黎世的 Numbrs 團隊，一起改變銀行業。如果你熱愛科技，也能在高強度、快速變動的環境中發揮所長，歡迎應徵。",
+      "url": "https://www.centralway.com/en/careers/o36GZfwy?utm_campaign=hr&utm_source=android-weekly&utm_medium=post&utm_content=android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "與 Airbnb、IDEO 等公司合作接案",
+      "summary": "透過 Toptal 與優秀企業合作特殊專案。身為頂尖 Android 開發者，你可以自訂週薪或時薪，在世界各地工作。來挑戰看看！",
+      "url": "http://www.toptal.com/developer?utm_source=android_weekly&utm_medium=cpm$$$newsletter&utm_campaign=android_weekly_job",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Foursquare 正在尋找有經驗的 Android 工程師，協助設計架構、開發並管理 Foursquare 與 Swarm 兩款行動應用程式。你將加入步調明快的團隊，在競爭激烈的消費型定位服務市場持續改進產品。",
+      "url": "https://jobs.lever.co/foursquare/e352d75b-487b-4830-a6c5-1c881b81db46?lever-source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "徵程式設計高手",
+      "summary": "我們是 Expensify，專做「不讓人抓狂的費用報表」！我們想找一位工作投入、好相處、樣樣都有兩把刷子，尤其擅長寫程式的夥伴。",
+      "url": "http://we.are.expensify.com/why-work-here/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "徵 Android 應用程式開發者！加入團隊，為 Capital One 打造下一代金融應用程式。如果聽到 Jelly Bean 和 KitKat，你先想到的是 ViewPager 和 Fragment，才想到糖果點心，歡迎來認識我們！應徵者需具備 2+ 年 Android 開發經驗。",
+      "url": "http://jobs.capitalone.com/washington-dc/technology/jobid6132014-sr.-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Greenrobot Common",
+      "summary": "greenrobot-common 為 Android 與 Java 專案提供通用工具。它源自 Android 開發早期，設計精簡、體積小巧（jar < 100k），著重效率與效能。",
+      "url": "https://github.com/greenrobot/greenrobot-common",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Material Dialogs",
+      "summary": "在 Lollipop 之前的 Android 版本，就連 AppCompat 也未替 AlertDialog 套用 Material 主題。這個函式庫提供美觀又易用的做法。",
+      "url": "https://github.com/afollestad/material-dialogs",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "建置方法數超過 65K 的應用程式",
+      "summary": "Google 已為方法數超過 65K 的應用程式提供建置解決方案。",
+      "url": "http://developer.android.com/tools/building/multidex.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "玩轉 Android 的 Shader 與 Filter",
+      "summary": "要讓應用程式從好用變得出色，得從細節著手。Chiu-Ki Chan 在這場演講中深入介紹自訂 Android 繪圖核心 Paint 的進階技巧。透過 Shader 與 Filter，你可以微調應用程式的視覺效果，為使用者打造更精緻的介面。",
+      "url": "http://vimeo.com/111107482",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "FORM SF 2014：爐邊對談",
+      "summary": "未來的科技會是什麼模樣，又會如何運作？設計在實現這些科技的過程中會扮演什麼角色？Google 設計副總裁 Matias Duarte 與 Bloomberg Media 數位內容長 Joshua Topolsky 一同探討這些問題，暢談設計與科技的過去、現在與未來。",
+      "url": "https://www.youtube.com/watch?v=3wipr1KRt_g",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "哪些平台、工具與營收模式最熱門？",
+      "summary": "VisionMobile 最新一期 Developer Economics 調查已展開，追蹤開發者使用的平台與工具、應用程式營收趨勢，也探究新興 IoT 市場。主要調查結果將於 2 月以免費研究報告發布。",
+      "url": "http://vmob.me/DE1Q15AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "AnDevCon 舊金山場，11 月 18–21 日登場",
+      "summary": "AnDevCon 將於 11 月 18–21 日在舊金山舉辦，是全球首屈一指的 Android 應用程式盛會。展覽免費入場，把握最後報名機會！",
+      "url": "http://andevcon.com",
+      "sponsored": false
+    }
+  ]
+}

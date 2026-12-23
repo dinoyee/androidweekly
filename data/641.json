@@ -1,0 +1,196 @@
+{
+  "number": 641,
+  "date": "2024-09-22",
+  "href": "/issues/issue-641",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Genius Scan SDK：在 App 中加入文件掃描器",
+      "summary": "在 App 中嵌入支援 OCR 的可靠掃描器，讓客戶掃描清晰易讀的高品質文件，也方便你後續處理。Genius Scan 的技術獲得數百家公司與數百萬名使用者信賴，支援 Android、iOS 與跨平台框架。",
+      "url": "https://geniusscansdk.com/?utm_source=android_weekly&utm_medium=referral&utm_campaign=android_weekly_2024_09_22",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆掌握 Coroutine 的取消機制",
+      "summary": "Waqas Younis 探討在 Android 這類受生命週期影響的環境中，為何應盡量讓每個 suspend 函式都能取消。",
+      "url": "https://waqasyounis334.medium.com/canceling-a-coroutine-simplified-0000b5b4c895",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開箱即用的 Bottom Sheet",
+      "summary": "Alex Styl 介紹 Composables Core Bottom Sheets。這款 Bottom Sheet 元件沒有預設樣式，可自由自訂，打造 App 所需的各種底部面板。",
+      "url": "https://composables.com/jetpack-compose-tutorials/bottom-sheets-that-just-work",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動 App 發版是隱形殺手",
+      "summary": "在工具間來回切換、催行銷團隊交文案、找相關人員簽核，還得在 Play Console 裡小心翼翼地操作……這些瑣事消磨生產力、好心情與耐心。了解行動 App 發版為何成為隱形殺手，以及 Runway 如何幫上忙。",
+      "url": "https://www.runway.team/blog/why-mobile-releases-are-a-silent-killer?utm_source=newsletter&utm_medium=android-weekly&utm_campaign=sept-sponsors",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "圖解 Kotlin Multiplatform",
+      "summary": "Stephen Siapno 用圖解說明如何將 Kotlin Multiplatform 整合到不同架構中。",
+      "url": "https://proandroiddev.com/exploring-kotlin-multiplatform-a-visual-guide-734b85132d68",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 JaCoCo 與 AGP 8.5：追蹤程式碼涵蓋率",
+      "summary": "Ivan Dimitrov 介紹如何簡化 JaCoCo 與 AGP 8.5 的整合流程。",
+      "url": "https://proandroiddev.com/mastering-jacoco-with-agp-8-5-pursuit-of-code-coverage-d3f57c0587a3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "PDFViewerFragment — AndroidX",
+      "summary": "Nav Singh 探索 AndroidX 新推出的 PdfViewer 函式庫。",
+      "url": "https://proandroiddev.com/pdfviewerfragment-androidx-b31cd5398ac4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用工具跳脫教條：用 Compiler Explorer 提升 Android 開發能力",
+      "summary": "用 Compiler Explorer 深入編譯器，看看 Google 為 Android 執行環境所做的最佳化如何實際運作。",
+      "url": "https://android-developers.googleblog.com/2024/09/become-better-android-developer-compiler-explorer.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實測 Android App 的無障礙功能：Clue",
+      "summary": "Eevis Panula 整理〈這款 App 符合無障礙需求嗎？現場測試示範〉的演講重點，並補充在 Droidcon Berlin 未談到的內容。",
+      "url": "https://eevis.codes/blog/2024-09-15/testing-android-app-accessibility-clue/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Victor Brandalise 談如何用 Kotlin 2.0 開發 Android App",
+      "summary": "Victor Brandalise 介紹 Kotlin 2.0 新增的幾項語言功能。",
+      "url": "https://victorbrandalise.com/using-kotlin-2-0-for-android-development/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼不該用單例（object）定義例外",
+      "summary": "Shreyas Patil 探討在 Kotlin 處理例外與錯誤時，每位開發者都該思考的問題。",
+      "url": "https://blog.shreyaspatil.dev/kotlin-exception-handling-why-singleton-exceptions-are-a-bad-idea",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造人人可用的數位助理，第 3 篇",
+      "summary": "Thomas Künneth 延續數位助理系列，這次探討 App 需要具備哪些條件，才能在 Android 上擔任數位助理。",
+      "url": "https://dev.to/tkuenneth/on-building-a-digital-assistant-for-the-rest-of-us-part-3-4e0k",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的間距概念",
+      "summary": "Donovan LaDuke 分享一套判斷方式，幫你在需要固定間距時選擇合適做法，清楚表達設計意圖，也方便長期維護。",
+      "url": "https://dladukedev.com/articles/044_spacing_concepts_compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 載入初始資料，第 2 篇：逐一解惑",
+      "summary": "Jaewoong Eum 逐一解答 Jetpack Compose 初次載入資料時的常見問題，希望能釐清大部分疑惑。",
+      "url": "https://skydoves.medium.com/loading-initial-data-part-2-clear-all-your-doubts-0f621bfd06a0",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。來這裡推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rin",
+      "summary": "從 Circuit 獲得靈感，以 rememberRetained{} 擴充 Compose Multiplatform 的功能。",
+      "url": "https://github.com/takahirom/Rin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose 版 Material Design 3 推出 1.3 版",
+      "summary": "Compose Material 3 元件 1.3 版登場，為 Material 元件與主題設定帶來幾項變更。",
+      "url": "https://m3.material.io/blog/material-3-compose-1-3",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Photos API 更新：推出 Picker API 並調整 Library API",
+      "summary": "Google 宣布更新 Google Photos API，讓使用者更容易安全地分享相片，也讓開發者更容易整合 Google Photos。",
+      "url": "https://developers.googleblog.com/en/google-photos-picker-api-launch-and-library-api-updates/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "重構 Gilded Rose（1/4）",
+      "summary": "Charfaoui Younes 先介紹這道 Kata 練習題，再加入必要設定與測試，為接下來的重構挑戰做好準備。",
+      "url": "https://www.youtube.com/watch?v=0q69Sjsu7AQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 KMP 專案中用 Koin 取得 Android Context",
+      "summary": "Stevdza-San 示範如何在 KMP 專案中透過 Koin 取得 Android Context。",
+      "url": "https://www.youtube.com/watch?v=5qc24AQ6ktc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Balázs Gerlei 一起解決 WebView 的安全問題",
+      "summary": "Balázs Gerlei 說明如何強化 WebView 的安全性，並指出這些看似簡單、實則複雜的 API 隱藏了哪些安全問題。",
+      "url": "https://www.youtube.com/watch?v=znKXm2wdaWY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TypeAlias Show #2：多游標妙用、Kotlin 路線圖更新與不用方向鍵的導覽技巧",
+      "summary": "Dave Leeds 介紹多游標技巧、Kotlin 路線圖的最新動態，以及不靠方向鍵移動游標的方法。",
+      "url": "https://www.youtube.com/watch?v=fcul4vIbqiI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Media3 擴充媒體編輯流程",
+      "summary": "Nevin Mital 介紹 Jetpack Media3 與 Transformer 提供的 API，並示範如何在 App 中逐步導入 Transformer，無須替換整套編輯流程。",
+      "url": "https://www.youtube.com/watch?v=7vmiYP4vNUE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android App 載入初始資料只有一種正確做法嗎？",
+      "summary": "Philipp Lackner 介紹在 Android 畫面載入初始資料的三種做法，包括 LaunchedEffect、ViewModel init，以及另一種較少人知道的方法。",
+      "url": "https://www.youtube.com/watch?v=mNKQ9dc1knI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "重現 AllTrails UI，第 1 部分：搭建骨架",
+      "summary": "在這段直播錄影中，Adam McNeilly 嘗試重現 AllTrails App 的首頁介面。",
+      "url": "https://www.youtube.com/watch?v=ZSjo-Gz6H4Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 上用 Retrofit 發送 HTTP 請求",
+      "summary": "Daniel Atitienei 示範如何發送 POST、CREATE、UPDATE 與 DELETE 等不同類型的請求，以及如何加入標頭、查詢參數與自訂路徑。",
+      "url": "https://www.youtube.com/watch?v=sLuQbiNa040",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "回顧在 JetBrains 的 20 年",
+      "summary": "本月是 Eugene Petrenko 加入 JetBrains 的 20 週年。他從學生開發者一路走到領導 IDE Services 部門。",
+      "url": "https://jonnyzzz.com/blog/2024/09/17/Eugene-20-years/",
+      "sponsored": false
+    }
+  ]
+}

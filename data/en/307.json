@@ -1,0 +1,161 @@
+{
+  "number": 307,
+  "date": "2018-04-29",
+  "href": "/issues/issue-307",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing Constraint Layout 1.1",
+      "summary": "Constraint Layout 1.1 was recently released as stable and there’s a lot to love. Android Developer Advocate Sean McQuillan describes the numerous improvements in this new release.",
+      "url": "https://medium.com/google-developers/introducing-constraint-layout-1-1-d07fc02406bc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pro Android Studio - Refactoring",
+      "summary": "This post by Jeroen Mols zooms in on the most useful refactoring options of Android Studio.",
+      "url": "https://jeroenmols.com/blog/2018/04/26/androidstudioshortcuts2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to reproduce Dagger functions or develop your own DI in Kotlin?",
+      "summary": "In this article, Marcin Jeleński shows you how basic Dagger features can be easily replaced in Kotlin, and in the two following parts, he’ll cover testing, mocking and advanced Dagger usage.",
+      "url": "https://blog.indoorway.com/how-to-reproduce-dagger-functions-or-develop-your-own-di-in-kotlin-b8dfd5cdea0c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android and App Engine with Kotlin",
+      "summary": "iñaki villar shows how to build App Engine backends for Android mobile apps.",
+      "url": "https://proandroiddev.com/android-and-app-engine-with-kotlin-c2db393e576e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile Continuous Integration and Delivery for you",
+      "summary": "Bitrise automates build, test and deployment for Fox, InVision, Grindr, PagerDuty and the community of 40K+ developers. Craft powerful workflows with 170+ integrations and run the same config locally with our CLI. Sign up to Bitrise and deploy your Android app in minutes",
+      "url": "https://www.bitrise.io/?utm_source=android_weekly&utm_medium=newsletter&utm_campaign=w17",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines and RxJava — An Asynchronicity Comparison (Part 4)",
+      "summary": "Manuel Vicente Vivo continues his series, introducing a library for interop between RxJava and Coroutines.",
+      "url": "https://medium.com/@manuelvicnt/coroutines-and-rxjava-an-asynchronicity-comparison-part-4-interop-library-4a2439a690f9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "LiveData with SnackBar, Navigation and other events",
+      "summary": "A convenient way for a view (activity or fragment) to communicate with a ViewModel is to use LiveData observables. Jose Alcérreca shows you how it's done.",
+      "url": "https://medium.com/google-developers/livedata-with-snackbar-navigation-and-other-events-the-singleliveevent-case-ac2622673150",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ImageDecoder – Error Handling, Cropping, & Scaling",
+      "summary": "Mark Allison continues the series looking at the new ImageDecoder API, now delving into error handling, cropping, & scaling.",
+      "url": "https://blog.stylingandroid.com/imagedecoder-error-handling-cropping-scaling/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Dagger to Remember",
+      "summary": "Artur Dryomov has gone about removing simple Dagger implementations to help improve build times. He shares several examples of how this can be done using Kotlin.",
+      "url": "http://arturdryomov.online/posts/a-dagger-to-remember/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "An introduction to java.time",
+      "summary": "With Java 8, the standard library now contains one of the best date/time APIs in any language. java.time does not allow “sloppy” code anymore – it is very explicit.",
+      "url": "https://yawk.at/java.time/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OAuth in your app using Chrome Custom Tabs",
+      "summary": "Raveesh Bhalla needed to update login in his app from plain WebViews to Chrome Custom Tabs as required by Google. Here's how he did it.",
+      "url": "https://medium.com/@raveeshbhalla/how-to-perform-oauth-in-your-android-app-when-relying-upon-chrome-custom-tabs-and-an-https-redirect-fee6e251ab19",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Writing precise bug reports",
+      "summary": "This post by Daniel Hauschildt is not necessarily Android related. It's about software development and release management in general. To be more precise it's about writing precise bug reports. Daniel gives you some good tips about the must haves of a bug report and also the little caveats where the devil is in details.",
+      "url": "https://blog.photoeditorsdk.com/rebuild-or-report-211d6ac6e787",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dynamically change bundled strings",
+      "summary": "In this article Hamid Gharehdaghi will walk you through the process of dynamically changing your bundled strings. First he demonstrates a repository pattern to replace the standard Android mechanism then he introduces the restring library that exactly solves this problem. Be sure to check out the library as well.",
+      "url": "https://medium.com/@hamidgh/dynamically-change-bundled-strings-a24b97bfd306",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Android Themes - Chapter 1",
+      "summary": "In this four part series Gaurav Khanna walks you through the process of mastering Android themes. In the first chapter you'll learn how to implement it the naive way and what pitfalls to avoid. In the following chapters he'll refine the techniques and demonstrate how to do theming the right way.",
+      "url": "https://medium.com/mindorks/mastering-android-themes-chapter-1-4aadfa750ca7",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 64k Android devs",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Previewing Material Design 2.0",
+      "summary": "Raveesh Bhalla has been keeping a very close eye on various different apps and websites Google’s launched ever since the first rumors of Material Design 2.0 emerged a few months ago.",
+      "url": "https://medium.com/@raveeshbhalla/previewing-material-design-2-0-ec0215f0588f",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Responsibilities include but are not limited to developing, releasing, monitoring and maintaining native Android applications.",
+      "url": "https://www.numbrs.com/uk/careers/open-positions/details#oOh76fw2",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ThreeTenABP",
+      "summary": "An adaptation of the JSR-310 (java.time) backport for Android.",
+      "url": "https://github.com/JakeWharton/ThreeTenABP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Restring",
+      "summary": "Replace bundled Strings dynamically, or provide new translations, for Android.",
+      "url": "https://github.com/hamidness/restring",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Embedding Kotlin Playground",
+      "summary": "JetBrains has enabled embedding runnable Kotlin code in web pages.",
+      "url": "https://blog.jetbrains.com/kotlin/2018/04/embedding-kotlin-playground/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ConstraintLayout Tutorials",
+      "summary": "In this video series, you will learn, how to use the ConstraintLayout. You will learn how to use the visual layout editor, how to set and remove constraints and how to use the different features that the ConstraintLayout has to offer, like chains, guidelines, barriers, groups, aspect ratio and more.",
+      "url": "https://www.youtube.com/playlist?list=PLrnPJCHvNZuA80lNWNCLICR3qYzhw3iPI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Why MVI? Model View Intent -- The curious case of yet another pattern",
+      "summary": "At Droidcon Boston 2018, Garima Jain presented on what the MVI pattern solves - The State Problem, how it solves it.",
+      "url": "https://www.youtube.com/watch?v=KpuFW-jamVo&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

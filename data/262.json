@@ -1,0 +1,161 @@
+{
+  "number": 262,
+  "date": "2017-06-18",
+  "href": "/issues/issue-262",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓人愛上 Kotlin 的小細節",
+      "summary": "Dan Kim 分享 Kotlin 裡的貼心細節，這些小地方加起來，讓人愛上這門語言。",
+      "url": "https://m.signalvnoise.com/kotlin-its-the-little-things-8c0f501bc6ea",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一步步導入 Android Instant Apps",
+      "summary": "Kyle Venn 介紹 Vimeo 如何更新 App，加入對 Instant Apps 的支援。",
+      "url": "https://medium.com/vimeo-engineering-blog/vimeo-android-instant-apps-2f8b1e94760c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "implementation 與 api 相依性的差異",
+      "summary": "升級至 Android Studio 3.0 能大幅加快多模組專案的建置速度，但 Gradle 外掛 API 也有不相容的變更。Jeroen Mols 詳解這項變更的好處，並帶你完成升級。",
+      "url": "http://jeroenmols.com/blog/2017/06/14/androidstudio3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在既有 Java 程式碼中導入 Kotlin 的策略",
+      "summary": "Enrique López Mañas 分享將既有程式碼庫遷移至 Kotlin 的幾種實用策略。",
+      "url": "https://medium.com/@enriquelopezmanas/on-strategies-to-apply-kotlin-to-existing-java-code-6317974717ec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Kotlin 編譯器確認程式碼安全",
+      "summary": "Kotlin 的空值安全機制偶爾會讓人卡關。Dan Lew 示範幾種寫法，讓編譯器能確認程式碼安全。",
+      "url": "http://blog.danlew.net/2017/06/14/convincing-the-kotlin-compiler-that-code-is-safe/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Downloadable Fonts",
+      "summary": "Google 在 Android O 加強了字型支援。Mark Allison 介紹如何使用新的 Downloadable Fonts，以及使用時可能遇到的問題。",
+      "url": "https://blog.stylingandroid.com/downloadable-fonts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Action Boot Completed、IntentService 與 Android 8.0",
+      "summary": "Android 8.0 對背景處理的限制，又帶來一個出乎意料的副作用。",
+      "url": "https://commonsware.com/blog/2017/06/12/action_boot_completed-intentservice-android-8p0.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Kotlin 的隱藏成本（第 2 篇）",
+      "summary": "Christophe 仔細檢視編譯後的 Kotlin 程式碼，找出幾個容易忽略的陷阱。",
+      "url": "https://medium.com/@BladeCoder/exploring-kotlins-hidden-costs-part-2-324a4a50b70",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "初探 Android 上的 Kotlin 協程",
+      "summary": "Antonio Leiva 深入介紹 Kotlin 協程。",
+      "url": "https://android.jlelse.eu/a-first-walk-into-kotlin-coroutines-on-android-fe4a6e25f46a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "《Effective Java》可能如何影響 Kotlin 的設計（第 2 篇）",
+      "summary": "本系列探討《Effective Java》一書可能如何影響 Kotlin 的設計，這是第 2 篇。",
+      "url": "https://medium.com/@lukleDev/how-effective-java-may-have-influenced-the-design-of-kotlin-part-2-89844d62ddf3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 Chrome Custom Tabs",
+      "summary": "Sascha Peilicke 示範如何用自製的小型函式庫實作 Chrome Custom Tabs。函式庫會偵測 Chrome 是否可用，無法使用時就改用熟悉的 WebView。",
+      "url": "https://medium.com/@saschpe/chrome-custom-tabs-for-android-fa71777f67de",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Instacart 徵 Android 開發者",
+      "summary": "Instacart 提供生鮮雜貨配送，每週為每位使用者省下 1 小時。Amazon 才剛砸下 130 億美元與我們競爭。想打敗全球最大的電商嗎？加入我們！",
+      "url": "http://grnh.se/n6bgw71",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "來這裡不只是找份工作，更能參與有意義的事。",
+      "url": "https://willowtreeapps.com/careers",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Letgo 是成長最快的在地行動交易平台。我們透過手機推動新的二手經濟，讓每件物品都能物盡其用。自 2015 年上線以來，App 下載量已超過 45M，活躍使用者達 20M。目前在巴塞隆納和紐約設有辦公室。",
+      "url": "http://careers.letgo.com/index.php?m=portal&a=details&jobOrderID=6094667&category=extraField192231&option2=technology",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Customtabs",
+      "summary": "這個函式庫讓 Android 上的 Chrome CustomTabs 更容易使用，提供高階類別來簡化開發，也能在裝置無法使用 Chrome 時自動切換至備用方案。",
+      "url": "https://github.com/saschpe/android-customtabs",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用新的 Location APIs 簡化定位開發",
+      "summary": "Google Play services SDK 11.0.0 提供存取 LocationServices 的新方式。使用新 API，App 就不必透過 GoogleApiClient 手動管理與 Google Play services 的連線，可減少樣板程式碼，也能避開常見問題。",
+      "url": "https://android-developers.googleblog.com/2017/06/reduce-friction-with-new-location-apis.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Gradle 4.0 版本說明",
+      "summary": "Gradle 團隊宣布推出 Gradle 4.0。",
+      "url": "https://docs.gradle.org/4.0/release-notes.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Awareness APIs 現已支援 Semantic Time",
+      "summary": "Awareness APIs 現已支援 Semantic Time，可用「這個週末」、「下個假日」或「日落後」等日常說法表達時間。",
+      "url": "https://android-developers.googleblog.com/2017/06/semantic-time-support-now-available-on.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Things 開發人員預覽版 4.1",
+      "summary": "新版預覽版已推出，新增硬體支援並改善效能。",
+      "url": "https://android-developers.googleblog.com/2017/06/android-things-developer-preview-41.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Play Billing Library 開發者預覽版 DP #1 登場",
+      "summary": "Google 推出新的 Play Billing Library 開發者預覽版，簡化開發流程，讓你專注於 App 本身的邏輯，例如顯示 App 內商品及處理購買流程。",
+      "url": "https://www.youtube.com/watch?v=9chvh1WYCvw&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "有效維護既有程式碼",
+      "summary": "在這集 mini-Fragment 中，Donn 聊的是《Working Effectively with Legacy Code》。",
+      "url": "http://fragmentedpodcast.com/episodes/86/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "應用程式捷徑",
+      "summary": "Huyen 到波士頓參加 Droidcon Boston 期間，與 June 的 Android 工程師 Caren Chang 聊如何善用功能出色、卻少有人用的 App 捷徑。",
+      "url": "https://www.youtube.com/watch?v=28q6EFyRshs&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

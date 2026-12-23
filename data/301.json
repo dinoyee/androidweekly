@@ -1,0 +1,175 @@
+{
+  "number": 301,
+  "date": "2018-03-18",
+  "href": "/issues/issue-301",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "走讀採用 Clean Architecture 的程式碼庫",
+      "summary": "Yossi Segev 最近發布開源範例專案 MovieNight。他介紹專案中各個元件的作用、彼此的關係，以及開發過程中的架構決策。",
+      "url": "https://proandroiddev.com/a-guided-tour-inside-a-clean-architecture-code-base-48bb5cc9fc97",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "「並行」存取可變狀態是什麼意思？",
+      "summary": "可變狀態的概念很清楚，但在存取可變狀態時，「並行」和「同步」究竟代表什麼，常讓人混淆。Roman Elizarov 深入解釋兩者的意義。",
+      "url": "https://medium.com/@elizarov/what-is-concurrent-access-to-mutable-state-f386e5cb8292",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android P Slices：補上缺少的文件（第 1 篇）",
+      "summary": "Android P 引進 Slices API，但 Javadocs 只有零星說明，也沒提到能用它做什麼。Sebastiano Poggi 經過一番探索，加上不少推測，為 Slices 補上這份文件。",
+      "url": "http://blog.novoda.com/android-p-slices-missing-documentation-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play Console 使用指南",
+      "summary": "無論你負責商務還是技術，團隊有 1 人還是 100 人，Play Console 除了發布應用程式，還能幫上許多忙。這份指南逐一介紹各項功能與實用資源，幫助你和團隊依業務需求選用合適的功能。",
+      "url": "https://medium.com/googleplaydev/a-guide-to-the-google-play-console-1bdc79ca956f",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "到處都是模組",
+      "summary": "Ivan Morgillo 分享模組化經驗，說明如何拆分程式碼庫，讓各部分的職責更清楚，也加快建置速度。",
+      "url": "https://medium.com/@hamen/modules-modules-everywhere-cffa37449f58",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tensor & Flow 第 1 篇：Android 上的 TF 與 ML",
+      "summary": "Tensor & Flow 分為上下兩篇，探討將機器學習模型部署到 Android 應用程式所需的具體步驟。",
+      "url": "https://emuneee.com/blog/2018/03/08/tensor_and_flow_pt_1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Profilo：了解應用程式在實際使用時的效能",
+      "summary": "Facebook 行動開發團隊發表 Profilo，這是一套以行動裝置為優先、支援高吞吐量的效能追蹤函式庫。",
+      "url": "https://code.facebook.com/posts/356115241551826/profilo-understanding-app-performance-in-the-wild/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 更靈活地處理 TODO",
+      "summary": "Kotlin 已內建 TODO，但處理方式有點激進。Kaushik Gopal 分享較溫和的做法。",
+      "url": "https://tech.instacart.com/smarter-todos-with-kotlin-beb522fe9a01",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上啟動 Activity 的更好做法",
+      "summary": "Zak Taccardi 提出一套 Kotlin 解法，在將引數序列化與反序列化時，兼顧型別安全、可維護性與可測試性。",
+      "url": "https://medium.com/capital-one-developers/a-better-way-to-launch-activities-on-android-8a1045181b16",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "了解 Dagger 2 Multibindings 與 ViewModel",
+      "summary": "Alex Facciorusso 說明如何搭配使用 Dagger 2 的 multibindings 與新推出的 Architecture Components 中的 ViewModel 類別。",
+      "url": "https://blog.kotlin-academy.com/understanding-dagger-2-multibindings-viewmodel-8418eb372848",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不用框架，在 Kotlin 中實作簡單的依賴注入（第 2 篇）",
+      "summary": "本文深入探討型別類別（typeclass）的名稱由來，以及它如何透過介面定義不帶狀態的純行為。型別類別常用作設定參數，使用方便，也很適合沿著長串的函式呼叫逐層傳遞。",
+      "url": "http://www.pacoworks.com/2018/03/11/simple-dependency-injection-in-kotlin-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 6 個細節看出 Android 團隊是否運作順暢",
+      "summary": "Nick Skelton 分享 6 個快速判斷的方法，從應用程式的完成度，看出背後團隊是合作順暢，還是運作不順。",
+      "url": "https://medium.com/@nickskelton/these-6-features-immediately-tell-me-that-your-android-team-has-their-shit-together-bc49b9729e9c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 MVP 架構中搭配使用 Realm Kotlin 與 LiveData",
+      "summary": "Egbai Smile Mmumene 分享使用 Realm 的經驗，以及如何在保有 MVP 架構的同時，整合 LiveData 與 ViewModel。",
+      "url": "https://proandroiddev.com/the-realm-of-kotlin-and-live-data-using-mvp-architecture-f04fc41c914e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kripton Persistence Library 入門",
+      "summary": "這套開源函式庫簡化 Android 上使用 SQLite、Shared-Preferences 與檔案系統進行資料持久化的工作，也支援 REST 用戶端。",
+      "url": "https://medium.com/@xcesco/kripton-persistence-library-an-introduction-326498457a57",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 63k 名 Android 開發者",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發工程師",
+      "summary": "撰寫簡潔、易維護的程式碼，使用 MVP、MVVM 等新穎的 Android 架構（MVC 已經過時啦！）。希望你不怕高，我們的辦公室位於 29 樓，可以 360 度俯瞰斯德哥爾摩。",
+      "url": "https://daresay.co/job/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Udacity 行動開發課程內容開發人員（Android）",
+      "summary": "Udacity 的 Android 課程團隊正在招募內容開發人員。這份工作兼具開發與教學，你將為全球學生打造 Kotlin 和 Java 應用程式，並設計學習體驗。",
+      "url": "https://boards.greenhouse.io/udacity/jobs/4004212002#.WqMVbJPwbUJ",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發工程師：Android Excellence App",
+      "summary": "Fabulous 曾獲 Google 設計獎、入圍 Google Play Awards 最佳應用程式，並獲選為 Android Excellence App。想幫助人們在日常生活中養成健康習慣嗎？加入我們！",
+      "url": "https://blog.thefabulous.co/jobs-opening/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發工程師（不限性別）",
+      "summary": "Stocard 正在尋找全心投入的 Android 開發者。加入團隊，一起打造擁有超過 2,000 萬名使用者的歐洲領先行動錢包！Stocard 曾獲 Apple 評為年度最佳應用程式之一，也是少數獲 Google 團隊選為 Android Excellence 的應用程式。",
+      "url": "https://stocardapp.com/jobs#op-62511-senior-android-developer-mf",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ModalBottomSheetDialogFragment",
+      "summary": "依 Material 設計指南實作的強制回應式底部面板對話框。",
+      "url": "https://github.com/Commit451/ModalBottomSheetDialogFragment",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "profilo",
+      "summary": "用於收集正式環境效能追蹤資料的函式庫。",
+      "url": "https://github.com/facebookincubator/profilo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "json-2-kotlin",
+      "summary": "將 JSON 轉換為 Kotlin 資料類別。",
+      "url": "https://github.com/fractalwrench/json-2-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage",
+      "summary": "本集 Chet 和 Tor 與 Android Framework 團隊的 Felipe Leme 聊 Autofill。這個框架可協助使用者在表單中填入密碼、信用卡號碼等資料。",
+      "url": "http://androidbackstage.blogspot.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Droidcon Boston（20% 折扣），3 月 26 至 27 日",
+      "summary": "Droidcon Boston 回來了！3 月 26 至 27 日，來和活躍的波士頓 Android 社群一起參加 20+ 場演講、4 場工作坊，認識其他開發者。今天透過此連結報名可享 20% 折扣！",
+      "url": "https://www.eventbrite.com/e/droidcon-boston-2018-tickets-33623784645?discount=AW-20-OFF",
+      "sponsored": false
+    }
+  ]
+}

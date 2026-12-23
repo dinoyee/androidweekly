@@ -1,0 +1,224 @@
+{
+  "number": 502,
+  "date": "2022-01-23",
+  "href": "/issues/issue-502",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "修復損毀的 simpleperf 記錄",
+      "summary": "Pierre-Yves Ricau 示範如何修復原本無法使用的 simpleperf 追蹤記錄。",
+      "url": "https://py.hashnode.dev/fixing-simpleperf-broken-records",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 ChatTheme 自訂 Compose Chat SDK",
+      "summary": "學習使用 Stream 的 Compose ChatTheme 元件，自訂應用程式的色彩、形狀與字體樣式。",
+      "url": "https://getstream.io/blog/compose-chat-chattheme/?utm_source=AndroidWeekly&utm_medium=Newsletter_Content_Ad&utm_content=Developer&utm_campaign=AndroidWeekly_Jan2022_ChatTheme",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "非致命當機：值得關注的當機率",
+      "summary": "Bevan Steele 說明為什麼應該監控應用程式中不易察覺的當機事件。",
+      "url": "https://www.rockandnull.com/crashlytics-non-fatal/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "兩個 Composable，兩種預設字級",
+      "summary": "Rebecca Stockbridge 分享她在 Text 和 ClickableText 這兩個 Composable 中發現的預設字型設定差異。",
+      "url": "https://www.rstockbridge.dev/2022-01-18-compose-default-text-sizes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "大規模開發行動應用程式：免費電子書",
+      "summary": "全書 140+ 頁，集結 Google、Uber、Amazon 等團隊大規模開發行動應用程式的經驗。立即免費下載！",
+      "url": "https://www.bitrise.io/downloads/scaling-mobile-apps-ebook?utm_source=sponsorship&utm_medium=cpc&utm_campaign=androidweekly_2022Q1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "記住 Jetpack Compose 的 remember()",
+      "summary": "本文聚焦 Jetpack Compose 中一個容易用錯的函式 remember()。",
+      "url": "https://colintheshots.com/blog/2022/01/12/remember-remember-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Glance 開發 Android 應用程式小工具",
+      "summary": "Husayn Hakeem 介紹使用 Glance 開發應用程式小工具的基礎，並探索 Glance 的主要功能。",
+      "url": "https://proandroiddev.com/building-app-widgets-with-glance-8278cb455afa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack DataStore 入門",
+      "summary": "Simona Stojanovic 深入介紹 DataStore 的運作方式、提供的實作，以及各自的適用情境。",
+      "url": "https://medium.com/androiddevelopers/introduction-to-jetpack-datastore-3dc8d74139e7?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Jetnews 適應各種螢幕",
+      "summary": "Alex Vanyo 帶你走過更新 Jetnews 範例應用程式的設計與開發過程，改善它在各種尺寸行動裝置上的表現。",
+      "url": "https://medium.com/androiddevelopers/jetnews-for-every-screen-4d8e7927752?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AppAuth 函式庫在 Android 上驗證身分",
+      "summary": "Paul Ruiz 示範如何在現有應用程式中整合 AppAuth 函式庫，為 Android 使用者提供身分驗證與授權。",
+      "url": "https://medium.com/androiddevelopers/authenticating-on-android-with-the-appauth-library-7bea226555d5?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Firebase 在 24 小時內把點子做成遊戲",
+      "summary": "Michael Bleigh 分享他如何運用 Firebase，在 24 小時內把構想做成可玩的文字遊戲。",
+      "url": "https://medium.com/firebase-developers/pictle-idea-to-game-in-24-hours-with-firebase-a18e0da8475f?source=rss----8e8b7dc6774d---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "選擇合適的轉場動畫",
+      "summary": "簡要分析如何運用轉場動畫，讓介面更有質感。",
+      "url": "https://material.io/blog/motion-research-container-transform",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的 WindowState 搶先看",
+      "summary": "Kristen 宣布推出新的工具函式庫 WindowState，簡化應用程式適配大螢幕與摺疊裝置所需的邏輯。",
+      "url": "https://devblogs.microsoft.com/surface-duo/jetpack-compose-windowstate-preview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 GitHub Actions 自動發布函式庫",
+      "summary": "Shreyas Patil 示範如何一鍵啟動 GitHub Actions，讓它自動完成函式庫的發布工作。",
+      "url": "https://blog.shreyaspatil.dev/automate-library-publishing-to-maven-central-with-github-actions-workflow-dispatch",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose for Wear 的 CurvedRow() 與 CurvedText()",
+      "summary": "Mark Murphy 示範如何使用 Compose for Wear，讓內容沿著圓形 Wear OS 裝置的螢幕邊緣排列。",
+      "url": "https://commonsware.com/blog/2022/01/17/compose-wear-curvedrow-curvedtext.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升技術寫作能力",
+      "summary": "寫作對工程團隊主管越來越重要。Gergely Orosz 分享如何寫得更清楚、更常動筆，也寫得更有自信。",
+      "url": "https://blog.pragmaticengineer.com/becoming-a-better-writer-in-tech/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "停用 Crashlytics 對應檔上傳功能",
+      "summary": "Zarah Dominguez 用短文說明如何防止 Crashlytics 外掛程式上傳應用程式的對應檔，以及這麼做的理由。",
+      "url": "https://zarah.dev/2022/01/18/crashlytics-deobfuscate.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發 Android 密碼強度計算工具",
+      "summary": "Sylvain Saurel 逐步說明如何為 Android 開發密碼強度計算工具。",
+      "url": "https://www.ssaurel.com/blog/develop-a-password-strength-calculator-application-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 導覽函式庫的挑選標準",
+      "summary": "Mark Murphy 分享為 Compose 應用程式挑選導覽函式庫時，可以考量哪些條件。",
+      "url": "https://commonsware.com/blog/2022/01/22/navigating-compose-criteria.html",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（美國境內遠端，芝加哥／鹽湖城／美國）",
+      "summary": "我們正在尋找具備 2-3+ 年經驗的 Android 工程師加入產品開發團隊，參與 Android 應用程式從開發到營運的完整流程與後續改良。產品目前廣受好評，Android 版安裝次數已超過 140,000 次。",
+      "url": "https://grnh.se/627fee671us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（遠端）",
+      "summary": "公司總部位於華盛頓特區，提供總部現場職缺，也開放在美國各地全遠端工作。我們正在尋找 Android 軟體工程師，為房地產投資人打造最佳的 Android 使用體驗。",
+      "url": "https://jobs.lever.co/fundrise/4870436b-f123-465d-a94b-1256104ea799",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（遠端）",
+      "summary": "Social Mobile 打造通過 GMS 認證的 Android 裝置及其配套軟體。加入我們，運用 Kotlin、Coroutines、Service connections 和 Reflection 開發 SDK、系統層級元件與應用程式，工作中也常需深入研究 AOSP 來解決問題。",
+      "url": "https://socialmobile.bamboohr.com/jobs/view.php?id=42&source=aWQ9MTU%3D",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（歐洲遠端）",
+      "summary": "你將與 4 位世界級 Android 工程師合作，全面接手我們的 Android 應用程式。你會參與各部分的開發，讓使用者更容易展開戶外探險。",
+      "url": "https://www.komoot.com/jobs/EBFDAAA6FF/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DrawBox",
+      "summary": "DrawBox 是完全以 Jetpack Compose 撰寫的多用途繪圖工具，可在畫布上自由繪製各種內容。",
+      "url": "https://github.com/akshay2211/DrawBox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Chassis",
+      "summary": "輕量級 Kotlin 函式庫，可管理表單狀態並驗證欄位。",
+      "url": "https://github.com/boguszpawlowski/Chassis",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WindowState",
+      "summary": "WindowState 是 Jetpack Compose 元件，透過 Google 的 Jetpack WindowManager 函式庫，讓你輕鬆取得雙螢幕、摺疊與大螢幕裝置的視窗狀態詳細資訊。",
+      "url": "https://github.com/microsoft/surface-duo-compose-sdk/tree/main/WindowState",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin KODERS 2021",
+      "summary": "收錄 Kotlin Koders 2021 大會所有演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLCSWhEBMYD8r_kt21Xq99fSxoTuh8fU-Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何用 KDoc 和 Dokka 為 Kotlin API 加入文件？",
+      "summary": "這部影片示範如何用 KDoc 為 Kotlin API 撰寫文件，再用 Dokka 匯出。",
+      "url": "https://www.youtube.com/watch?v=GesMbOt5hIo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "DataStore 入門",
+      "summary": "跟著 Simona Stojanovic 了解 DataStore 的運作方式、提供的實作與各自的適用情境。",
+      "url": "https://www.youtube.com/watch?v=mdQjuZbLv9Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TalkBack 與 Android 無障礙功能",
+      "summary": "本集介紹 Google 螢幕閱讀器 TalkBack，以及如何用它改善應用程式的無障礙體驗。",
+      "url": "https://www.youtube.com/watch?v=_1yRVwhEv5I",
+      "sponsored": false
+    }
+  ]
+}

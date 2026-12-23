@@ -1,0 +1,210 @@
+{
+  "number": 377,
+  "date": "2019-09-01",
+  "href": "/issues/issue-377",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 SOLID 打造穩健的 Android App：第 1 篇",
+      "summary": "Jorge Nicolás Nogueiras 系列文章的首篇，介紹如何將 SOLID 原則應用於架構設計。",
+      "url": "https://medium.com/@nogueiras/make-your-android-application-rock-solid-part-one-ba71774f864e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "採用 Dagger 2 的 2 年後",
+      "summary": "這篇文章坦誠回顧導入 Dagger 2 的經驗：原本就混亂的架構，在引入相依性注入後反而更糟。若你正考慮在 App 中採用 Dagger 2，文中有不少值得參考的心得。",
+      "url": "https://www.philosophicalhacker.com/post/dagger-2-years-later/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識全新 Instabug：除了回報錯誤，還能做更多！",
+      "summary": "Instabug 提供即時回饋與問題發生當下的情境資訊，幫助行動開發團隊與客戶保持聯繫、加快迭代，並更有把握地發布產品。來看看開發與產品團隊如何輕鬆收集 Beta 測試者與客戶的錯誤回報及意見。",
+      "url": "https://instabug.com/product-overview?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q319-september",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何為 Room 的 runInTransaction 撰寫單元測試",
+      "summary": "Peter Törnhult 分享如何用 MockK 驗證 runInTransaction 內部呼叫了哪些方法。",
+      "url": "https://medium.com/p/how-to-unit-test-room-runintransaction-3bac366e13f7?source=email-29f289d10ae--writer.postDistributed&sk=a689b51fdca093bdc4719d3c1fdb2ccd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 App 設計稿轉為可直接上線的程式碼",
+      "summary": "Supernova 可將 Sketch 與 Adobe XD 設計稿轉成適用於 iOS、Android、React Native 和 Flutter 的上線用程式碼。它遵循現代開發最佳實務，同時保有彈性，讓你專注於開發。立即免費試用 14 天。",
+      "url": "https://supernova.io/?utm_source=androidweekly&utm_medium=partner&utm_campaign=ad",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Git Hooks 改善開發流程",
+      "summary": "Enrique López Mañas 示範如何透過 Git Hooks 執行指令稿，自動對變更執行單元測試與靜態程式碼檢查。",
+      "url": "https://medium.com/@enriquelopezmanas/using-git-hooks-to-improve-your-development-workflow-8f5a1fb81ec7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack 函式庫 CameraX 的核心原則",
+      "summary": "Oscar Wahltinez 介紹 CameraX 的基本原則，也整理這個 Jetpack 函式庫自 Google I/O 2019 發表以來的幾項變化。",
+      "url": "https://medium.com/androiddevelopers/core-principles-behind-camerax-jetpack-library-8e8380f7604c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Cloud Storage for Firebase 的新版 list API",
+      "summary": "Cloud Storage for Firebase 最近支援列出儲存桶與資料夾中的檔案。Doug Stevenson 介紹這項新功能。",
+      "url": "https://medium.com/firebase-developers/using-the-new-list-api-in-cloud-storage-for-firebase-12d667fdc130",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Now in Android：第 #3 集",
+      "summary": "Chet Haase 分享 Android 圈近期值得關注的動態。",
+      "url": "https://medium.com/androiddevelopers/now-in-android-episode-3-7965985c39c9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android 動畫更聰明",
+      "summary": "Nick Butcher 介紹幾個撰寫 Android App 動畫的技巧，特別著重如何讓動畫與反應式架構順暢配合。",
+      "url": "https://medium.com/androiddevelopers/motional-intelligence-build-smarter-animations-821af4d5f8c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AndroidX 建立 Activity 與 Fragment 版面配置",
+      "summary": "想用比 setContentView 更簡單的方式載入 View 嗎？Bryan Lindsey 示範如何利用近期的 AndroidX 函式庫更新簡化寫法。",
+      "url": "https://www.bignerdranch.com/blog/activity-and-fragment-layouts-with-androidx/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Android 函式庫發布到 MavenCentral",
+      "summary": "將開源函式庫發布到 MavenCentral 可能很棘手，尤其是想讓發布流程自動化時。Márton Braun 透過這份詳盡指南，帶你逐步完成。",
+      "url": "https://blog.autsoft.hu/publishing-an-android-library-to-mavencentral-in-2019/amp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我從資深軟體工程師身上學到的事",
+      "summary": "Neil Kakkar 曾與一位資深軟體工程師比鄰而坐，共事一年。他分享這段期間的收穫。",
+      "url": "https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆建立動作與 UI 狀態的對應關係",
+      "summary": "Ahmed Rizwan 以簡單範例說明如何搭配 LiveData、Coroutine 與 ViewModel，將動作對應到 UI 狀態。",
+      "url": "https://android.jlelse.eu/architecture-components-easy-mapping-of-actions-and-ui-state-207663e3fdd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AndroidX 建立 Activity 與 Fragment 版面配置",
+      "summary": "Google 新增了載入版面配置的方式。Big Nerd Ranch 撰文介紹如何用這項功能，讓 View 少寫幾行程式碼。",
+      "url": "https://www.bignerdranch.com/blog/activity-and-fragment-layouts-with-androidx/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2019 年還該在 Android 上解析 XML 嗎？",
+      "summary": "XML 已不再流行。如果你仍仰賴這項老技術，文中有幾個實用技巧。",
+      "url": "https://infinum.co/the-capsized-eight/to-parse-or-not-to-parse-xml-on-android-in-2019",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發主管",
+      "summary": "需具備 5+ 年原生行動 App 業界開發經驗，精通 Android SDK，熟悉 Java 或 Kotlin（或兩者），並有使用 REST API、第三方 SDK、敏捷開發流程及上架 Google Play 商店的經驗。",
+      "url": "https://thelearningcorp.bamboohr.com/jobs/view.php?id=41",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CalendarView",
+      "summary": "這款可高度自訂的 Android 日曆函式庫推出了幾項更新。",
+      "url": "https://github.com/kizitonwose/CalendarView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "contour",
+      "summary": "Square 推出的 Contour 是以 Kotlin 為優先、具備型別安全的 API，可用來建立複雜的 Android 版面配置。",
+      "url": "https://github.com/cashapp/contour",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MathCoroutinesFlow",
+      "summary": "這個 Android App 範例展示如何同時使用 Kotlin Coroutines 的 Flow 與 Channel。",
+      "url": "https://github.com/manuelvicnt/MathCoroutinesFlow",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Corbind",
+      "summary": "為 Android 平台及支援函式庫的 UI 元件提供 Kotlin Coroutines 綁定 API，支援 Flow、ReceiveChannel 與 Actor。",
+      "url": "https://ldralighieri.github.io/Corbind/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Ballon",
+      "summary": "類似工具提示的輕量彈出視窗，支援箭頭與動畫，可完全自訂。",
+      "url": "https://github.com/skydoves/Balloon",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "VerticalSeekBar",
+      "summary": "重新設計的 Android 垂直 SeekBar，外觀更美觀。",
+      "url": "https://github.com/lukelorusso/VerticalSeekBar",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin/Everywhere Chicago 2019",
+      "summary": "收錄 Kotlin/Everywhere Chicago 2019 所有演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLb1tSwQ0ReIFFJbVpbNGIvmELaucyBTaL",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "該用哪種架構模式：MVP、MVVM 還是 MVI？",
+      "summary": "本週 Donn 討論開發 App 時該選哪種模式。該用 MVP、MVVM、MVI，還是另有選擇？這集一起找答案。",
+      "url": "https://fragmentedpodcast.com/episodes/173/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何打造流暢的 Android 介面",
+      "summary": "Accenture Interactive 的 Anton Spaans 在演講中探討如何運用 Rx 與 Coroutines，讓 App 運作得更流暢、更快速。",
+      "url": "https://www.youtube.com/watch?v=7t1gLQUSYH0&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何跟上新技術",
+      "summary": "Mayuko 分享軟體工程師如何掌握新技術的動態。",
+      "url": "https://www.youtube.com/watch?v=D4MjfyOnbLE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Android Dev Summit，10 月 23–24 日",
+      "summary": "#AndroidDevSummit 將於 10 月 23–24 日登場！門票已發出，仍可報名收看直播。",
+      "url": "https://developer.android.com/dev-summit",
+      "sponsored": false
+    }
+  ]
+}

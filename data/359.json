@@ -1,0 +1,189 @@
+{
+  "number": 359,
+  "date": "2019-04-28",
+  "href": "/issues/issue-359",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "動手玩 Material Design 轉場動畫",
+      "summary": "Philippe Boisney 分享在兩個畫面之間實作 Material Design「階層式轉場」動畫的心得。",
+      "url": "https://proandroiddev.com/playing-with-material-design-transitions-b3ea90c5794c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 解狗狗謎題",
+      "summary": "Márton Braun 上週在 Twitter 出了一道 Kotlin 小挑戰，這篇文章收錄題目與多種解法。",
+      "url": "https://zsmb.co/the-dog-riddle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "raywenderlich 進階開發春季特賣",
+      "summary": "把握年度最大優惠之一，提升 Android 開發技能！影音訂閱、書籍與套書都有折扣，涵蓋 Advanced Android App Architecture、RxAndroid 等熱門內容。趁著春季優惠，為職涯再進一步！",
+      "url": "https://store.raywenderlich.com",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 小技巧：多重繼承",
+      "summary": "Uberto Barbini 在系列第 5 篇介紹 Kotlin 較少人知道的功能：by 關鍵字。",
+      "url": "https://proandroiddev.com/kotlin-pearls-multiple-inheritance-3f4d427141a5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "準備好迎接下一個 Android 挑戰了嗎？💪",
+      "summary": "只想用 Android、SQL 和 XML？只想加入新創公司？告訴 Hired 你喜歡做什麼，我們會為你媒合理想工作。選擇想投入的產業，打造喜愛的產品，掌握自己的職涯。加入 Hired。",
+      "url": "https://hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Snapshot 外掛程式登場",
+      "summary": "Matías Irland 宣布推出團隊首款開源 Android Gradle 外掛程式 Android Snapshot Publisher，讓開發者能輕鬆建立 Android Snapshot 版本。",
+      "url": "https://blog.xmartlabs.com/2019/04/18/Introducing-Android-Snapshot-Publisher/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MockWebServer 提升 UI 測試可靠性",
+      "summary": "Adam McNeilly 發現，要寫出可靠的 Espresso UI 測試，就得模擬網路層。他示範如何用 MockWebServer 做到這一點。",
+      "url": "https://tech.okcupid.com/ui-tests-with-mockwebserver/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遇到程式錯誤時，如何改善使用者體驗",
+      "summary": "即使應用程式從未當機，使用者仍可能遇到令人挫折的情況。Mirek Stanek 分享如何改善應用程式處理非預期問題的方式，讓操作體驗更友善。",
+      "url": "https://medium.com/azimolabs/dealing-with-bugs-4d6f0f1b161e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何著手將應用程式模組化",
+      "summary": "介紹過模組化應用程式的樣貌後，Jeroen Mols 在第 4 篇深入說明如何拆分既有應用程式，逐步遷移至完全模組化的架構。",
+      "url": "https://jeroenmols.com/blog/2019/04/24/modularizationhow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 儀器化測試中用 LeakCanary 偵測記憶體洩漏",
+      "summary": "Marcos Holgado 示範如何使用 LeakCanary，在執行儀器化測試時輕鬆找出記憶體洩漏。",
+      "url": "https://proandroiddev.com/detecting-memory-leaks-in-your-instrumentation-tests-using-leakcanary-1268e911d5ce",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "波希米亞封裝狂想曲",
+      "summary": "有人告訴 Dmytro Danylyk，封裝第三方函式庫是個有爭議的做法。他在這裡說明為什麼這個做法仍值得考慮。",
+      "url": "https://proandroiddev.com/bohemian-wrapsody-86a5ac3c910a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 上的 Firebase ML Kit：Smart Reply",
+      "summary": "Firebase 上週宣布，ML Kit 的新功能 Smart Reply 進入 Beta 階段。Joe Birch 說明它的運作方式，並示範如何逐步整合到應用程式中。",
+      "url": "https://joebirch.co/2019/04/24/exploring-firebase-ml-kit-on-android-smart-reply/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "WorkManager 的陷阱：修改已排程的 Worker",
+      "summary": "Craig Russell 說明重構或刪除 Worker 子類別時，可能遇到的 WorkManager 陷阱。",
+      "url": "https://craigrussell.io/2019/04/a-workmanager-pitfall-modifying-a-scheduled-worker/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的函式參照",
+      "summary": "Mark Allison 介紹 Kotlin 的函式參照，以及幾個運用函式參照的實用技巧。",
+      "url": "https://blog.stylingandroid.com/kotlin-function-references/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "idagio 資深 Android 工程師",
+      "summary": "我們正在尋找熱愛開發、重視產品的資深 Android 工程師加入行動開發團隊。Android 團隊負責開發原生應用程式，讓聽眾輕鬆串流收聽最完整的古典音樂曲庫。",
+      "url": "https://idagio-jobs.personio.de/job/106046",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Twitch Android 工程師",
+      "summary": "Twitch 行動工程團隊負責開發 Android 與 iOS 平台的影音觀看應用程式。擔任 Android 軟體工程師，你將參與一款快速演進的原生應用程式的核心開發工作，數百萬名使用者透過它進入 Twitch 社群。",
+      "url": "https://jobs.lever.co/twitch/bbc93f07-822a-4713-a41c-e0cc68807637",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者：從零打造銀行",
+      "summary": "Starling Bank 的工程師熱愛動手開發、嘗試新點子、學習新技術，並與各部門合作推出出色的產品與功能。如果你願意花心思為棘手的技術問題找出簡潔的解法，歡迎與我們聯絡。",
+      "url": "https://www.workable.com/j/C73DDED360",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "BabylonHealth 資深 Android 工程師",
+      "summary": "我們正在招募幾位 Android 工程師加入現有的 17 人團隊，讓全球每個人都能取得負擔得起的醫療服務。團隊採用 MVI 搭配 Clean Architecture，50% 的程式碼使用 Kotlin，重視開發品質。",
+      "url": "https://jobs.lever.co/babylonhealth/29884d44-ff18-41b8-ac38-4ad66a59f585",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-snapshot-publisher",
+      "summary": "Android Snapshot Publisher 是 Gradle 外掛程式，可用簡單一致的方式準備 Android Snapshot 版本，並發布至多個管道。",
+      "url": "https://github.com/xmartlabs/android-snapshot-publisher",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AsynKio",
+      "summary": "在 Android 上用 Kotlin 流暢地撰寫網路請求與 I/O 呼叫。",
+      "url": "https://github.com/CuriousNikhil/AsynKio",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ModularizationExample",
+      "summary": "以淺顯易懂的實例展示模組化的 Android 應用程式。",
+      "url": "https://github.com/JeroenMols/ModularizationExample",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "在 iOS 與 Android 上開發",
+      "summary": "Square 與 TouchLabs 宣布合作改進開發技術與函式庫，讓 Kotlin Multiplatform 更適合用於 Android 與 iOS 開發。",
+      "url": "https://developer.squareup.com/blog/developing-on-ios-and-android/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Q Scoped Storage：最佳實務與最新調整",
+      "summary": "Google 公布了強制開發者採用 Scoped Storage 的時程調整。",
+      "url": "https://android-developers.googleblog.com/2019/04/android-q-scoped-storage-best-practices.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon Italy 2019",
+      "summary": "這份播放清單收錄 Droidcon Italy 2019 的所有演講。",
+      "url": "https://www.youtube.com/playlist?list=PL4ebO4PmeAi6jtfp4QcZCEIQ3mBSgq-ck",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "委派機制的設計巧思",
+      "summary": "探討以委派機制設計 Kotlin 函式庫時的重要取捨，並介紹 AutSoft 的開源函式庫 Krate，它封裝了 Android 的 SharedPreferences。",
+      "url": "https://www.youtube.com/watch?v=jTmHNo48zs0&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

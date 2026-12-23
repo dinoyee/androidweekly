@@ -1,0 +1,231 @@
+{
+  "number": 509,
+  "date": "2022-03-13",
+  "href": "/issues/issue-509",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 與領域驅動設計：值物件",
+      "summary": "Florian Benz 示範 Kotlin 如何讓使用值物件變得有趣。",
+      "url": "https://dev.to/flbenz/kotlin-and-domain-driven-design-value-objects-4m32",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "參加 Mobile March Madness，最高可贏得 $1000",
+      "summary": "Embrace 為辛勤的行動開發從業者舉辦 NCAA 錦標賽賽果預測活動。免費參加，冠軍可獲得 $1000，亞軍 $500。來考驗你預測大學籃球賽果的眼光！",
+      "url": "https://go.embrace.io/EVNT-Mobile-March-Madness_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-507",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用註解告訴 Compose 編譯器何時會發生變更",
+      "summary": "Shreyas Patil 介紹兩個註解，協助 Compose 判斷值何時改變。",
+      "url": "https://blog.shreyaspatil.dev/promise-compose-compiler-and-imply-when-youll-change",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MockK 單元測試技巧：第 1 部分",
+      "summary": "David 分享 MockK 測試技巧，包括如何驗證私有方法的回傳值，以及如何測試 LiveData 的變化。",
+      "url": "https://dev.to/davidibrahim/unit-testing-with-mockk-tweaks-and-tricks-part1-2f6i",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "什麼是行動 App 效能監控（APM）？",
+      "summary": "閱讀《行動 App 效能監控指南》，了解下次發布 App 時該監控哪些指標，以及如何在開發功能與改善效能之間取得平衡。",
+      "url": "https://try.instabug.com/ebook/mobile-application-monitoring-guide/?utm_source=androidweekly&utm_medium=sponsorship&utm_campaign=fy22-q1-spon-android",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 WorkManager 下載檔案的逐步指南",
+      "summary": "Rahul Ray 透過範例，逐步示範如何用 WorkManager 在 App 中實作下載功能。",
+      "url": "https://proandroiddev.com/step-by-step-guide-to-download-files-with-workmanager-b0231b03efd1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 PreviewParameter 簡化 Compose 預覽",
+      "summary": "Hitesh Chopra 示範如何使用 PreviewParameter 註解改善 Jetpack Compose 預覽。",
+      "url": "https://proandroiddev.com/cleaner-previews-in-compose-with-previewparameter-1bb9c48facbc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解析用於 App 小工具的 Jetpack Glance",
+      "summary": "Glance API 無法與 Jetpack Compose 互通，使用上也有一些限制。Marcel Pintó 解析其中幾項限制，並整理用 Glance 開發 AppWidgets 時應考量的重點。",
+      "url": "https://medium.com/androiddevelopers/demystifying-jetpack-glance-for-app-widgets-8fbc7041955c?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Firebase Performance Monitoring 如何改善 App 啟動時間",
+      "summary": "Viswanathan Munisamy 深入介紹 Firebase Performance Monitoring，以及這項工具對 Android App 冷啟動的影響。",
+      "url": "https://firebase.googleblog.com/2022/03/how-Firebase-Performance-Monitoring-optimized-app-startup-time.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play 商店採用 Jetpack Compose 的經驗",
+      "summary": "了解 Google Play 商店導入 Jetpack Compose 的策略，以及團隊如何克服具體的效能問題，提升開發者的生產力與工作滿意度。",
+      "url": "https://android-developers.googleblog.com/2022/03/play-time-with-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App 內購買入門",
+      "summary": "Mattia Ferigutti 介紹 App 內購買的基本用法，並示範如何將相關函式庫整合到下一個專案。",
+      "url": "https://www.raywenderlich.com/29912054-getting-started-with-in-app-purchases",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 WebView 中啟用 Certificate Transparency 檢查",
+      "summary": "Matthew Dolan 探討 WebView 支援 Certificate Transparency 檢查時面臨的問題。",
+      "url": "https://proandroiddev.com/android-security-enabling-certificate-transparency-checks-in-webviews-f32e52e295c9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 CompositionLocal 提供資料",
+      "summary": "James Shvarts 介紹 Compose 的 CompositionLocal API，讓 composable 之間能隱式共享值，省去透過參數傳遞的步驟。",
+      "url": "https://www.valueof.io/blog/compose-compositionlocal-compositionlocalprovider",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 實作 Redux",
+      "summary": "Amr Yousef 介紹近期如何為 Kotlin Multiplatform 專案實作受 Redux 啟發的狀態管理方案，以及如何與 Android 和 iOS 的 UI 串接。",
+      "url": "https://amryousef.me/redux-kmp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 中簡潔地轉換 StateFlow",
+      "summary": "StateFlow 缺少 LiveData 提供的簡易轉換操作。Matt Robertson 示範如何用擴充函式補上這些操作。",
+      "url": "https://proandroiddev.com/clean-stateflow-transformations-in-kotlin-608f4c7de5ab",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端）",
+      "summary": "我們尋找應變靈活的資深 Android 開發者，讓全球數百萬人用到你寫的程式碼。你將加入資深 Android 開發團隊，與經驗豐富的 CTO、獲獎設計師及研究團隊合作。",
+      "url": "https://apply.workable.com/fabulousco/j/D5C26AAF24/?utm_source=android_weekly&utm_medium=email",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（倫敦或遠端）",
+      "summary": "Ctrl Group 開發數位健康產品，讓人人都能獲得個人化醫療照護。我們招募 Android 工程師，可在倫敦或遠端工作。團隊使用 Kotlin 和 Jetpack Compose，全員採用 Shape Up 模式開發產品。",
+      "url": "https://www.ctrl-group.com/careers/android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（柏林，可遠端）",
+      "summary": "你將參與 Android App 各部分的開發，讓使用者更容易展開戶外冒險。從導航、路線規劃到社群互動與內容視覺化，多元的功能讓工作兼具挑戰與樂趣。",
+      "url": "https://apply.workable.com/komoot/j/EBFDAAA6FF/apply/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（美國遠端）",
+      "summary": "我們開發全原生 Android App，協助醫療專業人員提升日常工作效率與病患照護品質。App 採用 100% Kotlin 和最新的 Jetpack 函式庫，目前正轉用 Jetpack Compose。歡迎加入全面遠端工作的 Android 團隊！",
+      "url": "https://grnh.se/10c6adfb1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（美國）",
+      "summary": "GoPro 的 Android 軟體工程師負責開發、實作與測試 Android 裝置上的軟體，讓裝置成為串連相機、雲端、手機與使用者的生態系統一環。",
+      "url": "https://grnh.se/4f91616b1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（安大略省多倫多、卑詩省溫哥華）",
+      "summary": "Konrad 招募各種資歷的 Android 開發者，加入行動團隊，為全球備受矚目的企業開發原生 App。我們的團隊有 200+ 名開發者，樂於解決難題、持續學習，也享受開發的樂趣！",
+      "url": "https://grnh.se/288422e83us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Metaphor",
+      "summary": "Metaphor 是一套方便加入 Material Motion 動畫的函式庫。",
+      "url": "https://github.com/AndroidPoet/Metaphor",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "colorpicker-compose",
+      "summary": "Jetpack Compose 選色器函式庫，可點選相簿照片等任意圖片上的顏色來取色，也提供亮度與 Alpha 滑桿，可調整 ARGB 色值。",
+      "url": "https://github.com/skydoves/colorpicker-compose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "App Excellence Summit 2022 於 4 月 12 日登場",
+      "summary": "4 月 12 日與 Google 一起學習如何開發高品質 Android App，並擴大業務規模。",
+      "url": "https://android-developers.googleblog.com/2022/03/app-excellence-summit-2022.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "為 App 釋出 60% 的儲存空間",
+      "summary": "為了減少不必要的解除安裝，讓使用者更充分利用裝置，Google 已著手開發 App 封存功能。",
+      "url": "https://android-developers.googleblog.com/2022/03/freeing-up-60-of-storage-for-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TOA：Jetpack Compose 的自適應版面配置",
+      "summary": "Adam McNeilly 在這場演講中探討如何用 Jetpack Compose 建立自適應版面配置。",
+      "url": "https://www.youtube.com/watch?v=Spp9RRm3hIQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Zarah 的 Android 開發者社群故事",
+      "summary": "跟著 Zarah Dominguez 回顧她的 Android 開發歷程，聽她分享如何找到來自世界各地、同樣熱愛 Android 且彼此支持的開發者。也來尋找屬於你的社群！",
+      "url": "https://www.youtube.com/watch?v=ZKbuqDbk-0c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#TheAndroidShow：平板、Jetpack Compose 與 Android 13",
+      "summary": "本集 #TheAndroidShow 由 Florina 和 Huyen 主持，帶你一探 Jetpack Compose 幕後，並介紹平板與大螢幕、Android 13 及今年 Android 的其他重要議題。",
+      "url": "https://www.youtube.com/watch?v=WL9h46CymlU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "和 Salomon Brys 聊 Kodein",
+      "summary": "Nicola Corti 邀請 Salomon Brys 上台聊 Kodein，探討 Kotlin 中的相依性注入。",
+      "url": "https://thebakery.dev/29/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Chats：如何在 Android 開發職涯更進一步",
+      "summary": "Scott 是一名中階 Android 工程師，想知道如何在職涯上更進一步。這集一起討論他接下來的選擇，以及如何付諸行動。",
+      "url": "https://www.youtube.com/watch?v=ApxsJWOyPlw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose：簡單管理 MVVM 狀態",
+      "summary": "這部影片示範如何只用一個狀態變數，管理整個畫面的所有狀態。",
+      "url": "https://www.youtube.com/watch?v=KTvP27FpXd0",
+      "sponsored": false
+    }
+  ]
+}

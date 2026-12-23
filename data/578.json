@@ -1,0 +1,154 @@
+{
+  "number": 578,
+  "date": "2023-07-09",
+  "href": "/issues/issue-578",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "從使用者角度衡量行動應用程式效能",
+      "summary": "Pierre-Yves Ricau 說明為什麼行動應用程式團隊應優先追蹤能反映使用者實際體驗的效能指標。",
+      "url": "https://blog.p-y.wtf/user-centric-mobile-performance",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報和社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫上 Android 開發者，歡迎聯絡我們，在近期週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Emoji 大砲發射！如何處理數百個 UI 元素的更新",
+      "summary": "Piotr Prus 分享如何在 Jetpack Compose 中更新狀態，即使畫面上有數百個元素，UI 也不會卡住。",
+      "url": "https://proandroiddev.com/blast-off-managing-hundreds-of-ui-updates-for-an-emoji-cannon-37ecb25c2e88",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何為 Java 和 Kotlin 的私有方法撰寫單元測試",
+      "summary": "該不該測試程式碼中的私有方法，由你決定。Govind Dixit 示範具體做法。",
+      "url": "https://medium.com/mindorks/how-to-unit-test-private-methods-in-java-and-kotlin-d3cae49dccd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中使用 Lottie 動畫",
+      "summary": "Caner Kaşeler 介紹如何在 Jetpack Compose 中使用 Lottie 動畫，並依業務邏輯控制動畫。",
+      "url": "https://proandroiddev.com/lottie-animation-and-jetpack-compose-b0a2c92d74e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何建構結構清晰的 SSEClient Flow",
+      "summary": "Mário A M Martins 推薦一組常見的技術與架構，用來實作由伺服器即時推送更新的功能。",
+      "url": "https://proandroiddev.com/how-to-build-a-clean-sseclient-flow-69c623fcc9e2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 與 iOS 上使用 Jetpack Compose Multiplatform",
+      "summary": "exyte 探討繼 KMM 之後，Kotlin 跨平台開發如何邁向 Compose Multiplatform。",
+      "url": "https://proandroiddev.com/jetpack-compose-multiplatform-android-ios-4a87ba417caa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Redwood 結合原生 UI 與跨平台 Compose",
+      "summary": "Jake Wharton 宣布推出 Redwood 0.5「beta」版。Redwood 是 Cash App 使用 Compose 打造跨平台行動用戶端 UI 的方案。",
+      "url": "https://code.cash.app/native-ui-and-multiplatform-compose-with-redwood",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "文字不一定會等比例縮放",
+      "summary": "Mark Murphy 分享 Android 字型縮放的建議，並介紹 Android 14 如何支援非線性字型縮放。",
+      "url": "https://commonsware.com/blog/2023/07/08/text-will-not-always-scale.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 中將使用回呼的 SDK 方法轉為協程",
+      "summary": "正在使用 Kotlin Coroutines，遇到的函式庫卻採用回呼？Bevan Steele 示範如何將回呼轉為協程。",
+      "url": "https://www.rockandnull.com/convert-callbacks-coroutines-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Google 的 Health Connect",
+      "summary": "Sanskar 介紹 Google 的新系統 Health Connect。它能將健康資料安全地儲存在裝置上，讓使用者清楚掌握並完全控制資料存取權。",
+      "url": "https://www.roro.io/post/a-look-into-health-connect",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的 Filament 指南",
+      "summary": "Victor Brandalise 示範如何在 Jetpack Compose 中使用 Filament，算繪以 Blender 建立的模型。",
+      "url": "https://victorbrandalise.com/a-guide-to-filament-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用全新現成教材教授 Kotlin",
+      "summary": "隨著 Kotlin 社群與生態系成長，市場對 Kotlin 開發者的需求也持續上升。我們希望為資訊科學教師提供合適的工具與最新教材，協助他們培育人才。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/07/teach-kotlin-with-our-new-course/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Notebook 登場",
+      "summary": "IntelliJ IDEA 的 Kotlin Notebook 外掛程式已推出首個實驗版本！本文介紹外掛程式的功能與使用情境。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/07/introducing-kotlin-notebook/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.9.0 正式推出",
+      "summary": "Kotlin 1.9.0 已發布，適用於 JVM 的 K2 編譯器也進入 Beta 階段。這個版本新增多項語言功能，並改進 Kotlin Multiplatform 與 Kotlin/Native。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/07/kotlin-1-9-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "讓工具幫你用 Extract parameter 重構",
+      "summary": "Jov Mit 分享一個小技巧，示範如何使用 Extract parameter 重構功能。",
+      "url": "https://www.youtube.com/watch?v=lPhDb0zUMVU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "前景服務：Android 基礎入門 2023",
+      "summary": "Philipp Lackner 在影片中介紹 Android 的服務與前景服務，以及兩者的用法。",
+      "url": "https://www.youtube.com/watch?v=YZL-_XJSClc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 1.9.0 有哪些新功能？",
+      "summary": "Kotlin 1.9.0 將多項語言功能列為穩定功能，包括 data objects、Enum 類別的 entries 屬性、inline value classes 的次要建構子，以及 range until 運算子。",
+      "url": "https://www.youtube.com/watch?v=fvwTZc-dxsM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "掌握副作用：認識 rememberCoroutineScope 😁！",
+      "summary": "Charfaoui Younes 在這個短篇系列中介紹 Compose Side Effects API，帶你認識打造出色 Compose UI 的各種選擇。",
+      "url": "https://www.youtube.com/watch?v=Gf5esAfQ87A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Notebook 登場",
+      "summary": "Kotlin Notebook 是 IntelliJ IDEA Ultimate 的新外掛程式，結合 Kotlin 的功能與互動式筆記本的概念。",
+      "url": "https://www.youtube.com/watch?v=2PLYlDJPelQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Developer Expert 系列：Ahmed Tikiwa",
+      "summary": "來自荷蘭的 Android #GDE Ahmed Tikiwa 分享 GDE 計畫如何演進，讓開發者有更多途徑成為 GDE。",
+      "url": "https://www.youtube.com/watch?v=Rl2dmjb2hQo",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "number": 603,
+  "date": "2023-12-31",
+  "href": "/issues/issue-603",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Android 動態功能模組的發布方式",
+      "summary": "Hasan Abdullah 從設定第一個動態功能模組（DFM）談起，逐步說明如何解決開發者常遇到的問題。",
+      "url": "https://proandroiddev.com/mastering-android-dynamic-feature-module-delivery-1-3-3cf08afd1e42",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的同步與非同步執行",
+      "summary": "了解 Kotlin 非同步程式碼在較複雜的情境下如何執行。",
+      "url": "https://proandroiddev.com/synchronous-and-asynchronous-runs-run-runcatching-runblocking-and-runinterruptible-in-kotlin-58405c0e6fee",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配資料類別與 MVI 掌握 Jetpack Compose 的 Lazy List",
+      "summary": "Clinton Teegarden 探討如何設計與運用資料類別，在 MVI（Model-View-Intent）模式下建立簡潔高效的 Lazy List Composable 元件。",
+      "url": "https://proandroiddev.com/mastering-lazy-lists-in-jetpack-compose-with-data-classes-and-mvi-da240800c6e9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "協同程式的結構化並行：解析基本概念",
+      "summary": "Rohit Singh 說明 Kotlin Coroutines 中結構化並行的基本概念。",
+      "url": "https://medium.com/@rohitsingh14101992/structured-concurrency-for-coroutines-unraveling-the-fundamentals-49c1f0efbf98",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose for Web 中使用 CSS 函式庫",
+      "summary": "使用第三方樣式時有幾個容易踩到的坑，Gustavo Fão Valvassori 分享應對技巧。",
+      "url": "https://touchlab.co/compose-html-style-libraries",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 打造街機遊戲 Flappy Musk.eteer",
+      "summary": "Nirbhay Pherwani 逐步示範如何打造讓人身歷其境的手機遊戲。",
+      "url": "https://proandroiddev.com/building-the-flappy-musk-eteer-arcade-game-with-jetpack-compose-d2af63a634ea",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KtorBoost",
+      "summary": "Ktor Boost 提供函式，將 HTTP 請求結果封裝在 Kotlin 的 Result 類別中，簡化 Ktor 的請求流程，讓成功與失敗的處理方式更清楚，也更容易管理錯誤。",
+      "url": "https://github.com/AndroidPoet/KtorBoost",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為什麼開發者採用 TDD？",
+      "summary": "Jov Mit 探討開發者採用測試驅動開發（TDD）撰寫程式碼的幾個原因。",
+      "url": "https://www.youtube.com/watch?v=N0zeWCZxwqE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "我用 Google 全新的 Gemini AI 打造了 Android 應用程式",
+      "summary": "Philipp Lackner 示範如何用 Google 全新的 Gemini AI 開發 Android 應用程式。",
+      "url": "https://www.youtube.com/watch?v=i7PJwg0lrU0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Duet AI for #Firebase 開放早期預覽，Firestore 支援時間點復原",
+      "summary": "puf 介紹 Duet AI for Firebase 的更新、Firestore 的時間點復原功能，以及如何透過 Node SDK 存取多個 Firestore 資料庫、撤銷「使用 Apple 登入」權杖等。",
+      "url": "https://www.youtube.com/watch?v=XC4bMSti1gI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "開發出色 Kotlin Multiplatform 應用程式的最佳實務",
+      "summary": "Pamela Hill 分享妥善運用 Kotlin Multiplatform 的建議做法。",
+      "url": "https://www.youtube.com/watch?v=j4_CeyL3ri0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "4 分鐘學會在 Jetpack Compose 中搭配使用 TabRow 與 Horizontal Pager",
+      "summary": "Stevdza-San 示範如何在 Jetpack Compose 中結合 TabRow 與 Horizontal Pager。",
+      "url": "https://www.youtube.com/watch?v=2K3to2puVDM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何使用 Koin 作為依賴注入框架",
+      "summary": "Yanneck Reiß 簡介依賴注入，並示範如何在採用 Compose Multiplatform 的 Kotlin Multiplatform 專案中使用 Koin 作為依賴注入框架。",
+      "url": "https://www.youtube.com/watch?v=A6Ksf3ylEsM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 中的分段按鈕",
+      "summary": "Daniel Atitienei 示範如何使用 Material3 函式庫，在 Jetpack Compose 中加入分段按鈕。",
+      "url": "https://www.youtube.com/watch?v=HbCHqGEtZ74",
+      "sponsored": false
+    }
+  ]
+}

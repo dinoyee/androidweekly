@@ -1,0 +1,196 @@
+{
+  "number": 223,
+  "date": "2016-09-18",
+  "href": "/issues/issue-223",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "離線優先：介紹 Android 版 TrueTime",
+      "summary": "Kaushik Gopal 在系列文章中分享如何讓購物 App 的主要功能離線運作，以及過程中的想法與心得，讓 App 能與 API 對等協作。第 1 步是建立時間基準。",
+      "url": "https://tech.instacart.com/truetime/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 安全性與無障礙功能",
+      "summary": "先前一期討論了螢幕閱讀器可能存取密碼欄位的安全影響。Ataul Munim 撰文回應，說明他為何認為問題沒那麼嚴重。",
+      "url": "https://medium.com/@ataulm/a-few-weeks-ago-android-weekly-promoted-a-post-highlighting-a-security-issue-with-the-android-5eae7ff6b8aa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 UI 測試與單元測試之間共用程式碼",
+      "summary": "Pavel Dudka 將在系列文章中分享過去幾年累積的 Android 測試技巧。",
+      "url": "http://trickyandroid.com/android-test-tricks-sharing-code-between-unit-ui-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android 多個元件的顏色同步漸變",
+      "summary": "Kyle Banks 遇到一個需求：切換分頁時，讓 App 的 Toolbar、TabLayout、FloatingActionButton 與視窗 StatusBar 的背景色同步漸變。",
+      "url": "https://kylewbanks.com/blog/animating-toolbar-tablayout-floatingactionbutton-and-statusbar-background-color-on-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 指紋驗證",
+      "summary": "要正確實作 Android 指紋驗證並不容易。Aitor Viana 示範如何透過函式庫簡化流程。",
+      "url": "https://medium.com/@aitorvs/android-fingerprint-authentication-44c047179d9a#.irk2f7tj4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 與 Java 的編譯速度比較",
+      "summary": "在第 3 篇中，AJ Alt 將焦點從單行 Java 與 Kotlin 的編譯速度，轉向把整個程式碼庫從 Java 改寫為 Kotlin 是否會影響整體建置時間。",
+      "url": "https://medium.com/keepsafe-engineering/kotlin-vs-java-compilation-speed-e6c174b39b5d#.6t9hs5gvf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 MVP 中用 RxJava 讓 View 處理生命週期",
+      "summary": "MVP 與 RxJava 的搭配方式有時不容易理解。本文示範如何正確訂閱 onViewCreated 事件。",
+      "url": "https://medium.com/@ferhatparmak/let-the-view-handle-the-lifecycle-in-mvp-by-using-rxjava-694d67923871",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nougat 與 GCM Network Manager",
+      "summary": "Mark Allison 展開一系列主題較鬆散的文章，從不同角度探討如何善用 Nougat 的各項新功能。",
+      "url": "https://blog.stylingandroid.com/nougat-gcm-network-manager/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nougat 上的 TransactionTooLargeException 當機問題",
+      "summary": "Chiu-Ki Chan 發現 Activity 可儲存的執行個體狀態有大小限制。",
+      "url": "http://blog.sqisland.com/2016/09/transactiontoolargeexception-crashes-nougat.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造高速 ETC2 壓縮器",
+      "summary": "Google 發布了一款高速開源的 ETC2 壓縮器，Colt McAnlis 帶你一探究竟。",
+      "url": "https://medium.com/@duhroach/building-a-blazing-fast-etc2-compressor-307f3e9aad99#.i006k7eu8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 中用 Rx 與 Dagger 2 降低耦合",
+      "summary": "本文示範如何用 RxJava 與 Dagger 降低類別之間的耦合度。",
+      "url": "http://www.ottodroid.net/?p=479",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava2 搶先看",
+      "summary": "本文介紹 RxJava 幾項值得關注的更新與新增功能，以及它們對開發者社群的意義。",
+      "url": "https://medium.com/@theMikhail/rxjava2-an-early-preview-5b05de46b07#.nj5efd73p",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "修正 Android App 記憶體洩漏的八種方法",
+      "summary": "上篇介紹了八種會導致 Android App 記憶體洩漏的程式碼寫法，本篇以範例示範如何逐一修正。",
+      "url": "http://blog.nimbledroid.com/2016/09/06/stop-memory-leaks.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Gradle 中自動修改 Android versionName",
+      "summary": "Barry 示範如何建立自訂 Gradle 外掛程式，自動修改 versionName。",
+      "url": "https://medium.com/@jagonzalez.develop/auto-rename-android-versionname-by-creating-custom-gradle-plugin-2922bbaaaed6#.j3hsu8xgp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的自訂 View 知道使用者何時能互動嗎？",
+      "summary": "在 Android View 的生命週期中，有些時候使用者無法與 View 互動。善用這些時段就能節省電力。",
+      "url": "https://renaudcerrato.github.io/2016/09/15/is-your-custom-view-interactive-aware/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用建置變體測試 Android App 的 beta 版",
+      "summary": "Chike Mgbemena 深入介紹用 Gradle 建置 Android App 時如何運用建置變體。",
+      "url": "http://chikemgbemena.com/2016/09/16/beta-testing-your-app-with-build-variants/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 build.gradle 再次好用起來",
+      "summary": "Sergii Zhuk 分享 Gradle 專用的小技巧，讓日常 Android 開發更順手。",
+      "url": "https://medium.com/@sergii/make-your-build-gradle-great-again-c84cc172a654#.offlm7l97",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "提升 App 內的客服體驗",
+      "summary": "多數 App 只提供「聯絡我們」連結，點選後會開啟電子郵件，使用者得離開 App 才能求助。Zendesk 的 Mobile SDK 可快速加入功能豐富的原生 App 內客服，而且 Zendesk 已包含這項功能。",
+      "url": "https://www.zendesk.com/embeddables/?ref=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Hired 更快找到新工作",
+      "summary": "1 週內收到 5+ 份工作邀約！透過 Hired 取得頂尖企業的 Android 職缺邀約。",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=faster&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Scalable Capital 是一家重視技術與量化分析的金融科技新創公司，在慕尼黑與倫敦設有辦公室。我們希望革新投資管理，正在尋找優秀夥伴。加入我們擔任 Android 工程師，主導 App 的完整生命週期。",
+      "url": "https://de.scalable.capital/careers/positions/android-engineering",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發主管",
+      "summary": "家庭社群平台 FamilyWall 的發行商 FamilyAndCo 正在招募 Android 開發主管。你將負責 Android App 的軟體設計與開發，並擔任 Android 團隊的技術負責人。",
+      "url": "https://www.familywall.com/jobandroid.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "值得借鏡的 Android 開源 App",
+      "summary": "Android 開發或許容易入門，要精通卻不簡單。本文列出幾款在易用性與軟體架構上都表現出色的開源 App。",
+      "url": "https://medium.com/@amitshekhar/android-amazing-open-source-apps-e44f520593cc",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DoorSignView",
+      "summary": "用 DoorSignView 製作靜態門牌。想加點變化，也可以試試 AnimatedDoorSignView，讓門牌隨裝置方向感測器的讀值呈現動畫。",
+      "url": "https://github.com/renaudcerrato/DoorSignView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Java Error Handler",
+      "summary": "Error handling 是適用於 Java 與 Android 的函式庫，能減少重複的錯誤處理程式碼。無論常見與否，每種預期得到的錯誤都有預設處理器，也能依發生的時機與位置個別處理，未知錯誤則交給通用的預設處理器。",
+      "url": "https://github.com/Workable/java-error-handler/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Ryan Harter",
+      "summary": "Huyen 與 GDE 兼自由接案 Android 開發者 Ryan Harter 聊如何透過註解省去樣板程式碼，以及如何用 AutoValue 讓程式碼保持簡潔、物件保持不可變。",
+      "url": "https://www.youtube.com/watch?v=8QYh4ehiTn4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "玩轉 Android Studio（第 I 篇）",
+      "summary": "GDE Philippe Breault 拿出看家本領，分享讓 DF 與 KG 大開眼界的 Android Studio 技巧與設定。",
+      "url": "http://fragmentedpodcast.com/episodes/055/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Droidcon NYC 免費直播票：9 月 29 日與 30 日",
+      "summary": "Droidcon NYC 主辦單位提供了免費直播票的優惠連結，先搶先得。使用優惠碼「androidweekly」即可遠端收看 2 天共 60+ 場 Android 專家的技術演講。",
+      "url": "http://droidconnyc2016.eventbrite.com/?discount=androidweekly",
+      "sponsored": false
+    }
+  ]
+}

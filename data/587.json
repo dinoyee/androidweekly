@@ -1,0 +1,189 @@
+{
+  "number": 587,
+  "date": "2023-09-10",
+  "href": "/issues/issue-587",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "減少 GitHub Actions 的重複內容與樣板程式碼",
+      "summary": "Aleksander Jaworski 在上一篇示範如何為 Kotlin Multiplatform 程式碼儲存庫設定 CI，這篇則聚焦於如何移除 GitHub Actions 的樣板程式碼。",
+      "url": "https://akjaw.com/github-actions-reducing-duplication-boilerplate/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓行動應用程式發布更順利、更快、更輕鬆",
+      "summary": "發布週第 1 步：開啟 12 個瀏覽器分頁。第 2 步：再開 12 個。用 Runway 就能省去這些麻煩。本週參加 Droidcon NYC 的朋友，歡迎到攤位看現場示範；無法到場也可以點選這則廣告造訪官網。",
+      "url": "https://www.runway.team/?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=sept_10_23",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "組合 Composable 函式，打造 Compose Button",
+      "summary": "André Oriani 從零打造 Compose Button，並實踐關注點分離原則。",
+      "url": "https://proandroiddev.com/compose-a-compose-button-by-composing-composable-functions-9f275772bd23",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SKIE 開放原始碼",
+      "summary": "Touchlab 打造的 SKIE 已開放原始碼，這項工具可在 Kotlin Multiplatform 中串接 Kotlin 與 Swift API。",
+      "url": "https://touchlab.co/skie-is-open-source",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AppRecorder：用 JavaScript 自動操作行動應用程式",
+      "summary": "使用 Appetize AppRecorder 為 Android、iOS 與 WebView 建立跨平台自動化流程。只需少量程式碼，即可在瀏覽器中錄製及重播使用者操作流程。Appetize.io 免費方案即可使用 AppRecorder，看看示範，今天就開始打造跨平台自動化流程！",
+      "url": "https://appetize.io/demo?utm_campaign=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上使用 Paging 3",
+      "summary": "Abu Yousuf 提供簡明實作指南，帶你在傳統 UI 與 Jetpack Compose 中使用 Paging 3。",
+      "url": "https://ayousuf.hashnode.dev/paging-3-on-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Jetpack Compose 與 Material Design 3 建立表單",
+      "summary": "Waseef Akhtar 探討如何使用 Compose 與 Material Design 3 建立表單面板。",
+      "url": "https://www.waseefakhtar.com/android/form-using-jetpack-compose-and-material-design/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何打造 AR 遊戲 SPACE INVADERS: World Defense",
+      "summary": "了解 Google 如何運用最新的 ARCore 技術 Geospatial API、Streetscape Geometry API 與 Geospatial Creator 推出這款遊戲。",
+      "url": "https://developers.googleblog.com/2023/09/how-space-invaders-arcore-game-was-made.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識與螢幕密度無關的像素",
+      "summary": "Eevis Panula 介紹與裝置無關的像素，示範如何與實際像素雙向換算。",
+      "url": "https://eevis.codes/blog/2023-09-04/understanding-density-independent-pixels/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Compose UI 測試撰寫複雜的 SemanticMatchers",
+      "summary": "某些情境下，內建比對器無法精確找出測試需要的節點。Donovan LaDuke 分享撰寫自訂比對器的步驟。",
+      "url": "https://dladukedev.com/articles/010_complex_semantic_matchers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用指令碼比較兩次 Macrobenchmark 測試結果",
+      "summary": "Pierre-Yves Ricau 分享一個 Kotlin 指令碼，用來比較兩組 Macrobenchmark 測試資料。",
+      "url": "https://blog.p-y.wtf/a-script-to-compare-two-macrobenchmarks-runs",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 與 Java 版本相容性入門指南",
+      "summary": "Mike Yerou 示範如何確保從命令列與 Android Studio 執行 Gradle 時，兩者使用相同版本的 Java。",
+      "url": "https://www.rockandnull.com/how-to-fix-gradle-task-assembledebug-failed/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Compose Multiplatform 在 iOS、Android 與桌面顯示圖表",
+      "summary": "John O'Reilly 運用 KoalaPlot 最近新增的 Compose for iOS 支援，示範如何建立 3 個平台共用的 Compose 圖表。",
+      "url": "https://johnoreilly.dev/posts/compose-multiplatform-chart/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "新版 Google Fonts：找到你需要的字型與圖示",
+      "summary": "重新設計的 Google Fonts 網站，幫你找到適合專案的字型與圖示。",
+      "url": "https://material.io/blog/2023-google-fonts-redesign",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeShadowsPlus",
+      "summary": "為 Android Compose UI 加上亮眼的自訂陰影。",
+      "url": "https://github.com/GIGAMOLE/ComposeShadowsPlus",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeFadingEdges",
+      "summary": "為 Android Compose UI 加上邊緣淡出效果。",
+      "url": "https://github.com/GIGAMOLE/ComposeFadingEdges",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeLevitation",
+      "summary": "為 Android Compose UI 加上吸睛的懸浮效果。",
+      "url": "https://github.com/GIGAMOLE/ComposeLevitation",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeScrollbars",
+      "summary": "用進階捲動條讓 Android Compose UI 更精緻。",
+      "url": "https://github.com/GIGAMOLE/ComposeScrollbars",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SKIE - Swift Kotlin Interface Enhancer",
+      "summary": "為 Kotlin Multiplatform 產生方便 Swift 使用的 API。",
+      "url": "https://skie.touchlab.co/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "支持黑人科技創業者",
+      "summary": "Google for Startups Accelerator: Black Founders 計畫邁入第 4 年，持續服務美國與加拿大的黑人創辦人。Google 也公布了最新一屆入選團隊。",
+      "url": "https://developers.googleblog.com/2023/09/supporting-black-tech-entrepreneurs-fourth-google-for-startups-accelerator-black-founders-program.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 品牌換上現代新風貌",
+      "summary": "Google 更新 Android 的品牌視覺識別，讓它更能代表 Android 社群。",
+      "url": "https://blog.google/products/android/modern-look/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 警示對話方塊：向使用者顯示提示",
+      "summary": "Jov Mit 介紹如何使用 AlertDialog 這個 Composable 函式向使用者顯示提示。",
+      "url": "https://www.youtube.com/watch?v=C12vcvkAXDw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Android Jetpack Compose 打造理想的啟動畫面",
+      "summary": "Charfaoui Younes 教你使用 Jetpack Compose 為 Android 打造理想的啟動畫面。",
+      "url": "https://www.youtube.com/watch?v=VTRz-8DPowM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "系統時鐘與單調時鐘的差異",
+      "summary": "在探討 Kotlin 1.9 中剛進入穩定版的 Timing API 之前，Dave Leeds 先比較系統時鐘與單調時鐘的差異。",
+      "url": "https://www.youtube.com/watch?v=i1wysckHg2o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "進階 Kotlin：解析泛型、型別抹除與反射",
+      "summary": "深入探索每位 Kotlin 開發者都值得掌握的三個概念：泛型、型別抹除與反射。",
+      "url": "https://www.youtube.com/watch?v=bDlZeOhZnEE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play 商店資訊認證準備指南",
+      "summary": "這個影片系列介紹如何使用 Google Play Console 的商店資訊實驗與自訂商店資訊。",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc95J59j5x5a-wheHh9ggBYu",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "number": 283,
+  "date": "2017-11-12",
+  "href": "/issues/issue-283",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migration to RxJava 2.x",
+      "summary": "Dmytro Khmelenko shares some insights on his experience migrating to RxJava 2.x, some issues he found, and the way he solved them.",
+      "url": "https://medium.com/@d.khmelenko/rxjava-library-has-already-become-a-standard-in-android-development-f825fed8c6e4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Things - IoT possibilities",
+      "summary": "HacksterIO recently launched a competition with Google & NXP to explore new AndroidThings IoT concepts. This article runs through the Novoda entries and get some insights from the authors.",
+      "url": "https://www.novoda.com/blog/android-things-iot-proof-of-concept-devices/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Experimenting with Gradle dependencies",
+      "summary": "Alex Fu took a standard dependencies block and grouped the dependencies by feature, then created a dependencyGroup DSL to write dependencies naturally.",
+      "url": "http://alexfu.github.io/android/2017/11/07/experimenting-with-gradle-dependencies.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RadialGradient",
+      "summary": "Mark Allison wraps up his series on Radial gradients describing how to render them on a hardware layer.",
+      "url": "https://blog.stylingandroid.com/radialgradient-gradients/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adv Android training by Big Nerd Ranch - Jan 2018",
+      "summary": "Join us for an intense 5-day course for advanced Android developers. Gain new skills, meet other developers and even get help with a specific project. Android Weekly readers get a $100 discount by using code “BNR_AndWkly_100off” - Registration closes December 2017",
+      "url": "https://www.bignerdranch.com/training/courses/advanced-android",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin DSL to write Gradle scripts on Android: Step by step walkthrough",
+      "summary": "Using Kotlin DSL on your Gradle files. Is it worth it? Antonio Leiva answers that for us.",
+      "url": "https://antonioleiva.com/kotlin-dsl-gradle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rx2Firebase : Firebase + RxJava",
+      "summary": "Francisco García Sierra introduces Rx2Firebase, a Rxjava 2.0 wrapper on Google’s Android Firebase library.",
+      "url": "https://medium.com/@franciscodurdingarcia/rx2firebase-firebase-rxjava-android-bde8158fb4cf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating Crashlytics to the Firebase Console",
+      "summary": "Nate Ebel shows how to migrate your app to the new Firebase Crashlytics reporting.",
+      "url": "https://proandroiddev.com/migrating-crashlytics-to-the-firebase-console-5e05b6ff8c12",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Beginner’s Guide to Gradle for Android Developers",
+      "summary": "This article by Adam Haafiz gives you a high-level overview of Gradle and how it fits into the entire build system when developing Android applications.",
+      "url": "https://journals.apptivitylab.com/beginners-guide-to-gradle-for-android-developers-7972bfdf0668",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Secure data in Android — Encryption in Android (Part 2)",
+      "summary": "This article shows how to work with keyguard, how to create and manage cryptographic keys and how to encrypt and decrypt data in Android.",
+      "url": "https://proandroiddev.com/secure-data-in-android-encryption-in-android-part-2-991a89e55a23",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Alias free resize with RenderScript",
+      "summary": "Petros Douvantzis shows how to implement a flexible bitmap resizing solution using RenderScript.",
+      "url": "https://medium.com/@petrakeas/alias-free-resize-with-renderscript-5bf15a86ce3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Welcome to Android Studio 3.0",
+      "summary": "Andrew Lord shares some tips for upgrading to the latest Gradle Android plugin in the new Android Studio 3.0",
+      "url": "https://proandroiddev.com/welcome-to-android-studio-3-0-466350f5b707",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing like a pro in Kotlin",
+      "summary": "The Karumi team published some Kotlin katas they use during training to show how applications can be tested.",
+      "url": "http://blog.karumi.com/testing-like-a-pro-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "The Buffer Android app has been downloaded 1 million+ times and has a 4.5-star rating. Help us make it even better! We're looking for an intermediate Android Developer to join our remote team. Know someone who would thrive in a fun, diverse & global team? Send them our way by Nov. 17!",
+      "url": "http://journey.buffer.com/android-developer/en",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "At Doist, we strive to build not only amazing products but amazing groups of people. Our multidisciplinary teams are passionate about creating products like Todoist and Twist that improve people’s lives. Doist is a global, remote-first company.",
+      "url": "https://doist.workable.com/jobs/567464/candidates/new",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Place a job posting on Android Weekly",
+      "summary": "Reach more than 60k Android developer around the world",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RIBs",
+      "summary": "RIBs is the cross-platform architecture framework behind many mobile apps at Uber.",
+      "url": "https://github.com/uber/RIBs",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "BottomSheetLayout",
+      "summary": "Simple bottom sheet view for Android",
+      "url": "https://github.com/qhutch/BottomSheetLayout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rx2Firebase",
+      "summary": "Rxjava 2.0 wrapper on Google's Android Firebase library.",
+      "url": "https://github.com/FrangSierra/Rx2Firebase",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing Architecture Components 1.0 Stable",
+      "summary": "Google announces that the Room and Lifecycle Architecture Components libraries have reached 1.0 stable.",
+      "url": "https://android-developers.googleblog.com/2017/11/announcing-architecture-components-10.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Kotlin Edu",
+      "summary": "Learn and teach Kotlin with these easy and professional tools",
+      "url": "https://www.jetbrains.com/education/kotlin-edu/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Architecture Components: ViewModel",
+      "summary": "ViewModel is part of the Lifecycle library which was designed to help you solve common Android Lifecycle challenges and to make your apps more maintainable and testable.",
+      "url": "https://www.youtube.com/watch?v=c9-057jC1ZA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Architecture Components: Room",
+      "summary": "Florina Muntenescu introduces Room, the persistence library part of Architecture Components. Room allows you to write less boilerplate code, it automatically maps query results to objects, provides compile-time checked queries",
+      "url": "https://www.youtube.com/watch?v=H7I3zs-L-1w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ADB 82: Tooling Around",
+      "summary": "In this episode, Chet, Romain and Tor discuss the recently released Android Studio 3.0, the upcoming 3.1 preview release, KotlinConf, and whatever else happened to be on their mind last week.",
+      "url": "http://androidbackstage.blogspot.com/2017/11/episode-82-tooling-around.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "LiveData and Lifecycle",
+      "summary": "LiveData is part of the Lifecycle library which was designed to help you solve common Android Lifecycle challenges and to make your apps more maintainable and testable.",
+      "url": "https://www.youtube.com/watch?v=jCw5ib0r9wg&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

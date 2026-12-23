@@ -1,0 +1,189 @@
+{
+  "number": 501,
+  "date": "2022-01-16",
+  "href": "/issues/issue-501",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的 Preview 註解",
+      "summary": "Alex Zhukovich 的新指南介紹 Jetpack Compose 中 Preview 註解的進階用法，包括螢幕方向、版面配置方向、語言代碼與地區設定、字型縮放、色彩，以及如何組合這些設定。",
+      "url": "https://alexzh.com/jetpack-compose-preview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose 的 Material You",
+      "summary": "Jaewoong E. 與 Márton B. 探討 Jetpack Compose 新推出的 Material You 函式庫，示範如何套用動態色彩。",
+      "url": "https://getstream.io/blog/material-you-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 分析堆疊追蹤",
+      "summary": "Segun Famisa 示範如何快速使用 Android Studio 內建的堆疊追蹤分析工具，讓錯誤更容易偵錯。",
+      "url": "https://segunfamisa.com/posts/analyze-stack-trace-in-android-studio",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何將 Room 的清單欄位拆成新的關聯資料表",
+      "summary": "Jake Lee 分享如何解決一個棘手的 Room 資料庫遷移問題。",
+      "url": "https://blog.jakelee.co.uk/how-to-extract-a-room-list-column-into-a-new-linked-table-migrating-data/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Window Manager 候選發布版",
+      "summary": "Cesar 檢視近期更新的雙螢幕與摺疊裝置相關套件，包括 Window Manager、SlidingPaneLayout、Navigation 和 Preference。",
+      "url": "https://devblogs.microsoft.com/surface-duo/jetpack-window-manager-release-candidate/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "談談 Tiramusu",
+      "summary": "Mark Murphy 探討 Android 13 可能帶來的幾項變更。",
+      "url": "https://commonsware.com/blog/2022/01/15/tiramisu-thoughts.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "了解並設定 Kotlin Multiplatform Mobile 測試套件",
+      "summary": "Gustavo Fão Valvassori 示範如何設定 KMM 專案的測試套件。",
+      "url": "https://touchlab.co/understanding-and-configuring-your-kmm-test-suite/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在車用 Android 媒體應用程式中解讀語音結果",
+      "summary": "Danny Preussler 分享實作語音操作時遇到的案例，說明文件記載與實際行為可能有哪些落差。",
+      "url": "https://proandroiddev.com/interpreting-voice-results-for-android-media-apps-in-cars-f36d7bdb26e1",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Iconoir",
+      "summary": "Iconoir 是規模最大的開放原始碼圖示庫之一，目前收錄 1007 個 SVG 圖示，採用 MIT 授權。",
+      "url": "https://iconoir.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（遠端）",
+      "summary": "Social Mobile 打造通過 GMS 認證的 Android 裝置及其配套軟體。加入我們，運用 Kotlin、Coroutines、Service connections 和 Reflection 開發 SDK、系統層級元件與應用程式，工作中也常需深入研究 AOSP 來解決問題。",
+      "url": "https://socialmobile.bamboohr.com/jobs/view.php?id=42&source=aWQ9MTU%3D",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（美國）",
+      "summary": "我們的 Android 軟體工程師負責開發、實作及測試 Android 裝置上的軟體，這些裝置串聯攝影機、雲端、手機與使用者。需具備至少 5 年 Java 或 Kotlin（或兩者）的專業開發經驗，或同等經歷。",
+      "url": "https://grnh.se/d351edd81us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（歐洲遠端）",
+      "summary": "你將與 4 位世界級 Android 工程師合作，全面接手我們的 Android 應用程式。你會參與各部分的開發，讓使用者更容易展開戶外探險。",
+      "url": "https://www.komoot.com/jobs/EBFDAAA6FF/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（遠端）",
+      "summary": "Scruff 和 Jack'd 是全球規模最大的 LGBTQ+ Android 交友應用程式之二。我們正在南美洲、北美洲與歐洲招募經驗豐富的 Android 開發者，一同打造新一代 Scruff 和 Jack’d。",
+      "url": "https://jobs.smartrecruiters.com/PerryStreetSoftware/743999769227537-remote-android-software-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SegmentedProgressBar",
+      "summary": "美觀的分段進度列，支援高度自訂，完全使用 Jetpack Compose 撰寫。",
+      "url": "https://github.com/StephenVinouze/SegmentedProgressBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeCalendar",
+      "summary": "用於繪製日曆元件的 Jetpack Compose 函式庫。",
+      "url": "https://github.com/boguszpawlowski/ComposeCalendar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "splashscreen-sample",
+      "summary": "展示 AndroidX Splash Screen 函式庫的範例儲存庫，內含在啟動畫面中使用 Lottie 動畫的範例。",
+      "url": "https://github.com/vcaen/splashscreen-sample",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-destinations",
+      "summary": "用於 Jetpack Compose 導覽的註解處理函式庫，提供型別安全，也省去樣板程式碼。",
+      "url": "https://github.com/raamcosta/compose-destinations",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "搶先看 Android 13「Tiramisu」",
+      "summary": "XDA Developers 獨家介紹 Android 13「Tiramisu」可能帶來的部分功能與變更。這個版本可能在 Android 12L 發布後亮相。",
+      "url": "https://www.xda-developers.com/android-13-tiramisu-exclusive-first-look/#notificationsruntimepermission",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 SQLDelight 在 Android 上儲存資料",
+      "summary": "Adam McNeilly 在系列直播中介紹 Cash App 的 SQLDelight 函式庫，示範如何用它管理 Android 上的 SQLite 資料庫。",
+      "url": "https://www.youtube.com/watch?v=d2rH-eCihUQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "剛剛有人說「啟動畫面」嗎？！",
+      "summary": "兩位義大利開發者直播寫程式和學習 Jetpack Compose 的過程，邊寫邊爆粗口，而且多半以失敗收場。本週他們研究啟動畫面。",
+      "url": "https://www.youtube.com/watch?v=4QdvUsN9I6Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Friends App 的 Android 用戶端，第 38 集",
+      "summary": "Jov Mit 延續測試驅動開發系列，修正前幾集的設計失誤，讓開發重回正軌。",
+      "url": "https://www.youtube.com/watch?v=KweZfj4Licc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Christian Melchior 聊 Realm",
+      "summary": "The Developers' Bakery Podcast 在新年首集邀請 Christian Melchior，透過 Realm Kotlin SDK 探索行動資料庫。",
+      "url": "https://thebakery.dev/25/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "裝置上的 Watch Next：整合 Android TV 與 Google TV",
+      "summary": "Mayuri Khinvasara Khabya 分享在 Android TV 與 Google TV 上使用 Watch Next API 提升使用者參與度的最佳做法。",
+      "url": "https://www.youtube.com/watch?v=QFMIP5GOo70",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 5 問：建置工具",
+      "summary": "Kotlin 建置工具產品經理 Eugene Rubilov 介紹 JetBrains 開發建置工具的做法，回答社群最常問的 5 個問題，並談及 Kotlin 的現況與未來計畫。",
+      "url": "https://www.youtube.com/watch?v=88mD-5TNAEg",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Kotlin Multiplatform 使用者調查：2022 年冬季",
+      "summary": "你在專案中使用 Kotlin Multiplatform 嗎？使用者調查現已開放填答，把握機會參與決定這項技術的未來方向！調查結束後還會抽出特別獎品。",
+      "url": "https://surveys.jetbrains.com/s3/kotlin-multiplatform-user-survey-winter-2022?utm_campaign=multiplatform-survey&utm_medium=social&utm_source=twitter",
+      "sponsored": false
+    }
+  ]
+}

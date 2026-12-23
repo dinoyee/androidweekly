@@ -1,0 +1,182 @@
+{
+  "number": 615,
+  "date": "2024-03-24",
+  "href": "/issues/issue-615",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Webinar: Android Malware Application Protection",
+      "summary": "Register and join our webinar on April 9th to learn about Android malware's most common behavior and attack techniques; recommended mitigation techniques; and a case study highlighting the importance of code hardening and runtime protection in preventing malware attacks.",
+      "url": "https://hubs.la/Q02qb1Kg0",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Retaining beyond ViewModels",
+      "summary": "Chris Banes writes about how Circuit makes retaining UI state with Compose effortless.",
+      "url": "https://chrisbanes.me/posts/retaining-beyond-viewmodels/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Capturing composable to a bitmap without losing a state",
+      "summary": "Shreyas Patil shows how in Compose 1.6, an API was added by which we can redirect rendering into a Picture, which can then be used to create a Bitmap.",
+      "url": "https://blog.shreyaspatil.dev/capturing-composable-to-a-bitmap-without-losing-a-state",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Got a slow mobile app?",
+      "summary": "See how your app stacks up with Sentry’s mobile monitoring maturity curve. You’ll get tips on how to optimize your app with things like TTID and TTFD. Plus, it’ll help you get rid of those pesky slow loads.",
+      "url": "https://blog.sentry.io/improving-mobile-performance-from-slow-screens-to-app-start-time/?utm_source=androidweekly&utm_medium=paid-community&utm_campaign=mobile-fy25q1-mobileperf&utm_content=newsletter-blogperf-read",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Create Instagram-like Long Press and Draggable Carousel Indicators",
+      "summary": "Pushpal Roy implements long press on the carousel indicators section and then swipe left or right for fast scrolling.",
+      "url": "https://proandroiddev.com/create-instagram-like-long-press-and-draggable-carousel-indicators-in-jetpack-compose-ce16fa75bc1e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Design Patterns: Decorator Explained",
+      "summary": "Michal Ankiersztajn examines the Decorator pattern in Kotlin and shows how it can be applied to everyday programming.",
+      "url": "https://proandroiddev.com/kotlin-design-patterns-decorator-explained-8b3dd541f45b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Random Musings on the Android 15 Developer Preview 2",
+      "summary": "Mark Murphy rummages through the API differences report for Android 15 Developer Preview 2.",
+      "url": "https://commonsware.com/blog/2024/03/23/random-musings-android-15-developer-preview-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Accessibility Checks with Jetpack Compose Previews",
+      "summary": "Eevis Panula looks at Compose UI Checks and how they can help with catching some accessibility issues in your app.",
+      "url": "https://eevis.codes/blog/2024-03-16/accessibility-checks-with-jetpack-compose-previews/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Exhaustive if",
+      "summary": "Donovan LaDuke follows up about exhaustive checks focusing on if blocks.",
+      "url": "https://dladukedev.com/articles/032_exhaustive_if/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle toolchains are rarely a good idea",
+      "summary": "Java toolchains are rarely a good idea. Jake Wharton looks at why this is the case.",
+      "url": "https://jakewharton.com/gradle-toolchains-are-rarely-a-good-idea/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Android ViewModels: Essential Dos and Don’ts Part 1",
+      "summary": "If you’re using ViewModels keep these tips from Reza in mind for better code quality.",
+      "url": "https://proandroiddev.com/mastering-android-viewmodels-essential-dos-and-donts-part-1-%EF%B8%8F-bdf05287bca9",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Ktor 2024 Roadmap DI Update",
+      "summary": "Since the Ktor Roadmap for 2024 was published there have been a lot of questions regarding Dependency Injection (DI).",
+      "url": "https://blog.jetbrains.com/kotlin/2024/03/ktor-2024-roadmap-di-update/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new in Kotlin 2.0.0-Beta5",
+      "summary": "Covers the stabilization of the new Kotlin K2 compiler. In addition, there are new features in Kotlin/Wasm and Kotlin/JS, as well as improvements for the Gradle build tool. The next stabilization release will be Kotlin 2.0.0-RC1.",
+      "url": "https://kotlinlang.org/docs/whatsnew-eap.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dependency Injection In Compose Multiplatform App",
+      "summary": "In this Compose Multiplatform Android Studio Tutorial, learn about Dependency Injection in Compose Multiplatform App using the Koin Library.",
+      "url": "https://www.youtube.com/watch?v=X0nc2knu43E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Java vs. Kotlin: The Ultimate Showdown of Virtual Threads & Coroutines",
+      "summary": "Jessica Hannah Randall guides you through the fascinating world of concurrency, showcasing how Java and Kotlin efficiently handle tasks, their unique strengths, and their applications in real-world scenarios.",
+      "url": "https://www.youtube.com/watch?v=fjOYLK5Pmao",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Type Projections... and why they work!",
+      "summary": "Dave Leeds shows how you can use type projections to get generic subtyping - even for types that are in library code!",
+      "url": "https://www.youtube.com/watch?v=Yz0xBaFt50s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Roborazzi with Takahiro Menju",
+      "summary": "Nicola Corti interviews Takahiro Menju, Android GDE and author of Roborazzi.",
+      "url": "https://thebakery.dev/78/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TOA: Main Activity UI Tests",
+      "summary": "In this live-stream session, Adam McNeilly adds some UI tests to a MainActivity!",
+      "url": "https://www.youtube.com/watch?v=3_m_AZhWmC0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Remove Items By Swiping - Swipe To Dismiss Jetpack Compose",
+      "summary": "Daniel Atitienei shows how to remove items from a lazy column with a simple swipe!",
+      "url": "https://www.youtube.com/watch?v=Y0xGMXW_b1o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Implementing Type Writer Effect in Jetpack Compose!",
+      "summary": "Charfaoui Younes shows how we can implement a cool effect in Jetpack Compose using only the basics.",
+      "url": "https://www.youtube.com/watch?v=VItsTP0Hp9M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Implement Biometric Auth in Your Android App",
+      "summary": "Philipp Lackner shows you how to implement Biometric Auth in your Android app.",
+      "url": "https://www.youtube.com/watch?v=_dCRQ9wta-I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build a Full MVVM Application for iOS and Android",
+      "summary": "Build a Full MVVM Application for iOS and Android with Compose Multiplatform in Kotlin",
+      "url": "https://www.youtube.com/watch?v=1TLk36FdmMA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Drag And Drop Content From App To App With Jetpack Compose",
+      "summary": "Yanneck Reiß takes a look at how we can drag and drop rich content by the example of text content from one Android app to another.",
+      "url": "https://www.youtube.com/watch?v=tyTExcgHWSk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Now in Android: 101",
+      "summary": "Covers updates on Android 15 Developer Preview 2, a recap from #TheAndroidShow, the Google I/O date for this year, and much more!",
+      "url": "https://www.youtube.com/watch?v=RUc1jc5BzWM",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "number": 692,
+  "date": "2025-09-14",
+  "href": "/issues/issue-692",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Google’s ML Kit for Barcode and Text Recognition",
+      "summary": "Vamsi Vaddavalli shows how to use ML Kit with CameraX and Compose to implement barcode scanning and OCR with attention to performance, privacy, error cases, and testing.",
+      "url": "https://proandroiddev.com/building-smart-android-apps-mastering-googles-ml-kit-for-barcode-and-text-recognition-4c7e23ede96f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The 16KB Question: Why Android’s Big Memory Change Matters",
+      "summary": "Ahmed Tikiwa explains that Android 15 enforces 16 KB memory pages from November 2025, making compatibility updates essential for apps with native code.",
+      "url": "https://proandroiddev.com/the-16kb-question-why-androids-big-memory-change-matters-and-how-to-prepare-your-app-5a18d34df6e9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build Real-Time Communication Experiences with Stream",
+      "summary": "Stream’s Android SDK lets you add production-ready chat, voice/video calling, activity feeds, and AI moderation to your app with just a few lines of code. Backed by a global edge network and a generous free Maker plan, you can prototype today and scale to millions.",
+      "url": "https://getstream.io/chat/sdk/android/?utm_source=newsletter&utm_medium=referral&utm_content=&utm_campaign=androidweekly_2025",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Room, WorkManager & Paging 3 Keep Your App Alive Without Internet",
+      "summary": "Vaibhav Shakya shows how Jetpack components like Room, WorkManager, Paging 3, DataStore, and Compose together enable Android apps to remain usable and performant even without internet.",
+      "url": "https://proandroiddev.com/offline-first-or-bust-how-room-workmanager-paging-3-keep-your-app-alive-without-internet-55c65258d138",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "From Retrofit/OkHttp to Ktor in Kotlin Multiplatform: A Practical First Migration",
+      "summary": "Ignacio Carrión shows how switching from Retrofit/OkHttp to Ktor in KMP centralizes networking in shared code while keeping domain/repository layers stable and platform differences encapsulated.",
+      "url": "https://carrion.dev/en/posts/migrating-retrofit-okhttp-to-ktor-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "HDR and User Interfaces",
+      "summary": "Alec Mouri explains that mixing HDR content with SDR in UIs can degrade SDR element visibility, so developers should adjust or limit HDR brightness when both are present.",
+      "url": "https://android-developers.googleblog.com/2025/09/hdr-and-user-interfaces.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why Koog is The Most Advanced JVM Framework For Building AI Agents",
+      "summary": "Vadim Briliantov considers how JetBrains’ Koog delivers battle-tested tools and architecture for enterprise-level AI agents on the JVM, combining flexibility, persistence, and observability out of the box.",
+      "url": "https://medium.com/@vadim.briliantov/why-koog-is-the-most-advanced-jvm-framework-for-ai-agents-e12ab5d24a16",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Expanded Dark Theme in Android: Smarter Inversion for a More Inclusive UI",
+      "summary": "Nav Singh explains how Android’s expanded dark theme enhances accessibility by auto-inverting UI elements in light-looking apps under dark mode while respecting custom-rendered content.",
+      "url": "https://navczydev.medium.com/expanded-dark-theme-in-android-smarter-inversion-for-a-more-inclusive-ui-4ddec8da4604",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose UI without an Activity",
+      "summary": "Ahmed El-Helw describes how to render Composables without an Activity by using virtual displays or WindowManager combined with manually managed lifecycle and SavedState registry.",
+      "url": "https://helw.net/2025/08/31/compose-ui-without-an-activity/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "GraphQL in Android",
+      "summary": "Anand Gaur shows how using GraphQL with Apollo Kotlin gives Android apps precise, efficient data fetching with support for real-time updates and built-in cache and error handling.",
+      "url": "https://medium.com/@anandgaur2207/graphql-in-android-107947af5c95",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SnapNotify: How I Simplified Jetpack Compose Snackbars",
+      "summary": "Vamsi Vaddavalli shows how SnapNotify cuts snackbar complexity in Compose to one line by managing underlying state and threading.",
+      "url": "https://levelup.gitconnected.com/snapnotify-how-i-simplified-jetpack-compose-snackbars-from-15-lines-to-one-line-fdf93fe7d9a5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to design a flexible, graph-based strategy in Koog",
+      "summary": "Vadim Briliantov describes how Koog uses graph-based strategies in Kotlin to build flexible, composable, and resilient AI agent workflows.",
+      "url": "https://blog.kotlin-academy.com/how-to-design-a-flexible-graph-based-strategy-in-koog-52b1fb24802d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android’s 16KB Pages: The “Memory Waste” That Actually Makes Apps 30% Faster",
+      "summary": "Subhankar Bag shows that making your native libraries 16KB-page aligned under Android 15 yields real performance gains while also satisfying Play’s upcoming compliance demands.",
+      "url": "https://proandroiddev.com/androids-16kb-pages-the-memory-waste-that-actually-makes-apps-30-faster-9b31697b8e47",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improve app performance with optimized resource shrinking",
+      "summary": "Johan Bay introduces R8’s optimized resource shrinking in AGP 8.12.0 to remove artifacts tied to unused code, resulting in smaller, faster, more efficient apps.",
+      "url": "https://android-developers.googleblog.com/2025/09/improve-app-performance-with-optimized-resource-shrinking.html",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SnapNotify",
+      "summary": "A lightweight, thread-safe Snackbar library for Jetpack Compose with zero-ceremony setup. Show snackbars from anywhere with beautiful theming, queue management, and optional Hilt integration. 100% Kotlin.",
+      "url": "https://github.com/ivamsi/snapnotify",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 2.2.20 Released",
+      "summary": "Kotlin 2.2.20 delivers better web support (Wasm beta, JS interop), multiplatform improvements, and smaller, safer binaries.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/09/kotlin-2-2-20-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebender - TypeAlias Show #8",
+      "summary": "Dave Leeds kicks off the fall season with special guest Kevin Tang, who shows what Firebender can do.",
+      "url": "https://www.youtube.com/watch?v=rXc1hgJGzMM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Convert Android Views Project To Full Compose (Step-By-Step)",
+      "summary": "Jov Mit's step-by-step guide on how to convert Android views project to Compose.",
+      "url": "https://www.youtube.com/watch?v=kRueIuz6qK4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase After Hours: Nano Banana",
+      "summary": "The legendary kirupa joins Firebase After Hours for a special, hands-on livestream powered by Firebase Studio and Nano Banana!",
+      "url": "https://www.youtube.com/watch?v=hYthCDbt-pA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Ultimate Android Performance Monitoring Showdown",
+      "summary": "This webinar pits Firebase Performance Monitoring against the innovative Koin-based Kotzilla Platform in a head-to-head battle!",
+      "url": "https://www.youtube.com/watch?v=tQowdt8RDmg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KotlinConf'25",
+      "summary": "Playlist of all the presentations from KotlinConf 2025.",
+      "url": "https://www.youtube.com/playlist?list=PLlFc5cFwUnmz2P7lOnSLBBULWXGv-sJWz",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "DroidKaigi 2025",
+      "summary": "Playlist of all the presentations from DroidKagi 2025.",
+      "url": "https://www.youtube.com/playlist?list=PLaOdaBFokChxaOXJWpabH4s9t7cqTCHc_",
+      "sponsored": false
+    }
+  ]
+}

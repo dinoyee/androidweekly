@@ -1,0 +1,196 @@
+{
+  "number": 549,
+  "date": "2022-12-18",
+  "href": "/issues/issue-549",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly x Mastodon",
+      "summary": "We followed thousands of Android developers to the Android dev Mastodon server. So if you are on Mastodon, say hello 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating a Collapsing TopAppBar with Jetpack Compose",
+      "summary": "Katie Barnett shows how to use out-of-the-box Compose UI features to achieve great-looking results with an animated TopAppBar.",
+      "url": "https://proandroiddev.com/creating-a-collapsing-topappbar-with-jetpack-compose-d25ad19d6113",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Networking with Volley",
+      "summary": "In this article, Sajjad Ali creates a small Android project using Kotlin to demonstrate the Volley library.",
+      "url": "https://dev.to/sajjadali/android-networking-with-volley-coi?signin=true",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Everything you need to know about State in Jetpack Compose + examples",
+      "summary": "Alex Styl teaches everything you need to know about States in Jetpack Compose.",
+      "url": "https://www.composables.co/blog/state",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Canvas in Jetpack Compose to build a Progress Indicator",
+      "summary": "Odinas shows a practical example of how you can use the Canvas APIs in compose to make a square segmented progress indicator (SSPI).",
+      "url": "https://proandroiddev.com/utilising-the-canvas-in-jetpack-compose-to-build-a-squaresegmentedprogressindicator-facb7944086b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing Github Actions workflows for Android locally with Docker",
+      "summary": "Lukasz Kalnik shows how it's possible to test GitHub Actions workflows locally to have a quick feedback loop.",
+      "url": "https://proandroiddev.com/testing-github-actions-workflows-for-android-locally-with-docker-eb73b683dc34",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Now In Android with Koin — part 1",
+      "summary": "In this multi-part series, Arnaud Giuliani modifies the Now In Android app with the Koin dependency injection framework.",
+      "url": "https://proandroiddev.com/now-in-android-with-koin-part-1-2b871d8549f1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pew pew! Making a Game with Compose Canvas on Wear OS",
+      "summary": "Sara Hamilton and Ataul Munim took a slight detour from their usual areas of interest by making a Wear OS game using Compose for Wear OS!",
+      "url": "https://medium.com/androiddevelopers/pew-pew-making-a-game-with-compose-canvas-on-wear-os-9a37fa498d3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ease the development of media apps for Wear OS with the media toolkit",
+      "summary": "In this blog post, Chiara Chiappini shows how to bring your media app to Wear OS smartwatches with the help of the newly released Wear media toolkit.",
+      "url": "https://medium.com/androiddevelopers/ease-the-development-of-media-apps-for-wear-os-with-the-media-toolkit-1b7ea06e07e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating from TextureView to SurfaceView (Part #1)",
+      "summary": "Mozart Louis starts part 1 of a technical guide on how to migrate away from TextureView to the much preferred SurfaceView to enable HDR playback on supported devices.",
+      "url": "https://medium.com/androiddevelopers/android-hdr-migrating-from-textureview-to-surfaceview-part-1-how-to-migrate-6bfd7f4b970e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Drag and drop with AndroidX",
+      "summary": "Craig Dunn shares changes to the drag and drop sample, updated to use the AndroidX drag and drop package to show how to add this feature to your apps.",
+      "url": "https://devblogs.microsoft.com/surface-duo/drag-and-drop-androidx/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Principles & Practice in Repository Layer",
+      "summary": "Chen Zhang recently dived into some refactoring in the repository layer and noticed a few gotchas, which he shares in this article.",
+      "url": "https://proandroiddev.com/principles-practice-in-repository-layer-444551b96cf8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "StateFlow and SharedFlow",
+      "summary": "Amit Shekhar in-depth look at StateFlow and SharedFlow in Kotlin",
+      "url": "https://amitshekhar.me/blog/stateflow-and-sharedflow",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adding dark mode to Android app in Jetpack compose: Part 1",
+      "summary": "Tristan Elliott starts a 3 part series on how to set up a dark mode in Jetpack Compose.",
+      "url": "https://dev.to/theplebdev/adding-dark-mode-to-android-app-in-jetpack-compose-part-1-57oo",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "The Best of Material in 2022",
+      "summary": "Liam Spradlin shares some of Material Design’s top moments from the past year",
+      "url": "https://material.io/blog/material-design-2022-roundup",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "A Game with Compose Canvas on Wear OS",
+      "summary": "Code for \"Pew pew! Making a Game with Compose Canvas on Wear OS 👾\"",
+      "url": "https://gist.github.com/ataulm/7a6b4b63ed45a5cfda013427c2212536",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Jukebox",
+      "summary": "Android library that helps you focusing on your audio UI and manages independently media player under the hood",
+      "url": "https://github.com/LouisDuboscq/Jukebox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "bipak",
+      "summary": "BiPaK is a Kotlin multiplatform paging library. It is inspired by Jetpack Paging 3 but tries to be less a black box regarding data flows.",
+      "url": "https://github.com/nicolashaan/bipak",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "launchIn VS collect",
+      "summary": "Lukas Lechner covers the coroutines \"launchIn\" terminal operator in this lesson.",
+      "url": "https://www.youtube.com/watch?v=xU7JrAuk-XM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Text around an image Android Jetpack Compose",
+      "summary": "Learn how to draw text around images with Jetpack Compose and the latest library by Romain Guy, Engineering Director, Android Toolkit team at Google",
+      "url": "https://www.youtube.com/watch?v=JjeM0tc6CVI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What is a JvmStatic Annotation in Kotlin?",
+      "summary": "Amit Shekhar discusses the JvmStatic Annotation in Kotlin",
+      "url": "https://www.youtube.com/watch?v=qBBbOhY_pv4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Room Database - Database Class",
+      "summary": "In this video, Charfaoui Younes shows how to glue everything created so far, from entities, DAOs, and converters, and how to provide an instance for your database, so other app components get access to it and use it to manipulate data.",
+      "url": "https://www.youtube.com/watch?v=CDR04jZs4wU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The New Android 13 Photo Picker (It's AMAZING!)",
+      "summary": "Philipp Lackner shows how to invoke the new Android 13 Photo Picker",
+      "url": "https://www.youtube.com/watch?v=uHX5NB6wHao",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Important Kotlin Constructs",
+      "summary": "In this episode, Donn and Kaushik talk about 5 new-ish Kotlin constructs that you might not be aware of.",
+      "url": "https://fragmentedpodcast.com/episodes/240/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "MockK with Mattia Tommasone",
+      "summary": "Nicola Corti invited Mattia Tommasone to talk about MockK, a popular mocking framework for Kotlin.",
+      "url": "https://thebakery.dev/48/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android developers: a big thank you for a great ‘22!",
+      "summary": "From the experiences you build for users to feedback you provide Google to make your tools better, they wanted to say a very special holiday thank you!",
+      "url": "https://www.youtube.com/watch?v=uRfMcO7pwfk",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "number": 756,
+  "date": "2026-12-06",
+  "href": "/issues/issue-756",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Let us jump on your slop grenades before users do",
+      "summary": "You’re shipping more code than ever. Some of it blows up on devices you’ve never tested. bitdrift captures every session on the device, unsampled and in real time, so you and your agents can see the issue, the repro steps and the impact. Try bitdrift: mobile observability for the real world.",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Problems of PWAs",
+      "summary": "Konstantin Tskhovrebov outlines PWA shortcomings, from edge-to-edge insets and deep links to browser-tied installs.",
+      "url": "https://terrablog.pages.dev/blog/pwa-problems/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "When Does the init Block Run in Kotlin?",
+      "summary": "Mayank Kumar explains when Kotlin init blocks run, why properties can be null inside them, and how constructors interact.",
+      "url": "https://imayankkumar.com/blog/kotlin-init-block/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How many people do your Android releases wait on?",
+      "summary": "About 27 people take action on a typical mobile release, and each handoff raises the chance of a slip. On the biggest release crews, 59% of EMs say most releases miss their date. See how your team compares in the 2026 State of Mobile Release Management report.",
+      "url": "https://www.runway.team/state-of-mobile-release-management?utm_source=android-weekly&utm_medium=newsletter&utm_campaign=mrm-report&utm_content=2026-12-06",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Haze 2.2: A new look for Glass",
+      "summary": "Chris Banes announces Haze 2.2, adding continuous corners, Clear glass tweaks, and press-to-grow effects.",
+      "url": "https://chrisbanes.me/posts/haze-2.2.0/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Value classes in Kotlin 2.5.0 and beyond",
+      "summary": "Alejandro Serrano Mena explains full value classes in Kotlin 2.5.0, comparing them with data classes and Project Valhalla.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Local Rules: Localization and Locale-Aware Formatting in Compose Multiplatform",
+      "summary": "KMP Bits explains going beyond translated strings: plurals, locale-aware number, currency and date formatting in Compose Multiplatform.",
+      "url": "https://medium.com/@kmpbits/local-rules-localization-and-locale-aware-formatting-in-compose-multiplatform-kmp-bits-96b534b25425",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Vulkan: The Essential Standard for High-Performance Android Gaming",
+      "summary": "Dohyun Kim explains how Vulkan reduces stutter, heat, and battery drain in Android games, with case studies.",
+      "url": "https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Decomposer Updates",
+      "summary": "Wolfram Rittmeyer shares his fork of Decomposer, adding Kotlin 2.4 support and search for Compose-generated code.",
+      "url": "https://www.grokkingandroid.com/decomposer-updates/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mistakes I made implementing shared transitions in Compose",
+      "summary": "Harsh Shandilya walks through mistakes made implementing shared element transitions in Compose, from Navigation3 bugs to list scoping.",
+      "url": "https://msfjarvis.dev/posts/mistakes-i-made-with-shared-transitions-in-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play closed testing: 12 testers for 14 days",
+      "summary": "Shahid Hussain explains Google Play's 14-day closed testing rule for personal accounts and how to pass it.",
+      "url": "https://shahidhussain.dev/blog/google-play-closed-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fix Android crashes, ANRs and slow startup with your AI agent",
+      "summary": "Miguel Valdes Faura walks through fixing crashes, ANRs and slow startup in Now in Android with an AI agent.",
+      "url": "https://medium.com/kotzilla/fix-android-crashes-anrs-and-slow-startup-with-your-ai-agent-645ce619208d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What I put in shared Kotlin code, and what I kept native, in a remote jobs app",
+      "summary": "Manuel explains where his jobs app draws the line between shared Kotlin Multiplatform and native code.",
+      "url": "https://dev.to/noloman/what-i-put-in-shared-kotlin-code-and-what-i-kept-native-in-a-remote-jobs-app-4b9a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "You Need a Design System: Consistent UIs with Compose Multiplatform",
+      "summary": "Kevin Desai explains how a shared design system module keeps Compose Multiplatform UIs consistent across apps.",
+      "url": "https://androidadventures.dev/you-need-a-design-system-consistent-uis-with-compose-multiplatform-851995cdcfd6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What Is the Difference Between public, private, protected and internal in Kotlin?",
+      "summary": "Mayank Kumar explains Kotlin's public, private, protected and internal modifiers, including what internal becomes in bytecode.",
+      "url": "https://imayankkumar.com/blog/kotlin-visibility-modifiers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose HotSwan Is Now Open Source",
+      "summary": "Jaewoong Eum announces Compose HotSwan's open-source release, walks through its repository contents, and explains terminal-based hot reload.",
+      "url": "https://hotswan.dev/blog/compose-hotswan-is-open-source",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How I Reached 90.64% Shared Code in Kotlin Multiplatform Across platforms",
+      "summary": "WolfOf explains how SnapLedger reached 90.64% shared Kotlin Multiplatform code across Android, iOS and Desktop.",
+      "url": "https://dev.to/wolfof420street/how-i-reached-9064-shared-code-in-kotlin-multiplatform-across-android-ios-desktop-and-lan-sync-gj0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Progressive Blur in Jetpack Compose 1.13: Four Interactive Patterns Worth Shipping",
+      "summary": "Arda Kazancı explores four interactive progressive blur patterns for Jetpack Compose 1.13 UI design.",
+      "url": "https://ardakazanci.com/posts/progressive-blur-jetpack-compose-four-patterns/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Foxlet Translate",
+      "summary": "A Kotlin library for offline, on-device text translation on Android, built on Mozilla's Bergamot engine and models.",
+      "url": "https://github.com/yinvoke/foxlet-translate",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Emuly",
+      "summary": "A free tool that runs an Android emulator in your own GitHub Codespace, controllable by coding agents.",
+      "url": "https://github.com/codewarnab/emuly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Compose HotSwan",
+      "summary": "A Gradle plugin and runtime that hot reloads Jetpack Compose changes into running Android, desktop and iOS apps.",
+      "url": "https://github.com/skydoves/compose-hotswan",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Waffle",
+      "summary": "A self-hosted Flipper alternative that captures app HTTP and Socket traffic and lets you mock responses.",
+      "url": "https://github.com/dev-weiqi/waffle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Fast Compose",
+      "summary": "A runtime that interprets Jetpack Compose source code instantly, without compiling, building or waiting.",
+      "url": "https://github.com/fast-compose/fast-compose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 2.5.0 Released",
+      "summary": "JetBrains announces Kotlin 2.5.0, with stable Kotlin/Wasm, Java 28 support, and Swift export in Beta.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kodee's Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn",
+      "summary": "JetBrains' Kodee roundup covers Kotlin 2.5.0-RC2, a new coroutines course, and Kotlin on LinkedIn.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform 1.13.0 Released",
+      "summary": "JetBrains announces Compose Multiplatform 1.13.0, bringing SwiftUI/UIKit content-based sizing, WebGL interop, and faster desktop startup.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What Spring AI Agent Means for Koog Users",
+      "summary": "JetBrains announces Spring AI Agent as Koog's successor, with Koog receiving no new features.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Spring AI Agent for Java and Kotlin: The Next Step in the JetBrains–Spring Partnership",
+      "summary": "The Spring team and JetBrains release Spring AI Agent, an experimental framework for reliable AI agents in Spring Boot.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Ecosystem Security Digest #1",
+      "summary": "JetBrains announces the first Kotlin Ecosystem Security Digest, covering security fixes in Kotlin 2.5.0, Ktor, and kotlinx.serialization.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 17 QPR2 is live in AOSP",
+      "summary": "Google pushes Android 17 QPR2 to AOSP, adding memory budgets, exit diagnostics, and a redesigned Picture-in-Picture experience.",
+      "url": "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The first beta of Android 18",
+      "summary": "Google releases the first Android 18 Beta, adding per-process soft memory limits for background services and biweekly beta drops.",
+      "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introducing the Agentic Firebase series",
+      "summary": "Firebase introduces a video series on using Firebase with coding agents via plugins, agent skills, and MCP servers.",
+      "url": "https://www.youtube.com/watch?v=86TFYugNtIg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gear up your coding agent",
+      "summary": "Firebase shows how to equip coding agents with agent skills, MCP servers, and plugins.",
+      "url": "https://www.youtube.com/watch?v=VlIjkezWse4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Get started with Firebase AI Logic - the Agentic way!",
+      "summary": "Firebase shows how coding agents set up Firebase AI Logic in a Kotlin app for generative AI features.",
+      "url": "https://www.youtube.com/watch?v=9KsNVP1slAQ",
+      "sponsored": false
+    }
+  ]
+}

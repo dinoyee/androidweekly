@@ -1,0 +1,203 @@
+{
+  "number": 473,
+  "date": "2021-07-04",
+  "href": "/issues/issue-473",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Debugging Story: The Case of Rogue Reflection",
+      "summary": "Artem Chubaryan talks about a particular issue he was debugging recently in one of our Square's Android SDKs.",
+      "url": "https://armaxis.hashnode.dev/debugging-story-the-case-of-rogue-reflection",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform Mobile Codelab",
+      "summary": "The team at IceRock has shared a codelab for building an app for Android & iOS using Kotlin Multiplatform Mobile.",
+      "url": "https://codelabs.kmp.icerock.dev/codelabs/kmm-icerock-onboarding-1-en/#0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating a retro-style game with Jetpack Compose",
+      "summary": "GDE Thomas Künneth writes a series of articles on creating a retro game using Jetpack Compose.",
+      "url": "https://dev.to/tkuenneth/series/13392",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scalable Jetpack Compose Navigation",
+      "summary": "In this article, Lachlan McKee shares his journey building with Jetpack Compose, explores what he believes is a scalability problem within the documentation provided by Google, and presents a possible solution.",
+      "url": "https://medium.com/bumble-tech/scalable-jetpack-compose-navigation-9c0659f7c912",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Providing AssistedInject supported ViewModel for Composable using Hilt",
+      "summary": "In this article, Shreyas Patil shows how you can obtain the instance of ViewModel for usage in Composable screen which is supported by AssistedInject.",
+      "url": "https://blog.shreyaspatil.dev/providing-assistedinject-supported-viewmodel-for-composable-using-hilt",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Two-way communication without internet: Nearby Connections",
+      "summary": "The Nearby Connections API allows your users to connect with each other even when no internet is available. Isai Damier takes a look at how to integrate it into an app.",
+      "url": "https://medium.com/androiddevelopers/two-way-communication-without-internet-nearby-connections-b118530cb84d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tabletop mode on foldable devices",
+      "summary": "In this blog post by Francesco Romano, you will learn a simple and efficient way to adapt your app’s layout when it runs on foldable devices.",
+      "url": "https://medium.com/androiddevelopers/tabletop-mode-on-foldable-devices-d091b3c500b1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Composition in Kotlin",
+      "summary": "Prashant Barahi shows how composition makes your Kotlin code more extensible and easy to maintain",
+      "url": "https://www.raywenderlich.com/21964446-using-composition-in-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Review of Android 12 for Developers",
+      "summary": "Kirill Rozov enumerates the various changes coming in Android 12 that developers should look for.",
+      "url": "https://proandroiddev.com/review-of-android-12-for-developers-ea3ce9247e0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advanced Usage of WorkManager in multi-process apps",
+      "summary": "In WorkManager 2.6, Google has taken it a step further to add support for Workers to run in any process and allow workers to be bound to a particular process. Caren Chang explains how this works.",
+      "url": "https://medium.com/androiddevelopers/advanced-usage-of-workmanager-in-multi-process-apps-4ea2d7e75501",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scope Storage Myths",
+      "summary": "A big change that comes with targeting API 30 is the requirement to work with Scoped Storage. Nicole Borrelli provides recommendations and possible alternatives for how to adapt your apps.",
+      "url": "https://medium.com/androiddevelopers/scope-storage-myths-ca6a97d7ff37",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Refactoring Kotlin type-signatures for fun and profit",
+      "summary": "In which David Denton derives the core type signatures of http4k from an unexpected source, by using refactoring and FP techniques more commonly associated with coding.",
+      "url": "http://dentondav.id/posts/2021/06/refactoring-type-signatures",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose: Strikethru Animation",
+      "summary": "Jetpack Compose doesn't support animated-selector, so Mark Allison considers another way to animate an icon.",
+      "url": "https://blog.stylingandroid.com/compose-strikethru-animation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Browsing Jetpack Compose samples",
+      "summary": "A tip from Anton Shilov on how to easily browse the Jetpack Compose sample code from Android Studio.",
+      "url": "https://dev.to/antonshilov/browsing-jetpack-compose-samples-32m6",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Material Design's Baseline Design Kit for Figma",
+      "summary": "Material Design's Baseline Design Kit provides all you need to create beautiful apps, complete with components and theming guidance.",
+      "url": "https://www.figma.com/community/file/778763161265841481",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android engineer at series B startup",
+      "summary": "We're a team of 60 with engineers from Square and Dropbox working to build a safer and more secure internet. Our customers include Doordash, Postmates, Tesla, Angel List, Coursera, Brex, and Instacart, and we're just getting started. Email careers@withpersona.com to learn more, or apply online.",
+      "url": "https://withpersona.com/careers",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "The Android Developer is a full time position for a mobile application developer with extensive Android experience. Requirements: Bachelor's Degree in Information Technology or equivalent. Specific experience with Java and Kotlin. 2+ years of mobile application development.",
+      "url": "https://www.linkedin.com/jobs/view/2626778768/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "Komoot is and app that lets you find, plan, and share outdoors adventures. You’ll team up with 4 world class Android engineers and take over full responsibility for the app.You’ll develop diverse features for navigation, routing, social interaction and content visualization.",
+      "url": "https://www.komoot.com/jobs/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "NotyKT",
+      "summary": "NotyKT is the complete Kotlin-stack note-taking application built to demonstrate the use of Kotlin programming language in server-side and Modern Android development tools.",
+      "url": "https://github.com/PatilShreyas/NotyKT",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "retained",
+      "summary": "A lightweight alternative to Android's ViewModels. The easiest way to retain instances in Activities, Fragments or Composables.",
+      "url": "https://github.com/marcellogalhardo/retained",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SSImagePicker",
+      "summary": "Easy to use and configurable library to Pick an image from the Gallery or Capture an image using a Camera",
+      "url": "https://github.com/SimformSolutionsPvtLtd/SSImagePicker",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Play Dev ID requirements + 2-Step Verification",
+      "summary": "To keep Google Play safe and secure and to better serve our developer community, Google is introducing two new security measures: additional identification requirements and 2-Step Verification.",
+      "url": "https://android-developers.googleblog.com/2021/06/play-dev-id-requirements-2-step.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Initial Thoughts on Code Transparency",
+      "summary": "Mark Murphy continues to analyze the situation regarding Google moving away from Android Archives (.aar) to Android App Bundles (.aab) and forcing all new apps to use it.",
+      "url": "https://commonsware.com/blog/2021/06/29/initial-thoughts-code-transparency.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The future of Android App Bundles is here",
+      "summary": "Google Play will start requiring new apps to be published with the Android App Bundle starting August 2021. This will replace the APK as the standard publishing format.",
+      "url": "https://android-developers.googleblog.com/2021/06/the-future-of-android-app-bundles-is.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Anvil with Ralf Wondratschek",
+      "summary": "Anvil is a plugin to make your dependency injection with Dagger 2 easier, described by Ralf Wondratschek, Mobile Engineer @ Square",
+      "url": "https://thebakery.dev/14/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Material Composition",
+      "summary": "Nick and Romain talk to Clara Bayarri and Matvei Malkov about Compose’s support for Material Design",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-168-material-composition",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Migrating to Compose: AbstractComposeView",
+      "summary": "When migrating to Compose, it's likely that you won't be converting all of your app in one go. To help with your migration, check out the AbstractComposeView, allowing you to use Composables in the form of an Android Custom View directly inside of existing Android layouts.",
+      "url": "https://www.youtube.com/watch?v=YxV-PPJ2DrE",
+      "sponsored": false
+    }
+  ]
+}

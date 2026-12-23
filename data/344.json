@@ -1,0 +1,175 @@
+{
+  "number": 344,
+  "date": "2019-01-13",
+  "href": "/issues/issue-344",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "動手整合 Firebase Realtime Database",
+      "summary": "Manuel Ernesto 用一個簡單的範例應用程式，示範如何整合 Firebase Realtime Database。",
+      "url": "https://medium.com/@manuelernesto/the-journey-of-firebase-realtime-database-42cc6cc5d8b3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升 GitHub 使用效率的 8 個技巧",
+      "summary": "GitHub 內建許多實用的捷徑與提高效率的功能。Darren Burns 分享幾個你可能還不知道的用法。",
+      "url": "https://dev.to/_darrenburns/8-productivity-tips-for-github-44kn",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "有效測試 LiveData 與 ViewModel",
+      "summary": "Josef Raska 說明如何有效測試 LiveData 與 ViewModel，示範如何實作自己的 TestObserver，並指出該留意的細節。也可以看看他的函式庫。",
+      "url": "https://android.jlelse.eu/effective-livedata-and-viewmodel-testing-17f25069fcd4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "全面收集使用者意見，打造更好的應用程式",
+      "summary": "Instabug 透過詳細的錯誤回報、自動當機報告與應用程式內問卷收集使用者意見，幫你加快改版並提升 Play 商店評分。只要一行程式碼即可免費開始使用，任選方案輸入優惠碼 AndroidWeekly2019 即可折抵 20%。",
+      "url": "https://try.instabug.com/androidweekly?utm_source=androidweekly&utm_medium=email&utm_campaign=androidweekly-newsletter-jan19",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Dialogflow 打造 FAQ 聊天機器人",
+      "summary": "Kristina Simakova 示範如何根據自己的常見問答建立聊天機器人。",
+      "url": "https://medium.com/@KristiSimakova/faq-chatbot-with-dialogflow-7c2ffaf51b92",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 幫忙遷移至 RxJava 2",
+      "summary": "Maciej Witowski 在這篇短文中分享團隊如何將應用程式從 RxJava 1 遷移至 RxJava 2，供面臨相同任務的開發者參考。",
+      "url": "https://medium.com/@maciejwitowski/a-little-kotlin-help-on-the-way-to-rxjava-2-6726470fdfff",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Hired 找到下一份 Android 工作",
+      "summary": "Hired 是排名第 1 的 Android 開發者求職平台，運用先進技術，為你媒合全球最具創新力的公司。只要建立 1 份個人檔案，就能探索數千個工作機會。",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配 AndroidX 的 FragmentFactory 與 Dagger 為 Fragment 注入依賴",
+      "summary": "Alex Townsend 示範如何搭配自訂 FragmentFactory 與 Dagger 這類函式庫，透過建構子注入依賴，讓 Fragment 能單獨測試，提升可測試性。",
+      "url": "https://www.captechconsulting.com/blogs/using-androidxs-fragmentfactory-with-dagger-for-fragment-dependency-injection",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用行內類別定義資料庫 ID",
+      "summary": "Kotlin 1.3 的實驗性行內類別可為值加上型別安全且具明確語意的包裝，這層包裝在執行時會被消除。Jake Wharton 以資料庫 ID 示範這項功能的理想用途。",
+      "url": "https://jakewharton.com/inline-classes-make-great-database-ids/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Data Binding 的心得",
+      "summary": "Data Binding Library 提供靈活而強大的方式，將資料繫結到 UI。Chris Banes 分享過去幾年在 Android 上使用 Data Binding 的心得。",
+      "url": "https://medium.com/androiddevelopers/data-binding-lessons-learnt-4fd16576b719",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "多模組專案中的依賴注入",
+      "summary": "Ben Weiss 從依賴注入的角度，分享將開源應用程式 Plaid 模組化的心得。",
+      "url": "https://medium.com/@keyboardsurfer/dependency-injection-in-a-multi-module-project-1a09511c14b7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SQLDelight 1.0 發布",
+      "summary": "只要撰寫 SQLite 查詢語句，Gradle 外掛就會產生執行查詢所需的 API。這正是 SQLDelight 的核心概念，Alec Strong 很高興宣布 1.0 版正式推出。",
+      "url": "https://medium.com/@anstrong22/announcing-sqldelight-1-0-d482aa408f64",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "功能旗標與外觀模式的好處",
+      "summary": "將後端資料庫遷移至雲端後，Jeremy Loy 分享功能旗標與外觀模式如何協助團隊更新應用程式。",
+      "url": "https://willowtreeapps.com/ideas/live-database-migration-the-perks-of-using-feature-flags-and-the-facade",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Muselee 3：依賴注入",
+      "summary": "Mark Allison 繼續示範如何從零打造架構良好的應用程式。前篇介紹如何拆分模組，本篇則用 Dagger 2 將各模組整合起來。",
+      "url": "https://blog.stylingandroid.com/muselee-3-dependency-injection/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 的 Observable 類型、背壓與錯誤處理",
+      "summary": "Eric Decanini 在這篇 RxJava 短篇入門中介紹 Observable 類型、背壓與錯誤處理。",
+      "url": "https://www.ericdecanini.com/2019/01/07/comprehensive-introduction-to-rxjava-observable-types-backpressure-and-error-handling/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform：資料庫（第 3 篇）",
+      "summary": "Sergey Zabelnikov 在系列文章中介紹如何用 Kotlin 跨平台開發 Android 與 iOS 應用程式。第 3 篇示範如何用 SQLDelight 實作資料庫層。",
+      "url": "https://medium.com/@reginfell/kotlin-multiplatform-very-beginners-guide-part-3-database-e34c92daf41c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Dagger2 遷移至 Koin",
+      "summary": "為了實際了解 Koin，Philippe Boisney 將原本使用 Dagger 2 的應用程式遷移至 Koin。這是一款以純 Kotlin 撰寫、講求實用的輕量級依賴注入框架。",
+      "url": "https://proandroiddev.com/migrating-from-dagger2-to-koin-3b2b3f5285e9",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "刊登職缺，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Lin",
+      "summary": "Lin 是一款簡單易用的 Android Lint 工具。",
+      "url": "https://github.com/Serchinastico/Lin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "plaid",
+      "summary": "這款 Android 應用程式提供設計新聞與靈感，也是實作 Material Design 的範例。",
+      "url": "https://github.com/nickbutcher/plaid",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sqldelight",
+      "summary": "SQLDelight 能根據 SQL 語句產生型別安全的 API。",
+      "url": "https://github.com/square/sqldelight",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "livedata-testing",
+      "summary": "提供 TestObserver，方便測試 LiveData 並撰寫斷言。",
+      "url": "https://github.com/jraska/livedata-testing",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "WorkManager & Navigation",
+      "summary": "Romain 與 Chet 邀請 Sumir Kataria 和 Ian Lake，聊聊 WorkManager 與 Navigation 這兩個新架構元件的最新進展。",
+      "url": "https://androidbackstage.blogspot.com/2019/01/episode-106-workmanager-navigation.html",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Droidcon Boston 2019 徵求演講提案",
+      "summary": "Droidcon Boston 將於 2019 年 4 月 8 至 9 日舉行，歡迎填寫徵稿表單，投稿演講。",
+      "url": "http://bit.ly/dcbos-19-cfp",
+      "sponsored": false
+    }
+  ]
+}

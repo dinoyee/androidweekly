@@ -1,0 +1,196 @@
+{
+  "number": 276,
+  "date": "2017-09-24",
+  "href": "/issues/issue-276",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的 Android 函式庫能感知生命週期嗎？",
+      "summary": "如何讓函式庫的程式碼感知生命週期？Nishant Srivastava 示範如何用 Lifecycle 架構元件追蹤 Activity 或 Fragment 的生命週期，並據此調整行為。",
+      "url": "https://android.jlelse.eu/is-your-android-library-lifecycle-aware-127629d32dcc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Moshi 建立自訂型別轉接器",
+      "summary": "Moshi 是個輕巧的函式庫，可在 JSON 與 Java 物件之間轉換資料。Emma Guy 示範如何建立自訂型別轉接器，處理列舉值的對應。",
+      "url": "https://medium.com/@emmaguy/creating-a-custom-type-adapter-for-moshi-ae7e1cf469a9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Register：更輕鬆測試 Android 應用程式內購買",
+      "summary": "《紐約時報》Android 團隊推出 Register，提供 Android 函式庫與 App，用來測試 Play Store 的計費功能。",
+      "url": "https://open.nytimes.com/register-better-in-app-billing-testing-on-android-73af5fcc36dc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout 的 Guidelines、Barriers、Chains 與 Groups",
+      "summary": "Rebecca Franks 介紹 ConstraintLayout 的幾項新功能，包括 Guidelines、Barriers、Chains 與 Groups。",
+      "url": "https://riggaroo.co.za/constraintlayout-guidelines-barriers-chains-groups/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Room 與 Dagger 2 建立 Repository 層",
+      "summary": "用 Room 與 Dagger 2 在 App 中建立 Repository 層，擺脫資料庫操作的混亂。",
+      "url": "https://medium.com/@saurabh30pant/repository-layer-using-room-and-dagger-2-android-12d311830fd9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "告別模擬器，改用實機測試",
+      "summary": "Kobiton 是雲端行動裝置平台，讓你在 Android 實機上手動或自動測試行動、Web 與混合式 App。平台會自動產生操作紀錄，方便追蹤進度，並支援 Appium 1.6.4。免費試用，無須承諾付費。",
+      "url": "http://www.kobiton.com/freetrial?utm_source=Android%20Weekly%20Newsletter&utm_medium=Newsletter&utm_campaign=Android%20Weekly%208.6%20Newsletter&utm_term=Emulators&utm_content=Stop%20using%20emulators",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Realm、ObjectBox 或 Room，哪個適合你？",
+      "summary": "Radoslav Yankov 比較剛發表的 Room Persistence Library、歷史悠久的 Realm，以及較少人知道、最近才結束 Beta 測試的 ObjectBox。",
+      "url": "https://notes.devlabs.bg/realm-objectbox-or-room-which-one-is-for-you-3a552234fd6e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "善用 Android Studio 偵錯工具",
+      "summary": "Ishan Khanna 分享一個 Android Studio 技巧，讓你在無須每次重新編譯的情況下，更快啟動 App。",
+      "url": "https://medium.com/@droidchef/making-the-most-out-of-the-android-studio-debugger-61713131d065",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 可測試性，第 2 篇",
+      "summary": "Mark Allison 在這個短篇系列中介紹幾項技巧，讓 Kotlin 類別更容易測試。",
+      "url": "https://blog.stylingandroid.com/kotlin-testability-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Actions on Google 打造吉他和弦教練，第 2 篇",
+      "summary": "Joe Birch 繼續示範如何用 Google Actions 打造吉他和弦教練。本篇介紹如何傳回 Rich Responses，改善螢幕上的呈現效果。",
+      "url": "https://medium.com/@hitherejoe/building-a-guitar-chord-tutor-for-actions-on-google-part-two-9e0786dfa108",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Anko 輕鬆操作 SQLite",
+      "summary": "Anko 是讓 Android 開發更輕鬆的函式庫。本文聚焦於 Anko 如何簡化 SQLite 查詢的撰寫。",
+      "url": "https://www.kotlindevelopment.com/anko-sqlite-database/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從設計到 Android 實作，第 2 篇",
+      "summary": "在「從設計到 Android 實作」系列新文中，Saul Molinero 挑選一個設計概念，並在 Android 上實作。",
+      "url": "https://medium.com/@saulmm2/from-design-to-android-part-2-2a6c141547d9",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "圖示",
+      "summary": "Material 樣式指南已更新圖示設計規範。",
+      "url": "https://material.io/guidelines/style/icons.html#icons-product-icons",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Principal／Staff 級 Android 工程師",
+      "summary": "加入 Lookout，用程式設計守護安全。Lookout 是專注於行動裝置、App 與網路安全的資安公司。你將在 Android 團隊與頂尖資安研究員合作，開發核心防護功能，保護 115M+ 名終端使用者及 Fortune 200 企業。立即應徵！",
+      "url": "https://www.lookout.com/about/careers/jobs?gh_jid=783034",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Oetker Digital 徵各職級 Android 開發者",
+      "summary": "加入全新的行動開發團隊，打造產品，協助 Oetker Group 旗下公司推動數位轉型！",
+      "url": "https://oetkerdigital.dvinci-easy.com/en/jobs/30/mobile-developer-mf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "wegfinder 徵 Android 開發者",
+      "summary": "wegfinder 用一款 App 滿足你在奧地利各地的交通需求。我們正在尋找熟悉技術、富有創意且才華出眾的 Android 開發者，一起實現這個願景。加入位於美麗維也納的新創公司，與專業工程團隊共事。",
+      "url": "https://wegfinder.at/android-developer-mf-full-time/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxLifecycle",
+      "summary": "為 Android 原生 Activity 與 Fragment 的生命週期提供 Rx 綁定，避免記憶體洩漏。",
+      "url": "https://github.com/florent37/RxLifecycle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Anko",
+      "summary": "讓 Android App 開發更愉快。",
+      "url": "https://github.com/Kotlin/anko",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Register",
+      "summary": "用來測試 Play Store 計費功能的 Android 函式庫與 App。",
+      "url": "https://github.com/NYTimes/Register",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Moshi",
+      "summary": "適用於 Android 與 Java 的現代 JSON 函式庫。",
+      "url": "https://github.com/square/moshi",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play Billing Library 1.0 正式推出",
+      "summary": "Google 宣布正式推出 Play Billing Library，簡化 Google Play Billing 的開發流程，讓你專注於 App 本身。",
+      "url": "https://android-developers.googleblog.com/2017/09/google-play-billing-library-10-released.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.1.50 推出",
+      "summary": "JetBrains 宣布推出 Kotlin 1.1.50，為 Kotlin 1.1 修正錯誤並更新開發工具。",
+      "url": "https://blog.jetbrains.com/kotlin/2017/09/kotlin-1-1-50-is-out/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Architecture Components 打造整潔的 App 架構",
+      "summary": "Chuck Greb 探討如何在已採用整潔架構原則的 App 中運用 Architecture Components，讓程式碼更有彈性、更容易維護與測試。",
+      "url": "https://academy.realm.io/posts/360-andev-2017-chuck-greb-clean-app-design-architecture-components/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Architecture Paging Library",
+      "summary": "Florina Muntenescu 再次來到節目，聊聊 Google 最近發表的 Paging Library。",
+      "url": "http://fragmentedpodcast.com/episodes/97/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 上的 Java 8 功能",
+      "summary": "Android 從 Apache Harmony 遷移到 OpenJDK 後，逐步引進 Java 8 功能。這場演講介紹 Android 新增了哪些 Java 8 功能、如何使用，以及能帶來哪些好處。",
+      "url": "https://academy.realm.io/posts/360-andev-2017-mercedes-wyss-java-8-features-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Sarah Lensing 聊 RxJava",
+      "summary": "從 GDG Boulder 現場直播。",
+      "url": "https://www.youtube.com/watch?v=seggpIKeiSw&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Play Billing Library 1.0",
+      "summary": "Google Play Billing Library 1.0 已推出，簡化計費流程，讓你專心實作 App 專屬的邏輯。",
+      "url": "https://www.youtube.com/watch?v=y78ugwN4Obg",
+      "sponsored": false
+    }
+  ]
+}

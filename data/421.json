@@ -1,0 +1,175 @@
+{
+  "number": 421,
+  "date": "2020-07-05",
+  "href": "/issues/issue-421",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "介紹 🌈RainbowCake",
+      "summary": "Márton Braun 發表 Android 架構框架 RainbowCake，提供建構現代 Android App 的工具與指引。它的程式碼與設計理念都以 Jetpack 為基礎。",
+      "url": "https://zsmb.co/introducing-rainbowcake/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Viber 使用者導入新的儲存機制",
+      "summary": "Android 10 引入分區儲存空間（Scoped Storage），Android 11 再加以改良，從平台層級加強保護 App 與使用者資料。本文概述 Viber 團隊如何更新 App。",
+      "url": "https://android-developers.googleblog.com/2020/07/bringing-modern-storage-to-vibers-users.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 @Deprecated 註解處理技術債",
+      "summary": "Cédric 示範如何使用 Kotlin 的 @Deprecated 註解，透過新增的 ReplaceWith 參數，以新程式碼取代舊寫法。",
+      "url": "https://medium.com/@sonique6784/tackle-tech-debt-with-deprecated-annotation-fe2ede626e52",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "在 Android Weekly 刊登文章，觸及全球數千名 Android 開發者。",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "小心 PackageManager 的記憶體洩漏！",
+      "summary": "LeakCanary 作者 Py 在追查 Android 記憶體洩漏時，記下了他對 android.app.ContextImpl 與 android.app.ApplicationPackageManager 生命週期的觀察。",
+      "url": "https://dev.to/pyricau/beware-packagemanager-leaks-223g",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SQLite：當 INSERT 意味著 DELETE",
+      "summary": "Júlio Zynger 介紹外鍵觸發動作的一個有趣案例，說明搭配插入陳述式時，可能產生哪些意外結果。",
+      "url": "https://medium.com/@juliozynger/sqlite-when-insert-means-delete-1bb7ca85d785",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 參數化單元測試",
+      "summary": "Catalin Gheorghe 分享兩種做法，使用 JUnit 5 在 Kotlin 中撰寫可接受參數的單元測試，減少樣板程式碼。",
+      "url": "https://medium.com/@catalin.gheorghe/kotlin-unit-tests-with-parameters-e37aab2b36f6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Jetpack Benchmark",
+      "summary": "Yawei 深入解析 Jetpack Benchmark 函式庫如何提升測量結果的準確度。",
+      "url": "https://medium.com/@yangweigbh/going-deep-on-androidx-benchmark-d06b89765f9e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 11 儲存空間常見問題",
+      "summary": "Scoped Storage 首席工程師分享常見問題與解答，協助開發者規劃導入。",
+      "url": "https://medium.com/androiddevelopers/android-11-storage-faq-78cefea52b7c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 11 的套件可見性",
+      "summary": "Google 持續加強隱私保護。Yacine Rezgui 說明在 Android 11 上，App 查詢同一裝置上其他已安裝 App 及與其互動的方式有哪些改變。",
+      "url": "https://medium.com/androiddevelopers/package-visibility-in-android-11-cc857f221cd9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 靜態程式碼分析工具（Kotlin）",
+      "summary": "程式碼品質攸關軟體專案的長期維護。Bevan Steele 介紹 Kotlin 的熱門工具 Detekt 與 Ktlin。",
+      "url": "https://www.rockandnull.com/static-code-analysis-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "巧用擴充函式與運算子多載組合函式",
+      "summary": "Hari Vignesh Jayapalan 示範幾種巧妙的函式組合寫法，運用擴充函式與運算子多載來實作。",
+      "url": "https://harivignesh.netlify.app/kotlin-creative-function-composition-with-extensions-and-operator-overloading",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android 11 新工具提升 App 隱私與穩定性",
+      "summary": "Sara N-Marandi 介紹 Android 11 的兩項新工具 Data Access Audit APIs 與 Process Exit Reasons，協助開發者掌握私密資料的存取情形與程序結束的原因。",
+      "url": "https://medium.com/androiddevelopers/new-android-11-tools-to-make-apps-more-private-and-stable-c9dcea0af415",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NumberPicker：用 Espresso 測試",
+      "summary": "Mark Allison 介紹為 NumberPicker 撰寫 Espresso 測試的幾種技巧。",
+      "url": "https://blog.stylingandroid.com/numberpicker-espresso-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用非同步 Flow 驅動反應式 App：第 6 篇",
+      "summary": "Raul Hernandez Lopez 在 Coroutines Flow 系列最終篇分享心得與後續方向。",
+      "url": "https://proandroiddev.com/fueled-reactive-apps-with-asynchronous-flow-part-6-lessons-learned-next-steps-59d853dc4b97",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 SQLDelight 實作跨平台資料持久化",
+      "summary": "Dan O'Neill 以可編譯至 Android 與 iOS 的範本專案，逐步介紹兩個平台上的 SQLDelight 基本用法。",
+      "url": "http://gh.jdoneill.com/2020/06/28/sqldelight/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "antimine-android",
+      "summary": "Antimine 是一款類似踩地雷的益智遊戲。目標是標記藏有地雷的格子，在不引爆任何地雷的情況下讓場地更安全。",
+      "url": "https://github.com/lucasnlm/antimine-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RainbowCake",
+      "summary": "RainbowCake 提供一組相依套件，內含可在 App 中使用的類別與其他程式結構，也提供 App 的實作指引。",
+      "url": "https://rainbowcake.dev/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "2020 Material Design Awards 開放提名",
+      "summary": "歡迎提名自家產品角逐 2020 Material Design Award，一起展現 Material Design 系統的彈性與能力。自薦截止日為 2020 年 10 月 16 日，得獎名單將於 12 月公布。",
+      "url": "https://design.google/library/material-design-awards-2020/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon Italy 線上研討會系列",
+      "summary": "這份播放清單持續收錄 droidcon Italy 發佈的 Android 開發線上研討會。",
+      "url": "https://www.youtube.com/playlist?list=PL4ebO4PmeAi4RDeY7VnyLdmNQU7_SMUAB",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "15 分鐘上手本機 Firebase Emulator UI",
+      "summary": "本影片示範如何設定 Firebase 模擬器，讓你在開發時免受網路延遲影響、撰寫更好的單元與整合測試、在持續整合環境中執行 Firebase，也能放心實驗。",
+      "url": "https://www.youtube.com/watch?v=pkgvFNPdiEs&feature=emb_title",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Actions SDK 為 Google Assistant 建立 Action",
+      "summary": "Jessica Dene Earley-Cha 在本集解說主要概念，並使用 Actions SDK 建立 Conversational Action。",
+      "url": "https://www.youtube.com/watch?v=V6s5vp4l4WE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：噓！這是隱私！",
+      "summary": "本集由 Tor、Chet 和 Romain 與 Android 框架團隊的 Sara N-Marandi 和 Philip Moltmann 聊聊 Android 11 的幾項權限變更。",
+      "url": "https://androidbackstage.blogspot.com/2020/06/episode-143-shhhh-private.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何打造行動體驗",
+      "summary": "在影片系列 The Update 中，Think with Google 全球執行總編輯 Natalie Zmuda 與 Google 消費者應用程式行銷副總裁 Marvin Chow 討論品牌如何把顧客放在首位，打造出色的行動體驗。",
+      "url": "https://www.youtube.com/watch?v=xH6W_cJo87g",
+      "sponsored": false
+    }
+  ]
+}

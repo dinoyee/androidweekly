@@ -1,0 +1,77 @@
+{
+  "number": 39,
+  "date": "2012-09-29",
+  "href": "/issues/issue-39",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "自訂 ActionBar 樣式（第 2 篇）",
+      "summary": "這是 Mark Allison 介紹如何自訂 ActionBar 樣式的第 2 篇文章。如果還沒讀過前一篇，建議一起看看。",
+      "url": "http://blog.stylingandroid.com/archives/1249",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開放原始碼的行動裝置自動化測試框架",
+      "summary": "行動裝置的測試自動化並不容易。Dominik Dary 在這篇文章中概覽現有框架，後續文章將示範如何用它們自動測試你的應用程式。",
+      "url": "http://www.dary.de/2012/03/open-source-mobile-test-automation-frameworks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "WebView 使用技巧",
+      "summary": "這篇文章分享幾個使用 WebView 元件的實用技巧。",
+      "url": "http://stablex.blogspot.de/2012/08/android-webview-tips-tricks.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Html5 Webview",
+      "summary": "為什麼預設的 WebView 功能不如 Android 瀏覽器？差別在於設定。HTML5WebView 提供豐富的設定選項，想支援 HTML5 影片播放或地理定位，可以從它開始。",
+      "url": "http://code.google.com/p/html5webview/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ImageLoader",
+      "summary": "倫敦開發公司 Novoda 推出開放原始碼元件 ImageLoader。這套簡單的函式庫讓 Android 應用程式能輕鬆下載、顯示及快取遠端圖片。下載作業在 UI 執行緒之外執行，圖片則透過記憶體與 SD 卡進行雙層快取。",
+      "url": "http://androidimageloader.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Google+ 登入",
+      "summary": "想在 Android 應用程式中加入 Google+ 登入功能嗎？Google Play services 提供用戶端函式庫 API，可整合 Google 產品。",
+      "url": "https://developers.google.com/android/google-play-services/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "甦醒：一款 Android 應用程式的設計歷程",
+      "summary": "Sebastiaan de With 分享他設計 doubleTwist Alarm 時採用的流程。",
+      "url": "http://dewith.com/2012/an-android-design-process/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Android UI/UX 設計技巧 #1",
+      "summary": "Taylor Ling 撰寫了一系列文章，分享 Android 應用程式的 UI/UX 設計技巧。",
+      "url": "http://androiduiux.com/2012/08/23/android-uiux-tips-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Device Remote Inspector",
+      "summary": "想用完整的 WebInspector 微調行動版網站嗎？Device Remote Inspector 就能做到，目前僅支援 Chrome for Android。",
+      "url": "https://github.com/subtleGradient/DeviceRemoteInspector.app",
+      "sponsored": false
+    },
+    {
+      "section": "App of the Week",
+      "title": "Podkicker Podcast Player",
+      "summary": "Podkicker 是一款出色的 Podcast 應用程式。",
+      "url": "https://play.google.com/store/apps/details?id=ait.podka",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "number": 632,
+  "date": "2024-07-21",
+  "href": "/issues/issue-632",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "更快解決行動應用程式的錯誤",
+      "summary": "你的 Android 應用程式會閃退、畫面卡頓或沒有回應嗎？7 月 31 日（週三）一起看看行動版 Session Replay 的操作示範，學習如何重現問題並加快排查速度。",
+      "url": "https://sentry.io/resources/solve-mobile-bugs-with-session-replay/?utm_source=androidweekly&utm_medium=paid-community&utm_campaign=replay-fy25q2-mobilereplayworkshop&utm_content=newsletter-workshop-rsvp",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 架構決策：資料映射",
+      "summary": "Zsolt Bertalan 延續 Android 應用程式架構系列，探討如何在應用程式的不同層之間轉換資料。",
+      "url": "https://herrbert74.github.io/posts/architecture-related-decisions-mapping/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我宣告……相依性！！！",
+      "summary": "Kerry Bisset 介紹如何在執行階段使用 Koin 注入相依項目。",
+      "url": "https://medium.com/@kerry.bisset/i-declare-dependenciessss-4dea5b396d11",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "團隊該輪流擔任發布負責人嗎？",
+      "summary": "行動應用程式的發布工作不必只靠一個人或少數熟門熟路的專家。只要準備充分、支援到位，並備妥適當資源，任何行動開發工程師，甚至 PM 或 QA，都能負責發布。本文說明團隊為何適合輪值，以及如何建立輪值制度。",
+      "url": "https://www.runway.team/blog/the-whys-and-hows-of-setting-up-a-release-manager-rotation?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=junesponsors",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "看懂 Kotlin 的變異性（in 與 out）",
+      "summary": "Michal Ankiersztajn 探討 Kotlin 的 in 與 out 關鍵字如何運作。",
+      "url": "https://medium.com/@michalankiersztajn/variance-in-out-in-kotlin-explained-5adcd9308954",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "協程的取消與逾時",
+      "summary": "Tanya Arora 探討取消機制為何是 Kotlin 協程管理資源的關鍵。",
+      "url": "https://proandroiddev.com/coroutine-cancellation-and-timeouts-5ad1f6c43805",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將原生專案轉為 Kotlin Multiplatform：原因、時機與做法",
+      "summary": "Marcin Piekielny 的指南整理了遷移至 Kotlin Multiplatform 所需的資訊。",
+      "url": "https://proandroiddev.com/convert-your-native-project-to-kotlin-multiplatform-why-when-and-how-d1722bcaa027",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中使用 Android Jetpack DataStore",
+      "summary": "Raheem Hameed 介紹 Android 的新資料儲存方案 Jetpack DataStore，以及如何在 Compose 應用程式中使用它。",
+      "url": "https://proandroiddev.com/using-android-jetpack-datastore-with-jetpack-compose-6184338cf9c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入探討 derivedStateOf 的運作原理",
+      "summary": "Zach Klippenstein 從程式碼切入解說 derivedStateOf，並以 Compose 原始碼中的實例說明。",
+      "url": "https://blog.zachklipp.com/how-derivedstateof-works-a-deep-d-er-ive/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別鎖定螢幕方向！在 Compose 中處理螢幕方向",
+      "summary": "Eevis Panula 探討鎖定螢幕方向的問題。",
+      "url": "https://eevis.codes/blog/2024-07-18/dont-lock-the-screen-orientation-handling-orientation-in-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。來這裡推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Cloudy",
+      "summary": "Jetpack Compose 的模糊效果函式庫，在較舊的 API 級別會改用 CPU 實作。",
+      "url": "https://github.com/skydoves/Cloudy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "composables-core",
+      "summary": "一組不預設樣式、完整支援無障礙功能的 Compose Multiplatform UI 元件，可依需求自由自訂。",
+      "url": "https://github.com/composablehorizons/composables-core/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KMPNotifier",
+      "summary": "Kotlin Multiplatform 推播通知函式庫，支援 Android、iOS、桌面與 Web（JS 和 Wasm）。",
+      "url": "https://github.com/mirzemehdi/KMPNotifier",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "I/O 之旅前進班加羅爾",
+      "summary": "Google 的 I/O Connect 巡迴活動下一站將來到印度班加羅爾。",
+      "url": "https://developers.googleblog.com/en/the-io-journey-continues-in-bengaluru/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓應用程式支援新款 Samsung Galaxy 摺疊手機與手錶！",
+      "summary": "Google 分享如何讓應用程式支援 Wear OS 5，以及如何打造適用於手機、平板、摺疊裝置等不同螢幕的自適應應用程式。",
+      "url": "https://android-developers.googleblog.com/2024/07/updates-samsung-galaxy-unpacked.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "別在 Android 程式碼裡寫出這些 UseCase！",
+      "summary": "Charfaoui Younes 探討 Android 應用程式中誤用 use case 模式的情況。",
+      "url": "https://www.youtube.com/watch?v=6vKqt0HvngM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "微幅最佳化",
+      "summary": "這集沒有來賓，Tor 和 Romain 決定聊聊微幅最佳化，以及如何撰寫自訂工具。",
+      "url": "https://www.youtube.com/watch?v=Z9-Z16glXRU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Compose Multiplatform 的 commonMain 中使用 ViewModel 與 Koin",
+      "summary": "進一步了解如何在 KMP 的 commonMain 中搭配使用 ViewModel 與 Koin。",
+      "url": "https://www.youtube.com/watch?v=RlctqGVYESk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 KMP 中產生可執行檔與安裝套件（apk、iab、msi、dmg、deb）",
+      "summary": "Philipp Lackner 示範如何產生所需檔案，將 Kotlin Multiplatform 應用程式發布到 Google Play、App Store、Windows、MacOS 與 Linux。",
+      "url": "https://www.youtube.com/watch?v=rB92bASjjwg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中製作圖片輪播",
+      "summary": "Daniel Atitienei 示範如何用 Jetpack Compose 製作圖片輪播。",
+      "url": "https://www.youtube.com/watch?v=TTgWyzXI0EY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 小技巧系列登場：打造討喜的 UI",
+      "summary": "全新系列分享簡單易學的 Compose 小技巧，讓 UI 更出色。",
+      "url": "https://www.youtube.com/watch?v=PFdiTzd6CbI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "滿版顯示與視窗邊距",
+      "summary": "影片示範如何用三個簡單步驟妥善處理視窗邊距，避免內容與系統 UI 元件重疊。",
+      "url": "https://www.youtube.com/watch?v=QRzepC9gHj4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon San Francisco 2024",
+      "summary": "收錄 droidcon San Francisco 2024 所有場次的演講影片。",
+      "url": "https://www.droidcon.com/content/?filter_postyear=2024&filter_post_event_tag=droidcon_san_francisco",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "營地法則 Pull Request",
+      "summary": "開發新功能前，Kaushik Gopal 會請團隊先巡過需要修改的程式碼，邊看邊重構，讓程式碼更容易理解。",
+      "url": "https://kau.sh/blog/campground-pull-request/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Ktor 與 Spring Boot：Kotlin 開發者該知道的 5 大差異",
+      "summary": "深入比較 JetBrains 的 Ktor 與 Spring Boot。",
+      "url": "https://digma.ai/ktor-vs-spring-boot-5-key-differences-for-kotlin-devs/",
+      "sponsored": false
+    }
+  ]
+}

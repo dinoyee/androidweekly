@@ -1,0 +1,70 @@
+{
+  "number": 36,
+  "date": "2012-09-07",
+  "href": "/issues/issue-36",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "App Monetization as a Case Study",
+      "summary": "App monetization is a quite tricky thing. Here comes a nice blog post that tries to explain how to do it (or how to fail).",
+      "url": "http://mssoni.blogspot.in/2012/08/app-monetization-as-case-study-omnidesk.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Handling Binary Data with ContentProviders",
+      "summary": "This tutorial by Wolfram Rittmeyer explains how to handle binary data together with contentproviders.",
+      "url": "http://www.grokkingandroid.com/handling-binary-data-with-contentproviders/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adding Search Suggestions",
+      "summary": "And another tutorial from him that shows you how to implement search suggestions.",
+      "url": "http://www.grokkingandroid.com/android-tutorial-adding-suggestions-to-search/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Asynchronous Http Client",
+      "summary": "An asynchronous callback-based Http client for Android built on top of Apache’s HttpClient libraries. All requests are made outside of your app’s main UI thread, but any callback logic will be executed on the same thread as the callback was created using Android’s Handler message passing.",
+      "url": "http://loopj.com/android-async-http/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Menudrawer",
+      "summary": "Android Menu Drawer is a fly in app menu implementation based on this blog post (http://android.cyrilmottier.com/?p=658). It's implemented as an Android Library project.",
+      "url": "https://github.com/SimonVT/android-menudrawer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Wizard Builder",
+      "summary": "Wizard Builder is a helper to create easy wizards for your app.",
+      "url": "https://github.com/ramdroid/WizardBuilder",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "The Ultimate Android Library",
+      "summary": "This one is similar to our toolbox, great libraries in there.",
+      "url": "http://www.theultimateandroidlibrary.com/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "more than 20% Android 4.0 devices",
+      "summary": "Good news everyone! Latest Android device distribution shows that now a little more than 20% of all devices are running Android >4.0",
+      "url": "http://developer.android.com/about/dashboards/index.html",
+      "sponsored": false
+    },
+    {
+      "section": "App of the Week",
+      "title": "Emacs",
+      "summary": "This app is for our supernerds: Emacs for your Android.",
+      "url": "https://play.google.com/store/apps/details?id=com.zielm.emacs",
+      "sponsored": false
+    }
+  ]
+}

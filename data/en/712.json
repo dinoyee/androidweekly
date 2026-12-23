@@ -1,0 +1,140 @@
+{
+  "number": 712,
+  "date": "2026-02-01",
+  "href": "/issues/issue-712",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Shared Internals: Kotlin's New Proposal for Cross-Module Visibility",
+      "summary": "Jaewoong Eum discusses shared internal as a transitive, opt-in cross-module visibility level that replaces friend modules without widening your public API.",
+      "url": "https://doveletter.skydoves.me/preview/articles/kotlin-shared-internals-keep#transitive-sharing-simplifying-complex-hierarchies",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Annotation Targets Are Changing and KT-73255",
+      "summary": "Burak Karaduman advises using explicit @field or @param targets to avoid Kotlin 2.2 KT-73255 surprises for constructor property annotations.",
+      "url": "https://blog.kotlin-academy.com/kotlin-annotation-targets-are-changing-and-kt-73255-b58eef18b6bf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building AI Agents in Kotlin – Part 5: Teaching Agents to Forget",
+      "summary": "JetBrains teaches adding threshold-based history compression to Koog strategies so coding agents keep essential decisions without exceeding context limits.",
+      "url": "https://blog.jetbrains.com/ai/2026/01/building-ai-agents-in-kotlin-part-5-teaching-agents-to-forget/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Master Compose Shared Element Transitions: A Smooth UI Journey",
+      "summary": "KMP Bits explains Compose Navigation shared element transitions using a SharedTransitionScope and stable keys to avoid flaky recomposition bugs.",
+      "url": "https://medium.com/@kmpbits/master-compose-shared-element-transitions-a-smooth-ui-journey-fc483172531a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Qodana for Android",
+      "summary": "JetBrains frames Qodana as CI-first Kotlin inspection enforcement for Android teams that scales code quality without replacing Android Lint.",
+      "url": "https://blog.jetbrains.com/qodana/2026/01/qodana-for-android-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Embedded Photo Picker",
+      "summary": "Google’s embedded photo picker lets apps offer in-place, cloud-aware media selection with scoped URI grants, eliminating photo permissions for Android 14+ devices.",
+      "url": "https://android-developers.googleblog.com/2026/01/httpsandroid-developers.googleblog.com202506android-embedded-photo-picker.html%20.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Architectural Evolution of the LiteRT CompiledModel API",
+      "summary": "Kartikey Rawat outlines LiteRT CompiledModel as a compile-and-cache runtime that auto-targets CPU, GPU, or NPU with zero-copy I/O for lower-latency on-device inference.",
+      "url": "https://medium.com/google-developer-experts/architectural-evolution-and-implementation-strategy-of-the-litert-compiledmodel-api-136b79000100",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to create Dials in Jetpack Compose",
+      "summary": "sinasamaki demonstrates configuring ChromaDial with degree-based state, custom ranges, multi-turn visuals, and snapping, plus a finish callback for costly side effects.",
+      "url": "https://www.sinasamaki.com/how-to-create-dials-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to migrate to AGP 9.0 in Android and Kotlin Multiplatform projects",
+      "summary": "Santiago Mattiauda outlines AGP 9.0 upgrade essentials: built-in Kotlin, androidComponents, and KMP module separation via multi-platform library.",
+      "url": "https://medium.com/@santimattius/how-to-migrate-to-android-gradle-plugin-agp-9-0-in-android-and-kotlin-multiplatform-projects-cf3c20a5c3ed",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Part3: Stop Treating Dependency Injection as an Android Detail",
+      "summary": "Ahmed Nassar presents Koin-first DI as a KMP architectural contract that keeps the dependency graph in shared code and reduces platforms to simply starting it.",
+      "url": "https://medium.com/@ranger163/stop-treating-dependency-injection-as-an-android-detail-a-koin-first-walkthrough-a95a3734265d",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ChromaDial",
+      "summary": "Beautiful & customizable circular dial components for Compose Multiplatform",
+      "url": "https://chromadial.sinasamaki.com/?ref=sinasamaki.com",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Accelerating your insights with faster, smarter monetization data",
+      "summary": "Google highlights Play Console monetization updates that pair faster financial reporting with actionable recommendations and programmatic Orders API access.",
+      "url": "https://android-developers.googleblog.com/2026/01/accelerating-your-insights-with-faster.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon London 2025",
+      "summary": "All the presentations from droidcon London 2025",
+      "url": "https://www.youtube.com/playlist?list=PL9Pfzam3fFde4NtK6Nkca3zsK7Pg2Juqy",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Explicit Backing Fields in Kotlin 2.3 - What You Need to Know",
+      "summary": "Dave Leeds shows you what Explicit Backing Fields are, when you'll want to use them, and what to look out for.",
+      "url": "https://www.youtube.com/watch?v=qU_a1ioqOR8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Why you should delete your base classes on Android",
+      "summary": "Philipp Lackner explains why the base class pattern is an anti-pattern on Android and KMP.",
+      "url": "https://www.youtube.com/watch?v=5wJ-MOH6GBQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How I Create App Store Screenshots 10x Faster",
+      "summary": "Daniel Atitienei demonstrates AppScreens, which helps generate App Store screenshots more easily than opening up Figma or Photoshop.",
+      "url": "https://www.youtube.com/watch?v=xBHRK_Qp55c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Making Apps Accessible with Kotlin and Compose",
+      "summary": "Vanessa Johnson discusses why implementing accessibility is easier than people think, especially with modern tools like the Kotlin semantics modifier in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=53CKZw9n0ys",
+      "sponsored": false
+    }
+  ]
+}

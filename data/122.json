@@ -1,0 +1,140 @@
+{
+  "number": 122,
+  "date": "2014-10-05",
+  "href": "/issues/issue-122",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android TV 遊戲控制器入門",
+      "summary": "Paul Trebilcox-Ruiz 以一款類似 Asteroids 的 OpenGL 小遊戲，示範如何使用新的 Android TV 控制器。遊戲能玩，但還很粗糙，也不至於讓人一玩就是幾個小時。",
+      "url": "http://ptrprograms.blogspot.com/2014/09/getting-started-with-gamepad-controller.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Palette：第 1 篇",
+      "summary": "Android-L 的眾多新功能之一，是能從點陣圖擷取主要色彩的 Palette 函式庫。Mark Allison 將在這個短篇系列介紹 Palette，並寫一款簡單的應用程式，從選取的圖片擷取主要色彩，再疊加顯示在圖上。",
+      "url": "https://blog.stylingandroid.com/palette-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Wear API 錯誤處理技巧",
+      "summary": "使用 Google Play services 中的 Android Wear API 時，開發者須妥善處理舊款手機或使用者沒有穿戴式裝置時可能發生的各種錯誤。本文介紹呼叫 GoogleApiClient 的 connect() 方法時，處理錯誤的最佳做法。",
+      "url": "http://android-developers.blogspot.com/2014/10/tips-for-error-handling-with-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Retrofit 使用訣竅",
+      "summary": "本文深入介紹如何使用 Square 的 Retrofit 函式庫呼叫 API，並分享多項實用技巧。",
+      "url": "http://blog.robinchutaux.com/blog/a-smart-way-to-use-retrofit/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造出色應用程式的要素 v2：Droidcon Paris",
+      "summary": "Taylor Ling 分享打造出色應用程式的幾項要素。",
+      "url": "https://speakerdeck.com/taylorling/ingredients-of-awesome-app-v2-droidcon-paris",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搞懂 RxJava，第 3 篇：反應式程式設計的好處",
+      "summary": "Dan Lew 在第 1 篇介紹 RxJava 的基本結構，第 2 篇展示運算子的威力。第 3 篇將介紹 RxJava 框架的其他優點，讓你更有理由採用它。",
+      "url": "http://blog.danlew.net/2014/09/30/grokking-rxjava-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "提升行動裝置的多媒體效能",
+      "summary": "Qualcomm® Hexagon™ SDK 讓你深入自訂 Qualcomm® Snapdragon™ 平台內的 Hexagon DSP。善用硬體多媒體功能，比起直接修改原始碼，能更快打造高品質的互動體驗。",
+      "url": "https://developer.qualcomm.com/access-tips-tools-for-mobile-app-development?utm_source=AndroidWeekly&utm_medium=banner&utm_content=Link+85x85&utm_campaign=Phase2+20141005",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "在 Hired 一週內認識 1,300+ 家公司！",
+      "summary": "想讓公司主動向你遞出邀約嗎？在 Hired，求職就是這樣運作。Android 開發者正搶手，讓我們在一週內為你引介 1,300+ 家公司。今天就加入！",
+      "url": "https://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-sept_14-androidw&utm_content=1200",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Parse 雲端服務加快 Android 應用程式開發",
+      "summary": "有了 Parse Android SDK，只要幾行程式碼，就能儲存資料、管理使用者、傳送推播通知及追蹤分析數據。Parse 提供完整的行動後端服務，讓你把心力放在使用者身上，省去撰寫伺服器程式碼的工夫。",
+      "url": "https://www.parse.com/products/android?utm_source=android&utm_medium=newsletter&utm_campaign=parseandroid",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "認識 Material Design：第 1 篇",
+      "summary": "Raveesh Bhalla 第一眼就被 Material Design 的美感吸引。身為開發者，他擔心 Google 推出 L Release 前還有許多工作要做；身為設計師，他卻很興奮，因為 Material Design 優雅精緻，又簡單直覺。",
+      "url": "https://medium.com/@raveeshbhalla/understanding-material-design-4f9a59b1a63e",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "認識 Material Design：第 2 篇",
+      "summary": "Material Design 的動畫與轉場除了美觀，也遵循一套設計準則，而其中一項 Material Design 原則或許最能概括這套準則的目的。Raveesh Bhalla 在文中詳加說明。",
+      "url": "https://medium.com/@raveeshbhalla/understanding-material-design-cf2d60a16de3",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程經理",
+      "summary": "擔任 Mutual Mobile 的 Android 工程經理，你將參與制定並落實公司目標，規劃策略以擴編團隊、提升團隊實力，並帶領 Android 平台的軟體專案開發。",
+      "url": "https://mutualmobile.workable.com/j/3858E35DBE",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "農業用平板應用程式遠端開發者",
+      "summary": "我們正在招募更多 Android 開發者，協助國際農業界徹底解決一項實務難題。這是難得的機會，讓你在最早期就加入擁有可行方案的優秀團隊，並取得股權。",
+      "url": "http://www.onfarminnovations.com",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Numbrs 蘇黎世團隊正在招募有經驗的 Android 工程師，一起改變銀行業。蘇黎世走在科技前端，正如我們的行動銀行應用程式 Numbrs。",
+      "url": "https://www.centralway.com/en/careers/omxvZfw7",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "App Annie Android 工程師",
+      "summary": "App Annie 正在招募 Android 開發者，運用前沿行動技術開發旗下應用程式，拓展我們在 Android 平台的業務。App Annie 是全球應用程式商店市場情報與分析領域的領導者，歡迎與我們聯絡！",
+      "url": "https://hire.jobvite.com/j?cj=oXJlZfwK&s=Android_Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-Wear-Codelab",
+      "summary": "Marcus Gabilheri 為 GDG OSU Stillwater 的 I/O Extended 活動設計了這份 Android Wear 實作教材。",
+      "url": "https://github.com/fnk0/Android-Wear-Codelab",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android T 恤系列 #02",
+      "summary": "Taylor Ling 的靈感來自這幾年認識的 Android 開發者與設計師。從 API、框架到設計模式，他們對 Android 的一切都充滿熱情，也總能讓人感受到他們的投入與專業。這件 T 恤就獻給每一位專家。",
+      "url": "http://teespring.com/android02",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Auto 開發文件公開更多 UI 與第三方應用程式細節",
+      "summary": "Google 剛在 developer.android.com 發布一系列 Android Auto 開發文件，進一步介紹這個車載平台，讓開發者更清楚系統能做到什麼。",
+      "url": "http://arstechnica.com/gadgets/2014/09/android-auto-developer-docs-show-off-more-ui-detail-3rd-party-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Android UI 設計模式與反模式",
+      "summary": "Android 開發者與設計師之間常有溝通落差。這場演講介紹基本 UI 概念，並說明設計良好的使用者體驗有哪些簡單的共通模式。",
+      "url": "https://www.youtube.com/watch?v=dslwDMD0IrU",
+      "sponsored": false
+    }
+  ]
+}

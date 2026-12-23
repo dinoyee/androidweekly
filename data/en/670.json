@@ -1,0 +1,203 @@
+{
+  "number": 670,
+  "date": "2025-04-13",
+  "href": "/issues/issue-670",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Delegation with By in Kotlin. Deleagation in Kotlin",
+      "summary": "HyunWoo Lee explains Kotlin’s by keyword for delegation, covering standard delegates like lazy, observable, vetoable, and notNull, and demonstrates creating custom delegates by implementing getValue and setValue functions.",
+      "url": "https://proandroiddev.com/delegation-with-by-in-kotlin-5d4ec1aa6514",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Preloading Media: A Future-Forward Approach with ExoPlayer",
+      "summary": "Prateek Batra shows how to enable smoother media playback in ExoPlayer by preloading content using new Media3 tools.",
+      "url": "https://proandroiddev.com/preloading-media-a-future-forward-approach-with-exoplayer-877ca6b0873d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Enhancing Note-Taking with Jetpack Compose",
+      "summary": "henni99 introduces WriteBuddy, an open-source Jetpack Compose tool that enhances Android note-taking with features like movable sticky notes and interactive tools such as a laser pointer and tape for dynamic annotations.",
+      "url": "https://proandroiddev.com/enhancing-note-taking-with-jetpack-compose-63e62ef594c1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Debugging Coroutines in IntelliJ and Android Studio",
+      "summary": "Amanda Hinchman shows how to debug Kotlin coroutines in IntelliJ and Android Studio using logging, VM options, and built-in GUI tools.",
+      "url": "https://proandroiddev.com/debugging-coroutines-in-intellij-and-android-studio-1c39fbb862f0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ultimate Guide for Creating Multi-tone Themed App Icons & Adaptive App icons",
+      "summary": "Dinoy Raj explains how to design adaptive and themed Android app icons using layered vectors and a monochrome layer for Material You support.",
+      "url": "https://proandroiddev.com/android-adaptive-themed-icons-guide-8e690263f7aa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Vibe Coding, Kotlin, Finance, and Data Visualization",
+      "summary": "Enrique López-Mañas explores the impact of random number generation methods on Monte Carlo simulations in Kotlin, demonstrating how using separate versus shared random generators can significantly alter long-term portfolio performance outcomes.",
+      "url": "https://enriquelopezmanas.medium.com/vibe-coding-kotlin-finance-and-data-visualization-05f40b505bae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "runCatching vs. try-catch in Kotlin: A Comprehensive Error Handling Comparison",
+      "summary": "Ioannis Anifantakis compares runCatching and try-catch in Kotlin, showing how runCatching enables cleaner and more consistent error handling.",
+      "url": "https://proandroiddev.com/runcatching-vs-try-catch-in-kotlin-a-comprehensive-error-handling-comparison-e2f7611f0dc1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adaptive Camera: Smooth Tabletop Mode with Animations",
+      "summary": "Jolanda Verhoef demonstrates how to create a responsive camera UI in Jetpack Compose that smoothly transitions to tabletop mode on foldable devices using adaptive APIs, hinge-aware layout rulers, and the new animateBounds modifier.",
+      "url": "https://medium.com/androiddevelopers/adaptive-camera-smooth-tabletop-mode-with-animations-f57d77696e0f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Prioritize media privacy with Android Photo Picker and build user trust",
+      "summary": "Google outlines best practices for enhancing user trust on Google Play by minimizing data access, promoting the use of Android Photo Picker over broad media permissions, and encouraging clear in-app explanations for media access requests.",
+      "url": "https://android-developers.googleblog.com/2025/04/google-play-empowering-developers-to-build-user-trust-through-privacy.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Manifest file checklist",
+      "summary": "Thomas Künneth offers a checklist for optimizing the AndroidManifest.xml in Compose Multiplatform projects to improve compatibility, appearance, and user experience.",
+      "url": "https://dev.to/tkuenneth/android-manifest-file-checklist-4ne2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The curious case of a weird VerifyError crash",
+      "summary": "Marco Gomiero details his debugging process for a crash after updating to AGP 8.7, ultimately tracing the issue to R8 removing delegated classes used in kotlin-datetime’s DateTimeFormat list.",
+      "url": "https://www.marcogomiero.com/posts/2025/bug-hunting-story/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Performance Optimization in Jetpack Compose",
+      "summary": "Ignacio Carrión shares strategies for optimizing Jetpack Compose performance by minimizing recompositions, using stable data, hoisting CompositionLocals, and leveraging profiling tools.",
+      "url": "https://carrion.dev/en/posts/performance-optimization-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Composition Over Inheritance: A Kotlin Perspective",
+      "summary": "Ignacio Carrión advocates for using composition over inheritance in Kotlin to enhance flexibility, reduce coupling, and avoid issues like the diamond problem, using examples like UI component design and delegation.",
+      "url": "https://carrion.dev/en/posts/composition-over-inheritance/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigating Kotlin Module Naming Conflicts",
+      "summary": "Andrzej Zabost explains how the Android Gradle Plugin now prevents .kotlin_module file collisions, enabling cleaner module names in multi-module projects without risking build failures.",
+      "url": "https://brightinventions.pl/blog/kotlin-module-naming-conflicts/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WriteBuddy",
+      "summary": "Write smarter, smoother: A Compose-based handwriting assistant ✍️",
+      "url": "https://github.com/henni99/WriteBuddy",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Bringing Fuzz Testing to Kotlin with kotlinx.fuzz",
+      "summary": "JetBrains introduces kotlinx.fuzz, a Kotlin-specific fuzz testing framework that uncovers edge cases and bugs by generating random inputs, enhancing reliability in Kotlin libraries.",
+      "url": "https://blog.jetbrains.com/research/2025/04/kotlinxfuzz-kotlin-fuzzing/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Update on Context Parameters",
+      "summary": "Alejandro Serrano Mena announces that Kotlin 2.2.0 introduces context parameters in Beta as a replacement for context receivers, with migration tools in IntelliJ IDEA 2025.1 and full deprecation of context receivers planned for version 2.3. ￼",
+      "url": "https://blog.jetbrains.com/kotlin/2025/04/update-on-context-parameters/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Gemini in Android Studio for businesses: Develop with confidence, powered by AI",
+      "summary": "Google introduces Gemini in Android Studio for businesses, offering enhanced privacy, security, and management features—including data governance, IP indemnification, and codebase-aware assistance—through Gemini Code Assist Standard and Enterprise subscriptions.",
+      "url": "https://android-developers.googleblog.com/2025/04/gemini-in-android-studio-for-business.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Devs Live Stream - 9-Apr-2025",
+      "summary": "Jov Mit's livestream coding session looking at: Animations In Compose, Transitions, Custom Layouts, Work Manager and Circuit (Compose-Driven Architecture).",
+      "url": "https://www.youtube.com/watch?v=BqPmU9XNdcE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Freelancing as Mobile Dev vs. Full-time Job - Which Path Is Best For YOU?",
+      "summary": "Philipp Lackner compares the freelance route with becoming an employee in four categories: Earnings potential, security, freedom and skill development.",
+      "url": "https://www.youtube.com/watch?v=ESyopfDqQKk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "My 2025 Setup As a Software Engineer",
+      "summary": "Daniel Atitienei guides readers through a personal setup, highlighting how time is spent and showcasing new accessories that make the room feel more homey.",
+      "url": "https://www.youtube.com/watch?v=3nZo4QOEhqw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 2.1.20 - Atomics, UUIDs, and more! - TypeAlias Show #6",
+      "summary": "The episode covers recent Kotlin and Android news, updates to the Kotlin Roadmap, new experimental Atomic types and UUID changes in the standard library, and the promotion of Clock and Instant from kotlinx.datetime.",
+      "url": "https://www.youtube.com/watch?v=a8-eFZ3kQVI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Announcing Gemini in Android Studio for businesses",
+      "summary": "Gemini in Android Studio is ready for work!",
+      "url": "https://www.youtube.com/watch?v=6xSdSv75xck",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What are streaming callables?",
+      "summary": "In this month's Firebase Release Notes video, dive into Firebase's streaming callables.",
+      "url": "https://www.youtube.com/watch?v=PDr7dbbFQnI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Linting on the Side of Caution: Safety & Security",
+      "summary": "Tor Norbye, Chet Haase, Romain Guy, Theresa Khuu, Naheed Vora take a deep dive backstage and discuss what’s new in the Android safety space.",
+      "url": "https://www.youtube.com/watch?v=h2xqX8-lXQE",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Why I still podcast for Fragmented",
+      "summary": "Kaushik Gopal reflects on a decade of hosting the Fragmented podcast, highlighting how listener feedback, personal learning, and connections within the Android community continue to motivate him, especially as the show transitions to a seasonal format following co-host Donn Felker’s departure.",
+      "url": "https://kau.sh/blog/fragmented-10/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "KotlinConf 2025, May 21–23, Copenhagen",
+      "summary": "KotlinConf 2025, happening May 21–23, is the must-attend event for Kotlin developers, featuring hands-on workshops and 100+ talks on Multiplatform, Compose, coroutines, Ktor, Spring, functional programming, and more. Learn from experts at JetBrains, Google, AWS, and beyond—don’t miss this chance to level up your Kotlin skills and connect with the global community!",
+      "url": "https://jb.gg/tf37vx",
+      "sponsored": false
+    }
+  ]
+}

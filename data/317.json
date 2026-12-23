@@ -1,0 +1,189 @@
+{
+  "number": 317,
+  "date": "2018-07-08",
+  "href": "/issues/issue-317",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 現況",
+      "summary": "這篇總覽整理了 Kotlin 在 2018 年的發展現況。如果你還沒開始用 Kotlin，讀完或許會想試試。",
+      "url": "https://pusher.com/state-of-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Retrofit 如何運作",
+      "summary": "Retrofit 是開發者工具箱中最重要的函式庫之一，能讓應用程式與網路服務透過語意清楚、容易理解的介面溝通。Mihaly Nagy 解析它背後的運作方式。",
+      "url": "https://medium.com/@theneckmaster/how-does-retrofit-work-6ecad1bb683b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android P：Magnifier",
+      "summary": "I/O 發表的新功能 Magnifier 讓內容更容易看清楚，也更容易選取。Joe Birch 簡介這個放大鏡的功能，並示範如何用在自己的 View 元件上。",
+      "url": "https://medium.com/@hitherejoe/exploring-android-p-magnifier-ddfd06bdecbe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "追蹤 Android 應用程式指標",
+      "summary": "Emma Guy 想持續掌握應用程式大小與方法數量，因此選用 Danger，在 pull request 中顯示問題與統計資料。",
+      "url": "https://medium.com/@emmaguy/tracking-android-app-metrics-431cbea2113d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用測試遇到這些情況？做法可能得調整",
+      "summary": "如果你無法在同一平台測試網頁、原生與混合式行動應用程式，看不到地端與雲端實機的測試資料，或無法沿用自己喜愛的自動化框架與行動開發工具，該看看 Kobiton 了。",
+      "url": "https://goo.gl/Rqrnd1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "產生 Kotlin 擴充函式",
+      "summary": "Bartek Lipinski 示範如何運用 Kotlin 擴充函式產生程式碼，避免在執行階段使用反射，並分享他為驗證構想而對 Dagger 和 Butterknife 所做的修改。",
+      "url": "https://medium.com/the-fabulous/kotlin-extension-methods-generation-15b5e6499dc8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android P 的文字處理新功能",
+      "summary": "隨著 Android P Beta 2 和定版 API 推出，Florina Muntenescu 深入介紹文字處理的新功能。",
+      "url": "https://android-developers.googleblog.com/2018/07/whats-new-for-text-in-android-p.html?linkId=53827942",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Udacity 行動工程團隊回顧 React Native",
+      "summary": "Udacity 行動團隊最近移除了應用程式中最後幾項用 React Native 開發的功能。Nate Ebel 回答他收到的大部分問題，並深入分享其中幾個面向。",
+      "url": "https://engineering.udacity.com/react-native-a-retrospective-from-the-mobile-engineering-team-at-udacity-89975d6a8102",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用自動化測試解放工程團隊",
+      "summary": "Mirek Stanek 概述如何透過不同層級的測試，檢驗程式碼與使用者體驗。",
+      "url": "https://medium.com/azimolabs/automated-testing-will-set-your-engineering-team-free-a89467c40731",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android P 的編譯器安全防護措施",
+      "summary": "Android 7.0 改用 LLVM/Clang 作為平台預設編譯器，為強化縱深防禦帶來更多可能。本文介紹建置系統新增的 Control Flow Integrity 與 Integer Overflow Sanitization 支援。",
+      "url": "https://android-developers.googleblog.com/2018/06/compiler-based-security-mitigations-in.html?linkId=53786461",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 導入 Paging 函式庫的 7 個步驟",
+      "summary": "Anitaa Murthy 導入 Paging 函式庫時遇到不少問題，因此整理出在 Android 應用程式中導入這個函式庫的 7 個基本步驟。",
+      "url": "https://proandroiddev.com/8-steps-to-implement-paging-library-in-android-d02500f7fffe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "全新的 Universal Music Player",
+      "summary": "Universal Android Music Player（UAMP）深受音樂應用開發者喜愛，在 GitHub 上獲得超過 9,500 顆星，並有 3,000 個 fork。為了整合 ExoPlayer 和 Architecture Components 等現代功能，Google 決定將它重寫為 UAMP v2。",
+      "url": "https://android-developers.googleblog.com/2018/06/a-new-universal-music-player.html?linkId=53783436",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Android Studio 發布函式庫到 jCenter",
+      "summary": "Wajahat Karim 提供詳細教學，逐步說明如何將 Android 函式庫發布到 Bintray 和 jCenter。",
+      "url": "https://android.jlelse.eu/publishing-your-android-kotlin-or-java-library-to-jcenter-from-android-studio-1b24977fe450",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "易於維護的架構：五天天氣預報的資料層",
+      "summary": "Mark Allison 延續易於維護的架構系列，這次修改範例應用程式，讓它支援 5 天的天氣預報。",
+      "url": "https://blog.stylingandroid.com/maintainable-architecture-five-day-forecast-data-layer/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "為知名品牌與新興公司開發精彩的 Android 專案。無論身在何處，都能發揮你的潛力。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "工作職責包括開發、發布、監控及維護原生 Android 應用程式等。",
+      "url": "https://www.numbrs.com/uk/careers/open-positions/details#oOh76fw2",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Big Nerd Ranch 招募 Android 開發者",
+      "summary": "Big Nerd Ranch 為客戶開發有助業務成長的行動應用程式、培訓開發者，並編寫暢銷的《Big Nerd Ranch Guides》系列書籍。我們正在招募 Android 工程師。",
+      "url": "https://www.bignerdranch.com/about/careers/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "加入 Android 團隊，你會用到 RxJava、Dagger 2、Retrofit、JUnit、Mockito 和 Espresso。應徵條件包括 3+ 年 Android 程式開發經驗、紮實的架構知識，以及撰寫簡潔易讀程式碼的能力。了解這些條件背後的原因：",
+      "url": "https://boards.greenhouse.io/letgo/jobs/888192",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RecyclerView-FastScroller",
+      "summary": "以 Kotlin 撰寫的 Android RecyclerView 快速捲動元件，可完全自訂，也 100% 相容於純 Java 專案。",
+      "url": "https://github.com/quiph/RecyclerView-FastScroller",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "vector-analog-clock",
+      "summary": "簡單、可自訂的 Android VectorAnalogClock View。",
+      "url": "https://github.com/TurkiTAK/vector-analog-clock",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "androme",
+      "summary": "將含有 JavaScript 的 HTML 頁面轉換並最佳化為各種標準 Android XML 版面配置，也會自動產生資源。",
+      "url": "https://github.com/anpham6/androme",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-UniversalMusicPlayer",
+      "summary": "這個範例示範如何實作適用於多種裝置型態的音訊應用程式，在 Android 手機、平板、Auto、Wear 與 Cast 裝置上提供一致的使用者體驗。",
+      "url": "https://github.com/googlesamples/android-UniversalMusicPlayer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LazyDatePicker.",
+      "summary": "這個 Android 專案提供原生 Android 日期選擇器的替代方案。",
+      "url": "https://github.com/lopspower/LazyDatePicker",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio 工具視窗快捷鍵",
+      "summary": "Nate Ebel 示範 Android Studio 的工具視窗快捷鍵，幫你節省時間，提升 Android 開發效率。",
+      "url": "https://www.youtube.com/watch?v=3lUj7IABfGs&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "MM Podcast 專訪 Andrey Breslav",
+      "summary": "Marcin Moskala 與 Kotlin 程式語言的首席設計師 Andrey Breslav 對談。",
+      "url": "https://blog.kotlin-academy.com/mm-podcast-with-andrey-breslav-lead-language-designer-of-kotlin-programming-language-b5839290375c",
+      "sponsored": false
+    }
+  ]
+}

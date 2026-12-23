@@ -1,0 +1,252 @@
+{
+  "number": 471,
+  "date": "2021-06-20",
+  "href": "/issues/issue-471",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 應用程式裡藏入同志驕傲彩虹彩蛋",
+      "summary": "Rebecca Franks 示範如何在應用程式裡加入彩蛋，讓使用者發現隱藏功能時多一分驚喜。",
+      "url": "https://riggaroo.dev/building-a-pride-rainbow-easter-egg-into-the-over-android-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遷移至 Compose",
+      "summary": "hongbeom 對照 XML 與 Compose UI 的寫法，示範如何改寫版面配置。",
+      "url": "https://proandroiddev.com/migration-to-compose-c6eb63f187f9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "tru.ID SubscriberCheck：SMS 2FA 的新替代方案",
+      "summary": "了解如何將 tru.ID SubscriberCheck 整合到應用程式中，以更簡單、更安全的方式取代 SMS 2FA，同時驗證手機號碼並檢查是否有 SIM 卡交換詐騙。",
+      "url": "https://developer.tru.id/tutorials/android-sim-card-mobile-auth?utm_source=android_weekly&utm_medium=newsletter&utm_campaign=20210523",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "談依賴注入框架",
+      "summary": "Mihaly Nagy 介紹在 Kotlin Android 專案中導入依賴注入（DI）框架的幾種選擇，並分享個人偏好。",
+      "url": "https://codetwister.medium.com/about-di-frameworks-b617281421e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OWASP Top 10 為何與開發者息息相關？",
+      "summary": "OWASP Mobile Top 10 是開發者學習如何防範行動應用程式攻擊的可靠資源。了解保護應用程式所需的安全技術。",
+      "url": "https://www.guardsquare.com/owasp-mobile-top-10-and-why-it-matters-for-app-developers?utm_source=newsletter&utm_medium=paid-social&utm_campaign=newsletter&utm_term=androidweekly&utm_content=owasp",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Strikt 撰寫斷言",
+      "summary": "Jarosław Michalik 介紹為 Kotlin 設計的斷言函式庫 Strikt。它的 API 可組合多項斷言，並提供易讀的斷言錯誤訊息。",
+      "url": "https://kotlintesting.com/building-assertions-with-strikt/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App Actions",
+      "summary": "Anshdeep Singh 示範如何為應用程式實作 App Actions，讓使用者能直接透過 Google Assistant 與應用程式互動。",
+      "url": "https://www.raywenderlich.com/21636122-app-actions-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KSP：當真，還是 kapt？",
+      "summary": "David Rawson 探討如何運用 KSP（Kotlin Symbol Processor），打造快速又好用的 Kotlin 註解處理器。",
+      "url": "https://proandroiddev.com/ksp-fact-or-kapt-7c7e9218c575",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 TensorFlow Lite 輕鬆在行動裝置上偵測物件",
+      "summary": "Khanh LeViet 示範如何結合 TensorFlow Lite 的最新功能與自己領域的資料，打造先進的行動物件偵測器。",
+      "url": "https://blog.tensorflow.org/2021/06/easier-object-detection-on-mobile-with-tf-lite.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AppSearch 打造進階搜尋功能",
+      "summary": "Google 推出 Jetpack 的 AppSearch，目前已開放 Alpha 版。這是能在裝置端執行的搜尋函式庫，提供高效能且功能豐富的全文搜尋。",
+      "url": "https://android-developers.googleblog.com/2021/06/sophisticated-search-with-appsearch-in-jetpack.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation：多重返回堆疊",
+      "summary": "Murat Yener 介紹開發者期待已久的功能：Navigation 對多重返回堆疊的支援。",
+      "url": "https://medium.com/androiddevelopers/navigation-multiple-back-stacks-6c67ba41952f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Google Nearby API 讓應用程式感知彼此距離",
+      "summary": "Isai Damier 探討開發者如何使用 Nearby API，將使用者在現實空間中彼此接近的情境納入設計，改善使用體驗。",
+      "url": "https://medium.com/androiddevelopers/better-physical-stories-with-googles-nearby-apis-280be707bbf9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "requireKTX 登場",
+      "summary": "Márton Braun 推出輕量函式庫 requireKTX，收錄多個小型工具函式，簡化 Android 上部分可回傳 null 的 API 的使用方式。",
+      "url": "https://zsmb.co/announcing-requirektx/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose：清單與詳細資料畫面測試（第 2 部分）",
+      "summary": "Mark Allison 延續 Compose UI 系列，為兩種不同 UI 模式的行為撰寫測試。",
+      "url": "https://blog.stylingandroid.com/compose-list-detail-testing-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 集合進階功能",
+      "summary": "Sebastian Aigner 介紹用來處理與操作各類 Kotlin 集合的進階函式。",
+      "url": "https://dev.to/kotlin/advanced-kotlin-collection-functionality-5e90",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "類別路徑速成課：執行篇",
+      "summary": "Tony Robalik 進一步探討編譯及執行應用程式本身所涉及的類別路徑。",
+      "url": "https://dev.to/autonomousapps/a-crash-course-in-classpaths-run-21go",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 的衍生狀態串接資料",
+      "summary": "Zach Klippenstein 探討 Jetpack Compose 如何管理可變狀態，並隱式觀察狀態變化。",
+      "url": "https://dev.to/zachklipp/plumbing-data-with-derived-state-in-compose-53ka",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Java 中使用 Kotlin 標準函式庫",
+      "summary": "Danny Preussler 示範如何在混合語言專案的 Java 程式碼中使用 Kotlin 標準函式庫的函式。",
+      "url": "https://medium.com/google-developer-experts/using-the-kotlin-standard-library-in-java-ea0766deac10",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發工程師",
+      "summary": "Komoot 讓使用者探索、規劃與分享戶外冒險行程。你將與 4 位世界級 Android 工程師合作，全面負責這款應用程式，開發導覽、路線規劃、社群互動及內容視覺化等功能。",
+      "url": "https://www.komoot.com/jobs/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TimeRangePicker",
+      "summary": "這款 Android 環形時間範圍選擇器函式庫可自訂、易用且實用，能模擬 Apple iOS 或 Samsung 的就寢時間選擇器。",
+      "url": "https://github.com/Droppers/TimeRangePicker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "strikt",
+      "summary": "為 Kotlin 設計的斷言函式庫。",
+      "url": "https://github.com/robfletcher/strikt",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KMP-NativeCoroutines",
+      "summary": "讓 KMP 應用程式的 Swift 程式碼能使用 Kotlin Coroutines 的函式庫。",
+      "url": "https://github.com/rickclephas/KMP-NativeCoroutines",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "organicmaps",
+      "summary": "Organic Maps 是 MAPS.ME 的改良分支，為旅行者、觀光客、健行者與自行車騎士提供 Android 和 iOS 離線地圖。地圖採用群眾協作的 OpenStreetMap 資料，由 MAPS.ME 創辦人用心整理。",
+      "url": "https://github.com/organicmaps/organicmaps",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "requireKTX",
+      "summary": "一組小型工具函式，讓開發者更容易使用 Android 上部分可回傳 null 的 API。",
+      "url": "https://github.com/zsmb13/requireKTX",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "參加 Kotlin Heroes 程式設計競賽",
+      "summary": "從 6 月 22 日起，你可以在 Codeforces 平台的專屬練習賽磨練 Kotlin 技巧，練習解演算法題。6 月 29 日正式開賽，歡迎參加 Kotlin Heroes: Episode 7，角逐獎品！",
+      "url": "https://blog.jetbrains.com/kotlin/2021/06/kotlin-heroes-episode-7/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Android for Cars App Library 擴充車用應用程式功能",
+      "summary": "Google 宣布 Android for Cars App Library 1.1 進入 Alpha 階段，為開發者帶來新功能。",
+      "url": "https://android-developers.googleblog.com/2021/06/improve-your-app-mileage-with-android.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "遷移至 Compose：ComposeView",
+      "summary": "遷移至 Compose 時，應用程式往往需要分階段轉換。Joe Birch 介紹 ComposeView，讓你能直接在既有 Android 版面配置中使用 Composable。",
+      "url": "https://www.youtube.com/watch?v=BarlWza2QXY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Multiplatform Mobile 2021 年新動態",
+      "summary": "Ekaterina Petrova 在影片中回顧 KMM 生態系自進入 Alpha 階段以來的重點發展。",
+      "url": "https://www.youtube.com/watch?v=QJqLpTw3vwI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從業餘專案到全職事業：專訪 David Whittaker 與 Ross Manges",
+      "summary": "Donn 與 Squeaky Dog Studios 的 David 和 Ross 聊聊他們如何把業餘專案發展成一門生意。",
+      "url": "https://fragmentedpodcast.com/episodes/215/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 版面配置",
+      "summary": "Nick 和 Romain 邀請 Anastasia Soboleva、George Mount 與 Mihai Popa，說明 Compose 版面配置模型的運作方式與優點，介紹常用的版面配置 Composable，並討論為何自訂版面配置比使用 View 簡單許多，以及如何讓版面配置呈現動畫。",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-167-jetpack-compose-layout",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigation：多重返回堆疊",
+      "summary": "Murat Yener 在本集深入介紹開發者期待已久的功能：Navigation 對多重返回堆疊的支援。",
+      "url": "https://www.youtube.com/watch?v=Covu3fPA1nQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Martin Bonnin 聊 Apollo GraphQL",
+      "summary": "Apollo GraphQL 的 Android 工程師 Martin Bonnin 分享使用 GraphQL 的經驗、參與 Apollo 的契機，以及全職投入開源專案的工作體驗。",
+      "url": "https://thebakery.dev/13/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "進階集合操作",
+      "summary": "Sebastian Aigner 帶你全面認識集合的進階功能。",
+      "url": "https://www.youtube.com/watch?v=N4CpLxGJlq0",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "如何獲得 Buffer 這類遠端公司的錄取？2021 年 6 月 30 日",
+      "summary": "想加入 Buffer 這樣的遠端公司嗎？和 Buffer 資深工程經理 Marcus Wermuth 聊聊，聽他從公司內部的角度分享求職建議與故事。",
+      "url": "https://www.eventbrite.com/e/remote-dev-live-tips-for-getting-hired-at-buffer-registration-159576773425?aff=eno",
+      "sponsored": false
+    }
+  ]
+}

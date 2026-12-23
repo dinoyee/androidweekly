@@ -1,0 +1,238 @@
+{
+  "number": 596,
+  "date": "2023-11-12",
+  "href": "/issues/issue-596",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "BasicTextField2：夢想中的 TextField [1/2]",
+      "summary": "Alejandra Stamato 以 2 篇文章深入探討 Jetpack Compose 文字欄位的過去、現在與未來。",
+      "url": "https://medium.com/@astamato/basictextfield2-a-textfield-of-dreams-1-2-0103fd7cc0ec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Embrace 免費錯誤與當機回報工具",
+      "summary": "Embrace 的 Bug Shake 100% 免費，Beta 測試者只要輕搖裝置就能回報問題。它還會自動擷取並顯示當機事件的完整技術細節。下次發布時試試看，你就不會想再手動回報錯誤了！",
+      "url": "https://embrace.io/product/bug-shake-reporting/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-11-12",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼 Kotlin Multiplatform 不會成功",
+      "summary": "Donn Felker 分享他對 Kotlin Multiplatform（KMP）的看法，以及為什麼它可能注定表現平平。",
+      "url": "https://www.donnfelker.com/why-kotlin-multiplatform-wont-succeed/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "部署 Android App 的 6 個必要步驟",
+      "summary": "Yves Kalume 整理部署前的重點工作，協助你為 App 順利上線做好準備。",
+      "url": "https://yveskalume.dev/6-essential-steps-to-deploy-your-android-app",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 訂閱基礎架構",
+      "summary": "RevenueCat 提供後端服務，並封裝 Play Billing Library 與 Apple 的 StoreKit，讓 App 內購買與訂閱更容易實作及管理。幾分鐘即可整合，歡迎免費試用。",
+      "url": "https://www.revenuecat.com/?utm_source=android_weekly&utm_medium=paid&utm_campaign=nov_2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Koin 搭配穩定版 Kotlin Multiplatform（KMP）",
+      "summary": "下載適用於 Kotlin Multiplatform（KMP）的 Koin 速查表，今天就開始精簡開發流程！",
+      "url": "https://blog.cloud-inject.io/kmp-with-koin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google TV 的圖示也要有方",
+      "summary": "Michelle Clark 說明 Google TV 即將採用的新要求：開發者提交 TV App 套件時，除了既有的橫幅素材，還須附上方形 App 圖示。",
+      "url": "https://medium.com/androiddevelopers/squaring-the-circle-on-google-tv-e1ee37fe247e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Robolectric 與 Roborazzi 高效率測試多種 UI 狀態、裝置與設定",
+      "summary": "Sergio Sastre Florez 逐步示範如何建立高效率的 Robolectric 螢幕截圖測試。",
+      "url": "https://sergiosastre.hashnode.dev/efficient-testing-with-robolectric-roborazzi-across-many-ui-states-devices-and-configurations",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 製作 Android TV 導覽抽屜",
+      "summary": "Joe Birch 深入探討 Android TV 的 Composable，示範如何用它們開發電視 App。",
+      "url": "https://joebirch.co/android/navigation-drawers-for-android-tv-using-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 反應式程式設計：Flow",
+      "summary": "Donovan LaDuke 希望讓讀者了解為何及何時該用 Flow，並能讀懂使用 Flow 的程式碼。",
+      "url": "https://dladukedev.com/articles/019_kotlin_flows_overview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kermit 的多種面貌",
+      "summary": "Paul Hawke 探討如何運用 Kermit 彈性的 API，整合其他平台的日誌框架。",
+      "url": "https://touchlab.co/headless-kermit",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose 中何時該搭配使用 derivedStateOf 與 remember(key)",
+      "summary": "Saurabh Arora 以主題標籤驗證為例，探討如何有效使用 derivedStateOf，並指出可能遇到的陷阱。",
+      "url": "https://saurabharora.dev/posts/navigating-pitfalls-when-to-use-derivedStateOf-with-keys/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。來這裡為你的 Android 開發課程刊登廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kermit 🐸",
+      "summary": "Kermit 是 Kotlin Multiplatform 的集中式日誌工具。",
+      "url": "https://github.com/touchlab/Kermit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Firestore-Listener-Flow",
+      "summary": "將 Firestore 監聽器的回呼轉為 Kotlin Flow 與 suspend 函式，讓回呼更容易管理與使用。",
+      "url": "https://github.com/KaushalVasava/Firestore-Listener-Flow",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FollowingArrows.kt",
+      "summary": "用 Jetpack Compose 製作的動態箭頭。",
+      "url": "https://gist.github.com/sinasamaki/94b41a39d1f95373c6305703cb96d17b",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "rebugger",
+      "summary": "簡單的 Compose 函式庫，可在 Logcat 視窗印出觸發重組的原因。",
+      "url": "https://github.com/theapache64/rebugger",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-cacheable",
+      "summary": "Kotlin Cacheable 是以註解為基礎的 Kotlin Multiplatform 快取函式庫。",
+      "url": "https://github.com/mori-atsushi/kotlin-cacheable",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "提升 Google Play 上的 App 品質 ⚠️",
+      "summary": "Google 正推出影響所有開發者的新政策與計畫，以提升整個平台的 App 品質。",
+      "url": "https://android-developers.googleblog.com/2023/11/ensuring-high-quality-apps-on-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Bombay Play 參加 Google Play 的 Indie Games Accelerator 後，營收成長至 10 倍",
+      "summary": "認識位於印度班加羅爾的 Bombay Play 共同創辦人 Oliver 與 Abhas。",
+      "url": "https://www.youtube.com/watch?v=onFl_2COT04",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Amper：改善建置工具的使用體驗",
+      "summary": "JetBrains 發表 Amper，這款專案設定工具以 Gradle 為基礎運作。",
+      "url": "https://blog.jetbrains.com/blog/2023/11/09/amper-improving-the-build-tooling-user-experience/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Fleet 新增 Kotlin Multiplatform 工具支援",
+      "summary": "JetBrains 已推出 Fleet 的 Kotlin Multiplatform 支援預覽版。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/11/kotlin-multiplatform-tooling-in-fleet/?utm_campaign=kmp-in-fleet&utm_medium=social&utm_source=twitter",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Flow 運算子：Merge、Zip、Combine",
+      "summary": "Charfaoui Younes 示範如何使用自訂運算子，以不同方式組合多個 Kotlin Flow。",
+      "url": "https://www.youtube.com/watch?v=RJ6tmTFxBqc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Set 教學：發揮集合的威力",
+      "summary": "探索 Kotlin Set 的獨特特性，學習如何用它解決各種程式設計問題。",
+      "url": "https://www.youtube.com/watch?v=qtoJLkv4Zd0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 動畫實戰技巧",
+      "summary": "透過實例學習在 Jetpack Compose 中實作動畫，包括用手勢控制動畫，以及依狀態變化製作動畫。",
+      "url": "https://www.youtube.com/watch?v=HNSKJIQtb4c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Igor Wojda 一起認識 Konsist",
+      "summary": "Dave Leeds 與特別來賓 Igor Wojda 為簡單的 REST 服務撰寫斷言，示範如何用 Konsist 靜態程式碼分析工具維持程式碼庫的一致性。",
+      "url": "https://www.youtube.com/watch?v=AlYTvzwZOc4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "一次性事件是反模式嗎？",
+      "summary": "Philipp Lackner 探討把一次性事件送入 Channel 或 SharedFlow 的做法。這樣做合適嗎？還是如同某些文章所說，是一種反模式？",
+      "url": "https://www.youtube.com/watch?v=njchj9d_Lf8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "寫一次，處處執行：Kotlin 與 Compose Multiplatform 入門",
+      "summary": "Yanneck Reiß 探討如何透過 Compose Multiplatform，用同一份 100% Kotlin 程式碼打造動態且功能完整的 iOS 和 Android App。",
+      "url": "https://www.youtube.com/watch?v=wu2PkJ23QhU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Baseline Profiles、Perfetto 等工具加快 App 速度",
+      "summary": "在最新一集中，來自 Google 的 Rahul Ravikumar 深入探討 Android App 的效能最佳化。",
+      "url": "https://www.youtube.com/watch?v=7bLTmPpUIno",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Lena Stepanova 談 KMPizza",
+      "summary": "KMP 開發者 Lena Stepanova 暢談她對程式語言與口說語言的熱愛，分享學習軟體開發的訣竅，並為 ATOM 帶來首次教學示範，展示她的 KMPizza 教程。",
+      "url": "https://www.youtube.com/watch?v=ypWnP-oLehw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Demo Day",
+      "summary": "透過這些簡短示範，了解 Firebase 的新功能、可實現的應用，以及如何用它解決最棘手的 App 開發問題。",
+      "url": "https://www.youtube.com/playlist?list=PLl-K7zZEsYLkUthzGfGv7f1rbcgLK_Nq8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 Gradle",
+      "summary": "涵蓋 Gradle 各個面向的教學播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLWQK2ZdV4Yl2k2OmC_gsjDpdIBTN0qqkE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "直播示範：在 Android 整合 Google Pay",
+      "summary": "Domi 和 Jose 在直播中與 Nicholas Cowles 聊 Google Pay 的全新動態按鈕，並示範如何用 Kotlin 與 Jetpack Compose 完成整合。",
+      "url": "https://www.youtube.com/watch?v=ekDlFqR84WQ",
+      "sponsored": false
+    }
+  ]
+}

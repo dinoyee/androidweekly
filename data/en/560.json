@@ -1,0 +1,196 @@
+{
+  "number": 560,
+  "date": "2023-03-05",
+  "href": "/issues/issue-560",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing a Splash Animation with core-splashscreen",
+      "summary": "Miguel looks at the new API introduced with the release of Android 12 to unify the splash animations shown when launching an app.",
+      "url": "https://molidevwrites.com/implementing-a-splash-animation-with-the-core-splashscreen-api-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tackling Mobile App Performance Issues",
+      "summary": "Don't let performance issues in your mobile app go undetected! Join Embrace’s upcoming webinar to learn about unified mobile monitoring and how it can help your team proactively address performance regressions like startup bloat, ANRs, slowdowns, and networking issues.",
+      "url": "https://go.embrace.io/WBNR-Top-3-Tips-for-Maximizing-Mobile-Performance_1GET-Android-Weekly.html",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bottom Sheets with Material 2 & 3 in Jetpack Compose",
+      "summary": "Alex Styl goes through how to use Bottom Sheets in Jetpack Compose showing how to implement them using the Material 2 and 3 library and includes a different approach as well.",
+      "url": "https://www.composables.co/blog/bottomsheet",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Replicating a Dribbble Design in Compose - Screen Transitions",
+      "summary": "Nikita Afonasov and Alexander Yudenkov continue their series on implementing a fully custom UI with complex animations, this time focusing on screen transitions.",
+      "url": "https://exyte.com/blog/android-dribbble-replicating-part-4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android In-App Subscriptions Made Easy",
+      "summary": "RevenueCat provides a backend and a wrapper around Apple's StoreKit and Google Play Billing to make implementing and managing in-app purchases and subscriptions easy. Integrate in minutes. Try for free.",
+      "url": "https://www.revenuecat.com/?utm_source=android_weekly&utm_medium=paid&utm_campaign=feb_2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Open Source Platform AOSP Build Systems",
+      "summary": "Ever wondered how the Android Pre-built Apps were made, and what was the build system behind it? Jai Goyal gives an overview of how it all works.",
+      "url": "https://proandroiddev.com/android-open-source-platform-aosp-build-systems-c98abb390d2d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Collapsing Toolbar in Jetpack Compose LazyColumn",
+      "summary": "In this article, Sherry Yuan explores three different approaches to achieve a collapsing toolbar effect in a Jetpack Compose LazyColumn",
+      "url": "https://proandroiddev.com/collapsing-toolbar-in-jetpack-compose-lazycolumn-3-approaches-702684d61843",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Typewriter animation with highlighted texts",
+      "summary": "Radhika shows how to use Jetpack Compose’s animation APIs to create a typewriter effect, where text appears as if it’s being typed out letter by letter.",
+      "url": "https://blog.canopas.com/jetpack-compose-typewriter-animation-with-highlighted-texts-74397fee42f1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Two strategies to drive screenshot testing in Mobile projects",
+      "summary": "Ubiratan Soares shares two strategies a team can adopt and follow regarding screenshot testing practice, pinpointing a few differences between them.",
+      "url": "https://ubiratansoares.dev/posts/two-strategies-for-screenshot-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Leverage Multi-Window and Activity Embedding",
+      "summary": "In a world with increased screen real estate, multitasking is important, and Roberto Orgiu presents two ways you can leverage it.",
+      "url": "https://medium.com/androiddevelopers/leverage-multi-window-and-activity-embedding-4951f44a8992",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to test Android App Shortcuts",
+      "summary": "Alex Zhukovich looks at testing the \"App Shortcuts\" feature, which allows users to access a specific part of the application from the device's home screen.",
+      "url": "https://alexzh.com/how-to-test-android-app-shortcuts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Authentication in Android apps with MSAL",
+      "summary": "This blog is part of a series where Parker Schroeder discusses how to use the Microsoft Authentication Library (MSAL) and the Microsoft Graph to connect to M365 services in your own Android apps.",
+      "url": "https://devblogs.microsoft.com/surface-duo/android-msal/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a Language Learning App with Compose – Part 3",
+      "summary": "Victor Brandalise is building a language learning app with Compose and writes about the latest changes.",
+      "url": "https://victorbrandalise.com/building-a-language-learning-app-with-compose-part-3/?utm_source=rss&utm_medium=rss&utm_campaign=building-a-language-learning-app-with-compose-part-3",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Upspeed - Convert designs to Jetpack Compose (Android)",
+      "summary": "With Upspeed, you can today translate your Figma components into corresponding Jetpack Composables. Support for composables and full screen support is in the works!",
+      "url": "https://www.figma.com/community/plugin/1063494652261429841",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ffi-kotlin",
+      "summary": "An experiment providing Kotlin Multiplatform Foreign Function Interface (FFI)",
+      "url": "https://github.com/whyoleg/ffi-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ychat",
+      "summary": "A Kotlin Multiplatform library that provides access to ChatGPT and Open AI APIs",
+      "url": "https://github.com/yml-org/ychat",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Learn Android development with Jetpack Compose!",
+      "summary": "Google announced that the full Android Basics with Compose course is now available.",
+      "url": "https://android-developers.googleblog.com/2023/02/nows-time-to-learn-android-development-with-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Policy Updates: New Wear OS App Quality Requirements",
+      "summary": "Google has announced upcoming policy changes intended to improve the quality of apps for Wear OS and their presentation in the Google Play Store",
+      "url": "https://android-developers.googleblog.com/2023/02/policy-updates-new-wear-os-app-quality-requirements.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Lazygit: The Ultimate Git Shortcut for Easy Development!",
+      "summary": "Charfaoui Younes shows you how to use Lazygit to streamline your development process, from committing changes to merging branches and stagging files. Whether you're a beginner or an experienced developer, Lazygit is the must-have tool that will save you time and headaches.",
+      "url": "https://www.youtube.com/watch?v=4OtNZqhvlUI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "thanks.dev with Armin Nehzat",
+      "summary": "Nicola Corti talks with Armin Nehzat, Growth Officer of thanks.dev, a donation and sponsoring platform for open-source projects.",
+      "url": "https://thebakery.dev/53/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking Android Permissions with Marcel Pintó",
+      "summary": "In this Twitter Space discussion with Marcel Pintó, learn about Android Permissions, common pitfalls and gotchas, and how to implement them right in your Android application.",
+      "url": "https://www.youtube.com/watch?v=egPj9Gq2xMk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Store & retrieve data securely with Block Store",
+      "summary": "Discover the latest Block Store features that help developers safely store more data and backup to the cloud. Block Store provides high-performance, scalable, and reliable storage for your applications.",
+      "url": "https://www.youtube.com/watch?v=WcU7r53xObg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TOA: Combining Task Cards",
+      "summary": "In this session, Adam McNeilly implements a date picker using Material 3 Dynamic Theming.",
+      "url": "https://www.youtube.com/watch?v=EDJ6zqhV6tE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How Scan for Bluetooth Devices | Building a Bluetooth Chat App | Part 1",
+      "summary": "Philipp Lackner teaches how you can build a Bluetooth chat app. First, he'll start with how to scan for nearby devices and display them in a list.",
+      "url": "https://www.youtube.com/watch?v=A41hkHoYu4M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to color guidance",
+      "summary": "Learn about the value and function of Material 3’s dynamic color system and how it differs from past color systems.",
+      "url": "https://www.youtube.com/watch?v=vv3lOGZrcdk",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "We followed thousands of Android developers to the Android dev Mastodon server. So if you are on Mastodon, say hello 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

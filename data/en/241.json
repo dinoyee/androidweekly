@@ -1,0 +1,182 @@
+{
+  "number": 241,
+  "date": "2017-01-22",
+  "href": "/issues/issue-241",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Case Study. Master/Detail Pattern Revisited",
+      "summary": "In this article, Lucas Urbas showcases a classic design pattern – Master/Detail. He goes from Material design mockups to the actual code needed.",
+      "url": "http://goneremote.io/master-detail-pattern/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Layouts & Resources - Android Tutorials pt. 4",
+      "summary": "Rafael Toledo continues his introductory series, This post is about the res folder, found in path app/src/main/res.",
+      "url": "https://medium.com/@rafael_toledo/layouts-resources-android-tutorials-pt-4-2aa3ef7485d2#.76bdwvsgw",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tracking app update sizes",
+      "summary": "Android Developer Advocate Wojtek Kaliciński shares some tips & tricks to keeping track of your APK file size.",
+      "url": "https://medium.com/google-developers/tracking-app-update-sizes-1a1f57634f7b#.tme0jwg3g",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Continuous Integration with Android",
+      "summary": "Continuous integration with CircleCI and UI testing with Firebase.",
+      "url": "https://medium.com/appaloosa-store-engineering/continuous-integration-with-android-14047096f3de#.10ukfqm8a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Writing your first Android Things driver",
+      "summary": "Xavi Rigau takes a look at what it takes to write a new peripherals driver for Android Things.",
+      "url": "https://www.novoda.com/blog/writing-your-first-android-things-driver-p1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reactive Apps with Model-View-Intent - Part 2",
+      "summary": "In this blog post Hannes Dorfmann continues the journey towards “Reactive Apps” by introducing the Model-View-Intent pattern to build Reactive Apps.",
+      "url": "http://hannesdorfmann.com/android/mosby3-mvi-2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Simple Things – Part 3",
+      "summary": "Mark Allison turns attention towards creating the weather station app by looking at how to display the temperature using the Four 14-segment alphanumeric displays on the Rainbow HAT.",
+      "url": "https://blog.stylingandroid.com/simple-things-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How modularization affects build time of an Android application",
+      "summary": "Before making a decision to split code base by feature, or by layer to possibly improve build times, Nikita Kozlov decided to experiment and collect some data and share the results.",
+      "url": "https://medium.com/@nikita.kozlov/how-modularisation-affects-build-time-of-an-android-application-43a984ce9968#.wn6guzqxo",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploiting Android Seams for Testing and Flexibility",
+      "summary": "In this post, the Philosophical Hacker highlights some Android-specific code seams that we can leverage to make our applications more testable and flexible.",
+      "url": "https://www.philosophicalhacker.com/post/exploiting-android-specific-seams-for-testing-and-flexibility/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "A Free Mobile Device Cloud Platform",
+      "summary": "Test your mobile app on real Android devices for free. Manual testing for native/hybrid apps and Appium based web automation testing. Sign up now to get started in minutes!",
+      "url": "https://kobiton.com?utm_source=Android%20Weekly&utm_campaign=Android%20Weekly%201.8.17&utm_medium=Newsletter%20Placement&utm_term=Android&utm_content=Mobile%20Device%20Cloud%20Platform",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Deliver in-app customer service with Zendesk",
+      "summary": "Special offer for Android Weekly readers: save $177 with coupon \"DEV238\". With Zendesk's Mobile SDK, you can join Rovio Games and Swiftkey in bringing rich, native, in-app support to your app quickly and easily. Try it out today.",
+      "url": "https://www.zendesk.com/in-app-customer-service/?utm_medium=email&utm_source=Android_Weekly_Issue_238&utm_campaign=Android%2BWeekly",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "Our development team is growing (yah!) and we are looking for more great Android Developers that want to work on cutting edge and revolutionary projects. You will work together with our talented engineers, project managers and designers to create award-winning apps!",
+      "url": "http://jobs.screeninteraction.com/jobs/20989-senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Reptar",
+      "summary": "A collection of useful RxJava 2.X classes",
+      "url": "https://github.com/Commit451/Reptar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Toasty",
+      "summary": "The usual toast, but with added capabilities 💪",
+      "url": "https://github.com/GrenderG/Toasty",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Google-Actions-Java-SDK",
+      "summary": "Unofficial Google Actions Java SDK - for Android engineers and all Java lovers",
+      "url": "https://github.com/frogermcs/Google-Actions-Java-SDK",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Welcoming Fabric to Google",
+      "summary": "Fabric is moving to Google, into the Firebase product.",
+      "url": "https://firebase.googleblog.com/2017/01/FabricJoinsGoogle17.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "AndroidWiFiADB",
+      "summary": "ntelliJ/AndroidStudio plugin which provides a button to connect your Android device over WiFi to install, run and debug your applications without a USB connected.",
+      "url": "https://github.com/pedrovgs/AndroidWiFiADB",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "AndroidAssetStudio",
+      "summary": "Roman Nurik has released a major update to his Android Asset Studio tool.",
+      "url": "https://github.com/romannurik/AndroidAssetStudio",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Refactoring Across Multiple Code Repositories with Gradle and IntelliJ IDEA",
+      "summary": "This post is about working with code that lives in many separate code repositories, while still being productive and efficient in the process!",
+      "url": "https://engineering.linkedin.com/blog/2017/01/great-tools-for-engineers--refactoring-across-multiple-code-repo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to grow your startup on Google Play",
+      "summary": "Game developer Peaklabs and audio platform SoundCloud, presented on Playtime 2016's stage their own best practices for growth, which you might find helpful.",
+      "url": "https://android-developers.googleblog.com/2017/01/tips-from-developers-peak-and.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "An honest discussion about Realm",
+      "summary": "In this episode Donn and Kaushik have an honest discussion about Realm (a client side database).",
+      "url": "http://fragmentedpodcast.com/episodes/70/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Rituals of Shaming in the Software Industry",
+      "summary": "One of the biggest challenges during the software development process isn't technical, but rather social. There will be people lined up to tell you how wrong you are and as a result; how you're not good enough. I'm here to tell you, that you are!",
+      "url": "https://dev.to/pavsaund/rituals-of-shaming-in-the-software-industry",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Top 100 Newsletters for Developers and Designers",
+      "summary": "Alberto Grande wrote a list of the 100 newsletters developers and designers should have an eye on.",
+      "url": "https://medium.com/commit-push/top-100-newsletters-for-developers-and-designers-727dfc76c9a#.4wykyytn0",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Droidcon Boston, April 10-11 2017",
+      "summary": "The most community-driven Android conference is happening for the first time in Boston - April 10-11, 2017 @Calderwood Pavilion - 527 Tremont St. Keynote speakers are the amazing Annyce Davis and Chiu-Ki Chan.",
+      "url": "http://www.droidcon-boston.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Android development conferences 2017",
+      "summary": "Check our conferences list for Android development events! If an event you know didn't made it yet, just submit the link to it through our events submit form here: http://androidweekly.net/#submit-link",
+      "url": "http://androidweekly.net/conferences",
+      "sponsored": false
+    }
+  ]
+}

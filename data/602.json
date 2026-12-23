@@ -1,0 +1,168 @@
+{
+  "number": 602,
+  "date": "2023-12-24",
+  "href": "/issues/issue-602",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 實作導覽第 2 篇：管理狀態",
+      "summary": "Mike Yerou 在系列第 2 篇帶你了解 Compose 的狀態如何運作。",
+      "url": "https://www.rockandnull.com/jetpack-compose-state-management-essentials/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "JavaScript 互通性",
+      "summary": "Marcin Moskała 說明如何讓 JavaScript 呼叫 Kotlin 程式碼。做法雖然不簡單，但確實可行，有些情境也很適合。",
+      "url": "https://kt.academy/article/ak-js-interop",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Compose Web 元件設定樣式",
+      "summary": "UI 樣式是每個應用程式設計的重要環節。本文探討如何為 Compose Web 元件設定樣式。",
+      "url": "https://touchlab.co/html-compose-styles",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android UI 層速成課程第 2 篇",
+      "summary": "Manuel Vivo 介紹狀態持有者及其他 UI 層議題，包括在 Android 上該將狀態提升到哪一層，以及該在哪裡儲存 UI 狀態。",
+      "url": "https://medium.com/bumble-tech/crash-course-on-the-android-ui-layer-part-2-2335171467e0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中用 ExoPlayer 實作直播與音訊等化器",
+      "summary": "Megh Lath 示範如何搭配 Media3 設定 ExoPlayer 以支援直播，並整合音訊等化器，讓使用者能依喜好調整音效。",
+      "url": "https://blog.canopas.com/live-streaming-and-audio-equalizer-with-exoplayer-in-jetpack-compose-a74fb5eb93cb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "[Jetpack Compose] 改善 RoundCornerShape 在窄寬度下的外觀",
+      "summary": "元件太窄時，Compose 會按比例縮小圓角半徑。若設計需要保留原有半徑，ZhangKe 示範了如何避免縮放。",
+      "url": "https://proandroiddev.com/jetpack-compose-improving-roundcornershape-appearance-in-narrow-widths-a46dff766bf2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 中整合 Google Sign-In",
+      "summary": "Mirzamehdi Karimov 分享如何在 Kotlin Multiplatform 中實作 Google Sign-In。",
+      "url": "https://proandroiddev.com/integrating-google-sign-in-into-kotlin-multiplatform-8381c189a891",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓更多類型的裝置能下載你的應用程式",
+      "summary": "移除非必要的功能需求，讓裝置即使不支援這些功能，使用者也能下載你的應用程式。",
+      "url": "https://android-developers.googleblog.com/2023/12/increase-your-apps-availability-across-device-types.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中平鋪背景圖片",
+      "summary": "Donovan LaDuke 分享在 Jetpack Compose 中平鋪背景圖片的做法。",
+      "url": "https://dladukedev.com/articles/025_tiled_background_jetpack_compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose Destinations 簡化多模組 Android 應用程式的導覽",
+      "summary": "Colin Lee 分享使用 Compose Destinations 函式庫的心得，協助開發者簡化導覽實作。",
+      "url": "https://colintheshots.com/blog/2023/12/21/simplifying-navigation-in-multi-module-android-apps-with-compose-destinations/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。在這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Material Theme Builder 2.0 帶來全新的主題設計體驗",
+      "summary": "Material Theme Builder 推出重大更新，加入 Color Match 等功能，慶祝推出兩週年。",
+      "url": "https://material.io/blog/material-theme-builder-2-color-match",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-destinations",
+      "summary": "這個 KSP 函式庫會處理註解並產生程式碼，底層使用官方的 Jetpack Compose Navigation。",
+      "url": "https://github.com/raamcosta/compose-destinations",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlinx-kover",
+      "summary": "Kotlin 程式碼涵蓋率工具組。",
+      "url": "https://github.com/Kotlin/kotlinx-kover",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Koin 的 2024 年發展：邁向 Kotlin 整合平台",
+      "summary": "Koin 團隊分享 Koin 在 2024 年的發展藍圖。",
+      "url": "https://blog.cloud-inject.io/koin-2024-roadmap",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "感謝你在 2023 年為各類裝置打造出色的應用程式！",
+      "summary": "2023 年接近尾聲，Android 開發者關係總監 Anirudh Dewani 回顧社群共同達成的成果，並衷心感謝大家的付出！",
+      "url": "https://android-developers.googleblog.com/2023/12/thank-you-2023.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "#WeArePlay：認識來自印尼的 Steven",
+      "summary": "從里斯本到杜拜，一起認識這些創作者，看看他們如何透過創新的應用程式支持社群，為人們帶來新體驗與樂趣。",
+      "url": "https://android-developers.googleblog.com/2023/12/weareplay-meet-steven-from-indonesia-more-stories-from-around-the-world.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "SQLDelight 2.0.1 修正 Kotlin Native 的重大問題！",
+      "summary": "SQLDelight 2.0.1 已推出，這次更新修正了 Kotlin Native 的關鍵執行緒安全問題。",
+      "url": "https://touchlab.co/2023-12-21-upgrade-to-sqldelight-201",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "深入 Kotlin：如何消除遞迴",
+      "summary": "遞迴總是不好嗎？Max Sidorov 探討多種遞迴最佳化方法，並實測其效能。",
+      "url": "https://proandroiddev.com/kotlin-under-the-hood-how-to-get-rid-of-recursion-5a34162e890b",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Pavel Lahoda 探討跨平台應用程式的新架構",
+      "summary": "隨著架構選項愈來愈多，為行動應用程式挑選合適的架構也成了一項挑戰。",
+      "url": "https://www.youtube.com/watch?v=5ZeF24yXigk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Compose 中用 @Stable 和 @Immutable 提升效能",
+      "summary": "Philipp Lackner 示範如何在 Jetpack Compose 中運用 @Stable 和 @Immutable 改善效能。",
+      "url": "https://www.youtube.com/watch?v=_FtKhWvHiTg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "HoYoverse 與 Netmarble 如何在 Google Play 開拓多語商機",
+      "summary": "聽 HoYoverse 和 Netmarble 分享如何在 Google Play 服務不同語言的使用者，帶動業務成長。",
+      "url": "https://www.youtube.com/watch?v=E3gxhqwW9c4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "(W)rap - Android Developers Backstage",
+      "summary": "Tor、Romain 和 Chet 回顧今年 Android 開發界的大小事，包括新裝置與裝置型態、工具改進、AndroidX 功能與函式庫，以及 Jetpack Compose 的版本更新。",
+      "url": "https://www.youtube.com/watch?v=6x_BcfnWkHY",
+      "sponsored": false
+    }
+  ]
+}

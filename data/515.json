@@ -1,0 +1,210 @@
+{
+  "number": 515,
+  "date": "2022-04-24",
+  "href": "/issues/issue-515",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "比較 Android 上的 Kotlin StateFlow 與 LiveData",
+      "summary": "Jade Byfield 從應用程式開發團隊的需求與目標出發，分析 StateFlow 與 LiveData 各自的優缺點。",
+      "url": "https://thoughtbot.com/blog/kotlin-flow-vs-livedata-on-android-what-are-they-why-should-you-care",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Stream 更快打造即時聊天功能",
+      "summary": "Stream 的 Android v5 更新強化離線儲存，提供可深度自訂的 UI 元件，對 Jetpack Compose 的支援也已進入穩定版，還有更多新功能！",
+      "url": "https://getstream.io/chat/sdk/android/?utm_source=AndroidWeekly&utm_medium=Newsletter_Content_Ad&utm_content=Developer&utm_campaign=AndroidWeekly_Apr2022_AndroidChatSDK",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "集合：List 與 Set",
+      "summary": "Dave Leeds 介紹 Kotlin 的 List 與 Set 兩種集合。",
+      "url": "https://typealias.com/start/kotlin-collections/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Macrobenchmark 測量並改善效能",
+      "summary": "Tomáš Mlynarič 探討如何用 Jetpack Macrobenchmark 函式庫了解應用程式效能，並讓啟動時間最多縮短 30%。",
+      "url": "https://medium.com/androiddevelopers/measure-and-improve-performance-with-macrobenchmark-560abd0aa5bb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "免費 Play Store 資料安全性報表產生器",
+      "summary": "Privado CLI 會掃描應用程式的程式碼，自動辨識應用程式收集的資料類型，以及與 SDK 分享的資料類型，再據此產生可直接匯入 Play Store 控制台的資料安全性報表。點此進一步了解這項免費工具。",
+      "url": "https://www.privado.ai/data-safety-report?utm_source=paid&utm_medium=email-androidw&utm_campaign=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 觸控系統第 3 篇：MotionEvent 監聽器",
+      "summary": "在系列第 3 篇中，Sherry Yuan 介紹 View 類別提供的主要事件監聽器，以及可獨立使用的手勢偵測類別。",
+      "url": "https://proandroiddev.com/android-touch-system-part-3-motionevent-listeners-d4def814eba5?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Multiplatform Mobile 共用 UI 狀態管理邏輯",
+      "summary": "Guilherme Delgado 逐步說明如何將既有的 MVI 方案升級到 Kotlin Multiplatform Mobile（KMM）。",
+      "url": "https://proandroiddev.com/kotlin-multiplatform-mobile-sharing-the-ui-state-management-a67bd9a49882?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用密封類別與協程為 Retrofit 回應建模",
+      "summary": "Jaewoong Eum 示範如何以協程和密封類別為 Retrofit 回應建模，降低程式碼複雜度，讓應用程式架構維持一致。",
+      "url": "https://proandroiddev.com/modeling-retrofit-responses-with-sealed-classes-and-coroutines-9d6302077dfe?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Twitter 全面採用 Jetpack Compose 開發新功能",
+      "summary": "Twitter 工程團隊採用 Jetpack Compose，著手翻新亟需改造的應用程式 UI 基礎架構。透過 Compose，開發者能輕鬆找到並使用合適的 API，靈活設定元件樣式並將元件模組化，以更少程式碼開發更多功能。",
+      "url": "https://android-developers.googleblog.com/2022/04/twitter-going-all-in-on-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 測試中取代 Idling Resources 的方法",
+      "summary": "Jose Alcérreca 示範如何使用 Compose 的 waitUntil 測試 API，等待指定條件成立。",
+      "url": "https://medium.com/androiddevelopers/alternatives-to-idling-resources-in-compose-tests-8ae71f9fc473?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 View 層該負責什麼？",
+      "summary": "軟體架構沒有放諸四海皆準的做法。Bevan Steele 分享他對 Android 中 View 層職責的看法。",
+      "url": "https://www.rockandnull.com/android-view/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何組織程式碼，避免業務邏輯糾纏不清？",
+      "summary": "Louis Prud'homme 探索在新專案中組織程式碼的新方法，也分享如何改善既有專案的問題。",
+      "url": "https://blog.bam.tech/developer-news/how-to-avoid-spaghetti",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 框架究竟如何觸發 ANR？",
+      "summary": "這場線上研討會深入解析 Android 框架如何觸發 ANR、會收集哪些相關資料，並概述在正式環境偵測 ANR 的不同方法。",
+      "url": "https://go.embrace.io/WBNR-How-the-Android-Framework-Monitors-Processes-and-Triggers-ANRs_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-515",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 70k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "認識 Material Symbols",
+      "summary": "這款可變圖示字型已在 Google Fonts 上架，可微調線條粗細、填滿狀態、光學尺寸與字重級度（grade）。",
+      "url": "https://material.io/blog/introducing-symbols",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（多倫多或溫哥華）",
+      "summary": "Konrad 歡迎各種資歷的 Android 開發者加入行動開發團隊，為全球最令人期待的企業打造原生應用程式。我們有 200+ 名開發者，喜歡挑戰難題、學習新知，也享受開發的樂趣！",
+      "url": "https://grnh.se/3e62bee73us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（美國，遠端）",
+      "summary": "Doximity 誠徵 Android 軟體工程師，加入由 10 名 Android 工程師組成的團隊。公司位於加州舊金山，整個 Android 團隊都採遠端工作，並使用業界標準工具協作。",
+      "url": "https://grnh.se/3bc1bcab1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端）",
+      "summary": "Fabulous 誠徵資深 Android 開發者，讓你寫的程式碼服務全球數百萬使用者。",
+      "url": "https://apply.workable.com/fabulousco/j/D5C26AAF24/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（米蘭或遠端）",
+      "summary": "我們是歐洲領先的應用程式開發商之一，擁有數千萬名活躍使用者，每日下載量達數十萬次。誠徵有實力、有熱情的原生 Android 開發者，一起打造 Play Store 上最出色的應用程式，並改善團隊採用的技術。",
+      "url": "https://bendingspoons.com/careers.html?cmp=350&job=5dfc98ae55358a492f023ecb&flt0_0=False",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端）",
+      "summary": "Scruff 與 Jack'd 是全球規模最大的 Android LGBTQ+ 交友應用程式之二。團隊誠徵資深 Android 軟體工程師，一起開發實驗性功能，塑造下一代產品並推動線上交友應用程式產業發展。",
+      "url": "https://boards.greenhouse.io/perrystreetsoftware/jobs/4215724004",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SlimeKT",
+      "summary": "這個文章分享平台可依個人喜好調整、訂閱感興趣的主題、接收每日閱讀提醒、探索新作者並分享自己的文章。應用程式採用 Kotlin、Dagger Hilt、Room Database、Coroutines、Flow、AndroidX Glance、WorkManager 與 Coil 等技術打造。",
+      "url": "https://github.com/kasem-sm/SlimeKT",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Ktorfit",
+      "summary": "受 Retrofit 啟發的 HTTP 用戶端與 Kotlin 符號處理器，採用 KSP 與 Ktor 用戶端，支援 Kotlin Multiplatform（Js、Jvm、Android、Native、iOS）。",
+      "url": "https://github.com/Foso/Ktorfit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Expressus",
+      "summary": "供讀者動手實驗的 KMM 範例專案，示範多篇文章討論的內容。",
+      "url": "https://github.com/GuilhE/Expressus",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MyNotes",
+      "summary": "這款待辦事項與筆記範例應用程式示範如何使用 MVVM 架構、Navigation Component Library、Room Database、LiveData 與 Coroutines。",
+      "url": "https://github.com/avidraghav/MyNotes",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從應用程式開發看 CI/CD 流程（第 2 篇）",
+      "summary": "Mohsen Mirhoseini 以範例應用程式解釋 CD，並快速示範如何為 Android 程式碼儲存庫設定 Firebase App Distribution 與 GitHub Actions 工作流程。",
+      "url": "https://www.youtube.com/watch?v=bYi-nI1lfc0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Jetpack Compose 進行螢幕截圖測試",
+      "summary": "這段影片示範如何在 Jetpack Compose 中進行螢幕截圖測試。",
+      "url": "https://www.youtube.com/watch?v=gs5emroV5Io",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "處理可為 null 的運算元的運算子函式",
+      "summary": "你可以為自己的類別覆寫運算子，定義運算邏輯。如果希望運算子左右兩側都能接受 null，該怎麼做？",
+      "url": "https://www.youtube.com/watch?v=x2bZJv8i0vw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Room 儲存通知：查詢與聯結",
+      "summary": "The Coding Italians 著手開發持久層，探索 Room 的用法。",
+      "url": "https://www.youtube.com/watch?v=aRO83IEmroI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "應用程式架構：實體",
+      "summary": "Garima Jain 分享如何依專案的架構分層，為各層建立獨立的資料模型。",
+      "url": "https://www.youtube.com/watch?v=cfak1jDKM_4",
+      "sponsored": false
+    }
+  ]
+}

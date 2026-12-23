@@ -1,0 +1,182 @@
+{
+  "number": 725,
+  "date": "2026-05-03",
+  "href": "/issues/issue-725",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Should you build your own mobile release tooling?",
+      "summary": "Your team built mobile release tooling. But what’s it actually costing you? AI makes it easier than ever to spin up internal tools, yet many teams switch to purpose-built tools. Engineers from Monzo, Spotify, Etsy and Tuist share what they learned the hard way. May 28 at 10 am PT/1pm ET.",
+      "url": "https://www.runway.team/webinar/build-vs-buy-mobile-release-tooling?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=may-03-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I Built a LangGraph Agent That Audits Android Projects — Here's the Architecture",
+      "summary": "Samuvel Pandian walks through DroidDoctor, a Python CLI using a 7-node LangGraph state machine to audit Android Gradle configs, manifests, deprecated APIs, and Compose adoption.",
+      "url": "https://dev.to/samuvelp/i-built-a-langgraph-agent-that-audits-android-projects-heres-the-architecture-53jh",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Syntax Highlighting on Android: Bringing Shiki Engine to Compose",
+      "summary": "Hossain Khan explores two approaches to Compose-native syntax highlighting: a Shiki microservice and on-device TextMate grammars.",
+      "url": "https://hossain.dev/posts/syntax-highlighting-on-android-bringing-shiki-engine-to-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "When Text Input Becomes Document Editing in Jetpack Compose",
+      "summary": "Sergey Drymchenko explores the architecture needed when Compose text fields must behave as a full block document editor.",
+      "url": "https://medium.com/proandroiddev/when-text-input-becomes-document-editing-in-jetpack-compose-fa90be6ff013",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle plugin to catch version conflicts and their sources early",
+      "summary": "Daniil Chernyaev builds a Gradle plugin that automatically surfaces dependency version conflicts and their full resolution paths on every sync.",
+      "url": "https://medium.com/@chdanilr/gradle-plugin-to-catch-version-conflicts-and-their-sources-early-bcc75f509766",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Next-Level Observability with OpenTelemetry",
+      "summary": "Kevin Kimani shows how to instrument a Kotlin/Spring Boot service with OpenTelemetry tracing to go beyond basic logging in distributed systems.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/04/next-level-observability-with-opentelemetry/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Styling Is Changing — Here's What Google's New Style API Gets Right (and What It Still Needs)",
+      "summary": "Simon Topchyan assesses Google's experimental Foundation Style API and what it means for Compose design systems at scale.",
+      "url": "https://simtop.medium.com/compose-styling-is-changing-heres-what-google-s-new-style-api-gets-right-9cb52f5065ef",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "More Accessible Focus Indicators with Compose",
+      "summary": "Eevis Jonna shows how to build custom, accessible keyboard focus indicators in Jetpack Compose using the Indication API.",
+      "url": "https://eevis.codes/blog/2026-04-30/more-accessible-focus-indicators-with-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Modern Guide to Android SDK Development: Testing & Distribution (Part 2 of 3)",
+      "summary": "Dmytro Petrenko walks through SDK testing strategies, binary compatibility validation, and Maven Central publishing.",
+      "url": "https://medium.com/proandroiddev/the-modern-guide-to-android-sdk-development-testing-distribution-part-2-of-3-f48503ca7536",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tuning Compose Animations Without Rebuilding: Hot Reload for Dynamic Design",
+      "summary": "Jaewoong Eum demonstrates how Compose hot reload enables real-time animation parameter tuning without app rebuilds.",
+      "url": "https://hotswan.dev/blog/compose-animation-hot-reload",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Mobile Engineer - KMP (Remote (Spain/Portugal/Germany/UK))",
+      "summary": "At Yazio, our product squads drive our mission to help people live healthier lives. We’re looking for a product-minded Senior Mobile Engineer to build impactful features for millions. You’ll work closely with Product, Engineering, and Design, using Kotlin Multiplatform to deliver for iOS & Android.",
+      "url": "https://www.yazio.com/de/open-positions?ashby_jid=e73a1b14-08a5-4691-8def-29d2480a0635",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MBCompass",
+      "summary": "A free, open-source Android compass and navigation app built with Jetpack Compose, supporting track recording, GPX export, and OpenStreetMap integration.",
+      "url": "https://github.com/CompassMB/MBCompass",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "librootkotlinx v2.0.0-alpha01",
+      "summary": "A Kotlin coroutines library for executing Android root commands, now rewritten with Flow-based streaming and libsu backend.",
+      "url": "https://github.com/Mygod/librootkotlinx/releases/tag/v2.0.0-alpha01",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ParticleEmitter",
+      "summary": "A Jetpack Compose library for physics-based particle animations, with Canvas and layout-based rendering engines.",
+      "url": "https://github.com/PiotrPrus/ParticleEmitter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dependency-conflict-analyzer",
+      "summary": "A Gradle plugin that automatically detects major-version dependency conflicts during sync and shows full resolution paths.",
+      "url": "https://github.com/Solneo/dependency-conflict-analyzer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-ai-tools",
+      "summary": "A Gradle plugin that renders Jetpack Compose @Preview composables to PNG so AI coding agents can see what they're changing.",
+      "url": "https://github.com/yschimke/compose-ai-tools",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DeviceIntelligence",
+      "summary": "An open-source Android telemetry SDK that collects device integrity signals — root, hooking, bootloader, and emulator detection — as structured JSON.",
+      "url": "https://github.com/iamjosephmj/DeviceIntelligence",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-performance-skills",
+      "summary": "A curated library of agent skills for diagnosing and fixing Jetpack Compose performance issues.",
+      "url": "https://github.com/skydoves/compose-performance-skills",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Metro is Stable",
+      "summary": "Zac Sweers announces Metro 1.0.0, a compile-time Kotlin DI framework offering 50–80% build time improvements over source-generation tools.",
+      "url": "https://www.zacsweers.dev/metro-is-stable/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Office Hours - Modern Android App Performance",
+      "summary": "Android Developers team hosts an office hours session on optimizing and scaling app performance across the Android ecosystem.",
+      "url": "https://www.youtube.com/watch?v=nF4l7VnlxuY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Got a New CLI Tool! (Game Changer For AI-First Setups!)",
+      "summary": "Philipp Lackner demonstrates the new Android CLI tool and its most important commands for AI-first development setups.",
+      "url": "https://www.youtube.com/watch?v=MLDkhDyvTVI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Exposed 1.0 and Beyond | Talking Kotlin",
+      "summary": "Talking Kotlin covers the Exposed SQL framework reaching 1.0 and what comes next.",
+      "url": "https://www.youtube.com/watch?v=5k-jh24CDZw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Insane Compose Changes, New Android Studio Panda & More",
+      "summary": "Philipp Lackner covers the latest Android dev news including major Compose API changes and the new Android Studio Panda release.",
+      "url": "https://www.youtube.com/watch?v=QViURZf9x1s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Effective Kotlin Item 36: Prefer Composition over Inheritance",
+      "summary": "kt.academy covers why composition is preferred over inheritance in Kotlin and when each approach makes sense.",
+      "url": "https://youtu.be/jG_8xSPPxqY",
+      "sponsored": false
+    }
+  ]
+}

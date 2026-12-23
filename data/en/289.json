@@ -1,0 +1,175 @@
+{
+  "number": 289,
+  "date": "2017-12-24",
+  "href": "/issues/issue-289",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "HyperLog: Android Remote Logger Library for Debugging",
+      "summary": "Aman Jain introduces HyperLog, a utility logger library for Android on top of standard Android Log class for debugging purposes.",
+      "url": "https://android.jlelse.eu/android-remote-logger-library-for-debugging-343443bd38b7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bring life to your custom view",
+      "summary": "In this post, Roman Danylyk takes a look at some techniques that will allow you to animate views, make them more responsive and looks natural.",
+      "url": "https://medium.com/@romandanylyk96/android-bring-life-to-your-custom-view-8604ab3967b3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Interviewing Tips for Android Engineers",
+      "summary": "Pierce Johnson documents some really helpful tips that should provide clarity about the interview process at Lyft and illustrate the core values that make up their Android engineering team.",
+      "url": "https://eng.lyft.com/interviewing-tips-for-android-engineers-f01ce7fba163",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Architecture Components with Firebase Database - Part 3",
+      "summary": "Doug Stevenson applies some final optimizations to wrapping Firebase Realtime Database with the new Architecture Components.",
+      "url": "https://firebase.googleblog.com/2017/12/using-android-architecture-components_22.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Data model mapping in Android Apps",
+      "summary": "Joe Birch takes a look at some of the advantages and disadvantages of mapping models when data moves between architectural layers of your project.",
+      "url": "https://overflow.buffer.com/2017/12/21/even-map-though-data-model-mapping-android-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Incrementally migrate from SQLite to Room",
+      "summary": "If your database has only a few tables and simple queries, you can easily migrate with these 7 steps to Room. If you have a larger or more complex database, you can gradually migrate from SQLite to Room, with manageable PRs.",
+      "url": "https://medium.com/google-developers/incrementally-migrate-from-sqlite-to-room-66c2f655b377",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Boost your app reviews with Firebase Predictions!",
+      "summary": "Are you wondering when to show ‘rate app’ dialog? After 10th app opening? After using all app functions? Both? How about letting AI decide on that — now with Firebase Predictions it is super easy and efficient!",
+      "url": "https://medium.com/@Tajchert/boost-your-app-reviews-with-firebase-predictions-19aff4001f27",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Playing with Paths",
+      "summary": "In this post, Nick Butcher walks through recreating a mesmerizing animation by Dave Whyte which demonstrates many complex animation techniques.",
+      "url": "https://medium.com/@crafty/playing-with-paths-3fbc679a6f77",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to add Push Notification capability to your Android app",
+      "summary": "Nilesh Singh shows how we can incorporate notifications in our app — handling tokens, sending them to the server, receiving notification data and showing them to users.",
+      "url": "https://medium.com/@nileshsingh/how-to-add-push-notification-capability-to-your-android-app-a3cac745e56e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advanced Android Development",
+      "summary": "The Android Training Team recently released several Advanced Android tutorials.",
+      "url": "https://developers.google.com/training/courses/android-advanced",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animations with ConstraintLayout and ConstraintSet",
+      "summary": "Erik Hellman had a task on a project where he needed to do a rather complicated animation. This is the result and hopefully, it can help others as well.",
+      "url": "https://hellsoft.se/animations-with-constraintlayout-and-constraintset-b4634d38981f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting started with Kotlin on Android",
+      "summary": "With the release of Android Studio 3.0, Kotlin is pre-bundled and one click away. Let’s get started on a project using Android Studio 3.0.",
+      "url": "https://blog.sourcerer.io/getting-started-with-kotlin-on-android-6242a5f6fd57",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "hyperlog-android",
+      "summary": "A utility logger library for storing logs in a database and pushing them to a remote server for debugging.",
+      "url": "https://github.com/hypertrack/hyperlog-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-clean-architecture-mvi-boilerplate",
+      "summary": "A fork of Buffer's clean architecture boilerplate using the Model-View-Intent pattern.",
+      "url": "https://github.com/bufferapp/android-clean-architecture-mvi-boilerplate",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ReactiveNetwork",
+      "summary": "Android library listening network connection state and Internet connectivity with RxJava Observables.",
+      "url": "https://github.com/pwittchen/ReactiveNetwork",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Things Developer Preview 6.1",
+      "summary": "Google has released developer preview 6.1, with new LoWPAN support.",
+      "url": "https://developer.android.com/things/preview/releases.html#preview-6-1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.1 Canary 6 is now available",
+      "summary": "Android Studio 3.1 Canary 6 is now available in the Canary and Dev channels.",
+      "url": "https://androidstudio.googleblog.com/2017/12/android-studio-31-canary-6-is-now.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Improving app security and performance on Google Play",
+      "summary": "Google's giving Android developers a heads-up about three changes designed to support Play store security goals, as well as explaining the reasons for each change, and how they will help make Android devices even more secure and performant for the long term.",
+      "url": "https://android-developers.googleblog.com/2017/12/improving-app-security-and-performance.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Quick Boot & the Top Features in the Android Emulator",
+      "summary": "Google announced Quick Boot for the Android Emulator. With Quick Boot, you can launch the Android Emulator in under 6 seconds.",
+      "url": "https://android-developers.googleblog.com/2017/12/quick-boot-top-features-in-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Things Doorbell sample",
+      "summary": "The Android Things Doorbell sample demonstrates how to create a “smart” doorbell.",
+      "url": "https://www.youtube.com/watch?v=Wyi5dT3rZlE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Mature code base",
+      "summary": "Sam Bobra shares her experience working on the same code base for 4 years, how her team evolves, and some best practices.",
+      "url": "https://www.youtube.com/watch?v=wTMXXWC17wo&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fragmented: Shape shifting SVGs with Alex Lockwood",
+      "summary": "The episode features Alex Lockwood, who talks about how and why he created Shape Shifter, the different tools that have evolved out of its creation and just getting a good grasp of its working.",
+      "url": "http://fragmentedpodcast.com/episodes/107/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Focus on Audio",
+      "summary": "In this episode, Romain and Tor talk with Jean-Michel Trivi from the Android audio team. Tune in to learn about hardware speaker design, ducking and attenuation, stream types, audio tagging, audio focus, and more!",
+      "url": "http://androidbackstage.blogspot.com/2017/12/episode-85-focus-on-audio.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Using Android Studio's Performance Monitors",
+      "summary": "Huyen sits down with Andrew Orobator, Android developer at SmartThings and developer of Auracle Music Player and asks about debugging apps with the Android Studio Performance Monitors.",
+      "url": "https://www.youtube.com/watch?v=m6wqyz6NY6w&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "number": 650,
+  "date": "2024-11-24",
+  "href": "/issues/issue-650",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼行動 App 的發布流程像個黑盒子？",
+      "summary": "「發布進度如何？」誰也說不準。看看哪些隱而未見的問題讓行動開發進度難以掌握、拖累團隊效率，以及如何打開黑盒子、改善溝通，讓整個發布週期清楚可見。",
+      "url": "https://www.runway.team/blog/do-you-know-what-your-mobile-team-is-shipping-right-now?utm_source=newsletter&utm_medium=android-weekly&utm_campaign=nov-24-24",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 型別安全導覽：傳遞自訂類別",
+      "summary": "Anil Kumar Beesetti 介紹 Jetpack Navigation 函式庫眾所期待的型別安全支援，讓目的地之間的導覽更穩健、直覺又安全。",
+      "url": "https://www.paleblueapps.com/rockandnull/type-safe-navigation-compose-custom-classes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓測試更省力：測試策略文件更新",
+      "summary": "Jose Alcérreca 宣布，供 Android 開發者參考的官方測試策略文件推出重大更新。",
+      "url": "https://medium.com/androiddevelopers/test-smarter-not-harder-new-testing-strategies-documentation-255973814ae3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Genius Scan SDK：在 App 內建文件掃描器",
+      "summary": "在 App 中整合支援 OCR 的可靠掃描器，讓客戶掃描出清晰易讀的高品質文件，方便你後續處理。Genius Scan 技術深受數百家公司與數百萬名使用者信賴，支援 Android、iOS 及跨平台框架。",
+      "url": "https://geniusscansdk.com/?utm_source=android_weekly&utm_medium=referral&utm_campaign=android_weekly_2024_11_24",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Glance 開發小工具：從字串到複雜狀態",
+      "summary": "Katie Barnett 示範如何用 CustomGlanceStateDefinition 管理複雜的 GlanceWidget 狀態。",
+      "url": "https://proandroiddev.com/widgets-with-glance-beyond-string-states-2dcc4db2f76c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解析 Maestro 的 UI 測試實作",
+      "summary": "Sam Edwards 分享對 Maestro 內部運作的觀察，並附上大量連結，方便讀者對照開放原始碼實作。",
+      "url": "https://handstandsam.com/2024/11/18/demystifying-maestros-ui-testing-implementation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 KMP 的 AndroidX Compose 中實作型別安全的導覽結果",
+      "summary": "FunkyMuse 探討如何在畫面之間透過回呼傳回結果，並維持完整的型別安全。",
+      "url": "https://funkymuse.dev/posts/kmp-type-safe-nav-callback/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 16 Developer Preview 1 隨筆",
+      "summary": "Mark Murphy 翻閱 Android 16 DP 1 的 API 差異報告，分享觀察。",
+      "url": "https://commonsware.com/blog/2024/11/19/random-musings-android-16-dp1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中使用 Google Maps：折線",
+      "summary": "Joe Birch 深入介紹 Polyline 可組合函式，示範如何依座標在地圖上繪製折線。",
+      "url": "https://joebirch.co/android/google-maps-in-jetpack-compose-polylines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Compose Multiplatform 製作可捲動的圖表",
+      "summary": "Alex Zhukovich 製作可在所有平台上運作的垂直長條圖。",
+      "url": "https://alexzh.com/how-to-create-a-scrollable-chart-in-compose-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 的置中原理",
+      "summary": "Zach Klippenstein 從頭解說 Compose 的置中原理，無須事先熟悉 Compose 版面配置系統的細節。",
+      "url": "https://blog.zachklipp.com/centering-in-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 8.11：加快組態快取，縮短組態設定時間",
+      "summary": "Iñaki Villar 解析 Gradle 8.11 對組態快取流程的改進。",
+      "url": "https://dev.to/cdsap/gradle-811-faster-configuration-cache-and-improved-configuration-time-ja1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從編譯安全到組態安全：一起打造 Koin IDE Plugin",
+      "summary": "Kotzilla 團隊宣布即將推出 Koin IDE Plugin。",
+      "url": "https://blog.kotzilla.io/koin-ide-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Strikt",
+      "summary": "Strikt 是 Kotlin 的斷言函式庫，可搭配 JUnit、Minutest 或 Spek 等測試執行器使用。",
+      "url": "https://strikt.io/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KMPDevicePreview",
+      "summary": "這個 Kotlin 與 Compose Multiplatform 函式庫可在任一平台模擬任一裝置，支援 Android、iOS、JVM、JS 與 WebAssembly。",
+      "url": "https://github.com/KAppMaker/KMPDevicePreview",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Akkurate",
+      "summary": "Akkurate 是運用 Kotlin 語言表達力的驗證函式庫。",
+      "url": "https://akkurate.dev/docs/overview.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose_edge_to_edge_preview",
+      "summary": "這個函式庫可在 Jetpack Compose 預覽中顯示 WindowInsets。",
+      "url": "https://github.com/timo-drick/compose_edge_to_edge_preview",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 16 首個開發者預覽版",
+      "summary": "Android 16 Developer Preview 1 現已推出，開發者可用來測試自己的 App。",
+      "url": "https://android-developers.googleblog.com/2024/11/the-first-developer-preview-android16.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Restore Credentials 登場：輕鬆還原 Android App 帳號",
+      "summary": "Google 介紹 Android Credential Manager API 的新功能 Restore Credentials。",
+      "url": "https://android-developers.googleblog.com/2024/11/maintain-strong-user-relationships-with-restore-credentials.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "線上參加 Women in AI Summit 2024！",
+      "summary": "Women in AI Summit 將於太平洋時間 2024 年 12 月 3 日上午 9:30 至下午 1:00 再度登場！這場線上活動歡迎每一位對人工智慧（AI）有熱情的人參加。",
+      "url": "https://developers.googleblog.com/en/join-us-at-the-women-in-ai-summit-2024/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Gemini API Developer Competition 得獎名單揭曉！",
+      "summary": "一起認識 Gemini API Developer Competition 的得獎者！",
+      "url": "https://developers.googleblog.com/en/announcing-the-winners-of-the-gemini-api-developer-competition/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 指令碼開發現況 2024",
+      "summary": "JetBrains 回顧 Kotlin 指令碼開發的演進。",
+      "url": "https://blog.jetbrains.com/kotlin/2024/11/state-of-kotlin-scripting-2024/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Compose 函式庫",
+      "summary": "探索適用於 Jetpack Compose 與 Compose Multiplatform 的函式庫。",
+      "url": "https://composelibraries.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "和 Doris Liu 一起用動畫讓畫面動起來",
+      "summary": "深入探索 Jetpack Compose 動畫，學幾招 Compose 的神奇技巧！",
+      "url": "https://www.youtube.com/watch?v=sIo0Ij79Rq4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "匿名函式不等於 Lambda",
+      "summary": "Dave Leeds 說明什麼是匿名函式，以及哪些情況適合使用。",
+      "url": "https://www.youtube.com/watch?v=WIqMEj6mr5g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Strikt：功能強大的 Kotlin 斷言函式庫！",
+      "summary": "Charfaoui Younes 介紹 Kotlin 斷言函式庫 Strikt，透過程式碼範例與設定說明帶你上手。",
+      "url": "https://www.youtube.com/watch?v=OPy-bZUK2q0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何用自訂 Kotlinx 序列化器反序列化結構不一致的 JSON 資料",
+      "summary": "Philipp Lackner 示範如何用 Kotlinx serialization 實作自訂序列化器，解析結構各異的 JSON，應對 API 設計未考量行動裝置的情況。",
+      "url": "https://www.youtube.com/watch?v=_KQBp5pwUO0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Russell Wolf 聊 Kotlin Multiplatform 的平台整合",
+      "summary": "Sebastian、Márton 與 Russell Wolf 討論 Kotlin Multiplatform 共用程式碼的不同做法，以及如何打造優質的跨平台函式庫。",
+      "url": "https://www.youtube.com/watch?v=RQa3Su8ZyyY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Demo Day 2024",
+      "summary": "觀看 Firebase Demo Day 的示範，了解如何用 Firebase 開發與營運現代化的 AI App，打造使用者喜愛的體驗。",
+      "url": "https://www.youtube.com/playlist?list=PLl-K7zZEsYLmMmyV9-82zu6cPn49m2nt6",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "專訪 Kotlin 首席設計師：Kotlin 和 Java 的差異會有多大？",
+      "summary": "Kotlin 首席設計師 Michail Zarečenskij 接受 DevClass 訪問，談 Kotlin 與 Java 的關係，以及 Kotlin 的未來。",
+      "url": "https://devclass.com/2024/11/21/interview-with-kotlin-lead-designer-how-far-will-the-language-diverge-from-java/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Dev Quest",
+      "summary": "Android Dev Quest 是一款互動解謎遊戲，挑戰你的創意思考能力，鼓勵你突破自我。",
+      "url": "https://www.androiddev.quest/",
+      "sponsored": false
+    }
+  ]
+}

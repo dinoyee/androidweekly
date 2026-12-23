@@ -1,0 +1,196 @@
+{
+  "number": 678,
+  "date": "2025-06-08",
+  "href": "/issues/issue-678",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "AI 模型大比拚：誰最會修復 Android 當機問題？",
+      "summary": "Instabug 評測 OpenAI、Google、Anthropic 和 Meta 的主流 AI 模型，比較它們為 Android 和 iOS 當機問題產生修正程式碼的表現，揭示各模型在不同平台上出人意料的強項，以及哪些模型能在除錯時提供最準確的修正。",
+      "url": "https://www.instabug.com/blog/benchmarking-ai-code-fix-mobile-crashes?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-q125-ai-code-fix-benchmarks",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reddit 如何進一步提升 ExoPlayer 效能",
+      "summary": "Alexey Bykov 說明 Reddit 如何透過定期更新 ExoPlayer，加快影片啟播速度、減少播放錯誤並提升畫質，從 1.5.1 版起就能量測到改善成效。",
+      "url": "https://www.reddit.com/r/RedditEng/comments/1l1e65t/taking_exoplayer_further_reddits_performance/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KotlinConf 2025 發表重點",
+      "summary": "Marcin Moskała 整理 KotlinConf 2025 重點，包括穩定版 K2 編譯器、iOS 版 Compose Multiplatform、透過 MCP SDK 提供的 AI 工具，以及 IntelliJ 和 Gradle 的重大改進。",
+      "url": "https://kt.academy/article/kotlinconf2025-announcements",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material 3 Expressive Design 新時代：第 2 部分",
+      "summary": "Stefano Natali 示範 Material 3 Expressive Design 如何運用浮動工具列、彈性應用程式列和 FAB 選單等動態元件，改善 Android UI。",
+      "url": "https://proandroiddev.com/material-3-expressive-design-a-new-era-part-2-6a93483c98b0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 應用程式中整合 Firebase",
+      "summary": "Kevin Block 說明如何設定 Android 和 iOS 環境，並在共用程式碼中初始化 Firebase，將它整合到 Kotlin Multiplatform 應用程式。",
+      "url": "https://proandroiddev.com/unlocking-firebase-in-a-kotlin-multiplatform-app-9e510a7c71c3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓我的應用程式悄悄失靈的錯誤",
+      "summary": "Serhii Hryshyn 回顧兩次誤用 MutableStateFlow 的經驗：新值無法發出，應用程式因而悄悄失靈。他也說明更新 StateFlow 時使用不可變快照的重要性。",
+      "url": "https://proandroiddev.com/the-silent-bug-that-took-down-my-app-98ae3ef76b7c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 裝置端 AI",
+      "summary": "Stevan Milovanovic 示範如何用本機 AI 模型和 Compose UI 開發 Android 應用程式，在裝置上完成圖片分類、產生圖片說明並整合 LLM。",
+      "url": "https://proandroiddev.com/exploring-on-device-ai-for-android-image-classification-captioning-llm-integration-23080f965e65",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "避免在 Kotlin 的 data class 建構函式中使用 lambda",
+      "summary": "Anatolii Frolov 建議避免在 Kotlin 的 data class 建構函式中使用 lambda，因為每個 lambda 都是獨立物件，會讓相等性判斷和 hashCode() 的結果不如預期。",
+      "url": "https://proandroiddev.com/avoid-using-lambda-in-the-data-class-constructor-in-kotlin-a7d952de25c9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose for XR 開發 XR 應用程式實務指南",
+      "summary": "Veronica Putri Anggraini 示範如何使用 Jetpack Compose for XR 開發 XR 應用程式，以 Compose 建立空間 UI，並透過 SceneCore 和 ARCore 整合 3D 模型。",
+      "url": "https://proandroiddev.com/first-xr-app-with-jetpack-compose-for-xr-c23d5ef01ec2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 UseCase 改善專案架構",
+      "summary": "Ignacio Carrión 說明在 Clean Architecture 專案中，如何以各自獨立且不依賴框架的 UseCase 類別，提升可維護性、可測試性和重用性。",
+      "url": "https://carrion.dev/en/posts/usecases-architecture/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KMP 的數字與貨幣格式化工具",
+      "summary": "Anil Kumar Beesetti 介紹 pale‑blue‑kmp‑core 為 Kotlin Multiplatform 提供的 NumberFormatter 和 CurrencyFormatter，以及型別安全的 KmmResult 包裝類別，讓 Android 和 iOS 都能保留成功與失敗的語意。",
+      "url": "https://www.paleblueapps.com/rockandnull/kmp-currency-number-formatter-kmmresult/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin MCP 💜 Kotlin Multiplatform",
+      "summary": "John O’Reilly 示範如何在 Kotlin Multiplatform 專案中使用 Kotlin MCP SDK 建立並對外提供氣候資料服務，讓 Claude Desktop 等工具也能串接。",
+      "url": "https://johnoreilly.dev/posts/kotlin-mcp-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為任意 Composable 繞上動態緞帶",
+      "summary": "sinasamaki 示範如何在 Jetpack Compose 建立可重用的 Modifier.ribbon，運用極座標和路徑效果，讓動態緞帶環繞任意 Composable，呈現層次感。",
+      "url": "https://www.sinasamaki.com/wrapping-a-fancy-ribbon-around-any-jetpack-composable/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為省下沒寫的程式碼喝采",
+      "summary": "Ryan Harter 鼓勵開發者「為省下沒寫的程式碼喝采」，說明簡單優雅的 API 如何降低程式碼的複雜度並提升彈性。",
+      "url": "https://ryanharter.com/blog/2025/06/celebrate-the-code-you-didnt-write/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google I/O 2025：忙碌主管該知道的重點",
+      "summary": "Annyce Davis 整理 Google I/O 2025 在 Android 生態系主打的 AI 優先體驗，包括 Google 搜尋的 AI Mode、裝置端代理式 AI、Android XR 更新，以及能依提示詞產生 UI 的 Stitch 等工具。",
+      "url": "https://annycedavis.com/2025/06/google-i-o-2025-what-busy-execs-need-to-know.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "當 ConcurrentHashMap 無法保障並行安全，runBlocking 也擋不住暫停",
+      "summary": "本文說明 ConcurrentHashMap.computeIfAbsent 對協程並不安全：協程在 runBlocking 中暫停時，可能破壞同步機制的前提，導致執行階段例外。",
+      "url": "https://madhead.me/posts/chm-not-concurrent-runblocking-not-blocking/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "triggerx",
+      "summary": "TriggerX 是模組化、方便開發者使用的 Android 鬧鐘執行函式庫。",
+      "url": "https://github.com/meticha/triggerx",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pale-blue-kmp-core",
+      "summary": "這個 Kotlin Multiplatform（KMP）函式庫讓 Android 和 iOS 共用程式邏輯與常用工具。",
+      "url": "https://github.com/PaleBlueApps/pale-blue-kmp-core?ref=paleblueapps.com",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "免費線上講座：理解 Kotlin Coroutines 的結構化並行",
+      "summary": "Marcin Moskala 將在免費直播講座中，以清楚的範例解析結構化並行，介紹最佳實務和最常見的陷阱。",
+      "url": "https://blog.kotlin-academy.com/free-webinar-understanding-structured-concurrency-in-kotlin-coroutines-579795fc7c36",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KMP 熱門問題解答",
+      "summary": "整理 KotlinConf 2025 的 Kotlin Multiplatform 熱門問答，涵蓋 IDE 支援、建置效能、Compose 目標平台和開發工具改進。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/06/get-answers-to-your-kmp-questions/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "值得關注的 KMP 變動、新版 Android Studio 與更多消息",
+      "summary": "Philipp Lackner 整理 2025 年 5 月與 Android 和 KMP 開發者最相關的消息。",
+      "url": "https://www.youtube.com/watch?v=2fTnRPU4nZk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "重構舊版 Android 應用程式的正確做法",
+      "summary": "Jov Mit 探討如何妥善重構舊版 Android 應用程式。",
+      "url": "https://www.youtube.com/watch?v=m6T2iDexS-M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "技術訪談、演講與更多見聞：我在哥本哈根 KotlinConf 2025 的一天",
+      "summary": "Philipp Lackner 分享參加 KotlinConf 2025 的見聞，以及與技術社群中有趣人物的訪談。",
+      "url": "https://www.youtube.com/watch?v=xBETUz10FAM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "sinasamaki 的影片怎麼做？一起到幕後看看！",
+      "summary": "Code with the Italians 帶你走到鏡頭後，認識創作出網路上許多精彩動態設計的 sinasamaki。",
+      "url": "https://www.youtube.com/watch?v=7OfjAmUfZ8A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "身為 Android 開發者，為什麼你缺乏自信？一個簡單的改善方法",
+      "summary": "Jov Mit 探討 Android 開發者缺乏自信的原因，並分享一個簡單的改善方法。",
+      "url": "https://www.youtube.com/watch?v=udcy5MxYrHo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2025 的 Android 開發新消息（第 1 部分）",
+      "summary": "Dan Galpin 帶來 Google I/O 2025 重大發表的第 1 部分。",
+      "url": "https://www.youtube.com/watch?v=Q_ZHnyVFqMc",
+      "sponsored": false
+    }
+  ]
+}

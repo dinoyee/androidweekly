@@ -1,0 +1,203 @@
+{
+  "number": 412,
+  "date": "2020-05-03",
+  "href": "/issues/issue-412",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "與 Kotlin 字串相處的一天",
+      "summary": "字串是由字元組成的線性序列，但細節比定義複雜得多。Charles Muchene 帶你逐一拆解。",
+      "url": "https://charlesmuchene.hashnode.dev/a-day-with-kotlin-strings-ck9fhb5h90680cxs1fgzfrzb8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Spek 有效率地撰寫 Android 單元測試",
+      "summary": "Rivu Chakraborty 介紹 JetBrains 的 Spek 單元測試框架，涵蓋設定、初始化，以及撰寫測試案例的兩種 DSL 風格。",
+      "url": "https://www.rivu.dev/unit-testing-in-android-with-spek/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Bitrise 加快 Android App 的建置與維運",
+      "summary": "從 Android 專屬方案到完整的跨平台支援，Bitrise 用單一、易用的服務簡化你的開發流程。無論你使用 Kotlin、React Native 或其他框架，都能用上 Bitrise。立即註冊免費試用！",
+      "url": "https://www.bitrise.io/features/android-features?utm_source=sponsorship_newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweeklyQ22020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用樣式重構 Android 主題",
+      "summary": "Ataul Munim 探討主題與樣式，以及如何有效重構兩者。",
+      "url": "https://medium.com/monzo-bank/refactoring-android-themes-with-style-restructuring-themes-15230569e50",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "設定偵錯 App，追查 Android App 啟動問題",
+      "summary": "Segun Famisa 示範如何設定偵錯 App，讓 App 等到偵錯工具連接後才啟動。",
+      "url": "https://segunfamisa.com/posts/android-debugging-set-debug-app",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android App 中列出第三方相依套件的授權條款",
+      "summary": "John Codeos 示範如何使用 Google 的 OSS Licenses 外掛程式，自動顯示第三方相依套件的授權條款。",
+      "url": "https://johncodeos.com/how-to-list-third-party-dependencies-licenses-in-your-android-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的自訂版面配置、測量與 WithConstraints",
+      "summary": "Compose 與 Android 測量版面配置的方式相似。Jorge Castillo 探討其運作原理。",
+      "url": "https://jorgecastillo.dev/jetpack-compose-withconstraints",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 最佳化：Lambda 分組",
+      "summary": "Jake Wharton 延續 R8 與 D8 系列，探討 R8 如何合併結構相同的 Lambda。這會讓 Lambda 的方法本體變大，但能減少 Lambda 對 APK 大小的影響，也能減輕執行時載入類別的負擔。",
+      "url": "https://jakewharton.com/r8-optimization-lambda-groups/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 小技巧：擴充函式",
+      "summary": "擴充函式是 Kotlin 的強大功能，在 Dagger 中也派得上用場。Zac Sweers 示範實際用法。",
+      "url": "https://www.zacsweers.dev/dagger-party-tricks-extension-functions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AoG 實用技巧：處理離線裝置",
+      "summary": "智慧家庭 API 提供多種方式來表示無法連上裝置。Dave Smith 探討各種方式的適用時機。",
+      "url": "https://medium.com/google-developers/aog-protips-handing-offline-devices-f0c7cd15ffe4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "比較 Kotlin Coroutines、回呼與 RxJava",
+      "summary": "Lukas Lechner 分別用協程、回呼與 RxJava 實作同一個簡單案例，方便讀者比較三種寫法。",
+      "url": "https://www.lukaslechner.com/comparing-kotlin-coroutines-with-callbacks-and-rxjava/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "走進 Flow：Kotlin 冷資料流入門",
+      "summary": "Bevan Steele 探討 Flow，示範它如何滿足冷資料流的基本需求。",
+      "url": "https://www.rockandnull.com/kotlin-flow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons：分享圖示",
+      "summary": "Mark Allison 用 Animated Vector Drawable 為分享圖示加上動畫。",
+      "url": "https://blog.stylingandroid.com/animatedicons-share/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 學函數式程式設計：f(1)",
+      "summary": "Hari Vignesh 推出函數式程式設計（FP）系列，透過 Kotlin 範例與 Android 開發生態系的解決方案，介紹這種程式設計典範。",
+      "url": "https://www.harivignesh.dev/functional-programming-in-kotlin-f-1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入探討 Activity Results API",
+      "summary": "Wajahat Karim 討論傳統 onActivityResult() 做法的問題，接著介紹新的 Activity Results API。",
+      "url": "https://wajahatkarim.com/2020/05/activity-results-api-onactivityresult/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack 與 Coroutines/Flow 建構 Android MVI 架構：第 3 篇",
+      "summary": "Pavlos-Petros Tournaris 在第 3 篇示範如何建立不同類型的 UseCase，供 ViewModel 使用。",
+      "url": "https://medium.com/@p.tournaris/android-mvi-architecture-with-jetpack-coroutines-flow-part-3-5ef0c0960ce9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "談 Android 無障礙功能中的 (Tts)Spans",
+      "summary": "Giorgos Neokleous 介紹 Android 的 Span，以及如何為 Spannable 補充資訊，改善有無障礙需求者的使用體驗。",
+      "url": "https://www.giorgosneokleous.com/2020/04/29/lets-talk-ttsspans-in-android-accessibility/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 GitHub Actions 自動將 Android 函式庫發布至 Bintray 🚀",
+      "summary": "Shreyas Patil 示範如何用 GitHub Actions，在開放原始碼的 Android 函式庫推出新版本時，自動將它發布至 Bintray。",
+      "url": "https://medium.com/scalereal/automate-publishing-android-library-to-bintray-using-github-actions-9b8ad8ab2698",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "極簡 Dagger",
+      "summary": "Dagger 2 常被認為過於複雜。Grégory Lureau 提出簡單的做法，幫助初學者降低使用難度。",
+      "url": "https://www.glureau.com/2020/04/27/Minimalist-Dagger/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android 記錄可點選",
+      "summary": "Merthan Erdem 介紹如何在 App 的每筆記錄中加入可點選的連結，直接跳到產生該筆記錄的原始碼位置。",
+      "url": "https://medium.com/@.me./android-logging-on-steroids-clickable-logs-with-location-info-de1a5c16e86f",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "你是熱愛戶外活動的 Android 開發者嗎？加入 onX，發揮你的 Android 專長。我們每天都帶著對戶外的熱情工作，目標是鼓勵更多人走出鋪裝道路，找到屬於自己的冒險。",
+      "url": "https://onxmaps.bamboohr.com/jobs/view.php?id=166",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kermit 🐸",
+      "summary": "Touchlab 的 Kermit 是 Kotlin Multiplatform 的集中式記錄工具。",
+      "url": "https://github.com/touchlab/Kermit",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "30 Days of Kotlin",
+      "summary": "Google 推出「30 Days of Kotlin with Google Developers」，依 Android 開發者的程度設計課程，幫助大家加深對 Kotlin 的理解並用於實際專案。報名截止時間為 2020 年 5 月 7 日下午 5 點（IST），僅開放在印度的開發者參加。",
+      "url": "https://eventsonair.withgoogle.com/events/kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Async Android: Brownie Drop",
+      "summary": "Async Android 頻道新一輯演講影片的播放清單。Async Android 彙整 Android 社群開發者親自製作的官方內容。",
+      "url": "https://www.youtube.com/playlist?list=PLU4MI50rsBvY3y5jzV0xXbeM7ZUYzw-Mc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage",
+      "summary": "本集由 Tor、Chet 和 Romain 與 Window Manager 團隊的 Jorim、Adrian 和 Taran 對談。",
+      "url": "https://androidbackstage.blogspot.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fragmented：與 Leland 聊 Compose",
+      "summary": "Donn 和 Kaushik 在本集訪問 Jetpack Compose 的主要貢獻者之一 Leland Richardson。",
+      "url": "https://fragmentedpodcast.com/episodes/196/",
+      "sponsored": false
+    },
+    {
+      "section": "Patreon",
+      "title": "Android Weekly 在 Patreon 上線了",
+      "summary": "我們開設了 Patreon 頁面！訂閱 Android 開發週報一直都是對我們最大的支持。如果你想再多出一份力，幫助我們打造新功能，歡迎來看看。",
+      "url": "https://www.patreon.com/androidweekly",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "number": 512,
+  "date": "2022-04-03",
+  "href": "/issues/issue-512",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android 文字排版 100% 還原 Figma 設計",
+      "summary": "如果你的應用程式使用 Figma 設計，Can Yumusak 這篇文章將說明 Compose 的文字算繪即將如何精準呈現設計稿。",
+      "url": "https://dev.to/canyudev/android-and-figma-typography-and-how-to-achieve-100-fidelity-l40",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用這款補足 Jetpack 缺口的函式庫，讓開發更輕鬆！",
+      "summary": "在 Android 上管理已封鎖的電話號碼、SIM 卡資料，以及 Google Contacts、Pokemon 和 RPG 的自訂資料，從未如此簡單。Contacts Reborn 經過最佳化，備有完整精美的文件，歷經 3+ 年開發，如今迎來重大里程碑！",
+      "url": "https://github.com/vestrel00/contacts-android/releases/tag/0.2.0/?utm_source=AndroidWeekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "穩定化、模組化、現代化：Slack 如何擴展行動應用程式碼庫",
+      "summary": "系列第 2 篇由 Tracy Stampfli 與 Bryan Stern 探討模組化。",
+      "url": "https://slack.engineering/stabilize-modularize-modernize-scaling-slacks-mobile-codebases-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 進度動畫實例",
+      "summary": "Hardik P 示範如何使用 Compose 實作 4 種不同的動畫。",
+      "url": "https://blog.canopas.com/progress-animations-in-jetpack-compose-with-examples-eb76cc28fbb6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Stream 更快打造即時聊天功能",
+      "summary": "Stream 的 Android v5 更新強化了離線儲存，提供高度可自訂的 UI 元件，對 Jetpack Compose 的支援也進入穩定版，另有多項新功能。",
+      "url": "https://getstream.io/chat/sdk/android/?utm_source=AndroidWeekly&utm_medium=Newsletter_Content_Ad&utm_content=Developer&utm_campaign=AndroidWeekly_Apr2022_AndroidChatSDK",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 KDoc 與 Dokka 為 Android 的 Kotlin 程式碼撰寫文件",
+      "summary": "Rajdeep Singh 示範如何用 KDoc 為 Kotlin 程式碼撰寫文件，再用 Dokka 產生美觀的文件頁面。",
+      "url": "https://www.raywenderlich.com/30067669-documenting-kotlin-code-for-android-using-kdoc-and-dokka",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識開源 Gradle 外掛程式 Focus",
+      "summary": "Ryan Harter 介紹 Focus Gradle Plugin。它會分析專案設定，為你想專注開發的模組產生專屬的 settings.gradle 檔案。",
+      "url": "https://dropbox.tech/mobile/introducing-focus-a-new-open-source-gradle-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式對 GDPR 的 10 個迷思",
+      "summary": "GDPR 成為法律已近 4 年，相關的迷思與誤解依然存在。Karol Wrótniak 在文中釐清其中幾項。",
+      "url": "https://www.thedroidsonroids.com/blog/10-myths-about-gdpr-in-mobile-apps",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 GitHub Actions 與 Firebase Test Labs 建立 Android CI/CD 流程",
+      "summary": "Dustin Summers 示範如何設定自動化流程，執行 UI 測試與單元測試。",
+      "url": "https://dustn.dev/post/2022-02-21-build-a-cicd-pipeline-using-github-actions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "摺疊裝置上的 ExoPlayer 影片與趣味問答",
+      "summary": "Kristen 介紹新加入的 Folding video + trivia 範例，示範如何在摺疊裝置上讓靜態內容與影片同步。",
+      "url": "https://devblogs.microsoft.com/surface-duo/foldable-exoplayer-video-plus-trivia/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 3.5 個步驟搞定求職面試",
+      "summary": "Magda Miu 分享充分準備面試的工具與流程，幫你減輕焦慮，帶著自信與熱情迎戰面試。",
+      "url": "https://magdamiu.com/2022/03/27/tips-to-ace-a-job-interview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造像素精準的 Android 應用程式",
+      "summary": "Sergio Sastre Florez 分享一段關於 UI/UX 與螢幕截圖測試的故事。",
+      "url": "https://sergiosastre.hashnode.dev/design-a-pixel-perfect-android-app-with-screenshot-testing",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 的 Row、Column 與限定作用域的修飾子",
+      "summary": "James Shvarts 探討如何使用 Row 和 Column 這兩個 Composable 在 Compose 中建構版面配置。",
+      "url": "https://www.valueof.io/blog/compose-row-column-rowscope-columnscope-modifier",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在協同程式中使用 Semaphore 限制平行度",
+      "summary": "Shreyas Patil 示範如何將 Semaphore 的概念運用在 Kotlin 協同程式，限制平行執行的工作數量。",
+      "url": "https://blog.shreyaspatil.dev/leveraging-the-semaphore-concept-in-coroutines-to-limit-the-parallelism",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new/#new_job",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（遠端）",
+      "summary": "我們是一家行動應用程式開發公司，團隊多元、合作緊密，熱愛鑽研應用程式開發。團隊是公司的核心，不同的技能、觀點與生活經驗，讓我們能推出有影響力的產品，與使用者建立連結、帶來啟發並吸引他們參與。",
+      "url": "https://atomicrobot.bamboohr.com/jobs/view.php?id=21",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（倫敦）",
+      "summary": "Marshmallow 正在打造新一代數位保險公司，運用科技讓客戶享有更快速、簡單且公平的保險服務。我們正在招募 Android 工程師，一起開發新功能，改變客戶與我們互動的方式。",
+      "url": "https://apply.workable.com/marshmallow/j/D7E87385CE/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（美國遠端）",
+      "summary": "加入我們的 Android 團隊，你將運用最新技術解決難題，與友善又有實力的夥伴合作，為一款每日活躍使用者超過 500 萬的獨特應用程式貢獻所長。",
+      "url": "https://grnh.se/0006ce001us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（安大略省多倫多或卑詩省溫哥華）",
+      "summary": "Konrad 的行動團隊正在招募各種年資的 Android 開發者，為全球備受矚目的企業打造原生應用程式。我們有 200+ 位開發者，樂於挑戰難題、學習新知，也享受開發的樂趣！",
+      "url": "https://grnh.se/3e62bee73us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（柏林，可遠端）",
+      "summary": "你將參與 Android 應用程式各部分的開發，讓使用者更容易展開戶外探險。工作涵蓋導航、路線規劃、社群互動及內容視覺化，兼具挑戰與樂趣。",
+      "url": "https://apply.workable.com/komoot/j/EBFDAAA6FF/apply/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "focus",
+      "summary": "這款 Gradle 外掛程式會排除不必要的模組，加快建置速度。",
+      "url": "https://github.com/dropbox/focus",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MaterialChipsetWidget",
+      "summary": "MaterialChipSetWidget 可容納多個 Chip 群組，每組又可包含多個值。",
+      "url": "https://github.com/JustinGeorgeJoseph/MaterialChipsetWidget",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TreeView",
+      "summary": "適用於 Android 的 TreeView 實作，支援多個根節點，並提供多種設定與自訂選項。",
+      "url": "https://github.com/AmrDeveloper/treeview",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 相機有哪些值得關注的新功能？",
+      "summary": "CameraX 近期推出多項新功能，隨著 Android 12 發布，Camera 2 也有多項功能可供使用。",
+      "url": "https://android-developers.googleblog.com/2022/03/the-exciting-aspects-of-android-camera.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Photos 如何靠通知讓小工具安裝量增至 10 倍？",
+      "summary": "為了讓更多人知道這款小工具，Google 試辦了一波通知推廣活動，最後讓小工具的每日活躍使用者數增至 10 倍。本文分享實際做法。",
+      "url": "https://android-developers.googleblog.com/2022/04/google-photos-notifs-boot-installs.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "2022 紐約國際婦女節聚會",
+      "summary": "4 月 5 日一起在線上或現場參加紐約國際婦女節活動！每年 3 月 8 日是國際婦女節（IWD），這一天讓全球女性的傑出貢獻受到看見與肯定，也呼籲大家採取行動，加速實現性別平等。",
+      "url": "https://gdg.community.dev/events/details/google-gdg-nyc-presents-international-womens-day-nyc-2022-at-betterment-nyc/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Nick Rout 談 Compose 自訂設計系統",
+      "summary": "Nick Rout 介紹幾種自訂設計系統的做法，包括擴充 MaterialTheme、替換一個或多個 Material 系統，以及實作完全自訂的設計系統。",
+      "url": "https://www.youtube.com/watch?v=o0spmQ9mlbE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "電視上的無障礙設計",
+      "summary": "Ian 討論在 Android TV 上實作無障礙功能時最常見的問題與解法，以及一些更複雜的情境。",
+      "url": "https://www.youtube.com/watch?v=GyglHvJ6LMY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 技巧：讓 Elvis 運算子發揮更多作用",
+      "summary": "在這集 Kotlin Tips 中，Sebastian 示範如何在 Elvis 運算子右側加入額外邏輯，例如記錄日誌。",
+      "url": "https://www.youtube.com/watch?v=L9wqYQ-fXaM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從 Android 應用程式開發認識 CI/CD 流程（第 1 部分）",
+      "summary": "這是兩集系列影片的第 1 集，透過簡短示範，帶你為 Android 程式碼儲存庫設定 GitHub Actions，認識持續整合（CI）。",
+      "url": "https://www.youtube.com/watch?v=4nVRJ9ulKJQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中拖曳多個物件",
+      "summary": "這段影片示範如何在 Jetpack Compose 中搭配使用 Modifier 的 pointerInput 與 detectDragGestures 來拖曳物件。",
+      "url": "https://www.youtube.com/watch?v=17WypJzuX7k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Compose 中管理狀態",
+      "summary": "Bhavna Thacker 帶初學者用 Jetpack Compose 打造簡單的單畫面應用程式。",
+      "url": "https://www.youtube.com/watch?v=ulg1PzkIIL4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "開發 Kotlin Multiplatform 函式庫的挑戰",
+      "summary": "Mohit Sarveiya 分享開發 Kotlin Multiplatform 函式庫時面臨的挑戰。",
+      "url": "https://www.youtube.com/watch?v=R2ADHEv71H4",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Maryam Alhuthayfi 分享她對行動開發的熱情",
+      "summary": "認識 Android GDE Maryam Alhutayfi。",
+      "url": "https://medium.com/google-developer-experts/android-gde-maryam-alhuthayfi-shares-her-passion-for-mobile-development-with-fledgling-developers-73430afe0512?source=rss----a67bd6fa7d58---4",
+      "sponsored": false
+    }
+  ]
+}

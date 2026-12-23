@@ -1,0 +1,210 @@
+{
+  "number": 280,
+  "date": "2017-10-22",
+  "href": "/issues/issue-280",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Kotlin 遷移更順利",
+      "summary": "Fernando Cejas 根據親身經驗與實際案例，分享如何在既有的 Android Java 程式碼中導入 Kotlin，以及他對這個過程的看法。",
+      "url": "https://fernandocejas.com/2017/10/20/smooth-your-migration-to-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "談 Clean Architecture",
+      "summary": "Mihaly Nagy 從 Android 開發者的角度，介紹有助於實踐 Clean Architecture 的概念與做法。",
+      "url": "https://android.jlelse.eu/thoughts-on-clean-architecture-b8449d9d02df",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們為何不做跨平台開發",
+      "summary": "為每個平台分別推出應用程式聽起來成本很高。應該有辦法降低開發多款應用程式的成本吧？",
+      "url": "https://medium.com/@pixplicity/why-we-are-not-cross-platform-developers-fd7ef70e976d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NullAway 的開發設計",
+      "summary": "NullAway 是 Uber 的開源工具，可在 Android 上偵測 NullPointerException。",
+      "url": "http://eng.uber.com/nullaway/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kobiton 免費在實機上測試行動應用程式",
+      "summary": "Kobiton 是雲端行動裝置平台，可在 Android 實機上進行手動、自動化及 DevOps 測試。透過測試錄影與自動產生的活動記錄，你可以追蹤進度，更快解決問題。立即註冊免費試用，開始測試！",
+      "url": "http://www.kobiton.com/freetrial?utm_source=Android%20Weekly%2010.8%20Placement&utm_medium=Android%20Weekly%20Newsletter&utm_campaign=Android%20Weekly%2010.8%20Placement&utm_term=Video%20Recording&utm_content=Free%20Mobile%20App%20Testing",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "測試 RxJava 的並行執行",
+      "summary": "Nick Cruz 不時會用 RxJava 實作並行資料流。本文深入一個範例，透過測試確認資料流是否真的並行執行。",
+      "url": "https://proandroiddev.com/testing-concurrency-in-rxjava-831804a9e526",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 @Deprecated 如何減輕大規模重構的負擔？",
+      "summary": "Kotlin 的 @Deprecated 遠比 Java 的版本強大，Oleksii Fedorov 示範原因何在。",
+      "url": "https://hackernoon.com/how-kotlins-deprecated-relieves-pain-of-colossal-refactoring-8577545aaed",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 BindingAdapters 將邏輯移出 View",
+      "summary": "MVVM 的優點之一，就是能省去許多樣板程式碼。Donn Felker 分享幾個實例。",
+      "url": "http://www.donnfelker.com/android-mvvm-with-databinding-removing-logic-from-your-views-with-bindingadapters/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "測試 Room 的 DAO 類別",
+      "summary": "Joe Birch 說明，當應用程式的資料庫層採用 Room 時，該如何為 DAO 類別撰寫測試。",
+      "url": "https://medium.com/exploring-android/android-architecture-components-testing-your-room-dao-classes-e06e1c9a1535",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將程式碼轉為 Kotlin 時要留意的怪事",
+      "summary": "Gabor Varadi 分享將大型既有程式碼庫轉為 Kotlin 時，發現的一些有趣細節與錯誤。",
+      "url": "https://medium.com/@Zhuinden/odd-things-to-look-out-for-when-converting-code-to-kotlin-a00b6239828c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用虛擬在地化測試 Android 應用程式",
+      "summary": "Karol Wrótniak 示範如何使用虛擬在地化，避免文字遭截斷、內容顯示空間不足等使用者體驗問題。",
+      "url": "https://www.thedroidsonroids.com/blog/testing-android-apps-pseudolocalization",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Android Extensions 精簡樣板程式碼",
+      "summary": "Andras Kindler 示範如何用 Kotlin Android Extensions 減少樣板程式碼。",
+      "url": "https://www.kotlindevelopment.com/kotlin_android_extensions_eliminate_findviewbyid/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RacerD 開源：大規模快速偵測資料競爭的靜態分析工具",
+      "summary": "Facebook 新推出的開源工具 RacerD 採用符號推理，能快速涵蓋應用程式中的多條執行路徑，找出 Java 程式中的資料競爭。",
+      "url": "https://code.facebook.com/posts/293371094514305",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Android Extensions 精簡樣板程式碼",
+      "summary": "Andreas Kindler 帶你運用 Kotlin Android Extensions，清理冗長、多餘的程式碼。",
+      "url": "https://www.kotlindevelopment.com/kotlin_android_extensions_eliminate_findviewbyid/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin，你傷了我的心！",
+      "summary": "Krzychu Kosobudzki 分享使用平台相依程式碼的經歷，點出 Kotlin 一個值得留意的細節。",
+      "url": "https://medium.com/@krzychukosobudzki/kotlin-youve-broken-my-heart-ea0e8f991b70",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章",
+      "summary": "在 Android Weekly 刊登贊助文章，觸及超過 60k 位 Android 開發者與開發愛好者。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "全球最大的交友應用程式 Badoo 正在招募 Android 開發者。加入經驗豐富的團隊，負責交付讓全球 360 million 位使用者喜愛的新功能！（team.badoo.com）",
+      "url": "https://goo.gl/4f2A3X",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發主管（不限性別）",
+      "summary": "COBI 軟體團隊正在尋找願意親自動手開發的 Android 開發主管，也歡迎想成為主管的資深 Android 開發者，在這家快速成長的新創公司主動承擔責任。",
+      "url": "https://cobi.bike/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "加入 troido！我們是歐洲歷史最悠久的 Android 軟體公司之一，也是 droidcon Amsterdam 與 droidcon Zagreb 的主辦團隊。我們每週工作 4 天，週五用來學習新事物。專案涵蓋區塊鏈、大數據、IoT 等技術。",
+      "url": "http://troido.de/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "行動應用程式工程師",
+      "summary": "我們希望善用媒體與通知等讓行動裝置不可或缺的功能，讓使用者隨時隨地都能在 iOS 和 Android 裝置上寫部落格、管理網站或商店。",
+      "url": "https://automattic.com/work-with-us/mobile-engineer/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Ribble",
+      "summary": "使用 Dribbble API 的簡易 Dribbble 用戶端，完全以 Kotlin 撰寫。專案運用多款函式庫，包括 Dagger 2、RxJava 2、RxAndroid 2，以及負責 ORM 的 Room。",
+      "url": "https://github.com/armcha/Ribble",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ok-gradle",
+      "summary": "IntelliJ 與 Android Studio 外掛程式，可搜尋熱門 Java 函式庫的 artifact ID。",
+      "url": "https://github.com/scana/ok-gradle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "actions-on-google-kotlin",
+      "summary": "這是將官方 Node.js 版 Actions on Google SDK 移植到 Kotlin 的非官方版本，Java 與其他 JVM 語言也能使用。",
+      "url": "https://github.com/TicketmasterMobileStudio/actions-on-google-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.2 Beta2 推出",
+      "summary": "JetBrains 宣布推出 Kotlin 1.2 的第 2 個 Beta 版本。",
+      "url": "https://blog.jetbrains.com/kotlin/2017/10/kotlin-1-2-beta2-is-out/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.0 RC 2 現已推出",
+      "summary": "現在可透過 Canary、Dev 與 Beta 管道取得 Android Studio 3.0 RC 2。",
+      "url": "https://androidstudio.googleblog.com/2017/10/android-studio-30-rc-2-now-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Emulator 26.2.0 canary 加入 Quick Boot",
+      "summary": "這是首個支援 Quick Boot 的版本，可利用上一次 AVD 執行個體的快照，大幅加快 Android Emulator 的啟動速度。",
+      "url": "https://androidstudio.googleblog.com/2017/10/android-emulator-2620-canary-with-quick.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Architecture Components",
+      "summary": "除了 Paging，所有主要套件都已更新至 1.0.0-rc1。",
+      "url": "https://developer.android.com/topic/libraries/architecture/release-notes.html#release_candidate_-_october_18_2017",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon Berlin 2017",
+      "summary": "收錄 droidcon Berlin 2017 所有場次的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PL9Pfzam3fFddDjRJyE1UU3CuAdfGwGYeB",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Remote Dev - Huyen Tue Dao",
+      "summary": "新 Podcast《The Remote Dev》第 2 集由 Joe Birch 與 David González 訪問 Trello 的 Huyen Tue Dao。",
+      "url": "https://soundcloud.com/the-remote-dev/the-remote-dev-huyen-tue-dao",
+      "sponsored": false
+    }
+  ]
+}

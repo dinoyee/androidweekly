@@ -1,0 +1,210 @@
+{
+  "number": 567,
+  "date": "2023-04-23",
+  "href": "/issues/issue-567",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Discovering Material 3 for Android — ListItem",
+      "summary": "This series of articles by Renaud Mathieu is designed to help you explore the latest addition to Material 3 for Android.",
+      "url": "https://medium.com/@renaud.mathieu/discovering-material-3-for-android-listitem-62f30b3cad68",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile app releases, fully automated",
+      "summary": "Reclaim your time with Wolfia's mobile app release automation: focus on building features, let Wolfia take care of the tedious tasks. Wolfia monitors crashes for you, halting the rollout automatically if crash rates are too high. Try it for free.",
+      "url": "https://wolfia.com/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bazel: The Revolutionary Build System for Android App Development",
+      "summary": "Nirav Tukadiya discusses how to set up a project with Bazel for building Android applications.",
+      "url": "https://proandroiddev.com/bazel-the-revolutionary-build-system-for-android-app-development-77d6ea340c51",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How we built user interaction tracking for Jetpack Compose",
+      "summary": "Markus Hintersteiner shares the experience of building a Jetpack Compose integration, starting with the user interaction tracking feature.",
+      "url": "https://proandroiddev.com/how-we-built-user-interaction-tracking-for-jetpack-compose-e3b1dd24f0ae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ANR Woes? Embrace Has You Covered!",
+      "summary": "Are you tired of dealing with ANR (Application Not Responding) issues or crashes in your app? Embrace's platform helps you identify and resolve ANR problems quickly, ensuring a smooth user experience. Sign up for a free trial now and see how Embrace can help you save time and reduce frustration.",
+      "url": "https://get.embrace.io/android-weekly-april2023/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-4-23-2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unit test fails on JDK17 — What is the problem?",
+      "summary": "Nav Singh Recently started using Android studio Flamingo which comes with default JDK set to JDK17, and some unit tests started failing. Here's what he discovered.",
+      "url": "https://proandroiddev.com/unit-test-fails-on-jdk17-what-is-the-problem-70d486252140",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin revolutionary announcement",
+      "summary": "Marcin Moskała considers new Kotlin Compiler Plugin capabilities that will allow type generation during development time.",
+      "url": "https://kt.academy/article/kotlin-compiler-plugin-announcement",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Do-It-Yourself Compose Multiplatform Navigation with Decompose",
+      "summary": "Isuru Rajapakse shares how to survive configuration changes, survive process death and scope ViewModels without going all-in with Decompose.",
+      "url": "https://proandroiddev.com/diy-compose-multiplatform-navigation-with-decompose-94ac8126e6b5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improvements and Changes to Compose’s Pointer Input",
+      "summary": "Jeremy Walker writes about the refactoring Modifier.pointerInput to use the new Modifier.Node implementation, which is part of a larger project to reduce memory and improve performance in Compose.",
+      "url": "https://medium.com/androiddevelopers/improvements-and-changes-to-composes-pointer-input-6026904ac972",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Problem solving in Compose Text",
+      "summary": "Alejandra Stamato looks at a practical use case for positioning text in Compose, analyzing multiple alternatives, reviewing the pros and cons, and the performance of each solution.",
+      "url": "https://medium.com/androiddevelopers/problem-solving-in-compose-text-d1dd1feafe4a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Shape of Things to Come",
+      "summary": "Chet Haase announces a new library with the flashy name :graphics:graphics-shapes: launched recently in AndroidX.",
+      "url": "https://medium.com/androiddevelopers/the-shape-of-things-to-come-1c7663d9dbc0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Delivering an immersive sound experience with Spatial Audio",
+      "summary": "In Android 13 (API level 33), Google introduced a new standardized platform architecture for spatial audio, a premium and more engaging sound experience.",
+      "url": "https://android-developers.googleblog.com/2023/04/delivering-immersive-sound-experience-with-spatial-audio.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Shape Morphing in Android",
+      "summary": "Chet Haase shows how to use the new AndroidX graphics-shapes library to create and draw morph animations on rounded shapes. Easily.",
+      "url": "https://medium.com/androiddevelopers/shape-morphing-in-android-f5c36416a979",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Encapsulate your @Composable functions",
+      "summary": "Christopher Keenan proposes encapsulating your composable function and associated types with a surrounding object, providing a convenient approach to implementing UI components.",
+      "url": "https://chrynan.codes/encapsulate-your-composables/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pragmatic strategies on Jetpack Compose migration",
+      "summary": "Alex Styl talks about migrating to Jetpack Compose without breaking the bank, discussing which parts of your app you should (or not) use Jetpack Compose.",
+      "url": "https://www.composables.com/tutorials/migration",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bump version code for Android apps using GitHub Actions",
+      "summary": "Bevan Steele shows how to automate the process of bumping the version code and then committing the updated version to the codebase using a GitHub Action.",
+      "url": "https://www.rockandnull.com/github-actions-android-version/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Arrow's 2.0 Trajectory",
+      "summary": "Simon Vergauwen discusses the 10-year history of Arrow as well as the future of Functional Programming in Kotlin, and the challenges OSS projects face.",
+      "url": "https://nomisrev.github.io/arrows-2-0-trajectory/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Read a File in a Kotlin/Multiplatform Test",
+      "summary": "Jesse Wilson shares a tip for reading test files when writing Kotlin/Multiplatform tests.",
+      "url": "https://publicobject.com/2023/04/16/read-a-project-file-in-a-kotlin-multiplatform-test/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "midjourney-images-compose-multiplatform",
+      "summary": "This sample application is developed to display the images created by MidJourney. The application is developed with Compose Multiplatform and works on Android and iOS platforms",
+      "url": "https://github.com/mbakgun/midjourney-images-compose-multiplatform",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Store",
+      "summary": "A Kotlin Multiplatform Library for Building Network-Resilient Applications",
+      "url": "https://github.com/MobileNativeFoundation/Store",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Automatic Update Prompts for Crashing Apps",
+      "summary": "On phones and tablets running Android 7.0 (SDK level 24) and above, the Play Store will prompt users to update your app if it crashes in the foreground and a more stable version is available.",
+      "url": "https://android-developers.googleblog.com/2023/04/automatic-update-prompts-for-crashing-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Voice controlled workouts with Google Assistant",
+      "summary": "Enabling voice controls to unlock hands-free and eyes-free contexts is an easy way to create a more seamless app experience for your users",
+      "url": "https://android-developers.googleblog.com/2023/04/voice-controlled-workouts-with-google-assistant.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What is Multidex in Android?",
+      "summary": "In this video, Amit Shekhar discusses Multidex in Android, and when it needs to be used.",
+      "url": "https://www.youtube.com/watch?v=R0zd8lmHnmE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Deep Linking in Jetpack Compose",
+      "summary": "Daniel Atitienei teaches how to create deep links in your Jetpack Compose app.",
+      "url": "https://www.youtube.com/watch?v=UICbp-QAJ3g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build engaging apps - App growth",
+      "summary": "Do your users drift away after a few weeks or months? Are you showing your users the value of your app and regularly guiding them back to those value moments? In this video, we look at four steps you can take to help you retain users over the long term.",
+      "url": "https://www.youtube.com/watch?v=LKtXc08x7Bw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Deep Dive into Derived State in Jetpack Compose! - YouTube",
+      "summary": "Charfaoui Younes teaches how to efficiently compute and manage UI-related states in Jetpack Compose with the derived state covering the basics, practical examples, optimization techniques, and best practices.",
+      "url": "https://www.youtube.com/watch?v=IYeC4H1RC_I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Build a Multiline Text Field With Hint In Jetpack Compose",
+      "summary": "Philipp Lackner teaches how to build a multiline text field with a custom design that accepts a hint. You’ll learn about the decoration box of the text field composable and how we can use it.",
+      "url": "https://www.youtube.com/watch?v=pGeaLBGFoec",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What is PLR and how can it help to create accessible apps?",
+      "summary": "Accessibility testing is an essential part of app development. In this episode, we’ll specifically discuss accessibility testing at the pre-launch stage of your app.",
+      "url": "https://www.youtube.com/watch?v=Pm2GOQ8jTes",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Deep Linking in Jetpack Compose",
+      "summary": "Daniel Atitienei shows how to create deep links in your Jetpack Compose app.",
+      "url": "https://www.youtube.com/watch?v=UICbp-QAJ3g",
+      "sponsored": false
+    }
+  ]
+}

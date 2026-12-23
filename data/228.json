@@ -1,0 +1,196 @@
+{
+  "number": 228,
+  "date": "2016-10-23",
+  "href": "/issues/issue-228",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 7.1 靜態捷徑",
+      "summary": "透過簡短範例，示範如何在應用程式中加入靜態捷徑。",
+      "url": "https://medium.com/@tonyowen/android-7-1-static-shortcut-6c42d81ba11b#.jxwhq8108",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android Nougat 7.1 的 App Shortcuts",
+      "summary": "Google 推出的 Nougat 7.1 內建多項有趣的新功能，App Shortcuts 就是其中之一。",
+      "url": "https://catinean.com/2016/10/20/exploring-android-nougat-7-1-app-shortcuts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓搜尋列現身",
+      "summary": "Alex Styl 分享如何實作類似 Android 電話應用程式的搜尋介面。",
+      "url": "https://medium.com/@alexstyl/https-medium-com-alexstyl-animating-the-toolbar-7a8f1aab39dd#.im3vj7nsn",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nougat 的 Direct Reply",
+      "summary": "在介紹 Nougat 多項新功能的系列最終篇中，Mark Allison 探討另一項通知新功能 Direct Reply，讓使用者直接從通知回覆。",
+      "url": "https://blog.stylingandroid.com/nougat-direct-reply/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "真正的碎片化問題：鬧鐘",
+      "summary": "Pablo Guardiola 決定撰寫系列文章，說明鬧鐘與感測器的運作方式，以及 Doze 模式如何影響兩者的正常行為。",
+      "url": "http://pguardiola.com/blog/darealfragmentation-alarms/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Design Support Library 的 Bottom Navigation View",
+      "summary": "今年春季，Google 正式將 Bottom Navigation 納入 Material Design 指南。Design Support Library 從 25.0.0 版起也提供了對應的新控制項。",
+      "url": "https://blog.autsoft.hu/now-you-can-use-the-bottom-navigation-view-in-the-design-support-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從不同角度看 MVVM",
+      "summary": "受 Florina Muntenescu 關於 MVC、MVP 與 MVVM 的演講啟發，Bill Phillips 深入探討 MVVM 的含義。",
+      "url": "https://www.bignerdranch.com/blog/shades-of-mvvm/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Dagger 2 中為 Activity 子元件設定多重繫結",
+      "summary": "Mirek Stanek 示範 Dagger 2.7 的新做法，讓你不必持有 AppComponent 物件參照，也能建立 ActivitySubcomponent。",
+      "url": "https://medium.com/azimolabs/activities-subcomponents-multibinding-in-dagger-2-85d6053d6a95#.5awqa97hi",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上動手玩 TensorFlow（第 1 篇）",
+      "summary": "Mostafa Gazar 在這篇教學中說明如何在 Android 上動手試用 TensorFlow。",
+      "url": "https://medium.com/@mgazar/experimenting-with-tensorflow-on-android-pt-1-362683b31838#.9txcx22hb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識測試規則",
+      "summary": "Egor Andreevici 示範如何撰寫自訂測試規則，減少測試準備與清理階段的重複程式碼。",
+      "url": "https://blog.egorand.me/understanding-test-rules/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "SwiftKey 如何用 Zendesk 為 2.5 億名使用者提供支援",
+      "summary": "SwiftKey 使用 Zendesk Mobile SDK，在應用程式內為超過 2.5 億名使用者提供支援。將客服整合到應用程式中，可更了解使用者遇到問題時的情境，及早解決問題，提升應用程式商店評分。來看看 SwiftKey 的經驗。",
+      "url": "https://www.zendesk.com/customer/swiftkey/?ref=androiddevweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild 讓持續整合與交付更簡單",
+      "summary": "Buddybuild 是行動應用程式的持續整合與部署平台，幾分鐘就能設定完成。透過我們的 SDK，就能輕鬆即時取得使用者意見與當機報告，專心打造大家喜愛的應用程式！",
+      "url": "https://buddybuild.com/?ref=androidweekly1023",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired 改變你熟悉的求職方式",
+      "summary": "Hired 讓錄取邀約主動找上你，省去逐一應徵的時間。在 Hired 上，一次就能向 4,000+ 家企業投遞申請。",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=endof&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "應用程式捷徑的 Sketch 範本",
+      "summary": "Roman Nurik 分享為 Android 7.1 全新應用程式捷徑功能設計的 Sketch 範本。",
+      "url": "https://plus.google.com/+RomanNurik/posts/3HMBgjn546j",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "加入 Circle，一起打造金錢往來的未來。Circle 讓你免費轉帳給朋友，過程簡單又有趣。我們正迅速拓展全球市場，邀請你一起開發並改進我們獲 Google 獎項肯定的 Android 應用程式。",
+      "url": "https://www.circle.com/en/careers/job_20160608184006_JMIN4LRVVEKJJFIK",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Yelp 讓消費者找到優質在地商家。我們正在尋找喜歡為數百萬人打造愉快、吸引人的體驗，也樂於主導產品開發的 Android 開發者。我們正開發新產品，並持續投資 Android 基礎架構。",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PageIndicatorView",
+      "summary": "適用於 Android ViewPager 的頁面指示器。",
+      "url": "https://github.com/romandanylyk/PageIndicatorView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PermissionUtil",
+      "summary": "為 Android 6.0 的執行階段權限 API 提供簡單封裝。",
+      "url": "https://github.com/kayvannj/PermissionUtil",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DeviceAnimationTestRule",
+      "summary": "用 Espresso 在 Android 上執行 instrumentation 測試時，必須關閉動畫。DeviceAnimationTestRule 是一項 JUnit 規則，可在測試開始前關閉裝置動畫，並在所有測試結束後重新開啟。",
+      "url": "https://github.com/VictorAlbertos/DeviceAnimationTestRule",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DiagonalLayout",
+      "summary": "這個版面配置工具能在另一個 View 上方建立帶斜邊的形狀。",
+      "url": "https://github.com/florent37/DiagonalLayout",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 7.1 Developer Preview",
+      "summary": "Google 已發布 Android 7.1 Developer Preview，新增 App Shortcuts 與圖片鍵盤支援，後者特別適合輸入貼圖與表情符號。預覽版還有更多功能，值得一試。",
+      "url": "http://android-developers.blogspot.de/2016/10/android71-dev-preview-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ConstraintLayout beta 1 現已推出",
+      "summary": "Android 團隊已發布 ConstraintLayout beta 1，這是即將推出的 1.0 穩定版的首個候選版本。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/constraintlayoutbeta1isnowavailable",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Learn You a Git",
+      "summary": "這個自學工作坊帶你認識 Git 的基礎與內部運作。",
+      "url": "https://karumi.github.io/learnyougit/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Christina Lee",
+      "summary": "Huyen 到紐約參加 Droidcon NYC 期間，與 Pinterest Android 工程師兼越野跑者 Christina Lee 聊聊如何將 Kotlin 導入正式上線的應用程式。",
+      "url": "https://www.youtube.com/watch?v=xRDqDe4rxkM&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Espresso Test Recorder",
+      "summary": "本集 Chet 與 Tor 邀請 Firebase 團隊的 Stas Negara 討論 Espresso Test Recorder。這項 Android Studio 功能讓你輕鬆錄製 Android UI 測試。",
+      "url": "http://androidbackstage.blogspot.com/2016/10/episode-57-espresso-test-recorder.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Moyinoluwa Adeyemi 打造 Android 錶面",
+      "summary": "Moyinoluwa Adeyemi 在訪談中分享她的 Yorùbá Watch Faces 應用程式與 Face Detector 開發經驗，也談到奈及利亞如今有哪些出色的開發者。",
+      "url": "https://code-maven.com/cmos-17-moyinoluwa-adeyemi",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "RxJava 入門",
+      "summary": "Christina Lee 在 360|AnDev 演講中回顧 Android 開發的傳統做法，以及 RxJava 如何解決部分實作問題。演講也舉例說明 RxJava 最常見的使用情境與陷阱。",
+      "url": "https://realm.io/news/intro-to-rxjava/",
+      "sponsored": false
+    }
+  ]
+}

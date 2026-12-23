@@ -1,0 +1,175 @@
+{
+  "number": 190,
+  "date": "2016-01-31",
+  "href": "/issues/issue-190",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Shrinking Your Build With No Rules",
+      "summary": "Roberto Orgiu looks at a new tool called ClassyShark to help reduce the size of your build.",
+      "url": "https://medium.com/@_tiwiz/shrinking-your-build-with-no-rules-8d9fb88281ac#.pr6x03stk",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Non-suspending breakpoints in Android Studio",
+      "summary": "Nick Butcher is really digging non-suspending breakpoints in Android Studio. They let you log to the console without pausing execution.",
+      "url": "https://plus.google.com/+NickButcher/posts/77i2zJohJcx",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Who lives and who dies? Process priorities on Android",
+      "summary": "You should consider process death a natural part of your app’s lifecycle. The important part is to make sure that the memory reclamation associated with killing a process does not negatively affect the user.",
+      "url": "https://medium.com/google-developers/who-lives-and-who-dies-process-priorities-on-android-cb151f39044f#.565lzw8kv",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fixing Memory Leaks in Android - OutOfMemoryError",
+      "summary": "Memory leaks in Android are quite easy to create. The unsuspecting developer might be making a few memory leaks every days without realising.",
+      "url": "http://riggaroo.co.za/fixing-memory-leaks-in-android-outofmemoryerror/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Libraries and Dangerous Permissions",
+      "summary": "If you publish a library for Android, there are some basic rules to follow, particularly given Android 6.0’s runtime permissions.",
+      "url": "https://commonsware.com/blog/2016/01/26/libraries-dangerous-permissions.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Server polling and retrying failed operations. With Retrofit and RxJava",
+      "summary": "A very common case in developing rest application is server polling and retry. Danylo Volokh decided to write about that after he implemented server polling correctly with RxJava and Retrofit.",
+      "url": "https://medium.com/@v.danylo/server-polling-and-retrying-failed-operations-with-retrofit-and-rxjava-8bcc7e641a5a#.kwxp9sdxa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Simplify Complex View Hierarchies",
+      "summary": "Simplifying or rearranging the view hierarchy of your app can improve performance, especially on lower-end devices and earlier versions of Android.",
+      "url": "https://medium.com/google-developers/simplify-complex-view-hierarchies-5d358618b06f#.1lalyjyhj",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger2Metrics - measure performance of DI graph initialization",
+      "summary": "Miroslaw Stanek prepared simple library which can help with catching potential performance issues using Dagger 2.",
+      "url": "http://frogermcs.github.io/dagger2metrics-measure-performance-of-graph-initialization/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Visualiser – Part 1",
+      "summary": "In this short series Mark Allison is going to look at how we can provide a visual representation of the currently playing audio stream.",
+      "url": "https://blog.stylingandroid.com/visualiser-part1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Reactive Revolution: RxAndroid and how it finally clicked for me (part 2)",
+      "summary": "Second part.",
+      "url": "https://medium.com/@carl.whalley/the-reactive-revolution-rxandroid-and-how-it-finally-clicked-for-me-part-2-of-2-bafefeac9c33#.nfu9rd770",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Reactive Revolution: RxAndroid and how it finally clicked for me (part 1)",
+      "summary": "In this two part series by Carl Whalley you'll learn some reactive programming using RxAndroid. He'll cover the problem, the motivation and a solution.",
+      "url": "https://medium.com/@carl.whalley/the-reactive-revolution-rxandroid-and-how-it-finally-clicked-for-me-part-1-of-2-a35122a6091e#.f5gmdftyi",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Stable functional tests with Genymotion Gradle Plugin",
+      "summary": "Tomasz Rykala takes a closer look at Genymotion 2.5 features that make UI testing easier.",
+      "url": "https://medium.com/@tomaszrykala/stable-functional-tests-with-genymotion-gradle-plugin-and-test-specific-product-flavors-4fe4b93f7c8c#.cg1bi289e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava's repeatWhen and retryWhen",
+      "summary": "repeatWhen and retryWhen are fairly baffling at first glance: they allow you to conditionally resubscribe to Observables that have terminated. Dan Lew recently studied how they worked and I want to try to explain them.",
+      "url": "http://blog.danlew.net/2016/01/25/rxjavas-repeatwhen-and-retrywhen-explained/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "JRebel for Android - Instantly update code and resources",
+      "summary": "JRebel for Android is a productivity tool that enables you to see your code and resource changes instantly. You can skip the build, install and run stages! JRebel for Android features include support for: Android Studio 1.0 and later, including 2.0 preview builds, Both Android emulators and devices, Incremental install. Try JRebel for Android for free for 21 days!",
+      "url": "https://zeroturnaround.com/software/jrebel-for-android/?utm_source=aw_newsletter&utm_medium=aw_email&utm_campaign=jra_1ga",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired - The Marketplace for Android Developer Jobs",
+      "summary": "Android developers are in demand, so shouldn't companies apply to you? On Hired, that's exactly how it works. Get 5+ job offers from companies like Uber, Stripe, and Facebook with 1 application. Join Hired today and get a 1k bonus when you get a job!",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer - Yammer",
+      "summary": "Companies around the world use Yammer to allow their employees to communicate and collaborate openly. We're looking for great developers who want to have a huge impact. Microsoft is helping people around the globe achieve more by giving them the best possible tools for any moment.",
+      "url": "http://aka.ms/T982ji",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer at Composed",
+      "summary": "Composed is a pioneering classical music streaming service, helping people discover music they love. We’re a small, autonomous product team, constantly evolving our technology stack. Join us and help shape the future of music streaming.",
+      "url": "https://composed.recruiterbox.com/jobs/fk0halb/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "frame-gradle-plugin",
+      "summary": "A gradle plugin to frame android screenshots with devices frames.",
+      "url": "https://github.com/chemouna/frame-gradle-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dagger2metrics",
+      "summary": "Performance metrics library for Dagger 2 initialization process",
+      "url": "https://github.com/frogermcs/dagger2metrics/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DilatingDotsProgressBar",
+      "summary": "A customizable indeterminate progress bar",
+      "url": "https://github.com/JustZak/DilatingDotsProgressBar",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Play Games Permissions are changing in 2016",
+      "summary": "Google is taking steps to reduce sign-in friction and unnecessary permission requests for players by moving the Games APIs to a new model.",
+      "url": "http://android-developers.blogspot.com/2016/01/play-games-permissions-are-changing-in.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Developer Show 011",
+      "summary": "This week on The Developer Show, join Timothy Jordan as he crashes a live Twitter chat on Udacity Nanodegree programs / Developer Training",
+      "url": "https://www.youtube.com/watch?v=FE1d8BUBSXQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Episode 42: Tool Time",
+      "summary": "This episode is all about Android Studio. In particular, Tor & Chet talk about the latest features and massive performance improvements in the Android Studio preview that was detailed at the Android Dev Summit and which has been in development and under improvement since then.",
+      "url": "http://androidbackstage.blogspot.com/2016/01/episode-42-tool-time.html",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Win a trip to GDC",
+      "summary": "Appnext is sponsoring the GDC trips for the game developers running its Rewarded Video SDK. The promotion is live until March, 5th and includes the flights, conference passes and accommodation in San Francisco.",
+      "url": "http://lp1.appnext.com/wingdc/?ref=andr",
+      "sponsored": false
+    }
+  ]
+}

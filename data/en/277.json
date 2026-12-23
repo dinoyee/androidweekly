@@ -1,0 +1,182 @@
+{
+  "number": 277,
+  "date": "2017-10-01",
+  "href": "/issues/issue-277",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "default methods + lambdas = less code",
+      "summary": "In this post Bartek Lipinski explains how to use two Java 8 features to clean some of your Android code.",
+      "url": "https://medium.com/@blipinsk/default-methods-lambdas-less-code-aa0e63d6c5d9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nine things about Droidcon NYC 2017",
+      "summary": "Here are nine things about #DCNYC17 from Daniel Heron's out-of-state and first timer’s perspective.",
+      "url": "https://medium.com/@superheron/nine-things-about-droidcon-nyc-2017-6261a77479c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Beautiful, Performant Android UI",
+      "summary": "The Instagram team optimized the user interface to make videos easier to watch, and it serves as a great example of how we approach building user interfaces on Android.",
+      "url": "https://engineering.instagram.com/beautiful-performant-android-ui-62ce61ca748c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Concurrency in RxJava 2",
+      "summary": "In this tutorial, Chike Mgbemena demonstrates handling concurrency using RxJava 2: what it is, the different Schedulers available, and how to use the subscribeOn() and observeOn() concurrency operators.",
+      "url": "https://code.tutsplus.com/tutorials/concurrency-in-rxjava-2--cms-29288",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Buddybuild - a mobile-focused CI & CD that \"just works\"",
+      "summary": "Buddybuild is a CI, CD and user feedback platform built specifically for iOS and Android developers. Thousands of companies, like Slack, Meetup and Mozilla trust buddybuild with their mobile development because it allows them to focus on what's important - building apps users love. Sign up today",
+      "url": "https://www.buddybuild.com/?utm_source=newsletter&utm_medium=email&utm_campaign=android_weekly_0722&utm_term=Android",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Inlining Kotlin Properties",
+      "summary": "Did you know that you can inline properties in Kotlin? Egor Andreevici demonstrates how this works.",
+      "url": "https://blog.egorand.me/inlining-kotlin-properties/amp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Troubleshooting ProGuard issues on Android",
+      "summary": "Learn about things that can break in your app, sometimes in very subtle ways, when you enable ProGuard.",
+      "url": "https://medium.com/google-developers/troubleshooting-proguard-issues-on-android-bce9de4f8a74",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting Started with Daydream development",
+      "summary": "Giovanni Laquidara demonstrates building a Daydream VR app using Unity and the Google VR SDK.",
+      "url": "https://medium.com/@joaolaq/getting-started-with-daydream-development-d9fb92cca652",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Toolbar Delight",
+      "summary": "In this article Juhani Lehtimäki explains how the custom look and animations were implemented for the Social Steps app.",
+      "url": "https://androiduipatterns.com/toolbar-delight-8c5e4500b899",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using buildSrc for custom logic in Gradle builds",
+      "summary": "If somebody asked about the Gradle feature that everybody should know about, Madis Pink would probably point them towards buildSrc. It is a magic Gradle Java/Groovy project inside your repository, available as a library to all of your build.gradle files.",
+      "url": "https://zeroturnaround.com/rebellabs/using-buildsrc-for-custom-logic-in-gradle-builds/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing assertk, a dedicated open source assertion library for Kotlin",
+      "summary": "Evan Tatarka announces the release of assertk, an assertion library built specifically for Kotlin, modeled after AssertJ. assertk gives you fluent assertions with an extensible api.",
+      "url": "https://willowtreeapps.com/ideas/introducing-assertk-an-assertion-library-for-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin tips: Singleton, Utility Functions, group Object Initialization",
+      "summary": "Mostafa Gazar shares some tips on writing good Kotlin code and using what the language has to offer",
+      "url": "https://medium.com/default-to-open/kotlin-tips-singleton-utility-functions-group-object-initialization-and-more-27cdd6f63a41",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MidiPad – Introduction",
+      "summary": "In Marshmallow (V6.0 – API 23) Android actually got some good MIDI support, and in this series of articles Mark Allison takes a look at how we can create a MIDI controller app.",
+      "url": "https://blog.stylingandroid.com/midipad-introduction/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture Components: Testing your ViewModel LiveData",
+      "summary": "In this post Joe Birch explains how to test your ViewModel LiveData.",
+      "url": "https://medium.com/exploring-android/android-architecture-components-testing-your-viewmodel-livedata-70177af89c6e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "12 Practices every Android Development Beginner should know - Part 1",
+      "summary": "Great list by Nilesh Singh about best practices for beginners.",
+      "url": "https://medium.com/@nileshsingh/12-practices-every-android-beginner-should-know-cd43c3710027",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lifecycle & Fragments backstack",
+      "summary": "In this post by Peter Törnhult explains how LiveData and ViewModel can be used right with the FragmentManager backstack. Peter actually discovered something that might be a bug - but fortunately he was able to work around.",
+      "url": "https://medium.com/citerus/lifecycle-fragments-backstack-f32e34f012d5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "From Fragments to Activity: the Lambda Way",
+      "summary": "In this article Stephane Nicolas demonstrates how to pass data between Fragments and Activities in clean and sane manner.",
+      "url": "https://medium.com/groupon-eng/from-fragments-to-activity-the-lambda-way-32c768c72aa9",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android developers at all levels at Oetker Digital",
+      "summary": "Come and be part of a brand new mobile team, building products to support the companies of the Oetker Group as they move into their digital future!",
+      "url": "https://oetkerdigital.dvinci-easy.com/en/jobs/30/mobile-developer-mf",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SimpleApiClient",
+      "summary": "A Retrofit extension written in Kotlin.",
+      "url": "https://github.com/jaychang0917/SimpleApiClient",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shadow",
+      "summary": "Android custom shadow view which is more flexible than the CardView.",
+      "url": "https://github.com/loopeer/shadow",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "Chances of making a successful app are almost nil",
+      "summary": "Search results are gradually slipping into the realm of sponsorship and paid rankings, thus slowly strangling the last sustainable route to exposure for non-financed, low-budget developers. This is the reality of the mobile app economy.",
+      "url": "https://venturebeat.com/2017/09/24/your-chances-of-making-a-successful-mobile-app-are-almost-nil/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Instant Apps",
+      "summary": "We chat with Zarah Dominguez before Google I/O to get some insights on instant apps.",
+      "url": "https://www.youtube.com/watch?v=scf-ewzDwck",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Video Processing on Android",
+      "summary": "Namrata Bandekar goes through her experience experimenting with built-in as well as third-party libraries for video manipulation on Android.",
+      "url": "https://academy.realm.io/posts/360-andev-2017-namrata-bandekar-video-processing-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Improving Android Studio Performance on Memory-Constrained Machines",
+      "summary": "If you’re writing Android apps on a memory-constrained machine, this video will show you tips and tradeoffs in running Android Studio more smoothly.",
+      "url": "https://www.youtube.com/watch?v=3TENdS9Qqcc&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ADB 78: Notification Explication",
+      "summary": "In this episode, Chet and Dan Sandler talk with Julia Reynolds from the Android System UI team about Notifications: channels, Do-Not-Disturb, Dots, ... it's all here.",
+      "url": "http://androidbackstage.blogspot.com/2017/09/episode-78-notification-explication.html",
+      "sponsored": false
+    }
+  ]
+}

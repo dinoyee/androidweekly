@@ -1,0 +1,175 @@
+{
+  "number": 106,
+  "date": "2014-06-15",
+  "href": "/issues/issue-106",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發技巧集錦",
+      "summary": "Dan Lew 的系列文章共五篇，分享各種 Android 開發實用技巧，能省下不少時間。",
+      "url": "http://blog.danlew.net/2014/03/30/android-tips-round-up-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 藍牙支援概觀",
+      "summary": "作者花了兩個月深入研究 Android 藍牙協定堆疊，這篇文章記錄了這段不太愉快的經歷。",
+      "url": "http://blog.moritzhaarmann.de/blog/2014/06/11/android-bluetooth/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "亮了，但還不夠亮",
+      "summary": "Alex Fu 最近開發的 Android 應用程式用了多種深淺不一的純色。他發現自己總在重複判斷顏色的亮度，於是分享了自動計算亮度的程式碼。",
+      "url": "https://medium.com/@alexfu914/bright-but-not-bright-enough-ae975dd2c7aa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者必知的 5 個函式庫",
+      "summary": "Dario Penic 每天都會用到不少開放原始碼函式庫。他精選了最喜歡的五個，也整理了可找到其他函式庫的連結。",
+      "url": "https://www.infinum.co/the-capsized-eight/articles/top-5-android-libraries-every-android-developer-should-know-about",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 應用程式終止的影響",
+      "summary": "從系統管理程序的方式到使用者的操作，有多種情況可能導致 Android 應用程式的程序終止。",
+      "url": "http://www.doubleencore.com/2014/06/effects-android-application-termination/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NXP 推出適用於 MiFare 與 NTAG 的免費 Android 開發套件",
+      "summary": "用支援 NFC 的智慧型手機取代交通票卡，引起了不少討論。Android 在 OS 4.4 KitKat 將 Host Card Emulation 納為標準功能，帶動了行動支付、門禁管制與智慧卡模擬等應用的開發。",
+      "url": "http://www.eetimes.com/author.asp?section_id=36&doc_id=1322730",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上使用 Groovy",
+      "summary": "Cédric Champeau 正將 Groovy 語言移植到 Android，目前已有長足進展。",
+      "url": "http://melix.github.io/blog/2014/06/grooid.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "等一下……深入了解 Espresso 的 Idling Resources",
+      "summary": "撰寫 UI 測試時，一大難題是如何等到非同步運算或 I/O 操作完成。本文說明如何用 Espresso 測試框架解決這個問題，也分享作者遇到的幾個陷阱。",
+      "url": "http://dev.jimdo.com/2014/05/09/wait-for-it-a-deep-dive-into-espresso-s-idling-resources",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 Dagger 實作依賴注入（第 2 篇）",
+      "summary": "系列第 2 篇中，Antonio Leiva 透過幾個簡單範例，詳解如何在 Android 應用程式中使用依賴注入。",
+      "url": "http://antonioleiva.com/dagger-android-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "設定 ActionBar 及其內部 SearchView 的主題",
+      "summary": "本文深入說明如何為預設的 SearchView 設定合適的主題屬性值。",
+      "url": "http://www.jayway.com/2014/06/02/android-theming-the-actionbar/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 版本分布",
+      "summary": "回顧歷年 Android 版本分布，分析各版本使用比例如何隨時間變化。",
+      "url": "http://robux4.blogspot.fr/2014/06/android-version-distribution.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式 UI / UX（第 4 篇）",
+      "summary": "先前 Mark Allison 改善了應用程式的 UI，用來顯示 TI SensorTag 測得的溫度與濕度。這篇則將焦點轉向 UX。",
+      "url": "http://blog.stylingandroid.com/archives/2637",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Testdroid 在實機上測試行動應用程式",
+      "summary": "Testdroid 是一系列用於開發與測試 Android、iOS 應用程式和遊戲的產品。透過 Testdroid Cloud 的 300 多台實機與自動化測試，幾分鐘內就能測試應用程式、找出錯誤，並取得詳細記錄和螢幕截圖。",
+      "url": "http://www2.testdroid.com/l/21572/2014-06-13/93hr3",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Mirego 徵 Android 開發者",
+      "summary": "Mirego 打造世界級行動解決方案，協助各行各業用科技轉型。我們正在尋找真誠、熱情的 Android 開發者，一起打造出色的產品與使用者體驗。公司供應午餐，還有啤酒時間 ;)",
+      "url": "http://life.mirego.com/en/available-positions",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深軟體工程師（Android/ 74-030414A）",
+      "summary": "全球居家自動化領導廠商 Control4 Corporation 急徵專精 Android 的資深軟體工程師，負責開發高品質的消費型手機與平板應用程式、設計並開發新功能，以及撰寫供多個團隊共用的穩健基礎程式碼。",
+      "url": "https://www.smartrecruiters.com/control4/77116180-sr-software-engineer-android-74-030414a-",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android／行動應用程式開發者",
+      "summary": "我們正在尋找有經驗的 Android 開發者，一起開發並持續改進 Android 應用程式。有 iOS 經驗者加分。應徵者須有使用網路協定與後端伺服器收發資料，以及使用動作與定位感測器 API 的開發經驗。",
+      "url": "http://cens.io/?page_id=500",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Progress Pie View",
+      "summary": "這個 Android 函式庫用圓餅圖顯示進度，外觀可高度自訂。",
+      "url": "https://github.com/FilipPudak/ProgressPieView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Emojicon",
+      "summary": "Emojicon 是 Android 函式庫，可用來實作支援 emoji 的 TextView。",
+      "url": "http://rockerhieu.com/emojicon/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Goro 2.0",
+      "summary": "Goro 是 Android 函式庫，可用佇列管理非同步工作。",
+      "url": "http://stanfy.com/blog/goro-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Parallax Pager Library",
+      "summary": "這個供 ViewPager 使用的 PageTransformer 可呈現視差效果。",
+      "url": "https://github.com/xgc1986/ParallaxPagerLibrary",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "6 月 Android 平台版本分布出爐",
+      "summary": "上個月的數據顯示，Android 4.4 在全球手機上的占比持續穩定成長。本月則大幅躍升，KitKat 已占所有裝置的 13.6%。",
+      "url": "http://www.androidpolice.com/2014/06/04/june-android-platform-distribution-numbers-released-kitkat-up-to-13-6-4-2-and-4-3-continue-to-climb/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Navigation Editor 登上 Android Tools 專案網站",
+      "summary": "Navigation Editor 是 Google 計畫明年推出的工具，目前還是早期原型，可透過圖形介面建立及檢視 Android 應用程式的結構與版面配置。Google 提早釋出這個版本，希望廣納意見，用於規劃功能與設計。",
+      "url": "http://tools.android.com/navigation-editor",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 0.6.1 發布",
+      "summary": "新版 Android Studio 改版了 New Project 精靈，新增多項 lint 檢查，也修正了許多錯誤。",
+      "url": "http://tools.android.com/recent/androidstudio061released",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "在 Facebook 上追蹤 Android Weekly",
+      "summary": "我們也會在 Facebook 分享資訊與新聞。喜歡我們嗎？來按個讚吧 :)",
+      "url": "https://www.facebook.com/androidweekly.net",
+      "sponsored": false
+    }
+  ]
+}

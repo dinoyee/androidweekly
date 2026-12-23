@@ -1,0 +1,189 @@
+{
+  "number": 572,
+  "date": "2023-05-28",
+  "href": "/issues/issue-572",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "對 Compose 動畫的喜愛開花結果",
+      "summary": "Kristen Halper 為 Jetpack Compose 動畫系列收尾，運用更複雜的動畫組合與背景著色器，讓動畫效果更細緻。",
+      "url": "https://devblogs.microsoft.com/surface-duo/jetpack-compose-animation-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 求職面試：帶回家作答的測驗速查表",
+      "summary": "Paul Blundell 說明 Android 面試中，完成常見居家測驗所需的步驟。",
+      "url": "https://blog.blundellapps.co.uk/android-job-interview-take-home-test-cheat-sheet/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報和社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫助 Android 開發者，歡迎與我們聯絡，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從零打造 Kotlin 協程框架",
+      "summary": "Omkar Tenkale 從零建立協程框架，盡量貼近官方實作，同時讓初階開發者也能理解。",
+      "url": "https://blog.kotlin-academy.com/kotlin-coroutines-animated-part-1-coroutine-hello-world-51797d8b9cd4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 教學：動畫導覽列",
+      "summary": "示範如何實作帶有流暢自訂動畫的導覽列。",
+      "url": "https://proandroiddev.com/jetpack-compose-tutorial-animated-navigation-bar-354411c679c8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 製作回應持續按壓的 Modifier",
+      "summary": "Altuğ Keçiciler 示範如何建立回應持續按壓的 Modifier，改善 Android 應用程式的使用者體驗。",
+      "url": "https://proandroiddev.com/creating-touch-held-down-modifer-with-jetpack-compose-a01081f51edf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何設計 Android 應用程式架構：深入探討設計原則",
+      "summary": "本文以 Tom Colvin 的演講《Don’t Fight The Architecture》為基礎，探討如何為應用程式設計良好的架構。",
+      "url": "https://proandroiddev.com/how-to-architect-android-apps-a-deep-dive-into-principles-not-rules-2f1eb7f26402",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用反應式 API 掌握 Android 應用程式的權限狀態",
+      "summary": "Shreyas Patil 介紹開放原始碼函式庫 PermissionFlow，它提供反應式 API，可追蹤整個 Android 應用程式的權限狀態。",
+      "url": "https://blog.shreyaspatil.dev/permissionflow-a-reactive-api-for-knowing-the-status-of-android-app-permissions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 14 的地區偏好設定",
+      "summary": "Alex Zhukovich 介紹 Android 14 新增的「地區偏好設定」畫面，使用者可在此調整多項地區偏好。",
+      "url": "https://alexzh.com/regional-preferences-in-android-14/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack WorkManager 更新小工具",
+      "summary": "在更新小工具系列的第二篇，Thomas Künneth 探討如何用 WorkManager 處理小工具更新。",
+      "url": "https://dev.to/tkuenneth/updating-widgets-with-jetpack-workmanager-g0b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 註解類別做好欄位驗證",
+      "summary": "Miguel 運用 Kotlin 的語言功能實作欄位驗證，兼顧程式碼的重用性與可讀性。",
+      "url": "https://molidevwrites.com/validate-fields-like-a-pro-with-kotlin-annotation-classes/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "設計師的工具箱",
+      "summary": "從自訂設計套件到使用 Android Studio 與 Relay，了解各項 Material 資源如何搭配運用。",
+      "url": "https://material.io/blog/designer-toolbox-figma-android-studio-relay",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 團隊主管（Jetpack Compose，阿姆斯特丹或歐盟境內遠端）",
+      "summary": "Stream 正在招募 Android 開發主管，帶領團隊開發 Feeds、Chat 與 Video SDK。數千家公司採用這些 SDK，終端使用者超過十億人。SDK 原始碼已公開於 GitHub：https://github.com/GetStream/stream-chat-android",
+      "url": "https://grnh.se/93ee51103us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "minabox",
+      "summary": "Jetpack Compose 的延遲載入容器函式庫，可在 2D 平面上按需載入並顯示項目。",
+      "url": "https://github.com/oleksandrbalan/minabox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "material-color-utilities-kmm",
+      "summary": "Material Color Utilities 的 KMM 移植版本。",
+      "url": "https://github.com/msasikanth/material-color-utilities-kmm",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "permission-flow-android",
+      "summary": "透過 Kotlin Flow API 即時掌握 Android 應用程式的權限狀態。",
+      "url": "https://github.com/PatilShreyas/permission-flow-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "programguide",
+      "summary": "適用於 Jetpack Compose 的電子節目表（EPG）函式庫。",
+      "url": "https://github.com/oleksandrbalan/programguide",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "lazytable",
+      "summary": "Jetpack Compose 的延遲載入表格函式庫，可沿水平與垂直方向顯示多列、多欄資料。",
+      "url": "https://github.com/oleksandrbalan/lazytable",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kamel",
+      "summary": "為 Compose 提供非同步媒體載入與快取功能的 Kotlin 函式庫。",
+      "url": "https://github.com/Kamel-Media/Kamel",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中使用 Google Fonts",
+      "summary": "Daniel Atitienei 示範如何在 Jetpack Compose 應用程式中使用 Google Fonts。",
+      "url": "https://www.youtube.com/watch?v=9T4ad5djSqU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Jetpack Compose 中使用 Firebase 進行身分驗證？",
+      "summary": "Alex Mamo 說明如何在 Android 上搭配 Jetpack Compose 與 Firebase Authentication，輕鬆實作電子郵件與密碼驗證。",
+      "url": "https://www.youtube.com/watch?v=2o2dlueLmkM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何測試 Room 資料庫遷移",
+      "summary": "Charfaoui Younes 示範如何使用匯出的結構描述，建立對應特定時間點的資料庫執行個體，徹底測試資料庫遷移。",
+      "url": "https://www.youtube.com/watch?v=r9YSzyUftNQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 談 Studio Bot",
+      "summary": "Tor、Romain 與 Chet 邀請 Android Studio 團隊的 Siva Velusamy 和 Sandhya Mohan，聊聊剛推出的 Studio Bot。",
+      "url": "https://www.youtube.com/watch?v=jeuAR8qMePg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 巢狀導覽圖完整指南",
+      "summary": "Philipp Lackner 完整介紹在 Jetpack Compose 中使用巢狀導覽圖所需的知識。",
+      "url": "https://www.youtube.com/watch?v=FIEnIBq7Ups",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Wear OS 設計系列",
+      "summary": "這系列影片探討設計與開發智慧手錶體驗時的挑戰，協助你打造人人都能輕鬆使用的產品。",
+      "url": "https://www.youtube.com/playlist?list=PLJ21zHI2TNh9R2nYtGH2x1xApvClcrI0k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Philipp Lackner 聊多平台開發祕訣",
+      "summary": "本集《A Touch of Multiplatform》由 Philipp Lackner 開講！他分享對當前工程師與開發者教育的看法，以及自己對 Kotlin Multiplatform 改觀的過程。",
+      "url": "https://www.youtube.com/watch?v=pgmY6XRktd8",
+      "sponsored": false
+    }
+  ]
+}

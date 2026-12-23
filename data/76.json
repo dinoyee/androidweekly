@@ -1,0 +1,133 @@
+{
+  "number": 76,
+  "date": "2013-11-10",
+  "href": "/issues/issue-76",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Storage Access Framework 的 Document Providers",
+      "summary": "DevBytes 介紹 KitKat 新增 Document Providers 的影片簡報。",
+      "url": "https://plus.google.com/106183159594179737258/posts/eEuNuYK7kjD",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Analytics 與 A/B Testing",
+      "summary": "Amazon 擴充了免費的跨平台行動服務。新推出的 Analytics 速度快、易懂且容易整合，讓顧客參與情形一目了然。A/B Testing 的支援範圍也從 Fire OS 擴及 iOS 與 Android。",
+      "url": "https://developer.amazon.com/post/TxKJA6Q6PDW4E8/Analytics-and-A-B-Testing-Mobile-Developers-Get-More-Free-Cross-Platform-Service.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "每個導覽抽屜裡都藏著 ViewDragHelper",
+      "summary": "Flavien Laurent 深入介紹 SlidingPaneLayout 的運作細節，以及搭配 ViewDragHelper 的多種用法。",
+      "url": "http://flavienlaurent.com/blog/2013/08/28/each-navigation-drawer-hides-a-viewdraghelper/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ActionBarCompat（第 5 篇）",
+      "summary": "Mark Allison 發表了 ActionBarCompat 系列的第 5 篇文章。",
+      "url": "http://blog.stylingandroid.com/archives/2096",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "連結到應用程式內的內容",
+      "summary": "Google 正與應用程式開發者及網站管理員合作，為應用程式內容建立索引，並連結對應的網站。Android 上的 Google 搜尋結果會在內容相關時顯示應用程式的深層連結。",
+      "url": "https://developers.google.com/app-indexing/?rd=1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Genymotion 搭配 Jenkins 測試 Android 應用程式",
+      "summary": "Genymotion 的 Pascal Cans 示範如何將自家模擬器與 Jenkins 整合，讓 Android 單元測試自動執行。",
+      "url": "http://blog.genymobile.com/genymotion-jenkins-android-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Fragments 建立 Android 分頁介面",
+      "summary": "本文逐步示範如何使用 Fragments，開發具有分頁介面的 Android 應用程式。",
+      "url": "http://devleader.ca/2013/11/04/fragments-tabbed-android-user-interface/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為何現在該只支援 Android 4.0 以上版本",
+      "summary": "Danny Roa 說明開發者為何應考慮讓新應用程式只支援 SDK 14 以上版本。",
+      "url": "http://dannyroa.com/2013/10/17/why-its-time-to-support-only-android-4-0-and-above/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從行動設計談使用者感受到的延遲與觸控回饋",
+      "summary": "Roman Nurik 分享他對應用程式設計與實作要點的觀察。",
+      "url": "https://medium.com/design-ux/f905a45b54dc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發技巧：留意觸控區域！",
+      "summary": "Roman Nurik 分享如何妥善處理同一個介面元素中的多個觸控點。",
+      "url": "https://plus.google.com/+RomanNurik/posts/5HDnfDCFWQe",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "想在 Android 電子報徵才嗎？職缺刊登表單已重新開放，每期每個連結收費 $35，可用 PayPal 付款。現在刊登，即可接觸 6,900 位優秀的 Android 開發者，也能為支持這份電子報感到開心。有任何問題都歡迎詢問。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Bootstrap",
+      "summary": "Android Bootstrap 函式庫提供風格近似 Twitter Bootstrap 3.0 的按鈕與表單介面元素。",
+      "url": "https://github.com/Bearded-Hen/Android-Bootstrap",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GridWichterle for Android",
+      "summary": "格線有助於開發者維持一致的設計標準。這個外掛程式會在應用程式畫面上疊加格線，方便逐像素檢查設計是否精準。",
+      "url": "https://github.com/inmite/android-grid-wichterle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rebound：Android 彈簧動畫",
+      "summary": "Rebound 是模擬彈簧動力學的 Java 函式庫。它的彈簧模型能將真實世界的物理行為帶入應用程式，做出自然的動畫效果。",
+      "url": "http://facebook.github.io/rebound/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android RobotoTextView",
+      "summary": "提供 TextView 及其所有直接與間接子類別的實作，原生支援 Roboto 字型，包括全新的 Roboto Slab。",
+      "url": "http://johnkil.github.io/Android-RobotoTextView/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Chromium",
+      "summary": "這個專案旨在讓開發者嵌入以最新版 Chromium 為基礎的元件，取代 Android 內建的 WebView。",
+      "url": "https://github.com/davisford/android-chromium",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Siminov Hybrid ORM (Android + PhoneGap)",
+      "summary": "Siminov Android Hybrid ORM 是適用於網頁與原生 Android 環境的開源物件關聯對映（ORM）方案。",
+      "url": "http://siminov.github.com/android-hybrid",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "往這走：實作有效的應用程式導覽",
+      "summary": "Jeff Gilfelt 在 Droidcon London 2013 的演講中，探討 Android 3.0 發布以來平台導覽機制的變化。",
+      "url": "http://skillsmatter.com/podcast/os-mobile-server/this-way-up-implementing-effective-app-navigation",
+      "sponsored": false
+    }
+  ]
+}

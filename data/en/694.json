@@ -1,0 +1,182 @@
+{
+  "number": 694,
+  "date": "2025-09-28",
+  "href": "/issues/issue-694",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A deep dive into Media3’s PreloadManager - Part 2",
+      "summary": "Google explains advanced Media3 PreloadManager techniques for analytics, UI fallback, and resource sharing with ExoPlayer.",
+      "url": "https://android-developers.googleblog.com/2025/09/a-deep-dive-into-media3-preloadmanager.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Misplaced Dependency Blew Up Our APK Size",
+      "summary": "Nav Singh shows how a misplaced test dependency bloated APK size and fixed it with a Gradle plugin enforcing proper dependency configuration.",
+      "url": "https://proandroiddev.com/how-a-misplaced-dependency-blew-up-our-apk-size-and-how-we-prevented-it-forever-916aa16e59ee",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring 5 Lesser-Known Compose Components",
+      "summary": "Domen Lanišnik introduces five lesser-known Jetpack Compose Material 3 components that enhance UI flexibility and usability.",
+      "url": "https://proandroiddev.com/exploring-5-lesser-known-compose-components-9a5cfd5eb354",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Golden Rule of Coroutine Exceptions",
+      "summary": "Baljeet Singh details structured concurrency and exception handling patterns in Kotlin coroutines.",
+      "url": "https://proandroiddev.com/the-golden-rule-of-coroutine-exceptions-8d4538158ab5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a modern cross-platform invoice app with Compose Multiplatform",
+      "summary": "Mike Yerou shares how to leverage Compose Multiplatform and Kotlin to create a unified cross-platform invoicing app.",
+      "url": "https://www.paleblueapps.com/rockandnull/billin-building-a-cross-platform-invoice-app-with-kotlin-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Accessing native macOS API in Compose Multiplatform - Marco Gomiero",
+      "summary": "Marco Gomiero shows how to use Kotlin/Native with JNI to access macOS APIs in Compose Multiplatform desktop apps.",
+      "url": "https://www.marcogomiero.com/posts/2025/compose-desktop-macos-api-jni/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Make everything internal",
+      "summary": "Zsolt Bertalan explains handling internal classes with Hilt and Dagger using wrapper modules and named bindings for cleaner visibility and minor performance gains.",
+      "url": "https://herrbert74.github.io/posts/make-everything-internal/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Material 3 for Compose: Floating Action Button Menu",
+      "summary": "Joe Birch demonstrates using Material 3’s FloatingActionButtonMenu in Compose to provide expandable multi-action floating buttons.",
+      "url": "https://joebirch.co/android/exploring-material-3-for-compose-floating-action-button-menu/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "analytiks",
+      "summary": "A unified Android analytics library that centralizes multiple analytics services",
+      "url": "https://github.com/aminekarimii/analytiks",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EasyAndroidPermissions",
+      "summary": "A lightweight Android library for easy runtime permission handling with Kotlin coroutines and Jetpack Compose - no more callbacks, just clean suspend functions.",
+      "url": "https://github.com/ivamsi/easyandroidpermissions",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "reactive-collections-kt",
+      "summary": "Reactive Collections is a Kotlin Multiplatform library that brings reactive programming to standard collections.",
+      "url": "https://github.com/PatilShreyas/reactive-collections-kt",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The Kotlin AI Stack",
+      "summary": "JetBrains introduces the Kotlin AI stack with Koog for agents, Junie in IDEs, and interoperability via MCP.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/09/the-kotlin-ai-stack-build-ai-agents-with-koog-code-smarter-with-junie-and-more/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform for Web Goes Beta",
+      "summary": "Compose Multiplatform for web, powered by Wasm, is now in Beta!",
+      "url": "https://blog.jetbrains.com/kotlin/2025/09/compose-multiplatform-1-9-0-compose-for-web-beta/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The Ktor roadmap and previews",
+      "summary": "JetBrains presents the Ktor 2025 roadmap with OpenAPI, Service Discovery, and multiplatform WebRTC support, and more.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/09/ktor-roadmap-2025/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing the Google Play Games Level Up program",
+      "summary": "Google launches the Play Games Level Up program with tools and guidelines to boost engagement, discovery, and cross-device gameplay.",
+      "url": "https://android-developers.googleblog.com/2025/09/introducing-google-play-games-level-up.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google and Kaggle launch AI Agents Intensive course",
+      "summary": "Google introduces a free five-day AI Agents Intensive course with Kaggle to teach developers practical AI agent development.",
+      "url": "https://blog.google/technology/developers/ai-agents-intensive/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Koin IDE Plugin 1.4.0: AI-Powered Dependency Injection Debugging",
+      "summary": "Art Krivolapov introduces Koin IDE Plugin 1.4.0 with AI-assisted debugging and improved dependency injection management for Android and Kotlin projects.",
+      "url": "https://blog.kotzilla.io/koin-ide-plugin-ai-debugging-android-kotlin-development",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Make your UI Beautiful and Adaptive on each platform",
+      "summary": "Learn about techniques to make your Compose UI adaptive to multiple platforms.",
+      "url": "https://www.youtube.com/watch?v=HD0FaoUQFMw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Optimize your app battery drain using Android Vitals wake lock metric",
+      "summary": "Google Play Console is evolving its core app vitals metrics to include battery drain signals! Excessive wake lock usage will be joining user-perceived crash and ANR rate as key signs of your app’s technical health.",
+      "url": "https://www.youtube.com/watch?v=-6mEvkLOlno",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Your First AI Agent in Kotlin",
+      "summary": "Learn how to build your first AI agent in Kotlin using Koog, JetBrains’ framework for working with LLMs.",
+      "url": "https://www.youtube.com/watch?v=TAtU7joTGaA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "🚀 Fix Critical Kotlin App Issues 5x Faster with the Kotzilla Platform",
+      "summary": "The new Kotzilla Platform release changes the game by automatically identifying your most critical issues and generating AI-ready prompts with all the context you need to fix them fast.",
+      "url": "https://www.youtube.com/watch?v=J_GnHiixxGE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introducing the Google Play Games Level Up program",
+      "summary": "Welcome to the Google Play Games Level Up program, a new way to grow on Play.",
+      "url": "https://www.youtube.com/watch?v=xy9wq-hreNE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Threads vs. Kotlin Coroutines vs. Dispatchers - The Last Video You'll Need",
+      "summary": "Philipp Lackner explains the differences between threads and coroutines in detail. You'll understand exactly what blocking code is, multithreading vs. parallelism and more.",
+      "url": "https://www.youtube.com/watch?v=0Hv5LTxAutw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Don't make this mistake when aligning Composables in Jetpack Compose",
+      "summary": "Jov Mit digs into a common mistake when aligning Composables.",
+      "url": "https://www.youtube.com/watch?v=zvW1njKZguU",
+      "sponsored": false
+    }
+  ]
+}

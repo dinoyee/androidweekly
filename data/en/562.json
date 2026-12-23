@@ -1,0 +1,245 @@
+{
+  "number": 562,
+  "date": "2023-03-19",
+  "href": "/issues/issue-562",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Locally building and pushing to Play Store using Fastlane",
+      "summary": "In this 2 posts series, Bevan Steele aims to give the simplest way possible to set up a CI/CD system for Android apps using GitHub Actions",
+      "url": "https://www.rockandnull.com/fastlane-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile game performance tips from Wildlife Studios",
+      "summary": "Wildlife Studios is a top 10 mobile game studio, and they're sharing tips for maximizing game quality and organic discoverability. In this webinar, you'll learn from the best so you can also deliver world-class player experiences!",
+      "url": "https://go.embrace.io/WBNR-Wildlife-Maximizes-Performance-Discoverability_1AndroidWeekly.html",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Privacy cheatsheet",
+      "summary": "The privacy cheat sheet is a quick reference of some of the most useful privacy APIs in Android, as well as the best practices that you should keep top of mind when you design your app",
+      "url": "https://developer.android.com/privacy/cheat-sheet",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Streamlining User Actions with the Command Pattern",
+      "summary": "Saldi Sourabh describes the Command pattern and shows how it can be put to use in Jetpack Compose.",
+      "url": "https://proandroiddev.com/streamlining-user-actions-with-the-command-pattern-a-practical-guide-72e2064b4ce7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to leverage existing Android privacy changes to increase user trust",
+      "summary": "Terence Zhang teaches about privacy best practices that can boost your app’s quality and popularity.",
+      "url": "https://medium.com/androiddevelopers/how-to-leverage-recent-android-privacy-changes-to-increase-user-trust-b3a9648b53bd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bring Your Video App to Cars",
+      "summary": "It’s easy to bring your video app to cars with Google built-in, and Ben Sagmoe shows you what's involved.",
+      "url": "https://medium.com/androiddevelopers/bring-your-video-app-to-cars-d84366a1f5e9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "WorkManager in multi-module apps",
+      "summary": "TJ details how WorkManager is set up for use in the multi-module Now in Android app.",
+      "url": "https://medium.com/androiddevelopers/workmanager-in-multi-module-apps-cb082b86068",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Android App Performance: Analyzing Bottlenecks with Perfetto",
+      "summary": "In this article, Shreyas Patil demonstrates how to identify issues using Perfetto, using a simple example.",
+      "url": "https://blog.shreyaspatil.dev/mastering-android-app-performance-analyzing-bottlenecks-with-perfetto",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to handle deeplinks using Jetpack Compose navigation",
+      "summary": "In this tutorial, Alex Styl teaches learn how to handle deep links in your Jetpack Compose app using the Jetpack Compose Navigation library",
+      "url": "https://www.composables.co/blog/deeplinks",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Organize your Views: Jetpack Compose edition",
+      "summary": "Marco Gomiero shows how he organized the codebase of MoneyFlow, a money management app written with Kotlin Multiplatform, Jetpack Compose, and Swift UI.",
+      "url": "https://www.marcogomiero.com/posts/2023/organize-view-compose-edition/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose: Switch",
+      "summary": "Alex Zhukovich shares how to create and customize the Switch component in Jetpack Compose and how to test their state is correct.",
+      "url": "https://alexzh.com/jetpack-compose-switch/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Your guide to foreground services on Android",
+      "summary": "Android foreground services are difficult to get right. Erik Hellman explains the restrictions and what you need to do to get them working properly.",
+      "url": "https://www.hellsoft.se/your-guide-to-foreground-services-on-andorid/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Kotlin’s Context Receivers",
+      "summary": "Simon Wirtz explores why Kotlin needs Context Receivers and how to use them.",
+      "url": "https://medium.com/@s1m0nw1/exploring-kotlins-context-receivers-280ca45864d0",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer (Stockholm, Sweden)",
+      "summary": "We at Bontouch have a simple but ambitious idea: to make the world’s greatest apps, and we develop products used by more than 50 million people in 196 countries. We are hiring for Stockholm & Kalmar. Join us!",
+      "url": "https://careers.bontouch.com/jobs/1460951-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Mobile Developer - Planning Center (Carlsbad, CA (remote))",
+      "summary": "We create tools to help churches organize information, coordinate events, communicate with teams, and connect with their congregation. We’re fully remote, relying on tools like GitHub, Slack, Notion, and Zoom. We value asynchronous and collaborative work. Sound like a good fit? Come join us!",
+      "url": "https://apply.workable.com/pco/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MusicApp-KMP",
+      "summary": "This is a music player app built using Compose Multiplatform UI that works on #Android, #iOS, #Desktop, and #Web platforms.",
+      "url": "https://github.com/SEAbdulbasit/MusicApp-KMP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dataclassgenerate",
+      "summary": "DataClassGenerate (or simply DCG) is a Kotlin compiler plugin that addresses an Android APK size overhead from Kotlin data classes.",
+      "url": "https://github.com/facebookincubator/dataclassgenerate",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "awesome-ktor",
+      "summary": "A curated list of awesome books, tutorials, courses, and resources for the Ktor framework ecosystem",
+      "url": "https://github.com/mjovanc/awesome-ktor",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Privacy Week for Android Developers",
+      "summary": "During the Privacy Week for Android Developers, Google is focusing on the steps that you, the developer, can take to ensure that your apps are secure and privacy-conscious.",
+      "url": "https://android-developers.googleblog.com/2023/03/privacy-week-for-android-developers.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Unlock seamless gameplay across mobile and PC with Google Play Games",
+      "summary": "Google announced they’re making cross-platform game development even easier, by continuing to simplify and improve the onboarding process for Google Play Games on PC.",
+      "url": "https://android-developers.googleblog.com/2023/03/GGDS23-google-play-games-on-PC.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play Games on PC - Start onboarding today",
+      "summary": "Enable your players to experience an immersive and seamless cross-platform gameplay.",
+      "url": "https://play.google.com/about/googleplaygames/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Key product updates from the 2023 Google for Games Developer Summit",
+      "summary": "Google has shared some exciting new tools and insights from Android and Google Play that will help developers like you build games for everyone.",
+      "url": "https://android-developers.googleblog.com/2023/03/GGDS-recap-blog.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android How to Notifications Permission",
+      "summary": "The Coding with Italians team sat down with Marcel Pinto from Google to discuss the hot topic of notification permissions and privacy on Android.",
+      "url": "https://www.youtube.com/watch?v=l1Ki9JKuMow",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Make an MVVM Dictionary App (MVVM & Jetpack Compose)",
+      "summary": "A full guide by Breens Robert to getting started with building android applications with recommended design patterns and design using MVVM.",
+      "url": "https://www.youtube.com/watch?v=Ih76ooTWw6E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TOA: Identifying And Fixing Race Conditions",
+      "summary": "In this session, Adam McNeilly digs into a race condition when marking multiple tasks as completed and looks into how we can resolve that.",
+      "url": "https://www.youtube.com/watch?v=7b9vWhGMYwI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Privacy Sandbox for Android",
+      "summary": "In this video, Alex details the latest on the Privacy Sandbox initiative on Android and their upcoming testing plans via the Developer Preview Programme and the recently launched Beta program.",
+      "url": "https://www.youtube.com/watch?v=NYu0cD8WAm4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Use Activity Result API in Jetpack Compose",
+      "summary": "Charfaoui Younes explores how to use Activity Result Contracts in Jetpack Compose, the modern toolkit for building native Android UIs.",
+      "url": "https://www.youtube.com/watch?v=mXWLpwBAnkg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How color schemes are derived",
+      "summary": "Explore how the color algorithm systematically manipulates the source color's hue and chroma to create four additional, complementary key colors, and then uses them to create a tonal palette",
+      "url": "https://www.youtube.com/watch?v=i-GN0d76e-Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose Layouts and Modifiers: Live Q&A",
+      "summary": "Join Chris Arriola, Jolanda Verhoef, Simona Stojanovic, and Andrei Shikov to get answers to the Compose Layouts and Modifier questions you may have!",
+      "url": "https://www.youtube.com/watch?v=zGP7-VvjmTQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The FULL Beginner Guide for Room in Android",
+      "summary": "Philipp Lackner teaches the ins and outs of Room and local databases on Android so you can get started implementing your own.",
+      "url": "https://www.youtube.com/watch?v=bOd3wO0uFr8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google for Games Developer Summit 2023",
+      "summary": "Hear from leaders across our Android, Google Play, Ads, YouTube, and Cloud teams on new solutions for game developers that make it easier to build high quality games, scale their business, and reach growing audiences around the world",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsIJu5QftXLRJWyR-l5jLRllL",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon Italy 2022",
+      "summary": "Playlist of all the presentations from droidcon Italy 2022",
+      "url": "https://www.youtube.com/playlist?list=PL4ebO4PmeAi6nRLcUNXlAIpFy6cY8_FUT",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "We followed thousands of Android developers to the Android dev Mastodon server. So if you are on Mastodon, say hello 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

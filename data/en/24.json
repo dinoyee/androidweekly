@@ -1,0 +1,77 @@
+{
+  "number": 24,
+  "date": "2012-04-23",
+  "href": "/issues/issue-24",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Bitmap Fonts in Android",
+      "summary": "Have you ever wanted to use BitMap fonts on Android? Maybe for a game or something else? This article explains how to implement your own SurfaceView.",
+      "url": "http://obviam.net/index.php/using-bitmap-fonts-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What API level should I target?",
+      "summary": "A great blogpost on how to set targetSdkVersion and minSdkVersion.",
+      "url": "http://simonvt.net/2012/02/07/what-api-level-should-i-target/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android C2DM - Client Login key expiration",
+      "summary": "In the upcoming weeks, some of the older Client Login authentication keys will expire. If you generated the token you’re currently using to authenticate with the C2DM servers before October 2011, it will stop working.",
+      "url": "http://android-developers.blogspot.de/2012/04/android-c2dm-client-login-key.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "31 Days of Android: Day 3 - A Java Refresher",
+      "summary": "",
+      "url": "http://chrisrisner.com/31-Days-of-Android--Day-3---A-Java-Refresher",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DataDroid",
+      "summary": "DataDroid is a library that helps you to develop Restful Android Applications.",
+      "url": "https://github.com/foxykeep/datadroid",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ViewFlow UI",
+      "summary": "The ViewFlow UI component is a horizontally scrollable ViewGroup with items populated from an Adapter. It has been recently improved and updated.",
+      "url": "https://github.com/pakerfeldt/android-viewflow",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Mock Http Server",
+      "summary": "Testing HTTP services can a pain. Fortunately Vladimir Vivien has created a mock http server to test your services.",
+      "url": "https://github.com/vladimirvivien/workbench/tree/master/android-tutorials/MockHttpServer",
+      "sponsored": false
+    },
+    {
+      "section": "Screencasts",
+      "title": "Android REST client applications",
+      "summary": "This session will present architectural considerations for developing RESTful applications on the Android platform.",
+      "url": "http://watchlaterapp.com/wEP",
+      "sponsored": false
+    },
+    {
+      "section": "Screencasts",
+      "title": "A screencast on how to master C2DM",
+      "summary": "",
+      "url": "http://watchlaterapp.com/arYY",
+      "sponsored": false
+    },
+    {
+      "section": "App of the Week",
+      "title": "Spotify",
+      "summary": "Spotify brings millions of tracks to Android. Your music is always with you.",
+      "url": "https://play.google.com/store/apps/details?id=com.spotify.mobile.android.ui&feature=search_result&hl=en",
+      "sponsored": false
+    }
+  ]
+}

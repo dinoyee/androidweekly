@@ -1,0 +1,182 @@
+{
+  "number": 206,
+  "date": "2016-05-22",
+  "href": "/issues/issue-206",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "穿戴式裝置的 Material Design",
+      "summary": "Google 為即將推出的 Wear 2.0 制定了穿戴式裝置的 Material Design 指南。",
+      "url": "http://www.google.com/design/spec-wear/material-design-for-wearables/introduction.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "FlexboxLayout 第 2 篇",
+      "summary": "Mark Allison 介紹可套用在子 View 上的版面配置屬性，說明如何控制子 View 在父層 FlexboxLayout 中的位置。",
+      "url": "https://blog.stylingandroid.com/flexboxlayout-part2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Wear 2.0 的通知有哪些改變？",
+      "summary": "Android Wear 2.0 更新了通知的視覺風格與互動方式，並新增展開式通知，讓使用者像在應用程式裡一樣，能查看更多內容、執行更多操作。",
+      "url": "https://developer.android.com/wear/preview/features/notifications.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "強化 Android Pay API",
+      "summary": "只要幾行程式碼，就能讓使用者快速順暢地結帳，有助於提高購買轉換率，並鼓勵使用者持續使用。",
+      "url": "http://android-developers.blogspot.com/2016/05/enhancing-android-pay-apis.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Awareness API",
+      "summary": "Awareness API 將 7 種位置與情境訊號整合到單一 API，讓你能開發功能強大的情境感知功能，對系統資源的影響也很小。",
+      "url": "https://developers.google.com/awareness/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "全新的 Firebase Crash Reporting",
+      "summary": "Gabriele Mariotti 簡介如何輕鬆整合 Firebase Crash Reporting，並展示實際的當機報告。",
+      "url": "https://medium.com/@gabri.mariotti/the-new-firebase-crash-reporting-fa411c6cf05b#.kywtgyl94",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "找工程師職缺，首選 Hired",
+      "summary": "工作無聊？想試試新的技術組合？Hired 上有 3500+ 家優質科技公司爭相延攬你。今天就來試試。",
+      "url": "https://hired.com/?utm_source=newsletter&utm_medium=androidweekly&utm_term=cat-tech-android&utm_campaign=q2-16&utm_location=us&utm_content=bestplace",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Yelp 幫助全球消費者找到優質在地商家。我們正在招募各種資歷的 Android 開發者，歡迎樂於為數百萬人打造愉快使用體驗、主動為產品負責的你。",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "向超過 41k 位 Android 開發者招募人才",
+      "summary": "正在為公司或專案尋找 Android 開發者嗎？在 Android Weekly 刊登職缺，就能觸及超過 41000 位開發者。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Cappuccino",
+      "summary": "讓 Espresso 更順手。再也不用自己撰寫 IdlingResource，也不用手動關閉系統動畫。",
+      "url": "https://github.com/metova/Cappuccino",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxSocialConnect-Android",
+      "summary": "有了 RxSocialConnect，在任何 Fragment 或 Activity 中，只要一次簡單的 Observable 呼叫，就能從多個社群平台取得授權權杖。",
+      "url": "https://github.com/FuckBoilerplate/RxSocialConnect-Android",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 開發人員培訓",
+      "summary": "Google Developer Certification 讓你透過開發者每天在工作中執行的典型任務，展現知識、實作能力與熟練度。",
+      "url": "https://developers.google.com/training/certification/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "提升 Google 登入的安全性與使用者體驗",
+      "summary": "Google 隨 Google Play services 8.3 推出全面改版的 Sign-In API，簡化使用者的登入流程，也讓伺服器端的身分驗證與授權更容易實作。",
+      "url": "http://android-developers.blogspot.com/2016/05/improving-security-and-user-experience.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 有哪些新功能？",
+      "summary": "Google 改善了 Play Console 的 Beta 測試功能，並推出發布前測試報告、基準指標、全新的 Play Console 應用程式等。",
+      "url": "http://android-developers.blogspot.com/2016/05/whats-new-in-google-play-at-io-2016.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Instant Apps 登場",
+      "summary": "Google 發表 Android Instant Apps，讓 Android 應用程式免安裝就能立即執行。即使尚未安裝應用程式，使用者也能輕點網址，直接在應用程式中開啟內容。",
+      "url": "http://android-developers.blogspot.com/2016/05/android-instant-apps-evolving-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Wear 2.0 開發人員預覽版",
+      "summary": "Google 發表 Android Wear 2.0，這是 Android Wear 推出兩年來最重大的更新，預計今年秋季開放給使用者。",
+      "url": "http://android-developers.blogspot.com/2016/05/android-wear-20-developer-preview.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 有哪些新功能？",
+      "summary": "介紹 Android N、虛擬實境、Android Studio 2.2 等新動態。",
+      "url": "http://android-developers.blogspot.com/2016/05/whats-new-in-android-n-release-virtual-reality-android-studio.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.2 Preview 1 開放下載",
+      "summary": "Google 公開 Android Studio 2.2 預覽版。這次重大更新包含重新編寫的版面配置設計工具、全新的約束式版面配置、Firebase 外掛程式等。",
+      "url": "http://android-developers.blogspot.com/2016/05/android-studio-22-preview-new-ui.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "當 Gradle 遇上 Kotlin",
+      "summary": "Hans Dockter 示範了用 Kotlin 撰寫 Gradle 建置指令碼的首個里程碑版本。",
+      "url": "http://blog.jetbrains.com/kotlin/2016/05/gradle-meets-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "當 Kotlin 遇上 Gradle",
+      "summary": "Gradle Script Kotlin 在 JetBrains 於舊金山舉辦的 Kotlin Night 首度登台示範，本文介紹這次發表的更多細節。",
+      "url": "http://gradle.org/blog/kotlin-meets-gradle/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play services 9.0 更新",
+      "summary": "Google 更新了 Ads、Nearby、Player Stats API 與 Video Recording API。",
+      "url": "http://android-developers.blogspot.com/2016/05/google-play-services-90-updates.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Google Play Developer Console 應用程式",
+      "summary": "從 Android 裝置即可存取 Google Play Developer Console 的資料。",
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.playconsole",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2016",
+      "summary": "收錄 Google I/O 2016 所有演講影片的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsILe6_eGvDN3GyiodoV3qNSC",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "內部函式庫的相依性管理",
+      "summary": "這集短篇節目邀請親切的 Kelly Shushter 聊聊如何管理內部函式庫的相依性。",
+      "url": "http://fragmentedpodcast.com/episodes/40/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Developer Economics 開發者調查",
+      "summary": "想知道自己和國內其他開發者在程式語言、開發工具或軟體類型上有何異同嗎？花 15 分鐘填寫 VisionMobile 的 Developer Tools Benchmarking 調查，分享工具的好用與惱人之處、你正在開發什麼、為何開發，以及你都去哪裡找做法。",
+      "url": "http://vmob.me/DE3Q16AndroidWeekly",
+      "sponsored": false
+    }
+  ]
+}

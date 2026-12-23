@@ -1,0 +1,161 @@
+{
+  "number": 78,
+  "date": "2013-11-24",
+  "href": "/issues/issue-78",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 應用程式中使用 Dagger",
+      "summary": "Jake Wharton 的簡報介紹依賴注入、Dagger 函式庫，以及如何在 Android 應用程式中用 Dagger 實作依賴注入。",
+      "url": "https://speakerdeck.com/jakewharton/android-apps-with-dagger",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我會做動畫，你也可以",
+      "summary": "Daniel Lew 在 Droidcon 2013 介紹 Android View 動畫的演講簡報。",
+      "url": "https://speakerdeck.com/dlew/i-can-animate-and-so-can-you",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何還原 ProGuard 混淆過的堆疊追蹤",
+      "summary": "在應用程式中使用 ProGuard 的 Android 開發者，可以用這個簡單的方法將混淆過的堆疊追蹤還原為可讀文字，方便除錯。",
+      "url": "http://blog.simplyadvanced.net/android-how-to-decode-proguards-obfuscated-code-from-stack-trace/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "轉場動畫（第 2 篇）",
+      "summary": "Mark Allison 延續轉場動畫系列，從基礎進一步探討如何用 Scenes 更精細地控制轉場。",
+      "url": "http://blog.stylingandroid.com/archives/2162",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 ActionBar 動起來",
+      "summary": "Flavien Laurent 深入說明如何用程式碼重現新版 Newstand 應用程式的 ActionBar 動畫。",
+      "url": "http://flavienlaurent.com/blog/2013/11/20/making-your-action-bar-not-boring/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 設定 Android CheckStyle",
+      "summary": "Kevin Tan Hong Ann 分享 Android Studio IDE 的設定技巧，讓程式碼符合 Java 與 Android 的風格規範。",
+      "url": "http://softwaredevgeek.blogspot.com/2013/11/setting-up-android-checkstyle-in.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android Studio 輕鬆測試",
+      "summary": "如果你用 Android Studio 開發、用 Gradle 建置，這份指南能帶你用幾個簡單步驟架好 JUnit 與 Robolectric 測試環境。",
+      "url": "http://www.element84.com/easy-testing-with-android-studio.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓品牌風格延伸到半透明系統介面",
+      "summary": "從 Android 4.4 起，Google 移除了應用程式執行時系統介面元素上的亮 Holo 藍，所有應用程式都會立即套用這項變更。下次改版時，你還可以用新的半透明系統列凸顯品牌風格，並用 Jeff Gilfelt 的函式庫為系統列著色。",
+      "url": "http://www.doubleencore.com/2013/11/expand-your-brand-with-translucent-system-ui/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 手機上安裝 Google Glass",
+      "summary": "針對無法取得 Glass 硬體的人，Amalan Dhananjayan 示範如何在 Android 手機上安裝 Google Glass。",
+      "url": "http://pathofacoder.com/2013/07/19/installing-google-glass-in-an-android-phone/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用新的 Transitions Framework 設定場景",
+      "summary": "這篇教學介紹新的 Transitions Framework，讓原本麻煩的動畫製作更簡單。使用 Scene.getSceneForLayout() 時要留意，它有時會將場景掛到錯誤的根節點。Dave Smith 的詳細說明見 https://code.google.com/p/android/issues/detail?id=62450",
+      "url": "http://www.doubleencore.com/2013/11/new-transitions-framework/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Wearables DevCon，3 月 5 至 7 日於舊金山舉行",
+      "summary": "Wearables DevCon 是為穿戴式運算裝置與軟體的設計者、製作者和開發者舉辦的開創性活動。領先的研究分析師預估，到了 2017 年，這類裝置的年銷量將達 4 億台。",
+      "url": "http://www.wearablesdevcon.com",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "AnDevCon，2014 年 5 月 27 至 30 日於波士頓舉行",
+      "summary": "AnDevCon 是專注於 Android 手機、平板及其他裝置應用程式開發與部署的指標性技術大會，每場都有超過 1,200 名軟體開發者與 IT 主管參加。",
+      "url": "http://www.andevcon.com",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "世界級專家的行動設計建議",
+      "summary": "13 位才華出眾、經驗豐富的設計師分享他們最值得推薦的做法。",
+      "url": "http://despreneur.com/world-class-expert-tips-for-mobile-design/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "為 Android 4.4 KitKat 設計應用程式",
+      "summary": "Adam Smith 撰文示範如何設計以 Android 4.4 為目標版本的應用程式。",
+      "url": "http://www.androidauthority.com/designing-apps-android-4-4-kitkat-315382/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "SFX Entertainment 與 Arc90 徵 Android 開發者",
+      "summary": "SFX Entertainment 與 Arc90 正在尋找 Android 開發者，一起設計並打造全新的音樂平台。你也有機會參與 iOS、網頁、設計、Clojure 服務及資料科學等工作。地點在紐約，歡迎遠端工作。請來信 brianb@arc90.com",
+      "url": "http://arc90.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Eventbrite 徵資深 Android 行動工程師",
+      "summary": "我們正在打造改變大型產業的平台與工具，並招募行動工程師開發創新的 Android 應用程式。如果你有扎實的用戶端 Java 與 Android SDK 經驗，歡迎聊聊。工作地點在加州舊金山。",
+      "url": "https://hire.jobvite.com/j?cj=okioXfwH&s=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Booking.com 徵 Android 應用程式開發者",
+      "summary": "你將負責開發、設計與維護 Booking.com 的 Android 應用程式。我們傾聽顧客需求，提供他們想要也會使用的功能。我們在充滿活力的阿姆斯特丹招募技術純熟的開發者，加入國際行動團隊，一起打造全球最佳旅遊應用程式。公司成長迅速，提供具競爭力的薪資、獎金與職涯發展機會。歡迎全球求職者，需要搬遷者可獲安遷補助與協助，順利在荷蘭工作與生活。",
+      "url": "http://www.booking.com/jobs/24242.en-us.html?sid=62f4bef905bcbadfdd1b2ee1c52d85c0;dcid=1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Movies Demo",
+      "summary": "Daniel Lew 在 Droidcon 2013 演講中使用的範例應用程式，展示設計與開發之間幾個有趣的互動。",
+      "url": "https://github.com/dlew/android-movies-demo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Responsive Android",
+      "summary": "AnDevCon 議程「Responsive Android」的示範原始碼，展示如何讓 Android 應用程式即時回應操作。",
+      "url": "https://github.com/eveliotc/responsive-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SystemBarTint",
+      "summary": "在 KitKat 的半透明模式下，這個函式庫能輕鬆為 Android 系統列加上背景色。預設背景為半透明黑色，適合內容延伸至螢幕邊緣、又需要持續顯示系統介面的畫面。",
+      "url": "https://github.com/jgilfelt/SystemBarTint",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "自動為 Nexus 裝置刷入原廠映像檔的指令稿",
+      "summary": "Ronald Ammann 分享用來自動為 Nexus 裝置刷入原廠映像檔的 Python 指令稿。目前可在 Linux 上執行，應該也很容易修改以支援其他平台。",
+      "url": "https://plus.google.com/+RonaldAmmann/posts/A7Lfxppy1aG",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Glass Development Kit",
+      "summary": "Glass Development Kit（GDK）是 Android SDK 的擴充套件，可用來開發直接在 Glass 上執行的 Glassware。",
+      "url": "https://developers.google.com/glass/develop/gdk/index",
+      "sponsored": false
+    }
+  ]
+}

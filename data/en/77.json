@@ -1,0 +1,133 @@
+{
+  "number": 77,
+  "date": "2013-11-17",
+  "href": "/issues/issue-77",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "The State of Android Emulators",
+      "summary": "A nice overview of the latest and greatest in Android emulators.",
+      "url": "http://savvyapps.com/blog/state-android-emulators/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android at Devoxx",
+      "summary": "Here are all the slides for all the Android presentations that Chet Haase and Romain Guy gave at Devoxx this week.",
+      "url": "https://plus.google.com/+RomainGuy/posts/cig97aEieaK",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Storage Access Framework",
+      "summary": "With the release of Android 4.4 KitKat, users now have a smoother way of accessing and creating files over multiple locations.",
+      "url": "http://www.doubleencore.com/2013/11/storage-access-framework/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cleaner View Casting with Generics",
+      "summary": "Kevin Coppock shares a nice technique for writing cleaner Activity code.",
+      "url": "http://android-activities.blogspot.com/2013/11/cleaner-view-casting-with-generics.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting around with Google Maps Android API v2",
+      "summary": "Cyril Mottier's slides about the new v2 Google Maps API.",
+      "url": "https://speakerdeck.com/cyrilmottier/getting-around-with-google-maps-android-api-v2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making That Google Plus Profile Screen",
+      "summary": "Antoine Merle shares details about how to recreate the profile screen from the Google+ app.",
+      "url": "http://antoine-merle.com/blog/2013/10/04/making-that-google-plus-profile-screen/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing #hashtags in android application",
+      "summary": "Hashtags have become very popular in social networking websites and apps. This example will show you how to implement hashtags in your application using Linkify.",
+      "url": "http://sourabhsoni.com/implementing-hashtags-in-android-application/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Transition Animation – Part 1",
+      "summary": "Mark Allison has started a new series about transition animations that come with Android 4.4",
+      "url": "http://blog.stylingandroid.com/archives/2143",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to use icon-fonts in Android",
+      "summary": "There is popular web-technique for creating awesome icons - generate font with custom glyphs and use single unicode character with specified typeface. This post explains how to do the same on Android.",
+      "url": "http://shomeser.blogspot.de/2013/11/how-to-use-icon-fonts-in-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "How To Change Users' Perception of Your App",
+      "summary": "Juhani Lehtimäki compares and contrasts an older widely used Android app with poor ratings, and the newer redesigned version with much better ratings.",
+      "url": "http://www.androiduipatterns.com/2013/10/how-following-android-guidelines-can.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ SFX Entertainment and Arc90",
+      "summary": "SFX Entertainment and Arc90 are looking for an Android Developer to help design and build a brand new music platform. There are opportunities to be involved in other areas of the platform as well (iOS, web, design, Clojure services, data science). Location: New York & Remote-friendly. Just write an email: brianb@arc90.com",
+      "url": "http://arc90.com",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ Busuu",
+      "summary": "Our highly-reviewed mobile apps have already been downloaded more than 20 million times so to keep our community busy learning languages on the go, we need to hire a full-time Android Engineer to join our Mobile team, continue this success, and bring the busuu. Location: London.",
+      "url": "http://www.busuu.com",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ChaseWhisplyProject",
+      "summary": "An open-source augmented reality game with Google Play Games integration.",
+      "url": "https://github.com/tvbarthel/ChaseWhisplyProject",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "clogcat",
+      "summary": "Clogcat is another coloured logcat visualizer written in node.js.",
+      "url": "https://github.com/thechriswalker/clogcat",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AStickyHeader",
+      "summary": "AStickyHeader is a simple library for adding Sticky Headers to ListView or GridView. The author claims that the usage is very simple and that it supports all kinds of Adapters.",
+      "url": "https://github.com/DWorkS/AStickyHeader",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Channels Pixar to Change Storytelling",
+      "summary": "Google dives into a new form of storytelling on their Moto X line of phones. Here's the story of how it was created.",
+      "url": "http://www.wired.com/business/2013/10/motorola-google-mouse/all/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Lego bugdroid kits",
+      "summary": "Marc Young is getting ready to assemble another batch of Lego bugdroid kids. Be sure to get in your orders while you still can.",
+      "url": "https://plus.google.com/+MarcYoungGLHTurbo/posts/11xDEgXT7gb",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "replicant - a repl for adb",
+      "summary": "replicant is an interactive shell (a REPL) for adb, the Android Debug Bridge. replicant simplifies working with adb in a number of ways: * being a repl, you're now working with adb in interactive mode * allows fixing devices and package IDs for subsequent adb commands * auto-detection of target package by project folder inspection * command history and tab-completion via rlwrap",
+      "url": "https://github.com/mttkay/replicant",
+      "sponsored": false
+    }
+  ]
+}

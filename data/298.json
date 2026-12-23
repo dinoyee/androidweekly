@@ -1,0 +1,196 @@
+{
+  "number": 298,
+  "date": "2018-02-25",
+  "href": "/issues/issue-298",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fragment 轉場",
+      "summary": "Chris Banes 在這個短篇系列中探討如何讓 Fragment 轉場更順暢。首篇先從讓轉場動起來談起。",
+      "url": "https://medium.com/google-developers/fragment-transitions-ea2726c3f36f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 ViewModel、UseCases 和 Repositories 實作 Clean Architecture（第 2 篇）",
+      "summary": "Antoni Castejón García 在第 2 篇示範如何為首篇介紹的架構撰寫單元測試。",
+      "url": "https://medium.com/@antonicg/android-clean-architecture-with-viewmodel-usecases-and-repositories-part-2-unit-testing-4683b334b327",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將工作委派給密封類別，簡化 Android 程式碼",
+      "summary": "Péter Pandula 介紹如何運用 Kotlin 的委派機制與密封類別，簡化 Intent、Bundle 或 SharedPreferences 的使用方式。",
+      "url": "https://medium.com/halcyon-mobile/simplify-your-android-code-by-delegating-to-sealed-classes-99304c509321",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 Kotlin 建立 GraphQL API",
+      "summary": "Annyce Davis 示範如何在 Kotlin 專案中實作 GraphQL，輕鬆查詢不同的資料集。",
+      "url": "http://adavis.info/2018/02/graphql-api-in-kotlin.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提高應用程式收益，每新增一位使用者都能拿獎金",
+      "summary": "除了流量收益，每有一位使用者安裝你的應用程式，你還能多拿一筆獎金！上傳新應用程式並整合我們的 SDK，就能開始賺取獎金。",
+      "url": "http://lp.startapp.com/pub_ppd-offer-dec?utm_source=newsletter&utm_medium=androidweekly&utm_campaign=androidweekly250218&channelCampId=androidweekly&source=newsletter&cmp=androidweekly250218&adg=issue-298",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 RecyclerView 到 ViewPager 的連續共用元素轉場",
+      "summary": "本文以 Android Fragment 之間的連續轉場為例，提供實作指引，示範如何從 RecyclerView 裡的圖片轉場到 ViewPager，再轉場回原圖。",
+      "url": "https://android-developers.googleblog.com/2018/02/continuous-shared-element-transitions.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實用的 ProGuard 規則範例",
+      "summary": "Wojtek Kaliciński 以中型範例應用程式說明 ProGuard 規則的實際用法。",
+      "url": "https://medium.com/google-developers/practical-proguard-rules-examples-5640a3907dc9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 的 Regex 解構安全、精簡地解析文字",
+      "summary": "Preston Garno 分享一個 Kotlin 技巧，示範如何搭配 Regex 與解構語法，進一步精簡程式碼。",
+      "url": "https://medium.com/@garnop/safe-concise-text-parsing-with-regex-destructuring-in-kotlin-b8f77ef1e30c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Gradle 建置檔重新命名",
+      "summary": "在多模組專案中，要找對 build.gradle 並不容易。Philippe Breault 分享一個小技巧，讓各模組的 build.gradle 檔名更容易辨認。",
+      "url": "http://www.developerphil.com/renaming-your-gradle-build-files/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 版 Firebase Cloud Storage 入門",
+      "summary": "Eric Decanini 說明選擇 Firebase Cloud Storage 而非其他雲端儲存服務的理由，並介紹幾種使用方式。",
+      "url": "https://www.ericdecanini.com/2018/02/17/getting-started-firebase-cloud-storage-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "再談如何整合 Android 程式碼涵蓋率報告",
+      "summary": "Rafael Toledo 更新了使用指南，說明如何搭配最新版 Gradle 與 Android Plugin 啟用 Jacoco 涵蓋率報告。",
+      "url": "https://proandroiddev.com/unified-code-coverage-for-android-revisited-44789c9b722f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Nearby Connections 2.0 將 Android Things 連上智慧型手機",
+      "summary": "拿到新的智慧家庭裝置，使用者通常會先想辦法在沒有螢幕或鍵盤的情況下，讓裝置連上無線網路。Paul Trebilcox-Ruiz 示範如何用 Nearby Connections 2.0 API 辦到。",
+      "url": "https://code.tutsplus.com/tutorials/connect-android-things-to-a-smartphone-with-nearby-connections-20--cms-28269",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android WebView 中下載圖片",
+      "summary": "Craig Russell 詳細說明如何讓使用者長按 WebView 中的圖片，即可觸發下載。",
+      "url": "https://medium.com/@trionkidnapper/android-webview-downloading-images-f0ec21ac75d2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 RoMOBOS 獨立測試 View",
+      "summary": "Ataul Munim 深入分享使用 Espresso 自動執行 UI 測試的技巧。",
+      "url": "https://medium.com/@ataulm/testing-views-in-isolation-at-romobos-d288e76fe10e",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 62k 名 Android 開發者",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Picnic 徵 Android 開發者",
+      "summary": "我們正在尋找有經驗的 Android 開發者，一起打造全球成長最快的線上超市。我們的應用程式在 Google Play 獲得 4.4 星評價。加入我們，讓它更好用！",
+      "url": "http://grnh.se/opvub61",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Scoop 徵 Android 工程師",
+      "summary": "Scoop 讓同事與鄰居輕鬆共乘。我們的應用程式採用扎實的工程原則，以及 RxJava、Retrofit 等標準工具。隨著業務快速成長，我們需要優秀的 Android 工程師一起開發新功能。",
+      "url": "https://www.takescoop.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "openauto",
+      "summary": "AndroidAuto 車載主機模擬器。",
+      "url": "https://github.com/f1xpl/openauto",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Scripto",
+      "summary": "Android 橋接工具，讓 WebView 中的 Java 與 JavaScript 能互傳訊息。",
+      "url": "https://github.com/ImangazalievM/Scripto",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxTest",
+      "summary": "RxTest 是用來測試 RxJava 的 Kotlin 函式庫。",
+      "url": "https://github.com/RubyLichtenstein/RxTest",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Light",
+      "summary": "熟悉的 Snackbar，外觀更優雅。",
+      "url": "https://github.com/TonnyL/Light",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ARCore 1.0 與 Google Lens 最新動態",
+      "summary": "Google 在 Mobile World Congress 推出 ARCore 1.0，並為開發者提供新的支援。Lens 也同步更新，逐步開放給更多人使用。",
+      "url": "https://developers.googleblog.com/2018/02/announcing-arcore-10-and-new-updates-to.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 OpenAuto 將 Raspberry Pi 變成 Android Auto 車載主機",
+      "summary": "有了 OpenAuto，只要準備螢幕、Raspberry Pi 和容量至少 8GB 的 microSD 卡，就能打造自己的 Android Auto 車載主機。",
+      "url": "https://www.xda-developers.com/openauto-raspberry-pi-android-auto-head-unit/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "At Scale：Mobius 的迴圈式 UI 架構",
+      "summary": "Ahmed Nawara 介紹 Mobius 的迴圈式 UI 架構。",
+      "url": "https://www.facebook.com/story.php?story_fbid=2025571921049235&id=1576488989290866",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "App Center 的 CI 與 CD 全覽",
+      "summary": "本集團隊訪問 Microsoft App Center 團隊的 Patrick Nikoletich。",
+      "url": "http://fragmentedpodcast.com/episodes/114/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：獨力開發 Android 應用程式",
+      "summary": "Huyen 在舊金山訪問 Winnie 的 Android 工程師 Anita Singh，聊她獨自從零打造 Winnie 應用程式的經驗。",
+      "url": "https://www.youtube.com/watch?v=VhY5jskFFXs",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Droidcon Boston 2018 完整議程出爐！",
+      "summary": "我們說過 #DroidconBos 2018 規模會很大！超過 25 位講者帶來 24 場演講、5 場工作坊、3 場主題演講及 6 場閃電短講，讓你滿載而歸！",
+      "url": "http://www.droidcon-boston.com/agenda/",
+      "sponsored": false
+    }
+  ]
+}

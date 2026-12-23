@@ -1,0 +1,182 @@
+{
+  "number": 334,
+  "date": "2018-11-04",
+  "href": "/issues/issue-334",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "View Model Creation in Android",
+      "summary": "This article by Felipe Magalhães focuses on how to create an instance of a ViewModel, some flaws of the methods provided by the library and how to improve them.",
+      "url": "https://medium.com/@felipemagalhes_92947/view-model-creation-in-android-android-architecture-components-kotlin-ce9f6b93a46b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Publishing Android Library to Bintray with Gradle + Buddy.Works",
+      "summary": "If you’re developing an Android Library you will most likely come to the point where you’ll want to distribute your package. Emerson Cloud gives you step-by-step examples of how to do this.",
+      "url": "https://medium.com/camerakit/publishing-android-library-to-bintray-with-gradle-buddy-works-dd50cbd03df5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Check out the 2019 Android Schedule!",
+      "summary": "Ready to take an Android class taught by world-renowned instructors? Save your seat today! Commuter options now available!",
+      "url": "https://www.bignerdranch.com/bootcamps/platforms/android/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Blocking threads, suspending coroutines",
+      "summary": "Roman Elizarov compares blocking threads vs suspending coroutines.",
+      "url": "https://medium.com/@elizarov/blocking-threads-suspending-coroutines-d33e11bf4761",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Replacing Reserved Kotlin Keywords With “import as”",
+      "summary": "Through some sleuthing & trial and error, Nick Galbraith discovered the magic Kotlin command for generating aliases on-the-fly: import as. Take a look at how this can be applied to your codebase.",
+      "url": "http://woogienoogie.com/2018/10/replacing-reserved-kotlin-keywords-and-reused-class-names-with-import-as/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Find An Android Job Through Vettery",
+      "summary": "Vettery specializes in developer roles and is completely free for job seekers. Interested? Submit your profile, and if accepted onto the platform, you can receive interview requests directly from top companies growing their mobile dev teams.",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building Shopify POS for Android Using MVVM",
+      "summary": "Richa Khanna describes how Shopify’s Point of Sale (POS) app uses the Model-View-ViewModel (MVVM) pattern based on Google’s App Architecture Guide.",
+      "url": "https://engineering.shopify.com/blogs/engineering/building-shopify-pos-android-using-mvvm",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Networking with Coroutines and Retrofit",
+      "summary": "In this post, Joe Birch focuses on how we can take an existing network request flow and convert it over to using coroutines instead of RxJava.",
+      "url": "https://medium.com/exploring-android/android-networking-with-coroutines-and-retrofit-a2f20dd40a83",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Stackoverflow error",
+      "summary": "Java interop is one of the best features of the Kotlin language, yet sometimes this also can cause unforeseen issues. Here Jeroen Mols explains an issue he encountered with Kotlin fields and how they worked (or rather, failed to work) with Java code.",
+      "url": "https://jeroenmols.com/blog/2018/11/01/kotlinstackoverflow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Kotlin Coroutines in your Android App",
+      "summary": "In this new codelab you'll learn how to use Kotlin Coroutines in an Android app.",
+      "url": "https://codelabs.developers.google.com/codelabs/kotlin-coroutines/#0",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 65k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Material Design Awards 2018",
+      "summary": "Each year, the Material Design Awards honor the product teams that bring Material to life. These best-in-class examples showcase the flexibility of our adaptable design system by making it uniquely their own.",
+      "url": "https://design.google/library/material-design-awards-2018/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer, Android",
+      "summary": "We are looking for an experienced Android Engineer who will help us level up the Grammarly Keyboard and its companion app to a world-class user experience. You will partner closely with the design team from the ideation stage to ultimately bring your ideas to life.",
+      "url": "https://www.grammarly.com/jobs/engineering/software-engineer-android?gh_jid=1036676",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidVeil",
+      "summary": "A library that let you implement veil skeletons and shimmer animation while your data is loading.",
+      "url": "https://github.com/skydoves/AndroidVeil",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MultiLamp",
+      "summary": "Android library to showcase/highlight the multiple views on same overlay",
+      "url": "https://github.com/ujwalthote/MultiLamp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "JustifiedTextView",
+      "summary": "JustifiedTextView is an android view that justifies the text. Gives support to older Android versions because \"setJustificationMode\" was introduced until API 26.",
+      "url": "https://github.com/amilcar-sr/JustifiedTextView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "autoplay",
+      "summary": "Gradle plugin for publishing Android artifacts to Google Play",
+      "url": "https://github.com/beworker/autoplay",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's New In Kotlin 1.3?",
+      "summary": "Todd Ginsberg's comprehensive-ish overview of new language features in Kotlin 1.3",
+      "url": "https://todd.ginsberg.com/post/kotlin-1.3-features/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.3 Released",
+      "summary": "Kotlin 1.3 Released with Coroutines, Kotlin/Native Beta, and more",
+      "url": "https://blog.jetbrains.com/kotlin/2018/10/kotlin-1-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon London 2018",
+      "summary": "All the presentation videos from droidcon London 2018",
+      "url": "https://skillsmatter.com/conferences/10301-droidcon-london-2018#skillscasts",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Summit 2018",
+      "summary": "All the session videos from Firebase Summit 2018 in Prague.",
+      "url": "https://www.youtube.com/playlist?list=PLl-K7zZEsYLnqdlmz7iFe9Lb6cRU3Nv4R",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android TDD with Kotlin",
+      "summary": "A case study by Heather Downing on using Kotlin for Android in the wild, and what it took for her team to utilize Kotlin for test-driven development successfully.",
+      "url": "https://vimeo.com/297303175",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Prefetch and Paging",
+      "summary": "In this episode, Chet and Yigit Boyar talk again with Chris Craik from the Android Toolkit team about RecyclerView prefetch and the new Paging library.",
+      "url": "https://androidbackstage.blogspot.com/2018/10/episode-101-prefetch-and-paging.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Preview Android Drawables",
+      "summary": "Nate Ebel's Two Minute Tuesday Tip: The Android drawable preview tool allows you to see what your drawables look like within Android Studio without having to run your app.",
+      "url": "https://www.youtube.com/watch?v=TlLc77kMCbU&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Droidcon San Francisco Nov 19-20",
+      "summary": "droidcon San Francisco is back! 800+ attendees, 2 days, 5 tracks & 70+ tech talks covering all the latest in Android & Kotlin. Use promo code ANDROIDWEEKLY to get a 25% discount.",
+      "url": "https://www.sf.droidcon.com/",
+      "sponsored": false
+    }
+  ]
+}

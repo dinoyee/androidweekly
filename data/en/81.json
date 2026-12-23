@@ -1,0 +1,140 @@
+{
+  "number": 81,
+  "date": "2013-12-15",
+  "href": "/issues/issue-81",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Developing Bluetooth Smart Applications for Android",
+      "summary": "Dave Smith talks about the Bluetooth Low Energy (or LE) APIs now available in the Android framework, and show you how easy it is to add some really interesting capabilities to mobile applications using this technology. Bluetooth LE was introduced to the core Android framework in 4.3, or API Level 18.",
+      "url": "https://thenewcircle.com/s/post/1553/bluetooth_smart_le_android_tutorial",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The new runtime: ART",
+      "summary": "Matthias Schaff shares part one of a small series of articles about the newest Android 4.4 Kitkat. The series is supposed to give you a deeper into the internals and changes of Kitkat from a developer/system developer perspective and it starts with the new runtime: ART",
+      "url": "https://plus.google.com/+MatthiasSchaff/posts/U1jhMAv3d7R",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava and Android: error handling",
+      "summary": "If you’re working with async processes, transparent error handling is a must for adequate user experience. This example is about calling a REST service, where error handling is particularly important: as networking is sensitive, it always requires some sort of retry, timeout and failure mechanism. RxJava is built for creating fault-tolerant apps, this tutorial will show you the basics.",
+      "url": "http://howrobotswork.wordpress.com/2013/11/18/rxjava-and-android-error-handling/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting Started With Android Testing",
+      "summary": "An in depth article describing an automated User Acceptance Testing scenario using Gradle.",
+      "url": "http://www.sage42.org/2013/11/25/getting-started-with-android-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Smart Watch App Development",
+      "summary": "A light introduction by Ketan Parmar to the various Android-based smartwatch SDKs available.",
+      "url": "http://www.kpbird.com/2013/12/smart-watch-app-development.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Smart Watch – Part 1",
+      "summary": "Mark Allison starts a new series, this time looking at developing for the I'm watch Android smart watch.",
+      "url": "http://blog.stylingandroid.com/archives/2205",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Changes to the SecretKeyFactory API in Android 4.4",
+      "summary": "Beginning with Android 4.4 KitKat, Google has made a subtle change to the behavior of SecretKeyFactory. This change may break some applications that use symmetric encryption and meet all of the some conditions.",
+      "url": "http://android-developers.blogspot.com/2013/12/changes-to-secretkeyfactory-api-in.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "New Tools to Take Your Games to the Next Level",
+      "summary": "Google released more tools to your game developer toolbox, including a new open source 2D physics library, as well as new features in Google Play game services offering, like a plug-in for Unity.",
+      "url": "http://android-developers.blogspot.com/2013/12/new-tools-to-take-your-games-to-next.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Wearables DevCon, March 5-7, San Francisco",
+      "summary": "Wearables DevCon is a groundbreaking event for designers, builders and developers of wearable computing devices and software. Leading research analysts project 400 million devices to be sold annually by 2017.",
+      "url": "http://www.wearablesdevcon.com",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Mobile Engineer @ Eventbrite",
+      "summary": "We're hiring a mobile engineer to build innovative Android apps. We're building the platform & tools that are changing a massive industry & looking for talented people to join our team. Have solid experience with client-side Java & the Android SDK? Let's talk. Location: San Francisco, CA.",
+      "url": "https://hire.jobvite.com/j?cj=okioXfwH&s=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ Jimdo",
+      "summary": "Do you love the Android platform so much that your skin is turning green? Help us building the ultimate Android experience for our users. Location: Hamburg, Germany.",
+      "url": "http://www.jimdo.com/jobs/android-hero/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Game Developer @ Social Point",
+      "summary": "As a Senior Game Developer you will build our amazing games and contribute to improve them daily. You need strong background in C++, solid understanding of 2D/3D graphics and math involved in computer graphics and previous game development experience. Location: Barcelona.",
+      "url": "http://hire.jobvite.com/j/?aj=oA1fXfwx&s=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PhoneHome",
+      "summary": "PhoneHome is a standalone library that sends logs from remote Android devices to a central server for debugging.",
+      "url": "https://github.com/nebulabsnyc/PhoneHome",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ColorArt",
+      "summary": "ColorArt is a library that uses an image to create a themed image/text display by extracting common and matching colors from a bitmap.",
+      "url": "https://github.com/MichaelEvans/ColorArt",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CustomShapeImageView",
+      "summary": "Custom shape ImageView using PorterDuffXfermode with paint shapes and SVGs",
+      "url": "https://github.com/MostafaGazar/CustomShapeImageView",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Live Android layout previews",
+      "summary": "Mirror provides live previews of Android layouts * Code layouts in Eclipse or Android Studio* * Preview on real devices with Mirror, instantly * Save time, write better code",
+      "url": "http://jimulabs.com",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Play images sanitizer",
+      "summary": "The Play images sanitizer cleans up or removes the status bar and software keys bar from your app's snapshots, so that they look good when previewed in the Play store",
+      "url": "http://android-screenshots.appspot.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "DutchAUG - Better Builds",
+      "summary": "Presentation by Christopher Orr on build automation for Android using Jenkins CI at the Dutch Android User Group meetup on 27th of June. This talks gives an overview of the Jenkins continuous integration engine and how the Android Emulator plugin that Chris wrotes enables you to build your Android projects using Jenkins.",
+      "url": "https://www.youtube.com/watch?v=xa2Lx0mcdvI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Migrating Your Apps to the New Gradle Build Process",
+      "summary": "Geoff Matrangola delivers a session at AnDevCon to describe the differences between the old and new tool set, and how to best leverage the new capabilities and architecture of Gradle.",
+      "url": "https://thenewcircle.com/s/post/1559/migrating_your_apps_to_the_new_gradle_build_process_geoff_matrangola_video",
+      "sponsored": false
+    }
+  ]
+}

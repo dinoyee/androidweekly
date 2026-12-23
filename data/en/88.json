@@ -1,0 +1,147 @@
+{
+  "number": 88,
+  "date": "2014-02-09",
+  "href": "/issues/issue-88",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 0.4.4 Released",
+      "summary": "What's included? Lots of bug fixes, Retina support on Macs, several new Lint checks and a bunch more.",
+      "url": "http://tools.android.com/recent/androidstudio044released",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Be a lazy but a productive android dev - RoboGuice",
+      "summary": "This first part of a series of blog posts by Paresh Mayani explains how to do dependency injection using the RoboJuice framework.",
+      "url": "http://www.technotalkative.com/lazy-productive-android-developer-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nested Fragment and the BackStack - Part 2",
+      "summary": "Kiran Rao continues this series and looks at possible solutions to nested fragments and FragmentManager saving it's back stack.",
+      "url": "http://curioustechizen.blogspot.com/2014/02/nested-fragment-and-backstack-part-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Around Me Tutorial",
+      "summary": "This android tutorial deals about creating an “Around me” screen for your application. “Around me” shows near places around you using your current location. There are different possibilities to retrieve the near points.",
+      "url": "http://www.michenux.net/android-around-me-tutorial-974.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Monads: Your App as a Function, Part 2",
+      "summary": "Matthias Käppler continues his series, wrapping up his intro to functional programming, and showing how it applies to Java and reactive programming using RxJava.",
+      "url": "http://mttkay.github.io/blog/2014/01/25/monads-your-app-as-a-function-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The power of TextView (Part 1): Drawables",
+      "summary": "Here's a look at TextView has the ability to render Drawables next to its text.",
+      "url": "http://antonioleiva.com/textview_power_drawables/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TextClock Version 2 – Part 6",
+      "summary": "Mark Allison continues his series, this time fixing an issue that appeared with the widget on KitKat due to internal changes in AlarmManager.",
+      "url": "http://blog.stylingandroid.com/archives/2293",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Spans, a Powerful Concept",
+      "summary": "Here's a fantastic article by Flavien Laurent about the power and versatility of rendering text via Spans.",
+      "url": "http://flavienlaurent.com/blog/2014/01/31/spans/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Updates Android Version Distribution Numbers",
+      "summary": "New Android version distribution charts are out: KitKat is up slightly, Gingerbread holding strong around 20%, the rest is mostly Jelly Bean with some Ice Cream Sandwich.",
+      "url": "http://developer.android.com/about/dashboards/index.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Upstream Messages With Google Cloud Messaging (Part 1)",
+      "summary": "Wolfram Rittmeyer shares a great tutorial about a relatively new feature in Google Cloud Messaging: upstream messaging and for user specific notifications.",
+      "url": "http://www.grokkingandroid.com/upstream_messages_with_google_cloud_messaging/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Develop Intel Architecture Optimized Android Games",
+      "summary": "This post by Intel gives you a step by step tutorial on how to optimize Intel Architecture based Android Applications with the NDK. They explain all the tools of the Intel System Studio that helps you to identify CPU or GPU bound bottlenecks and how to optimize them.",
+      "url": "http://intel.ly/N2J4Hq",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Your App, Dolby Technology",
+      "summary": "Download the Dolby Audio API to create an impressive sound experience in your app or game. The API is easy to integrate, 100% free, and the impact is immediate. The result: Optimized audio with more natural, balanced sound. Download today!",
+      "url": "http://developer.dolby.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Development Lead",
+      "summary": "Songza's music concierge makes it easy to find the right music for the right moment. We are looking to hire a lead Android engineer to join our mobile team. Help us continue to build and grow a great product that millions of people use each month.",
+      "url": "http://songza.com/page/careers/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Freelance w/Companies like Airbnb, IDEO & Life360, Anywhere",
+      "summary": "Work on special projects with great companies through Toptal. Set your weekly/hourly rate, and work from anywhere in the world as an Elite Android Developer. Apply today!",
+      "url": "http://www.toptal.com/developer/?utm_source=Android_Weekly&utm_medium=cpm%24%24%24newsletter&utm_campaign=Jobs&utm_content=aw_a&network=d",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Reservoir",
+      "summary": "Reservoir is a simple library for Android that allows you to easily serialize and persist your objects on disk using key/value pairs.",
+      "url": "https://github.com/anupcowkur/Reservoir",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-UndoBar",
+      "summary": "Android-UndoBar duplicates the undo popup as seen in the GMail app. The API is quite easy to use with a simple Builder pattern and callback.",
+      "url": "https://github.com/jenzz/Android-UndoBar",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Chromecast now open to developers with the Google Cast SDK",
+      "summary": "Back in July Google announced the developer preview of the Google Cast Software Development Kit (SDK), the underlying Chromecast technology that enables multi-screen experiences across mobile devices (phones, tablet, laptops) and large-screen displays. Now the Google Cast SDK is available for developing and publishing Google Cast-ready apps.",
+      "url": "http://googledevelopers.blogspot.com/2014/02/ready-to-cast-chromecast-now-open-to.html",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "How to get $2,000 on top of your app monetization revenue",
+      "summary": "hroughout February appnext - app monetization and distribution platform offers a cascade of bonuses to all Android developers. Learn more and claim your reward.",
+      "url": "http://appnext.com/olympic/index.html?utm_source=Android_Weekly&utm_medium=email&utm_campaign=andrweekly-9-02",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Bringing Beautiful Interactions to Android Apps",
+      "summary": "Will Bailey describes the tools used by both engineers and designers to ensure UI performance in Android, and launches the Rebound open source physics library.",
+      "url": "http://wla.tv/RBNW",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Follow Android Weekly on Twitter",
+      "summary": "We try to provide the hottest android development news for you, but unfortunately we are a weekly newsletter and some informations are a couple days old. If you want informations about events, jobpostings or other special news directly, then we would love to have you as our twitter follower.",
+      "url": "https://twitter.com/androidweekly",
+      "sponsored": false
+    }
+  ]
+}

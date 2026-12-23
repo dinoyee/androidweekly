@@ -1,0 +1,224 @@
+{
+  "number": 518,
+  "date": "2022-05-15",
+  "href": "/issues/issue-518",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing snapshot-aware data structures",
+      "summary": "Zach Klippenstein digs deeper into Compose to find out how mutableStateOf actually works.",
+      "url": "https://dev.to/zachklipp/implementing-snapshot-aware-data-structures-3pi8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Key Metrics to Monitor in the Mobile APM Guide",
+      "summary": "Discover key metrics to monitor such as launch times and crash-free sessions to ensure customer retention and happiness.",
+      "url": "https://try.instabug.com/ebook/mobile-application-monitoring-guide/?utm_source=iosdevweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q222-april&utm_content=spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose phases and optimizations",
+      "summary": "James Shvarts writes about potential optimization related to Compose phases.",
+      "url": "https://www.valueof.io/blog/compose-phases-optimizing-composition-layout-drawing",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Error hierarchies and Kotlin sealed interfaces",
+      "summary": "In a previous post, Bevan Steele covered a pretty useful feature of Kotlin: sealed classes. This time, he continues by looking at sealed interfaces.",
+      "url": "https://www.rockandnull.com/kotlin-sealed-interface/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Ultimate Guide to Android ANR Internals",
+      "summary": "Join this webinar for a deep dive into how the Android framework monitors, processes, and triggers ANRs. You'll also learn what data is collected for each type of ANR and a few different approaches for detecting ANRs in production.",
+      "url": "https://go.embrace.io/WBNR-How-the-Android-Framework-Monitors-Processes-and-Triggers-ANRs_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-5-15",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Guide To Your First Annotation Processor with KSP",
+      "summary": "Adib Faramarzi creates a KSP-based annotation processor that generates new code and files based on annotation usages.",
+      "url": "https://proandroiddev.com/the-guide-to-your-first-annotation-processor-with-ksp-and-becoming-a-kotlin-artist-4e5d13f171e6?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Destinations",
+      "summary": "In this tutorial, Roberto Orgiu teaches how to implement an effective navigation pattern with Jetpack Compose, in a way that will work with different screen sizes, from phones to tablets.",
+      "url": "https://www.raywenderlich.com/32471087-jetpack-compose-destinations",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Airbnb uses Jetpack Compose to empower devs to do their best work",
+      "summary": "How Compose enables Airbnb to create better host and guest experiences",
+      "url": "https://android-developers.googleblog.com/2022/05/airbnb-uses-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Stubbing with doAnswer vs doReturn – what's the difference?",
+      "summary": "Jarosław Michalik explains the subtle difference between Mockito/MockK's answer vs return.",
+      "url": "https://kotlintesting.com/doanswer-vs-doreturn/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Full Guide to Testing Android Applications in 2022",
+      "summary": "The goal of this article by Max Kim is to create a comprehensive guide to Android testing, which can be studied and referred to as needed.",
+      "url": "https://maxkim.eu/full-guide-to-testing-android-applications-in-2022",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What engineering leaders need to know from this year’s Google I/O",
+      "summary": "Annyce Davis shares what stood out to her in this year's Google I/O.",
+      "url": "https://adavis.info/2022/05/what-engineering-leaders-need-to-know-from-this-years-google-i-o.html?utm_source=rss&utm_medium=rss&utm_campaign=what-engineering-leaders-need-to-know-from-this-years-google-i-o",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a job post & reach over 70k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Material Icons: Sehee Lee",
+      "summary": "An interview with Senior Visual Designer leading icons and design systems for Google Fonts, Sehee Lee",
+      "url": "https://material.io/blog/material-icons-sehee-lee-interview",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer (Toronto or Vancouver)",
+      "summary": "Konrad is looking for Android developers of all experience levels to join our mobile team building native apps for the world’s most exciting companies. Our team of 200+ developers is always looking to solve challenging problems, learn, and have fun!",
+      "url": "https://grnh.se/3e62bee73us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Horologist",
+      "summary": "Horologist is a group of libraries that aim to supplement Wear OS developers with features that are commonly required by developers but not yet available.",
+      "url": "https://google.github.io/horologist/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new in Android Development Tools",
+      "summary": "Google announced an exciting set of new features available in Android Studio Dolphin Beta and Electric Eel Canary, both available for download.",
+      "url": "https://android-developers.googleblog.com/2022/05/whats-new-in-android-studio.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "New Google Play SDK Index helps you choose the right SDKs for your app",
+      "summary": "Google is taking another step to increase communication and transparency by launching Google Play SDK Index, a new public portal that lists over 100 of the most widely used commercial SDKs, and insights about each one.",
+      "url": "https://android-developers.googleblog.com/2022/05/new-google-play-sdk-index.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing Health Connect, a new API for user health data",
+      "summary": "Google announced Health Connect, a platform, and API for Android app developers. With user permission, developers can use a single set of APIs to securely access and share health and fitness data across Android devices.",
+      "url": "https://android-developers.googleblog.com/2022/05/introducing-health-connect.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new in Jetpack",
+      "summary": "Here are the highlights of recent updates in Jetpack.",
+      "url": "https://android-developers.googleblog.com/2022/05/whats-new-in-jetpack.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "13 Things to know for Android developers at Google I/O!",
+      "summary": "A list of 13 key takeaways from Google I/O for Android developers.",
+      "url": "https://android-developers.googleblog.com/2022/05/13-things-to-know-for-android-developers-at-google-io.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing Compose for Wear OS Beta!",
+      "summary": "Google has launched the Beta release of Compose for Wear OS, the modern declarative UI toolkit designed to help developers create beautiful user experiences for Wear OS.",
+      "url": "https://android-developers.googleblog.com/2022/05/announcing-compose-for-wear-os-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new in Jetpack Compose",
+      "summary": "It’s been almost a year since Jetpack Compose 1.0 was released, and Google has just announced the new upcoming features.",
+      "url": "https://android-developers.googleblog.com/2022/05/whats-new-in-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new in Google Play",
+      "summary": "At this year’s I/O, Google focused on three major ways we can help you continue growing your business on Google Play.",
+      "url": "https://android-developers.googleblog.com/2022/05/whats-new-in-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new with Android for Cars",
+      "summary": "Google introduced new updates that will make it easier for you to provide users with an even better experience in the car.",
+      "url": "https://android-developers.googleblog.com/2022/05/whats-new-with-android-for-cars.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new with Google TV & Android TV OS",
+      "summary": "Google is introducing new features and tools on Android 13 that focus on overall performance & quality, improve accessibility, and enable multitasking.",
+      "url": "https://android-developers.googleblog.com/2022/05/whats-new-with-google-tv-android-tv-os.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Now in Android - a new, open source, real-world sample app",
+      "summary": "check out the alpha version of the Now in Android app on GitHub! The app has two goals: it showcases best practices, opinionated designs, and solutions to complex real-world problems and it helps you keep up to date with the areas of Android development that interest you most.",
+      "url": "https://android-developers.googleblog.com/2022/05/now-in-android-sample-app-alpha.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase at Google I/O 2022",
+      "summary": "During Google I/O 2022, developers and enthusiasts came together to share the latest updates in Firebase",
+      "url": "https://www.youtube.com/playlist?list=PLl-K7zZEsYLnafsAWcibAE41SQz2Wmva-",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Return and Throw with the Elvis Operator",
+      "summary": "Seb explains why the Elvis operator is named after the famous singer, and how you can use `?:` in Kotlin to return or throw.",
+      "url": "https://www.youtube.com/watch?v=L8aFK7QrbA8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "I/O with the Italians!",
+      "summary": "The Coding Italians had Sasa Sekulic with them as they watched and commented on the Google I/O 2022 keynote.",
+      "url": "https://www.youtube.com/watch?v=MoJiPrjkIZ0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Material Design at Google I/O 2022",
+      "summary": "Explore updates in Material Design introduced at I/O 2022, where the focus is on accessibility and personalization",
+      "url": "https://www.youtube.com/playlist?list=PLsoLz-E4Os4VCY9T9tvanE5Tf9EGbHBtz",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android and Play at Google I/O 2022",
+      "summary": "Android and Google Play experts came together to share the latest tools, updates, and best practices for developers during Google I/O 2022",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc_gLZhqjTRn0vGssFiP_4Kb",
+      "sponsored": false
+    }
+  ]
+}

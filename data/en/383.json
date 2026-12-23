@@ -1,0 +1,175 @@
+{
+  "number": 383,
+  "date": "2019-10-13",
+  "href": "/issues/issue-383",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Drawing Bezier Curves like in Google Material Rally",
+      "summary": "Chan Myae Aung writes about the basic idea of a Bezier curve, what Android provides for it and how we can implement it by taking advantage of Canvas API.",
+      "url": "https://proandroiddev.com/drawing-bezier-curve-like-in-google-material-rally-e2b38053038c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dependency Inversion on Android Theming",
+      "summary": "Nice interpretation of dependency inversion on resource files. Very helpful if you need to theme your app.",
+      "url": "https://jorgecastillo.dev/dependency-inversion-on-android-theming",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tired of job applications? 🙄",
+      "summary": "So are we 😜. Join Hired, the #1 career marketplace for Android Engineers where companies apply to you, not the other way around. Get salary details and equity upfront, before the interview. Choose the tech stack. Plus, no more applications.",
+      "url": "http://hired.com/join?utm_source=sponsor&utm_medium=cpc&utm_campaign=(b2c)(r-swe)(q3-19-android-weekly)&utm_content=job-apps",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AndroidX: Security library",
+      "summary": "Scott Alexander-Bown takes a look at the first Android-specific security library that’s part of AndroidX.",
+      "url": "https://scottyab.com/2019/10/androidx-security-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Media Store access using openFile() on Android 10",
+      "summary": "As of Android 10, things have changed slightly with how we access files that are contained outside of our application. Joe Birch describes how this change of behavior has come from the concept of scoped storage – which aims to improve the privacy of user files.",
+      "url": "https://joebirch.co/2019/10/09/media-store-access-using-openfile-on-android-10/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Firebase ML Kit: AutoML Vision Edge",
+      "summary": "In this blog post Nikit Bhandari builds an app called SeeFood, the app sees food and tells you what food item it is using Firebase ML Kit and a custom model.",
+      "url": "https://proandroiddev.com/firebase-ml-kit-automl-vision-edge-62416d4575cc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using FirebaseMLKit with CameraX",
+      "summary": "ML Kit makes face detection super simple, and CameraX’s analysis step makes it easy to feed images to the face detector. Andrew Marshall shows how to combine the two to detect the contours of a person’s face!",
+      "url": "https://www.bignerdranch.com/blog/using-firebasemlkit-with-camerax/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Enum Recipes",
+      "summary": "In this post, Artur Dryomov shares some tips, tricks & recipes for enums that will improve the readability of your code.",
+      "url": "https://arturdryomov.online/posts/kotlin-enum-recipes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What the Formula? Managing state on Android",
+      "summary": "Laimonas Turauskas introduces Formula — an open-source state management library built in Kotlin.",
+      "url": "https://tech.instacart.com/what-the-formula-managing-state-on-android-f5569ce09274",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 Optimization: Enum Ordinals and Names",
+      "summary": "This post is part of Jake Wharton's series on D8 and R8, Android’s new dexer and optimizer. In this article, he looks at how enums are optimized by R8.",
+      "url": "https://jakewharton.com/r8-optimization-enum-ordinals-and-names/?utm_source=share&utm_medium=ios_app&utm_name=iossmf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Server as a function with Kotlin",
+      "summary": "In the Kotlin world, the most prominent implementation of the \"server as a function\" concept is http4k, which the maintainers describe as an \"HTTP toolset written in Kotlin with a focus on creating simple, testable APIs\". Simon Wirtz describes how it works.",
+      "url": "https://kotlinexpertise.com/kotlin-http4k/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "At Lenny, we're bringing ultra flexible, personalised insurance cover to people when they need it. Starting with hourly car cover. As our first Android Engineer, you will have the opportunity to build our Android app from the ground up, helping to define both the tech stack and target architecture.",
+      "url": "https://lenny.app/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Sr. Software Engineer - Android Voice & Video SDKs",
+      "summary": "Twilio is growing rapidly and seeking a Sr. Software Engineer for the Voice and Video SDKs team, which enables developers to build rich WebRTC-based media experiences. The SDKs you build will have the audience of 2M+ developers building with Twilio.",
+      "url": "https://grnh.se/0001d49b1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kaspresso",
+      "summary": "Kaspresso is a UiTest framework based on Espresso, UIAutomator and Kakao and helps you to write right and no-pain ui tests.",
+      "url": "https://github.com/KasperskyLab/Kaspresso",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "hypershard-android",
+      "summary": "A fast and easy CLI tool that leverages AST (Abstract Syntax Tree) to parse test files for the purposes of test collection.",
+      "url": "https://github.com/dropbox/hypershard-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "formula",
+      "summary": "A functional reactive framework for managing state and side effects based on RxJava.",
+      "url": "https://github.com/instacart/formula",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "spotless",
+      "summary": "Keep your code spotless. Spotless can format using .",
+      "url": "https://github.com/diffplug/spotless",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "http4k",
+      "summary": "http4k is a lightweight but fully-featured HTTP toolkit written in pure Kotlin that enables the serving and consuming of HTTP services in a functional and consistent way. http4k applications are just Kotlin functions which can be mounted into a running backend.",
+      "url": "https://github.com/http4k/http4k",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AR-Toolbox",
+      "summary": "An open-source ARCore & Sceneform playground app",
+      "url": "https://github.com/SimonMarquis/AR-Toolbox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Dagger2 Shaded",
+      "summary": "In case you want to migrate your app to Dagger 2 - but it's too huge to do it all in once. Dagger 2 Shaded is a wrapper around Dagger 2 with the Maven Shade Plugin so we can have Dagger 1 and Dagger 2 living together.",
+      "url": "https://github.com/blinkist/dagger2-shaded",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "insetter",
+      "summary": "Insetter is a library to help apps handle WindowInsets more easily",
+      "url": "https://github.com/chrisbanes/insetter",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Gradle Incremental Annotation Processing",
+      "summary": "Many popular annotation processors support incremental annotation processing. Check this table to see if the annotation processors you use supports incremental processing.",
+      "url": "https://docs.gradle.org/nightly/userguide/java_plugin.html#state_of_support_in_popular_annotation_processors",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin/Everywhere Buenos Aires",
+      "summary": "Videos of the presentations from Kotlin/Everywhere Buenos Aires",
+      "url": "https://www.youtube.com/playlist?list=PLCDIutLaQECNAam6ZfjWkV67RuUIbYt14",
+      "sponsored": false
+    }
+  ]
+}

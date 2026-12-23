@@ -1,0 +1,266 @@
+{
+  "number": 743,
+  "date": "2026-09-06",
+  "href": "/issues/issue-743",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android's Restore Credentials API, Explained From Zero",
+      "summary": "Luca Fioravanti explains how Restore Credentials uses WebAuthn resident keys to sign users in on new devices automatically.",
+      "url": "https://medium.com/@lucf15/androids-restore-credentials-api-explained-from-zero-549fbbee35ae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using the new Google Gen AI SDK for Kotlin",
+      "summary": "John O'Reilly demonstrates swapping Google's new Gen AI Kotlin SDK into a coroutine-based Gemini video-analysis tool.",
+      "url": "https://johnoreilly.dev/posts/genai-kotlin-sdk/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "On-Device Image Generation on Android: Systems Engineering for Edge Generative AI",
+      "summary": "Oğuzhan Aslan examines systems-engineering challenges for deploying on-device diffusion image generation on Android hardware.",
+      "url": "https://proandroiddev.com/on-device-image-generation-on-android-systems-engineering-for-edge-generative-ai-f4d0cd4bb649?sharedUserId=oguzhanaslann",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I Use Gemini Every Day as an Android Developer - Here Are My Favorite Tips and Tricks",
+      "summary": "Akshay Nandwana shares daily workflows using Gemini in Android Studio for coding, debugging, and prototyping.",
+      "url": "https://proandroiddev.com/i-use-gemini-every-day-as-an-android-developer-here-are-my-favorite-tips-and-tricks-36873af64514",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why is form state management in Jetpack Compose still this painful?",
+      "summary": "Wassim Beltaief explains Formidable, a KSP-powered form engine generating typed Compose form controllers at compile time.",
+      "url": "https://medium.com/@wassim_ltaief/why-is-form-state-management-in-jetpack-compose-still-this-painful-098c8d59f29a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "From Permissions to Sessions: Rethinking Location Access in Android 17",
+      "summary": "Nav Singh walks through implementing Android 17's new session-based Location Button in Jetpack Compose apps.",
+      "url": "https://medium.com/proandroiddev/from-permissions-to-sessions-rethinking-location-access-in-android-17-5a13124b777d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "My Journey Making Compose Multiplatform Work on tvOS, and What I Learned",
+      "summary": "Sajid Ali walks through porting Compose Multiplatform's Gradle plugin and runtime modules to support tvOS targets.",
+      "url": "https://dev.to/sajidalidev/my-journey-making-compose-multiplatform-work-on-tvos-and-what-i-learned-1mo3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Emulator control for adaptive app development",
+      "summary": "Rob Orgiu demonstrates using adb emu terminal commands to fold, rotate, and resize emulators for adaptive testing.",
+      "url": "http://android-developers.googleblog.com/2026/08/emulator-adaptive.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Running golf swing analysis on an Android device with a fine-tuned Gemma 4 model",
+      "summary": "John O'Reilly explains fine-tuning Gemma 4 with LoRA for on-device golf swing analysis on Android.",
+      "url": "https://johnoreilly.dev/posts/formai-gemma4-ondevice/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Designing Android's missing WorkManager test rule",
+      "summary": "Segun Famisa builds a reusable JUnit rule that simplifies WorkManager test setup and constraint handling.",
+      "url": "https://segunfamisa.com/posts/androids-missing-work-manager-test-rule",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animating between numbers in Jetpack Compose",
+      "summary": "Joe Birch demonstrates animating numeric values in Jetpack Compose with animateFloatAsState, consistent formatting, and accessibility handling.",
+      "url": "https://joebirch.co/android/animating-between-numbers-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Multiplatform Is a Business Decision, Not a Technical One",
+      "summary": "Justin Mancinelli argues Compose Multiplatform now makes cross-platform a strategic, low-risk choice over Flutter for engineering leaders.",
+      "url": "https://touchlab.co/compose-multiplatform-business-decision",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dealing with sensitive permissions on Android",
+      "summary": "Thomas Künneth examines how Google Play's sensitive-permission policies collide with developer freedom and digital sovereignty.",
+      "url": "https://dev.to/tkuenneth/dealing-with-sensitive-permissions-on-android-3icg",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building an iOS-Style Bottom Sheet Stack with Navigation 3 SceneStrategy",
+      "summary": "Tetiana Synytsyna builds an iOS-style layered bottom sheet stack using Navigation 3's SceneStrategy in Jetpack Compose.",
+      "url": "https://proandroiddev.com/building-an-ios-style-bottom-sheet-stack-with-navigation-3-scenestrategy-8d20f83b9d4d",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-room-inspector",
+      "summary": "A Jetpack Compose overlay for browsing, querying, and exporting Room/SQLite database contents directly on-device.",
+      "url": "https://github.com/zakayothuku/compose-room-inspector",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-recomposition-highlighter",
+      "summary": "A zero-overhead Compose library that visualizes recomposition frequency with on-device heatmap overlays and audit reports.",
+      "url": "https://github.com/zakayothuku/compose-recomposition-highlighter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-chaos-proxy",
+      "summary": "An OkHttp interceptor with a Jetpack Compose overlay for injecting on-device network latency, errors, and timeouts.",
+      "url": "https://github.com/zakayothuku/compose-chaos-proxy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "web3-chucker",
+      "summary": "An OkHttp interceptor and Compose debug overlay for inspecting JSON-RPC calls in Android Web3 apps.",
+      "url": "https://github.com/zakayothuku/web3-chucker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kmp-live-activities",
+      "summary": "A Kotlin Multiplatform library unifying iOS Live Activities and Android 16 Live Updates behind one API.",
+      "url": "https://github.com/HazemAfaneh/kmp-live-activities",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Formidable",
+      "summary": "A headless, schema-driven form engine for Kotlin Multiplatform with type-safe generated controllers and built-in validation.",
+      "url": "https://github.com/WassimBeltaief/Formidable/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-psi-mcp",
+      "summary": "An Android Studio/IntelliJ plugin exposing Kotlin PSI semantic code analysis to AI assistants via MCP.",
+      "url": "https://github.com/mercari/kotlin-psi-mcp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-tvos",
+      "summary": "A Gradle plugin that adds Apple tvOS target support to Compose Multiplatform projects via dependency resolution tricks.",
+      "url": "https://github.com/sajidalidev/compose-tvos",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Toolchain 0.12: Multiplatform Library Publishing, Wasm Apps, and More",
+      "summary": "JetBrains releases Kotlin Toolchain 0.12 with multiplatform library publishing, Wasm app support, and Compose Hot Reload from the CLI.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/09/kotlin-toolchain-0-12-multiplatform-library-publishing-wasm-apps-and-more/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Leverage Android skills and Gemma 4 in Android Studio Quail 4",
+      "summary": "Google ships Android Studio Quail 4 stable, adding bundled Android skills and native offline Gemma 4 integration.",
+      "url": "http://android-developers.googleblog.com/2026/09/leverage-gemma-4-android-studio-quail.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Practical Filament - Reshape your UI!",
+      "summary": "Nicole Terc demonstrates using Filament's rendering engine to build particle and material-based UI effects in Compose Multiplatform.",
+      "url": "https://www.youtube.com/watch?v=J4lM9TnlPxk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The EASIEST Way to Optimize Your Android App's Performance",
+      "summary": "Philipp Lackner demonstrates a simple way to optimize Android app performance without digging through complex traces.",
+      "url": "https://www.youtube.com/watch?v=uumygHn6B7c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "No spoilers, Sherlock! Building a book Q&A using on-device AI - Code, Commit, Deploy, Repeat (S2E2)",
+      "summary": "Firebase's Marina and Peter continue building a spoiler-free book Q&A app using on-device AI and Firestore.",
+      "url": "https://www.youtube.com/watch?v=okWxmd_Ws2A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How google.com/search builds on Kotlin coroutines for highly scalable, streaming, concurrent servers",
+      "summary": "Kotlin by JetBrains explains how Google Search uses server-side Kotlin coroutines for scalable, low-latency streaming results.",
+      "url": "https://www.youtube.com/watch?v=6D1yV5o4CWo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Analysis API in Practice: Semantic Smarts for Code Migrations",
+      "summary": "Idan Nakav demonstrates using Kotlin's Analysis API to make code migrations semantically safe, not just syntactic.",
+      "url": "https://www.youtube.com/watch?v=OvOzW12BtPo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Why Is My IntelliJ So Slow? ...And What Does Your Code Have to Do With It",
+      "summary": "Anna Kozlova explains how everyday Kotlin code style choices can quietly degrade IntelliJ IDE performance.",
+      "url": "https://www.youtube.com/watch?v=dk0BvjX9Rvo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new: Android Studio Quail releases",
+      "summary": "Android Developers previews new Android Studio Quail features: native LeakCanary profiling, Gemini-assisted crash fixes, and bundled Skills.",
+      "url": "https://www.youtube.com/watch?v=lKqh34XT7Q8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "New Android Studio Rabbit, MCP for Compose Multiplatform & More - Mobile Dev News Sep 2026",
+      "summary": "Philipp Lackner covers Android Studio Canary Rabbit's Play test track changes and new Compose Multiplatform MCP updates.",
+      "url": "https://www.youtube.com/watch?v=3vavMmZfSms",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Expedited Shipping: Accelerating iOS Development with KMP at Amazon",
+      "summary": "Jessalyn Wang shows how Amazon Delivery scales Kotlin Multiplatform and iOS using the App Platform framework.",
+      "url": "https://www.youtube.com/watch?v=DKE_aNl-2HU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "PUBG MOBILE built a more connected player world with Level Up program",
+      "summary": "Android Developers shows how PUBG MOBILE used the Google Play Games Level Up program to boost player retention.",
+      "url": "https://www.youtube.com/watch?v=LRtmjH86d-s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KotlinLLM: Leveraging AI for Runtime Logic Delegation in Kotlin",
+      "summary": "Stanislav Sandler demonstrates KotlinLLM, a research project exploring how LLMs can power new Kotlin language features.",
+      "url": "https://www.youtube.com/watch?v=tmPZajBUsKg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "gRPC, Made for Kotlin - Alexander Sysoev",
+      "summary": "Alexander Sysoev demonstrates kotlinx-rpc's Kotlin-first gRPC support, covering Native/iOS targets, compiler plugin tooling, and code generation.",
+      "url": "https://www.youtube.com/watch?v=RqbTeZXgkdQ",
+      "sponsored": false
+    }
+  ]
+}

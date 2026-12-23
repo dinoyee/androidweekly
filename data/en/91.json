@@ -1,0 +1,105 @@
+{
+  "number": 91,
+  "date": "2014-03-02",
+  "href": "/issues/issue-91",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Protip: Use textAllCaps on API14 via AppCompat",
+      "summary": "Michael Barany shares a tip about supporting textAllCaps attributes via the AppCompat library",
+      "url": "https://plus.google.com/+MichaelBarany/posts/XomDmWkcwf8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rest interaction in Android",
+      "summary": "Here are Federico Paolinelli's thoughts on interacting with REST services based on his presentation at Droidcon Italy.",
+      "url": "http://mytechaddiction.blogspot.com/2014/02/rest-interaction-in-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Slides: Functional Reactive Programming on Android",
+      "summary": "Yaroslav Heriatovych presents a thorough look at FRP in Android development with lots of examples for both services calls and UI interactions.",
+      "url": "http://slid.es/yaroslavheriatovych/frponandroid/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Integration Testing against REST APIs",
+      "summary": "Here's a great look at options for doing integration testing against backend services in Android apps.",
+      "url": "http://www.mdswanson.com/blog/2014/02/24/integration-testing-rest-apis-for-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Protip: Padding and scroll indicators for scrollable containers",
+      "summary": "One of the common issues with UI fit-and-finish that Roman Nurik and the rest of the DevRel team come across is improper padding and scroll indicators for padded scroll containers like ListViews, GridViews, and ScrollViews.",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/LpAA7q4jw9M",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio vs. Eclipse: What You Need To Know",
+      "summary": "Rex St. John wrote this guide to cover the basics of what you need to know before migrating your Eclipse projects over the Android Studio.",
+      "url": "http://www.airpair.com/android/android-studio-vs-eclipse",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Polish Your Java Skills & Land Your Dream Job",
+      "summary": "Study the Java & Android tutorials on Treehouse and make better apps. No coding skills? Learn from scratch and code that app idea you had. Start Learning For Free!",
+      "url": "http://teamtreehouse.com/join/now?utm_source=android-weekly&cid=1682",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Sample Codes for Video 3D on Android",
+      "summary": "In Android, it is very easy to create an app that can play video clips; it is also easy to create a game app with 3D graphic surface. But it is not straightforward to create an app that can play video on a 3D graphic object. This article describes an app Mark Liu created with the goal of meeting this challenge. The app plays a video rendering on the 3D surface and lets the user play with the video surface interactively.",
+      "url": "http://intel.ly/1fgaik6",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer @ Uber",
+      "summary": "Uber is building an Android solution from the ground up and needs your crazy good skills. Own new features from day one, experiment with brand new functionality, and contribute to the design process while reaching millions of users across the globe.",
+      "url": "https://www.uber.com/jobs/4801",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Double Espresso",
+      "summary": "A pure Gradle port of the Espresso testing utility for Android by Jake Wharton",
+      "url": "https://github.com/JakeWharton/double-espresso",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TypedPreferences",
+      "summary": "This library for Android provides classes which allow to store and retrieve settings from the preferences.",
+      "url": "https://github.com/johnjohndoe/TypedPreferences",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FreeFlow",
+      "summary": "A layout engine for Android that decouples layouts from the View containers that manage scrolling and view recycling. FreeFlow makes it really easy to create custom layouts and beautiful transition animations as data and layouts change",
+      "url": "https://github.com/Comcast/FreeFlow",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Glide",
+      "summary": "Glide is fast and efficient image loading library for Android that wraps image downloading, resizing, memory and disk caching, and bitmap recycling into one simple and easy to use interface. By default, Glide includes an implementation for fetching images over http based on Google's Volley project for fast, parallelized network operations on Android.",
+      "url": "https://github.com/bumptech/glide",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-ReactiveLocation",
+      "summary": "Small library that wraps Google Play Service API in brilliant RxJava Observables reducing boilerplate to minimum.",
+      "url": "https://github.com/mcharmas/Android-ReactiveLocation",
+      "sponsored": false
+    }
+  ]
+}

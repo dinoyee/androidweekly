@@ -1,0 +1,175 @@
+{
+  "number": 499,
+  "date": "2022-01-02",
+  "href": "/issues/issue-499",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "SplashScreen Compat: consistent splash screens",
+      "summary": "If you have to have a splash (it isn't required), the new SplashScreen Compat API solves for a consistent look across OS versions. Bevan Steele explains how to use this new API.",
+      "url": "https://www.rockandnull.com/splash-screen-android-example/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Desktop gradients and Skia shaders",
+      "summary": "Kirill Grouchnikov takes a look at Compose Desktop gradients and Skia shaders.",
+      "url": "https://www.pushing-pixels.org/2021/12/29/compose-desktop-gradients-and-skia-shaders.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bluetooth LE for modern Android Development - Part 3",
+      "summary": "In this third post, Erik Hellman looks at the APIs for connecting and communicating with BLE peripherals.",
+      "url": "https://www.hellsoft.se/bluetooth-le-for-modern-android-development-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "WorkManager multi-process for libraries",
+      "summary": "Pierre-Yves Ricau describes how Leakcanary leverages WorkManager multi-process.",
+      "url": "https://py.hashnode.dev/workmanager-multi-process-for-libraries",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Swipe to Dismiss — Jetpack Compose",
+      "summary": "Pankaj Rai demonstrates that implementing swipe to dismiss with Jetpack Compose it’s just a matter of calling a single composable.",
+      "url": "https://proandroiddev.com/swipe-to-dismiss-jetpack-compose-f874c65cfd95",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Conditionals, An Easier Design Decision But A Poor Choice",
+      "summary": "If you want to understand why to replace conditionals with polymorphism, how it is beneficial, and how you as a developer can leverage it to write better code then dive in with Abhishek Saxena.",
+      "url": "https://proandroiddev.com/conditionals-an-easier-design-decision-but-a-poor-choice-16a8d65c9de1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Issues with Kotlin Multiplatform and Xcode",
+      "summary": "Marco Gomiero describes how to fix the \"Unable to locate a Java Runtime\" error on Xcode with Kotlin Multiplatform",
+      "url": "https://www.marcogomiero.com/posts/2021/kmp-no-java-runtime-error-xcode/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building Android Platform Teams",
+      "summary": "In this article, Mohit Sarveiya shares the purpose of a platform team, the responsibilities, and how to build one. He shares his experiences working on platform teams and the challenges you’ll encounter.",
+      "url": "https://codingwithmohit.com/android/building-android-platform-teams/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software Engineer",
+      "summary": "We are Scruff & Jack'd, two of the world's largest LGBTQ+ dating apps on Android. We are hiring experienced Android developers to help us build the next-generation version of Scruff and Jack’d. We're looking to hire experienced engineers from South America, North America, and Europe.",
+      "url": "https://jobs.smartrecruiters.com/PerryStreetSoftware/743999769227537-remote-android-software-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Lead Android Developer",
+      "summary": "“You do remarkable things and solve tough problems where many others have failed before. Robots and Pencils is looking for Android Developers with 7+ years experience who are driven to be pioneers and leaders. If this is you -- we want to hear from you!”",
+      "url": "https://smrtr.io/7qQ7c",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer (Android)",
+      "summary": "Driver is dedicated to making life-saving driving technology available to everyone. We’re leveraging the power of computer vision and big data analysis to make collision alerts and driver assistance features available on common mobile devices.",
+      "url": "https://driverdashcam.com/careers/#jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "You’ll work on all parts of the Android app and make outdoor adventures easily accessible to our users. You’ll develop diverse features for navigation, routing, social interaction and content visualization that will make your work challenging and fun. Ready for your next adventure?",
+      "url": "https://www.komoot.de/jobs/EBFDAAA6FF/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeActionMenu",
+      "summary": "An easy to use action/overflow menu for Jetpack Compose",
+      "url": "https://github.com/jacobras/ComposeActionMenu",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Writing Amazing Tech Specs!",
+      "summary": "Onyx Mueller's talk about \"Writing Amazing Tech Specs!\"",
+      "url": "https://www.youtube.com/watch?v=1HeOX-0O8jk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building IncentiveTimer with Florian Walther",
+      "summary": "Watch Florian Walther build IncentiveTimer, a gamified Pomodoro app in this playlist.",
+      "url": "https://www.youtube.com/playlist?list=PL45wnq8vDsJJaIDBvnzT5pQjceENvwe9s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Hilt Dependency Injection Android Tutorial",
+      "summary": "Bhavna Thacker covers step by step approach of adding Hilt to your existing Kotlin Android project with MVVM architecture",
+      "url": "https://www.youtube.com/watch?v=-nNExkXWGyc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to use inline class in Kotlin to achieve type safety?",
+      "summary": "In this video, you will learn how to use the Kotlin language inline class (a.k.a value class) to achieve a maintainable type-safe API.",
+      "url": "https://www.youtube.com/watch?v=uwGPfe04gh0",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Bye 2021, Long Live 2022",
+      "summary": "Raul Hernandez Lopez's wrap up for the year 2021",
+      "url": "https://raul-h82.medium.com/bye-2021-long-live-2022-49fad78b6360",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "2021 dual-screen year in review",
+      "summary": "Microsoft's wrap-up for all things dual-screen in 2021.",
+      "url": "https://devblogs.microsoft.com/surface-duo/2021-year-in-review/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Wrap-up 2021",
+      "summary": "Márton Braun's wrap-up for 2021",
+      "url": "https://zsmb.co/wrap-up-2021/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Year in Review (2021)",
+      "summary": "Dan Lew's wrap-up for 2021",
+      "url": "https://blog.danlew.net/2021/12/31/year-in-review-2021/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "About 2021",
+      "summary": "Magda Miu wraps up all she worked on in 2021",
+      "url": "https://magdamiu.com/2021/12/31/about-2021/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Kotlin 2021 - Wrapped Up!",
+      "summary": "In this end-of-the-year special, Sebastian covers the most interesting Kotlin-related developments of 2021!",
+      "url": "https://www.youtube.com/watch?v=wYoo4dkwZwM",
+      "sponsored": false
+    }
+  ]
+}

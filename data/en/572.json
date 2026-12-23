@@ -1,0 +1,189 @@
+{
+  "number": 572,
+  "date": "2023-05-28",
+  "href": "/issues/issue-572",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Blossoming love for Compose animation",
+      "summary": "Kristen Halper finishes the blog series on animations in Jetpack Compose, polishing up the implementation with some more complex animation combos and background shaders.",
+      "url": "https://devblogs.microsoft.com/surface-duo/jetpack-compose-animation-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Job Interview – Take-Home Test Cheat Sheet",
+      "summary": "Paul Blundell explains the steps needed in a typical Android take-home test given as part of the interview process.",
+      "url": "https://blog.blundellapps.co.uk/android-job-interview-take-home-test-cheat-sheet/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building Kotlin Coroutine Framework from scratch",
+      "summary": "Omkar Tenkale builds the coroutine framework from scratch, closely emulating the official implementation but keeping things simple enough for even junior developers to understand.",
+      "url": "https://blog.kotlin-academy.com/kotlin-coroutines-animated-part-1-coroutine-hello-world-51797d8b9cd4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Tutorial: Animated Navigation Bar",
+      "summary": "How to implement a navigation bar with smooth custom animations.",
+      "url": "https://proandroiddev.com/jetpack-compose-tutorial-animated-navigation-bar-354411c679c8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating Touch Held Down Modifier with Jetpack Compose",
+      "summary": "Altuğ Keçiciler shows how to create a touch-held-down Modifier and improve the user experience of your Android app",
+      "url": "https://proandroiddev.com/creating-touch-held-down-modifer-with-jetpack-compose-a01081f51edf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to architect Android apps: a deep dive into principles",
+      "summary": "This article — based on Tom Colvin's talk Don’t Fight The Architecture — is about how to architect your app well.",
+      "url": "https://proandroiddev.com/how-to-architect-android-apps-a-deep-dive-into-principles-not-rules-2f1eb7f26402",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Reactive API for knowing the status of Android app permissions",
+      "summary": "Shreyas Patil introduces PermissionFlow, an open-source library that provides a reactive API for tracking the state of permissions across an Android app.",
+      "url": "https://blog.shreyaspatil.dev/permissionflow-a-reactive-api-for-knowing-the-status-of-android-app-permissions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Regional Preferences in Android 14",
+      "summary": "Alex Zhukovich examines the \"Regional Preferences\" settings screen which appeared in Android 14, and allows users to set a few regional preferences.",
+      "url": "https://alexzh.com/regional-preferences-in-android-14/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Updating widgets with Jetpack WorkManager",
+      "summary": "In this second part on Updating widgets, Thomas Künneth examines how to use WorkManager to handle widget updates.",
+      "url": "https://dev.to/tkuenneth/updating-widgets-with-jetpack-workmanager-g0b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Validate Fields Like a Pro With Kotlin Annotation Classes",
+      "summary": "Miguel implements validation using Kotlin features, keeping in mind reusability and code readability.",
+      "url": "https://molidevwrites.com/validate-fields-like-a-pro-with-kotlin-annotation-classes/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "The designer’s toolbox",
+      "summary": "How Material resources work together, from customizing the design kit to Android Studio and Relay",
+      "url": "https://material.io/blog/designer-toolbox-figma-android-studio-relay",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Team Lead (Jetpack Compose) (Amsterdam, Remote (EU))",
+      "summary": "Stream is looking for a Lead Android Developer to head up our SDK development for Feeds, Chat, and Video SDKs. Our SDKs are used by thousands of companies and over a billion end users. The source code for SDKs is public on Github: https://github.com/GetStream/stream-chat-android",
+      "url": "https://grnh.se/93ee51103us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "minabox",
+      "summary": "Lazy box library for Jetpack Compose, which allows to display lazy loaded items on the 2D plane.",
+      "url": "https://github.com/oleksandrbalan/minabox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "material-color-utilities-kmm",
+      "summary": "KMM port of Material Color Utilities",
+      "url": "https://github.com/msasikanth/material-color-utilities-kmm",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "permission-flow-android",
+      "summary": "Know about real-time state of a Android app Permissions with Kotlin Flow APIs.",
+      "url": "https://github.com/PatilShreyas/permission-flow-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "programguide",
+      "summary": "Program Guide, aka EPG, library for Jetpack Compose",
+      "url": "https://github.com/oleksandrbalan/programguide",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "lazytable",
+      "summary": "Lazy table library for Jetpack Compose that displays columns and rows of data on a two-directional plane.",
+      "url": "https://github.com/oleksandrbalan/lazytable",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kamel",
+      "summary": "Kotlin asynchronous media loading and caching library for Compose",
+      "url": "https://github.com/Kamel-Media/Kamel",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Implementing Google Fonts in Jetpack Compose",
+      "summary": "Daniel Atitienei shows how to use Google Fonts in your Jetpack Compose apps",
+      "url": "https://www.youtube.com/watch?v=9T4ad5djSqU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to authenticate to Firebase in Jetpack Compose?",
+      "summary": "Alex Mamo explains a simple solution for implementing Firebase Authentication with email and password, using Jetpack Compose on Android.",
+      "url": "https://www.youtube.com/watch?v=2o2dlueLmkM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Room Database - How to Test Migrations!",
+      "summary": "Charfaoui Younes shows how to use the exported schema to create instances of databases at specific data points to test your database migrations thoroughly!",
+      "url": "https://www.youtube.com/watch?v=r9YSzyUftNQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Studio Bot - Android Developers Backstage",
+      "summary": "Tor, Romain, and Chet talk with Siva Velusamy and Sandhya Mohan from the Android Studio team about the just-launched Studio Bot.",
+      "url": "https://www.youtube.com/watch?v=jeuAR8qMePg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Full Guide to Nested Navigation Graphs in Jetpack Compose",
+      "summary": "Philipp Lackner teaches everything you need about nested navigation graphs in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=FIEnIBq7Ups",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Wear OS Design Series",
+      "summary": "A series of videos to help with the challenges of designing and building great watch experiences that work for all.",
+      "url": "https://www.youtube.com/playlist?list=PLJ21zHI2TNh9R2nYtGH2x1xApvClcrI0k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Multiplatform Secrets with Philipp Lackner",
+      "summary": "In this episode of A Touch of Multiplatform, class is in session with Philipp Lackner! He shares his opinions around current education for engineers and developers, as well as how he came around on Kotlin Multiplatform.",
+      "url": "https://www.youtube.com/watch?v=pgmY6XRktd8",
+      "sponsored": false
+    }
+  ]
+}

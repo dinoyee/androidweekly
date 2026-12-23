@@ -1,0 +1,266 @@
+{
+  "number": 487,
+  "date": "2021-10-10",
+  "href": "/issues/issue-487",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "The 5-step guide to become an Android Developer",
+      "summary": "Here is Aida Issayeva's 5-step guide to becoming an Android Developer, jam-packed with action items after each step.",
+      "url": "https://cupsofcode.com/post/the_five_step_guide_to_become_android_developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Keep your application performant & users happy",
+      "summary": "Slow applications frustrate users, which leads to bad reviews, or customers swiping left to the competition. We wrote about the 4 metrics every mobile developer should care about. Learn more. (New users get 1 month free using code ANDROIDWEEKLY).",
+      "url": "https://blog.sentry.io/2021/08/23/mobile-vitals-four-metrics-every-mobile-developer-should-care-about?utm_medium=paid-newsletter&utm_source=android-weekly&utm_campaign=mobile-oct-10&utm_content=blog",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing the Kotlin Native memory model",
+      "summary": "Kevin Galligan encourages us to start testing Kotlin/Native's new memory model now before it ships, and shows how to do that.",
+      "url": "https://medium.com/@kpgalligan/testing-the-kotlin-native-memory-model-d3ccd2c2810f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Get All The Insights You Need To Build Quality Apps",
+      "summary": "Is your app slow to launch or load? Are network requests timing out? Are there rendering issues and UI hangs? Get all the insights you need to solve your performance issues with Instabug. Measure and track the quality of your app as perceived by the user. Get started now and ship apps users love.",
+      "url": "https://try.instabug.com/appquality?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q421-oct&utm_content=spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Results of the Kotlin Multiplatform Survey Q1-Q2 2021",
+      "summary": "Ekaterina Petrova shares an overview of the results from the latest Kotlin Multiplatform Survey.",
+      "url": "https://blog.jetbrains.com/kotlin/2021/10/multiplatform-survey-q1-q2-2021/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose with Robot Testing Pattern",
+      "summary": "Marco Cattaneo examines how to integrate the Robot Testing Pattern with Compose semantic testing.",
+      "url": "https://proandroiddev.com/jetpack-compose-with-robot-testing-pattern-ad6293335a20",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Synchronize RecyclerView with TabLayout",
+      "summary": "Ever wondered how to implement a synchronizer between Android’s RecyclerView and TabLayout? Ahmad Hamwi discusses use cases and how to actually implement them.",
+      "url": "https://proandroiddev.com/synchronize-recyclerview-with-tablayout-3c5da4f3b18b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Parcelable in Kotlin Multiplatform",
+      "summary": "A Kotlin Multiplatform challenge that Hossein Amini recently faced was creating Parcelable objects in the shared module for the Android platform. In this tutorial, he shows you how to address this challenge.",
+      "url": "https://proandroiddev.com/android-parcelable-in-kotlin-multiplatform-bce42ea5ceb7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to create a truly custom theme in Jetpack Compose",
+      "summary": "In this article, Dmytro Shuba shows how to create a truly custom theme that follows our own design system (vs Material Design)",
+      "url": "https://dmytroshuba.com/blog/how-to-create-a-custom-theme-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "QA testing in the cloud",
+      "summary": "In this fifth blog post in which Adrian outlines multiple years’ experience with Android app testing, he details best practices for testing in the cloud.",
+      "url": "https://medium.com/azimolabs/qa-testing-in-the-cloud-34bce00ccfe0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Apply special effects to images with the CameraX Extensions API",
+      "summary": "This post by Charcoal Chen covers how to use the CameraX Extensions API in your app.",
+      "url": "https://medium.com/androiddevelopers/apply-special-effects-to-images-with-the-camerax-extensions-api-d1a169b803d3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Announcing the callback-ktx library",
+      "summary": "Sagar Viradiya introduces callback-ktx, an attempt to wrap the potential framework and jetpack callback-based APIs into suspending extension functions.",
+      "url": "https://medium.com/google-developer-experts/callback-ktx-64f57b9fc6cc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modularizing a Kotlin Multiplatform Mobile Project",
+      "summary": "Aleksander Jaworski shows an example modularization strategy for Kotlin Multiplatform Mobile projects and touches on some issues related to modularization and the iOS platform.",
+      "url": "https://akjaw.com/modularizing-a-kotlin-multiplatform-mobile-project/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Multi-module Lint Rules",
+      "summary": "Zarah Dominguez examines what it takes to write Lint rules that have to examines results from numerous modules.",
+      "url": "https://zarah.dev/2021/10/04/multi-module-lint.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to use an in-memory database for testing on Ktor",
+      "summary": "In this article, Marco Gomiero covers how to set up an in-memory database with H2 for testing on a Ktor project that uses a MySQL database in production.",
+      "url": "https://www.marcogomiero.com/posts/2021/ktor-in-memory-db-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Folding composables",
+      "summary": "Thomas Künneth examines programming Composables that work well on foldable devices.",
+      "url": "https://dev.to/tkuenneth/folding-composables-12go",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "25 Best Android Libraries You Won’t Want to Miss Out in 2021",
+      "summary": "Michal Bialas is back with a brand new compilation of really inspirational, worthy to check, promising Android projects, libraries, and tools released or heavily refreshed in 2021.",
+      "url": "https://dev.to/mmbialas/25-best-android-libraries-projects-and-tools-you-won-t-want-to-miss-out-in-2021-3kik",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The road to the K2 compiler",
+      "summary": "Svetlana Isakova discusses the K2 compiler which aims to speed up the development of new language features, unify all the platforms Kotlin supports, bring performance improvements, and more.",
+      "url": "https://blog.jetbrains.com/kotlin/2021/10/the-road-to-the-k2-compiler/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rx to Coroutines Concepts, Part 2.1: Exceptions",
+      "summary": "Bill Phillips covers the fundamentals, shows how structured concurrent control flow is built on top of those fundamentals, and then arrives at some best practice takeaways.",
+      "url": "https://code.cash.app/rx-to-coroutines-concepts-exceptions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scoping functions in Kotlin Coroutines",
+      "summary": "Marcin Moskała examines Couroutines scoping functions to help improve the execution of your code, especially when it comes to concurrency.",
+      "url": "https://kt.academy/article/cc-scoping-functions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "7 things you should know before using Jetpack Compose",
+      "summary": "Before you dive into Jetpack Compose, Bloco has compiled a few important things to know.",
+      "url": "https://www.bloco.io/blog/7-things-about-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Full-Stack Engineer",
+      "summary": "Nurx is a startup focusing on women's and sensitive health — birth control, STI testing, PrEP, and more! You'll bring an old Kotlin-wrapped webapp into the future, driving product direction, advocating for the Android experience and improving the health outcomes for thousands of patients every day!",
+      "url": "https://grnh.se/e40aee282us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Architect and build a new Kotlin-based Android SDK that our customers, such as The Knot, Lyft, and ProfitWell will embed in their Android apps to display native mobile experiences that drive app adoption and growth. We deliver 1.4 billion experiences to web apps today, our Android SDK may 2x that!",
+      "url": "https://jobs.lever.co/appcues-2/abadf385-30cb-4f92-a0e2-ddeac95519d5",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android / Kotlin Developer",
+      "summary": "100% Remote We are hiring Senior Android / Kotlin Developers. Work from anywhere for the world's leading brands and get supported to do more of what you love. Join the most energizing community for remote developers.",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_me",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "We are Memory, makers of Timely: The AI-assisted time tracking solution. As an Android Engineer you’ll work in cross functional teams to shape, implement and deliver new features to our Android apps. Our codebase is fully Kotlin with UIs mostly using Jetpack Compose. Come join us!",
+      "url": "https://memory.ai/jobs/android-engineer-eu-eea-switzerland-uk-remote",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TypedNavigation",
+      "summary": "A lightweight library to help you navigate in compose with well typed functions",
+      "url": "https://github.com/xmartlabs/TypedNavigation",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "callback-ktx",
+      "summary": "Extension functions over Android's callback-based APIs which allows writing them in a sequential way within coroutines or observe multiple callbacks through kotlin flow.",
+      "url": "https://github.com/sagar-viradiya/callback-ktx",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "#AndroidDevSummit: Tune in October 27-28!",
+      "summary": "The #AndroidDevSummit is back! Join us October 27-28 to hear about the latest updates in Android development directly from the Android team, and connect with Android developers around the world.",
+      "url": "https://www.youtube.com/watch?v=-bcBMQSxOqc",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Register now for Firebase Summit 2021",
+      "summary": "Firebase Summit will be returning as a virtual event on November 10th, 2021 at 9:30am PST",
+      "url": "https://firebase.googleblog.com/2021/10/FirebaseSummit.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 12 is live in AOSP!",
+      "summary": "Google has pushed the source to the Android Open Source Project (AOSP) and officially released the latest version of Android.",
+      "url": "https://android-developers.googleblog.com/2021/10/android-12-is-live-in-aosp.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Theater candy and designing for Android",
+      "summary": "Yasmine Evjen sits down with Android GDE Rebecca Franks to talk about becoming a GDE, the role developers play in designing for Android, and more.",
+      "url": "https://www.youtube.com/watch?v=Du6AdFUjy1A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "10 tips for having a good Git commit and Pull request",
+      "summary": "Creating git commits and opening pull requests is the way to contribute to developing a project. In this video, you will learn 10 tips to have a better git commit and pull request.",
+      "url": "https://www.youtube.com/watch?v=Bfkam768UdY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Sealed Classes, Sequences, Immutability: Idiomatic Kotlin",
+      "summary": "We will be simulating, diagnosing, and fixing a small, made-up game console! As usual, a number of Kotlin features will help us achieve that goal, like sealed classes, sequences, and immutability.",
+      "url": "https://www.youtube.com/watch?v=0GWTTSMatO8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Stop Wasting Time In Your Tech Interviews By \"Inventing The API\"",
+      "summary": "Join Rahul Pandey as he talks about time management is essential to succeeding in your interview. One tactic to do this is by \"inventing the API\" when you're coding.",
+      "url": "https://www.youtube.com/watch?v=XuOXRBYlidg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to WorkManager implementation",
+      "summary": "An overview and walkthrough of the code you will implement in the WorkManager pathway of Android Basics in Kotlin.",
+      "url": "https://www.youtube.com/watch?v=UOoDt1El1f4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Road to the New Kotlin Compiler",
+      "summary": "Svetlana Isakova discusses the K2 compiler which aims to speed up the development of new language features, unify all the platforms Kotlin supports, bring performance improvements, and more.",
+      "url": "https://www.youtube.com/watch?v=iTdJJq_LyoY",
+      "sponsored": false
+    }
+  ]
+}

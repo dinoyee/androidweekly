@@ -1,0 +1,196 @@
+{
+  "number": 726,
+  "date": "2026-05-10",
+  "href": "/issues/issue-726",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "MCP Server for accurate AI fixes for KMP",
+      "summary": "Ship accurate fixes, fast. Connect your AI coding assistant to your production app, right in your terminal. Tell it to pull live issues, compare performance across releases, or dig into crashes. Watch it work with Claude Code, Cursor, Windsurf, Copilot & Android Studio MCP panel. Free to try.",
+      "url": "https://doc.kotzilla.io/docs/discover/mcpServer/?utm_campaign=393084112-MCP%20Server&utm_source=ppc&utm_medium=Android%20Weekly&utm_content=Android%20Weekly%20MCP",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A complete guide to migrating from Google Play Billing v7 to v8 (and preparing for v9)",
+      "summary": "Jaewoong Eum walks through the full Play Billing Library v7-to-v8 migration, covering removed APIs, updated flows, and new v8 behaviors.",
+      "url": "https://www.revenuecat.com/blog/engineering/play-billing-8-migration/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adding Cross-Module Routing to Navigation 3 with KSP: nav3-helper Design and Usage",
+      "summary": "Aleyn Patten walks through nav3-helper, a KSP-powered library for type-safe cross-module routing in Compose Navigation 3.",
+      "url": "https://dev.to/aleyn_patten/adding-cross-module-routing-to-navigation-3-with-ksp-nav3-helper-design-and-usage-13a2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build or buy: Mobile release tooling",
+      "summary": "84% of mobile leaders plan to invest in release tooling this year. But AI is rapidly changing the math. Code volume is climbing and release processes have to absorb that. Hear how engineers from Monzo, Spotify, Etsy & Tuist approached the build vs. buy decision. May 28, 10am PT/1pm ET.",
+      "url": "https://www.runway.team/webinar/build-vs-buy-mobile-release-tooling?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=may-10-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating from Koin DSL to Koin Annotations in a Multimodule Project: A Step-by-Step Guide",
+      "summary": "Gabriel Bronzatti Moro walks through migrating a Compose Multiplatform multi-module project from Koin DSL to Koin Annotations, covering KSP setup, convention plugins, and gradual module-by-module adoption.",
+      "url": "https://blog.insert-koin.io/migrating-from-koin-dsl-to-koin-annotations-in-a-multimodule-project-a-step-by-step-guide-a38a82f56e17",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Karrot Increased Sales with Gemini & Firebase AI Translation",
+      "summary": "Thomas Ezan and Tracy Agyemang show how Karrot used Firebase AI Logic and Gemini Flash Lite to add real-time translation, boosting buyer conversion 2.4x.",
+      "url": "http://android-developers.googleblog.com/2026/05/how-karrot-increased-sales-with-gemini-firebase-ai-translation.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Clean Line: Swift Export for KMP",
+      "summary": "KMP Bits demonstrates Kotlin 2.3.0's Swift Export, showing how Kotlin enums arrive as real Swift enums, eliminating ObjC bridge adapters.",
+      "url": "https://medium.com/@kmpbits/the-clean-line-swift-export-for-kmp-kmp-bits-deecb811fe9f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I Built a Leaner Supabase SDK for Kotlin Multiplatform",
+      "summary": "Android Poet replaces the official 19,000-line Supabase SDK with a 3,600-line KMP alternative using Result types, explicit error handling, and DI-friendly design.",
+      "url": "https://androidpoet.medium.com/i-built-a-leaner-supabase-sdk-for-kotlin-multiplatform-heres-why-it-s-architecturally-better-d7bb2b8b6c2b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Collection Literals in Kotlin",
+      "summary": "Marcin Moskała explores the new experimental collection literals syntax in Kotlin 2.4, allowing list and set creation with box brackets.",
+      "url": "https://kt.academy/article/collection-literals",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Animations: Worked Examples",
+      "summary": "Jaewoong Eum walks through a growing catalog of self-contained Jetpack Compose animation examples, each with tweakable constants and motion explanations.",
+      "url": "https://doveletter.dev/docs/compose-animations",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Promies Feedback Board: A simple way to collect user feedback in your apps",
+      "summary": "Mike Yerou introduces Promies Feedback Board, a simple hub for collecting, voting on, and managing in-app user feedback.",
+      "url": "https://www.paleblueapps.com/rockandnull/promies-feedback-board-android-user-feedback-management/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tuning Compose Themes Live: A Visual Feedback Loop for UI Design",
+      "summary": "Jaewoong Eum demonstrates live Compose theme variant exploration using an MCP tool and hot reload, eliminating rebuild cycles.",
+      "url": "https://hotswan.dev/blog/compose-palette-mcp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android App Security: Practical Steps Every Developer Must Follow",
+      "summary": "Paresh Mayani outlines practical Android security steps covering encrypted storage, certificate pinning, biometric auth, and Play Integrity.",
+      "url": "https://technotalkative.com/android-app-security-practical-steps-every-developer-must-follow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Gratitude Widgets Boosted User Retention 25%",
+      "summary": "Ash Nohe and Amrit Sanjeev show how migrating Android widgets from XML to Jetpack Glance boosted retention 25% for the Gratitude app.",
+      "url": "http://android-developers.googleblog.com/2026/05/how-gratitude-widgets-boosted-user-retention-25-percent.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Verifying Hardware-Backed Keystore on a Custom Android Build",
+      "summary": "James Cullimore proves TEE-backed keystore support on a custom Android device and explores the Binder service trust boundary for secure key operations.",
+      "url": "https://medium.com/gitconnected/verifying-hardware-backed-keystore-on-a-custom-android-build-b029c72477fd",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Mobile Engineer - KMP (Remote (Spain/Portugal/Germany/UK))",
+      "summary": "At Yazio, our product squads drive our mission to help people live healthier lives. We’re looking for a product-minded Senior Mobile Engineer to build impactful features for millions. You’ll work closely with Product, Engineering, and Design, using Kotlin Multiplatform to deliver for iOS & Android.",
+      "url": "https://www.yazio.com/de/open-positions?ashby_jid=e73a1b14-08a5-4691-8def-29d2480a0635",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cw-json 0.3.0",
+      "summary": "A Kotlin Multiplatform library adding Relative JSON Pointer support for navigating and comparing JSON structures.",
+      "url": "https://commonsware.com/blog/2026/05/03/cw-json-0-3-0.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-animations",
+      "summary": "A collection of Jetpack Compose animation playgrounds with live hot-reload editing via Compose HotSwan.",
+      "url": "https://github.com/skydoves/compose-animations",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Making it easier to build, publish safer apps",
+      "summary": "Google announces Play Policy Insights in Android Studio, post-quantum app signing support, and faster parallel publishing for test tracks.",
+      "url": "http://android-developers.googleblog.com/2026/05/making-it-easier-to-build-publish-safer-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Ecosystem Mentorship Program: Results and Winners",
+      "summary": "JetBrains announces the results of the Kotlin Ecosystem Mentorship Program pilot, selecting a grand prize pair for KotlinConf 2026.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/05/kotlin-ecosystem-mentorship-program/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Beginner's Guide to Mobile App System Design (+ Tips for Interviews!)",
+      "summary": "Philipp Lackner walks through the key components of mobile app system design, with tips for technical interviews.",
+      "url": "https://www.youtube.com/watch?v=OP6JHa21We8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "April 2026: Firestore search and joins, SQL Connect realtime, Dart Functions, and more!",
+      "summary": "Firebase covers April 2026 updates including Firestore search, SQL Connect realtime, and experimental Dart Functions support.",
+      "url": "https://www.youtube.com/watch?v=v5ioEFQqZeo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How Google made their Android app start faster",
+      "summary": "Android Developers covers how the Google app team diagnosed and improved Android startup performance.",
+      "url": "https://www.youtube.com/watch?v=UiJXe5ipSYA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotzilla MCP Server Introduction",
+      "summary": "The Kotzilla channel introduces their new MCP Server for AI-assisted Koin performance monitoring.",
+      "url": "https://www.youtube.com/watch?v=0dmVWxpVaeQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firestore Enterprise: Mastering pipeline operations",
+      "summary": "Firebase's Morgan Chen goes under the hood of the Firestore query engine, demonstrating pipeline operations for sorting and aggregation.",
+      "url": "https://www.youtube.com/watch?v=NdssJ99qwys",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Effective Kotlin Item 32: Consider factory functions instead of secondary constructors",
+      "summary": "kt.academy covers why factory functions are often preferable to secondary constructors in Kotlin.",
+      "url": "https://youtu.be/fBBAYDLIaq0",
+      "sponsored": false
+    }
+  ]
+}

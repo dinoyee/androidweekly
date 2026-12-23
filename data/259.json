@@ -1,0 +1,133 @@
+{
+  "number": 259,
+  "date": "2017-05-28",
+  "href": "/issues/issue-259",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android ConstraintLayout 製作漂亮的動畫",
+      "summary": "Jinyan Cao 示範如何用 ConstraintLayout 製作漂亮的動畫，並說明實作時要注意的細節。",
+      "url": "https://robinhood.engineering/beautiful-animations-using-android-constraintlayout-eee5b72ecae3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遷移至新版 Android 外掛",
+      "summary": "如果要將專案遷移至 Android 外掛 3.0.0-alpha1 或更新版本，本文說明如何套用外掛、使用指定版本的 Gradle，以及如何調整專案以因應不相容的變更。",
+      "url": "https://developer.android.com/studio/preview/features/new-android-plugin-migration.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 佈景主題與樣式的架構",
+      "summary": "Pierre Degand 說明佈景主題的套用順序與運作方式，並介紹如何為 App 建立不同的佈景主題。",
+      "url": "http://blog.octo.com/en/android-themes-styles-a-real-architecture/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Instant Apps 入門",
+      "summary": "Instant Apps 只在使用者需要時下載應用程式的部分內容，讓人能盡快享有完整品質的原生 App 體驗。本文深入介紹將 Instant App 上架所需的各項工作。",
+      "url": "https://willowtreeapps.com/ideas/an-introduction-to-android-instant-apps",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Statistics 登場",
+      "summary": "Thomas Nield 介紹他為統計分析開發的 Kotlin 擴充函式庫。",
+      "url": "http://tomstechnicalblog.blogspot.com/2017/05/introducing-kotlin-statistics.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 擴充函式如何遭到濫用",
+      "summary": "The Philosophical Hacker 探討 Kotlin 的擴充函式。這項語言功能容易遭到濫用，也是他對它有所保留的原因。",
+      "url": "https://www.philosophicalhacker.com/post/how-to-abuse-kotlin-extension-functions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android Things 與 Firebase 打造擊掌機",
+      "summary": "Marcos Placona 希望每當有人在 Twitter 上為他的文章按讚，就能收到一次「網路擊掌」，於是用 Android Things 與 Firebase 做了一台擊掌機。",
+      "url": "https://androidthings.rocks/2017/05/20/how-to-build-a-high-five-machine-with-android-things-and-firebase/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewPagerAnimator 的內部運作",
+      "summary": "在 ViewPagerAnimator 系列的最後一篇，Mark Allison 深入解析它的實際運作方式。",
+      "url": "https://blog.stylingandroid.com/viewpageranimator-the-internals/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的純函式與函式結果快取",
+      "summary": "Jorge Castillo 透過 Kotlin 深入探討函式的純粹性。",
+      "url": "https://medium.com/@JorgeCastilloPr/kotlin-purity-and-function-memoization-b12ab35d70a5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上搭配 Kotlin 使用 Retrofit",
+      "summary": "Segun Famisa 介紹如何在 App 中搭配 Retrofit、Kotlin 與 RxJava 呼叫 REST API。",
+      "url": "https://segunfamisa.com/posts/using-retrofit-on-android-with-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Kotlin 整合進複雜的 Android 專案",
+      "summary": "Manuel Vicente Vivo 示範如何調整 Dagger 和 Mockito，讓兩者順利搭配 Kotlin 使用。",
+      "url": "https://medium.com/@manuelvicnt/kotlin-integrate-it-with-your-complex-android-project-dagger-mockito-a4c71a8f2574",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild：專為 Android 開發者打造的 CI/CD 平台",
+      "summary": "Slack、Meetup、Firefox 等團隊都使用 Buddybuild 持續整合與部署平台，穩定地建置、測試及部署行動 App。省下架設與維運 CI/CD 系統的時間，你就能專注打造使用者喜愛的 App。來看看數千家公司喜愛 buddybuild 的原因。",
+      "url": "https://www.buddybuild.com/?androidweekly0217",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Action Launcher 徵工程師",
+      "summary": "Action Launcher 開發者 Chris Lacy 曾開發 Link Bubble，目前正在尋找工程夥伴。若你是具備 Android 開發實績的中階至資深工程師，將有機會直接與 Chris 合作改進 Action Launcher。",
+      "url": "http://theblerg.net/post/2017/5/25/help-wanted-action-launcher-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-statistics",
+      "summary": "這個函式庫提供符合 Kotlin 慣用寫法的擴充函式，可用於探索性統計分析，也能在正式環境中執行統計運算。",
+      "url": "https://github.com/thomasnield/kotlin-statistics",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "detek",
+      "summary": "detekt 是 Kotlin 的靜態程式碼分析工具，使用 Kotlin 編譯器提供的抽象語法樹進行分析。",
+      "url": "https://github.com/arturbosch/detekt",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Firebase SDK 逐步開放原始碼",
+      "summary": "Google 的 Firebase 團隊宣布，已開始著手開放用戶端函式庫的原始碼。",
+      "url": "https://opensource.googleblog.com/2017/05/open-sourcing-firebase-sdks.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs 專訪 Patrick Fuentes",
+      "summary": "Huyen 訪問 the Nerdery 的 Android 開發者、GDG Twin cities 共同主辦人 Patrick Fuentes，聊如何開始接觸並參與 Google Developer Groups。",
+      "url": "https://www.youtube.com/watch?v=aQ_O7aHWOG0&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Chet Haase 的糟糕技術演講指南",
+      "summary": "Chet Haase 先示範一場糟糕的演講，再剖析問題，分享如何把演講講得精彩。",
+      "url": "https://www.youtube.com/watch?v=osVpqz10UP8&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

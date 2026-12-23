@@ -1,0 +1,189 @@
+{
+  "number": 240,
+  "date": "2017-01-15",
+  "href": "/issues/issue-240",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxAndroid 教學",
+      "summary": "Artem Kholodnyi 使用 RxJava 與 RxAndroid 實作完整的 UI 範例。",
+      "url": "https://www.raywenderlich.com/141980/rxandroid-tutorial",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "寫出整潔的測試，第 2 篇：註解",
+      "summary": "Danny Preussler 延續測試系列，探討在程式碼中以 given/when/then 或 arrange/act/assert 加上註解是否有意義。",
+      "url": "https://android.jlelse.eu/clean-tests-part-2-comments-4016ee82f186#.b26vv3q4v",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Dagger2：實作前必知的重點",
+      "summary": "Janishar Ali 探討 Dagger 2 何時、如何建立相依類別的執行個體，也分析可能產生非預期結果的情境。",
+      "url": "https://blog.mindorks.com/android-dagger2-critical-things-to-know-before-you-implement-275663aecc3e#.9zyg8bw4e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "《Effective Java》可能如何影響 Kotlin 的設計",
+      "summary": "Lukas Lechner 發現，《Effective Java》中的許多準則並不適用於 Kotlin。",
+      "url": "https://medium.com/@lukleDev/how-effective-java-may-have-influenced-the-design-of-kotlin-part-1-45fd64c2f974#.c3thad7ae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Flutter II：Material Design",
+      "summary": "Flutter 系列第 2 篇介紹框架提供的工具，示範如何輕鬆建立採用 Material Design 的應用程式。",
+      "url": "https://medium.com/@develodroid/flutter-ii-material-design-f437e3e8e6a9#.v4jm9hjtr",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android Things 讓第一顆 LED 閃爍",
+      "summary": "前幾篇介紹了 Android Things 的入門方法，現在來讓第一顆 LED 閃爍。",
+      "url": "https://www.androidthings.rocks/2017/01/08/your-first-blinking-led/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 快速鍵",
+      "summary": "一份實用的 Android Studio 快速鍵清單。",
+      "url": "https://barmij.ly/Academy/Articles/Read/Android-Studio-Shortcuts",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Model-View-Intent 開發反應式應用程式，第 1 篇",
+      "summary": "Hannes Dorfmann 重新檢視先前介紹的 MVx 實作，分享根據後續經驗所做的調整。本篇聚焦於 Model。",
+      "url": "http://hannesdorfmann.com/android/mosby3-mvi-1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何支持與培育新手開發者",
+      "summary": "Amy Simmons 於 2015 年 11 月訪談初階網頁開發者，了解如何在職場上給予他們更好的支持。這個網站整理了她的發現。",
+      "url": "http://amysimmons.github.io/a-guide-to-the-care-and-feeding-of-new-devs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上測試 SQLite – Medium",
+      "summary": "Łukasz Izmajłowicz 分享資料庫與 SQLite 測試的想法。",
+      "url": "https://medium.com/@MAFI8919/testing-sqlite-on-android-bfa0733e11e7#.p1j67fnf9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Android Wear 將應用程式資料送到每位使用者的手腕上",
+      "summary": "Daniele Bonaldo 示範如何將應用程式資料直接顯示在智慧手錶的錶面上，讓使用者一眼就能查看。",
+      "url": "https://www.smashingmagazine.com/2017/01/bringing-app-data-every-user-wrist-android-wear/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "觸及超過 50k 名 Android 開發者",
+      "summary": "你的產品能讓 Android 開發者的日常工作更方便嗎？在 Android Weekly 刊登贊助文章，宣傳你的產品、服務或公司，直接觸及超過 50000 名 Android 開發者的收件匣。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "如何讓使用者發現行動應用程式中的隱藏手勢",
+      "summary": "設計隱藏手勢時，如何讓使用者知道可以這樣操作？本文介紹幾種視覺互動設計技巧。",
+      "url": "https://uxplanet.org/how-to-communicate-hidden-gestures-in-mobile-app-e55397f4006b#.1s90po3li",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Desertplaceholder",
+      "summary": "沙漠風格的預留位置動畫。",
+      "url": "https://github.com/JetradarMobile/desertplaceholder",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-SwitchIcon",
+      "summary": "仿 Google 啟動器風格的切換圖示，可顯示啟用或停用狀態。",
+      "url": "https://github.com/zagum/Android-SwitchIcon",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SlidesCodeHighlighter",
+      "summary": "小型網頁應用程式，方便將帶有語法醒目標示的程式碼複製貼到簡報中。",
+      "url": "https://github.com/romannurik/SlidesCodeHighlighter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GithubWidget",
+      "summary": "可顯示 GitHub 貢獻紀錄、星數、追蹤者與熱門趨勢等資訊的小工具。",
+      "url": "https://github.com/Nightonke/GithubWidget",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Wear 2.0 開發人員預覽版 3",
+      "summary": "Google 推出 Android Wear 2.0 第 3 個開發者預覽版，最大的新功能是 Android Wear 上的 Google Play 商店，另有其他更新。",
+      "url": "https://android-developers.googleblog.com/2016/09/android-wear-2-0-developer-preview-3-play-store-and-more.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.3 Beta 2",
+      "summary": "Android Studio 2.3 Beta 2 包含多項更新、錯誤修正與效能改善。",
+      "url": "http://tools.android.com/download/studio/builds/2-3-beta-2",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "SDK Tools 版本說明",
+      "summary": "新版 SDK Tools（Revision 25.2.5）已推出。",
+      "url": "https://developer.android.com/studio/releases/sdk-tools.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "現代 Android 開發：告別 Activity 與 Fragment",
+      "summary": "想讓畫面在裝置旋轉時不被銷毀，並讓導覽像呼叫 goTo(screen) 一樣簡單嗎？這就是現代 Android 開發應有的樣貌。",
+      "url": "https://realm.io/news/sf-fabien-davos-modern-android-ditching-activities-fragments/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Uber 工程師 Gautam Korlam 聊 Buck",
+      "summary": "Uber 工程師 Gautam 談 Uber Android 應用程式的複雜架構、擴展時的挑戰，以及 Android 開發者在如此大型的應用程式上遇到的難題。",
+      "url": "http://fragmentedpodcast.com/episodes/68/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Gautam Korlam 聊 Buck（第 2 集）",
+      "summary": "Buck 專題第 2 集。",
+      "url": "http://fragmentedpodcast.com/episodes/69/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Andrey Breslav 對談",
+      "summary": "Talking Kotlin 首集介紹 Kotlin 團隊負責人、Kotlin 之父 Andrey Breslav。",
+      "url": "http://talkingkotlin.com/a-chat-with-andrey-breslav/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "深入認識 Android 上的 Firebase",
+      "summary": "Paul Trebilcox-Ruiz 在 GDG Boulder 聚會上介紹 Firebase 入門知識。",
+      "url": "https://www.youtube.com/watch?v=1mbyBAe0b0I",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "下載功能上線！來看看 Netflix 如何做到",
+      "summary": "為了快速推出下載功能，Netflix 改用新的影片編解碼器、調整 DRM 機制、與使用者反覆改進 UX 設計、整合新的 Android 媒體播放器，甚至透過 A/B 測試推出功能。Android 團隊將分享打造這項廣受好評的功能時遇到的挑戰與機會。僅限事先報名者參加。",
+      "url": "https://androidnetflix.splashthat.com",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "number": 405,
+  "date": "2020-03-15",
+  "href": "/issues/issue-405",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Glide 載入圖片時，如何處理 RecyclerView 狀態失效",
+      "summary": "Ricardo Costeira 分享一項技巧，說明用 Glide 將圖片載入清單項目時，如何改善 RecyclerView 的版面配置效能。",
+      "url": "https://ricardocosteira.com/glideing-your-way-into-recyclerview-state-invalidation",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "處理 Android 11 及後續版本的 null 安全性",
+      "summary": "本文說明 Android 11 SDK 如何更完整地標示 API 中哪些值可為 null，以及如何調整 Kotlin 程式碼以配合這些變更。",
+      "url": "https://android-developers.googleblog.com/2020/03/handling-nullability-in-android-11-and.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Stream 輕鬆打造企業級 Android 聊天功能",
+      "summary": "使用 Stream 的 Android Java 與 Kotlin 聊天 SDK，短短幾小時就能為 Android、iOS 與網頁建立即時聊天功能，省下數月開發時間。立即免費試用 Stream 的聊天 API、SDK 與聊天用 React 元件，了解為何超過 5 億名終端使用者的動態消息與聊天服務都由 Stream 支援。",
+      "url": "https://getstream.io/tutorials/android-chat/?utm_campaign=android_weekly&utm_medium=promoted_newsletter&utm_source=androidweekly_promoted#java",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 應用程式模組化的 8 個理由",
+      "summary": "模組化能將單體式 Android 應用程式拆分成數個獨立模組。Vasiliy Zukanov 說明何時適合採用模組化，以及背後的理由。",
+      "url": "https://www.techyourchance.com/modularization-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android 應用程式的 GPS 準確率達到 98%",
+      "summary": "Android 版 PathSense TruePath 的準確率為 97%，Android Fused Location Provider 則為 23%。整合簡單，無須使用 Google Snap to Road，所有資料都保留在手機上。立即在自己的應用程式中免費試用 SDK！",
+      "url": "https://pathsense.com/android-truepath.html?utm_source=androidweekly&utm_medium=email&utm_content=android_truepath",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Flipper 改善應用程式偵錯流程",
+      "summary": "Facebook 去年推出行動應用程式偵錯工具 Flipper，但知道它的開發者似乎還不多。Michael Evans 說明如何設定 Flipper，並介紹其中兩款最實用的預設外掛。",
+      "url": "http://michaelevans.org/blog/2020/03/10/improving-app-debugging-with-flipper/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Select 運算式合併 Kotlin Flow",
+      "summary": "Mohit S 示範 Flow 的 combine 運算子用法，並探討實驗性的 Select 運算式如何運作，以及 combine 內部如何使用它。",
+      "url": "https://proandroiddev.com/combining-kotlin-flows-with-select-expressions-cbe419ba515f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "網路連線",
+      "summary": "Mark Allison 說明如何主動偵測連線問題並調整 UI，在使用者操作前就告知該操作會失敗，免得等到操作後才顯示錯誤訊息。",
+      "url": "https://blog.stylingandroid.com/connectivity/?utm_source=feedly&utm_medium=rss&utm_campaign=connectivity",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines：從基本觀念談起",
+      "summary": "Manuel Vivo 在這個系列中深入探討 Coroutines 的取消機制與例外處理。",
+      "url": "https://medium.com/androiddevelopers/coroutines-first-things-first-e6187bf3bb21",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的集合",
+      "summary": "Magda Miu 探討 Kotlin 集合，以及可對集合執行的資料操作。",
+      "url": "https://medium.com/@magdamiu/collections-in-kotlin-a2bd8649f697",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆管理 Android 作用域",
+      "summary": "Ryan Harter 探討幾種讓 Presenter 隨 View 存續的既有做法，並分享另一種將 Presenter 正確繫結至 View 生命週期的方式。",
+      "url": "https://ryanharter.com/blog/easy-android-scopes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過斷言與 Kotlin Contracts 使用智慧轉型",
+      "summary": "智慧轉型是 Andre Perkins 最喜愛的 Kotlin 功能之一。他示範如何將它用在斷言程式碼中。",
+      "url": "https://medium.com/@akperkins1/smart-casts-via-assertions-kotlin-contracts-fd737a92013b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "避免協程中的重要操作遭到取消",
+      "summary": "Craig Russell 介紹一種啟動協程的做法，讓協程在 Activity 或 ViewModel 銷毀時取消，同時讓其中的重要操作繼續執行。",
+      "url": "https://craigrussell.io/2020/03/preventing-coroutine-cancellation-for-important-actions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 的 Dynamic Feature Navigation",
+      "summary": "Joe Birch 介紹新的 Dynamic Feature Navigation 函式庫。它擴充了 Navigation Component，支援導覽至 Dynamic Feature Modules 內定義的目的地。",
+      "url": "https://joebirch.co/2020/03/12/exploring-dynamic-feature-navigation-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用指令碼安裝 Android Studio 檔案範本",
+      "summary": "Adam Bennett 與團隊為 Android Studio 建立了檔案範本，方便產生常用程式碼。由於手動安裝較為繁瑣，本文分享如何自動完成安裝。",
+      "url": "https://adambennett.dev/2020/03/scripting-file-templates-for-android-studio/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "新版 Android 如何處理使用者儲存空間",
+      "summary": "Android 10 改變了外部儲存空間權限的運作方式。Yacine Rezgui 說明 Android 11 Developer Preview 如何延續這項調整，並透過改進協助開發者因應變更。",
+      "url": "https://medium.com/androiddevelopers/modern-user-storage-on-android-e9469e8624f9",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "向合適的 Android 開發者推廣你的開發服務或產品，協助他們完成工作。",
+      "url": "https://hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "用 Figma 與 Scripter 建立設計系統元件庫",
+      "summary": "Alex Lockwood 透過幾個範例示範如何用 Scripter 在 Figma 中建立設計系統元件庫，將原本要花數小時甚至數天的工作自動化。",
+      "url": "https://eng.lyft.com/building-a-design-systems-library-with-figma-scripter-c046df0a895c",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "SCRUFF 與 Jack'd 是 Android 上規模最大的兩款男同志社交約會應用程式，全球會員超過 20M 人，現正招募經驗豐富的 Android 開發者，打造新一代應用程式。",
+      "url": "https://www.scruff.com/en/careers/ase",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-numpy",
+      "summary": "這個 Kotlin 函式庫為 NumPy 提供靜態型別封裝。",
+      "url": "https://github.com/kotlin/kotlin-numpy/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MVIKotlin",
+      "summary": "適用於 Kotlin Multiplatform 的 MVI 框架，支援 Android、JVM、JavaScript、iosX64、iosArm64 與 linuxX64，並提供 Coroutines 與 Reaktive 函式庫的擴充功能。",
+      "url": "https://github.com/arkivanov/MVIKotlin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "線上參加 Google for Games Developer Summit",
+      "summary": "Google 將以全線上形式免費舉辦 Google for Games Developer Summit，開發者可觀看原訂於 GDC 發表的消息與議程內容。",
+      "url": "https://android-developers.googleblog.com/2020/03/join-us-for-digital-google-for-games.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Android Platform Codelab 入門作業系統開發",
+      "summary": "Android Platform Codelab 已發布，以一頁教學帶領開發者從裸機開始，一路建立可供測試的虛擬裝置。",
+      "url": "https://android-developers.googleblog.com/2020/03/android-platform-codelab-kickstarts-os.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "D8、R8 與 enum",
+      "summary": "Chet Haase 介紹 Kotlin 的 enum 與 when 敘述、兩者可能帶來的額外負擔，以及如何使用 Android R8 編譯器降低這些成本。",
+      "url": "https://www.youtube.com/watch?v=lTo03M2HzFY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "記錄日誌 🌲",
+      "summary": "Donn 與 Kaushik 分享對日誌的看法，討論何時該記錄、如何記錄，以及該記錄哪些內容。",
+      "url": "https://fragmentedpodcast.com/episodes/191/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Design Tutorials",
+      "summary": "Google 推出全新系列實作教學影片，涵蓋設計、工具與實作。歡迎觀看播放清單並訂閱後續影片。",
+      "url": "https://www.youtube.com/playlist?list=PLJ21zHI2TNh9clapWNyWUCyiu1oVD-9ri",
+      "sponsored": false
+    }
+  ]
+}

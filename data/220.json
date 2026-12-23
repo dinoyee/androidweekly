@@ -1,0 +1,182 @@
+{
+  "number": 220,
+  "date": "2016-08-28",
+  "href": "/issues/issue-220",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Gradle 額外屬性管理依賴套件版本",
+      "summary": "Segun Famisa 示範如何快速整理 Gradle 的依賴套件設定，讓設定更清楚、更容易維護。",
+      "url": "https://segunfamisa.com/posts/android-gradle-extra-properties",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Docker 進行 Android 持續整合",
+      "summary": "本文介紹一種使用 Docker 容器建置 Android 應用程式的做法。",
+      "url": "https://medium.com/@Malinskiy/android-ci-with-docker-a2f522086640#.34d4u1o82",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 使用 Bottom Sheet",
+      "summary": "Bottom Sheet 是 Material Design 元件，自 Design Support Library 23.2 版加入。Mayowa Adegeye 示範如何在應用程式中使用它。",
+      "url": "http://mayojava.github.io/android/bottom-sheets-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Retrofit 2 實作憑證公鑰釘選",
+      "summary": "本文逐步說明如何實作憑證釘選，讓 HTTPS 連線更安全。",
+      "url": "https://medium.com/@sreekumar_av/certificate-public-key-pinning-in-android-using-retrofit-2-0-74140800025b#.9ajsf36qp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "等角投影 AnimatedVectorDrawable：第 3 篇",
+      "summary": "上一篇中，Mark Allison 分析了圖中一個平行四邊形的 pathData 結構。這次他示範如何製作兩種狀態之間的轉場動畫。",
+      "url": "https://blog.stylingandroid.com/isometric-animatedvectordrawable-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "commit() 的各種形式",
+      "summary": "Bryan Herbst 說明如何為 FragmentTransaction 選擇合適的 commit() 方法。",
+      "url": "https://medium.com/@bherbst/the-many-flavors-of-commit-186608a015b1#.hpo5wx70q",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RxJava 打破循環依賴",
+      "summary": "Ferhat Parmak 示範如何使用 RxJava，將可能形成循環的依賴關係改為單向依賴。",
+      "url": "https://medium.com/@ferhatparmak/break-your-circular-dependency-with-rxjava-8a487345061#.m0fv9spms",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "非同步載入版面配置",
+      "summary": "Google 在近期推出的 Android Support Library 第 24 版中，為 v4 函式庫新增了輔助類別，可非同步載入版面配置。",
+      "url": "https://medium.com/@lupajz/asynchronous-layout-inflation-7cbca2653bf#.ivay249t2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 自動化測試入門：第 5 篇",
+      "summary": "Rebecca Franks 在第 5 篇探討如何與第 4 篇建立的 Presenter 互動，並建立顯示搜尋結果清單的 UI。",
+      "url": "https://riggaroo.co.za/introduction-automated-android-testing-part-5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DiffUtil 必學！",
+      "summary": "DiffUtil 會計算目前顯示的舊清單與剛取得的新清單之間的差異。DiffResult 包含可分派給轉接器的資料更新項目。",
+      "url": "https://medium.com/@nullthemall/diffutil-is-a-must-797502bc1149#.o2rfpnj0g",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "加快 Android 開發的秘密武器",
+      "summary": "9 月 8 日，歡迎參加我們與 ZeroTurnaround 和 Genymotion 合辦的線上研討會。我們將介紹兩款先進的 Android 開發工具 JRebel For Android 和 Genymotion Cloud，示範如何搭配使用，讓 Android 開發流程更順暢。",
+      "url": "http://zeroturnaround.com/webinar/jrebelforandroid_and_genymotion/?utm_source=androidweekly&utm_medium=paid&utm_campaign=jra_gm_webinar",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Bugtags.io：有效提升應用程式品質！",
+      "summary": "Bugtags.io 是應用程式測試與錯誤追蹤平台，支援應用程式內回報錯誤與自動回報當機。報告會附上螢幕截圖、錯誤重現步驟、主控台與網路記錄等完整脈絡，幫你提升應用程式品質。",
+      "url": "https://www.bugtags.io/?utm_source=androidweekly&utm_medium=sponsored_post&utm_campaign=weekly&utm_content=quality&utm_term=quality",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "投一次履歷，掌握 4,000+ 個工作機會",
+      "summary": "何必沿用舊方法找工作？試試 Hired，一次就能讓數千家科技公司看到你的個人檔案。",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=oneapp&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Diverse Device Hands",
+      "summary": "Facebook Design Resources 免費提供各種手持不同手機的照片，可用於展示設計的各式簡報。",
+      "url": "http://facebook.design/handskit",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師：加入我們，一起打造 SDK",
+      "summary": "PSPDFKit 重視軟體品質。許多在 Google Play 名列前茅的應用程式都採用我們的框架，我們也在開發自家的應用程式 pspdfkit.com/viewer。你熟悉 Android、Java、Kotlin 和 JNI 嗎？加入我們，一起拓展 Android 裝置的可能性！",
+      "url": "https://pspdfkit.com/jobs/#section_android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "unipiazza-android-twostepslogin",
+      "summary": "這個 Android 函式庫可幫你打造符合 Material Design 的兩步驟登入流程，類似 Google 網頁版的登入方式。",
+      "url": "https://github.com/unipiazza/unipiazza-android-twostepslogin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Om Recorder",
+      "summary": "支援 Pcm / Wav 格式的錄音工具，提供簡單易用的 API。",
+      "url": "https://kailash09dabhi.github.io/OmRecorder/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "tiger",
+      "summary": "眾多依賴注入函式庫中的新挑戰者。它號稱速度最快，但還需要並列比較的基準測試來證實。",
+      "url": "https://github.com/google/tiger",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 7.0 Nougat 正式揭曉",
+      "summary": "Android 7.0 Nougat 已從 Nexus 裝置開始陸續推送給使用者。Google 也同步將 Android 7.0 原始碼提交至 Android Open Source Project（AOSP）。",
+      "url": "http://android-developers.blogspot.com/2016/08/taking-final-wrapper-off-of-nougat.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "探索 Java 的隱藏成本",
+      "summary": "Jake Wharton 在 360AnDev 的演講中探討部分 Java 功能的隱藏成本，聚焦於函式庫與應用程式開發者都用得上的最佳化技巧，以及可用來衡量成效的工具。",
+      "url": "https://realm.io/news/360andev-jake-wharton-java-hidden-costs-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Groupon 的 Danny Preussler：走向世界各地",
+      "summary": "Danny Preussler 在 droidcon Zagreb 2016 的演講，主題是國際化（i18n）與在地化（l10n）。",
+      "url": "https://www.youtube.com/watch?v=nk78DRUoIIA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jake Wharton 談 RxJava（2）",
+      "summary": "本集邀請 Jake Wharton 回顧自上次受訪以來 RxJava 1.x 的進展，並展望 RxJava 2 即將帶來的改進。",
+      "url": "http://fragmentedpodcast.com/episodes/053-jake-wharton-on-rxjava-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Complications API",
+      "summary": "Daniele Bonaldo 在 Londroid 介紹 Complications API。",
+      "url": "https://skillsmatter.com/skillscasts/8857-complications-api#video",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 第 54 集：AAPT",
+      "summary": "本集由 Chet 和 Tor 訪問 Android 框架團隊的 Adam Lesinski，聊聊他負責開發的 aapt（Android Asset Packaging Tool）。",
+      "url": "http://androidbackstage.blogspot.com/2016/08/episode-54-aapt.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TheContext 第 6 集第 1 部分",
+      "summary": "本集團隊與 Fernando Cejas 討論持續整合與持續交付。",
+      "url": "https://github.com/artem-zinnatullin/TheContext-Podcast/blob/master/show_notes/Episode_6_part1.md",
+      "sponsored": false
+    }
+  ]
+}

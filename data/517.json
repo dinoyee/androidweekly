@@ -1,0 +1,231 @@
+{
+  "number": 517,
+  "date": "2022-05-08",
+  "href": "/issues/issue-517",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose 中使用 MotionLayout",
+      "summary": "James Shvarts 示範如何在 Jetpack Compose 中用 MotionLayout 讓多個元件連動，呈現動畫效果。",
+      "url": "https://www.valueof.io/blog/motionlayout-in-compose-motion-scene-json5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Stream 更快打造即時聊天功能",
+      "summary": "Stream 的 Android v5 更新強化離線儲存，提供可深度自訂的 UI 元件，對 Jetpack Compose 的支援也已進入穩定版，還有更多新功能！",
+      "url": "https://getstream.io/chat/sdk/android/?utm_source=AndroidWeekly&utm_medium=Newsletter_Content_Ad&utm_content=Developer&utm_campaign=AndroidWeekly_Apr2022_AndroidChatSDK",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "集合：Map",
+      "summary": "Dave Leeds 全面介紹 Kotlin 的 Map。",
+      "url": "https://typealias.com/start/kotlin-maps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "找回狀態管理的反應能力",
+      "summary": "Gabor Varadi 探討實作 MVI 反應式狀態管理的另一種方式。",
+      "url": "https://zhuinden.medium.com/reclaim-the-reactivity-of-your-state-management-say-no-to-imperative-mvi-3b23ca6b8537",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "免費 Play Store 資料安全性報表產生器",
+      "summary": "Privado CLI 會掃描應用程式的程式碼，自動辨識應用程式收集的資料類型，以及與 SDK 分享的資料類型，再據此產生可直接匯入 Play Store 控制台的資料安全性報表。點此進一步了解這項免費工具。",
+      "url": "https://www.privado.ai/data-safety-report?utm_source=paid&utm_medium=email-androidw&utm_campaign=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "偵測使用者所在房間的 Android 應用程式",
+      "summary": "家裡可能到處都有藍牙裝置，Grzegorz Matyszczak 於是開發了一款 Android 應用程式，利用這些裝置判斷你在哪個房間。",
+      "url": "https://smartification.dev/room-presence-detection-app-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 開發的省時技巧",
+      "summary": "Vinay Gaba 分享一項 Android Studio 設定，長期下來能為撰寫 Compose 程式碼省下不少時間。",
+      "url": "https://www.jetpackcompose.app/articles/productivity-hack-to-save-tens-of-engineering-hours-when-working-with-Jetpack-Compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow：輕鬆處理本機與遠端資料",
+      "summary": "Florent Blot 示範如何用 Kotlin Flow 輕鬆處理本機與遠端資料。",
+      "url": "https://proandroiddev.com/kotlin-flow-the-easy-way-to-deal-with-local-and-remote-data-fbcbc67eb7a5?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 使用可下載字型",
+      "summary": "Pankaj Rai 介紹即將推出的 Compose 1.2.0 如何支援可下載字型，用法與 Android Views 既有的功能類似。",
+      "url": "https://proandroiddev.com/downloadable-fonts-with-jetpack-compose-561c6301b919?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Fastlane 與 GitHub Actions 為不同產品變種的 Android 應用程式建立 CI/CD 流程",
+      "summary": "Kashif Mehmood 用 Fastlane 將繁瑣的流程自動化，建置 APK 或 AAB 並透過 Firebase App Distribution 分發。",
+      "url": "https://blog.kotlin-academy.com/ci-cd-pipeline-for-flavoured-android-apps-using-fastlane-and-github-actions-2362253a7f8?source=rss----e57b304801ef---4&gi=6053f7688cf9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "EventListener 像是更好用的日誌",
+      "summary": "Jesse Wilson 探討如何透過定義事件監聽器，讓系統的運作變得可觀測。這個模式簡單卻功能強大。",
+      "url": "https://publicobject.com/2022/05/01/eventlisteners-are-good/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "雙螢幕應用程式的無障礙設計",
+      "summary": "Bianca Miron 深入探討如何改善以 View 建構的版面的無障礙體驗，特別是在雙螢幕裝置上。",
+      "url": "https://devblogs.microsoft.com/surface-duo/accessibility-dual-screen/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2022 春季 Compose 黑客松系列",
+      "summary": "Zach Klippenstein 每天記錄他在 Compose 團隊內部黑客週的開發進度，分享如何擴充 Compose 的文字編輯 API，讓使用方式更有彈性。",
+      "url": "https://dev.to/zachklipp/series/17970",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上測試 Kotlin 協程",
+      "summary": "Google 推出新的 Kotlin 協程測試指南，介紹 kotlinx.coroutines.test 1.6 新增的測試 API，以及測試 Android 程式碼所需的最佳實務。",
+      "url": "https://developer.android.com/kotlin/coroutines/test",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 SwiftUI 與 Jetpack Compose 中使用 Kotlin Multiplatform ViewModel",
+      "summary": "Aleksey Mikhailov 透過簡單範例，示範如何用共用程式碼建立 ViewModel，並在 Jetpack Compose 與 SwiftUI 中使用。",
+      "url": "https://medium.com/icerock/how-to-use-kotlin-multiplatform-viewmodel-in-swiftui-and-jetpack-compose-8158e98c091d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 框架究竟如何觸發 ANR？",
+      "summary": "除了主執行緒阻塞 5 秒，還有許多原因會觸發 ANR。這場線上研討會將深入介紹 Android 監控、處理及觸發 ANR 的內部機制，以及在正式環境偵測 ANR 的不同方法。",
+      "url": "https://go.embrace.io/WBNR-How-the-Android-Framework-Monitors-Processes-and-Triggers-ANRs_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-5-8",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 70k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "讓 Roboto 更有彈性",
+      "summary": "隨著 Roboto Flex 推出，Google 最受歡迎的字型也能依需求調整。",
+      "url": "https://material.io/blog/roboto-flex",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（多倫多或溫哥華）",
+      "summary": "Konrad 歡迎各種資歷的 Android 開發者加入行動開發團隊，為全球最令人期待的企業打造原生應用程式。我們有 200+ 名開發者，喜歡挑戰難題、學習新知，也享受開發的樂趣！",
+      "url": "https://grnh.se/3e62bee73us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（美國，遠端）",
+      "summary": "Doximity 誠徵 Android 軟體工程師，加入由 10 名 Android 工程師組成的團隊。公司位於加州舊金山，整個 Android 團隊都採遠端工作，並使用業界標準工具協作。",
+      "url": "https://grnh.se/3bc1bcab1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端）",
+      "summary": "Fabulous 誠徵資深 Android 開發者，讓你寫的程式碼服務全球數百萬使用者。",
+      "url": "https://apply.workable.com/fabulousco/j/D5C26AAF24/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeCG",
+      "summary": "用 Compose 探索電腦圖學的實驗場。",
+      "url": "https://github.com/Jaseemakhtar/ComposeCG",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PowerSpinner",
+      "summary": "輕量的 Android 下拉式彈出選單，可完整自訂外觀、箭頭與動畫。",
+      "url": "https://github.com/skydoves/PowerSpinner",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Jetpack Compose 學 Android，無須程式設計經驗！",
+      "summary": "Google 已推出 Android Basics with Compose 課程的前兩個單元。",
+      "url": "https://android-developers.googleblog.com/2022/05/new-android-basics-with-compose-course.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "eBay 針對平板最佳化，在 Google Play 獲得 4.7 分",
+      "summary": "eBay Android 工程師 Matthew Mossman 分享團隊如何為大螢幕最佳化 eBay 應用程式，以及他們觀察到的平板使用者參與度與使用體驗變化。",
+      "url": "https://www.youtube.com/watch?v=8gGXwOxHQjk",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.7.0-Beta 發布",
+      "summary": "Kotlin 1.7.0 的首個預覽版 Kotlin 1.7.0-Beta 已推出！",
+      "url": "https://blog.jetbrains.com/kotlin/2022/05/kotlin-1-7-0-beta/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "解構宣告",
+      "summary": "Sebastian 示範如何用 Kotlin 的解構宣告，從單一物件一次建立多個變數。",
+      "url": "https://www.youtube.com/watch?v=zu1PUAvk_Lw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 開發者的 5 個面試技巧",
+      "summary": "Bhavna Thacker 分享 5 個面試技巧，幫助 Android 開發者做好準備，在面試中脫穎而出。",
+      "url": "https://www.youtube.com/watch?v=L54iK_RhXJM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Manoel Aranda Neto、Roman Zavarnitsyn 聊 Sentry SDK",
+      "summary": "Nicola Corti 再次邀請 Sentry SDK 團隊成員，暢談監控、效能剖析與程式插樁。",
+      "url": "https://thebakery.dev/33/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Play Store",
+      "summary": "本集邀請 Play 團隊的 Jon 與 Andrew 聊聊 Play Store 應用程式。",
+      "url": "https://adbackstage.libsyn.com/episode-185-play-store",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gradle 入門",
+      "summary": "Philipp Lackner 介紹 Android Gradle 的核心概念，包括不同建置類型（如 debug、release）、產品變種及其用途、建置變體，以及如何運用不同的來源集。",
+      "url": "https://www.youtube.com/watch?v=o0M4f5djJTQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Worldwide 2022 年 4 月場",
+      "summary": "播放清單收錄 4 月發布的所有新演講。",
+      "url": "https://www.youtube.com/playlist?list=PLjQD4n5Df70H_R71pIJG997WrlZw7_rF4",
+      "sponsored": false
+    }
+  ]
+}

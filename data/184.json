@@ -1,0 +1,182 @@
+{
+  "number": 184,
+  "date": "2015-12-20",
+  "href": "/issues/issue-184",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 multidex 會拖慢應用程式啟動速度",
+      "summary": "本文適合初次接觸 multidex 的開發者，也適合已使用 multidex、想看看作者發現哪些效能改善的讀者。",
+      "url": "https://medium.com/groupon-eng/android-s-multidex-slows-down-app-startup-d9f10b46770f#.jqwaiogk5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何理解 RxJava 的 Subject（第 1 篇）",
+      "summary": "Kaushik Gopal 展開系列文章，揭開 Rx Subject 的神祕面紗。",
+      "url": "https://tech.instacart.com/how-to-think-about-subjects-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用自訂 Lint 規則協助開發者",
+      "summary": "Jeremie Martinez 分享對 Android Lint 規則的看法，並以具體範例示範如何在 Android 專案中整合自訂規則。",
+      "url": "http://jeremie-martinez.com/2015/12/15/custom-lint-rules/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼要用 fitsSystemWindows？",
+      "summary": "Google 開發者倡議者 Ian Lake 分享使用 fitsSystemWindows 旗標的技巧。",
+      "url": "https://medium.com/google-developers/why-would-i-want-to-fitssystemwindows-4e26d9ce1eec?linkId=19685562#.tjiswxqwo",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 EditText 可編輯，裡面的連結也可點選",
+      "summary": "Dan Lew 示範如何讓 EditText 支援連結：使用者可以輸入網址，離開編輯狀態後就能點選。",
+      "url": "http://blog.danlew.net/2015/12/14/making-edittexts-with-links-both-clickable-and-editable/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 中用 product flavors 建立隔離測試環境",
+      "summary": "本文探討測試結果時好時壞的問題，並介紹建立隔離測試環境的簡單做法。",
+      "url": "http://android-developers.blogspot.com/2015/12/leveraging-product-flavors-in-android.html?linkId=19576836",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rx 的短暫不一致其實不是問題",
+      "summary": "Observable 有時會發出暫時不一致的結果，這種現象稱為 glitch。André Staltz 探討為什麼這其實無妨。",
+      "url": "http://staltz.com/rx-glitches-arent-actually-a-problem.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "人人都能用向量圖（再探）",
+      "summary": "隨著 Android Studio 2.0 Preview 系列版本推出，Mark Allison 再次檢視 SVG 轉換工具，看看有哪些改進。",
+      "url": "https://blog.stylingandroid.com/vectors-for-all-slight-return/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發小技巧（第 5 期）",
+      "summary": "給 Android 開發者的 8 則小技巧。",
+      "url": "http://willowtreeapps.com/blog/android-development-tidbits-no-5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Android 記憶體分析與管理",
+      "summary": "本文介紹 Android 的記憶體管理，說明開發 Android 應用程式時如何分析並減少記憶體用量。",
+      "url": "https://acadgild.com/blog/analyze-manage-android-devices-memory-allocation-through-ddms-mat/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 RxAndroid（第 5 篇）",
+      "summary": "上篇提到，即使用了反應式程式設計，應用程式中耗用大量記憶體的元件仍可能無法釋放，白白占用使用者的資源。本文示範如何修正這個問題。",
+      "url": "https://medium.com/crunching-rxandroid/crunching-rxandroid-part-5-1dd5fba89058#.26o1exs6z",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "教學：用即時訊息打造互動式應用程式",
+      "summary": "別再濫發 GCM 訊息了！用 Magnet 的開源訊息 SDK 為 Android 應用程式打造即時功能，重新認識訊息傳遞能帶來哪些互動體驗。",
+      "url": "http://developer.magnet.com/documentation/?utm_source=Android%20Weekly&utm_medium=Banner&utm_content=GCM%20Tutorial&utm_campaign=AW%20Newsletter%20121215",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "輕鬆為原生應用程式導入持續整合",
+      "summary": "厭倦了設定 Jenkins 嗎？Greenhouse 為 Android 和 iOS 應用程式提供雲端持續整合服務。只要點幾下就能啟用，每次提交程式碼都會自動建置、測試並發布應用程式。使用優惠碼「XMAS15」可免費使用一個月！",
+      "url": "http://greenhouseci.com/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Android 開發覺醒！JRebel for Android 1.0",
+      "summary": "JRebel for Android 能偵測程式碼與資源檔的變更，省去建置、安裝與執行步驟，讓你立即看到修改效果，同時保留應用程式當下的狀態。模擬器與實機都適用。",
+      "url": "http://zeroturnaround.com/blog/announcing-jrebel-for-android-1-0-android-development-awakens/",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Trello 徵 Android 開發者",
+      "summary": "我們對 Trello 有許多計畫，正在尋找優秀的開發者一起實現。如果你熱愛 RxJava，也有開發高度互動應用程式的經驗，歡迎加入！",
+      "url": "https://trello.com/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "來 PSPDFKit 一起打造 SDK",
+      "summary": "你熟悉 Android，卻對一般的應用程式專案提不起勁嗎？我們的 SDK 獲多家知名企業採用，剛推出的版本 2 支援編輯註解。許多應用程式都使用 PSPDFKit，也帶給我們獨特的挑戰。加入我們，一起把 SDK 做得更好！",
+      "url": "https://pspdfkit.com/jobs/#section_android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "bullet",
+      "summary": "為 Dagger2 的 Component 提供類似 Dagger1 的 ObjectGraph API。",
+      "url": "https://github.com/tbroyer/bullet/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "circular-slider-android",
+      "summary": "Circular Slider 是用於選取數字的 Android 自訂 View。操作方式類似一般滑桿（SeekBar），可沿著圓周滑動。",
+      "url": "https://github.com/milosmns/circular-slider-android",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 高效能音訊",
+      "summary": "想在 Android 上兼顧最佳音訊效能與音質，可參考新推出的 High-Performance Audio on Android 網站。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/bCjGXMTy8gT",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Cloud Messaging 一路走來",
+      "summary": "Google Cloud Messaging 支援主題訊息，讓你輕鬆將使用者裝置分組，一次傳送訊息給整組裝置。",
+      "url": "http://googledevelopers.blogspot.com/2015/12/google-cloud-messaging-weve-come-long.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "為專案建立實用的 .proguard 檔案",
+      "summary": "收錄 60+ 個 .proguard 範本，靈感來自 gitignore.io 與 Valery Kuznetsov 撰寫的 ProGuard 設定片段。",
+      "url": "https://proguard.herokuapp.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "認識 ClassyShark",
+      "summary": "Google 開發者倡議者 Boris Farber 專注於資料密集型 Android 應用程式。他寫了一個簡單的 Swing 應用程式，可讀取 JAR 檔案，透過反射從載入的類別產生類似 Java 的程式碼。",
+      "url": "https://medium.com/@BorisFarber/welcome-classyshark-b632ae8488b4#.q6uj21xzq",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Developer Show 第 006 集",
+      "summary": "本週介紹 Unity 遊戲引擎、新的 Google Cast Remote Display API 與 Cloud Vision API。全新單元「#AskDevShow」還會揭曉 Reto 的 Android Studio 盒子裡裝了什麼。",
+      "url": "https://www.youtube.com/watch?v=lOD6SJd9kgQ&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fragmented 024：給 Android 開發者的 Effective Java",
+      "summary": "Kaushik 探討 Joshua 在《Effective Java》中的第 6 條建議：清除不再使用的物件參照。",
+      "url": "http://fragmentedpodcast.com/episodes/24/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Chris Jenkins",
+      "summary": "Huyen 與 Chris Jenkins 深聊技術細節，回顧他開發自訂字型函式庫 Calligraphy 的曲折歷程。",
+      "url": "https://www.youtube.com/watch?v=WZkZVCWxIXs&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

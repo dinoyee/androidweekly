@@ -1,0 +1,189 @@
+{
+  "number": 357,
+  "date": "2019-04-14",
+  "href": "/issues/issue-357",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何發布 Android 函式庫",
+      "summary": "Karol Wrótniak 帶你逐步將 Android 函式庫發布到 Maven 存放庫，並比較各種做法的優缺點。",
+      "url": "https://medium.com/p/how-to-distribute-android-libraries-c1fb109e3e36?source=email-555c3f49a683--writer.postDistributed&sk=318213d19eff4f26b4c0ed87bcd3f0ff",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Android Lint，寫出易於維護的程式碼",
+      "summary": "現有的 Lint 檢查有時無法涵蓋程式碼中的特定問題。Sven Vidak 示範如何實作自訂檢查來找出這些問題。",
+      "url": "https://infinum.co/the-capsized-eight/what-is-android-lint-and-how-helps-write-maintainable-code",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上載入本機網頁內容",
+      "summary": "Android 有四種方式可以載入儲存在本機的網頁內容，從好用到非常糟糕都有。Erik Hellman 逐一說明各種做法的好壞。",
+      "url": "https://hellsoft.se/loading-local-web-content-on-android-80ea09cd748b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Vettery 找 Android 工作",
+      "summary": "Vettery 專注於開發者職缺，對求職者完全免費。有興趣嗎？送出個人履歷，審核通過後，就有機會直接收到正在擴編開發團隊的頂尖公司發來的面試邀請。",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "巧用委派屬性設計 API",
+      "summary": "Márton Braun 分享 Krate 的 API 設計取捨，特別著重 Kotlin 委派屬性的運用。Krate 是封裝 Android SharedPreferences 的函式庫。",
+      "url": "https://blog.autsoft.hu/delightful-delegate-design/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio Project Marble：Lint 效能",
+      "summary": "Google 延續 Project Marble 的目標，調查 Lint 的效能與改善空間。Matthew Gharrity 說明團隊解決幾項主要效能問題的技術細節。",
+      "url": "https://medium.com/androiddevelopers/android-studio-project-marble-lint-performance-8baedbff2521",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何搭配 WorkManager 與 RxJava",
+      "summary": "Paulina Sadowska 示範如何搭配使用 WorkManager 與 RxJava，並說明可能遇到的問題。",
+      "url": "https://proandroiddev.com/how-to-use-workmanager-with-rxjava-b5936f68e024",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 應用程式中實作 ML Kit 的 Smart Reply API",
+      "summary": "你的應用程式有即時通訊功能嗎？Harshit Dwivedi 示範如何在 Android 應用程式中加入 ML Kit 的智慧回覆功能。",
+      "url": "https://heartbeat.fritz.ai/implementing-ml-kits-smart-reply-api-in-an-android-app-d031183764b7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "建立簡易 Android 待辦事項應用程式，第 1 部分：Room",
+      "summary": "Maxime Dupierreux 在這個三篇系列中，示範如何運用 Room、LiveData 與 Android Q Beta 新增的通知泡泡 UI 元素，開發小型待辦事項應用程式。第 1 篇從建立應用程式開始，接著設定 Android 的 ORM 函式庫 Room。",
+      "url": "https://medium.com/@mdupierreux/creating-a-simple-todo-app-in-android-part-1-room-606ec26c243",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "建立簡易 Android 待辦事項應用程式，第 3 部分：通知泡泡",
+      "summary": "Maxime Dupierreux 在第 3 篇實作通知泡泡。泡泡讓使用者能在保留目前操作情境的同時，優先處理重要資訊並操作另一個應用程式內的功能。即使在裝置上切換 Activity，這些功能也能隨時取用。",
+      "url": "https://medium.com/@mdupierreux/creating-a-simple-todo-app-in-android-part-3-notification-bubbles-f3702c5e9b07",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "建立簡易 Android 待辦事項應用程式，第 2 部分：LiveData 與 ViewModel",
+      "summary": "Maxime Dupierreux 在第 2 篇示範如何建立 ViewModel 與 LiveData。",
+      "url": "https://medium.com/@mdupierreux/creating-a-simple-todo-app-in-android-part-2-livedata-viewmodel-f84fc1e88d1f",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Tilda Publishing 免費圖示",
+      "summary": "這 700+ 款圖示可免費用於個人與商業專案，使用時必須標示出處為 Tilda Publishing。",
+      "url": "https://tilda.cc/free-icons/?ref=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "行動軟體開發者",
+      "summary": "你須具備 4+ 年行動開發經驗，熟悉 Objective C、Swift、Java 或 Kotlin，能協助開發 iPhone 或 Android 應用程式，或同時支援兩個平台。須具備物件導向設計經驗。",
+      "url": "https://mindgrub.bamboohr.com/jobs/view.php?id=77",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Twitch Android 工程師",
+      "summary": "Twitch 行動工程團隊負責開發 Android 與 iOS 平台的觀看應用程式。身為 Android 軟體工程師，你將參與這款快速演進的原生應用程式的核心開發工作，讓數百萬名使用者藉此進入 Twitch 社群。",
+      "url": "https://jobs.lever.co/twitch/bbc93f07-822a-4713-a41c-e0cc68807637",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 語音與視訊 SDK 資深軟體工程師",
+      "summary": "Twilio 正快速成長，誠徵資深軟體工程師加入 Voice and Video SDKs 團隊，協助開發者以 WebRTC 打造豐富的影音體驗。你開發的 SDK 將面向使用 Twilio 的 2M+ 名開發者。",
+      "url": "https://boards.greenhouse.io/twilio/jobs/1625517",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者：從零打造一家銀行",
+      "summary": "Starling Bank 的工程師熱愛動手開發、嘗試新點子、學習新技術，並與各部門合作推出出色的產品與功能。如果你也願意為棘手的技術問題找出簡潔巧妙的解法，歡迎與我們聯絡。",
+      "url": "https://www.workable.com/j/C73DDED360",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "BabylonHealth 資深 Android 工程師",
+      "summary": "我們正招募數名 Android 工程師加入現有的 17 人團隊，讓全世界每個人都能取得負擔得起的醫療服務。團隊採用 MVI 搭配 Clean Architecture，50% 的程式碼使用 Kotlin，重視每項實作的品質。",
+      "url": "https://jobs.lever.co/babylonhealth/29884d44-ff18-41b8-ac38-4ad66a59f585",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Over Android 工程師 🎨 💚 🌈",
+      "summary": "加入我們，幫助數百萬人發揮創意。團隊有許多功能等著開發，包括影片剪輯、濾鏡、混合模式與協作工具。如果這份工作適合你，歡迎聯絡我們，讓我們多認識你！",
+      "url": "https://madewithover.com/work-at-over/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DiscreteSlider",
+      "summary": "DiscreteSlider 提供 API，可建立符合 Material Design 規範、帶有數值標籤的滑桿，也支援選取範圍的雙端滑桿模式。",
+      "url": "https://github.com/hearsilent/DiscreteSlider",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxWorkManagerObservers",
+      "summary": "這個函式庫提供一組 WorkManager 與 LiveData 擴充函式，讓你以反應式方式觀察已排入佇列的工作。",
+      "url": "https://github.com/PaulinaSadowska/RxWorkManagerObservers",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Lawnchair",
+      "summary": "Lawnchair 可取代 Pixel Launcher，並支援自訂。這個程式碼存放庫收錄從零完整重寫的版本，簡稱 V2。",
+      "url": "https://github.com/LawnchairLauncher/Lawnchair",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "簡化免安裝應用程式的開發流程",
+      "summary": "從 Android Gradle plugin 3.4.0 起，Google 開始逐步淘汰 feature 與 instant app 外掛，改用支援免安裝體驗的 App Bundle。",
+      "url": "https://android-developers.googleblog.com/2019/04/google-play-instant-feature-plugin.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "運用 Play Console 的新分析資料改善訂閱成效",
+      "summary": "隨著市場成熟，提供訂閱服務的開發者若要維持成長，就必須更加重視訂閱轉換率與續訂率。",
+      "url": "https://android-developers.googleblog.com/2019/04/optimize-your-subscriptions-with-new.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android Studio 將 PNG 轉為 WebP，縮小 APK",
+      "summary": "Nate Ebel 在影片中示範如何在 Android Studio 將 PNG 轉為 WebP，縮小 APK。",
+      "url": "https://www.youtube.com/watch?v=LGoKUXNZxoA&feature=youtu.be&app=desktop",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Kotliners 研討會：2019 年 6 月 7 日",
+      "summary": "別錯過今夏在歐洲中心舉辦的 Kotlin 盛會！Kotliners 涵蓋各種 Kotlin 主題，分為兩個議程軌，一軌探討 Android 開發實務，另一軌聚焦前沿技術。講者包括來自 JetBrains、The New York Times、N26、47 Degrees、Koin 的專家，以及 Google Developer Experts。立即購票！",
+      "url": "https://www.conferenceforkotliners.com/",
+      "sponsored": false
+    }
+  ]
+}

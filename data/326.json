@@ -1,0 +1,182 @@
+{
+  "number": 326,
+  "date": "2018-09-09",
+  "href": "/issues/issue-326",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android P 的通知強化功能",
+      "summary": "Joe Birch 深入介紹 Notification APIs 新增的通知功能。",
+      "url": "https://medium.com/google-developer-experts/exploring-android-p-enhanced-notifications-a9adb8d78387",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的機器學習入門（第 1 篇）",
+      "summary": "Mark Allison 在這個短篇系列中，探討他將預先訓練好的 TensorFlow Lite 模型整合進 Android 應用程式時遇到的問題與難處。",
+      "url": "https://blog.stylingandroid.com/ml-for-android-developers-part-1-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式測試遇到這些限制？做法可能有問題",
+      "summary": "如果你無法在同一平台測試網頁、原生與混合式行動應用程式，看不到地端與雲端實機的測試資料，或無法沿用熟悉愛用的自動化框架與行動測試工具，就來看看 Kobiton。",
+      "url": "https://goo.gl/Rqrnd1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Android Extensions 完整指南",
+      "summary": "Kotlin Android Extensions 是一款 Kotlin 外掛程式，讓你在 Activity、Fragment 和 View 中都能輕鬆取得所需的 View。",
+      "url": "https://proandroiddev.com/kotlin-android-extensions-the-definitive-guide-786d190b30e7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式的錯誤和閃退總是修得不夠快？",
+      "summary": "HeadSpin 讓你查看閃退與 UI 錯誤發生時的用戶端、用戶端與伺服器間的通訊、網路及 UI 指標。追蹤導致閃退的使用者操作流程，輕鬆重現錯誤，更快修正根本問題。點此瞭解更多。",
+      "url": "https://headspin.io/products?utm_campaign=us-betacampaign-18&utm_medium=email&utm_source=androidweekly&utm_content=beta&utm_size=1x1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Retrofit 快取回應，離線也能用",
+      "summary": "Bapusaheb Patil 說明如何在應用程式中啟用 Retrofit 快取，暫存回應供日後使用，全程無須資料庫。",
+      "url": "https://medium.com/mindorks/caching-with-retrofit-store-responses-offline-71439ed32fda",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Hired 找到下一份 Android 工作",
+      "summary": "Hired 是智慧媒合科技人才與全球創新領先企業的求職平台。我們結合先進技術與客觀的職涯輔導，讓人才與雇主更快找到合適的對象。我們希望每個人都能找到喜歡的工作。",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin DSL 為 Android 應用程式撰寫支援多種 product flavor 的建置指令碼",
+      "summary": "Saroj 逐步說明如何使用 Gradle 的 Kotlin DSL 建置具備多種 product flavor 的應用程式。",
+      "url": "https://medium.com/@nksaroj/multi-flavoured-kotlin-dsl-build-script-for-android-app-2d51577e76fb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 應用程式中設定 Kotlin EAP",
+      "summary": "看到下一版 Kotlin 的新功能，想搶先試用嗎？Juan Ignacio Saravia 示範如何設定 Kotlin EAP，體驗最新功能。",
+      "url": "https://medium.com/@juanchosaravia/setup-kotlin-eap-in-your-android-app-73f2c06308e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 ML Kit 辨識影像",
+      "summary": "Aldo Olivares 示範如何使用 Google 新推出的 ML Kit 函式庫，輕鬆為 Android 應用程式加入機器學習功能，進行影像辨識。",
+      "url": "https://www.raywenderlich.com/6064-image-recognition-with-ml-kit",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "笑一個，Kotlin Snapshot 測試來了",
+      "summary": "Kotlin Snapshot 是簡化斷言寫法的測試函式庫。它以快照比對的方式，驗證受測程式的行為是否符合預期。",
+      "url": "https://blog.karumi.com/kotlin-snapshot-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 ML Kit 使用自訂 TensorFlow 模型：認識輸入與輸出",
+      "summary": "延續上週的文章，Miquel Beltran 詳細說明將模型匯入 ML Kit 時，如何正確設定輸入與輸出參數。",
+      "url": "https://proandroiddev.com/custom-tensorflow-models-on-ml-kit-understanding-input-and-output-ca0b2c27be5f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓程式碼審查少一點挫折",
+      "summary": "希望你的軟體開發流程已經納入程式碼審查。團隊應該透過審查合作，而不批判個人，藉此提升程式碼品質、促進知識分享。Annyce Davis 分享如何讓團隊在審查過程中少受挫。",
+      "url": "http://adavis.info/2018/09/frustration-free-code-reviews.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓手勢操作也有無障礙提示",
+      "summary": "Victoria Gonda 分享一個技巧，只需幾行簡單的自訂程式碼，就能讓使用無障礙功能的人獲得更好的手勢操作體驗。",
+      "url": "https://overflow.buffer.com/2018/09/05/announce-actions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "有效處理 Android 既有程式碼",
+      "summary": "Chuck Greb 在系列首篇探討如何運用各種技巧，讀懂、維護、改善既有程式碼，並讓它持續演進。",
+      "url": "https://medium.com/android-testing-daily/working-effectively-with-android-legacy-code-b71414f195d6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TransitionDrawable：Android 框架裡的實用小工具",
+      "summary": "Juhani Lehtimäki 在開發內部專案時，發現 Android 框架裡有個實用功能。它存在已久，許多人卻可能是第一次聽說。",
+      "url": "https://proandroiddev.com/transitiondrawable-small-gems-of-the-android-framework-4dcdd3c83319",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何充分把握 Firebase Summit",
+      "summary": "Kaan Mamikoglu 分享參加研討會或類似活動的實戰技巧，讓你充分運用與會時間。",
+      "url": "https://medium.com/@iamkaan/getting-the-most-out-of-firebase-summit-76a27c7ca05a",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "我們正在徵求資深 Android 工程師，一起讓 Memrise 成為 Play 商店排名 #1 的學習應用程式。99.6% 的使用者未遇過閃退，你可以專注開發新功能，無須花時間維護，並與打造 Google Play 2017 年度最佳應用程式的團隊共事。",
+      "url": "https://memrise.workable.com/jobs/628431",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "中階／資深 Android 軟體開發工程師",
+      "summary": "Karlmax Berlin 是通過 Google 認證的 Android 開發公司。你將與團隊一起開發新應用程式，也會維護並改良客戶既有的應用程式。",
+      "url": "https://karlmax-berlin.com/en/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "Snap Inc 正在招募各職級的 Android 工程師！加入工程團隊後，你將參與設計與開發每天有數百萬名 Snapchat 使用者使用的功能，扮演關鍵角色。",
+      "url": "https://grnh.se/1fade58d1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KotlinSnapshot",
+      "summary": "快照測試是一種斷言策略：將物件實例序列化為人類可讀的格式，再比對結果。這些快照會和原始碼一起存入版本庫，納入版本控制。",
+      "url": "https://github.com/Karumi/KotlinSnapshot",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PowerMenu",
+      "summary": "讓你輕鬆實作彈出式選單的函式庫。",
+      "url": "https://github.com/skydoves/PowerMenu",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Firebase Android SDK 開放原始碼",
+      "summary": "Google 首波公開 Cloud Firestore、Cloud Functions、Realtime Database、Storage 與 FirebaseCommon SDK 的原始碼，未來還會陸續公開更多 SDK。別忘了為這個版本庫加星號或開啟關注。",
+      "url": "https://firebase.googleblog.com/2018/09/open-sourcing-firebase-android-sdk.html?linkId=56515025",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "最佳化 CI 流程",
+      "summary": "在這場線上研討會錄影中，Gradle Enterprise 團隊主管 Etienne Studer 與 Luke Daley 示範如何運用建置快取、建置掃描、效能儀表板，以及與 TeamCity 等主流 CI 服務的整合，加快 CI 流程。",
+      "url": "https://gradle.com/optimize-your-ci-pipeline/",
+      "sponsored": false
+    }
+  ]
+}

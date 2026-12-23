@@ -1,0 +1,245 @@
+{
+  "number": 204,
+  "date": "2016-05-08",
+  "href": "/issues/issue-204",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "JRebel 與 Instant Run 比較",
+      "summary": "Oleg Šelajev 介紹兩種機制，兩者都號稱能透過熱重載 Java 程式碼縮短開發週期。",
+      "url": "https://medium.com/@shelajev/looking-at-jrebel-for-android-and-instant-run-how-to-update-code-and-resources-in-android-89b5fc69a98a#.yaw9lx20y",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "給 Android 開發者的 RxJava 學習資源",
+      "summary": "Annyce Davis 深入研究 RxJava，尤其關注它在 Android 應用程式中的用法。她分享沿途找到的資源，幫助其他人學習反應式程式設計。",
+      "url": "http://www.adavis.info/2015/12/learning-rxjava-for-android-devs.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Instant Run 如何運作？",
+      "summary": "Reto Meier 解說 Instant Run 在 Android Studio 中的運作原理。",
+      "url": "https://medium.com/google-developers/instant-run-how-does-it-work-294a1633367f#.qw7xnzrpm",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Google Maps 上顯示數以萬計的標記",
+      "summary": "本文示範如何擴充 Android 裝置上 Google Maps API 的能力，讓應用程式能繪製數萬到十萬個標記，但標記種類有所限制。",
+      "url": "http://leaks.wanari.com/2016/05/05/rendering-markers-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bourbon：Dribbble、Android、MVP 與共用程式碼模組",
+      "summary": "Joe Birch 分享如何為多種 Android 目標裝置打造 Dribbble 用戶端 Bourbon，介紹採用的架構，並說明幾項設計決策的理由。",
+      "url": "https://medium.com/exploring-android/introducing-bourbon-dribbble-android-mvp-and-a-common-code-module-1d332a4028b5#.4qh3l1fkd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 從零開始：認識 View 與 ViewGroup",
+      "summary": "Paul Trebilcox-Ruiz 介紹幾種常用來顯示內容的 View 元件，以及它們的用法。",
+      "url": "http://code.tutsplus.com/tutorials/android-from-scratch-understanding-views-and-view-groups--cms-26043",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MVP 類別的命名慣例",
+      "summary": "Paul Blundell 以 Model View Presenter 為例探討類別命名，並示範一項能讓程式碼更簡潔易讀的改動。",
+      "url": "https://www.novoda.com/blog/better-class-naming/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "保護傳輸中的資料",
+      "summary": "Android 安全團隊正在開發新工具，協助開發者保護傳輸中的使用者資料。",
+      "url": "https://plus.google.com/+JeffSharkey/posts/ZLFTiXkcLZS",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MVVM 與 RxJava 的絕佳組合",
+      "summary": "Droidcon Zagreb 2016「MVVM 與 RxJava 的絕佳組合」演講投影片。",
+      "url": "http://www.slideshare.net/FlorinaMuntenescu/mvvm-and-rxjava-the-perfect-mix-61526418",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Something O’Clock 第 6 篇",
+      "summary": "這個穿戴式應用程式透過 DataApi 將資料儲存在本機，並利用內建機制保護資料完整性。Mark Allison 示範資料存好後，如何觸發 UI 更新。",
+      "url": "https://blog.stylingandroid.com/something-oclock-part-6/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bonjour Android，Zeroconf 來了",
+      "summary": "Roberto Orgiu 深入研究 Zero Configuration Protocol 及其在 Android 上的實作。達成相同目的有多種做法，各有優缺點。",
+      "url": "https://medium.com/@_tiwiz/bonjour-android-its-zeroconf-8e3d3fde760e#.exkmi2t4p",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild：輕鬆實現持續整合與交付",
+      "summary": "Buddybuild 是行動應用程式的持續整合與部署平台，只要幾分鐘就能完成設定。透過 SDK 即可輕鬆取得使用者的即時意見與當機報告，省去拼湊、維護建置、部署、當機回報與意見回饋系統的工夫，專心打造使用者喜愛的應用程式。",
+      "url": "https://buddybuild.com/?ref=androidweekly0508",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "換個更好的技術組合！",
+      "summary": "Android 工程師在 Hired 上通常能在 1 週內收到 5+ 份錄取邀約。立即接觸 3,500+ 家公司，找到期待已久的新機會。",
+      "url": "https://hired.com/?utm_source=newsletter&utm_medium=androidweekly&utm_term=cat-tech-android&utm_campaign=q2-16&utm_location=us&utm_content=betterstack",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Android 開發者必懂的 UX 基礎，第 1 篇",
+      "summary": "John Carpenter 透過系列文章，向程式設計師介紹每個人都該了解的 UX 原則。",
+      "url": "https://medium.com/@johncarpenter/the-absolute-minimum-android-developers-need-to-know-about-ux-part-1-of-5-cab50bbcf787#.dtvzn1i8y",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Yelp 幫助全球消費者找到優質在地商家。我們正在招募各種資歷的 Android 開發者，歡迎樂於為數百萬人打造愉快使用體驗、主動為產品負責的你。",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Hillary for America 資深 Android 工程師",
+      "summary": "加入團隊，為選出美國首位女性總統的競選活動打造工具。我們的內部應用程式讓組織者、志工與分析師比以往更深入掌握選情，更快做出更好的決策。面向選民的應用程式也將為未來競選活動的行動應用立下標竿。",
+      "url": "https://boards.greenhouse.io/hillaryforamerica/jobs/143143#.VyjhvBIrKYU",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "原生 Android 開發者",
+      "summary": "Raizlabs 正招募原生 Android 開發者，為新創公司及 Bloomingdale’s、SixFlags、Virgin Pulse、EMC、RunKeeper、Rue La La、Care.com、HubSpot 等知名品牌打造精美的應用程式，並參與規劃產品方向。",
+      "url": "https://www.raizlabs.com/company/jobs/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Navi",
+      "summary": "為 Activity 與 Fragment 加入監聽器。為什麼？為了運用組合。",
+      "url": "https://github.com/trello/navi",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Error-prone",
+      "summary": "Error Prone 是 Google 推出的 Java 靜態分析工具，可在編譯時找出常見的程式設計錯誤。",
+      "url": "https://github.com/google/error-prone",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Apk-patch-size-estimator",
+      "summary": "估算 Google Play 更新檔與新版 APK 經 gzip 壓縮後的大小。",
+      "url": "https://github.com/googlesamples/apk-patch-size-estimator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxAndroid 1.2",
+      "summary": "RxAndroid 1.2 已推出，包含幾項效能微調。",
+      "url": "https://github.com/ReactiveX/RxAndroid/releases/tag/1.2.0",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Androidstarter",
+      "summary": "採用 MVP 架構的 Android 範例應用程式。",
+      "url": "http://roroche.github.io/AndroidStarter/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CompositeAndroid",
+      "summary": "在 Activity、Fragment 等 Android 元件中優先使用組合而非繼承。",
+      "url": "https://github.com/passsy/CompositeAndroid",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android 上的 Flexbox",
+      "summary": "Flexbox 很適合做版面配置，React Native 團隊也實作了這套演算法，用來配置原生應用程式的版面。現在 Google 也開放了自家 Android 版 Flexbox 版面配置演算法的原始碼。",
+      "url": "https://github.com/google/flexbox-layout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CloudRail SI Android SDK",
+      "summary": "只用一個 API 就能整合多項服務。CloudRail 是免費函式庫，將不同供應商的多個 API 整合成單一通用介面。",
+      "url": "https://github.com/CloudRail/cloudrail-si-android-sdk",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "5 月 Android 各版本占比更新",
+      "summary": "又到月初，Google 更新了 Android 各版本的占比。只有 Marshmallow 的占比上升，目前為 7.5%。",
+      "url": "http://www.androidpolice.com/2016/05/03/updated-may-platform-distribution-numbers-show-marshmallow-as-the-only-version-gaining-now-at-7-5/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "強化媒體軟體堆疊的安全性",
+      "summary": "Google 正開發新的安全功能，強化 Android 現有的安全模型，並增加縱深防禦層次。",
+      "url": "http://android-developers.blogspot.com/2016/05/hardening-media-stack.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Developer Show",
+      "summary": "Google 為開發者整理的最新消息。",
+      "url": "https://www.youtube.com/watch?v=BIbpYySZ-2Q&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Tool Time 深入解析 Instant Run",
+      "summary": "Reto Meier 帶你一窺 Instant Run 的實際運作原理，並分享讓它更好用的技巧。",
+      "url": "https://www.youtube.com/watch?v=StqAZ1OQbqA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs 問答：該追蹤哪些資訊來源？",
+      "summary": "Android Dialogs 團隊在首集問答中回答：「我們平常都追蹤哪些資訊來源，掌握 Android 的最新動態？」",
+      "url": "https://www.youtube.com/watch?v=E-yCRlleefY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Developer Economics 開發者調查",
+      "summary": "想知道自己和國內其他開發者在程式語言、開發工具或軟體類型上有何異同嗎？花 15 分鐘填寫 VisionMobile 的 Developer Tools Benchmarking 調查，分享工具的好用與惱人之處、你正在開發什麼、為何開發，以及你都去哪裡找做法。",
+      "url": "http://vmob.me/DE3Q16AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "#WearablesTechCon，7 月 18–20 日於聖荷西舉行",
+      "summary": "#WearablesTechCon 將於 7 月 18–20 日在聖荷西舉行，是穿戴式應用程式與硬體的重要盛會。使用優惠碼 WEARIT 可折抵 $100。",
+      "url": "http://www.wearablestechcon.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "GDG DevFest Ukraine 2016",
+      "summary": "烏克蘭 Google Developers Groups 宣布舉辦第 5 屆 GDG DevFest 2016。這是烏克蘭規模最大的 Google 相關活動，由 GDG 社群精心籌辦，將於 9 月 9–10 日在利維夫舉行。",
+      "url": "https://devfest.gdg.org.ua/",
+      "sponsored": false
+    },
+    {
+      "section": "Books",
+      "title": "外包實務指南",
+      "summary": "無論你打算將 Android 開發委外，或是替客戶開發應用程式，都能從《The Outsourcing Playbook》找到有助於專案成功的實用技巧。這本新指南的電子書可直接在 Play Books 免費取得。",
+      "url": "https://play.google.com/store/books/details?id=PlTjCwAAQBAJ",
+      "sponsored": false
+    }
+  ]
+}

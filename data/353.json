@@ -1,0 +1,182 @@
+{
+  "number": 353,
+  "date": "2019-03-17",
+  "href": "/issues/issue-353",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Navigation Components 建立主從式畫面",
+      "summary": "Lara Martín 示範如何使用 Navigation Components 建立主從式畫面。",
+      "url": "https://proandroiddev.com/master-detail-views-with-navigation-components-a20405f31974",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在函式庫開發中使用 Dagger 元件相依性",
+      "summary": "Mike Nakhimovich 詳細說明如何透過 Dagger 的相依性注入整合函式庫模組。",
+      "url": "https://proandroiddev.com/dagger-component-dependencies-for-library-development-e2df7ce68233",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "擴增實境桌遊",
+      "summary": "Paul Trebilcox-Ruiz 的專案示範如何建立簡單的遊戲棋盤、判斷棋子位置，再利用棋子資料在 Android 手機上顯示有趣的擴增實境資訊。",
+      "url": "https://www.hackster.io/PaulTR/augmented-reality-board-game-e481e4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Hired 找到下一份 Android 工作",
+      "summary": "Hired 是排名第 1 的 Android 開發者求職平台，運用先進技術，為你媒合全球最具創新力的企業。只要在 Hired 建立 1 份履歷，就能探索數千個工作機會，讓求職更簡單。",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Q Developer Preview 1 隨筆",
+      "summary": "每當 Google 發布新的開發者預覽版，Mark Murphy 都會翻閱 API 差異報告、功能概覽，連發布公告也仔細看，找出值得開發者多留意的細節。",
+      "url": "https://commonsware.com/blog/2019/03/15/random-musings-q-developer-preview-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "哪些 Kotlin 運算式應該少用？",
+      "summary": "Bartek Lipinski 分析搭配 when 使用函式運算式時，有哪些值得採用的做法。",
+      "url": "https://proandroiddev.com/advocating-against-kotlin-expressions-73acfa819ca7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "動手用 Material Components for Android：底部導覽",
+      "summary": "Nick Rout 介紹 Bottom Navigation 元件的功能與 API。",
+      "url": "https://medium.com/over-engineering/hands-on-with-material-components-for-android-bottom-navigation-aae2aa9066be",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搶先看 ViewModel SavedState",
+      "summary": "如何正確儲存應用程式狀態，讓狀態在程序終止後仍能還原，是 Android 社群常討論的問題。Márton Braun 介紹 ViewModel 如何支援這項需求。",
+      "url": "https://zsmb.co/an-early-look-at-viewmodel-savedstate/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "跨平台？我們已經不這麼說了",
+      "summary": "Touchlab 偏好用「多平台」（multiplatform）取代「跨平台」（cross-platform），本文說明背後幾個重要原因。",
+      "url": "https://touchlab.co/we-dont-say-cross-platform-anymore/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在多模組 Android 專案中共用 Gradle 設定",
+      "summary": "Sam Edwards 示範如何讓 Android 函式庫模組共用設定，減少重複的 Gradle 設定。",
+      "url": "https://handstandsam.com/2019/03/12/sharing-gradle-configuration-in-multi-module-android-projects/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android Q：設定面板",
+      "summary": "設定面板（Settings Panels）是 Android Q 的新功能之一。Joe Birch 介紹設定面板及其用法。",
+      "url": "https://joebirch.co/2019/03/14/exploring-android-q-settings-panels/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 ActivityScenario 入門 Activity 測試",
+      "summary": "Google 測試團隊推出的 Android X Test 函式庫包含 ActivityScenario，提供測試 Activity 與相關程式碼的新方式。這些 API 已推出穩定版，Roberto Orgiu 示範如何使用。",
+      "url": "https://medium.com/@_tiwiz/stepping-into-activity-tests-with-activityscenarios-5db98d5311e6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Kaskade 管理狀態",
+      "summary": "Miguel Panelo 介紹 Kaskade，這是一個新的 MVI 狀態容器實作。",
+      "url": "https://proandroiddev.com/managing-states-with-kaskade-3e1b7f26396d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Android WorkManager 管理週期性任務",
+      "summary": "Robert Levonyan 說明如何使用新的 WorkManager 實作背景任務。",
+      "url": "https://medium.com/@RobertLevonyan/android-workmanager-manage-periodic-tasks-c13fa7744ebd",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "我們正在尋找居住在美國、經驗豐富的 Android 開發者，加入現有的敏捷／Scrum 團隊，開發熱門娛樂串流應用程式。你需要具備 Kotlin 經驗，能撰寫考量周全的單元測試，並確實遵循設計規範。",
+      "url": "https://www.mjdinteractive.com/careers/senior-software-engineer-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "我們正在尋找具備產品思維的 Android 工程師，幫助每個人善用金錢。你將加入小型跨職能團隊，共同設計超過百萬人管理財務的方式。我們的程式碼已模組化，98% 以 Kotlin 撰寫，並使用 RxJava 和 Dagger。",
+      "url": "https://grnh.se/mop0ty",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kaskade",
+      "summary": "適用於 Android 與 Kotlin 的單向狀態容器。",
+      "url": "https://github.com/gumil/Kaskade",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Navigation Codelab",
+      "summary": "Navigation Architecture Component 能簡化導覽功能的實作，也能讓你直觀看到應用程式的導覽流程。這個 Codelab 帶你逐步完成實作。",
+      "url": "https://codelabs.developers.google.com/codelabs/android-navigation/#0",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "mr-clean",
+      "summary": "讓 Mr. Clean 幫你清除記錄檔中的敏感資料。",
+      "url": "https://github.com/trello/mr-clean",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Q Beta 登場",
+      "summary": "Google 為想搶先體驗的使用者推出 Android Q Beta 1，也為開發者提供預覽版 SDK。本文列出 SDK 中的所有新功能。",
+      "url": "https://android-developers.googleblog.com/2019/03/introducing-android-q-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 推出應用程式與遊戲圖示新規格",
+      "summary": "為改善使用者的 Play Store 體驗，Google 推出新的應用程式圖示設計規格。",
+      "url": "https://android-developers.googleblog.com/2019/03/introducing-new-google-play-app-and.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Jetpack Navigation 穩定版發布",
+      "summary": "Google 宣布推出 Android Jetpack Navigation 元件的穩定版。",
+      "url": "https://android-developers.googleblog.com/2019/03/android-jetpack-navigation-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用獎勵型商品增加收益",
+      "summary": "Google Play 推出獎勵型商品，這項新商品類型已在 Play Console 開放 Beta 測試，讓開發者更容易擴大能帶來收益的使用者群。",
+      "url": "https://android-developers.googleblog.com/2019/03/supplement-your-earnings-with-rewarded.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "有效的應用程式商店最佳化策略（ASO 技巧）",
+      "summary": "Mobtimizers 的 ASO 顧問 Peter 與 Ariel 討論應用程式商店最佳化策略，分享他用來達成目標的方法與實用技巧。",
+      "url": "https://www.youtube.com/watch?v=Xjzdv40qHQI",
+      "sponsored": false
+    }
+  ]
+}

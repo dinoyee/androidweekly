@@ -1,0 +1,154 @@
+{
+  "number": 111,
+  "date": "2014-07-20",
+  "href": "/issues/issue-111",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "不規則形狀（第 3 篇）",
+      "summary": "Mark Allison 示範如何繪製類似 WhatsApp 等通訊應用程式的對話泡泡。",
+      "url": "http://blog.stylingandroid.com/archives/2686",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Android 裝置的螢幕錄影轉成 GIF",
+      "summary": "想在只支援上傳圖片的網站展示 Android 應用程式，或發推文用 GIF 展示最新功能？現在就能做到！",
+      "url": "http://blog.blundell-apps.com/creating-gif-images-from-your-android-device/?utm_source=feedly&utm_reader=feedly&utm_medium=rss&utm_campaign=creating-gif-images-from-your-android-device",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在使用 Gradle 的 Android 應用程式中執行 Robolectric JUnit 測試",
+      "summary": "本教學展示 Android 應用程式的基本架構，使用 Gradle 建置，並對 Android 類別執行 Robolectric JUnit 測試。",
+      "url": "http://blog.blundell-apps.com/android-gradle-app-with-robolectric-junit-tests/?utm_source=feedly&utm_reader=feedly&utm_medium=rss&utm_campaign=android-gradle-app-with-robolectric-junit-tests",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Couchbase Mobile 輕鬆同步伺服器與行動應用程式的資料",
+      "summary": "如果你正在開發內容豐富的應用程式，需要將資料從伺服器同步到手機，還要支援離線使用，Couchbase Mobile 或許適合你。本文帶你入門。",
+      "url": "https://www.infinum.co/the-capsized-eight/articles/server-client-syncing-for-mobile-apps-using-couchbase-mobile",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 DDMS 比較 View 載入與切換 GONE 狀態的效能",
+      "summary": "本文用 DDMS 進行效能測試，比較需要時才載入 View，以及將原本設為 GONE 的 View 切換為可見，哪種做法更有效率。",
+      "url": "http://magicmicky.github.io/android_development/benchmark-using-traceview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "移植 Android Wear 開發人員預覽版程式碼",
+      "summary": "完整的 Android Wear SDK 已推出，現在可以將預覽版中支援穿戴裝置的通知程式碼移植過來。",
+      "url": "http://android-developers.blogspot.com/2014/07/porting-your-wear-developer-preview.html",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "431 個 Photoshop 自訂形狀格式的 Material Design 圖示",
+      "summary": "Taylor Ling 分享他製作的 Photoshop 自訂形狀檔案。",
+      "url": "http://androiduiux.com/2014/07/15/431-material-design-icons-in-photoshop-custom-shape-format-csh-free-download/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "別忘了這些好用的 UX 工具",
+      "summary": "這份清單整理了可搭配 Adobe 產品使用的實用設計工具與外掛程式。",
+      "url": "http://www.jayway.com/2014/07/14/dont-forget-the-good-ux-tools/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Venmo 徵 Android 工程師",
+      "summary": "Venmo 開發讓付款更簡單的產品。我們把工程視為一門工藝，希望軟體本身和使用者體驗一樣優雅。我們正在招募 Android 工程師，讓任何人都能透過我們的應用程式，隨時隨地輕鬆付款給任何對象。",
+      "url": "http://hire.jobvite.com/CompanyJobs/Careers.aspx?k=Job&c=qoj9Vfwv&j=ojWhYfwe",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Wear：讀取電池資訊",
+      "summary": "這個簡短的 Gist 示範如何取得 Android Wear 裝置的詳細電池資訊。",
+      "url": "https://gist.github.com/gabrielemariotti/b49cf077d184e8b26378",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Wear：讀取 Samsung Gear Live 心率",
+      "summary": "這個簡短的 Gist 示範如何在 Samsung Gear Live 上讀取心率。",
+      "url": "https://gist.github.com/gabrielemariotti/d23bfe583e900a4f9276",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Painter",
+      "summary": "這個函式庫讓你輕鬆為 View、圖示與文字設定顏色。",
+      "url": "https://github.com/agrosner/Painter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "VNTNumberPickerPreference",
+      "summary": "這個易用的自訂偏好設定元件會開啟有數字選擇器的對話框，並自動儲存所選數值。你可以直接在 XML 中設定預設值、最小值與最大值。",
+      "url": "https://github.com/vanniktech/VNTNumberPickerPreference",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "VNTFontListPreference",
+      "summary": "這個易用的自訂偏好設定元件會在對話框中列出可用字型，並自動儲存選取的字型。你可以指定字型目錄和預設值。",
+      "url": "https://github.com/vanniktech/VNTFontListPreference",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "OpenFlappyBird",
+      "summary": "使用 AndEngine 函式庫重現知名遊戲 Flappy Bird 的 Android 開源專案。",
+      "url": "http://deano2390.github.io/OpenFlappyBird/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android_maskable_layout",
+      "summary": "Maskable Layout 是個簡單的框架版面配置，可輕鬆為 View 和 ViewGroup 套用遮罩，支援一般 Drawable 與 AnimationDrawable。",
+      "url": "https://github.com/christophesmet/android_maskable_layout",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 設計與開發工具易用性研究",
+      "summary": "Android UX 團隊正在進行易用性研究，探討如何改善現有工具，並了解哪些新工具對你最有幫助。",
+      "url": "https://survey.googleratings.com/wix/p5092995.aspx?referral_code=X13_ANDRDdev",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "學習像 Android 開發者一樣思考",
+      "summary": "「Developing Android Apps: Android Fundamentals」是 Google 開發者倡議團隊的 Reto Meier、Dan Galpin、Katherine Kuan 與 Udacity 團隊合作推出的線上課程。課程具備足夠的技術深度，適合有程式設計經驗、剛接觸 Android，甚至剛開始開發行動應用程式的人。",
+      "url": "http://android-developers.blogspot.com/2014/07/learn-to-think-like-android-developer.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "用一個指令在多部 Android 裝置上安裝或解除安裝 APK",
+      "summary": "多部裝置連上電腦時，這個簡單的 bash 指令稿可讓你輕鬆在各裝置上安裝或解除安裝 APK。",
+      "url": "http://engineering.meetme.com/2014/07/quick-tip-how-to-install-or-uninstall-apks-on-multiple-android-devices-with-just-one-command/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "用 adb run-as 和可偵錯的應用程式，從未 root 的裝置取出應用程式私有資料",
+      "summary": "測試可偵錯的應用程式時，這個簡短的指令稿可從所有已連線的裝置取回相關檔案。",
+      "url": "http://everybodytests.blogspot.com/2014/07/run-as-like-wind-getting-private-app.html",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "聚會：為 Android Wear 與 Glass 開發應用程式",
+      "summary": "「當晚我們邀請了兩位優秀的講者，帶大家探討幾個 Android 開發主題。當然，現場也會提供冰啤酒和美食！」",
+      "url": "http://www.meetup.com/bayareaandroid/events/193742922/",
+      "sponsored": false
+    }
+  ]
+}

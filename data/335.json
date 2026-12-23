@@ -1,0 +1,231 @@
+{
+  "number": 335,
+  "date": "2018-11-11",
+  "href": "/issues/issue-335",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "什麼是 Kotlin Contracts？有什麼用？",
+      "summary": "Anastasiia Zhuravleva 說明，當開發者比編譯器掌握更多程式碼細節時，Kotlin Contracts 的主要用途就是把這些資訊提供給 Kotlin 編譯器，協助它分析複雜的程式碼。",
+      "url": "https://pspdfkit.com/blog/2018/kotlin-contracts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Architecture Components 的 5 個常見錯誤",
+      "summary": "Michal Baran 整理了 5 個容易忽略的細節，後果可大可小。開發時多留意，就能避免日後踩坑。",
+      "url": "https://proandroiddev.com/5-common-mistakes-when-using-architecture-components-403e9899f4cb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動 App 測試方式可能有問題的幾個跡象",
+      "summary": "如果你無法在同一個平台測試網頁、原生與混合式行動 App，看不到本機與雲端實體裝置的測試資料，或無法沿用熟悉的自動化框架與行動工具，就來看看 Kobiton。",
+      "url": "https://goo.gl/Rqrnd1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Detekt 找出 Kotlin 程式碼異味",
+      "summary": "Mario Sanoguera de Lorenzo 示範如何用 Kotlin 靜態分析工具 Detekt 改善專案的程式碼。",
+      "url": "https://proandroiddev.com/detecting-kotlin-code-smells-with-detekt-e79c52a35faf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "PSPDFKit：業界領先的行動 PDF 函式庫",
+      "summary": "Atlassian、DocuSign 和 IBM 等公司都選用 PSPDFKit。這套業界領先的 PDF 函式庫支援流暢閱覽、編輯註記與快速索引搜尋。下載試用版，了解為什麼數千名開發者選用 PSPDFKit 開發 App。",
+      "url": "https://pspdfkit.com/pdf-sdk/android/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "有效將 Android 專案遷移至 Kotlin",
+      "summary": "Aris Papadopoulos 整理實用建議與技巧，協助你將 Android 專案的 Java 程式碼遷移至 Kotlin。",
+      "url": "https://android.jlelse.eu/effective-migration-to-kotlin-on-android-cfb92bfaa49b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何自訂 Android Studio 的 Logcat 外觀",
+      "summary": "Android Studio 預設只用幾種顏色顯示 Logcat 輸出，大部分記錄看起來都一樣。換個配色，就更容易找到要看的內容，畫面也更順眼。",
+      "url": "https://stablekernel.com/how-to-customize-logcat-appearance-in-android-studio/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android ImageView 的 ScaleType 與 adjustViewBounds 指南",
+      "summary": "Marcos Holgado 深入解說 ImageView 的 scaleType 屬性中，各個設定值代表什麼。",
+      "url": "https://medium.com/@marcosholgado/a-guide-for-android-imageview-scaletype-and-adjustviewbounds-64a1e4a35503",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從不同角度看 Room",
+      "summary": "Mike Nakhimovich 細談使用 Room 的好處、缺點，以及最棘手的問題。",
+      "url": "https://medium.com/s23nyc-tech/room-with-a-view-8cc759b312cb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 App 支援摺疊手機",
+      "summary": "本文整理開發建議與相關資訊，協助你為新型態的摺疊手機打造良好的 App 使用體驗。",
+      "url": "https://android-developers.googleblog.com/2018/11/get-your-app-ready-for-foldable-phones.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines 的並行處理",
+      "summary": "Simon Wirtz 介紹 Kotlin Coroutines，並說明並行（concurrency）與平行（parallelism）有何不同。",
+      "url": "https://kotlinexpertise.com/kotlin-coroutines-concurrency/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "玩轉 Android elevation，第 2 篇",
+      "summary": "elevation 陰影 API 的設計限制重重，讓 Sebastiano Poggi 原本生動的陰影構想也顯得黯淡。不過，他找到了幾個變通做法！",
+      "url": "https://tips.seebrock3r.me/playing-with-elevation-in-android-part-2-2b415795ceb6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "把專案發布出去！",
+      "summary": "Ivan Morgillo 分享接手一個完全沒有建置文件的專案後，如何整理專案並讓 CI 服務順利運作。",
+      "url": "https://proandroiddev.com/shiiiiiiip-iiiiiit-1-1-15a0de4c6f19",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探討未經授權的螢幕截圖",
+      "summary": "Michael Altfield 探討如何偵測與防止未經授權的截圖。如果 App 涉及敏感資料，可以考慮設定 FLAG_SECURE，防止 Android 擷取 App 畫面。",
+      "url": "https://tech.michaelaltfield.net/2018/11/09/android-security-auditing-investigating-unauthorized-screenshots/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "UX 最佳實務：設計一眼就能看懂的 App 截圖",
+      "summary": "Girish Rawat 利用 Incipia 蒐集的資料，研究排名前 100 的 App 及其截圖。他隨機挑選一款 App，透過多個範例示範如何改善截圖。",
+      "url": "https://medium.freecodecamp.org/ux-best-practices-how-to-design-scannable-app-screenshots-89e370bf433e",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Eva Icons",
+      "summary": "Eva Icons 收錄超過 480 個精心設計的開源圖示，涵蓋常見操作與物件，可下載用於 Web、iOS 和 Android 數位產品。",
+      "url": "https://akveo.github.io/eva-icons/#/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "負責為成熟的 Android App 開發新功能，決定新功能的架構與技術方案，維護既有功能並確保 App 穩定運作，同時帶領由 2 名 Android 工程師組成的團隊。",
+      "url": "https://peak.workable.com/jobs/777072",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（£38k-50k）",
+      "summary": "你好！我們是 Ocasta，一支開發 App、網站及各種相關產品的友善團隊。我們正在尋找經驗豐富、擅長 Kotlin 的 Android 開發者，一起打造優質 Android App。",
+      "url": "http://join.ocasta.com/o/lead-android-developer-38k50k",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "我們正在尋找有經驗的 Android 工程師，為 Grammarly Keyboard 及其配套 App 打造世界級的使用者體驗。你將從構想階段就與設計團隊密切合作，一路把想法化為實際功能。",
+      "url": "https://www.grammarly.com/jobs/engineering/software-engineer-android?gh_jid=1036676",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Transition X",
+      "summary": "用來編排 Android 轉場動畫的宣告式 Kotlin DSL。",
+      "url": "https://github.com/arunkumar9t2/transition-x",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MotionLayoutCarousel",
+      "summary": "以 Android MotionLayout 打造的簡易輪播元件。",
+      "url": "https://github.com/faob-dev/MotionLayoutCarousel",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CookieBar2",
+      "summary": "CookieBar2 是輕量函式庫，可在畫面頂端或底部顯示有特色的 Toast 訊息。",
+      "url": "https://github.com/AviranAbady/CookieBar2",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PreferenceRoom",
+      "summary": "這個 Android 編譯器函式庫能以結構化的方式，有效率地管理 SharedPreferences 的資料持久化。",
+      "url": "https://github.com/skydoves/PreferenceRoom",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "#AndroidDevSummit 的消息正在揭曉！",
+      "summary": "Android Dev Summit 公布了許多有趣的新消息！",
+      "url": "https://android-developers.googleblog.com/2018/11/unfolding-right-now-at-androiddevsummit.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "novoda/bintray-release 外掛程式的重要修正",
+      "summary": "新版 novoda/bintray-release Gradle 外掛程式已發布，修正了與使用 Gradle 4.5+ 的 Android 專案之間的相容性問題。",
+      "url": "https://github.com/novoda/bintray-release/releases/tag/0.9",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "線上直播：Gradle 5.0 有哪些新功能？",
+      "summary": "Gradle 5.0 比先前版本快得多，也更省記憶體。新版改善了檢查與管理遞移依賴關係的工具，並推出新的 Kotlin DSL。這場 1 小時的直播將示範 Gradle 5.0 的 4 大重點，請於 11 月 29 日前報名。",
+      "url": "https://gradle.org/training/whats-new-in-gradle-5/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Kotlin 開發 Android App",
+      "summary": "Google 免費課程帶你運用經業界驗證的工具與函式庫，以 Kotlin 設計 Android App 架構並開發功能。掌握這些技巧，就能用更少的時間與程式碼完成 App，同時減少錯誤。",
+      "url": "https://www.udacity.com/course/developing-android-apps-with-kotlin--ud9012",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.3 Beta 2 已推出",
+      "summary": "現在可透過 Beta 管道取得 Android Studio 3.3 Beta 2。",
+      "url": "https://androidstudio.googleblog.com/2018/10/android-studio-33-beta-2-is-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "R8：Google 新一代程式碼縮減工具",
+      "summary": "Google 正改進程式碼縮減技術，讓縮減過程更快、更有效率。新一代程式碼縮減工具 R8 已隨 Android Studio 3.3 beta 推出預覽版。",
+      "url": "https://android-developers.googleblog.com/2018/11/r8-new-code-shrinker-from-google-is.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ConstraintLayout 2.0",
+      "summary": "ConstraintLayout 2.0 近期在 Google I/O 發布。Andrew Kelley 在演講中介紹 v2.0 的新功能，並以實例說明如何在 App 中使用。",
+      "url": "https://vimeo.com/298940679",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dev Summit 2018",
+      "summary": "觀看 Android Dev Summit 2018 的所有演講。",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc8WFYCR9esqGGY0vOZm2l6e",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "主題演講：行動 App 的迭代開發",
+      "summary": "網頁開發者可以快速發布功能並持續改進。行動 App 每次完整發版都有額外成本，開發者該如何採用相同的流程？Andrea Falcone 分享她和團隊反覆改進產品的做法。",
+      "url": "https://vimeo.com/298838980",
+      "sponsored": false
+    }
+  ]
+}

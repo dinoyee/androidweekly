@@ -1,0 +1,196 @@
+{
+  "number": 349,
+  "date": "2019-02-17",
+  "href": "/issues/issue-349",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build an accessible smart guitar for the mute, deaf and blind",
+      "summary": "Joe Birch describes how he built the Chord Assist guitar — a guitar that will help to improve the experience for the mute, deaf and blind when it comes to learning the guitar.",
+      "url": "https://medium.com/google-developer-experts/chord-assist-building-an-accessible-smart-guitar-for-the-mute-deaf-and-blind-4f81669ab663",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Null is your friend, not a mistake",
+      "summary": "Roman Elizarov shares his thoughts on how optionals make nullability a safer way to indicate the absence of values.",
+      "url": "https://medium.com/@elizarov/null-is-your-friend-not-a-mistake-b63ff1751dd5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Integrate Square payments into your Android app",
+      "summary": "Square In-App Payments SDK makes it easy to integrate secure, compliant payments. The SDK provides an interactive card-entry interface that’s optimized for speed and customizable to match your app. Google Pay and stored card on file supported for quicker checkout.",
+      "url": "http://square.com/t/f_online/d_display/p_androidweekly/c_nonbrand/o_payments-in-app-payments-sdk-what-it-does/l_us/pr_mcommerce?site=docs.connect.squareup.com&route=payments/in-app-payments-sdk/what-it-does",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout Tutorial for Android: Complex Layouts",
+      "summary": "In this ConstraintLayout tutorial, Fuad Kamal shows how to dynamically position UI elements in relation to other elements on the screen and to animate your views.",
+      "url": "https://www.raywenderlich.com/9475-constraintlayout-tutorial-for-android-complex-layouts",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Find An Android Job Through Vettery",
+      "summary": "Vettery specializes in developer roles and is completely free for job seekers. Interested? Submit your profile, and if accepted, you can receive interview requests directly from top companies growing their dev teams.",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building MVI apps with Roxie",
+      "summary": "James Shvarts introduces his implementation of the MVI architectural pattern and how he arrived at this implementation.",
+      "url": "https://proandroiddev.com/unidirectional-data-flow-with-roxie-bec546c18598",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Launching a Kotlin Coroutine for immediate execution",
+      "summary": "If you launch a coroutine using launch(Dispatchers.Main) while already on the main thread, will the code execute immediately? No, is the short answer. Craig Russell explains why.",
+      "url": "https://medium.com/@trionkidnapper/launching-a-kotlin-coroutine-for-immediate-execution-on-the-main-thread-8555e701163b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Maps for Android Pt 2: User Location",
+      "summary": "In this tutorial, Paul Trebilcox-Ruiz uses the previous article as a starting point and take the next step towards something a little more interesting: tracking location so that the map displayed makes sense contextually for your user.",
+      "url": "https://medium.com/@paultr/google-maps-for-android-pt-2-user-location-f7416966aa67",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cloud Build Recipes - Saving the Build Cache",
+      "summary": "This post by Ryan Harter is part 3 in a series on setting up Google Cloud Build (GCB) for Android developers. In this post he looks at two builders that make caching data between builds easy, speeding up your builds",
+      "url": "https://ryanharter.com/blog/cloud-build-recipes-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Retrofit meets coroutines",
+      "summary": "A much-anticipated PR has finally been merged into Retrofit 2, officially bringing coroutine support. Márton Braun takes a look at a couple different ways to make use of this.",
+      "url": "https://zsmb.co/retrofit-meets-coroutines",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unwrapping Framework Binding Adapters",
+      "summary": "Over time Zarah Dominguez has moved from seeing data binding as a Butterknife replacement to utilizing more data binding features. But, she noticed that the framework provides a lot more bindings than expected, enabling her to remove duplicate code.",
+      "url": "https://zdominguez.com/2019/02/15/framework-binders.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Muselee 7: Top Artists Network",
+      "summary": "Mark Allison's series of articles on building an app from scratch now starts looking at the first feature module which will provide a list of the most popular artists on last.fm.",
+      "url": "https://blog.stylingandroid.com/muselee-7-top-artists-network/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google screwed our startup because of the faceless systems",
+      "summary": "Yaowei Yeo poured his heart into getting a product out to market over countless late night caffeine-fuelled coding sessions. Then one day, Google’s faceless system flagged, then shut down his account, ending the 7 years spent developing for Android.",
+      "url": "https://medium.com/@yeoyaowei/google-screwed-our-startup-because-of-the-faceless-systems-they-use-to-deal-with-app-developers-94ca199faaca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How we built Monzo Chat on Android",
+      "summary": "Tas Morfopoulos describes the steps taken and a description of the overall architecture of their chat app, including lots of (simplified) code examples to help you understand how it was built.",
+      "url": "https://monzo.com/blog/2019/02/11/building-monzo-chat-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "An Introduction to ViewPager2",
+      "summary": "ViewPager has had many issues which may have made it difficult to work with. Chris Mitchell takes a look at the newly released alpha version of the updated ViewPager view which aims to provide a solution to these issues.",
+      "url": "https://medium.com/@mitchell.687/an-introduction-to-viewpager2-84dfa06c8b23",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Kotlin makes me a more productive software developer",
+      "summary": "Simon Wirtz dropped the Java language more-or-less entirely in favor of Kotlin because he feels much more productive with the language. Here he lists a couple of those reasons.",
+      "url": "https://kotlinexpertise.com/kotlin-productivity/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 Optimization: String Constant Operations",
+      "summary": "Jake Wharton continues his look into R8, this time delving into how Strings are given special treatment in the Java and Kotlin language, in Java bytecode, and in Dalvik bytecode and how R8 can manipulate them at compile-time.",
+      "url": "https://jakewharton.com/r8-optimization-string-constant-operations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "When to use Kotlin's standard functions",
+      "summary": "Kotlin comes with several high-level, generic standard functions that apply to any object: let(), run(), with(), apply(), and also(). Dan Lew describes why it's OK to not use them until you have a deeper understanding of the language.",
+      "url": "https://blog.danlew.net/2019/02/12/when-to-use-kotlins-stdlib-functions/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer @ idagio",
+      "summary": "We are looking for a passionate and product-driven Senior Android Engineer to join our marvelous Mobile team: a group of people with a shared interest in great user experience, robust software, fast delivery, and clear communication. Come build the best classical music streaming service with us!",
+      "url": "https://idagio-jobs.personio.de/job/106046",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer @ wegfinder",
+      "summary": "Wegfinder is an award-winning app with a growing user base. It combines public and individual transport to provide an easy to use intermodal mobility solution. Join our international agile development team (10 people) to build high-quality software you can be proud of!",
+      "url": "https://wegfinder.at/jobs/senior-android-developer-m-w-fulltime/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RoundImageView",
+      "summary": "A Round ImageView that works with vectors",
+      "url": "https://github.com/thomhurst/RoundImageView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "roxie",
+      "summary": "Lightweight Android library for building reactive apps",
+      "url": "https://github.com/ww-tech/roxie",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "How Google fought bad apps and malicious developers",
+      "summary": "Google worked last year to improve abuse detection technologies & systems and significantly increased their team of product managers, engineers, policy experts, and operations leaders to fight against bad actors.",
+      "url": "https://android-developers.googleblog.com/2019/02/how-we-fought-bad-apps-and-malicious.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "An Update on Android Things",
+      "summary": "Google is refocusing Android Things as a platform for OEM partners to build devices in smart speakers and smart displays categories moving forward.",
+      "url": "https://android-developers.googleblog.com/2019/02/an-update-on-android-things.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Quickly Run Kotlin Code in Android Studio and IntelliJ",
+      "summary": "In this video, Nate Ebel shows how to quickly run Kotlin code in Android Studio and IntelliJ without having to run your program or writes tests",
+      "url": "https://www.youtube.com/watch?v=eMyBqss-JKQ&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Should I Rewrite My App? with Jeroen Mols",
+      "summary": "After you’ve been working on an app for some time, the most common quandary one runs into is the need to rewrite the app. Jeroen walks us through his thinking about when it's best to rewrite.",
+      "url": "https://fragmentedpodcast.com/episodes/152/",
+      "sponsored": false
+    }
+  ]
+}

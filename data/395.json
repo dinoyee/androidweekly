@@ -1,0 +1,147 @@
+{
+  "number": 395,
+  "date": "2020-01-05",
+  "href": "/issues/issue-395",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 生物辨識 UX 指南：給使用者的提示訊息",
+      "summary": "Sam Edwards 探討在應用程式中使用生物辨識驗證時，怎樣的提示訊息與互動設計最能提升使用者體驗。",
+      "url": "https://handstandsam.com/2020/01/03/android-biometrics-ux-guide-user-messaging/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為狀態建模，還是為事實建模？",
+      "summary": "許多物件模型主要追蹤應用程式的狀態。Jesse Wilson 最近開始偏好以追蹤事實為主的模型，並分享背後的原因。",
+      "url": "https://publicobject.com/2020/01/01/modeling-states-vs-facts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "安全存取 lateinit 變數",
+      "summary": "Kotlin 的設計要求不可為 null 的變數在宣告時就完成初始化。Rahul Chowdhury 示範如何透過 lateinit 先宣告變數，等到需要時再初始化。",
+      "url": "https://okkotlin.com/lateinits/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 單向資料流與本機單元測試",
+      "summary": "Adam Hurwitz 起初以 LiveData 模式和單向資料流開發應用程式時，沒有預留撰寫測試的時間。他分享後續逐步補上這些測試所累積的經驗。",
+      "url": "https://proandroiddev.com/android-unidirectional-data-flow-local-unit-testing-487a6e6f5c9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2020 年 Android 開發者必備技能",
+      "summary": "許多 Android 開發者都想知道：「要成為優秀的 Android 開發者，我該學會什麼？」Vasiliy Zukanov 針對不同經驗程度的開發者回答這個問題。",
+      "url": "https://www.techyourchance.com/android-developer-skills/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose：Row 與 Column",
+      "summary": "Joe Birch 示範如何用 Row 水平排列子元件，或用 Column 垂直排列。",
+      "url": "https://joebirch.co/2020/01/03/exploring-jetpack-compose-row-column/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "PlanGrid 使用 Kotlin/Native 的跨平台開發經驗",
+      "summary": "Ben Asher 與 Agnes Vasarhelyi 從 2019 年初開始使用 Kotlin/Native 與 Kotlin Multiplatform 進行跨平台開發。他們分享這段期間累積的經驗與發現。",
+      "url": "https://medium.com/plangrid-technology/cross-platform-with-kotlin-native-at-plangrid-3e84b9cfe39c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlinx Json 與 Gson 比較",
+      "summary": "Juraj Kušnier 示範 Kotlin 擴充函式庫提供的 JSON 解析器，並與 Gson 比較。",
+      "url": "https://medium.com/@jurajkunier/kotlinx-json-vs-gson-4ba24a21bd73",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons：從搜尋圖示變成 X",
+      "summary": "Mark Allison 示範如何用程式碼製作轉場動畫，讓搜尋用的放大鏡圖示變成叉號。",
+      "url": "https://blog.stylingandroid.com/animatedicons-search-x/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在多模組專案中使用 Dagger，無須 dagger.android",
+      "summary": "在多模組專案中設定 Dagger 並不容易。Vlastimil Brečka 示範如何在不使用問題較多的 dagger.android 函式庫的情況下完成設定。",
+      "url": "https://medium.com/@vlastobrecka/dagger-in-a-multi-module-project-without-dagger-android-5d9cc5ae981c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實作你的第一個 Android lint 規則",
+      "summary": "Fábio Carballo 帶你一步步實作，讓你讀完就能寫出自己的第一個 Android lint 規則。",
+      "url": "https://proandroiddev.com/implementing-your-first-android-lint-rule-6e572383b292?",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Jetpack Compose 建立可捲動清單？",
+      "summary": "Nikit Bhandari 示範如何在 Jetpack Compose 中用 VerticalScroller 與 HorizontalScroller 輕鬆建立可捲動清單。",
+      "url": "https://proandroiddev.com/how-to-make-a-recyclerview-in-jetpack-compose-fd54417d8479",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Epoxy 加快 Android 複雜畫面的開發",
+      "summary": "Akshay Chordiya 介紹 Epoxy 的基礎用法，並概述以 RecyclerView 作為主要 UI 版面配置時，Epoxy 能幫忙解決哪些問題。",
+      "url": "https://medium.com/bleeding-edge/build-complex-screens-faster-on-android-1773c5a64352",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Spotify 如何重新構思設計系統",
+      "summary": "Spotify 推出 Encore，一系列由不同團隊分別管理的設計系統。團隊分享打造 Encore 的動機、系統架構，以及與過往做法的差異。",
+      "url": "https://spotify.design/articles/2019-12-16/reimagining-design-systems-at-spotify/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Peloton 徵資深 Android 工程師",
+      "summary": "Peloton 結合科技與設計，將健身教室般的運動體驗帶進全球數百萬個家庭。我們持續創新，讓會員在健身時也能彼此交流。這支快速成長、富有創意的團隊正在尋找具 Kotlin 開發經驗的資深 Android 工程師。",
+      "url": "https://grnh.se/53a75c3a1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "徵求資深工程師與團隊承接開發專案",
+      "summary": "LumaTouch 正在尋找優秀的資深工程師與團隊，承接示範原型開發，驗證將旗下業界領先的 iOS 專業行動影片剪輯工具 LumaFusion 移植到 Android 與 ChromeOS 的可行性。原型若成功，後續將展開更大規模的開發專案。",
+      "url": "https://luma-touch.com/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Big Nerd Ranch 徵 Android 開發者",
+      "summary": "Big Nerd Ranch 專為客戶開發能帶動業務成長的行動應用程式，也教授開發技巧，並編寫暢銷的 Big Nerd Ranch Guides。我們正在尋找 Android 工程師加入團隊。職缺詳情請見 https://www.bignerdranch.com/about-us/careers/",
+      "url": "https://bignerdranch.applytojob.com/apply/C1gTxdevJb/Android-Developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PowerSpinner",
+      "summary": "輕量的下拉式彈出選單，附箭頭與動畫效果。",
+      "url": "https://github.com/skydoves/powerspinner",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Timeline-View",
+      "summary": "Android Timeline View 可用來顯示貨件或訂單的追蹤進度，也能呈現步驟指示器等介面。",
+      "url": "https://github.com/vipulasri/Timeline-View",
+      "sponsored": false
+    }
+  ]
+}

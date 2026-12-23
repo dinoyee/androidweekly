@@ -1,0 +1,175 @@
+{
+  "number": 102,
+  "date": "2014-05-18",
+  "href": "/issues/issue-102",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的字型繪製器",
+      "summary": "Romain Guy 分享如何用 OpenGL ES 高效率地繪製文字。",
+      "url": "https://medium.com/p/c368bbde87d9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Gradle 發布應用程式",
+      "summary": "Damian Mee 分享從 Eclipse 遷移到 Android Studio 並改用 Gradle 的心得。",
+      "url": "http://meedamian.com/post/publishing-with-gradle",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Play Store 如何相容於不同 Android 版本",
+      "summary": "新版 Android 讓應用程式能提供更豐富的體驗。Kirill Grouchnikov 分享維持跨版本相容性的方法，以及 Play Store 應用程式如何實作。",
+      "url": "https://plus.google.com/+KirillGrouchnikov/posts/XhbAe9z4hru",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "整合覆疊式動作列與側邊導覽抽屜",
+      "summary": "Kirill Grouchnikov 示範如何讓側邊導覽抽屜搭配透明的 ActionBar 使用。",
+      "url": "https://plus.google.com/+KirillGrouchnikov/posts/JnuuU8MyuPv",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Chris Lacy 談 Android",
+      "summary": "Chris Lacy 開發了 Action Launcher、Tweet Lanes，以及近期的 Link Bubble。他抽空回答幾個問題，分享開發 Android 應用程式的經驗。",
+      "url": "http://www.androidpolice.com/2014/05/16/interview-link-bubble-and-action-launcher-developer-chris-lacy-shares-his-thoughts-on-android-app-development-and-more/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Wear 上堆疊通知",
+      "summary": "用 Android Wear Developer Preview 堆疊通知很簡單，只需多寫幾行通知程式碼。",
+      "url": "http://android-developers.blogspot.com/2014/05/stacking-notifications-for-android-wear.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bluetooth LE 系列第 6 篇",
+      "summary": "Mark Allison 在前幾篇介紹了接收 TI SensorTag 溫溼度通知的準備步驟。本系列最後一篇將示範如何註冊並實際接收通知。",
+      "url": "http://blog.stylingandroid.com/archives/2531",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上使用 RxJava 的 7 個實用技巧",
+      "summary": "Timo Tuominen 寫道：「我很清楚，反應式程式設計就是對的做法，其他做法都像是勉強妥協。這也是它有趣的地方：無論入門有多難，總覺得值得。」",
+      "url": "http://blog.futurice.com/top-7-tips-for-rxjava-on-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 中使用自訂複合 View",
+      "summary": "本文示範如何將 View 的功能封裝在自訂 View 中，方便在應用程式各處重複使用，也更容易測試這些功能。",
+      "url": "http://ryanharter.com/blog/2014/05/14/using-custom-compound-views-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Android 版 Google Analytics API v4",
+      "summary": "Google 將 Android 版 Google Analytics API v4 的實作移入 Google Play Services，並移除了 EasyTracker 類別。本文示範如何用簡單的設定讓 Tracker「自動」運作。",
+      "url": "http://benwilcock.wordpress.com/2014/04/11/working-with-google-analytics-api-v4-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "在 Android Weekly 刊登贊助文章",
+      "summary": "想推廣專案、應用程式、函式庫，或任何能讓 Android 開發者更輕鬆工作的事物嗎？在 Android Weekly 刊登贊助文章，就能觸及全球超過 12.000 位 Android 開發者。詳情請寄信給 Martin：martin [at] androidweekly.net",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Tumblr 徵 Android 工程師",
+      "summary": "誠徵經驗豐富、有品味且產品直覺敏銳的工程師，能在少量指導下開發出色的功能。",
+      "url": "http://www.jobscore.com/jobs2/tumblr/android-engineer/aVgT38MQ0r4RdviGakNqq7?ref=rss&sid=68",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Weebly 徵 Android 工程師！",
+      "summary": "全球有超過 2% 的網站使用 Weebly。加入我們，一起主導開發使用者期待已久的 Android 應用程式。你將在充滿創意的環境中，與優秀夥伴合作，參與各種專案與平台的開發。請來信 deva@weebly.com。",
+      "url": "http://www.weebly.com/jobs/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Phunware 徵 Android 開發者",
+      "summary": "根據最新的 Inc. 500 排行榜，Phunware 是美國成長速度第 4 快的軟體公司，也很榮幸入選 Forbes 的 2014 年美國最具潛力企業名單。加入我們，為體育、娛樂等各領域的頂尖品牌打造使用者體驗。",
+      "url": "http://www.phunware.com/company/careers/current-openings/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Harvest 徵 Android 開發者",
+      "summary": "Harvest 是工時追蹤與發票開立平台，擁有數千名客戶，每天處理數千萬筆請求。我們正在尋找經驗豐富的工程師，一起開發下一版 Android 應用程式。",
+      "url": "http://www.getharvest.com/careers/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 行動開發者：打造你也會愛用的應用程式！",
+      "summary": "在 Raizlabs，工作不只寫程式碼。我們正在尋找資深 Android 行動開發者，為新創公司與知名品牌打造精美的應用程式，並參與決定產品方向。你將在彼此信任的環境中，與熱情、互相支持的夥伴共事。詳見 www.raizlabs.com",
+      "url": "http://raizlabs.theresumator.com/apply/Jiftf7/Senior-Android-Mobile-Developer-Boston.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Process Button",
+      "summary": "這款自訂 Android 按鈕能顯示進度，例如從 API 載入資料的進度。作者或許會修正程式碼儲存庫名稱中的錯字。",
+      "url": "https://github.com/dmytrodanylyk/android-process-buton/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Arsenal",
+      "summary": "Android Arsenal 將函式庫連結依用途分類，並反映最佳實務，方便開發者選用合適的函式庫。這也提醒我們該整理自己的工具箱了。",
+      "url": "http://android-arsenal.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AutoNotifyViewPager",
+      "summary": "這個專案是 ViewPager 的改良版，會在資料變更時自動通知你的 adapter。",
+      "url": "https://github.com/VenomVendor/AutoNotifyViewPager",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PagingGridView",
+      "summary": "PagingGridView 和 PagingListView 一樣支援追加項目。它是一種 GridView，可在捲動到清單底部時加入更多項目。",
+      "url": "https://github.com/nicolasjafelle/PagingGridView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ViewPagerTransforms",
+      "summary": "這個函式庫提供 Android v13+ 的 ViewPager 常用捲動轉場動畫。它改寫自 JazzyViewPager，動畫構想也直接源自該函式庫。改寫的目的是讓 ViewPager 動畫更容易使用與擴充。",
+      "url": "https://github.com/ToxicBakery/ViewPagerTransforms",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ParallaxHeaderViewPager",
+      "summary": "視差效果元件持續推陳出新。ParallaxHeaderViewPager 用大型頁首搭配 ViewPager 呈現視差效果。",
+      "url": "https://github.com/kmshack/Android-ParallaxHeaderViewPager",
+      "sponsored": false
+    },
+    {
+      "section": "App of the Week",
+      "title": "DevDrawer",
+      "summary": "DevDrawer 是一款以小工具為主的應用程式，適合經常需要安裝、解除安裝測試中的應用程式或清除資料的開發者。透過小工具即可啟動應用程式，或開啟其詳細資料設定頁面，執行解除安裝、清除資料等操作。",
+      "url": "https://play.google.com/store/apps/details?id=com.owentech.DevDrawer&hl=en",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly 的 Facebook 專頁",
+      "summary": "Facebook 上的 Android 社群也在成長，因此我們成立了 Android Weekly 專頁。如果你有使用 Facebook，歡迎來按讚！我們會像在 Twitter 和 G+ 上一樣分享最新消息。謝謝大家的支持！",
+      "url": "https://www.facebook.com/androidweekly.net",
+      "sponsored": false
+    }
+  ]
+}

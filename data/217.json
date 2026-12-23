@@ -1,0 +1,175 @@
+{
+  "number": 217,
+  "date": "2016-08-07",
+  "href": "/issues/issue-217",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 速成班（第 1 篇）",
+      "summary": "Thomas Nield 以系列文章帶你快速入門 RxJava。雖然無法一夕成為專家，卻能幫你迅速上手。",
+      "url": "http://www.andevcon.com/news/crash-course-on-rxjava-with-thomas-nield-part-1?utm_content=buffer4d157&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "IdlingResource、Dagger 與 JUnit 規則",
+      "summary": "本文示範兩種 IdlingResource 用法，一種用於執行緒集區，另一種用於 OkHttp。",
+      "url": "https://medium.com/@yair.kukielka/idlingresource-dagger-and-junit-rules-198e3ae791ff#.21d6pc7cb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造高度模組化的 Android 應用程式",
+      "summary": "Ronaldo Pace 介紹如何以 Decorator 設計模式建構 Android UI。",
+      "url": "https://medium.com/stories-from-eyeem/creating-highly-modular-android-apps-933271fbdb7d#.3dw7ky4yb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們在 CI 中採用的新管線",
+      "summary": "Daniele Bonaldo 介紹如何運用新的 Jenkins Pipelines 外掛程式與 DSL，滿足持續整合需求。",
+      "url": "https://www.novoda.com/blog/new-jenkins-pipelines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "StateListAnimator",
+      "summary": "StateListAnimator 隨 Material Design 在 API 21 推出，讓不同視覺狀態之間的平順轉場變得很簡單。Mark Allison 將在系列文章中探討如何充分發揮它的功能。",
+      "url": "https://blog.stylingandroid.com/statelistanimator/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "色彩、Drawable 與佈景主題屬性",
+      "summary": "Alex Lockwood 深入探討新的 Resources#getColor(int, Theme) 方法如何依佈景主題取得色彩。",
+      "url": "http://www.androiddesignpatterns.com/2016/08/contextcompat-getcolor-getdrawable.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "takeUntil 實用範例",
+      "summary": "Niklas Baudy 以實際案例示範 RxJava 的 takeUntil 用法。",
+      "url": "https://medium.com/@niklas.baudy/rxjava-practial-takeuntil-example-bc9766918cad#.2uvr875bs",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發者為什麼該關心著作權",
+      "summary": "Jeroen Mols 解釋著作權是什麼、為何重要，也示範如何輕鬆在程式碼庫中新增或更新著作權聲明。具體法律建議仍請諮詢律師。",
+      "url": "http://jeroenmols.com/blog/2016/08/03/copyright/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "LinkedIn 開源 Test Butler，讓 Android 測試更可靠",
+      "summary": "LinkedIn 工程團隊發現測試環境不穩定，導致測試時而失敗。他們為此開發並開源了可靠的 Android 測試工具 Test Butler。",
+      "url": "https://engineering.linkedin.com/blog/2016/08/introducing-and-open-sourcing-test-butler--reliable-android-test",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 運算子與 Subject 的執行緒安全性",
+      "summary": "Artem Zin 分享他對 RxJava 執行緒安全性的看法。",
+      "url": "https://artemzin.com/blog/rxjava-thread-safety-of-operators-and-subjects/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild：輕鬆做好持續整合與交付",
+      "summary": "Buddybuild 是行動應用程式的持續整合與部署平台，幾分鐘就能設定完成。我們的 SDK 讓你輕鬆即時取得使用者意見和當機報告。省下拼湊、維護各套建置、部署、當機回報與意見回饋系統的工夫，專心打造大家喜愛的應用程式！",
+      "url": "https://buddybuild.com/?ref=androidweekly0717",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Hired 更快找到新工作",
+      "summary": "1 週內取得 5+ 份錄取邀約！透過 Hired，取得頂尖企業的 Android 職缺邀約。",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=faster&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師：一起開發 SDK",
+      "summary": "PSPDFKit 重視軟體品質。Google Play 上許多名列前茅的應用程式都採用我們的框架，我們也正在開發自己的應用程式，詳見 pspdfkit.com/viewer。你熟悉 Android、Java、Kotlin、JNI 嗎？歡迎加入，一起探索 Android 裝置還能做到什麼！",
+      "url": "https://pspdfkit.com/jobs/#section_android",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Yelp 幫助消費者找到優質在地商家。我們正在打造新產品，也持續投資 Android 基礎架構，歡迎喜歡為數百萬人打造愉快、吸引人的使用體驗，並樂於為產品負責的 Android 開發者加入。",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Citymapper Android 開發者",
+      "summary": "Citymapper 正在重新設計人們在城市裡找路的方式。我們是已獲資金挹注的倫敦新創公司，旗下應用程式曾獲「編輯精選」，也曾在 Google I/O 亮相。我們還想做得更多，正在尋找熱愛 UI、喜歡解難題且有抱負的 Android 開發者。",
+      "url": "https://citymapper.workable.com/jobs/170231",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kotlin-CleanArchitecture",
+      "summary": "這個範例應用程式示範如何用 Kotlin，依 Uncle Bob 的 Clean Architecture 設計 Android 應用程式。",
+      "url": "https://github.com/djuarez/Kotlin-CleanArchitecture",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "test-butler",
+      "summary": "為你提供可靠的 Android 測試。",
+      "url": "https://github.com/linkedin/test-butler",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用約魯巴語顯示時間的錶面",
+      "summary": "開發者兼 GDG 共同主辦人 Moyinoluwa Adeyemi 看著時鐘時靈機一動：「如果它能用約魯巴語顯示時間呢？」這個念頭促成了一款用約魯巴語顯示時間的 Android 錶面。",
+      "url": "http://woman.ng/2016/08/how-moyinoluwa-adeyemi-built-an-android-watch-face-that-tells-time-in-yoruba/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Robolectric 3.1.2 發布",
+      "summary": "新版本修正了幾項錯誤。",
+      "url": "http://robolectric.blogspot.com/2016/07/robolectric-312-is-released.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.2 Preview 7 開放下載",
+      "summary": "Google 已在 Canary 頻道發布 Android Studio 2.2 Preview 7。為了邁向 Android Studio 2.2 Beta，這個版本修正了大量錯誤。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudio22preview7available",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Espresso View Hierarchy Visualizer",
+      "summary": "在 Espresso 輸出的龐大 View 階層中找不到想要的 View？貼上輸出內容，就能產生互動式樹狀圖。",
+      "url": "http://chiuki.github.io/espresso/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "360AnDev 2016 投影片與影片",
+      "summary": "收錄 360AnDev 2016 的投影片與影片。",
+      "url": "https://github.com/AndroidStudyGroup/conferences/wiki/360AnDev2016",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "GDE Mark Allison 解析 Constraint Layouts",
+      "summary": "Mark Allison 和我們聊 Constraint Layouts 是什麼、為什麼需要它、使用時要留意哪些事，以及如何開始在應用程式中使用。",
+      "url": "http://fragmentedpodcast.com/episodes/050/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "單元測試技巧，以及如何不用 Robolectric 做測試",
+      "summary": "Huyen 訪問 Groupon 的 Android 開發者 Danny Preussler，請他分享改善單元測試的技巧，以及不用 Robolectric 也能做測試的方法。",
+      "url": "https://www.youtube.com/watch?v=vOvfRtS5gPM&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

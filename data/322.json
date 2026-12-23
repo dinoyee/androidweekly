@@ -1,0 +1,175 @@
+{
+  "number": 322,
+  "date": "2018-08-12",
+  "href": "/issues/issue-322",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 的圖片鍵盤支援",
+      "summary": "Joe Birch 簡介 Android 如何支援圖片鍵盤，以及如何在應用程式中加入這項功能。",
+      "url": "https://overflow.buffer.com/2018/08/09/exploring-image-keyboard-support-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 網路資料傳輸安全教學",
+      "summary": "Collin Stuart 示範如何保護 Android 應用程式傳輸中的網路資料，維護資訊隱私。",
+      "url": "https://www.raywenderlich.com/5634-securing-network-data-tutorial-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "智慧看板與 Android Things 個案研究",
+      "summary": "Rowan University 電機與電腦工程學程的三位學生使用 Android Things 和 Google Assistant SDK 製作原型，探索與日常裝置互動的新方式。",
+      "url": "https://medium.com/@fleker/smart-signs-android-things-a-case-study-ba2bcfbc4d1b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式測試做對了嗎？",
+      "summary": "你能在同一個平台測試網頁、原生和混合式行動應用程式嗎？能查看地端與雲端實機的測試資料，並沿用熟悉的自動化框架和行動測試工具嗎？如果做不到，就來看看 Kobiton。",
+      "url": "https://goo.gl/Rqrnd1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Native 和 Gradle 開發 Droidcon 應用程式",
+      "summary": "Kevin Galligan 分享使用 Kotlin Native 開發跨平台 Droidcon NYC 應用程式的最新進展。",
+      "url": "https://medium.com/@kpgalligan/droidcon-app-with-kotlin-native-gradle-898bafeba2f9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MotionLayout 製作可收合工具列（第 1 篇）",
+      "summary": "ConstraintLayout 2.0 即將推出，最大亮點是製作版面配置動畫的新工具 MotionLayout。Mark Allison 在新系列中探討它的功能。",
+      "url": "https://blog.stylingandroid.com/motionlayout-collapsing-toolbar-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 MotionLayout 中定義移動路徑",
+      "summary": "MotionLayout 是 ConstraintLayout 2.0 函式庫提供的新型版面配置，專為動畫設計。Nicolas Roard 深入介紹它如何支援關鍵影格。",
+      "url": "https://medium.com/@camaelon/defining-motion-paths-in-motionlayout-6095b874d37",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Deep Learning ND：人臉產生器",
+      "summary": "Miquel Beltran 介紹如何用神經網路生成新內容，這次生成的是圖像而非文字。",
+      "url": "https://medium.com/@Miqubel/deep-learning-nd-face-generator-fa92ddbb8c4a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Sceneform 在執行階段繪製 3D 物件",
+      "summary": "Sceneform 可即時動態建立 3D 模型，支援球體、圓柱體和立方體等基本形狀。Hari Vignesh Jayapalan 延續系列文章，深入介紹 Sceneform 的用法。",
+      "url": "https://medium.com/@harivigneshjayapalan/arcore-cupcakes-2-render-3d-objects-at-runtime-using-sceneform-9627d28f81fe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 應用程式中導入 Paging 函式庫",
+      "summary": "Anitaa Murthy 介紹在 Android 應用程式中導入 Paging 函式庫的 7 個基本步驟。",
+      "url": "https://proandroiddev.com/8-steps-to-implement-paging-library-in-android-d02500f7fffe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為文字繪製圓角背景",
+      "summary": "Florina Muntenescu 探討如何為文字加上圓角背景。該自訂 span，還是繼承 TextView？文中揭曉答案。",
+      "url": "https://medium.com/google-developers/drawing-a-rounded-corner-background-on-text-5a610a95af5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "展望 Google Play",
+      "summary": "今年以來，Google Play 在協助開發者觸及更多使用者方面達成了幾項重要里程碑。本文回顧部分改進，也展望後續發展。",
+      "url": "https://android-developers.googleblog.com/2018/08/looking-forward-with-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升 aapt2「keep」規則的準確度",
+      "summary": "aapt2 會將 Android 應用程式資源打包成執行階段使用的格式。Jake Wharton 介紹新版 Android Gradle Plugin 即將帶來的幾項改進。",
+      "url": "https://jakewharton.com/increased-accuracy-of-aapt2-keep-rules/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "VRT 如何將無障礙設計放在首位",
+      "summary": "Tim Rijckaert 分享改善應用程式無障礙體驗的實務經驗與使用的工具。",
+      "url": "https://medium.com/vrt-digital-studio/how-vrt-puts-accessibility-first-f96eff2fba5f",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Braze SDK 工程團隊為全球知名應用程式與網站開發 SDK，協助它們在使用者生命週期的各階段促進互動。我們提供豐富的 API，方便整合 Braze 系統，也提供功能齊全且靈活的使用者介面。我們致力於持續改善效能、API 設計等各個面向。",
+      "url": "https://boards.greenhouse.io/braze/jobs/76801?gh_jid=76801",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Faithlife 徵 Android 開發者",
+      "summary": "Faithlife 正招募 Android 開發者加入 Engagement Products 團隊。基本條件包括具備 C++、Gradle（Groovy）、React Native、ASP.NET Core、MVC、Google Play、Firebase、Git 或類似工具、DVCS、SQLite、Jenkins 或類似工具，以及 Kotlin 的使用經驗。",
+      "url": "https://faithlife.com/jobs/AndroidSoftwareDeveloper",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Ferris Wheel",
+      "summary": "在 Android 應用程式中實作摩天輪動畫的函式庫。",
+      "url": "https://github.com/iglaweb/Ferris-Wheel",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "folding-cell-android",
+      "summary": "FoldingCell 是可展開內容的 Material Design 元件，靈感來自紙張摺疊的效果。",
+      "url": "https://github.com/Ramotion/folding-cell-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "multiplatform-settings",
+      "summary": "讓行動應用程式以鍵值對儲存設定的 Kotlin Multiplatform 函式庫。",
+      "url": "https://github.com/russhwolf/multiplatform-settings",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 9 Pie 正式登場",
+      "summary": "經過一年多的開發與早期使用者數月的測試，Google 已向全球推出最新版 Android 9 Pie。",
+      "url": "https://android-developers.googleblog.com/2018/08/introducing-android-9-pie.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 MLKit 與 TensorFlow Lite 入門機器學習",
+      "summary": "Rebecca Franks 在演講中示範如何使用全新的 Firebase ML Kit，以及如何訓練自己的 TensorFlow Lite 自訂模型。",
+      "url": "https://www.youtube.com/watch?v=28lWS92QC5o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：聊聊定位",
+      "summary": "本集 Chet 與 Location 團隊的 Patrick Robertson 聊的主題就是定位！",
+      "url": "https://androidbackstage.blogspot.com/2018/08/episode-96-location-its-where-its-at.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon Berlin 2018",
+      "summary": "收錄 Droidcon Berlin 2018 所有演講的播放清單。",
+      "url": "https://www.youtube.com/watch?v=SXPrCwg6nbo&list=PL9Pfzam3fFdcu8mJ675LE7iR4gj8G60sp",
+      "sponsored": false
+    }
+  ]
+}

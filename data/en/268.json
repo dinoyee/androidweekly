@@ -1,0 +1,182 @@
+{
+  "number": 268,
+  "date": "2017-07-30",
+  "href": "/issues/issue-268",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unity and Android — Connecting the dots",
+      "summary": "Andreas Vourkos explains the architecture of Android apps created with Unity and how to use WindowManager and different types of Windows to overcome issues created by Unity 5.6 release.",
+      "url": "https://android.jlelse.eu/unity-and-android-connecting-the-dots-6368b31e86c5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bluetooth Low Energy on Android, Part 1",
+      "summary": "In this series, Andrew Lunsford shows how to set up both a Bluetooth Low Energy (BLE) Client and Server and demystify the Generic Attribute Profile (GATT) communication process.",
+      "url": "https://www.bignerdranch.com/blog/bluetooth-low-energy-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Dagger, Butterknife and MVP - Part 1",
+      "summary": "Welcome to a complete guide to making Dagger, ButterKnife, and Model-View-Presenter (MVP) all work together in harmony. This is Part 1 of a 3-part series by Vandolf Estrellado.",
+      "url": "https://proandroiddev.com/how-to-android-dagger-2-10-2-11-butterknife-mvp-part-1-eb0f6b970fd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why every Android developer should use Anko",
+      "summary": "Anko is an Android library to speed up Android development with the capabilities of Kotlin, thus making it more convenient. Adrián Bukros shows some of the great features.",
+      "url": "https://www.kotlindevelopment.com/why-should-use-anko/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring the .class side of Kotlin",
+      "summary": "Boris Farber needed a tool to understand how Kotlin compiles down to Java/Dex bytecode, and what precisely the Android runtime is seeing. Here he introduces his new open source tool for doing just that.",
+      "url": "https://medium.com/@BorisFarber/exploring-the-class-side-of-kotlin-d4af0d1065e2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "An Introduction to Functional Reactive Programming",
+      "summary": "Dan Lew gave a talk this year about functional reactive programming (FRP) that attempted to break down what gives FRP its name and why you should care. Here's a write-up of that talk.",
+      "url": "http://blog.danlew.net/2017/07/27/an-introduction-to-functional-reactive-programming/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Essential RxJava Guide for Android Developers",
+      "summary": "As Android Developers we have tons of choices when it comes to handling concurrency. This guide focuses on ReactiveX for Java (RxJava). This is a full blown ultimate guide about learning RxJava.",
+      "url": "http://blog.jimbaca.com/essential-rxjava-guide-for-android-developers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Case Against Kotlin",
+      "summary": "There are real costs to consider when adopting any new language, and Kotlin isn’t a fit for every team. Ryan Cooke looks in-depth at the challenges Android developers will likely face with Kotlin and offer solutions.",
+      "url": "https://medium.com/@Pinterest_Engineering/the-case-against-kotlin-2c574cb87953",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Architecture Components: Testing & Other Stories",
+      "summary": "In this final article, Mark Allison takes a step back to look at the overall benefit that Architecture Components can offer us.",
+      "url": "https://blog.stylingandroid.com/architecture-components-summary/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animations using RecyclerView and LayoutAnimation - Part 2",
+      "summary": "Learn how to populate an empty RecyclerView grid tusing custom animations.",
+      "url": "https://medium.com/@patrick_iv/enter-animation-using-recyclerview-and-layoutanimation-part-2-grids-688829b1d29b",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild - a mobile-focused CI & CD that \"just works\"",
+      "summary": "Buddybuild is a CI, CD and user feedback platform built specifically for iOS and Android developers. Thousands of companies, like Slack, Meetup and Mozilla trust buddybuild with their mobile development because it allows them to focus on what's important - building apps users love. Sign up today",
+      "url": "https://www.buddybuild.com/?utm_source=newsletter&utm_medium=email&utm_campaign=android_weekly_0722&utm_term=Android",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Uber, Citi & 500+ more mobile leaders meet in SF",
+      "summary": "The most influential event for mobile product leaders is back for 2017! The Open Mobile Summit (Nov 29-30, SF) unites the world’s most powerful brands & mobile-first leaders to give you a definitive view of mobile and provide you with ground-breaking product strategies. Grab your brochure today!",
+      "url": "http://www.openmobilemedia.com/san-francisco/?utm_source=Android+Weekly&utm_medium=Newsletter&utm_campaign=4860",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "Our mobile team is responsible for defining and building the in-car experience for a driverless car. We provide interaction and situational awareness to our passengers to make them feel comfortable and safe about the driverless car’s behavior. We use iterative development to incorporate UX ideas.",
+      "url": "https://www.getcruise.com/careers/listing/701608",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "classyshark-bytecode-viewer",
+      "summary": "View your Kotlin generated classes as Java and bytecode format",
+      "url": "https://github.com/borisf/classyshark-bytecode-viewer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "noise",
+      "summary": "Noise is an Android wrapper for kissfft, a FFT implementation written in C. Noise features an api that is designed to be easy to use, and familiar for Android devs.",
+      "url": "https://github.com/paramsen/noise",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RoomRxJava",
+      "summary": "Room Rxjava example shows how to fetch data as observable from database using room so that observable not only emits data but also emits data as it changes in the database",
+      "url": "https://github.com/srinurp/RoomRxJava",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Robolectric 3.4 Release",
+      "summary": "Robolectric 3.4 improves support for Android O Developer Preview 2, PackageManager, and many other Android classes, and resolves numerous bugs.",
+      "url": "https://github.com/robolectric/robolectric/releases/tag/robolectric-3.4",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Testing Support Library 1.0 is here!",
+      "summary": "Google announces the version 1.0 release of the Android Testing Support Library (ATSL).",
+      "url": "https://android-developers.googleblog.com/2017/07/android-testing-support-library-10-is.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Developer Preview 4 now available, official Android O coming soon!",
+      "summary": "Google is rolling out Android O Developer Preview 4 to help you make sure your apps are ready. This is the final preview before we launch the official Android O platform to consumers later this summer.",
+      "url": "https://android-developers.googleblog.com/2017/07/developer-preview-4-now-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.0 Canary 8",
+      "summary": "Android Studio 3.0 Canary 8 is now available, with a focus on stabilizing to a beta quality release.",
+      "url": "https://androidstudio.googleblog.com/2017/07/android-studio-30-canary-8-is-now.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Code Reviews",
+      "summary": "Maria Neumayer tells us how her team improved the code review process. Great tip: Include images in your pull requests to explain how the UI should look.",
+      "url": "https://www.youtube.com/watch?v=OWXttoCdL4U&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Reddit AMA highlights & more!",
+      "summary": "In this decompress episode, DF and KG kick it off with a brief discussion of the highlights from the recent reddit AMA that the Android Engineering folk conducted.",
+      "url": "http://fragmentedpodcast.com/episodes/91/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Architecture Codmponents 2 - Persistence",
+      "summary": "In this episode, Chet and Tor talk with Yigit Boyar and Sergei Vasilinetc about the new Architecture Components project.",
+      "url": "http://androidbackstage.blogspot.com/2017/07/episode-73-architecture-components-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Through the Looking Glass: Computer Vision on Android",
+      "summary": "Ever wondered what your Android sees? Join Adrián Catalán on the journey to explore computer vision on mobile; explore different examples and walk through the basics of the available vision APIs.",
+      "url": "http://news.realm.io/news/through-the-looking-glass-eyes-of-an-android-droidcon-2017/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Understanding Android Views and Gestures",
+      "summary": "Caren Chang explains how setOnClickListener() and setOnLongClickListener() methods work, and examines how view hierarchy is laid out in Android!",
+      "url": "https://news.realm.io/news/understanding-android-views-and-gestures-android-meetup-chang-2017/",
+      "sponsored": false
+    }
+  ]
+}

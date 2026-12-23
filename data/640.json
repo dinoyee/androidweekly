@@ -1,0 +1,196 @@
+{
+  "number": 640,
+  "date": "2024-09-15",
+  "href": "/issues/issue-640",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓每次發版都平淡無奇的藝術",
+      "summary": "Squarespace 的 Unfold 團隊分享行動 App 發版如何從過去的狀況連連變得波瀾不驚，帶你了解現在的發版流程，以及平穩發版為何是一項優勢。",
+      "url": "https://engineering.squarespace.com/blog/2024/unfolds-modern-mobile-release-process-and-the-subtle-art-of-making-them-boring",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "走進 Google Play 的政策迷宮：當遵守規則還不夠",
+      "summary": "Ranjeet 分享一段令人抓狂的 App 自動審查經歷。",
+      "url": "https://proandroiddev.com/the-absurdity-of-automated-app-reviews-when-bots-play-policemen-2d495d5f156b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何為 Compose Multiplatform App 加入啟動畫面",
+      "summary": "Pamela Hill 帶你為 Android 與 iOS App 加入靜態與動態啟動畫面。",
+      "url": "https://www.pamelaahill.com/post/how-to-add-a-splash-screen-to-a-compose-multiplatform-app",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose Multiplatform 中打造自訂設計系統",
+      "summary": "Kashif Mehmood 示範如何用 Jetpack Compose 打造自訂設計系統，並依需求決定系統的複雜度。",
+      "url": "https://proandroiddev.com/building-a-custom-design-system-in-compose-multiplatform-6f5f42f06fa0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Jetpack Compose for TV 從 alpha 版遷移至穩定版",
+      "summary": "Paul Lammertsma 分享升級至 Jetpack Compose for TV 穩定版所需的步驟。",
+      "url": "https://medium.com/androiddevelopers/migrating-compose-for-tv-from-alpha-to-stable-b0074d6fd350",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發者預覽：Android 平板的桌面視窗模式",
+      "summary": "了解如何針對桌面視窗模式最佳化 App，提供最佳使用體驗。",
+      "url": "https://android-developers.googleblog.com/2024/09/developer-preview-desktop-windowing-on-android-tablets.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 CoroutineContext",
+      "summary": "Amit Shekhar 帶你閱讀原始碼，了解 Kotlin 的 CoroutineContext 及其自訂方式。",
+      "url": "https://outcomeschool.com/blog/coroutinecontext-in-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造人人可用的數位助理，第 2 篇",
+      "summary": "Thomas Künneth 改善範例 App 的使用體驗，讓使用者能在圖片上標出區域，再由 App 請 Gemini 聚焦於選取範圍。",
+      "url": "https://dev.to/tkuenneth/on-building-a-digital-assistant-for-the-rest-of-us-part-2-92c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 KMP（Kotlin Multiplatform）設定 AndroidX Room 及其他實務",
+      "summary": "FunkyMuse 示範如何在 KMP 專案整合 AndroidX Room，以一致的方式管理本機資料庫。",
+      "url": "https://funkymuse.dev/posts/kmp-room-setup/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android hot and ready #1：保留 Android App 狀態",
+      "summary": "Yves Kalume 分享管理 Android App 狀態的觀念與實用策略，從處理設定變更到因應程序終止。",
+      "url": "https://yveskalume.dev/android-hot-and-ready-1-preserving-your-android-app-state",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 GraphQL 中使用功能旗標",
+      "summary": "Adam Bennett 探討 GraphQL Directives 如何依條件決定是否納入欄位，以及這種做法有何用處。",
+      "url": "https://adambennett.dev/2024/09/using-feature-flags-in-graphql/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "當 remember() 記不住時，想想 if()",
+      "summary": "Mark Murphy 分享在 Compose 中切換淺色與深色模式時遇到的意外行為。",
+      "url": "https://commonsware.com/blog/2024/09/13/when-remember-doesnt-remember-consider-if.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 val 屬性不等於不可變",
+      "summary": "Jaewoong Eum 探討用 Kotlin 的 val 關鍵字定義的屬性究竟真的不可變，還是僅供讀取。",
+      "url": "https://proandroiddev.com/the-val-property-immutable-in-kotlin-2e4cf49207d0",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。來這裡推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "measure",
+      "summary": "Measure 是監控行動 App 的開放原始碼工具。",
+      "url": "https://github.com/measure-sh/measure",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "bitwarden-android",
+      "summary": "重新撰寫的 Android 版 Bitwarden 行動 App。",
+      "url": "https://github.com/bitwarden/android",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Jetpack Compose API 打造自適應版面配置",
+      "summary": "遵循 Material 設計指引的 Compose 自適應 API 已推出 1.0 穩定版，可用於正式環境。這個函式庫能協助你打造自適應版面，為各種視窗大小提供最佳化的使用體驗。",
+      "url": "https://android-developers.googleblog.com/2024/09/jetpack-compose-apis-for-building-adaptive-layouts-material-guidance-now-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "簡化 Android 驗證流程：Credential Manager 取代舊版 API",
+      "summary": "App 若仍使用舊版 API，開發者應儘快遷移至 Credential Manager。",
+      "url": "https://android-developers.googleblog.com/2024/09/streamlining-android-authentication-credential-manager-replaces-legacy-apis.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "我受夠 ViewModel 了……",
+      "summary": "Sebastian Sellmair 吐槽 ViewModel，並解釋自己不喜歡它的原因。",
+      "url": "https://www.youtube.com/watch?v=qbBkAJXZkA0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Sarp Remzi Aksu 用 RxKotlin 打造反應靈敏的 App",
+      "summary": "Sarp Remzi Aksu 深入探討反應式程式設計原理，並示範如何用 RxKotlin 管理非同步作業、處理資料串流及實作反應式架構。",
+      "url": "https://www.youtube.com/watch?v=Og2vqfPkvm4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為什麼 Compose 需要指定 key？",
+      "summary": "Charfaoui Younes 探討在 Compose 使用 Lazy List 時，為什麼需要為項目設定 key。",
+      "url": "https://www.youtube.com/watch?v=0moniSYlwdk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "當 Navigation Compose 遇上型別安全",
+      "summary": "Clara Fok 介紹 Navigation Compose 新增的型別安全功能與 API。",
+      "url": "https://www.youtube.com/watch?v=8m1W4PyYMYQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Flow 版面配置：Jetpack Compose 技巧",
+      "summary": "Rebecca Franks 示範如何使用 Flow 版面配置，並分享因應不同裝置尺寸的技巧，讓各種尺寸的裝置都有良好的使用體驗。",
+      "url": "https://www.youtube.com/watch?v=QaMjBZCXHiI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用具型別安全的 Jetpack Compose Navigation 實作深層連結全攻略",
+      "summary": "Philipp Lackner 示範如何用新版具型別安全的 Compose 導覽 API 實作深層連結。",
+      "url": "https://www.youtube.com/watch?v=5p90O3TPGkY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 動畫",
+      "summary": "Chet、Romain 與 Tor 和 Compose 團隊的 Doris Liu 暢談 Compose 動畫，從基礎動畫元件一路談到近期新增的 Shared Element Transitions。",
+      "url": "https://www.youtube.com/watch?v=kFtFP5dBJDo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 新手速成課程 2024",
+      "summary": "Daniel Atitienei 教你建立第一個 composable，再運用狀態與常用的 composable 打造簡單的 App。",
+      "url": "https://www.youtube.com/watch?v=eox4EE66nXw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 成功的背後：紀錄片",
+      "summary": "Kotlin 的故事如何開始？哪些因素促成它的成功，又付出了什麼代價才在業界占有一席之地？這部紀錄片由親歷者說給你聽。",
+      "url": "https://www.youtube.com/watch?v=E8CtE7qTb-Q",
+      "sponsored": false
+    }
+  ]
+}

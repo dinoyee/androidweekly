@@ -1,0 +1,133 @@
+{
+  "number": 604,
+  "date": "2024-01-07",
+  "href": "/issues/issue-604",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在多平台專案中使用 Gemini AI API",
+      "summary": "John O'Reilly 探討如何將 Google 全新的 Gemini 生成式 AI 整合至 Kotlin Multiplatform 專案。",
+      "url": "https://johnoreilly.dev/posts/gemini-kotlin-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "消除 Kotlin 函式參照的歧義",
+      "summary": "Donovan LaDuke 舉例說明如何消除函式參照的歧義，以及哪些情況需要這樣做。",
+      "url": "https://dladukedev.com/articles/027_kotlin_function_by_reference_ambiguity/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 導覽第 3 部分：主題與樣式",
+      "summary": "Mike Yerou 探討如何自訂 Jetpack Compose 的深色與淺色主題、字體排印及配色。",
+      "url": "https://www.rockandnull.com/compose-walk-through-part-2-managing-state/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Google Maps Compose 地圖上徒手繪製多邊形",
+      "summary": "Rasul Aghakishiyev 示範如何在 Jetpack Compose 中實作讓使用者在地圖上畫出區域的功能。",
+      "url": "https://proandroiddev.com/free-hand-draw-polygon-in-google-maps-compose-8332e0f3ab69",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "行動應用程式的導覽模式",
+      "summary": "Ksenia Toloknova 探討截至 2023 年底市面上最常見的導覽做法。",
+      "url": "https://uxdesign.cc/navigation-patterns-in-mobile-applications-how-to-make-the-right-choice-fa3c228e5097",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 主任軟體工程師（法國巴黎）",
+      "summary": "我們正在招募 Android 團隊的創始成員。你將參與這家以產品為核心的公司在草創階段的所有設計與產品決策。",
+      "url": "https://amo.co/jobs/?ashby_jid=85d3017f-1bc5-4124-8d37-2497f9f5dc32",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-animated-navigationbar",
+      "summary": "AnimatedBottomBarCompose 是 Jetpack Compose 函式庫，讓你輕鬆建立美觀的底部導覽列，並自訂動畫效果。",
+      "url": "https://github.com/canopas/compose-animated-navigationbar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-recyclerview",
+      "summary": "ComposeRecyclerView 讓 Jetpack Compose 的 Composable 元件能順暢整合至傳統 RecyclerView。",
+      "url": "https://github.com/canopas/compose-recyclerview",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "jacoco-aggregate-coverage-plugin",
+      "summary": "這個外掛程式讓多模組 Android 專案更容易產生涵蓋所有模組的程式碼覆蓋率報告。",
+      "url": "https://github.com/azizutku/jacoco-aggregate-coverage-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GeminiKMP",
+      "summary": "使用 Gemini 生成式 AI API 的 Kotlin Multiplatform 範例，可在 Android、iOS、桌面平台及以 Wasm 為基礎的 Compose for Web 上執行。",
+      "url": "https://github.com/joreilly/GeminiKMP",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Eric Ampire 深入了解 Android 系統服務",
+      "summary": "Eric Ampire 深入解析 Android 系統服務的架構、功能與實際應用。",
+      "url": "https://www.youtube.com/watch?v=IHxpFejvAj4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Android Studio 建立與使用 Live Templates",
+      "summary": "Jov Mit 示範如何在 IntelliJ 或 Android Studio 中建立與使用 Live Templates。",
+      "url": "https://www.youtube.com/watch?v=tFkMYnm-FxA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "你可能沒用過的 3 個 Jetpack Compose Modifier",
+      "summary": "Philipp Lackner 介紹 3 個你可能還沒發現的 Jetpack Compose Modifier。",
+      "url": "https://www.youtube.com/watch?v=rLs-iUWtumE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "設定 GitHub Projects 與管理 GitHub Issues",
+      "summary": "Nate Ebel 為直播中開發的專案建立新的 GitHub Project，示範如何搭配 GitHub Issues 與 GitHub Projects 建立看板，追蹤工作進度。",
+      "url": "https://www.youtube.com/watch?v=Z4vRGhZInL8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 與 Compose HTML 建立完整的單頁網站",
+      "summary": "學習如何在不到 30 分鐘內，用 Kotlin 與 Compose HTML 建立完整的單頁網站。",
+      "url": "https://www.youtube.com/watch?v=ciAqQPThXn0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Francois Légaré 與 Etienne Caron 談如何用 Android 打造賽車體驗",
+      "summary": "Francois Légaré 與 Etienne Caron 分享如何為蒙特婁一級方程式大獎賽打造高效能模型車競速體驗，讓人從遠端也能身歷其境。",
+      "url": "https://www.youtube.com/watch?v=fKB_ctmZMLM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Nav Singh 談 Android 無障礙功能",
+      "summary": "Nav Singh 分享如何開發與測試具備無障礙功能的 Android 應用程式。",
+      "url": "https://www.youtube.com/watch?v=0ZZx-EIngjM",
+      "sponsored": false
+    }
+  ]
+}

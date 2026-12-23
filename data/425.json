@@ -1,0 +1,154 @@
+{
+  "number": 425,
+  "date": "2020-08-02",
+  "href": "/issues/issue-425",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android drawable 漸層的幾個實驗",
+      "summary": "drawable 漸層的語法簡單，卻似乎很少人使用。Jake Lee 以幾個範例展示它能做出哪些效果。",
+      "url": "https://blog.jakelee.co.uk/a-few-experiments-with-android-drawable-gradients/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Flow 重試運算子實作指數退避",
+      "summary": "Amit Shekhar 介紹 Kotlin Flow 的 retry 與 retryWhen 運算子，示範如何以指數退避方式延長每次重試任務前的等待時間。",
+      "url": "https://blog.mindorks.com/kotlin-flow-retry-operator-with-exponential-backoff-delay",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform + Rx + MVVM",
+      "summary": "寫一次程式碼，就能在多個平台原生執行。Hossein Abbasi 示範如何用 Kotlin Multiplatform 實作反應式 MVVM。",
+      "url": "https://proandroiddev.com/kotlin-multiplatform-rx-mvvm-1fb21280a0b5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Build Analyzer 了解建置耗時",
+      "summary": "Michael Hazard 介紹 Build Analyzer，協助開發者找出哪些因素決定建置時間，以及如何縮短時間。",
+      "url": "https://medium.com/androiddevelopers/understanding-your-build-with-the-build-analyzer-5c15688ec72e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解組態快取",
+      "summary": "組態快取是加快建置的基礎。Ivan Gavrilovic 介紹幾項即將推出、目前可實驗性使用的功能，有望進一步縮短建置時間。",
+      "url": "https://medium.com/androiddevelopers/configuration-caching-deep-dive-bcb304698070",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Motion Editor 入門",
+      "summary": "本文快速導覽全新的 Motion Editor，示範如何在開發動畫時使用最新功能。",
+      "url": "https://android-developers.googleblog.com/2020/07/introducing-motion-editor.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 4.1 設計工具的使用體驗改進",
+      "summary": "Paris Hsu 深入介紹 Android Studio 4.1 設計工具的幾項改進。",
+      "url": "https://medium.com/androiddevelopers/design-tools-suite-ux-enhancements-in-android-studio-4-1-60c11f54ddb0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Vitals：從啟動到首次繪製畫面",
+      "summary": "Py 延續穩定性與效能監控系列，繼續探討冷啟動，追蹤從第一個 Activity 啟動到首次在 Surface 上繪製畫面的過程。",
+      "url": "https://dev.to/pyricau/android-vitals-rising-to-the-first-drawn-surface-1j9e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配底部導覽列使用多個導覽圖",
+      "summary": "Bevan Steele 說明為何應用程式在登出與登入狀態之間切換時，需要建立兩個導覽圖。",
+      "url": "https://www.rockandnull.com/jetpack-navigation-bottom-navigation-view/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 11：資料存取稽核",
+      "summary": "Joe Birch 介紹新的 Data Access Auditing API，協助開發者了解自己的程式碼與專案中的第三方依賴套件分別存取了哪些使用者資料。",
+      "url": "https://joebirch.co/android/exploring-android-11-data-access-auditing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Elvis 運算子時容易忽略的陷阱",
+      "summary": "Danny Preussler 說明若不熟悉 Elvis 運算子的運作方式，可能會踩到哪些不易察覺的陷阱。",
+      "url": "https://medium.com/google-developer-experts/the-hidden-pitfalls-of-the-elvis-operator-da536ba68161",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Database Inspector",
+      "summary": "Murat Yener 介紹 Android Studio 4.1 的新工具 Database Inspector，可在應用程式執行期間檢查、查詢及修改資料庫。",
+      "url": "https://medium.com/androiddevelopers/database-inspector-9e91aa265316",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "現代 Android 安全實務（第 4 篇）",
+      "summary": "Dinorah Tovar 延續「Android 開發者的現代安全實務」系列，本篇介紹如何使用生物辨識進行本機身分驗證。",
+      "url": "https://medium.com/@dinorahto/modern-security-in-android-part-4-495655c7d4fe",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "can-i-drop-jetifier",
+      "summary": "這個 Gradle 外掛程式可檢查是否仍有依賴套件使用 Support Library，尚未改用 AndroidX。",
+      "url": "https://github.com/plnice/can-i-drop-jetifier",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "全新雙螢幕控制項預覽",
+      "summary": "Cristian 介紹 Microsoft Surface Duo 的 Android 支援 SDK 更新。",
+      "url": "https://devblogs.microsoft.com/surface-duo/new-dual-screen-controls-preview/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play Indie Games Festival 得獎名單揭曉",
+      "summary": "Google 在歐洲、日本與南韓舉辦的 Indie Games Festival 已落幕。現在可以查看各賽區的三組得獎者與前 10 名決賽入圍者。",
+      "url": "https://android-developers.googleblog.com/2020/07/the-winners-of-google-play-indie-games.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.4.0-RC：協同程式偵錯",
+      "summary": "本文介紹 Kotlin 1.4 即將推出的新功能，讓協同程式偵錯更方便。",
+      "url": "https://blog.jetbrains.com/kotlin/2020/07/kotlin-1-4-rc-debugging-coroutines/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Layout Inspector 為 UI 問題偵錯",
+      "summary": "Android Studio 4.0 更新了 Layout Inspector，讓你能以類似 Chrome 開發人員工具的方式，為 Android 應用程式的 UI 偵錯。",
+      "url": "https://www.youtube.com/watch?v=jyMo18IERLc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Motion Tags 第 1 集：MotionLayout 與 MotionScene",
+      "summary": "這系列短片介紹 MotionLayout 的所有相關標籤，首集從 MotionLayout 與 MotionScene 談起。",
+      "url": "https://www.youtube.com/watch?v=o8c1RO3WgBA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 設計工具有哪些新功能？",
+      "summary": "搶先看看 Google 正在開發的幾項工具，了解它們如何協助你開發 Jetpack Compose 應用程式。",
+      "url": "https://www.youtube.com/watch?v=exjL2kGPngI&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

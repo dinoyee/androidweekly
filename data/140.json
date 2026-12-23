@@ -1,0 +1,189 @@
+{
+  "number": 140,
+  "date": "2015-02-15",
+  "href": "/issues/issue-140",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "實用的 Android 技術組合 #2：使用者介面",
+      "summary": "系列第 2 篇為範例應用程式加入一些 Material Design 設計元素。",
+      "url": "http://saulmm.github.io/a-useful-stack-on-android-2-user-interface/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RecyclerView 動畫（第 2 篇）：幕後機制",
+      "summary": "首篇介紹了 RecyclerView 預測動畫的運作原理。為了讓 LayoutManager 能簡單處理這些動畫，背後其實做了不少事。本篇說明幾個重要細節。",
+      "url": "http://www.birbit.com/recyclerview-animations-part-2-behind-the-scenes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "浮動操作按鈕（第 3 篇）",
+      "summary": "在系列完結篇中，Mark Allison 建立了幾個小型操作按鈕，並依 FAB 本身的狀態顯示或隱藏它們。",
+      "url": "https://blog.stylingandroid.com/floating-action-button-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實用技巧：讓選單覆蓋觸發它的元素",
+      "summary": "Material 設計指南指出，選單應覆蓋觸發它的元素。本文示範如何在 Lollipop 上用 PopupMenu 做到這點。",
+      "url": "https://plus.google.com/+NicolasPomepuy/posts/GHk9fAZfDT4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 和 Gradle 中使用 Robolectric 與 Robotium",
+      "summary": "Ben Wilcock 分享在 Android Studio 和 Gradle 中使用 Robolectric 與 Robotium 的經驗，並介紹他的 GitHub 專案 android-alltest-gradle-sample，將多款優秀的 Android 測試工具與 Gradle、Android Studio 整合在同一個專案中。",
+      "url": "https://benwilcock.wordpress.com/2015/01/20/working-with-robolectric-and-robotium-in-android-studio-and-gradle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "什麼是函數式反應式程式設計？",
+      "summary": "函數式反應式程式設計（FRP）為現代程式設計問題提供新的解題角度。掌握後，就能大幅簡化專案。",
+      "url": "http://www.bignerdranch.com/blog/what-is-functional-reactive-programming/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android 的方式做測試",
+      "summary": "作者發現了幾個能讓 Android 測試驅動開發更順暢的優秀函式庫，也觀察到 Android 測試社群正迅速採用自動化測試。",
+      "url": "http://www.bignerdranch.com/blog/testing-the-android-way/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 使用 EventBus（第 3 篇）：多執行緒事件處理",
+      "summary": "在系列完結篇中，作者探討如何使用 Green Robot 的 EventBus，更輕鬆地處理跨多個執行緒執行的非同步任務。",
+      "url": "http://blog.cainwong.com/using-an-eventbus-in-android-pt-3-threading/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造 RecyclerView 的 LayoutManager（第 3 篇）",
+      "summary": "Dave Smith 在第 3 篇聚焦於如何讓新打造的 LayoutManager 正確支援動畫。",
+      "url": "http://wiresareobsolete.com/2014/09/recyclerview-layoutmanager-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "2015 會是 Android 應用程式的解除安裝年嗎？",
+      "summary": "只要一行程式碼，AppJolt SDK 就能利用應用程式本身的解除安裝流量，挽回原本會流失的使用者。你還能交叉推廣其他應用程式和遊戲，免費增加安裝量。現已推出免費版，開放所有 Android 開發者使用。",
+      "url": "http://www.appjolt.com/product?utm_source=andweekly&utm_medium=newsletter021415&utm_campaign=winback&utm_content=sponsor",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "這個 2 月，愛上一份新工作！",
+      "summary": "無論你正在找工作，還是只想探探行情，Hired 都能幫上忙。只要 1 週，就能收到來自美國和英國頂尖科技公司的 5+ 份工作邀約。想知道更多？今天就來看看 Hired！",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-feb15_15-androidweeklyspons&utm_content=looking",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "招募 Android/Java 開發者，打造未來的應用程式",
+      "summary": "如果你總在尋找技術挑戰，也和我們一樣以開發「最佳應用程式」為目標，這裡就是你的舞台。我們是德國應用程式開發市場的領導者，現在就著手打造未來的應用程式。",
+      "url": "https://www.kupferwerk.com/jobs-entwickler-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師：打造精美的應用程式！",
+      "summary": "除了寫程式，你也能參與決定產品方向。Raizlabs 正招募 Android 開發者，為新創公司及 Bloomingdale’s、Localytics、RunKeeper、Rue La La、Care.com、HubSpot 等知名品牌打造精美的應用程式。這正是你想做的事嗎？加入我們！",
+      "url": "http://raizlabs.theresumator.com/apply/yuVpSV/Android-Mobile-Developer-Boston.html?source=Android+Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "我們是位於柏林克羅伊茨貝格的新創公司，業務有成，正尋找開發主管。如果你想主導決策，也喜歡和多元、聰明、有趣又有企圖心的團隊在融洽的氣氛中工作，現在就加入我們！",
+      "url": "https://drive.google.com/open?id=0B1gLz3bGUcAwdk9ZOXlYZ2tyRHc&authuser=0",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Expensify 招募 Android 開發者",
+      "summary": "加入我們，一起解決費用報銷的麻煩！我們正在尋找 Android 基礎扎實、積極主動、充滿熱情且善於合作的開發通才，一起讓出色的報銷工具更上一層樓。",
+      "url": "http://we.are.expensify.com/why-work-here/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "D·Labs 招募資深 Android 開發者",
+      "summary": "準備好加入新一代 Android 開發團隊，探索 Android 技術前沿了嗎？你將加入我們其中一個 Android 敏捷開發團隊，並擔任技術主管。",
+      "url": "http://dlabs.si/jobs#senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發主管",
+      "summary": "Streak 致力於改善商務電子郵件體驗，並拓展更多用途。我們正在尋找核心成員，負責推出 Android 版並主導行動產品策略。公司成立不久，已經獲利且快速成長。你將掌握產品方向、持有公司股權，並為廣大使用者開發產品！",
+      "url": "https://www.streak.com/careers",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Foodler 招募 Android 開發主管（麻州波士頓）",
+      "summary": "你熱愛寫程式，想打造人們喜愛的產品。你重視簡潔，堅持把事情做對，也想和聰明投入的人共事。你謙虛、主動精進，真心在乎自己做的事。我們想和你一起工作。聯絡方式：jobs at foodler.com",
+      "url": "http://www.foodler.com/careers#leadAndroid",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "帶領 Basecamp 的 Android 開發團隊",
+      "summary": "帶領我們推進 Android 開發！你熱愛 Android，受不了敷衍移植的 iOS 應用程式。我們是全球排名第 1 的專案管理應用程式，光是去年就協助超過 350,000 家企業處理 4,000,000 個專案。我們需要你帶領 Android 團隊，你願意加入嗎？",
+      "url": "https://basecamp.com/jobs/android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Material-Calenderview",
+      "summary": "外觀更美觀的 Android CalendarView 實作。",
+      "url": "https://github.com/prolificinteractive/material-calendarview",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SlideDateTimePicker",
+      "summary": "在 Android 的單一 DialogFragment 中整合 DatePicker 與 TimePicker。",
+      "url": "https://github.com/jjobes/SlideDateTimePicker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Paginize",
+      "summary": "輕量的 Android 應用程式框架。",
+      "url": "https://github.com/neevek/Paginize",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android WebView 推出 Beta 測試管道",
+      "summary": "從 Android 5.0 Lollipop 起，Google 可以獨立更新 WebView。即日起，開發者可透過新的 Beta 管道測試最新版 WebView 並提供意見。",
+      "url": "http://android-developers.blogspot.com/2015/02/beta-channel-for-android-webview.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 開發工具的現在與未來",
+      "summary": "兩個月前，Google 推出專為 Android 開發者打造的全新 IDE Android Studio。來認識幕後開發成員之一 Tor Norbye。",
+      "url": "http://blog.jetbrains.com/idea/2015/02/interview-with-tor-norbye-the-present-and-the-future-of-developer-tools-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Gradle 的基本原理與實務細節",
+      "summary": "Lisa Neigut 在 DroidCon NYC 2014 的演講。",
+      "url": "https://www.youtube.com/watch?v=DcUmARomcd4&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "打造易於維護的 Android 應用程式",
+      "summary": "Kevin Schultz 在 DroidCon NYC 2014 的演講。",
+      "url": "https://www.youtube.com/watch?v=MXrHWpGuYdU&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

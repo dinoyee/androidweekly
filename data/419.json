@@ -1,0 +1,189 @@
+{
+  "number": 419,
+  "date": "2020-06-21",
+  "href": "/issues/issue-419",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tinder MotionLayout",
+      "summary": "Rodrigo Dominguez 示範如何用 MotionLayout 製作類似 Tinder App 的動畫。",
+      "url": "https://medium.com/@rodrigomartind/tinder-motionlayout-1cb6a7233f9f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Timber 與 Firebase Realtime Database 遠端追蹤記錄",
+      "summary": "Vipin KT 說明如何運用 Timber 與 Firebase Realtime Database，直接在 Firebase 控制台遠端追蹤 App 的記錄。",
+      "url": "https://proandroiddev.com/remote-logging-with-timber-and-firebase-realtime-database-a9dfbe66284c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Stream 在幾小時內部署 Android 聊天功能",
+      "summary": "使用 Stream 的 Android Java 與 Kotlin 聊天 SDK，只需幾小時就能打造 Android 即時聊天功能，無需耗費數月。立即免費試用 Stream 的聊天 API 與 SDK 元件，了解為何超過 500 million 名終端使用者的動態消息與聊天功能由 Stream 提供支援。",
+      "url": "https://getstream.io/tutorials/android-chat/?utm_campaign=android_weekly&utm_medium=promoted_newsletter&utm_source=androidweekly_promoted#java",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 中偵錯",
+      "summary": "David Herman 整理了加快偵錯速度的實用技巧，既能節省時間，也容易融入現有的偵錯流程。",
+      "url": "https://medium.com/androiddevelopers/debugging-in-android-studio-dfbbf8a8d03c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Saved State 保存 ViewModel 狀態",
+      "summary": "Ishan Khanna 示範如何使用 Android Jetpack 的 Saved State 函式庫保存 Android App 的 UI 狀態。",
+      "url": "https://www.raywenderlich.com/5212210-jetpack-saved-state-for-viewmodel-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "精簡 Application 類別：Dagger 與 App Startup 比較",
+      "summary": "Jaewoong Eum 探討如何運用 Dagger 與 App Startup 精簡 Application 類別的程式碼。",
+      "url": "https://proandroiddev.com/making-application-class-much-cleaner-dagger-vs-app-startup-7dd2e3d05066",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger Hilt：用自訂進入點整合 FragmentFactory",
+      "summary": "Vasiliy Zukanov 說明他使用 Dagger Hilt 時發現的錯誤、修正困難的原因，以及如何透過 Hilt 的自訂進入點繞過限制。",
+      "url": "https://www.techyourchance.com/dagger-hilt-entry-point/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 真貼心，讓你在寫出錯誤 🐛 之前就避開它",
+      "summary": "Marc Reichelt 以幾個範例說明 Kotlin 如何在你寫程式時預防錯誤。",
+      "url": "https://dev.to/mreichelt/kotlin-is-so-nice-it-prevents-bugs-before-you-add-them-107l",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 的 System Trace 有哪些更新？",
+      "summary": "Google 在 Android Studio 4.0 重新設計 CPU Profiler 介面，讓錄製流程更直覺。Yi Yang 介紹這次 System Trace 的更新重點。",
+      "url": "https://medium.com/androiddevelopers/whats-new-in-android-studio-system-trace-5841465c5935",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "人物通知",
+      "summary": "Aaron Labiaga 探討影響通知排序的多項因素，協助你了解 App 發出的通知會以什麼優先順序顯示給使用者。",
+      "url": "https://medium.com/androiddevelopers/people-notifications-2a2e4fb6ee96",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從零打造自訂 View：第 I 篇",
+      "summary": "Eugene Zubkov 將在本系列示範如何像藝術家一樣打造自訂 View，首篇先介紹有哪些做法可供選擇。",
+      "url": "https://medium.com/revolut/custom-view-from-scratch-part-i-931178481903",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "反應式 App 第 4 篇：實作 Use Case 層",
+      "summary": "Raul Hernandez Lopez 延續本系列，示範如何實作 Clean Architecture 的 Use Case，將商業邏輯從 View 中分離。",
+      "url": "https://proandroiddev.com/fueled-reactive-apps-with-asynchronous-flow-part-4-use-case-layer-implementation-98737af8130a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 StrictMode 避免 Android App 發生 ANR",
+      "summary": "如何找出 Android 主執行緒上長時間阻塞的操作或磁碟 I/O？Rebecca Franks 示範如何用 Android 的 StrictMode 類別偵測這些問題。",
+      "url": "https://riggaroo.dev/smooth-operator-using-strictmode-to-make-your-android-app-anr-free/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack 時代的 Fragment 生命週期",
+      "summary": "Fragment 的生命週期相當複雜。Márton Braun 解析這些生命週期，以及它們如何與現今的 Jetpack 配合運作。",
+      "url": "https://zsmb.co/fragment-lifecycles-in-the-age-of-jetpack/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines 背景工作該用 async/await 還是 withContext？",
+      "summary": "Ferdinand Bada 探討 Kotlin Coroutines 中常見的爭論，說明 async/await 與 withContext 的概念，以及執行背景工作時該如何選擇。",
+      "url": "https://blog.usejournal.com/settling-the-async-await-v-withcontext-in-kotlin-coroutines-a1f2529fbca5",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CornerSheet",
+      "summary": "讓 View 從角落展開的 Behavior。",
+      "url": "https://github.com/HeyAlex/CornerSheet",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "prefiller",
+      "summary": "Prefiller 是 Gradle 外掛，可在編譯時產生已預先填入資料的 Room 資料庫。",
+      "url": "https://github.com/simonschiller/prefiller",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Balloon",
+      "summary": "類似工具提示的輕量彈出視窗，支援箭頭與動畫，可完整自訂。",
+      "url": "https://github.com/skydoves/balloon",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Assistant 平台與工具更新",
+      "summary": "Google 推出網頁版 IDE Actions Builder，以圖形介面呈現完整對話流程，省去在 Actions Console 與 Dialogflow 之間來回切換的步驟。",
+      "url": "https://developers.googleblog.com/2020/06/voice-global-2020-new-improvements-to-core-platform.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "專為 Google Assistant 最佳化的新工具",
+      "summary": "Google 介紹全新與改良的開發工具 Actions Builder 和 Actions SDK，讓為 Google Assistant 建立 Conversational Actions 的流程更簡單順暢。",
+      "url": "https://developers.googleblog.com/2020/06/announcing-actions-builder-actions-sdk.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "將 @Twitter 私訊整合至 Android 11 的 Conversation API",
+      "summary": "本文以 Twitter 私訊為例，示範如何透過 Android 11 的 Conversation API 將訊息顯示在對話專區。",
+      "url": "https://android-developers.googleblog.com/2020/06/bringing-twitters-dms-into-android-11s.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "在 Jetpack Compose 中對應哪個元件？",
+      "summary": "在這個工具中輸入傳統 Android View 的型別，就能查到對應的 Jetpack Compose 元件。",
+      "url": "https://jetpackcompose.app/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "學習機器學習：加入機器學習功能",
+      "summary": "Aniedi Udo-Obong 與 GDE Rebecca Franks 討論如何透過功能強大又容易上手的行動 SDK，將 Google 的機器學習功能與專業技術導入 Android 及 iOS App。",
+      "url": "https://www.youtube.com/watch?v=Qclal4dEJiI&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "聊聊 JetBrains 的資料科學近況",
+      "summary": "Hadi Hariri 與 Roman Belov 聊聊他在 JetBrains 運用 Kotlin 進行資料科學的工作。",
+      "url": "https://talkingkotlin.com/catching-up-with-data-science-at-jetbrains/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：聊聊對話",
+      "summary": "本集由 Tor、Chet 和 Romain 邀請 System UI 團隊的 Julia Reynolds 和 Stefan Franks 聊聊對話功能，也聊了些與對話無關的事。",
+      "url": "http://androidbackstage.blogspot.com/2020/06/episode-141-discussing-conversations.html",
+      "sponsored": false
+    }
+  ]
+}

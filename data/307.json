@@ -1,0 +1,161 @@
+{
+  "number": 307,
+  "date": "2018-04-29",
+  "href": "/issues/issue-307",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Constraint Layout 1.1",
+      "summary": "Constraint Layout 1.1 近期推出穩定版，帶來許多值得期待的改進。Android 開發者倡議者 Sean McQuillan 逐一介紹新版的改進之處。",
+      "url": "https://medium.com/google-developers/introducing-constraint-layout-1-1-d07fc02406bc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 進階技巧：重構",
+      "summary": "Jeroen Mols 聚焦介紹 Android Studio 最實用的重構功能。",
+      "url": "https://jeroenmols.com/blog/2018/04/26/androidstudioshortcuts2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 Kotlin 重現 Dagger 功能或打造自己的 DI？",
+      "summary": "Marcin Jeleński 示範如何輕鬆用 Kotlin 取代 Dagger 的基本功能。接下來兩篇將介紹測試、模擬物件與 Dagger 的進階用法。",
+      "url": "https://blog.indoorway.com/how-to-reproduce-dagger-functions-or-develop-your-own-di-in-kotlin-b8dfd5cdea0c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 開發 Android 與 App Engine 應用程式",
+      "summary": "iñaki villar 示範如何為 Android 行動應用程式建置 App Engine 後端。",
+      "url": "https://proandroiddev.com/android-and-app-engine-with-kotlin-c2db393e576e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為行動開發打造的持續整合與交付",
+      "summary": "Bitrise 為 Fox、InVision、Grindr、PagerDuty 及 40K+ 位開發者自動執行建置、測試與部署。你可以用 170+ 項整合打造強大的工作流程，再透過 CLI 在本機執行相同設定。註冊 Bitrise，幾分鐘內就能部署 Android 應用程式。",
+      "url": "https://www.bitrise.io/?utm_source=android_weekly&utm_medium=newsletter&utm_campaign=w17",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines 與 RxJava 的非同步處理比較（第 4 篇）",
+      "summary": "Manuel Vicente Vivo 延續系列文章，介紹能讓 RxJava 與 Coroutines 互通的函式庫。",
+      "url": "https://medium.com/@manuelvicnt/coroutines-and-rxjava-an-asynchronicity-comparison-part-4-interop-library-4a2439a690f9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 LiveData 處理 SnackBar、導覽與其他事件",
+      "summary": "使用可觀察的 LiveData，是讓畫面（Activity 或 Fragment）與 ViewModel 溝通的便利做法。Jose Alcérreca 示範如何實作。",
+      "url": "https://medium.com/google-developers/livedata-with-snackbar-navigation-and-other-events-the-singleliveevent-case-ac2622673150",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ImageDecoder：錯誤處理、裁切與縮放",
+      "summary": "Mark Allison 繼續探索新的 ImageDecoder API，這次深入介紹錯誤處理、裁切與縮放。",
+      "url": "https://blog.stylingandroid.com/imagedecoder-error-handling-cropping-scaling/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "值得記住的 Dagger 用法",
+      "summary": "Artur Dryomov 為縮短建置時間，移除了幾處簡單的 Dagger 實作，並分享如何用 Kotlin 取代它們的實例。",
+      "url": "http://arturdryomov.online/posts/a-dagger-to-remember/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "java.time 入門",
+      "summary": "Java 8 的標準函式庫納入了各程式語言當中數一數二的日期與時間 API。java.time 要求寫法明確，容不下含糊的程式碼。",
+      "url": "https://yawk.at/java.time/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Chrome Custom Tabs 在應用程式中實作 OAuth",
+      "summary": "因應 Google 的要求，Raveesh Bhalla 將應用程式的登入流程從一般 WebView 改為 Chrome Custom Tabs，並分享實作方式。",
+      "url": "https://medium.com/@raveeshbhalla/how-to-perform-oauth-in-your-android-app-when-relying-upon-chrome-custom-tabs-and-an-https-redirect-fee6e251ab19",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何撰寫精確的錯誤報告",
+      "summary": "Daniel Hauschildt 從軟體開發與版本發布管理的角度，分享不限於 Android 的錯誤報告寫法，說明報告必備的資訊，以及容易忽略的小細節。",
+      "url": "https://blog.photoeditorsdk.com/rebuild-or-report-211d6ac6e787",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "動態更換應用程式內建字串",
+      "summary": "Hamid Gharehdaghi 示範如何動態更換內建字串，先用 Repository 模式取代 Android 的標準機制，再介紹專門解決這個問題的 restring 函式庫，也值得一看。",
+      "url": "https://medium.com/@hamidgh/dynamically-change-bundled-strings-a24b97bfd306",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "精通 Android 主題（第 1 章）",
+      "summary": "Gaurav Khanna 透過四篇文章帶你掌握 Android 主題。第 1 章介紹最直觀的實作方式與應避開的陷阱，後續章節將逐步改良技巧，示範如何妥善實作主題。",
+      "url": "https://medium.com/mindorks/mastering-android-themes-chapter-1-4aadfa750ca7",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 64k 位 Android 開發者",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "搶先看 Material Design 2.0",
+      "summary": "幾個月前首度傳出 Material Design 2.0 的消息後，Raveesh Bhalla 便持續密切觀察 Google 陸續推出的各種應用程式與網站。",
+      "url": "https://medium.com/@raveeshbhalla/previewing-material-design-2-0-ec0215f0588f",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "工作內容包括開發、發布、監控及維護原生 Android 應用程式等。",
+      "url": "https://www.numbrs.com/uk/careers/open-positions/details#oOh76fw2",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ThreeTenABP",
+      "summary": "將 JSR-310（java.time）的向後移植版本調整為適用於 Android 的函式庫。",
+      "url": "https://github.com/JakeWharton/ThreeTenABP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Restring",
+      "summary": "可動態替換 Android 應用程式內建字串，或提供新的翻譯。",
+      "url": "https://github.com/hamidness/restring",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "嵌入 Kotlin Playground",
+      "summary": "JetBrains 現已支援在網頁中嵌入可直接執行的 Kotlin 程式碼。",
+      "url": "https://blog.jetbrains.com/kotlin/2018/04/embedding-kotlin-playground/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ConstraintLayout 教學",
+      "summary": "這系列影片帶你學習使用 ConstraintLayout，包括操作視覺化版面配置編輯器、新增與移除約束，以及運用鏈結、輔助線、屏障、群組、長寬比等功能。",
+      "url": "https://www.youtube.com/playlist?list=PLrnPJCHvNZuA80lNWNCLICR3qYzhw3iPI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為什麼選 MVI？再探 Model View Intent 這個設計模式",
+      "summary": "Garima Jain 在 Droidcon Boston 2018 說明 MVI 模式要解決的狀態問題，以及它如何解決這個問題。",
+      "url": "https://www.youtube.com/watch?v=KpuFW-jamVo&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

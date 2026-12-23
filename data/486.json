@@ -1,0 +1,224 @@
+{
+  "number": 486,
+  "date": "2021-10-03",
+  "href": "/issues/issue-486",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "一次看懂 opt-in 註解",
+      "summary": "Márton Braun 詳細整理了 opt-in 註解的用法，從你想知道的細節談到更多延伸內容。",
+      "url": "https://zsmb.co/opt-in-annotations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用網路請求紀錄加快除錯",
+      "summary": "失敗或緩慢的網路請求讓你的 Android 應用程式出錯嗎？了解如何追蹤錯誤發生前送出的網路請求，快速排除錯誤，盡量減少對使用者體驗的影響。",
+      "url": "https://docs.bugsnag.com/platforms/android/customizing-breadcrumbs/#capturing-okhttp-network-requests?utm_source=android-wkly&utm_medium=cpc&utm_content=android-networkbreadcrumbs-docs&utm_campaign=2021-09-dev-newsletters&utm_term=100321",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "量測、量測、再量測",
+      "summary": "Ralf Wondratschek 分享他摸索如何量測 Android 建置時間的過程。",
+      "url": "https://developer.squareup.com/blog/measure-measure-measure/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓應用程式跑得順，讓使用者用得開心",
+      "summary": "應用程式反應慢，使用者可能留下負評，或乾脆改用競品。看看每位行動開發者都該關注的 4 項指標。新使用者輸入優惠碼 ANDROIDWEEKLY，即可免費使用 1 個月。",
+      "url": "https://blog.sentry.io/2021/08/23/mobile-vitals-four-metrics-every-mobile-developer-should-care-about?utm_medium=paid-newsletter&utm_source=android-weekly&utm_campaign=mobile-oct-3&utm_content=blog",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 副作用 III：rememberUpdatedState",
+      "summary": "系列第三篇中，Udit Verma 介紹另一個與副作用相關的 API：rememberUpdatedState。與前幾篇的 API 不同，它不會啟動新的副作用。",
+      "url": "https://proandroiddev.com/jetpack-compose-side-effects-iii-rememberupdatedstate-c8df7b90a01d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Destinations：讓 Jetpack Compose 導覽更簡單、更安全",
+      "summary": "Rafael Costa 介紹 Compose Destinations，這個函式庫透過產生程式碼，改善 Jetpack Compose 的導覽體驗。",
+      "url": "https://proandroiddev.com/compose-destinations-a-simpler-safer-way-to-navigate-in-jetpack-compose-5249ea384298",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何將 Composable 以 Bitmap 分享",
+      "summary": "Vipul Thawre 分享如何將 Composable 的畫面擷取為 Bitmap。",
+      "url": "https://medium.com/@vipulthawre/how-to-share-composable-as-bitmap-e207c2f299d4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines 的例外處理",
+      "summary": "Marcin Moskała 說明在基本的 Coroutine 建構器中，例外如何從子 Coroutine 傳到父 Coroutine，以及如何阻止例外繼續傳遞。",
+      "url": "https://kt.academy/article/cc-exception-handling",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中使用 Repository 模式",
+      "summary": "Pablo Gonzalez Alonso 示範如何結合 Jetpack Compose 與 Repository 模式，讓 Android 程式碼更易讀、更好維護。",
+      "url": "https://www.raywenderlich.com/24509368-repository-pattern-with-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 TensorFlow Lite 進行光學字元辨識",
+      "summary": "本文示範如何在 Android 裝置上使用 TensorFlow Lite，從圖片擷取文字。",
+      "url": "https://blog.tensorflow.org/2021/09/blog.tensorflow.org202109optical-character-recognition.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用非遞移式 R 檔案加快建置",
+      "summary": "Paul Blundell 說明如何在應用程式中啟用非遞移式 R 檔案並用於建置，加快增量建置並縮小 AAB/APK。",
+      "url": "https://blog.blundellapps.co.uk/speed-up-your-build-non-transitive-r-files/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android / Kotlin 開發者",
+      "summary": "100% 遠端。我們正在招募資深 Android / Kotlin 開發者。你可以在任何地方為全球頂尖品牌工作，並獲得支援，投入更多時間做喜歡的事。加入這個充滿活力的遠端開發者社群吧！",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_me",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "我們是 Memory，開發了 AI 輔助的時間追蹤工具 Timely。你將與跨職能團隊一起規劃、實作並推出 Android 應用程式的新功能。我們的程式碼全以 Kotlin 撰寫，UI 多半使用 Jetpack Compose。歡迎加入！",
+      "url": "https://memory.ai/jobs/android-engineer-eu-eea-switzerland-uk-remote",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "初階、資深及帶隊 iOS／Android 開發者與工程經理",
+      "summary": "我們是以行動服務為優先的銀行／金融科技公司，每天服務數百萬名消費者，擁有 200+ 名原生行動應用程式開發者。我們使用 Kotlin、Coroutines 和 Google 最新的技術開發應用程式，正在招募 40+ 名各職級的開發者與經理。",
+      "url": "https://www.capitalonecareers.com/job/mclean/senior-android-engineer/1732/19714078",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SplitButton",
+      "summary": "雙功能選單按鈕，既可直接執行預設動作，也可從選單挑選其他動作。",
+      "url": "https://github.com/kojofosu/SplitButton",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-destinations",
+      "summary": "輕量的程式碼產生函式庫，讓你在 Jetpack Compose 中安全地實作導覽，省去樣板程式碼。",
+      "url": "https://github.com/raamcosta/compose-destinations",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "JetCapture",
+      "summary": "示範如何將 Compose View 轉成 JPEG 圖片的應用程式。",
+      "url": "https://github.com/Vipul12Thawre/JetCapture",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "contactstore",
+      "summary": "Contact Store 是以 Kotlin 撰寫的現代化 Android 聯絡人 API，透過 Coroutines 的 Flow 通知開發者聯絡人資料庫的異動。",
+      "url": "https://github.com/alexstyl/contactstore",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposePreferences",
+      "summary": "Compose Preferences 是一個函式庫，讓你輕鬆為 Compose 應用程式加入偏好設定功能。",
+      "url": "https://github.com/Sh4dowSoul/ComposePreferences",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Dev Summit 2021",
+      "summary": "AndroidDevSummit 回來了！10 月 27 至 28 日一起聽 Android 團隊親自分享最新開發動態，與世界各地的 Android 開發者交流。",
+      "url": "https://android-developers.googleblog.com/2021/09/android-dev-summit.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Game Development Kit 熱門問題解答",
+      "summary": "Android Game Development Kit（AGDK）於 7 月推出。Google 整理了開發者常問的問題，涵蓋 AGDK 函式庫與工具、Android 記憶體最佳化及圖形功能實作。",
+      "url": "https://android-developers.googleblog.com/2021/10/answering-your-top-questions-on-android.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 技巧：Collections",
+      "summary": "Kate Petrova 在本集示範 3 個使用 Kotlin Collections 的技巧。",
+      "url": "https://www.youtube.com/watch?v=ApXbm1T_eI4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 的 Ranges 與 Progressions",
+      "summary": "Bhavna Thacker 在這部教學影片中介紹 Kotlin 的 Ranges 與 Progressions。",
+      "url": "https://www.youtube.com/watch?v=AiPgXfwACz4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何用 Firebase Debug View 驗證應用程式的 Analytics 實作",
+      "summary": "這部影片示範如何使用 Firebase 內建的 Debug View，驗證 Android 應用程式的 Analytics 實作與事件，並進行除錯。",
+      "url": "https://www.youtube.com/watch?v=6wCgCTy485c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Ryan Kay 談如何有效自學程式設計",
+      "summary": "Ryan Kay 分享他如何自學複雜的程式設計主題，後來成為數千人向他請益的老師。",
+      "url": "https://www.youtube.com/watch?v=P_TJHKBmCwc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Idiomatic Kotlin：解 Advent of Code 謎題與走訪樹狀結構",
+      "summary": "Idiomatic Kotlin 的 #AdventOfCode 系列第七集帶你一邊解程式謎題，一邊探索多種 Kotlin 技巧。",
+      "url": "https://www.youtube.com/watch?v=KyZiveDXWHw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 12：S 代表 System UI",
+      "summary": "Chet、Romain 和 Tor 邀請 Android 系統 UI 團隊的 Selim、Vadim 和 Lucas，聊聊 Android 12 使用者介面的多項新功能。",
+      "url": "https://adbackstage.libsyn.com/episode-176-android-12-s-stands-for-system-ui",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何真正掌握一道資料結構與演算法題",
+      "summary": "Rahul Pandey 探討準備技術面試時，程式題的解法究竟該「背」到什麼程度。",
+      "url": "https://www.youtube.com/watch?v=tfqPGGdS8Tk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 無障礙設計：色彩對比",
+      "summary": "本集說明為什麼應用程式的介面元素需要適當的色彩對比，才能讓所有使用者都有良好的體驗。",
+      "url": "https://www.youtube.com/watch?v=RHHpljSTDxA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Paging 入門",
+      "summary": "TJ Dahunsi 示範如何將 Paging 函式庫整合到現有應用程式的資料層，帶你認識 Paging。",
+      "url": "https://www.youtube.com/watch?v=WfRe87SfcUc",
+      "sponsored": false
+    }
+  ]
+}

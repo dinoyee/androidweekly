@@ -1,0 +1,266 @@
+{
+  "number": 258,
+  "date": "2017-05-21",
+  "href": "/issues/issue-258",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "DebugPort 2.0",
+      "summary": "In this post Jason Feinstein introduces DebugPort 2.0. DebugPort is a SQLite REPL to debug your app during runtime.",
+      "url": "https://medium.com/@JasonWyatt/introducing-android-debugport-2-0-88ec4ed4db94",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Law of Demeter",
+      "summary": "For a good software design, it is very important to have “loosely coupled” classes. Loosely coupling improves testability and components can be replaced easier. But sometimes the concept is kinda hard to grasp on. In this post Ankit Sinhal will show you some examples and how to apply law of demeter.",
+      "url": "https://medium.com/@ankit.sinhal/design-principal-understand-law-of-demeter-4a44ac18e923",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Object Oriented Tricks: #6 SLAP your functions",
+      "summary": "Nice reminder by Arun Sasidharan to keep your functions short and readable: Extract functions at comment blocks.",
+      "url": "https://hackernoon.com/object-oriented-tricks-6-slap-your-functions-a13d25a7d994",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android and Architecture",
+      "summary": "Google announced a guide to Android app architecture along with a preview of Architecture Components. Rather than reinventing the wheel, we're also recognizing the work done by popular Android libraries.",
+      "url": "https://android-developers.googleblog.com/2017/05/android-and-architecture.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why Kotlin?",
+      "summary": "Dan Lew's short post on the many myriad Kotlin features enable more concise and understandable code than Java without sacrificing performance or safety.",
+      "url": "http://blog.danlew.net/2017/05/17/why-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android app architecture reloaded",
+      "summary": "Great writeup by Israel Ferrer on new architecture strategies and how to avoid the the burrito pattern.",
+      "url": "http://blog.israelferrer.com/post/160777825719/android-app-architecture-reloaded",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "My take on“Architecture Components”",
+      "summary": "Yonatan V. Levin had early access to the new Google “Architecture components” and ported an MVP app to these new components.",
+      "url": "https://medium.com/@yonatanvlevin/weighing-in-on-the-holy-architecture-war-my-take-on-architecture-components-31f7025e9c66",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin: Uncovered - Part 1",
+      "summary": "Victoria Gonda teaches the basics of Kotlin by decompiling the generated JVM code to compare to Java implementations.",
+      "url": "https://collectiveidea.com/blog/archives/2017/05/16/kotlin-uncovered-part-1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin: Uncovered - Part 2",
+      "summary": "Victoria Gonda teaches the basics of Kotlin by decompiling the generated JVM code to compare to Java implementations.",
+      "url": "https://collectiveidea.com/blog/archives/2017/05/19/kotlin-uncovered-part-2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout.com",
+      "summary": "Mark Allison announces ConstraintLayout.com, a community-sourced documentation hub all about ConstraintLayout.",
+      "url": "https://blog.stylingandroid.com/constraintlayout-com/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Looking at Room and LiveData - Part 1",
+      "summary": "Rebecca Franks builds an app that is a countdown to different events that you add to the app, using the MVVM pattern and the new Android Architecture components.",
+      "url": "https://riggaroo.co.za/android-architecture-components-looking-room-livedata-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Room — Getting Started",
+      "summary": "Room, a persistence library, is part of the new Architecture components for Android. Tony Owen shows examples of its use in Kotlin and RxJava.",
+      "url": "https://medium.com/@tonyowen/a-room-with-a-view-getting-started-ec010f9f5448",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture Components meets AndroidThings",
+      "summary": "Paul Blundell refactors the Android Things Edison candle sample code using the new Android Architecture components.",
+      "url": "http://blog.blundellapps.co.uk/android-architecture-components-meets-androidthings/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Generating Kotlin code with KotlinPoet",
+      "summary": "Jake Wharton announces KotlinPoet, a library for generating Kotlin code!",
+      "url": "https://medium.com/square-corner-blog/generating-kotlin-code-with-kotlinpoet-119dc20f74d4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why you should totally switch to Kotlin",
+      "summary": "Great list of arguments by Magnus Vinther why you should totally switch to Kotlin.",
+      "url": "https://medium.com/@magnus.chatt/why-you-should-totally-switch-to-kotlin-c7bbde9e10d5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "30 New Android Libraries",
+      "summary": "This list, compiled by Michal Bialas, of 30 new Android libraries which have been released since March 2017. They are not ranked in any order and it's a complete subjective choice.",
+      "url": "https://medium.com/@mmbialas/30-new-android-libraries-released-in-the-spring-of-2017-which-deserve-your-attention-faea359a1915",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Embed in-app support with the Zendesk kit on Fabric",
+      "summary": "Get started with in-app support by using the new Zendesk kit on Fabric. With Zendesk's Mobile SDK, you can join Rovio Games and Swiftkey in bringing rich, native, in-app support to your app quickly and easily. Try it out.",
+      "url": "https://www.fabric.io/kits/android/zendesk",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild - a CI & CD built for Android developers",
+      "summary": "Buddybuild is the continuous integration & deployment platform trusted by companies like Slack, Meetup, Firefox to reliably build, test & deploy their mobile apps. It saves you the time required to setup & operate a CI / CD system so you can stay focused on crafting apps users love. See why 1000s of companies love buddybuild.",
+      "url": "https://www.buddybuild.com/?androidweekly0217",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Redesigning Android Emoji",
+      "summary": "At I/O 2017, Google announced a full redesign of the Android emoji font",
+      "url": "https://medium.com/google-design/redesigning-android-emoji-cb22e3b51cc6",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Sr Mobile Software Engineer in Test",
+      "summary": "Instructure is looking for a remote Sr Mobile SDET to scale our iOS EarlGrey and Android Espresso automation in the cloud. Canvas, including our mobile apps, is open source on GitHub.",
+      "url": "https://jobs.lever.co/instructure/12b727a6-e8c5-4fe9-99d0-12d1c88ca84c?lever-origin=applied&lever-source%5B%5D=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Lead Android Developer",
+      "summary": "Once is a dating app with 4M+ dls and 8m EUR in funding. We're looking for a strong lead developer focused on continuous delivery and quality. You are fluent in RxJava, Dagger 2 and have the will to build a great product.Come join a cool start-up located in Angel and help bring it to the next level.",
+      "url": "http://getonce.com/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-architecture-counter-sample",
+      "summary": "Here's a simple sample app by Dan Lew that demonstrates some parts of Android Architecture Components. Plus, it's entirely written in Kotlin!",
+      "url": "https://github.com/dlew/android-architecture-counter-sample",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlinpoet",
+      "summary": "KotlinPoet is a Kotlin and Java API for generating .kt source files",
+      "url": "https://github.com/square/kotlinpoet",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "memechat",
+      "summary": "An example of a meme-enabled chat app on Flutter, using Firebase, Google Sign In, and device camera integration. MemeChat contains platform-specific elements for Android and iOS.",
+      "url": "https://github.com/efortuna/memechat",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s New in Android: O Developer Preview 2 & More",
+      "summary": "Google released of O Developer Preview 2, the first beta-quality candidate, available to test on your primary phone or tablet.",
+      "url": "https://android-developers.googleblog.com/2017/05/whats-new-in-android-o-developer.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Everything new in the Google Play Console",
+      "summary": "Google announced new and improved features to help you improve your app's performance and quality, and grow your business on Google Play.",
+      "url": "https://android-developers.googleblog.com/2017/05/whats-new-in-google-play-at-io-2017.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Architecture Components",
+      "summary": "A new collection of libraries that help you design robust, testable, and maintainable apps. Start with classes for managing your UI component lifecycle and handling data persistence",
+      "url": "https://developer.android.com/topic/libraries/architecture/index.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "New complications tools and watch friendly UI library",
+      "summary": "Google released a suite of complication API tools, to make it easier for developers to add complication support to their watch faces, and a new Wear UI library, to help developers build watch friendly user interfaces",
+      "url": "https://android-developers.googleblog.com/2017/05/android-wear-new-complications-tools.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Announces Support for Kotlin",
+      "summary": "The Android team is excited to announce that they are officially adding support for the Kotlin programming language.",
+      "url": "https://android-developers.googleblog.com/2017/05/android-announces-support-for-kotlin.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Instant Apps is open to all developers",
+      "summary": "Google has opened Android Instant Apps to all developers, so anyone can build and publish an instant app.",
+      "url": "https://android-developers.googleblog.com/2017/05/android-instant-apps-is-open-to-all.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developers Blog: Android Studio 3.0 Canary 1",
+      "summary": "Android Studio 3.0 includes three major features: a new suite of app performance profiling tools to quickly diagnose performance issues, support for the Kotlin programming language, and increased Gradle build speeds for large sized app projects",
+      "url": "https://android-developers.googleblog.com/2017/05/android-studio-3-0-canary1.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Actions on Google challenge",
+      "summary": "Turn your inspiration into action by building apps for the Google Assistant on Google Home and enter to win more than 20 prizes.",
+      "url": "https://developers.google.com/actions/challenge/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Chicago Roboto 2017 Session Videos",
+      "summary": "Video recordings of all the presentations from Chicago Roboto 2017.",
+      "url": "http://chicagoroboto.com/session-videos/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Kotlin!",
+      "summary": "Chet and Tor talk with Romain Guy and Yigit Boyar about Kotlin, Android's new officially supported language.",
+      "url": "http://androidbackstage.blogspot.com/2017/05/episode-66-kotlin.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2017 - All Sessions",
+      "summary": "A playlist of all sessions from Google I/O",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsIKC8eODk_RNCWv3fBcLvMMy",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Architecture Components: Improve Your App's Design",
+      "summary": "Build robust Android apps using the new architecture components. New classes and interfaces, such as ViewModel, LiveData and LifecycleObserver, make it easy to access and manage the Activity and Fragment Lifecycle.",
+      "url": "https://www.youtube.com/watch?v=vOJCrbr144o",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Android Hackathon at RUB in Bochum - Germany",
+      "summary": "There will be an Android Hackathon at the Ruhr University in Bochum. It's a free event so be there and create a legendary app.",
+      "url": "https://www.eventbrite.com/e/android-rub-hackathon-tickets-33657751240",
+      "sponsored": false
+    }
+  ]
+}

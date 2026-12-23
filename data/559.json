@@ -1,0 +1,238 @@
+{
+  "number": 559,
+  "date": "2023-02-26",
+  "href": "/issues/issue-559",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何搭配自己的裝置使用 Gradle Managed Devices",
+      "summary": "Yury 示範如何在自己的裝置群上，以類似 Firebase Test Lab 的方式遠端啟動測試，並讓多部裝置平行執行測試。",
+      "url": "https://medium.com/bumble-tech/how-to-use-gradle-managed-devices-with-your-own-devices-750d6709552d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆實作 Android 應用程式內訂閱",
+      "summary": "RevenueCat 提供後端服務，並封裝 Apple 的 StoreKit 與 Google Play Billing，讓你輕鬆實作及管理應用程式內購買與訂閱。幾分鐘即可完成整合，歡迎免費試用。",
+      "url": "https://www.revenuecat.com/blog/engineering/expo-in-app-purchase-tutorial/?utm_source=android_weekly&utm_medium=paid&utm_campaign=feb_2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 結構化並行妥善管理資源",
+      "summary": "Simon Vergauwen 示範如何使用 Arrow 的 Resource DSL，像以結構化並行避免資源洩漏一樣，分析資源使用是否安全。",
+      "url": "https://www.youtube.com/watch?v=zKrTBH8jqH4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Anvil 重構相依性注入",
+      "summary": "Drew Heavner 介紹 Reddit 如何採用 Anvil。這個編譯器外掛程式讓開發者反轉相依項目的組裝方式，使各項實作維持鬆散耦合。",
+      "url": "https://www.reddit.com/r/RedditEng/comments/10vla9g/refactoring_our_dependency_injection_using_anvil/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "確保應用程式的效能與穩定性",
+      "summary": "Instabug 讓開發高品質應用程式更輕鬆。從記憶體使用、網路呼叫到啟動與繪製效能，都能用它來改善 Android 應用程式的效能與穩定性。立即開始使用 Instabug！",
+      "url": "https://www.instabug.com/blog/key-performance-optimization-strategies-for-your-android-app-part-1?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q123-feb&utm_content=spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Android 應用程式改為採用 Material 3 設計",
+      "summary": "Vincent Tsen 逐步示範如何將一款簡單的 Jetpack Compose Android 應用程式改為採用 Material 3 設計。",
+      "url": "https://dev.to/vtsen/convert-android-app-to-use-material-3-design-3ojm",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 與視窗尺寸類別",
+      "summary": "Eric Donovan 整理現今 Android 開發者為各類螢幕設計 UI 時，需要考量哪些問題。",
+      "url": "https://dev.to/erdo/jetpack-compose-and-windowsize-classes-gb4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "進階版面配置概念 #4",
+      "summary": "Simona Stojanovic 從另一個角度深入探討版面配置階段與限制條件，示範如何運用兩者在 Compose 中打造自訂版面配置。",
+      "url": "https://medium.com/androiddevelopers/advanced-layout-concepts-eb08cf2a3c8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 UiAutomator 存取 Composable",
+      "summary": "Tomáš Mlynarič 示範如何在 Jetpack Compose 應用程式中使用 UiAutomator。",
+      "url": "https://medium.com/androiddevelopers/accessing-composables-from-uiautomator-cf316515edc2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 輕鬆為 Android 應用程式加入下拉更新",
+      "summary": "Katie Barnett 分享如何為 Composable 加入下拉更新功能。",
+      "url": "https://medium.com/google-developer-experts/effortlessly-add-pull-to-refresh-to-your-android-app-with-jetpack-compose-4c8b218a9beb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的行內函式",
+      "summary": "Arkadiusz Chmura 詳解什麼是 Kotlin 行內函式、它能解決哪些問題，並提供實用範例與訣竅。",
+      "url": "https://arkadiuszchmura.com/posts/inline-functions-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose：下拉式選單",
+      "summary": "Alex 探討 Material 與 Material3 在 Compose 中實作下拉式選單的方式，並介紹能簡化巢狀彈出式選單開發的 cascade 函式庫。",
+      "url": "https://alexzh.com/jetpack-compose-dropdownmenu/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android TV 的 Jetpack Compose：Carousel",
+      "summary": "Joe Birch 介紹 Carousel，這是專為電視體驗打造的 Composable。",
+      "url": "https://joebirch.co/android/exploring-jetpack-compose-for-android-tv-carousel/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Maestro Studio 自動建立 UI 測試流程",
+      "summary": "Alex Styl 示範如何用 Maestro Studio 自動建立並執行測試流程，實現 UI 測試自動化。",
+      "url": "https://www.composables.co/blog/maestro-studio",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報與社群媒體接觸全球超過 80k 名 Android 開發者。如果你的產品或服務能幫上 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 測試自動化工程師（遠端）",
+      "summary": "我們正在尋找出色的工程師，協助將現有的手動測試套件自動化，擴大測試規模，讓開發團隊更快、更有信心地發布版本。你也需要具備扎實的 QA 思維，清楚了解哪些使用者流程……",
+      "url": "https://www.komoot.com/jobs/523F75CD5C/android-test-automation-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TravelApp-KMP",
+      "summary": "採用 JetBrains Compose Multiplatform UI 的應用程式，支援 Android、iOS、Desktop 與 Web，使用 MVVM 架構與 Kotlin MultiPlatform（KMP）。",
+      "url": "https://github.com/SEAbdulbasit/TravelApp-KMP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "auto-dagger",
+      "summary": "Auto Dagger 讓你能透過 Hilt 自動完成部分 Dagger 設定。",
+      "url": "https://github.com/ansman/auto-dagger",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlinx-kover",
+      "summary": "Kover 是 Gradle 外掛程式，支援 Kover 與 JaCoCo 這兩款 Kotlin 程式碼覆蓋率工具。",
+      "url": "https://github.com/Kotlin/kotlinx-kover",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Fragula",
+      "summary": "Fragula 是 Android 導覽元件函式庫的擴充套件，提供滑動關閉功能。",
+      "url": "https://github.com/massivemadness/Fragula",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cascade",
+      "summary": "cascade 可建立帶有流暢高度變化動畫的巢狀彈出式選單，可直接替換 PopupMenu 與 DropdownMenu。",
+      "url": "https://github.com/saket/cascade",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 函式庫作者經驗調查",
+      "summary": "如果你曾發布 Kotlin 函式庫，或正在開發一個，歡迎填寫 JetBrains 的問卷，分享你的經驗。",
+      "url": "https://surveys.jetbrains.com/s3/kotlin-libs-authors-survey",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "JetpackComposeVersion.com",
+      "summary": "Alex Styl 製作的網頁，方便你快速查詢 Jetpack Compose 的最新版本及其相依套件，也可訂閱電子郵件通知。",
+      "url": "https://www.jetpackcomposeversion.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 Google Dev Library 的 Android 貢獻者",
+      "summary": "Google Dev Library 貢獻者 Jaewoong Eum 在這場技術演講中介紹 Pokedex。這個專案遵循 Google 官方 Android 架構指南，以 MVVM 為基礎，示範如何運用 Hilt、Coroutines、Flow、Jetpack（Room、ViewModel）與 Material Design 進行現代 Android 開發。",
+      "url": "https://www.youtube.com/watch?v=RG9ATodwbT4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Marco Gomiero 聊 RSS-Parser",
+      "summary": "Nicola Corti 再度聊起 Kotlin，這次邀請 Marco Gomiero 介紹他的函式庫 RSS-Parser。Marco 分享這個函式庫如何帶他踏入開源世界，並幫他找到第一份工作。",
+      "url": "https://thebakery.dev/52/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中實作延遲載入的交錯格線",
+      "summary": "Philipp Lackner 示範如何在 Jetpack Compose 中實作支援延遲載入的交錯格線版面配置。",
+      "url": "https://www.youtube.com/watch?v=EMJ_Py1mcj4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TOA：在 Jetpack Compose 中實作 Material 3 工具列",
+      "summary": "Adam McNeilly 示範如何使用 Material 3 Dynamic Theming 實作日期選擇器。",
+      "url": "https://www.youtube.com/watch?v=youW1g-eFnA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "發表 Android 版 TensorFlow Lite",
+      "summary": "Thomas Ezan 分享 Android ML 團隊如何努力讓 Android 上的 TensorFlow Lite 成為部署裝置端機器學習的理想平台。",
+      "url": "https://www.youtube.com/watch?v=idVcWJAK3MA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "揭開 Kover 的面紗：與 Leonid Startsev 深入了解覆蓋率工具",
+      "summary": "Leonid Startsev 先簡介現代 JVM 覆蓋率工具的運作方式，再說明這類工具處理 Kotlin 程式碼時的細節，最後介紹新的 Kotlin 覆蓋率工具 Kover。",
+      "url": "https://www.youtube.com/watch?v=pIT5tbbw5AY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "進階版面配置概念",
+      "summary": "Simona Stojanovic 探討進階版面配置概念，以及如何運用這些概念提升設計的實作品質。",
+      "url": "https://www.youtube.com/watch?v=l6rAoph5UgI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "你可能不知道的 Kotlin 資料類別問題",
+      "summary": "Charfaoui Younes 探討在 Kotlin 中使用資料類別可能遇到的問題。",
+      "url": "https://www.youtube.com/watch?v=9KWQmxsxkok",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "A Touch of Multiplatform 第 #4 集",
+      "summary": "A Touch of Multiplatform 團隊與 Meetup 的 Colin Lee、Annyse Davis 對談，了解他們的團隊在全面採用 KMM 前，如何評估各種跨平台方案。",
+      "url": "https://www.youtube.com/watch?v=GtJBS7B3eyM",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "我們跟著數千名 Android 開發者加入了 Android 開發社群的 Mastodon 伺服器。如果你也在 Mastodon，來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

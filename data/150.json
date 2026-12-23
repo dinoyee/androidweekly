@@ -1,0 +1,140 @@
+{
+  "number": 150,
+  "date": "2015-04-26",
+  "href": "/issues/issue-150",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 缺少的 Material 元件",
+      "summary": "Dmytro Danylyk 介紹 Google Material 規格列出、Android SDK 和 AppCompat v7 卻未提供的元件，並分享實作這些元件的 Gist 程式碼片段、教學與做法。",
+      "url": "http://www.dmytrodanylyk.com/pages/blog/missing-material-components.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android Wear 打造錶面",
+      "summary": "本文介紹 Android Wear 官方的 Watch Faces API，帶你實作簡單的數位錶面，之後可依需求擴充。",
+      "url": "http://code.tutsplus.com/tutorials/creating-an-android-wear-watch-face--cms-23718",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Support Library 22.1",
+      "summary": "新版 Android Support Library 為 Support V4、AppCompat、Leanback、RecyclerView、Palette 和 Renderscript 新增多項實用元件與改進，亮點包括 AppCompatActivity、AppCompatDialog，以及 Android TV 的全新逐步引導流程。",
+      "url": "http://android-developers.blogspot.com/2015/04/android-support-library-221.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MVP + Dagger2 + Retrofit（以及 Swagger）",
+      "summary": "這篇短文搭配範例程式碼，說明如何用 MVP、Dagger2 和 Retrofit 建立範例專案。",
+      "url": "https://medium.com/@franpulido/retrofit-dagger-mvp-305ac2cf646c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dirty Phrasebook 第 4 篇",
+      "summary": "Mark Allison 示範如何建立自訂 View 來處理使用者輸入，並控制一組控制項的動畫與互動行為。",
+      "url": "https://blog.stylingandroid.com/dirty-phrasebook-part-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Droidcon Italy 2015 的 Android 測試新動向",
+      "summary": "隨著 Android testing support library 0.2 和 Espresso-Intents 於本週推出，Stephan Linzner 分享了他在 Droidcon Italy 發表的〈Android 測試新動向〉演講投影片。",
+      "url": "http://goo.gl/gYPGty",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Support Libraries v22.1.0",
+      "summary": "Chris Banes 說明新版支援函式庫中幾項改動的實作方式與原因，重點放在他親自參與的部分。",
+      "url": "https://chris.banes.me/2015/04/22/support-libraries-v22-1-0/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Developers Backstage 第 25 集：Espresso",
+      "summary": "Tor 和 Chet 邀請 Google Espresso 團隊的 Thomas Knych 和 Valera Zakharov 聊測試，從 Espresso 的由來、運作原理與用法，談到其他 Espresso 細節和 UI 測試。",
+      "url": "http://androidbackstage.blogspot.com/2015/04/episode-25-espresso.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NotRxJava 懶人指南",
+      "summary": "這篇短文帶你重新整理雜亂的非同步程式碼，藉此了解 RxJava 想解決哪些問題。",
+      "url": "http://yarikx.github.io/NotRxJava/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼 Android 單元測試這麼難？（第 2 篇）",
+      "summary": "沿用 Google 許多範例專案裡的「標準做法」，寫出的程式碼往往很難進行單元測試，甚至完全無法測試。第 2 篇探討背後的原因。",
+      "url": "http://philosophicalhacker.com/2015/04/24/why-android-unit-testing-is-so-hard-pt-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Android 開發者正搶手！",
+      "summary": "加入 Hired，一週內就能收到 5 份以上的工作邀約！你可以先看薪酬，再挑選感興趣的機會。零風險，好處全歸你。今天就加入 Hired！",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-q2_15-androidweeklyspons",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Intel® XDK",
+      "summary": "用 Intel® XDK 簡化開發流程。從設計、除錯到建置、部署，都能用來開發適用於多種裝置的 HTML5 網頁應用程式與混合式應用程式，並發布到多個應用程式商店，讓產品更快上市。點選查看詳情。",
+      "url": "https://software.intel.com/en-us/html5/tools?utm_source=Android+Weekly&utm_medium=Banner+Ad&utm_campaign=Android+ASMO+Q2-15+Android+Weekly&utm_content=General+Developers",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "在 Android 上實作 Material Design",
+      "summary": "這份投影片介紹 Material Design，以及在 Android 上實作時，有哪些 API 可用來兼顧舊版相容性。",
+      "url": "https://speakerdeck.com/mathieu_calba/material-design-implementation-in-android",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "只要在週報刊登一則職缺，就能觸及超過 23700 位 Android 開發者！",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Dynamo",
+      "summary": "Dynamo 是 Android 的輕量級狀態導向架構。應用程式由名為 Dynamo 的控制器驅動，控制器本身會保存狀態，且與 Android 架構解耦。Wiki 詳述設計動機，並提供大量程式碼範例與使用情境。",
+      "url": "https://github.com/doridori/Dynamo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "免費開放原始碼的 Android 應用程式",
+      "summary": "這個網站依類別整理免費且開放原始碼的 Android 應用程式。想知道這些應用程式怎麼開發？用 Obi Wan 的話來說：「運用原始碼吧。」",
+      "url": "http://fossdroid.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "用 Java、註解處理器或原生程式碼開發函式庫",
+      "summary": "Emanuele Zattin 分享以 Java 和 C/C++ 撰寫函式庫的實務經驗，從 API 設計、CI 技巧談到效能考量，幫助你為工作選對工具。",
+      "url": "http://realm.io/news/writing-android-libraries/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Reactive Extensions 進階篇（YouTube）",
+      "summary": "熟悉 Reactive Extensions 的基本模式後，可以透過 Daniel Lew 的這場演講進一步學習。",
+      "url": "https://www.youtube.com/watch?v=Jt-_oVQVZlQ",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "AnDevCon，7 月 29–31 日於波士頓舉行",
+      "summary": "AnDevCon 是面向 Android 應用程式開發者的指標性技術研討會。現場有超過 75 堂課程與教學，以及超過 40 家頂尖參展商，內容 100% 聚焦 Android 開發。使用優惠碼 ANDROID，依當期票價折抵 $200。",
+      "url": "http://www.andevcon.com",
+      "sponsored": false
+    }
+  ]
+}

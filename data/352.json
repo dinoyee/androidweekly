@@ -1,0 +1,175 @@
+{
+  "number": 352,
+  "date": "2019-03-10",
+  "href": "/issues/issue-352",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "圖解 Kotlin 序列",
+      "summary": "你可能用過 Kotlin 序列，但它究竟做了什麼、如何提升效率，又適合在什麼時候使用？Dave Leeds 在文中詳細解答這些問題，並延伸探討更多細節。",
+      "url": "https://typealias.com/guides/kotlin-sequences-illustrated-guide/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Espresso 測試與 Screen Robots 入門",
+      "summary": "Victoria Gonda 示範如何用 Espresso 撰寫 UI 測試，再運用 Screen Robots 讓測試清楚易讀、方便維護。",
+      "url": "https://www.raywenderlich.com/949489-espresso-testing-and-screen-robots-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AppSpector 遠端偵錯 Android 應用程式",
+      "summary": "受夠了無法重現的錯誤 🐞 嗎？AppSpector 讓你即時從遠端查看應用程式記錄、網路請求、SQLite 資料庫等資訊。設定只需 3 分鐘，就能省下無數盲目偵錯的時間。",
+      "url": "https://appspector.com/?utm_source=androidweekly&utm_medium=email&utm_campaign=march10",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "寫出更好的測試：用 Fake 取代 Mock",
+      "summary": "Artur Dryomov 多年來撰寫與閱讀測試，發現 Mock 的使用往往不是太多，就是太少。要拿捏分寸並不容易。",
+      "url": "https://arturdryomov.online/posts/superior-testing-make-fakes-not-mocks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Vettery 找到 Android 工作",
+      "summary": "Vettery 專攻開發者職缺，求職者完全免費。提交履歷並通過審核後，就有機會直接收到正在擴編開發團隊的頂尖企業發來的面試邀請。",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "靈活運用 Dagger：在測試中更換相依物件",
+      "summary": "相依性注入能把建立相依物件的邏輯拆成可重複使用的部分。Brian Gardner 探討如何在 Espresso 整合測試中運用相依性注入。",
+      "url": "https://www.bignerdranch.com/blog/juggling-daggers-changing-things-up-in-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Muselee 11：Repository（第 1 部分）",
+      "summary": "Muselee 是一款讓使用者瀏覽熱門音樂人的示範應用程式。Mark Allison 在這篇實作簡單的 Repository 模式，將資料存到使用者裝置上。若使用者在快取到期前再次開啟應用程式，就會直接使用快取資料。",
+      "url": "https://blog.stylingandroid.com/muselee-repository-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼你該關心模組化？",
+      "summary": "應用程式模組化蔚為風潮，但它為什麼值得關注？Jeroen Mols 在系列首篇深入探討模組化能解決哪些問題，以及它帶來的獨特機會。",
+      "url": "https://jeroenmols.com/blog/2019/03/06/modularizationwhy/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rxify：重試時採用指數退避",
+      "summary": "Garima Jain 分享在 Rx 中實作指數退避重試的寫法。",
+      "url": "https://medium.com/over-engineering/rxify-exponential-backoff-on-retry-48bb66912391",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 學 Android RecyclerView",
+      "summary": "Kevin Moore 在這篇 Android RecyclerView 教學中，示範如何用 Kotlin 顯示大量資料，或處理大小未知的資料集。",
+      "url": "https://www.raywenderlich.com/1560485-android-recyclerview-tutorial-with-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你到底瞞了我什麼？",
+      "summary": "Sebastiano Gottardo 探討 Proguard 預設規則為什麼重要。",
+      "url": "https://proandroiddev.com/what-are-you-keeping-from-me-44ece21f4631",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 ViewModel 中使用協程",
+      "summary": "Craig Russell 說明如何透過新的 ViewModelScope 擴充屬性在 ViewModel 中使用協程，讓協程在 ViewModel 清除時自動取消。",
+      "url": "https://craigrussell.io/2019/03/coroutine-support-in-viewmodels-using-the-new-viewmodelscope-extension-property/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "我們正在尋找居住在美國、經驗豐富的 Android 開發者，加入現有的敏捷／Scrum 團隊，開發熱門娛樂串流應用程式。你需要具備 Kotlin 經驗，能撰寫考量周全的單元測試，並確實遵循設計規範。",
+      "url": "https://www.mjdinteractive.com/careers/senior-software-engineer-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "我們正在尋找具備產品思維的 Android 工程師，幫助每個人善用金錢。你將加入小型跨職能團隊，共同設計超過百萬人管理財務的方式。我們的程式碼已模組化，98% 以 Kotlin 撰寫，並使用 RxJava 和 Dagger。",
+      "url": "https://boards.greenhouse.io/monzo/jobs/245040",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Audio-visualizer-android",
+      "summary": "輕量、易用的 Android 音訊視覺化工具。",
+      "url": "https://github.com/gauravk95/audio-visualizer-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Stringer",
+      "summary": "Stringer 能從共用的 CSV 檔案產生各平台專用的字串檔，目前支援 Android 的 strings.xml 與 iOS 的 localizable.strings。",
+      "url": "https://github.com/GurpreetSK95/stringer",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Jetpack WorkManager 穩定版發布",
+      "summary": "Google 宣布推出 Android Jetpack WorkManager 1.0 穩定版。",
+      "url": "https://android-developers.googleblog.com/2019/03/android-jetpack-workmanager-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "設計與開發協作及快速原型製作",
+      "summary": "開發者與設計師都希望做出最好的產品。Juhani Lehtimäki 與 Pierluigi Rufo 在這場聯合演講中，從開發與設計雙方的角度分享常見的協作難題，以及如何有效避免這些問題。",
+      "url": "https://www.youtube.com/watch?v=C4prw3OwGmw&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "FBLite：為新興市場打造流暢的 Android 應用程式",
+      "summary": "在 Inside Facebook Mobile 第 10 集，Tal 討論如何在記憶體、網路與儲存空間用量都受嚴格限制的情況下，開發、維護及發布應用程式。",
+      "url": "https://pca.st/ks35",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin：寫一次，真的能到處執行嗎？",
+      "summary": "Jake Wharton 介紹 Kotlin 如何透過編譯在 JVM 以外的平台執行，並探討它能否真正實現多平台目標，讓同一套程式碼到處執行。",
+      "url": "https://www.infoq.com/presentations/kotlin-run-anywhere",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TensorFlow Dev Summit 2019",
+      "summary": "TensorFlow Dev Summit 2019 於 3 月 6 日及 7 日在美國加州 Sunnyvale 的 Google Event Center 舉行。這份播放清單收錄了活動的所有演講。",
+      "url": "https://www.youtube.com/playlist?list=PLQY2H8rRoyvzoUYI26kHmKSJBedn3SQuB",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Jetpack：認識 WorkManager",
+      "summary": "Android WorkManager 函式庫讓你輕鬆排程可延後執行的任務，即使應用程式結束或裝置重新啟動，任務仍能執行。",
+      "url": "https://www.youtube.com/watch?v=pe_yqM16hPQ&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidkast.LIVE 專訪 Nate Ebel",
+      "summary": "Antonio Leiva 專訪 Nate Ebel。他是 Pixite Apps 的 Android 工程師、多場活動的講者，也是 Droidcon Boston 的主辦人。你可能是透過他的 YouTube 頻道 goobar.io 認識他的。",
+      "url": "https://www.youtube.com/watch?v=2Pi3QEi1iwU",
+      "sponsored": false
+    }
+  ]
+}

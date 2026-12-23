@@ -1,0 +1,203 @@
+{
+  "number": 731,
+  "date": "2026-06-14",
+  "href": "/issues/issue-731",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Datadog Uses Android's ProfilingManager for Production Performance Insights",
+      "summary": "Learn how Datadog integrated Android 15's ProfilingManager API to surface code-level performance insights from production apps at scale.",
+      "url": "http://android-developers.googleblog.com/2026/06/datadog-profilingmanager-performance-insights.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Through the Lens: Barcode Scanning in Compose Multiplatform",
+      "summary": "KMP Bits demonstrates how to implement shared barcode scanning in Compose Multiplatform using expect/actual at the Composable level with CameraX/MLKit and AVFoundation.",
+      "url": "https://medium.com/@kmpbits/through-the-lens-barcode-scanning-in-compose-multiplatform-kmp-bits-3d04a107fa97",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Task Shapes the Strategy: Kotlin Select Expressions in Practice",
+      "summary": "Daniil Chernyaev explores how Kotlin select expressions adapt to changing async data-handling requirements across three evolving task formulations.",
+      "url": "https://proandroiddev.com/the-task-shapes-the-strategy-kotlin-select-expressions-in-practice-b98bc53b5f15",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ditch READ_CONTACTS Forever: Android 17's Secure Contact Picker",
+      "summary": "Nav Singh walks through implementing Android 17's new Contact Picker, a privacy-first alternative to the READ_CONTACTS permission.",
+      "url": "https://medium.com/@navczydev/ditch-read-contacts-forever-android-17s-secure-contact-picker-24c5c69b3b51",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to use Koin Compiler in a Multimodule Project?",
+      "summary": "Gabriel Bronzatti Moro walks through migrating a multimodule Compose Multiplatform project from KSP-based Koin Annotations to the new Koin Compiler plugin.",
+      "url": "https://blog.insert-koin.io/how-to-use-koin-compiler-in-a-multimodule-project-6bd8e57d5e4b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Stability Analyzer 0.10.0: Stability Doctor and Trace-All Mode",
+      "summary": "Jaewoong Eum explores the new Stability Doctor and trace-all mode in Compose Stability Analyzer 0.10.0, offering ranked fix prescriptions backed by static and runtime data.",
+      "url": "https://doveletter.dev/articles/compose-stability-analyzer-doctor",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing the RevenueCat Codegen Gradle Plugin",
+      "summary": "Jaewoong Eum walks through a new Gradle plugin that generates type-safe Kotlin accessors for RevenueCat dashboard entitlements and offerings at build time.",
+      "url": "https://www.revenuecat.com/blog/engineering/android-codegen/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "My AI Said the Feature Was Done. It Didn't Exist.",
+      "summary": "Chris Merrick explains how repeated AI completion failures on Android apps led him to build a multi-agent verification framework with role separation and file-based state.",
+      "url": "https://medium.com/@merrickcr/my-ai-said-the-feature-was-done-it-didnt-exist-98ea1e385dd4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Future of KMP's iOS Interop",
+      "summary": "Daniel Bertoldi compares KMP's two iOS interop approaches — SKIE and Swift Export — by examining their compiled Swift output across real-world scenarios.",
+      "url": "https://touchlab.co/the-future-of-kmps-ios-interop",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Compose Navigation Graph",
+      "summary": "A Gradle plugin and IDE extension that visualizes your entire Compose app's navigation flow as an interactive, thumbnail-rich map.",
+      "url": "https://github.com/skydoves/compose-nav-graph",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LeakLens",
+      "summary": "An Android Studio plugin that integrates LeakCanary's heap analysis engine with AI-powered fix suggestions directly inside the IDE.",
+      "url": "https://github.com/dev-vikas-soni/leak-lens",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cw-json 0.4.0",
+      "summary": "A KMP JSON Pointer library adds unofficial-but-popular dot notation support alongside standard JSON Pointer and URI fragment identifier syntaxes.",
+      "url": "https://commonsware.com/blog/2026/06/08/cw-json-0-4-0.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Ktor2Curl",
+      "summary": "A Ktor plugin that converts HTTP client requests into runnable curl commands, with header masking and KMP support.",
+      "url": "https://github.com/kabirnayeem99/Ktor2Curl",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developer Productivity Updates",
+      "summary": "Google summarizes top Android I/O productivity announcements, including Android CLI 1.0 stable and new Android skills.",
+      "url": "http://android-developers.googleblog.com/2026/06/android-developer-productivity-updates.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Do not Start from Scratch — KMP Template",
+      "summary": "Stevdza-San walks through a KMP starter template to jumpstart multiplatform projects without boilerplate setup.",
+      "url": "https://www.youtube.com/watch?v=L-sr_I8NXDI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How AI Changed the Way I Build Android Apps",
+      "summary": "Android Developer Tips shares a 17-minute deep dive on how AI tools have changed the Android app-building workflow.",
+      "url": "https://www.youtube.com/watch?v=Gkmhg9bQziE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new for Android developer productivity at I/O",
+      "summary": "Android Developers summarizes the key Android developer productivity announcements from Google I/O.",
+      "url": "https://www.youtube.com/watch?v=7fQhKxQGy5A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What are Android skills and how to use them with AI tools?",
+      "summary": "Android Developers explains what Android skills are and how to expose them to AI assistants and tools.",
+      "url": "https://www.youtube.com/watch?v=qZLQVlLgTDU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigating Google Play Policies & Publishing Best Practices",
+      "summary": "Android Developers hosts a 66-minute Office Hours session covering Google Play policy review, enforcement, and publishing best practices.",
+      "url": "https://www.youtube.com/watch?v=jfUebS9gzio",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Android CLI Silently Shipped a CRAZY Update",
+      "summary": "Philipp Lackner covers the latest Android CLI update, exploring new commands that streamline device management and project setup.",
+      "url": "https://www.youtube.com/watch?v=Kj_HHLKQD80",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to make your Android UI adaptive",
+      "summary": "Android Developers explains how to build adaptive Android UIs that respond to screen size, orientation, and input changes.",
+      "url": "https://www.youtube.com/watch?v=ULrA2eNakVU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to connect Gemini to Google Maps using Firebase AI Logic",
+      "summary": "Firebase shows how to connect Gemini to Google Maps in an Android app using Firebase AI Logic.",
+      "url": "https://www.youtube.com/watch?v=eoeJ7kwwXG0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to optimize prompts for faster on-device AI",
+      "summary": "Android Developers shows how to choose and tune prompts for faster AI inference on Android devices.",
+      "url": "https://www.youtube.com/watch?v=4ST9OzN0elg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Learn more about the new Styles API and its performance benefits",
+      "summary": "Android Developers introduces the new Styles API and explains its Compose performance benefits.",
+      "url": "https://www.youtube.com/watch?v=_LYYySmgyWk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Top 3 Android developer productivity updates",
+      "summary": "Android Developers covers the top three productivity announcements from Google I/O, including Android CLI stable release and new AI tools.",
+      "url": "https://www.youtube.com/watch?v=vnWF8Hqs55U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Migrating 25-year-old legacy code to Kotlin",
+      "summary": "Kotlin by JetBrains interviews a Verifone architect on migrating legacy financial software to Kotlin safely.",
+      "url": "https://www.youtube.com/watch?v=lo8uh-HU1HI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to make code review easier with AI",
+      "summary": "Android Developers shows how a new AI-powered tool summarizes, organizes, and proposes improvements during code review.",
+      "url": "https://www.youtube.com/watch?v=fzzja0uYeeI",
+      "sponsored": false
+    }
+  ]
+}

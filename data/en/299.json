@@ -1,0 +1,168 @@
+{
+  "number": 299,
+  "date": "2018-03-04",
+  "href": "/issues/issue-299",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to reproduce crashes with Firebase Crashlytics Logs",
+      "summary": "Vito Valov discovered something very very useful in Firebase Crash Reporting; it’s all about getting user navigation trace when an app was force closed because of a FATAL EXCEPTION",
+      "url": "https://medium.com/@vitovalov/understanding-how-to-reproduce-crashes-with-firebase-crashlytics-logs-d1554187dfb2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "That Thing About Commit Messages",
+      "summary": "Zarah Dominguez shares an important tip about commit messages.",
+      "url": "http://zdominguez.com/2018/03/03/commit-messages.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Make your custom view 60fps in Android",
+      "summary": "Dmitriy Rabetckiy goes in-depth on how to achieve the fastest rendering of custom views.",
+      "url": "https://medium.com/rosberryapps/make-your-custom-view-60fps-in-android-4587bbffa557",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Prefekt – Internals",
+      "summary": "Mark Allison released Prefekt – an Android SharedPreference library for Kotlin. Here are some more details about how he built the library.",
+      "url": "https://blog.stylingandroid.com/prefekt-internals/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Focusing on tomorrow brings back players in the long run",
+      "summary": "Learn how to analyze your mobile game’s retention data and discover meaningful benchmarks from Google Play to better understand game performance",
+      "url": "https://medium.com/googleplaydev/why-focusing-on-tomorrow-brings-back-players-in-the-long-run-e57c51bd3481",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to apply Machine Learning to IoT using Android Things and TensorFlow",
+      "summary": "Francesco Azzola explores how to apply Machine Learning to IoT using Android Things and TensorFlow.",
+      "url": "https://www.survivingwithandroid.com/2018/03/apply-machine-learning-iot-using-android-things-tensorflow.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin: When to Use Lazy or Lateinit",
+      "summary": "Because Activities' and Fragments' object creation is separate from view loading, the properties intended to store views must start out uninitialized. This post explores several approaches to handling properties that reference views",
+      "url": "https://www.bignerdranch.com/blog/kotlin-when-to-use-lazy-or-lateinit/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fragment Espresso Testing With Dagger’s Android Injector",
+      "summary": "Ronen Sabag wrote about how to test an Activity that uses Dagger’s AndroidInjector in an Espresso test, but if using Fragments, we need to refine the solution in order to test them.",
+      "url": "https://proandroiddev.com/fragment-espresso-testing-with-daggers-android-injector-2bd70b6a842d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Kotlin: useful standard library functions",
+      "summary": "Adam Arold thinks that a lot more can be done using just the Kotlin standard library, so let's explore it in depth!",
+      "url": "https://medium.freecodecamp.org/exploring-kotlin-useful-standard-library-functions-6de19342f35a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build awesome animations with 7 lines of code using ConstraintLayout",
+      "summary": "Leonardo Pirro shares a new way to create awesome animations in your app with just a few lines of code using Keyframe Animations with ConstraintLayout and ConstraintSet.",
+      "url": "https://android.jlelse.eu/build-awesome-animations-with-7-lines-of-code-using-constraintlayout-854e8fd3ad93",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pro Android Studio - Code navigation",
+      "summary": "Struggling to navigate your code? Getting lost in deep inheritance hierarchies? Jeroen Mols shows how to navigate code in Android Studio like a pro.",
+      "url": "https://jeroenmols.com/blog/2018/02/22/androidstudioshortcuts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build Your First Android App: A Time Zone Converter",
+      "summary": "In this Android tutorial, Dragos Holban builds a time zone converter app.",
+      "url": "https://dragosholban.com/2018/02/24/build-your-first-android-app-a-time-zone-converter/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 62k Android devs",
+      "summary": "Reach out to thousands of Android developers and advertise your product or service that helps them doing their job",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ Norbsoft",
+      "summary": "Are you an experienced developer capable of taking the lead on larger projects while sharing your knowledge with others? Or maybe after tinkering with Android on personal projects, you would like to gain practical, real world experience? Join our team and grow with us!",
+      "url": "http://www.norbsoft.com/kariera/?utm_source=weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "magnet",
+      "summary": "Dependency inversion library for Android",
+      "url": "https://github.com/beworker/magnet",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing Flutter beta 1: Build beautiful native apps",
+      "summary": "As part of Mobile World Congress 2018, Google announced the first beta release of Flutter, Google’s new mobile UI framework that helps developers craft high-quality native interfaces for both iOS and Android.",
+      "url": "https://medium.com/flutter-io/announcing-flutter-beta-1-build-beautiful-native-apps-dc142aea74c0",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.2.30 is out | Kotlin Blog",
+      "summary": "This version adds a new declaration in the standard library, which imitates the suspend modifier for lambda expressions, and a whole lot more.",
+      "url": "https://blog.jetbrains.com/kotlin/2018/03/kotlin-1-2-30-is-out/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Adding Picture in Picture to your App",
+      "summary": "Sean McQuillan gives an overview of adding Picture in Picture support for Android apps.",
+      "url": "https://www.youtube.com/watch?v=hBPd2q2dmXY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to Clean Architecture",
+      "summary": "In this snack chat, our Android Lead Joe Birch takes a look at Clean Architecture. We look at what it is, how we can use it, followed by some of the pros & cons around the approach.",
+      "url": "https://www.youtube.com/watch?v=kIXSrKVIH8s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fragmented: Architecture Components",
+      "summary": "The team talks about the different parts of Android architecture components with Akshay Chordiya.",
+      "url": "http://fragmentedpodcast.com/episodes/115/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Simple MVI Architecture for Android",
+      "summary": "An introduction to the Model View Intent architecture pattern. This pattern takes ideas and concepts from Reactive and Functional programming",
+      "url": "https://www.youtube.com/watch?v=A2xyPZyoFUo&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Re-Architecting Applications (Without a Rewrite!)",
+      "summary": "Dan Lew @ DevFestMN 2018",
+      "url": "https://www.youtube.com/watch?v=dKm7MKoxVIg&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Droidcon Boston [20% discount] - March 26-27th",
+      "summary": "Droidcon Boston is back in town, don't miss the opportunity to join the vibrant Boston's Android community March 26-27th and get 20+ talks, 4 workshops and great networking. Register before February 23rd using this link to get a 20% discount and the official beanie of the conference.",
+      "url": "https://www.eventbrite.com/e/droidcon-boston-2018-tickets-33623784645?discount=AW-20-OFF",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "number": 344,
+  "date": "2019-01-13",
+  "href": "/issues/issue-344",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Journey of Firebase Realtime Database",
+      "summary": "Manuel Ernesto shows how to integrate Firebase Realtime Database in his simple example app.",
+      "url": "https://medium.com/@manuelernesto/the-journey-of-firebase-realtime-database-42cc6cc5d8b3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "8 Productivity Tips for GitHub",
+      "summary": "GitHub is built with some extremely helpful shortcuts and productivity-boosting features. Darren Burns shares a couple different one that you might not know about.",
+      "url": "https://dev.to/_darrenburns/8-productivity-tips-for-github-44kn",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Effective LiveData and ViewModel Testing",
+      "summary": "In this post Josef Raska explains how to test LiveData and ViewModels effectively. He explains how to implement your own TestObserver and what to look for. Also be sure to checkout his library.",
+      "url": "https://android.jlelse.eu/effective-livedata-and-viewmodel-testing-17f25069fcd4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Receive Comprehensive User Feedback to Build Better Apps",
+      "summary": "Instabug allows you to collect user feedback through detailed bug reports, automated crash reports, and in-app surveys, allowing you to iterate faster and increase your play store rating. Get started now completely for free with one line of code and get 20% off any plan with offer code AndroidWeekly2019.",
+      "url": "https://try.instabug.com/androidweekly?utm_source=androidweekly&utm_medium=email&utm_campaign=androidweekly-newsletter-jan19",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "FAQ chatbot with Dialogflow",
+      "summary": "In this article by Kristina Simakova, you will learn how you can create a chatbot based on your FAQ.",
+      "url": "https://medium.com/@KristiSimakova/faq-chatbot-with-dialogflow-7c2ffaf51b92",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Little Kotlin help on the way to RxJava 2",
+      "summary": "In this small post Maciej Witowski will explain how they migrated their app from RxJava 1 to RxJava 2. It's gonna be an interesting read if you gonna face the same task.",
+      "url": "https://medium.com/@maciejwitowski/a-little-kotlin-help-on-the-way-to-rxjava-2-6726470fdfff",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Find Your Next Android Job With Hired",
+      "summary": "Hired is the #1 job marketplace for Android Developers. We use cutting-edge technology to match you with the world’s most innovative companies. Simplify your job search - create 1 profile and unlock thousands of opportunities on Hired.",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AndroidX’s FragmentFactory with Dagger for Fragment dependency injection",
+      "summary": "In this article by Alex Townsend you'll learn how to leverage a custom FragmentFactory for constructor injection using a library like Dagger. The basic idea is to improve testability by enabling Fragment testing in isolation.",
+      "url": "https://www.captechconsulting.com/blogs/using-androidxs-fragmentfactory-with-dagger-for-fragment-dependency-injection",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Inline Classes Make Great Database IDs",
+      "summary": "Kotlin 1.3’s experimental inline class feature allows creating type-safe, semantic wrappers around values which are erased at runtime. Jake Wharton shows how database IDs are a perfect use case for this functionality.",
+      "url": "https://jakewharton.com/inline-classes-make-great-database-ids/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Data Binding — Lessons Learned",
+      "summary": "The Data Binding Library offers a flexible and powerful way to bind data to your UIs. Chris Banes has been using data binding on Android for the past few years and this post details some of the things which he's learned along the way.",
+      "url": "https://medium.com/androiddevelopers/data-binding-lessons-learnt-4fd16576b719",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dependency injection in a multi module project",
+      "summary": "In this post, Ben Weiss covers key takeaways of efforts to modularize the open-source Plaid app from a dependency injection perspective.",
+      "url": "https://medium.com/@keyboardsurfer/dependency-injection-in-a-multi-module-project-1a09511c14b7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Announcing SQLDelight 1.0",
+      "summary": "Write SQLite and let the Gradle plugin generate APIs to run your queries for you. This is the basic premise of SQLDelight, and Alec Strong is _delighted_ to announce that it has reached version 1.0.",
+      "url": "https://medium.com/@anstrong22/announcing-sqldelight-1-0-d482aa408f64",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The perks of using feature flags and the facade pattern",
+      "summary": "After migrating a backend database to a cloud-based solution, Jeremy Loy offers some insight on two key assets that made a difference for updating the app: feature flags and the facade pattern.",
+      "url": "https://willowtreeapps.com/ideas/live-database-migration-the-perks-of-using-feature-flags-and-the-facade",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Muselee 3: Dependency Injection",
+      "summary": "Mark Allison continues his series on building a well-architected app from scratch. Previously he described breaking out the app into modules, and now shows how to tie it all together using Dagger 2.",
+      "url": "https://blog.stylingandroid.com/muselee-3-dependency-injection/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava: Observable Types, Backpressure, and Error Handling",
+      "summary": "In this short introduction to RxJava, Eric Decanini takes a look at Observable Types, Backpressure, and Error Handling",
+      "url": "https://www.ericdecanini.com/2019/01/07/comprehensive-introduction-to-rxjava-observable-types-backpressure-and-error-handling/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform - Database (part 3)",
+      "summary": "Sergey Zabelnikov has written about using Kotlin as a cross-platform language to write Android and iOS apps. In this 3rd part, he shows how SQLDelight can be used for the database layer.",
+      "url": "https://medium.com/@reginfell/kotlin-multiplatform-very-beginners-guide-part-3-database-e34c92daf41c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating from Dagger2 to Koin",
+      "summary": "Philippe Boisney decided to migrate his Dagger 2-based app to Koin, a pragmatic lightweight dependency injection framework written in pure Kotlin, to get a feel for what Koin is all about.",
+      "url": "https://proandroiddev.com/migrating-from-dagger2-to-koin-3b2b3f5285e9",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Place a job post and reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Lin",
+      "summary": "Lin is an Android Lint tool made simple",
+      "url": "https://github.com/Serchinastico/Lin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "plaid",
+      "summary": "An Android app which provides design news & inspiration as well as being an example of implementing material design",
+      "url": "https://github.com/nickbutcher/plaid",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sqldelight",
+      "summary": "SQLDelight generates typesafe APIs from your SQL statements.",
+      "url": "https://github.com/square/sqldelight",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "livedata-testing",
+      "summary": "TestObserver to easily test LiveData and make assertions on them.",
+      "url": "https://github.com/jraska/livedata-testing",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "WorkManager & Navigation",
+      "summary": "Romain and Chet talk with Sumir Kataria and Ian Lake about the latest developments in the new WorkManager and Navigation architecture components.",
+      "url": "https://androidbackstage.blogspot.com/2019/01/episode-106-workmanager-navigation.html",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Droidcon Boston 2019 Call For Papers",
+      "summary": "Droidcon Boston hereby invites you to fill out the Call For Papers form and be a part of this event. Droidcon Boston is happening 8th-9th April, 2019.",
+      "url": "http://bit.ly/dcbos-19-cfp",
+      "sponsored": false
+    }
+  ]
+}

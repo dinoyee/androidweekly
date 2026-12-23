@@ -1,0 +1,266 @@
+{
+  "number": 727,
+  "date": "2026-05-17",
+  "href": "/issues/issue-727",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Is your mobile release tooling keeping up with AI?",
+      "summary": "Your mobile release tooling is doing more work than it did a year ago. AI is driving up code volume, and the math on build vs. buy is shifting under it. Hear how engineers from Monzo, Spotify, Etsy, and Tuist are recalculating. May 28, 10am PT/1pm ET.",
+      "url": "https://www.runway.team/webinar/build-vs-buy-mobile-release-tooling?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=may-17-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How FotMob used cross-device discovery to score record Wear OS adoption",
+      "summary": "Garan Jenkin walks through how FotMob used Wearable APIs to prompt phone users to install the Wear OS app, tripling daily installs.",
+      "url": "http://android-developers.googleblog.com/2026/05/fotmob-wear-os-adoption-cross-device-discovery.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Road to Name-Based Destructuring",
+      "summary": "JetBrains explains the move to name-based destructuring in Kotlin, outlining new syntax, rationale, and migration path.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/05/the-road-to-name-based-destructuring/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Drop the Clutch: Three Metro DI Patterns Every KMP Developer Should Know",
+      "summary": "KMP Bits explores three dependency injection patterns using Metro's compile-time-safe DI framework in Kotlin Multiplatform projects.",
+      "url": "https://medium.com/@kmpbits/drop-the-clutch-three-metro-di-patterns-every-kmp-developer-should-know-kmp-bits-0ae2f8329797",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Automotive Dashboard",
+      "summary": "Daniele Bonaldo builds a morphing instrument dial in Compose Multiplatform, covering Canvas drawing, polar coordinates, and synchronized state transitions.",
+      "url": "https://www.danielebonaldo.com/compose-automotive-dashboard/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SQLCipher + Firebase in KMP: When SPM import Symbol Conflicts Break Your Encryption",
+      "summary": "FunkyMuse walks through diagnosing and fixing silent SQLCipher encryption failures in KMP caused by Firebase's transitive sqlite3 linker dependency on iOS.",
+      "url": "https://funkymuse.github.io/posts/encrypt-kmp-database-with-firebase-in-project/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building Adaptive Layouts in Jetpack Compose",
+      "summary": "Victor Brandalise walks through building an adaptive list-detail screen in Jetpack Compose using WindowSizeClass.",
+      "url": "https://victorbrandalise.com/building-adaptive-layouts-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Incremental Maintenance",
+      "summary": "Ryan Harter recommends small, incremental refactoring steps to improve legacy Android codebases without big rewrites.",
+      "url": "https://ryanharter.com/blog/2026/05/incremental-maintenance/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a custom launcher for ChromeOS",
+      "summary": "Thomas Künneth walks through adapting an Android launcher app to run on ChromeOS, covering platform detection, split-screen quirks, and wallpaper handling.",
+      "url": "https://dev.to/tkuenneth/building-a-custom-launcher-for-chromeos-4fb7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "From ViewModel to Pixels: Hot Reloading Compose Side Effects in One Loop",
+      "summary": "Jaewoong Eum demonstrates how Compose hot reload keeps side effects live-editable without restarting the app.",
+      "url": "https://hotswan.dev/blog/compose-side-effects-hot-reload",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Effective Search in Room: FTS vs LIKE",
+      "summary": "Valentine Rutto compares Room's FTS4 full-text search against LIKE queries for efficient offline search in large Android databases.",
+      "url": "https://medium.com/@valentinerutto/effective-search-in-room-fts-vs-like-f2225f1d528b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hot Reloading AGSL Shaders Without a Rebuild: A Compose Walkthrough",
+      "summary": "Jaewoong Eum walks through live-tuning AGSL shaders in Compose using RuntimeShader and remember keying, with no process restart.",
+      "url": "https://hotswan.dev/blog/compose-agsl-shader-tuning",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bubble Up: Android 17's New Multitasking Feature Explained",
+      "summary": "Thomas Künneth explains how Android 17's new Bubbles feature works and what developers need to do to support it.",
+      "url": "https://dev.to/tkuenneth/bubble-up-android-17s-new-multitasking-feature-explained-l58",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose: A New Challenger",
+      "summary": "Marcin Moskała explores how Compose Multiplatform is positioning itself as a serious competitor to React and other frontend frameworks.",
+      "url": "https://kt.academy/article/compose_new_challenger",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Screenshot testing Compose previews in CI",
+      "summary": "Jaewoong Eum walks through capturing every Compose preview on a real device and publishing the results via GitHub Actions.",
+      "url": "https://hotswan.dev/blog/compose-preview-screenshots-ci",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scaling developer experience: How we improved Android Studio in a large monorepo",
+      "summary": "Rifqi Fahmi and Arun Sampathkumar explain how Grab built a custom Focus plugin that cut Android Studio sync times from 35 minutes to under 2 minutes in a 2,000-module monorepo.",
+      "url": "https://engineering.grab.com/how-we-improved-android-studio-in-large-monorepo",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bypassing User Isolation on Android with a Screen Reader",
+      "summary": "Karol Wrótniak explains how a missing user check in Android's notification service let screen readers leak private notifications across user accounts.",
+      "url": "https://www.thedroidsonroids.com/blog/bypassing-user-isolation-on-android-with-a-screen-reader",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Per-Item ViewModels in Compose",
+      "summary": "Saurabh Arora shows how to scope ViewModels to individual list items in Compose using new Lifecycle 2.11 APIs.",
+      "url": "https://saurabharora.dev/posts/per-item-viewmodels-in-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Embracing Compose Snapshot State for UI Layer State Production",
+      "summary": "TJ Dahunsi argues why Compose snapshot State should replace StateFlow as the observable primitive in the Android UI layer.",
+      "url": "https://www.tunjid.com/articles/embracing-compose-snapshot-state-for-ui-layer-state-production-6a078c7d64469a118e42eecf",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Switchboard",
+      "summary": "A type-safe feature flagging engine for Android using KSP, with a reactive Compose debug UI and Firebase Remote Config support.",
+      "url": "https://github.com/megh-lath-1012/switchboard",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "chrisbanes/skills",
+      "summary": "A collection of Claude Code skills covering Jetpack Compose state, performance, testing, and Kotlin coroutines best practices.",
+      "url": "https://github.com/chrisbanes/skills",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "gradle-lighthouse",
+      "summary": "A Gradle plugin that audits Android and KMP builds across 20+ architectural checks and scores them like Google Lighthouse.",
+      "url": "https://github.com/dev-vikas-soni/gradle-lighthouse",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-compose-highlight",
+      "summary": "A Jetpack Compose library for syntax highlighting, using Highlight.js via a hidden WebView to render 190+ languages as native AnnotatedString.",
+      "url": "https://github.com/hossain-khan/android-compose-highlight",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TestBalloon Reaches Flight Level 1.0.0",
+      "summary": "A Kotlin-first test framework reaching 1.0 stable, supporting JVM, Android, JS, Wasm, and all Native targets.",
+      "url": "https://infix-de.github.io/testBalloon/latest/blog/2026/05/14/testballoon-reaches-flight-level-100/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-testing-skills",
+      "summary": "A catalog of 54 AI agent skills covering Android testing from unit tests to ADB-driven E2E.",
+      "url": "https://github.com/skydoves/android-testing-skills",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The Android Show: Developer's Cut 2026",
+      "summary": "Google announces Gemini Intelligence, AppFunctions, and expanded widget support as Android transitions toward an intelligence system.",
+      "url": "http://android-developers.googleblog.com/2026/05/the-android-show-developers-cut-2026.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Bring Native Visibility to Your VoIP App Experience with Telecom's Latest Alpha",
+      "summary": "Google announces Jetpack Telecom v1.1.0 alpha, adding unified call history, native callbacks, and call log exclusion for VoIP apps.",
+      "url": "http://android-developers.googleblog.com/2026/05/voip-native-visibility-telecom-alpha.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kodee's Kotlin Roundup: Golden Kodee Finalists, Kotlin 2.4.0-Beta2, and New Learning Resources",
+      "summary": "JetBrains rounds up April Kotlin news including Golden Kodee finalists, Kotlin 2.4.0-Beta2, and a new LinkedIn Learning certificate.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/05/kodees-kotlin-roundup-golden-kodee-finalists-kotlin-2-4-0-beta2-and-new-learning-resources/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Help Shape the Future of Kotlin in the Age of AI",
+      "summary": "JetBrains launches a community survey on AI-assisted Kotlin development, with prizes for participants.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/05/help-shape-the-future-of-kotlin-in-the-age-of-ai/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform 1.11.0 Is Now Available",
+      "summary": "JetBrains releases Compose Multiplatform 1.11.0 with native iOS text input, upgraded UI testing APIs, and smoother web scrolling.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/05/compose-multiplatform-1-11-0/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "A New Default Project Structure for Kotlin Multiplatform",
+      "summary": "JetBrains updates the default KMP project structure, separating shared library code from platform-specific application modules.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/05/new-kmp-default-structure/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Our most requested Firestore feature is now here!",
+      "summary": "Firebase channel announces the arrival of Firestore's most requested feature in this short overview.",
+      "url": "https://www.youtube.com/watch?v=FV9hjuIeR8o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "A New Default Project Structure for Kotlin Multiplatform",
+      "summary": "Kotlin by JetBrains covers the new default project structure introduced for Kotlin Multiplatform projects.",
+      "url": "https://www.youtube.com/watch?v=Atvl0l7fm1Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The future of mobile development by Marcin Moskała",
+      "summary": "Marcin Moskała discusses his perspective on where mobile development is headed.",
+      "url": "https://www.youtube.com/watch?v=3ztfLrbg3x8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Why Phoenix? Burn limiting preconceptions!",
+      "summary": "kt.academy's Marcin Moskała challenges developers to rethink limiting assumptions when choosing frameworks and tools.",
+      "url": "https://youtu.be/fAmKIjVaUfg",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Watch the KotlinConf Keynote Live",
+      "summary": "Join the KotlinConf livestream to catch the latest Kotlin announcements, product updates, and future plans live from the stage. Be the first to hear what’s next for the Kotlin ecosystem.",
+      "url": "https://kotl.in/mdghqc",
+      "sponsored": false
+    }
+  ]
+}

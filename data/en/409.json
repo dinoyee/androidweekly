@@ -1,0 +1,189 @@
+{
+  "number": 409,
+  "date": "2020-04-12",
+  "href": "/issues/issue-409",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "We'll move from Mailchimp to Constant Contact",
+      "summary": "Due to the temporary loss of income because of Covid-19 and high costs using Mailchimp to send our weekly issues to more than 66k subscribers, we take advantage of a good offer and move from Mailchimp to Constant Contact as our email sending service. For you, the newsletter reader, nothing should change. Consider adding contact@androidweekly.net to your contact list, so it's not getting filtered.",
+      "url": "https://androidweekly.net",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Jetpack Compose: Checkbox",
+      "summary": "In this post, Joe Birch takes a quick dive into the Checkbox component from Jetpack Compose.",
+      "url": "https://joebirch.co/android/exploring-jetpack-compose-checkbox/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "D8 Desugaring",
+      "summary": "Mark Allison looks at one of the features of the D8 dex compiler: desugaring. He’ll explain what that is and what benefits it can bring us.",
+      "url": "https://blog.stylingandroid.com/d8-desugaring/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a Beautiful MVVM Android Application: Jetpack + Architectures",
+      "summary": "Jaewoong Eum continues the series, and in this post looks into modern Android development tools and architectures.",
+      "url": "https://medium.com/@skydoves/building-a-beautiful-disney-mvvm-android-application-2-jetpack-architectures-6b13e062cacf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building Multiplatform Projects with Gradle",
+      "summary": "Setting up a Kotlin Multiplatform project and want to check a correct block or target name for a Gradle script? Check out the new Kotlin Multiplatform DSL Reference!",
+      "url": "https://kotlinlang.org/docs/reference/mpp-dsl-reference.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Code Review Checklist to Focus on the Important Parts",
+      "summary": "Try following Michaela Greiler's code review checklist for improving your review practice to make it more beneficial for your team.",
+      "url": "https://hackernoon.com/a-code-review-checklist-to-focus-on-the-important-parts-au4f3ykj",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating Duolingo’s Android app to 100% Kotlin",
+      "summary": "Duolingo for Android was a Java app for its first five years of existence. Two years later, it’s now 100% Kotlin! Art Chaidarun describes how this migration proved to be a huge success in terms of code maintainability and developer happiness.",
+      "url": "https://blog.duolingo.com/migrating-duolingos-android-app-to-100-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Securing WebViews with Chrome Custom Tabs",
+      "summary": "In this article Zachary Sweigart explains why Chrome Custom Tabs were the most secure for entering sensitive information and how to overcome the technical issues encountered along the way.",
+      "url": "https://blog.plaid.com/securing-webviews-with-chrome-custom-tabs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bubbles Tutorial for Android 10: Getting Started",
+      "summary": "In this Bubbles for Android 10 tutorial, Jenn Bailey shows how to use the Bubble API to create notification bubbles to let users easily multitask.",
+      "url": "https://www.raywenderlich.com/8220197-bubbles-tutorial-for-android-10-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android MVI architecture with Jetpack & Coroutines/Flow — Part 2",
+      "summary": "Now that there's a base RecyclerView adapter in order to bootstrap lists in part 1, Pavlos-Petros Tournaris shows how we will fetch, transform and present the data of our screen.",
+      "url": "https://medium.com/google-developer-experts/android-mvi-architecture-with-jetpack-coroutines-flow-part-2-bc1f3cb1dd2d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lottie for Android primer",
+      "summary": "Bevan Steele demonstrates how simple it is to add delightful animations to your app with the Lottie library.",
+      "url": "https://www.rockandnull.com/lottie-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a DevOps pipeline for your App: Choose a CI/CD server",
+      "summary": "Peter-John Welcome compares and contrasts numerous online Continuous Integration services that can be used for mobile apps.",
+      "url": "https://proandroiddev.com/building-a-devops-pipeline-for-your-app-choose-a-ci-cd-server-fd99e886ab76",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AoG ProTips: Test Suite for Smart Home",
+      "summary": "Dave Smith describes how the test suite for smart home allows you to self-test your smart home Action and verify that it meets all the necessary criteria before you submit for review.",
+      "url": "https://medium.com/google-developers/aog-protips-test-suite-for-smart-home-929a181e91e9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Customizing WorkManager — Fundamentals",
+      "summary": "In this article, Pietro Maggi talks about custom configurations of WorkManager for doing background work in your app.",
+      "url": "https://medium.com/androiddevelopers/customizing-workmanager-fundamentals-fdaa17c46dd2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Easy navigation in a multi-module Android project",
+      "summary": "After adopting a multi-module approach where each Gradle module would contain a single feature, Gaël Marhic ran into some inter-activity navigation challenges. Here's how he solved them.",
+      "url": "https://proandroiddev.com/easy-navigation-in-a-multi-module-android-project-2374ecbaa0ae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android lint rule for immutable Kotlin data classes",
+      "summary": "As Sinan Kozak was learning Kotlin, he notices several patterns that were leading to writing errors in code, so he wrote some Lint rules to help alleviate some of these issues.",
+      "url": "https://medium.com/@sinankozak/android-lint-rule-for-immutable-kotlin-data-classes-5c91517c7611",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Battery Testing at Microsoft YourPhone",
+      "summary": "Aaron Oertel describes battery testing for helping to reduce battery consumption in your app.",
+      "url": "https://medium.com/android-microsoft/android-battery-testing-at-microsoft-yourphone-a1d6068bf09e",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "Get a discount of 20% on all sponsored posts booked until the end of April 2020. They can be scheduled for any free issue in 2020. Contact martin@androidweekly.net for further details.",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android at Fabulous, Material Design Winner",
+      "summary": "Join Fabulous, Best App Finalist in Google Play Awards, and contribute to positively impact people lives through behavioral change techniques.",
+      "url": "https://blog.thefabulous.co/jobs-opening/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "The Bosch eBike / COBI.Bike Software Team is looking for a passionate & experienced Android Developer who is enthusiastic about connected mobility and hungry to take on development responsibilities on a new app at our rapidly growing start-up.",
+      "url": "https://cobibike.recruitee.com/o/senior-android-developer-fmx-frankfurt-am-main",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GuideToCustomViews",
+      "summary": "The ultimate guide to Android custom views",
+      "url": "https://github.com/ZieIony/GuideToCustomViews",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-lints",
+      "summary": "A custom set of android lint rules",
+      "url": "https://github.com/kozaxinan/android-lints",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Quadrant",
+      "summary": "A Gradle plugin for Android that makes navigation easy in multi-module projects",
+      "url": "https://github.com/gaelmarhic/Quadrant",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play updates and information: Resources for developers",
+      "summary": "Google has pulled together some important information to help you maintain business continuity, as well as best practices to help you stay nimble in the changing landscape.",
+      "url": "https://android-developers.googleblog.com/2020/04/google-play-updates-and-information.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+blogspot/hsDu+(Android+Developers+Blog)&m=1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Local Home SDK Ready for Actions",
+      "summary": "Dave Smith announces that Google is now allowing you to submit local fulfillment apps along with your smart home Action through the Actions console using Local Home SDK v1.0.",
+      "url": "https://developers.googleblog.com/2020/04/local-home-sdk-ready-for-actions.html?linkId=85936598&m=1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "droidcon Online",
+      "summary": "Over the next months, Droidcon will host a series of virtual gatherings featuring GDEs and other Android experts from our communities across the globe on a wide range of Android development topics. These webinars will be highly informative and fully interactive",
+      "url": "https://www.online.droidcon.com/",
+      "sponsored": false
+    }
+  ]
+}

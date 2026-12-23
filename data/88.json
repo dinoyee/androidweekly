@@ -1,0 +1,147 @@
+{
+  "number": 88,
+  "date": "2014-02-09",
+  "href": "/issues/issue-88",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 0.4.4 發布",
+      "summary": "新版修正多項錯誤，支援 Mac 的 Retina 顯示器，並新增數項 Lint 檢查及其他改進。",
+      "url": "http://tools.android.com/recent/androidstudio044released",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RoboGuice 當個省力又高產的 Android 開發者",
+      "summary": "Paresh Mayani 在系列首篇文章中，說明如何使用 RoboJuice 框架實作依賴注入。",
+      "url": "http://www.technotalkative.com/lazy-productive-android-developer-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "巢狀 Fragment 與返回堆疊（第 2 篇）",
+      "summary": "Kiran Rao 延續本系列，探討使用巢狀 Fragment 時，如何解決 FragmentManager 儲存返回堆疊可能遇到的問題。",
+      "url": "http://curioustechizen.blogspot.com/2014/02/nested-fragment-and-backstack-part-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "「我附近的地點」開發教學",
+      "summary": "這篇 Android 教學示範如何為應用程式建立「我附近的地點」畫面，根據使用者目前的位置顯示周邊地點，並介紹幾種取得附近地點的方法。",
+      "url": "http://www.michenux.net/android-around-me-tutorial-974.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Monad：把應用程式視為函式（第 2 篇）",
+      "summary": "Matthias Käppler 在本篇完成函數式程式設計的入門介紹，並示範如何將這些概念應用於 Java，以及如何用 RxJava 進行反應式程式設計。",
+      "url": "http://mttkay.github.io/blog/2014/01/25/monads-your-app-as-a-function-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TextView 的妙用（第 1 篇）：Drawable",
+      "summary": "本文介紹如何讓 TextView 在文字旁顯示 Drawable。",
+      "url": "http://antonioleiva.com/textview_power_drawables/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TextClock 第 2 版（第 6 篇）",
+      "summary": "Mark Allison 延續本系列，這次修正 AlarmManager 內部變更導致小工具在 KitKat 上出現的問題。",
+      "url": "http://blog.stylingandroid.com/archives/2293",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Spans：靈活的文字顯示機制",
+      "summary": "Flavien Laurent 介紹如何運用 Spans 呈現文字，展現其豐富功能與靈活用法。",
+      "url": "http://flavienlaurent.com/blog/2014/01/31/spans/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google 更新 Android 版本分布數據",
+      "summary": "最新 Android 版本分布圖顯示，KitKat 占比略升，Gingerbread 維持在 20% 左右，其餘大多為 Jelly Bean，另有少量 Ice Cream Sandwich。",
+      "url": "http://developer.android.com/about/dashboards/index.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Google Cloud Messaging 傳送上行訊息（第 1 篇）",
+      "summary": "Wolfram Rittmeyer 介紹 Google Cloud Messaging 較新的上行訊息功能，以及如何針對特定使用者傳送通知。",
+      "url": "http://www.grokkingandroid.com/upstream_messages_with_google_cloud_messaging/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "開發針對 Intel 架構最佳化的 Android 遊戲",
+      "summary": "Intel 逐步示範如何使用 NDK 為採用 Intel 架構的 Android 應用程式進行最佳化，並介紹如何運用 Intel System Studio 的各項工具找出 CPU 或 GPU 效能瓶頸並加以改善。",
+      "url": "http://intel.ly/N2J4Hq",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "為你的應用程式導入 Dolby 技術",
+      "summary": "下載 Dolby Audio API，為應用程式或遊戲打造令人印象深刻的音效。API 容易整合、100% 免費，音訊最佳化的效果立刻聽得見，聲音更自然、均衡。立即下載！",
+      "url": "http://developer.dolby.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發主管",
+      "summary": "Songza 的音樂管家讓人輕鬆找到適合當下的音樂。我們正在招募 Android 主導工程師加入行動開發團隊，一同持續開發並拓展這款每月有數百萬人使用的產品。",
+      "url": "http://songza.com/page/careers/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在任何地點為 Airbnb、IDEO、Life360 等公司接案",
+      "summary": "透過 Toptal 為優秀企業承接特別專案。成為頂尖 Android 開發者，自訂週薪或時薪，在世界各地工作。立即申請！",
+      "url": "http://www.toptal.com/developer/?utm_source=Android_Weekly&utm_medium=cpm%24%24%24newsletter&utm_campaign=Jobs&utm_content=aw_a&network=d",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Reservoir",
+      "summary": "Reservoir 是一款簡潔的 Android 函式庫，方便你以鍵值對的形式將物件序列化並儲存到磁碟。",
+      "url": "https://github.com/anupcowkur/Reservoir",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-UndoBar",
+      "summary": "Android-UndoBar 重現 GMail 應用程式中的「復原」彈出提示。API 使用簡單，透過 Builder 模式與回呼函式即可操作。",
+      "url": "https://github.com/jenzz/Android-UndoBar",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Cast SDK 開放開發者為 Chromecast 打造應用程式",
+      "summary": "Google 在 7 月公布 Google Cast Software Development Kit（SDK）開發者預覽版。這是 Chromecast 的底層技術，讓手機、平板、筆電等行動裝置能與大螢幕提供跨螢幕體驗。現在開發者已可使用 Google Cast SDK 開發並發布支援 Google Cast 的應用程式。",
+      "url": "http://googledevelopers.blogspot.com/2014/02/ready-to-cast-chromecast-now-open-to.html",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "如何在應用程式變現收益之外再賺 $2,000",
+      "summary": "應用程式變現與發行平台 appnext 在整個 2 月為所有 Android 開發者提供多項獎金。查看詳情並領取獎勵。",
+      "url": "http://appnext.com/olympic/index.html?utm_source=Android_Weekly&utm_medium=email&utm_campaign=andrweekly-9-02",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "為 Android 應用程式打造流暢優美的互動效果",
+      "summary": "Will Bailey 介紹工程師與設計師用來確保 Android UI 效能的工具，並推出開源物理模擬函式庫 Rebound。",
+      "url": "http://wla.tv/RBNW",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "在 Twitter 上追蹤 Android Weekly",
+      "summary": "我們希望帶來最熱門的 Android 開發消息，但週報每週出刊一次，有些消息刊出時已過了幾天。想第一時間收到活動、職缺或其他特別消息，歡迎在 Twitter 上追蹤我們。",
+      "url": "https://twitter.com/androidweekly",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "number": 241,
+  "date": "2017-01-22",
+  "href": "/issues/issue-241",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "案例研究：重新審視 Master/Detail 模式",
+      "summary": "Lucas Urbas 以經典的 Master/Detail 設計模式為例，從 Material Design 設計稿一路示範到實作所需的程式碼。",
+      "url": "http://goneremote.io/master-detail-pattern/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "版面配置與資源：Android 教學第 4 篇",
+      "summary": "Rafael Toledo 延續入門系列，本篇介紹位於 app/src/main/res 的 res 資料夾。",
+      "url": "https://medium.com/@rafael_toledo/layouts-resources-android-tutorials-pt-4-2aa3ef7485d2#.76bdwvsgw",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "追蹤應用程式更新的檔案大小",
+      "summary": "Android 開發者推廣工程師 Wojtek Kaliciński 分享追蹤 APK 檔案大小的實用技巧。",
+      "url": "https://medium.com/google-developers/tracking-app-update-sizes-1a1f57634f7b#.tme0jwg3g",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 持續整合",
+      "summary": "使用 CircleCI 進行持續整合，並用 Firebase 執行 UI 測試。",
+      "url": "https://medium.com/appaloosa-store-engineering/continuous-integration-with-android-14047096f3de#.10ukfqm8a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "撰寫你的第一個 Android Things 驅動程式",
+      "summary": "Xavi Rigau 探討為 Android Things 撰寫新周邊裝置驅動程式需要做哪些事。",
+      "url": "https://www.novoda.com/blog/writing-your-first-android-things-driver-p1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Model-View-Intent 開發反應式應用程式，第 2 篇",
+      "summary": "Hannes Dorfmann 延續反應式應用程式系列，介紹如何以 Model-View-Intent 模式開發反應式應用程式。",
+      "url": "http://hannesdorfmann.com/android/mosby3-mvi-2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Simple Things，第 3 篇",
+      "summary": "Mark Allison 開始製作氣象站應用程式，示範如何用 Rainbow HAT 上的 4 個 14 段英數字顯示器顯示溫度。",
+      "url": "https://blog.stylingandroid.com/simple-things-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "模組化如何影響 Android 應用程式的建置時間",
+      "summary": "依功能或分層拆分程式碼能否縮短建置時間？Nikita Kozlov 在決定前先做了實驗，並分享蒐集到的數據與結果。",
+      "url": "https://medium.com/@nikita.kozlov/how-modularisation-affects-build-time-of-an-android-application-43a984ce9968#.wn6guzqxo",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "善用 Android 程式碼接縫，提升可測試性與彈性",
+      "summary": "The Philosophical Hacker 指出幾個 Android 特有的程式碼接縫，說明如何利用這些位置讓應用程式更容易測試、更有彈性。",
+      "url": "https://www.philosophicalhacker.com/post/exploiting-android-specific-seams-for-testing-and-flexibility/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "免費的雲端行動裝置平台",
+      "summary": "免費在 Android 實機上測試行動應用程式。支援原生與混合式應用程式的手動測試，以及以 Appium 執行的網頁自動化測試。立即註冊，幾分鐘內就能開始！",
+      "url": "https://kobiton.com?utm_source=Android%20Weekly&utm_campaign=Android%20Weekly%201.8.17&utm_medium=Newsletter%20Placement&utm_term=Android&utm_content=Mobile%20Device%20Cloud%20Platform",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Zendesk 提供應用程式內客服",
+      "summary": "Android Weekly 讀者專屬優惠：使用優惠碼「DEV238」可省下 $177。透過 Zendesk 的 Mobile SDK，你也能像 Rovio Games 和 Swiftkey 一樣，快速為應用程式整合功能豐富的原生客服。今天就試用。",
+      "url": "https://www.zendesk.com/in-app-customer-service/?utm_medium=email&utm_source=Android_Weekly_Issue_238&utm_campaign=Android%2BWeekly",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發人員",
+      "summary": "我們的開發團隊正在擴編，期待更多優秀的 Android 開發人員一起投入前瞻、具突破性的專案。你將與才華洋溢的工程師、專案經理和設計師合作，打造獲獎應用程式！",
+      "url": "http://jobs.screeninteraction.com/jobs/20989-senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Reptar",
+      "summary": "一組實用的 RxJava 2.X 類別。",
+      "url": "https://github.com/Commit451/Reptar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Toasty",
+      "summary": "熟悉的 Toast，功能更豐富 💪",
+      "url": "https://github.com/GrenderG/Toasty",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Google-Actions-Java-SDK",
+      "summary": "為 Android 工程師與所有 Java 愛好者打造的非官方 Google Actions Java SDK。",
+      "url": "https://github.com/frogermcs/Google-Actions-Java-SDK",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "歡迎 Fabric 加入 Google",
+      "summary": "Fabric 將加入 Google，成為 Firebase 的一部分。",
+      "url": "https://firebase.googleblog.com/2017/01/FabricJoinsGoogle17.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "AndroidWiFiADB",
+      "summary": "這款 IntelliJ／Android Studio 外掛可讓你按一下按鈕，透過 WiFi 連上 Android 裝置，不必接 USB 線就能安裝、執行及偵錯應用程式。",
+      "url": "https://github.com/pedrovgs/AndroidWiFiADB",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "AndroidAssetStudio",
+      "summary": "Roman Nurik 為他的 Android Asset Studio 工具推出重大更新。",
+      "url": "https://github.com/romannurik/AndroidAssetStudio",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "用 Gradle 與 IntelliJ IDEA 跨多個程式碼儲存庫重構",
+      "summary": "本文介紹如何有效率地處理分散在多個獨立儲存庫中的程式碼。",
+      "url": "https://engineering.linkedin.com/blog/2017/01/great-tools-for-engineers--refactoring-across-multiple-code-repo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何透過 Google Play 拓展新創事業",
+      "summary": "遊戲開發商 Peaklabs 與音訊平台 SoundCloud 在 Playtime 2016 分享各自推動成長的實務做法，供你參考。",
+      "url": "https://android-developers.googleblog.com/2017/01/tips-from-developers-peak-and.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "坦率聊聊 Realm",
+      "summary": "本集 Donn 與 Kaushik 坦率討論用戶端資料庫 Realm。",
+      "url": "http://fragmentedpodcast.com/episodes/70/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "軟體業的羞辱文化",
+      "summary": "軟體開發的一大挑戰來自人際互動。總有人急著指出你哪裡做錯了，甚至斷言你不夠好。我想告訴你：你夠好！",
+      "url": "https://dev.to/pavsaund/rituals-of-shaming-in-the-software-industry",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "開發者與設計師值得關注的 100 份電子報",
+      "summary": "Alberto Grande 整理了 100 份值得開發者與設計師留意的電子報。",
+      "url": "https://medium.com/commit-push/top-100-newsletters-for-developers-and-designers-727dfc76c9a#.4wykyytn0",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Droidcon Boston，2017 年 4 月 10–11 日",
+      "summary": "這場最具社群色彩的 Android 研討會首度來到波士頓。活動於 2017 年 4 月 10–11 日在 Calderwood Pavilion（527 Tremont St.）舉行，主題演講由出色的 Annyce Davis 與 Chiu-Ki Chan 擔綱。",
+      "url": "http://www.droidcon-boston.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "2017 年 Android 開發研討會",
+      "summary": "查看研討會清單，掌握 Android 開發活動！若有尚未收錄的活動，歡迎透過表單提交連結：http://androidweekly.net/#submit-link",
+      "url": "http://androidweekly.net/conferences",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "number": 324,
+  "date": "2018-08-26",
+  "href": "/issues/issue-324",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "ARCore Sceneform SDK: Getting Started",
+      "summary": "In this tutorial by Dario Coletto, you’ll learn how to make augmented reality Android apps with ARCore using Sceneform.",
+      "url": "https://www.raywenderlich.com/5485-arcore-sceneform-sdk-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reflections From an Android Dev Newbie",
+      "summary": "Barbara Arango has come to the end of her internship at Udacity, and it sure has been great! …Here she describes a little more about what she worked on while there.",
+      "url": "https://engineering.udacity.com/reflections-from-an-android-dev-newbie-5576d168c703",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Take Payments in Your App with Square Hardware",
+      "summary": "Square Reader SDK: Your app, powered by Square hardware. Quickly create in-person payment solutions with built-in EMV and PCI compliance.",
+      "url": "https://docs.connect.squareup.com/payments/readersdk/quickstart",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring the Android App Bundle",
+      "summary": "Joe Birch dives into the Android App Bundle so that we can get a thorough understanding of what it is, the way it works and how we can add support for it in our own applications.",
+      "url": "https://medium.com/@hitherejoe/exploring-the-android-app-bundle-ca16846fa3d7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Make better data driven decisions for your app",
+      "summary": "Good business decisions are founded on good insights and data. Learn how the latest features in the Google Play Console and Firebase can help you better understand your app's audience at every stage.",
+      "url": "https://medium.com/googleplaydev/better-stats-for-better-decisions-3661717b4f2d",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Different google-services.json file with multiple flavors",
+      "summary": "In this article, Danish Amjad shows how to use a google-services.json file with multiple product flavors.",
+      "url": "https://android.jlelse.eu/how-to-use-different-google-services-json-file-with-multiple-product-flavors-android-7853d98dd6c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Can’t fix your app’s bugs and crashes fast enough?",
+      "summary": "HeadSpin gives you visibility behind app crashes and UI bugs. See your app’s client-side, client-server, network, and UI metrics behind the issues. Track user flows that lead to crashes and easily reproduce bugs so you can fix underlying issues faster. Find out more here.",
+      "url": "https://headspin.io/products?utm_campaign=us-betacampaign-18&utm_medium=email&utm_source=androidweekly&utm_content=beta&utm_size=1x1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Firebase In-App Messaging",
+      "summary": "This week, Firebase added a new product to their ecosystem: In-App Messaging. Use cases for In-App Messaging include prompting users to share the app, purchase an in-app item, etc. Kaan Mamikoglu shows how to use it in your app.",
+      "url": "https://medium.com/@iamkaan/exploring-firebase-in-app-messaging-2d8c13dd3ed8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animating on a Schedule",
+      "summary": "Google devs built a number of interesting animated features in the I/O app that greatly enhanced the experience. Nick Butcher wanted to highlight a few of these instances and some interesting implementation details.",
+      "url": "https://medium.com/androiddevelopers/animating-on-a-schedule-8a90d812ae4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Summit 2018 Recap",
+      "summary": "Eric Fung describes his experience attending and speaking at Android Summit in Tysons Corner, VA, just outside of Washington, DC.",
+      "url": "https://code.gnufmuffin.com/android-summit-2018-recap/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Summit 2018! — Recap",
+      "summary": "Another eventful Android Summit transpired this year on Thursday, August 16th, 2018. Vineeth Chohan describes his experience at the event.",
+      "url": "https://medium.com/@vineeth.chohan/android-summit-2018-recap-dc099c1445d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google I/O 2018 app — Architecture and Testing",
+      "summary": "This year Google devs had the opportunity to start from scratch with the I/O app. They could choose tools and think about the overall design of the app’s architecture. Jose Alcérreca describes these approaches.",
+      "url": "https://medium.com/androiddevelopers/google-i-o-2018-app-architecture-and-testing-f546e37fc7eb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Forget RxJava: Kotlin Coroutines are all you need. Part 1/2",
+      "summary": "Although RxJava is a powerful library, it is not meant to be used as a tool to manage async work. It is an event processing library. Vladimir Ivanov describes how Kotlin Coroutines can be used instead for async work.",
+      "url": "https://proandroiddev.com/forget-rxjava-kotlin-coroutines-are-all-you-need-part-1-2-4f62ecc4f99b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What’s Next? Watching Netflix with Help from Accessibility Services",
+      "summary": "Read how Ataul Munim wrote Skipper, an app that lets you sit back and relax as Netflix throws up the “Are you still watching?” prompt (using Android's Accessibility Services).",
+      "url": "https://proandroiddev.com/whats-next-watching-netflix-with-help-from-accessibility-services-c01d2a4558b4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why am I getting a different request code back?",
+      "summary": "Victoria Gonda was requesting some camera permissions, then handling the result in onRequestPermissionsResult(). The struggle came in when the requestCode was different than the one she sent.",
+      "url": "https://medium.com/victoriagonda/why-am-i-getting-a-different-request-code-back-51387289652c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adventures in Navigation Land – Part 1",
+      "summary": "In this article Mark Allison takes a look at some issues with Jetpack Navigation architecture component and how he overcame them.",
+      "url": "https://blog.stylingandroid.com/adventures-in-navigation-land-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 65k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Organising icons in design systems",
+      "summary": "Design Systems work as a unique source of truth for every imaginable component of an app’s interface and are quickly becoming an essential part of UI design as they allow easy management and maintainability of design files that inherit from it. Chris Basha describes this process at Novoda.",
+      "url": "https://blog.novoda.com/organising-icons-in-design-systems/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Research Assistant in Mobile App Development",
+      "summary": "The Zurich University of Applied Sciences has an open position for an Android developer in its Mobile Services and Usability Lab. You are going to work on apps for research and the industry featuring augmented reality, image processing, speech recognition and deep learning.",
+      "url": "https://www.zhaw.ch/en/jobs/vacant-positions/job-details/job/detail/ESHU5427.3/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer, Android",
+      "summary": "We’re looking for Android Engineers of various levels to join Snap Inc! As a member of the Engineering team, you’ll play a key role in building and shaping features that millions of Snapchatters use every day.",
+      "url": "https://grnh.se/1fade58d1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "domic",
+      "summary": "Domic is an abstraction for Android UI layer that mirrors real Android DOM, but reactively.",
+      "url": "https://github.com/lyft/domic",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "stylist",
+      "summary": "Stylist is a Gradle plugin that codegens a base set of Android XML themes.",
+      "url": "https://github.com/uber/stylist",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxBiometric",
+      "summary": "RxJava and RxKotlin bindings for Biometric Prompt (Fingerprint Scanner) on Android (added in Android 9 Pie, API Level 28+)",
+      "url": "https://github.com/pwittchen/RxBiometric",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Streamlining the developer experience for instant games",
+      "summary": "Google Play Instant enables people to experience your game or app natively without having to go through a full installation process. Google has now made it easier to build instant games and apps by removing the URL requirement.",
+      "url": "https://android-developers.googleblog.com/2018/08/streamlining-developer-experience-for.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Release Updates",
+      "summary": "Android Studio 3.2 Release Candidate 2 (RC2) is now available in the Beta channel.",
+      "url": "https://androidstudio.googleblog.com/2018/08/android-studio-32-rc-2-now-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Customizing Sample Actions for the Google Assistant",
+      "summary": "Leon Nicholls describes the recently launched new sample Actions which are the fastest and easiest way for you to create an Action for the Google Assistant, and to learn more about the powerful features of the Actions on Google platform.",
+      "url": "https://medium.com/google-developers/customizing-sample-actions-for-the-google-assistant-43881f5bfe3b",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Exclusive new organic acquisition insights on the Google Play Console",
+      "summary": "Google updated the Play Console acquisition reports to give new insights into what users do on the Play Store to discover your app. It's a great way to super-charge your App Store Optimization (ASO) and onboarding experience.",
+      "url": "https://android-developers.googleblog.com/2018/08/new-organic-acquisition-insights-now.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Get Started With GitHub",
+      "summary": "Nate Ebel walks through how to create an account, create your first repository, add some files directly from GitHub, then clone that repository to your local development machine and push changes back up to GitHub.",
+      "url": "https://www.youtube.com/watch?v=YxTrIlY4TR4&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Britt Barak",
+      "summary": "While in town for Chicago Roboto, Huyen sits down with Britt Barak about her organizing and co-founding of Women Techmakers Israel in Tel-Aviv, as well as building a good team, decide on topics, and stay motivated.",
+      "url": "https://www.youtube.com/watch?v=xp41KWwhtz0",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Android Dev Summit, November 7-8",
+      "summary": "Registration is open for the Android Dev Summit on November 7-8 for 2 days of exciting announcements and technical deep dives. To request an invite, go to this newly launched summit website.",
+      "url": "https://developer.android.com/dev-summit/",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "number": 109,
+  "date": "2014-07-06",
+  "href": "/issues/issue-109",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Palette 搶先看",
+      "summary": "新的支援函式庫 Palette 能從圖片擷取色彩，供 UI 使用。Chris Banes 分享使用心得。",
+      "url": "http://chris.banes.me/2014/07/04/palette-preview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Play Services 5.0 是個臃腫的龐然大物",
+      "summary": "剛推出的 Google Play Services 5.0 會讓 App 一口氣多出 20k+ 個方法，占了方法數量上限的三分之一，實在驚人。",
+      "url": "https://plus.google.com/+JakeWharton/posts/K8AHqFVprFz",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Palette 類別",
+      "summary": "Palette 能根據內容動態選色，改善使用者體驗。至少在較高階的裝置上，它對效能的影響很小，視覺效果卻很出色，尤其能搭配 L 開發者預覽版的新主題與動畫功能。",
+      "url": "http://howrobotswork.wordpress.com/2014/07/04/a-look-at-the-palette-class/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play Services 5.0",
+      "summary": "Google Play Services 5.0 已推送至全球裝置，帶來多項可改善 App 的功能。這一版新增 Android 穿戴裝置服務 API、Dynamic Security Provider 與 App Indexing，也更新了 Google Play game services、Cast、Drive、Wallet、Analytics 和 Mobile Ads。",
+      "url": "http://android-developers.blogspot.com/2014/07/google-play-services-5.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Blender：透過註解處理提升 Guice 效能",
+      "summary": "Blender 是新的註解處理器，可提升 Guice 的執行效能。RoboGuice 是第一個受惠的函式庫，速度提升 30-70%，記憶體用量減少 30%。",
+      "url": "https://speakerdeck.com/stephanenicolas/blender-boosting-guice-with-annotation-processing",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The CommonsBlog：那些讓人傻眼的 L API 變更",
+      "summary": "每次發布 Android 新版，Google 都會提供 API 差異報告，列出新 API 等級相較前一級新增、變更或移除的項目。Mark Murphy 帶你看 L 預覽版的部分變更。",
+      "url": "http://commonsware.com/blog/2014/06/28/and-now-your-l-api-change-wtfs.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 OpenGL 4.4 與未來發展",
+      "summary": "行動硬體進步飛快，手機與高階 PC 的功能和能力正逐漸趨同。未來兩者的差別，可能只剩下晶片可消耗多少電力。",
+      "url": "http://jamesdolan.blogspot.com/2014/06/opengl-44-and-beyond-on-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android RecyclerView 基礎入門：Antonio Leiva",
+      "summary": "本週 Google I/O 帶來許多 Android 消息，光是熟悉 Android L 的新功能就得花些時間。Antonio Leiva 分享他最近試用 RecyclerView 的發現。",
+      "url": "http://antonioleiva.com/recyclerview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android L 以文件為中心的近期項目",
+      "summary": "Dianne Hackborn 介紹 Android L 如何以文件為單位顯示近期項目。",
+      "url": "https://plus.google.com/105051985738280261832/posts/4QWEQgkB1v2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android 實作滑動導覽",
+      "summary": "用手指滑動以切換 App 中的不同畫面，已成為最常見的導覽設計模式之一。本文逐步示範如何在 App 中實作左右滑動導覽。",
+      "url": "http://www.avocarrot.com/blog/implement-swipe-navigation-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實用技巧：讓登入測試更簡單。如果你正在開發……",
+      "summary": "Arne Stockmans 示範如何用 adb 指令輕鬆將鍵盤輸入傳送到模擬器。",
+      "url": "https://plus.google.com/+ArneStockmans/posts/5MWswGKd6bm",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上使用 Retrofit 與 RxJava 存取網路服務",
+      "summary": "Square 的 Retrofit 搭配 Netflix 的 RxJava，很適合在 Android 上與網路服務互動。",
+      "url": "http://www.node.mu/2014/07/02/using-retrofit-and-rxjava-to-interact-with-web-services-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不規則形狀：第 1 篇",
+      "summary": "有人問 Mark Allison，如何做出像 WhatsApp 對話泡泡那樣具有不規則輪廓的圖片。他將在本系列介紹幾種做法。",
+      "url": "http://blog.stylingandroid.com/archives/2656",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "讓 App 接軌太空：ESA App Camp 招募開發者",
+      "summary": "ESA App Camp 除了讓熱愛程式設計的人一較高下，也讓參加者與來自歐洲各地的同好交流想法、結識 ESA 的人員，並深入了解 ESA 的工作。歡迎全歐洲的開發者於 2014 年 7 月 21 日前報名。",
+      "url": "http://esa.app-camp.eu",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "《Agile Android Software Development》",
+      "summary": "本書教你運用敏捷開發，將點子化為成功的 Android App。現在預購《Agile Android Software Development》，可比正式售價省下 15%！",
+      "url": "http://www.agiledroid.com",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "用動態效果傳達意義",
+      "summary": "今年 Google I/O 除了 Android 與 Material Design，還透露一項重要訊息：動態設計已成為打造優質行動、桌面與穿戴裝置軟體的必備環節。",
+      "url": "http://paulstamatiou.com/design-provide-meaning-with-motion/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "深入了解 Material Design",
+      "summary": "本文簡介 Material Design 的幾項基本原則，聚焦於原則背後的設計目的，省去重述官方指南已有的詳盡說明。",
+      "url": "http://www.androidpolice.com/2014/07/02/google-is-making-android-a-beautiful-dynamic-scrapbook-a-closer-look-at-material-design/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Pinterest 徵 Android 工程師",
+      "summary": "我們正在尋找 Android 工程師，一起打造市面上最出色的 Android App 之一。希望你有推出優質 App 的經驗，也熱愛為行動裝置撰寫高效能程式碼。這是位於美國加州舊金山的全職職缺。",
+      "url": "http://about.pinterest.com/en/careers/android-software-engineer_3879",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Ustwo 徵 Android 開發者",
+      "summary": "Ustwo 正在尋找技術出色且充滿熱情的 Android 開發者，為客戶與自有品牌打造突破性的產品與服務。你可以在優秀的跨領域團隊中發揮個人特色，做出有實質價值的成果。",
+      "url": "http://ustwo.com/vacancy/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Truecaller 是全球成長最快的 App 公司之一，正在尋找認同團隊熱情與價值觀的 Android 開發者。希望你有打造技術穩定、使用者體驗出色的 App 經驗。詳情請見官網！",
+      "url": "http://www.truecaller.com/careers",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "romainguy/google-io-2014",
+      "summary": "Romain Guy 分享範例 App「Material Witness」，示範 Android L Preview SDK 新增的 Material Design API，包括自訂主題色彩、動態調色盤、圓形揭露動畫與 Activity 轉場。",
+      "url": "https://github.com/romainguy/google-io-2014",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "daimajia/AnimationEasingFunctions",
+      "summary": "Android 動畫緩動函式，讓動作更逼真！",
+      "url": "https://github.com/daimajia/AnimationEasingFunctions",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "有興趣的話，這段 Gist 可以幫你做出簡單的……",
+      "summary": "Gabriele Mariotti 分享一段 Gist，示範如何在 Android-L 上製作具有陰影、漣漪效果與輪廓的簡易 Floating Action Button。",
+      "url": "https://plus.google.com/+GabrieleMariotti/posts/BZtP7JYVVxH",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "用遊戲入門 Rx：線上講座開放報名",
+      "summary": "炎炎夏日配一杯冰飲，或在寒冬夜裡捧杯熱飲，還有什麼比一邊寫平台遊戲、一邊學 Rx 更愜意？歡迎報名 7 月 18 日星期五的線上講座。",
+      "url": "http://info.jetbrains.com/IDEA-Webinar-July2014-registration.html",
+      "sponsored": false
+    }
+  ]
+}

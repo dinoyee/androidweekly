@@ -1,0 +1,224 @@
+{
+  "number": 402,
+  "date": "2020-02-23",
+  "href": "/issues/issue-402",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kdoc for Android libraries using Dokka",
+      "summary": "A great way to make your library easier to use it to generate code documentation for its public interface. Jeroen Mols covers some challenges in configuring Dokka and explain some neat tricks to improve your documentation.",
+      "url": "https://jeroenmols.com/blog/2020/02/19/dokka-code-documentation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow Assert Delight",
+      "summary": "Mohit found a nice pattern used in the SQL Delight library for Flow assertions. In this article, he describes how this pattern works.",
+      "url": "https://medium.com/@heyitsmohit/kotlin-flow-assert-ff45465c01c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Receive better bug reports with Shake",
+      "summary": "Shake is a lightweight SDK that offers a plug ’n’ play bug reporting experience. Integrate with your native Android app and receive a testers activity history, network logs, device data & attached files out-of-the-box with each bug report. Sign up for free today.",
+      "url": "https://www.shakebugs.com/?utm_source=AndroidWeekly&utm_medium=email&utm_campaign=february_feature",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Generate Kotlin Docs using Dokka",
+      "summary": "Have you ever generated Kotlin docs (Kdocs) for your library/project? Stavro Xhardha demonstrates how to do this.",
+      "url": "https://www.coroutinedispatcher.com/2020/02/generate-kotlin-docs-using-dokka.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bitrise - CI / CD for your Android apps",
+      "summary": "From Android-specific solutions to full cross-platform support, we are here to streamline your Android development process through one, easy-to-use platform. Connect your repo and let us handle building, testing, and deployment for you. Sign up for a free trial!",
+      "url": "https://www.bitrise.io/features/android-features/?utm_source=sponsorship_newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweekly23022020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Encrypted shared preferences",
+      "summary": "Bevan Steele describes how to encrypt shared preferences using a relatively new Jetpack library that offers easy-to-use access to encryption-related functions for Android developers.",
+      "url": "https://www.rockandnull.com/encrypted-shared-preferences/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Uploading an app bundle to Google Play Internal App Sharing",
+      "summary": "Previously, Jake Lee showed how to generate app bundles on your CI server. The next step is to send them to Google Play Internal App Sharing!",
+      "url": "https://blog.jakelee.co.uk/uploading-an-app-bundle-to-google-play-internal-app-sharing-from-travis-ci/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Android Emulator SIM card",
+      "summary": "Nowadays the emulator is much faster with better performance and with easy settings option, except when it comes to SIM card settings. Filipe Batista shares some tips when working with them.",
+      "url": "https://proandroiddev.com/mastering-android-emulator-sim-card-a1a7ef5ee53d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Overview Guide To Tensorflow 2.x with Examples - NintyZeros",
+      "summary": "In this blog post, Venkat goes over the basics for TensorFlow 2.x. This can be used as getting started guide to learn and understand it.",
+      "url": "https://www.nintyzeros.com/2020/02/tensorflow-2x-tutorial-beginner-with-example.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Jetpack Compose: Modal Drawer Layout",
+      "summary": "Previously Joe Birch showed how to add a top app bar, and now takes a look at creating the navigation drawer itself using Jetpack Compose.",
+      "url": "https://joebirch.co/2020/02/19/exploring-jetpack-compose-modal-drawer-layout/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating to Kotlin—what to look out for",
+      "summary": "John Butterworth and his team have been gradually moving their Android app codebase over to Kotlin from Java. There are some tools to help developers, but there are a number of pitfalls to be aware of when it comes to the converter and the interoperability between the languages.",
+      "url": "https://engineering.autotrader.co.uk/2020/02/21/migrating-to-kotlin-what-to-look-out-for.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Returning Data to Previous Screens in Android Applications",
+      "summary": "In some cases, you need to navigate back from the “next” screen to the “previous” one and return some kind of data to it. Vasiliy Zukanov describes several approaches that you can use in your Android application to return data to previous screens.",
+      "url": "https://www.techyourchance.com/returning-data-to-previous-screens-in-android-applications/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring the Android 11 Developer Preview: Permission Changes",
+      "summary": "With the announcement of Android 11 Dev Preview, Joe Birch shows some changes to how the system operates when it comes to permissions and how this will affect applications.",
+      "url": "https://joebirch.co/2020/02/21/exploring-the-android-11-developer-preview-permission-changes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Location",
+      "summary": "An exploration by Mark Allison of how determining location is getting more complex and some things that we should be giving consideration to.",
+      "url": "https://blog.stylingandroid.com/location/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Is Your Kotlin Code Really Obfuscated?",
+      "summary": "Idan Atsmon shows how compiled and obfuscated Kotlin code might be leaking information about your implementation, and how you can clean it up.",
+      "url": "https://proandroiddev.com/is-your-kotlin-code-really-obfuscated-a36abf033dde",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "An efficient way to use Uniflow",
+      "summary": "This article by Marcin Chrapowicz is about how you can use uniflow, what is the benefit of using this library and how easy it is to use it.",
+      "url": "https://medium.com/@marcin.chrapowicz/an-efficient-way-to-use-uniflow-2b41a9785a05",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Dependency Injection Showdown",
+      "summary": "Choosing a dependency framework for your Android app is a big decision. Mark Ng compares 4 popular frameworks: Dagger, Koin, Kodein, and Toothpick.",
+      "url": "https://proandroiddev.com/a-dependency-injection-showdown-213339c76515",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin: fun with “in”",
+      "summary": "One of the tools in Kotlin that allows us to achieve greater determinism is the language’s 'when' expression. Patrick Cousins shows how this can be quite powerful when paired with the 'in' keyword (and associated 'contains' operator).",
+      "url": "https://proandroiddev.com/kotlin-fun-with-in-8a425704b635",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cheatsheet about Dagger",
+      "summary": "Manuel Vivo shares a series of cheat sheets about how Dagger subcomponents and component dependencies work under the hood.",
+      "url": "https://twitter.com/manuelvicnt/status/1229829658855821312",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Implementing Motion",
+      "summary": "Jonas Naimark introduces Material Design’s new motion system and transition patterns.",
+      "url": "https://medium.com/google-design/implementing-motion-9f2839002016",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer (Java/Kotlin)",
+      "summary": "We're looking for an Android Engineer (Java/Kotlin) in Berlin who will join our international tech team as soon as possible in creating one of the fastest growing companies in the heating market.",
+      "url": "https://www.thermondo.de/unternehmen/jobs/berlin-zentrale/position/105585/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Intermediate Android Developer",
+      "summary": "Dr. Bill saves time for Canadian doctors by making medical billing delightful (OK... at least suck less). Join us as we accelerate our growth to dominate medical billing in Canada!",
+      "url": "https://www.dr-bill.ca/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SSCustomEditTextOutLineBorde",
+      "summary": "CustomEditTextOulinedBorder is a small kotlin library for android to support outlined (stroked) text in EditText widgets same as Material Design Outlined Box but without Floating Label.",
+      "url": "https://github.com/simformsolutions/SSCustomEditTextOutLineBorder",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "shimo",
+      "summary": "Shimo is an adapter for Moshi which randomizes the order of keys when serializing and deserializing",
+      "url": "https://github.com/JakeWharton/shimo/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Native Dependencies in Android Studio 4.0",
+      "summary": "With version 4.0 of the Android Gradle Plugin, Google has addressed adding support for distributing and exposing native libraries through the same mechanism that you do for Java libraries: Android AARs.",
+      "url": "https://android-developers.googleblog.com/2020/02/native-dependencies-in-android-studio-40.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "LottieFiles for After Effects",
+      "summary": "Supercharge your Lottie workflow with the LottieFiles for Adobe After Effects",
+      "url": "https://lottiefiles.com/plugins/after-effects",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The first Developer Preview of Android 11",
+      "summary": "Google's releasing the first Developer Preview of Android 11, and building on a strong feedback cycle last year, they’re making this year’s preview available to you earlier than ever.",
+      "url": "https://android-developers.googleblog.com/2020/02/Android-11-developer-preview.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing the Firebase Crashlytics SDK Beta!",
+      "summary": "With the Firebase Crashlytics SDK, you can remove all Fabric dependencies, such as references to Fabric’s APIs in your code, giving you a much cleaner codebase",
+      "url": "https://firebase.googleblog.com/2020/02/announcing-firebase-crashlytics-sdk-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "SQL-like joins in Cloud Firestore Part 1",
+      "summary": "Use the power of Cloud Functions to create SQL-like joins in our Cloud Firestore-powered app.",
+      "url": "https://www.youtube.com/watch?v=G04w_k3TPTs&feature=emb_title",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The 2038 Problem",
+      "summary": "We’ve all heard of the Y2K problem, but there’s also a similar coming up this 2038 for us programmers. In this episode Donn & Kaushik dive into the 2038 problem.",
+      "url": "https://fragmentedpodcast.com/episodes/189/",
+      "sponsored": false
+    }
+  ]
+}

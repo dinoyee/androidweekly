@@ -1,0 +1,189 @@
+{
+  "number": 394,
+  "date": "2019-12-29",
+  "href": "/issues/issue-394",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose 的修飾子",
+      "summary": "Joe Birch 在系列文章中逐一介紹 Jetpack Compose 的元件，探討如何在應用程式中運用各個元件。這次聚焦於修飾子。",
+      "url": "https://joebirch.co/2019/12/26/exploring-jetpack-compose-modifiers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Compose 和 SwiftUI 的極簡 Kotlin Multiplatform 專案",
+      "summary": "John O'Reilly 分享一個更精簡的 Kotlin Multiplatform 專案，同時支援 Android 和 iOS。",
+      "url": "https://johnoreilly.dev/posts/minimal-kotlin-platform-compose-swiftui/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發的七宗罪（其實有 10 宗）",
+      "summary": "Gabor Varadi 列舉開發者常在無意間犯下的幾種錯誤，這些錯誤可能讓應用程式無法正常運作。",
+      "url": "https://proandroiddev.com/the-seven-actually-10-cardinal-sins-of-android-development-491d2f64c8e0?",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Flow 是怎麼回事？",
+      "summary": "Project Reactor 和 RxJava 是兩個熱門的反應式程式設計函式庫，可用來處理非同步資料串流。Shelby Cohen 探討如何用 Kotlin 新推出的 Flow 取代這些函式庫，或將兩者搭配使用。",
+      "url": "https://medium.com/@shelbyc0hen/what-the-flow-c707da1c3903",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 寫腳本",
+      "summary": "Kotlin 也能用來撰寫簡潔優雅的腳本！Daniele Bonaldo 示範如何運用這項功能。",
+      "url": "https://www.danielebonaldo.com/kotlin-script/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Dialogflow Session Entities 提升 Action 品質",
+      "summary": "Nick Felker 說明如何使用 Dialogflow 的進階功能 Session Entities，改善使用者的對話體驗。",
+      "url": "https://medium.com/google-developers/using-dialogflow-session-entities-to-improve-the-quality-of-your-action-af43000f7fa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Travis 或其他 CI 伺服器建置 app bundle 和 APK",
+      "summary": "Jake Lee 正將一款大型應用程式從 APK 逐步遷移到 app bundle。為了相容於既有流程，他同時產出兩種格式。本文詳述做法，方便你在 Travis 或其他 CI 環境中實作。",
+      "url": "https://blog.jakelee.co.uk/creating-an-app-bundle-and-apk-on-travis-ci-server/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "函式庫要多穩定才夠？",
+      "summary": "Nate Ebel 回答兩個問題：如何追蹤函式庫的重要更新？函式庫要穩定到什麼程度，才值得在正式上線的應用程式中採用？",
+      "url": "https://goobar.io/2019/12/23/how-stable-is-stable-enough-should-you-use-non-stable-library-versions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用下標統一清單存取方式",
+      "summary": "Rahul Chowdhury 說明如何透過運算子多載，讓自訂資料模型也能像清單一樣用下標存取。",
+      "url": "https://okkotlin.com/subscripts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "動起來的向量圖",
+      "summary": "AnimatedVectorDrawable 和 MotionLayout 都是好用的動畫工具，搭配使用卻不容易。Mark Allison 解釋原因，並分享讓兩者協同運作的技巧。",
+      "url": "https://blog.stylingandroid.com/motion-vectors/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的技術部落格寫作指南",
+      "summary": "想寫技術部落格，卻不知從何下筆？Pamela Hill 分享入門訣竅，帶你從新手成長為成功的作者。",
+      "url": "https://android.jlelse.eu/an-android-developers-guide-to-tech-blogging-a58484bd9648?",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2020 年 Android 啟動畫面指南",
+      "summary": "Wajahat Karim 從新角度探討如何以 Kotlin 搭配 Coroutines 實作 Android 啟動畫面。",
+      "url": "https://android.jlelse.eu/revisited-a-guide-on-splash-screen-in-android-in-2020-bbcd4bb1ce42",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scabbard 簡介：輕鬆繪製 Dagger 2 相依關係圖",
+      "summary": "想看清楚複雜 Android 應用程式中的類別階層嗎？不妨試試 scabbard，用它來對付那些包辦一切的上帝類別。",
+      "url": "https://arunkumar.dev/introducing-scabbard-a-tool-to-visualize-dagger-2-dependency-graphs/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Peloton 資深 Android 工程師",
+      "summary": "Peloton 結合科技與設計，讓全球數百萬個家庭在家就能享受健身教室般的體驗。我們持續創新，讓會員在健身時也能彼此交流。團隊匯聚富有創意的人才，正快速成長，現正招募具 Kotlin 開發經驗的資深 Android 工程師。",
+      "url": "https://grnh.se/53a75c3a1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "徵求資深工程師與團隊承接開發專案",
+      "summary": "LumaTouch 正尋找優秀的資深工程師或團隊，合作開發展示原型，驗證能否將業界領先的 iOS 專業行動影片剪輯工具 LumaFusion 移植到 Android 和 ChromeOS。若驗證成功，將展開更大規模的開發專案。",
+      "url": "https://luma-touch.com/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Big Nerd Ranch 的 Android 開發者職缺",
+      "summary": "Big Nerd Ranch 專為客戶開發能帶動業務成長的行動應用程式，也培訓開發者，並撰寫暢銷的 Big Nerd Ranch Guides 系列。我們正在招募 Android 工程師。進一步認識我們：https://www.bignerdranch.com/about-us/careers/",
+      "url": "https://bignerdranch.applytojob.com/apply/C1gTxdevJb/Android-Developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（Java/Kotlin）",
+      "summary": "我們開發的企業級 Android 用戶端會連接後端服務，供遍布德國各地的員工使用，是能源業務數位化的關鍵。",
+      "url": "https://www.thermondo.de/unternehmen/jobs/berlin-zentrale/position/105585/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "backtrack",
+      "summary": "為 Jetpack Compose 提供返回堆疊功能，並處理返回鍵操作。",
+      "url": "https://github.com/zsoltk/backtrack",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PeopleInSpace",
+      "summary": "使用 Jetpack Compose 和 SwiftUI 的極簡 Kotlin Multiplatform 專案。",
+      "url": "https://github.com/joreilly/PeopleInSpace",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "rxbilling",
+      "summary": "為 Google Play Billing 提供 RxJava 綁定 API。",
+      "url": "https://github.com/prcaen/rxbilling",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Cookie Store",
+      "summary": "為 Android 上的 HttpURLConnection 和 OkHttp 提供記憶體內與持久化的 Cookie 儲存方式，並附有擴充功能，方便在 Android WebView 中同步 Cookie。",
+      "url": "https://github.com/gotev/android-cookie-store",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從架構設計著手做測試",
+      "summary": "Hannes Dorfmann 和 Kostiantyn Tarasenko 說明 MVI 等優先考量測試的架構，如何幫助開發者撰寫及維護高效率的測試。",
+      "url": "https://www.youtube.com/watch?v=Z346ws2KoC0&list=PLb1A91j1236ouvVdut49m9ErJfwYta4hm&index=3&t=0s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "寫程式時的冒牌者症候群",
+      "summary": "這段影片探討寫程式與開發軟體時的冒牌者症候群，說明它是什麼、為何如此普遍，以及如何因應。",
+      "url": "https://www.youtube.com/watch?v=gPDk7_l_7WE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Babylon Health 的應用程式是怎麼做的？",
+      "summary": "Hannes 與 Sakis Kaliakoudas 聊 Babylon Health 如何開發自家的應用程式。",
+      "url": "https://thecontext.github.io/website/episodes/29-how-its-made-babylon-health/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "深入 Kotlin Coroutines API",
+      "summary": "Filip Babić 介紹 Kotlin Coroutines API 的大部分功能，著重說明各元件如何運作、背後採用哪些原理與構成要素，以及如何在程式碼中運用 Coroutines。",
+      "url": "https://www.youtube.com/watch?v=EYPP2CrVNr0&list=PLb1A91j1236ouvVdut49m9ErJfwYta4hm&index=23",
+      "sponsored": false
+    }
+  ]
+}

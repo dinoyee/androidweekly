@@ -1,0 +1,98 @@
+{
+  "number": 72,
+  "date": "2013-10-12",
+  "href": "/issues/issue-72",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play Games 推出開發者新功能",
+      "summary": "Google 為 Google Play Games 推出三項新功能：透過 Game services statistics 掌握玩家在遊戲中的行為，利用 Game services alerts 更有效地管理遊戲功能，並將 Cloud Save 儲存空間加倍，在 Google 雲端儲存更多遊戲資料。",
+      "url": "http://android-developers.blogspot.com/2013/10/new-developer-features-in-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 新版 Gradle 建置系統實例",
+      "summary": "應讀者詢問，Cyril Mottier 說明如何使用新版 Gradle 建置系統，從同一套程式碼建置 AVélib 與 AVélov。",
+      "url": "https://plus.google.com/118417777153109946393/posts/Dk65EACXqsh",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "給忙碌開發者的 Android 入門課",
+      "summary": "想開始開發 Android 應用程式，卻抽不出時間，或不知道從何著手？Dino Esposito 與 Tuts+ Premium 合作推出免費課程，用 12 堂課帶你入門。",
+      "url": "https://tutsplus.com/course/android-for-the-busy-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 使用技巧",
+      "summary": "Jake Wharton 分享兩個可用於 Gradle 建置指令稿的便利函式。",
+      "url": "https://plus.google.com/108284392618554783657/posts/6f5TcVPRZij",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "簡報：從基礎做起的資安實務",
+      "summary": "上週 Quartz 的 Android 系統安全報導提到一場演講，這是 Google 提供的演講投影片。",
+      "url": "https://docs.google.com/presentation/d/1YDYUrD22Xq12nKkhBfwoJBfw2Q-OReMr0BrDfHyfyPw/edit?usp=docslist_api",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者專訪：Jörg Winterstein",
+      "summary": "Bartek 帶來系列專訪的新一篇，這次的主角是 Jörg Winterstein，一位有著有趣故事的成功獨立開發者。",
+      "url": "http://androiddreamrevised.blogspot.com/2013/10/android-developer-interview-jorg.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用硬體縮放器提升效能與效率",
+      "summary": "想改善高效能需求 3D 遊戲的表現，可以善用硬體縮放器。目前市面上幾乎所有 Android 裝置都具備這項功能。",
+      "url": "http://android-developers.blogspot.com/2013/09/using-hardware-scaler-for-performance.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發資源",
+      "summary": "Sharif Ahmed 整理了 Android 開發者必知的實用資源，尤其值得剛入門的開發者參考。",
+      "url": "http://pragmaticsharif.wordpress.com/2013/10/06/android-resources/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Google Maps Android PSD V2",
+      "summary": "一年前，Cyril Mottier 分享了一批圖像素材，協助開發者與設計師製作風格與其他 Android 地圖介面一致的應用程式。如今他已更新素材，配合 Google Maps v2 的設計。",
+      "url": "http://cyrilmottier.com/2013/09/26/google-maps-android-psd-v2/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Appcelerate（2013 年 11 月 14 日，舊金山）",
+      "summary": "全球熱門應用程式公司的執行長將齊聚一堂，分享成功祕訣及對行動應用程式產業現況的看法。講者包括 Pandora、Glu、HotelTonight、Poshmark、theScore、Sidecar、Google、GetGlue、Shazam 等公司的高階主管。點此預訂 2013 年大會手冊，搶先取得完整議程及主題演講者的最新消息。使用折扣碼「2439AW」，可享現價再折 $100。",
+      "url": "http://www.openmobilemedia.com/san-francisco/conference-event-brochure.php?utm_source=Android%2Bweekly&utm_medium=Event%2Blisting&utm_campaign=2439",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Empty Layout",
+      "summary": "Android Empty Layout 是一個函式庫，可在清單檢視沒有項目時，依狀態顯示不同版面，分別呈現載入中、沒有項目可顯示，或載入失敗。",
+      "url": "https://github.com/alamkanak/Android-Empty-Layout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Progress Button",
+      "summary": "ProgressButton 是個輕量的自訂進度指示元件。預設實作提供 Android 設計網站展示的圖釘進度按鈕，可用不同外觀區分暫時下載與永久保留的內容。",
+      "url": "http://f2prateek.com/progressbutton/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Robolectric 2.2",
+      "summary": "Robolectric 測試框架已更新至 v2.2，帶來多項實用改進。",
+      "url": "http://robolectric.org/release-notes",
+      "sponsored": false
+    }
+  ]
+}

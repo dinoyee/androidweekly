@@ -1,0 +1,245 @@
+{
+  "number": 431,
+  "date": "2020-09-13",
+  "href": "/issues/issue-431",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Fastlane 發行 Android 建置版本",
+      "summary": "Nikola Curilović 介紹如何用開源工具 Fastlane，透過 Google Play Store 的 Internal App Sharing 和 Firebase App Distribution 發行建置版本。",
+      "url": "https://martian.ventures/mantra/insights/distributing-android-builds-with-fastlane",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 NetworkBoundResource 支援離線模式",
+      "summary": "NetworkBoundResource 能從本機快取或網路載入資源，但原本無法離線運作。Pamela Hill 修改了它，讓它也能處理這個常見情境。",
+      "url": "https://android.jlelse.eu/making-android-jetpacks-networkboundresource-work-in-offline-mode-fd06ef545ec1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "多語應用程式開發的新做法",
+      "summary": "用 Gradle 外掛程式或 CLI 自動完成應用程式在地化。Localazy 能免費讓你的應用程式支援 80 種語言，深受全球重視效率的開發者信賴。",
+      "url": "https://localazy.com/android?utm_source=AndroidWeekly&utm_medium=Email&utm_campaign=Q3generalplan_Email_AndroidWeekly_COLD&utm_content=MTUTIE_6221065833002315",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 實作清單分頁",
+      "summary": "Damian Petla 分享如何用 Jetpack Compose 為清單加入分頁功能。",
+      "url": "https://medium.com/schibsted-tech-polska/list-pagination-with-jetpack-compose-6c25da053858",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Stream 在幾小時內部署 Android 聊天功能",
+      "summary": "Stream 的 Android Java 與 Kotlin 聊天 SDK 簡單易用，開發即時聊天功能只需幾小時，無須耗上數月。立即免費試用 Stream 的聊天 API 和 SDK 元件，了解它如何為超過 5 億名終端使用者提供動態消息與聊天服務。",
+      "url": "https://getstream.io/tutorials/android-chat/?utm_campaign=android_weekly&utm_medium=promoted_newsletter&utm_source=androidweekly_promoted#java",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓應用程式符合最新隱私權最佳實務",
+      "summary": "Fred Chung 介紹 4 項最佳實務，幫助你因應未來變動，並規劃相容性測試案例。",
+      "url": "https://medium.com/androiddevelopers/adapt-your-app-for-the-latest-privacy-best-practices-d7469a547314",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 1.4.0 發布 KMP 函式庫",
+      "summary": "Christopher Keenan 說明如何將 Kotlin 1.4.0 跨平台函式庫發布到 Bintray。",
+      "url": "https://chrynan.codes/publishing-kmp-libraries-in-kotlin-1-4-0/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將支援 Instant 的應用程式升級為 App Bundles 遇到的難題",
+      "summary": "Menno Vogel 說明從 Instant Apps 升級到 Android App Bundles 的過程。",
+      "url": "https://medium.com/nos-digital/the-struggles-of-upgrading-our-instant-enabled-app-to-android-app-bundles-6464c7914a1e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Playground",
+      "summary": "Jetpack Compose 範例程式碼與教學集錦。",
+      "url": "https://foso.github.io/Jetpack-Compose-Playground/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "善用委派，別重造輪子！",
+      "summary": "Denis Crăciunescu 示範 Kotlin 如何透過 by 關鍵字與委派屬性，原生支援委派模式。",
+      "url": "https://proandroiddev.com/dont-reinvent-the-wheel-delegate-it-eac132f2aa64",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 建立第一個 Kotlin 跨平台行動應用程式",
+      "summary": "用 Kotlin 撰寫簡單的 Hello World 應用程式，讓同一份程式碼在 Android 和 iOS 上執行。",
+      "url": "https://medium.com/@wise4rmgodadmob/create-your-first-kotlin-multiplatform-mobile-application-in-android-studio-e79b855a030b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 算繪 Markdown",
+      "summary": "現有函式庫已能將 Markdown 內容轉為 Android 傳統的文字 Span 和 View。Erik Hellman 探討如何用 Jetpack Compose 算繪 Markdown。",
+      "url": "https://www.hellsoft.se/rendering-markdown-with-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 建置最佳化之路",
+      "summary": "Tuan Kiet 示範如何將建置時間從 5 分鐘縮短到 15 秒。",
+      "url": "https://proandroiddev.com/android-build-and-the-journey-to-the-end-game-55c9766325c5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Hilt 入門依賴注入",
+      "summary": "Catalin Ghita 教你如何在 Android 專案中設定 Hilt。",
+      "url": "https://codingtroops.com/android/basic-dependency-injection-with-hilt/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger.Hilt 極短教學",
+      "summary": "沒時間讀完整份文件？Lukas Vyletel 用極短篇幅介紹 Dagger.Hilt 的用法。",
+      "url": "https://medium.com/@vyletel/dagger-hilt-tldr-aa4fa361bf84",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DataStore Preferences 與 SharedPreferences 遷移",
+      "summary": "Bevan Steele 介紹 Android Jetpack 中可取代 SharedPreferences 的方案。",
+      "url": "https://www.rockandnull.com/jetpack-datastore/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose 的 padding 修飾子",
+      "summary": "組合多個可組合函式時，有時需要在元件的尺寸限制中加入額外間距。Joe Birch 示範如何用 padding 修飾子做到這點。",
+      "url": "http://joebirch.co/android/exporing-jetpack-compose-padding-modifier/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DataStore 基礎入門",
+      "summary": "Mark Allison 探討可取代 SharedPreferences 的全新 Jetpack 函式庫 DataStore。",
+      "url": "https://blog.stylingandroid.com/datastore-basics/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 TensorFlow Lite 製作卡通化工具",
+      "summary": "這篇教學從頭示範如何將 TensorFlow 模型轉為 TensorFlow Lite（TFLite）格式，再部署到 Android 應用程式，將相機拍下的影像轉成卡通風格。",
+      "url": "https://blog.tensorflow.org/2020/09/how-to-create-cartoonizer-with-tf-lite.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 動畫教學",
+      "summary": "跟著 Andres Torres 用 Jetpack Compose Animations 製作漂亮的動畫，並認識讓動畫製作更簡單的 API。",
+      "url": "https://www.raywenderlich.com/13282144-jetpack-compose-animations-tutorial-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 與 Arrow 進行函數式程式設計",
+      "summary": "Massimo Carli 示範如何運用代數運算，更深入理解 Kotlin 與 Arrow 中的類別結構、型別類別與串列等函數式程式設計概念。",
+      "url": "https://www.raywenderlich.com/11593767-functional-programming-with-kotlin-and-arrow-algebraic-data-types",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Krate 改善 SharedPreferences 使用體驗",
+      "summary": "Márton Braun 介紹 Krate，這款以委派屬性實作的包裝函式庫，讓你能輕鬆將值存入 SharedPreferences。",
+      "url": "https://zsmb.co/krate-a-better-sharedpreferences-experience/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "為 UI 設計選用 Fluent System Icons",
+      "summary": "Fluent System 風格圖示提供 Microsoft 風格的標準與填滿款式，可用於設計專案。只要在完成的作品或網頁上附連結標示來源 Icons8，即可免費使用。免費圖示有尺寸與格式限制。",
+      "url": "https://icons8.com/l/fluent-system/?ref=producthunt",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "現在正是打造現場活動應用程式的好時機，讓使用者輕鬆找到並參加活動。我們的平台支援多項功能，力求提供最方便的現場活動體驗，而 Android 應用程式正是達成目標的關鍵。",
+      "url": "https://grnh.se/8e075cf31us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Big Nerd Ranch 的 Android 工程師",
+      "summary": "Big Nerd Ranch 專為客戶開發協助業務成長的行動應用程式，也培訓開發者，並撰寫暢銷的 Big Nerd Ranch Guides。我們正在招募 Android 工程師。職缺詳情請見 https://www.bignerdranch.com/about-us/careers/",
+      "url": "https://bignerdranch.applytojob.com/apply/7F7KvYn0Mg/Android-Developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "BlurImageSwitcher",
+      "summary": "BlurImageSwitcher 是輕量級 ImageSwitcher 函式庫，可用模糊動畫切換圖片。",
+      "url": "https://github.com/Chrisvin/BlurImageSwitcher",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LiquidSwipe",
+      "summary": "LiquidSwipe 是一款 ViewPager 函式庫，可用來設計吸引人的新手引導畫面。",
+      "url": "https://github.com/Chrisvin/LiquidSwipe",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ConcentricOnboarding",
+      "summary": "ConcentricOnboarding 是一款 ViewPager 函式庫，可用來設計吸引人的新手引導畫面。",
+      "url": "https://github.com/Chrisvin/ConcentricOnboarding",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cryptoguard",
+      "summary": "用於找出 Java 與 Android 程式中密碼學誤用問題的程式分析工具。",
+      "url": "https://github.com/CryptoGuardOSS/cryptoguard",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "crylogger",
+      "summary": "動態偵測 Android 與 Java 應用程式中的密碼學誤用問題。",
+      "url": "https://github.com/lucapiccolboni/crylogger",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Analytics 推出手動追蹤畫面瀏覽事件的新 API",
+      "summary": "最新版 Google Analytics for Firebase SDK 已支援在 Android 和 iOS 上手動記錄 screen_view 事件。",
+      "url": "https://firebase.googleblog.com/2020/08/google-analytics-manual-screen-view.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "學者在 306 款熱門 Android 應用程式中發現密碼學錯誤，至今無一修補",
+      "summary": "Columbia University 的研究團隊開發了自訂工具，可動態分析 Android 應用程式，檢查其密碼學程式碼是否使用不當。",
+      "url": "https://www.zdnet.com/google-amp/article/academics-find-crypto-bugs-in-306-popular-android-apps-none-get-patched/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Sean McQuillan 聊 Alpha 版 Jetpack Compose",
+      "summary": "Sean 深入介紹 Compose 是什麼、它如何誕生、有哪些元件，以及適合搭配哪些架構。最後他回答了一個重要問題：Compose 是否已適合用於正式環境？",
+      "url": "https://anchor.fm/talkingwithapples/episodes/Talking-Jetpack-Compose-in-Alpha-with-Sean-McQuillan-ejbqi8",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "number": 656,
+  "date": "2025-01-05",
+  "href": "/issues/issue-656",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "受夠行動 App 一再閃退了嗎？",
+      "summary": "Simon Grimm 示範如何減少猜測、修正閃退問題。參加 Sentry 工作坊，掌握 Android App 除錯的實用工具與最佳實務。",
+      "url": "https://sentry.io/resources/smarter-tools-and-best-practices-for-mobile-debugging-workshop/?utm_source=androidweekly&utm_medium=paid-community&utm_campaign=mobile-fy25q4-mobiledebuggingworkshop&utm_content=static-ad-headshots-rsvp",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Model Mapper：行動 App 不可或缺的元件",
+      "summary": "Nathan Kayumba 介紹 Model Mapper，說明這項工具如何協助組織資料、簡化資料處理。",
+      "url": "https://nathan79c.hashnode.dev/the-model-mapper-an-essential-component-for-your-mobile-applications",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 ViewModel 的內部運作",
+      "summary": "Jaewoong Eum 深入探討 ViewModel 的內部實作，解析其運作原理。",
+      "url": "https://proandroiddev.com/exploring-viewmodel-internals-4ca414b4080b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體接觸全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Android 專案遷移至 Compose Multiplatform",
+      "summary": "Abhiraj Khare 示範如何將 Android App 的程式碼遷移至 Compose Multiplatform，以支援 iOS、Android 和桌面平台。",
+      "url": "https://proandroiddev.com/migrate-your-android-project-to-compose-multiplatform-project-0708897caea3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2025 年該選哪種本機資料庫？",
+      "summary": "Tosin Onikute 分析各種選項並提供建議，幫你為新專案挑選最合適的本機資料庫。",
+      "url": "https://proandroiddev.com/which-local-database-should-you-choose-in-2025-comparing-realm-sqldelight-and-room-4221b354c899",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose Multiplatform 中使用 Koin",
+      "summary": "Ignacio Carrión 透過範例，逐步說明如何在 Compose Multiplatform App 中用 Koin 設定相依性注入。",
+      "url": "https://carrion.dev/en/posts/koin-cmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Multiplatform：下一款 App 可直接套用的範本",
+      "summary": "David Guerrero 提供 Compose Multiplatform 範本，讓開發者更容易建立多平台 App。",
+      "url": "https://davidguerrerod.medium.com/compose-multiplatform-a-ready-made-template-for-your-next-app-7c76cb746041",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 中可展開的文字",
+      "summary": "Manpreet Kunnath 用 Jetpack Compose 製作可切換「顯示更多」與「顯示較少」的文字元件。",
+      "url": "https://manpreet.fyi/posts/expandable_text/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play 商店如何支援分階段發布 App",
+      "summary": "Saud Khan 介紹 Google Play 提供的多種 App 發布管道，以及各管道的限制與要求。",
+      "url": "https://bidyut.medium.com/how-google-play-store-support-progressive-app-roll-out-1ee7e60743db",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposableMemes",
+      "summary": "用來製作理想迷因圖的 Compose Multiplatform App。",
+      "url": "https://github.com/mvk059/ComposableMemes",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ADBguiKMM",
+      "summary": "這款用於執行 ADB 指令的現代化 Kotlin Multiplatform 桌面用戶端，以原有的 Python adbGUI 專案為基礎重新設計。",
+      "url": "https://github.com/sunwicked/ADBguiKMM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何參與開放原始碼軟體（OSS）專案",
+      "summary": "Jov Mit 逐步說明如何為開放原始碼專案做出貢獻。",
+      "url": "https://www.youtube.com/watch?v=Yq0t8dR6Sjw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何錄製任何 Android App 的畫面",
+      "summary": "Philipp Lackner 示範如何錄製 Android 裝置畫面，並將錄影以 MP4 格式存入使用者的相簿。",
+      "url": "https://www.youtube.com/watch?v=IvA2eCOL-j4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "守衛條件與模式守衛：TypeAlias Show 精華片段",
+      "summary": "Dave Leeds 介紹 Kotlin 2.1 新增的模式守衛預覽功能。",
+      "url": "https://www.youtube.com/watch?v=_ehHXi7iElA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 實作型別安全的深層連結導覽",
+      "summary": "Daniel Atitienei 製作一款簡單的 App，可透過深層連結開啟指定 ID 的商品頁面。",
+      "url": "https://www.youtube.com/watch?v=s0fcvoZOC4s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin User Group 10 月行動開發聚會",
+      "summary": "Cyprus Kotlin User Group 10 月聚會的演講播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLsZTdNlEdZMb1dNPRF_HM3usrHeWnwqvq",
+      "sponsored": false
+    }
+  ]
+}

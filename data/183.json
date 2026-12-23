@@ -1,0 +1,203 @@
+{
+  "number": 183,
+  "date": "2015-12-13",
+  "href": "/issues/issue-183",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "實作 Android Marshmallow 的 Direct Share",
+      "summary": "Direct Share 是 Android Marshmallow 的新功能，讓使用者能直接將內容分享給其他應用程式中的指定對象，例如聯絡人。",
+      "url": "https://www.bignerdranch.com/blog/implementing-android-marshmallow-direct-share/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發文化宣言 #qualitymatters",
+      "summary": "Artem Zin 以充滿熱情的文章，暢談 Android 開發中與品質有關的大小事。",
+      "url": "http://artemzin.com/blog/android-development-culture-the-document-qualitymatters/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上認識 Truth",
+      "summary": "Truth 是適合測試的斷言與命題框架，設計時考量了擴充需求。Jeremie Martinez 透過多個範例示範用法。",
+      "url": "http://jeremie-martinez.com/2015/11/05/truth-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓登入體驗更順暢",
+      "summary": "Sebastiano Poggi 介紹可用於應用程式的幾項登入功能，包括新推出的 Smart Lock。",
+      "url": "https://www.novoda.com/blog/login-experiences-that-dont-suck/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 技巧 #4：將單元測試執行事件輸出到主控台",
+      "summary": "Gradle 預設會默默執行整套單元測試，不顯示進度。這個技巧能讓 Gradle 顯示目前正在執行哪個測試。",
+      "url": "http://trickyandroid.com/gradle-tip-4-log-unit-test-execution-events-into-console/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 2.0 Preview 3 已推出",
+      "summary": "Google 已在 Canary 頻道發布 Android Studio 2.0 Preview 3。這個版本修正了大量錯誤，也有幾項值得留意的變更。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudio20preview3available",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Smart Lock 自動登入，免輸入密碼",
+      "summary": "Google 在最新版 Google Play services 中改進了 Smart Lock for Passwords API，讓新使用者更快完成註冊，也讓既有使用者更快登入。",
+      "url": "http://android-developers.blogspot.com/2015/12/one-tap-sign-up-and-automatic-sign-in.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用反應式 MVP 重構 Plaid（第 2 篇）",
+      "summary": "本系列探討如何重構 Nick Butcher 開源的 Plaid 應用程式。第 2 篇將改進上篇介紹的 MVP 架構，讓它真正以反應式運作。",
+      "url": "http://hannesdorfmann.com/android/plaid-refactored-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Android 開發",
+      "summary": "作者介紹幾個 Android 或 Java 函式庫，分享這些工具如何改變他開發 Android 應用程式的方式。",
+      "url": "https://medium.com/@theMikhail/take-command-of-android-development-9411af8cf571#.vtfrj9gkh",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用者身分（第 3 篇）",
+      "summary": "隨著裝置配備指紋辨識器等硬體，身分驗證有了更方便使用的新方式。Mark Allison 繼續探討如何在應用程式中實作這些機制。",
+      "url": "https://blog.stylingandroid.com/user-identity-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "進階 RxJava：全新的 Completable API（第 1 篇）",
+      "summary": "David Karnok 探索神祕的新類別 rx.Completable。它已標記為 @Experimental 並合併至 1.x 分支，很可能會納入 RxJava 1.1.1。",
+      "url": "http://akarnokd.blogspot.hu/2015/12/the-new-completable-api-part-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造一流的開發測試流程",
+      "summary": "Pedro Vicente Gómez Sánchez 回顧自己與 Karumi 在幾年前如何開始投入測試。這是系列首篇，後續將全面探討如何為 Android 打造一流的開發測試流程。",
+      "url": "http://blog.karumi.com/world-class-testing-development-pipeline-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "輕鬆為原生應用程式導入持續整合",
+      "summary": "厭倦了設定 Jenkins 嗎？Greenhouse 為 Android 和 iOS 應用程式提供雲端持續整合服務。只要點幾下就能啟用，每次提交程式碼都會自動建置、測試並發布應用程式。使用優惠碼「XMAS15」可免費使用一個月！",
+      "url": "http://greenhouseci.com/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "在 Google Play 提升應用程式收益與經營成效",
+      "summary": "掌握開發高品質應用程式與提升收益的技巧和最佳做法，認識能幫你增加收入的 Google Play 功能，將應用程式或遊戲事業拓展至全球。",
+      "url": "http://g.co/play/developerguide",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "來 PSPDFKit 一起打造 SDK",
+      "summary": "你熟悉 Android，卻對一般的應用程式專案提不起勁嗎？我們的 SDK 獲多家知名企業採用，剛推出的版本 2 支援編輯註解。許多應用程式都使用 PSPDFKit，也帶給我們獨特的挑戰。加入我們，一起把 SDK 做得更好！",
+      "url": "https://pspdfkit.com/jobs/#section_android",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "中／資深 Android 工程師",
+      "summary": "渴望冒險與刺激嗎？Coffee Meets Bagel 有你期待的挑戰。我們正在尋找積極投入的 Android 開發者，在這家幫助人們找到愛情、持續成長的新創公司發揮影響力。",
+      "url": "https://jobs.lever.co/coffeemeetsbagel/ea360f9d-3e3f-484c-bc06-969ad9a23079",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Composed 徵 Android 開發者",
+      "summary": "Composed 是古典音樂串流服務的先驅。我們是個小而自主的產品團隊，持續改進採用的技術。加入我們，一起決定產品的未來！",
+      "url": "https://composed.recruiterbox.com/jobs/fk0halb",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Nammu",
+      "summary": "Android M 權限輔助工具，可在背景檢查權限，並持續監控權限是否遭到撤銷。",
+      "url": "https://github.com/tajchert/Nammu",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Tracklytics",
+      "summary": "Tracklytics 透過註解整合分析工具，並以剖面導向程式設計追蹤事件與當機。它將各種分析與追蹤工具整合在一起，讓用法更簡單，也讓程式碼保持整潔。",
+      "url": "https://github.com/orhanobut/tracklytics",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxFile",
+      "summary": "提供 Rx 方法，可從 Android 上的任何 DocumentProvider（如 Drive、Dropbox、Photos）取得 File 物件及圖片或影片的縮圖。",
+      "url": "https://github.com/pavlospt/RxFile/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LondonEyeLayoutManager",
+      "summary": "搭配 RecyclerView 使用的 LayoutManager，捲動清單時會讓 View 沿著圓弧移動。",
+      "url": "https://github.com/Danylo2006/LondonEyeLayoutManager",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "scoop",
+      "summary": "Scoop 是用於開發模組化 Android 應用程式的微型框架，以 View 為基礎。",
+      "url": "https://github.com/lyft/scoop",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 2.0 Preview：Android Emulator",
+      "summary": "新版 Android Emulator 已開放試用早期預覽版，速度、效能與易用性都有提升。",
+      "url": "http://android-developers.blogspot.com/2015/12/android-studio-20-preview-android.html?linkId=19484751",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 開發 Android 應用程式",
+      "summary": "過去一年，使用 Kotlin 開發 Android 應用程式愈來愈受歡迎。Jake Wharton 將在演講中介紹 Kotlin 的進階用法與設計模式，探討如何用它們解決更大規模的 Android 開發問題。",
+      "url": "https://www.youtube.com/watch?v=A2LukgT2mKc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "效能原理：快取",
+      "summary": "快取是舉足輕重的運算原理。若你還不信，Joanna Smith 會在影片中解釋快取為何如此重要。",
+      "url": "https://www.youtube.com/watch?v=JkwrNmCwFfA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "JNI",
+      "summary": "Jesse Wilson 簡介 JNI 是什麼、如何運作，以及如何善用它。",
+      "url": "https://www.youtube.com/watch?v=uglvahwOvIM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Developer Show 第 005 集",
+      "summary": "在 The Developer Show 聽專家帶來最新的 Google 開發者消息。本集涵蓋 Android Dev Summit、以 Zooshi 探討 VR 與行動遊戲，以及 Doze Mode。",
+      "url": "https://www.youtube.com/watch?v=ONHvCLbNk_4&linkId=19520660",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Etienne Caron",
+      "summary": "Google Cardboard 讓大眾也能體驗虛擬實境。如何為 Cardboard 開發應用程式？SDK 提供哪些功能？Android GDE Etienne Caron 分享開發經驗與他最喜愛的 Cardboard 應用程式。",
+      "url": "https://www.youtube.com/watch?v=rJYlhfdkl3s",
+      "sponsored": false
+    }
+  ]
+}

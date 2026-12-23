@@ -1,0 +1,182 @@
+{
+  "number": 740,
+  "date": "2026-08-16",
+  "href": "/issues/issue-740",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "向全球超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Compose HTML 的伺服器端渲染",
+      "summary": "Frederik Pietzko 探討如何為 Compose HTML 加入伺服器端渲染，讓 JVM 開發者能用型別安全的 Kotlin 元件取代樣板語言。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/08/exploring-compose-html-for-server-side-rendering/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "兩個錯誤，同一個設定：DKA 如何悄悄讓 Fragment 出錯",
+      "summary": "Vitaliy Gribko 追查正式環境中由 DKA 觸發的兩個錯誤，發現根源在於被保留的 ViewModel，並示範如何透過延遲初始化修正。",
+      "url": "https://proandroiddev.com/two-bugs-one-setting-how-dka-silently-broke-our-fragments-de9567449e6c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 AI 遇見 App：測試 Android App Functions",
+      "summary": "Katie Barnett 示範如何使用 ADB 和 Google 的 Testing Agent，在本機測試 Android 全新的 App Functions API。",
+      "url": "https://proandroiddev.com/ai-meet-app-testing-android-app-functions-5ba289736c59",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Shipaton 2026 開發 App：兩週進度",
+      "summary": "Darryl Bayliss 分享為 Shipaton 黑客松使用 Kotlin Multiplatform、SwiftUI 和 Firebase 開發 App 的進度。",
+      "url": "https://darrylbayliss.net/im-building-for-shipaton-2026-week-two/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pikto",
+      "summary": "這款 Compose Multiplatform 函式庫可在 Android 和 iOS 上瀏覽、檢視及刪除裝置中的相片和影片。",
+      "url": "https://github.com/daniatitienei/pikto",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "bridge",
+      "summary": "這款 Android 背景工作執行環境可根據日誌接續執行，支援可持久化的協程，並透過平台診斷資訊說明工作仍在等候的原因。",
+      "url": "https://github.com/iamjosephmj/bridge",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ZeroDroid",
+      "summary": "這款 Android App 將手機變成可攜式 RF 實驗室，內建 29 款工具，可用於無線通訊、感測器與安全稽核。",
+      "url": "https://github.com/theabhishekchandra/ZeroDroid",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Media3 1.11 有哪些新功能？",
+      "summary": "Google 發布 Media3 1.11，擴充 Compose UI 播放器插槽，新增 PlayerPool 預先載入、Cast Output Switcher 支援和 Ktor 資料來源。",
+      "url": "http://android-developers.googleblog.com/2026/08/media3-1-11-whats-new.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "2025 程式語言遷移：開發者為何改用其他語言？",
+      "summary": "JetBrains 分享 2025 年調查結果，分析開發者更換語言的原因，以及使用體驗如何成為採用 Kotlin 的獨特動力。",
+      "url": "https://blog.jetbrains.com/research/2026/08/programming-language-migration/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓 Wear OS App 支援單手手勢",
+      "summary": "Google 推出 Wear OS 7 手勢框架與 Compose API，讓 App 支援無須觸碰螢幕的單手操作。",
+      "url": "http://android-developers.googleblog.com/2026/08/one-handed-gestures-wear-os.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack Compose ’26 年 8 月版本有哪些新功能？",
+      "summary": "Google 發布 Jetpack Compose 1.12，新增 Mesh Gradients、廣色域支援、具名 Grid 區域，以及 Credential Manager 整合。",
+      "url": "http://android-developers.googleblog.com/2026/08/jetpack-compose-august-2026-release.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "因應 Made by Google 發表的全新 Pixel 系列，升級你的 App",
+      "summary": "Pixel 11 發表後，Google 分享自適應版面配置、摺疊裝置、Wear OS 7 和裝置端 Gemini Nano 的開發指引。",
+      "url": "http://android-developers.googleblog.com/2026/08/pixel-app-experience-made-by-google.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 追蹤 Kotlin 效能：從協程到實測",
+      "summary": "Akniyet Arysbayev 示範如何使用 Perfetto，在 Android 上追蹤 Kotlin 協程和 Flow 的效能。",
+      "url": "https://www.youtube.com/watch?v=hTbErhonN9o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "不親手寫程式碼，你就落後了",
+      "summary": "Philipp Lackner 使用 AI 打造雲端檔案管理器，並討論如何兼顧程式設計基本功與 AI 輔助開發。",
+      "url": "https://www.youtube.com/watch?v=8o4sATy63gc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "趣味 UX 探險：愉悅體驗與效能的拔河",
+      "summary": "Lauren 和 Eric 討論在低階裝置上，如何兼顧豐富有趣的 UI、啟動速度與記憶體用量。",
+      "url": "https://www.youtube.com/watch?v=6THz9TGnZiM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 的多 ViewModel 架構",
+      "summary": "Stevdza-San 示範如何使用多個 ViewModel 組織 Jetpack Compose App，讓架構更清楚。",
+      "url": "https://www.youtube.com/watch?v=ifA8K3_XziI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin/Wasm：全端 Kotlin 網頁 App 的最後一塊拼圖終於到位！",
+      "summary": "Dan Kim 示範如何使用 Kotlin/Wasm，從前端到後端以 Kotlin 完成整個網頁 App。",
+      "url": "https://www.youtube.com/watch?v=JThr4fn9OOw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 2.4 有哪些新功能？",
+      "summary": "Kotlin by JetBrains 介紹 Kotlin 2.4 的集合常值、Swift 匯出及 SPM 匯入支援。",
+      "url": "https://www.youtube.com/watch?v=RI4J0C2_FR8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "六年來從未後悔：Sony 採用 Kotlin Multiplatform 的成功經驗",
+      "summary": "Sony 的 Sergio Carrilho 分享六年來為 Sound Connect App 導入 Kotlin Multiplatform 和 Compose Multiplatform 的經驗。",
+      "url": "https://talkingkotlin.com/sony-kmp-success-story/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "抽象層失效、資料競爭與安全漏洞的交會處",
+      "summary": "Kotlin by JetBrains 探討檔案系統的抽象層如何暴露底層細節，進而引發資料競爭與安全漏洞。",
+      "url": "https://www.youtube.com/watch?v=BKsRF6uUVvw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AI 在 Android 開發上常犯哪些錯？",
+      "summary": "Philipp Lackner 逐一說明 AI 生成的 Android 程式碼常見哪些問題，以及如何修正。",
+      "url": "https://www.youtube.com/watch?v=-3e0-zQILHg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "掌握你的資料：網頁版 AndroidX 儲存函式庫",
+      "summary": "Elif Morris 和 Daniel Rivera 示範如何將 Room 和 DataStore 儲存函式庫帶到 Kotlin Multiplatform Web。",
+      "url": "https://www.youtube.com/watch?v=HZziHYZsxQ0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Firebase AI Logic 中控制 Gemini 的思考方式",
+      "summary": "Firebase 的 Rosário 使用 Friendly Meals 範例 App，示範如何在 Firebase AI Logic 中顯示 Gemini 的思考摘要。",
+      "url": "https://www.youtube.com/watch?v=tu9W63mctnM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gradle DSL 演進史",
+      "summary": "Paul Merlin 回顧 Gradle 的 DSL 如何從動態的 Groovy，經過 Kotlin DSL，演進到全新的宣告式語言。",
+      "url": "https://www.youtube.com/watch?v=k8T9IOnXPao",
+      "sponsored": false
+    }
+  ]
+}

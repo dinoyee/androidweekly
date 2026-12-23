@@ -1,0 +1,189 @@
+{
+  "number": 741,
+  "date": "2026-08-23",
+  "href": "/issues/issue-741",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile debugging: full context, no sampling",
+      "summary": "Debugging mobile apps is weird: intermittent connections, mid-onboarding drop-offs, edge cases on devices you've never tested. bitdrift captures 100% of data, unsampled and in real time, so it’s immediately queryable by engineers and agents. Try bitdrift: mobile observability for the real world.",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android observability with Hilt: Kotzilla SDK and MCP Server on Google's Now in Android app",
+      "summary": "Miguel Valdes Faura walks through adding Kotzilla SDK observability to Google's Hilt-based Now in Android app",
+      "url": "https://medium.com/kotzilla/android-observability-with-hilt-kotzilla-sdk-and-mcp-server-on-googles-now-in-android-app-68398ac9977f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Great Android Stack Reset: Mobile System Design History",
+      "summary": "Rotem Meidan traces Android's repeated architecture resets, from Activity-era God Objects to today's declarative stack",
+      "url": "https://returnzero.dev/articles/android-mobile-system-design-history",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fun Animations with Mesh Gradients: Jetpack Compose 1.12",
+      "summary": "Kevin Desai builds an animated water mesh gradient in Compose 1.12, optimizing the wave math for performance",
+      "url": "https://androidadventures.dev/fun-animations-with-mesh-gradients-jetpack-compose-1-12-0f708eed6c56",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lights Out: Automatic Skeleton Loading in Compose Multiplatform",
+      "summary": "KMP Bits builds a Compose Multiplatform skeleton modifier with one shared shimmer clock instead of many",
+      "url": "https://medium.com/@kmpbits/lights-out-automatic-skeleton-loading-in-compose-multiplatform-kmp-bits-75a17db09327",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Signatures, be true: domain errors and functional handling in Kotlin",
+      "summary": "Viliam Sedliak shows how sealed interfaces and Either model domain errors directly in Kotlin function signatures",
+      "url": "https://blog.jetbrains.com/kotlin/2026/08/signatures-be-true-domain-errors-and-functional-handling-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kwery",
+      "summary": "A Kotlin library that manages server state for Android, handling caching, dedup, and offline write replay",
+      "url": "https://github.com/dbjpanda/kwery",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "droidgauge",
+      "summary": "A local-first CLI tool that captures Android performance and power regressions via adb into shareable reports",
+      "url": "https://github.com/RuizheGu0/droidgauge",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kmprofiler",
+      "summary": "A Gradle plugin that profiles Kotlin Multiplatform iOS export surfaces to find dead Objective-C adapters and leaked symbols",
+      "url": "https://github.com/SiddhantPanhalkar/kmprofiler",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Klibs.io Grows to 4,200+ KMP Projects With Smarter Discovery and New AI Integrations",
+      "summary": "JetBrains grows klibs.io past 4,200 KMP projects, adding an MCP server and AI-agent integrations for library discovery",
+      "url": "https://blog.jetbrains.com/kotlin/2026/08/klibsio-grows-to-4200-kmp-projects-with-smarter-discovery-and-new-ai-integrations/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Tinder cuts app cold starts by 47% with new R8 Configuration Analyzer",
+      "summary": "Google details how Tinder used the new R8 Configuration Analyzer to cut cold starts 47% and shrink app size",
+      "url": "http://android-developers.googleblog.com/2026/08/tinder-app-cold-start-r8-configuration-analyzer.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack XR SDK core libraries reach beta: The next milestone for Android XR",
+      "summary": "Google announces Jetpack SceneCore, ARCore for Jetpack XR, and XR Runtime reaching beta for Android XR development",
+      "url": "http://android-developers.googleblog.com/2026/08/jetpack-xr-sdk-core-libraries-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Preparing your app for broader memory limits",
+      "summary": "Google details expanding per-app memory limits across all RAM classes and how to profile and optimize memory footprint",
+      "url": "http://android-developers.googleblog.com/2026/08/app-broader-memory-limits.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Let's see how you code when nobody's watching!",
+      "summary": "Stevdza-San reviews viewer-submitted Android app projects, offering live code feedback and suggestions",
+      "url": "https://www.youtube.com/watch?v=EwQRW2BaB54",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "All platforms are unique but some platforms are more unique than others",
+      "summary": "Konstantin Tskhovrebov covers the unique challenges of supporting Compose Multiplatform's web target",
+      "url": "https://www.youtube.com/watch?v=wsLoCsZMupo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "New Performance Challenges in the Agentic Era for Android Builds - Inaki Villar - droidcon USA 2026",
+      "summary": "Inaki Villar explores emerging performance pressures on Android build systems from agentic AI-driven development workflows",
+      "url": "https://www.youtube.com/watch?v=qycOqGubf7g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Vertical vs. Horizontal Slicing - The ONLY Right Way to Split Down Your App",
+      "summary": "Philipp Lackner compares vertical and horizontal slicing strategies for structuring large Android app projects",
+      "url": "https://www.youtube.com/watch?v=svQAKu30C18",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KMP at Scale in Kuaishou Super App for over 700M users",
+      "summary": "Omico Wang shows how Kuaishou scaled Kotlin Multiplatform across live streaming, messaging, and social features",
+      "url": "https://www.youtube.com/watch?v=NAWsX9plhHM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Backend Immune System - Rich Errors, Ktor Observability and Safe Local Remediation",
+      "summary": "Meike Hammer presents a Kotlin-native resilience pattern using rich errors, Ktor observability, and local automated remediation",
+      "url": "https://www.youtube.com/watch?v=oPKxwwppnuA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Multi-Agent Code Review Workflow For My Production Android Apps",
+      "summary": "Philipp Lackner demonstrates his multi-agent AI code review workflow for production Android apps",
+      "url": "https://www.youtube.com/watch?v=3pKL7ixauAc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "PUBG MOBILE connects players with Level Up",
+      "summary": "Android Developers shows how PUBG Mobile integrated Google Play Games' Level Up program to boost player engagement",
+      "url": "https://www.youtube.com/watch?v=GN5JzbpO1to",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building a cooking assistant with Firebase AI Logic",
+      "summary": "Marina demonstrates building a real-time cooking assistant using Firebase AI Logic's Gemini Live API and function calling",
+      "url": "https://www.youtube.com/watch?v=OaRI87uwU-k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "SwiftPM support for Kotlin Multiplatform",
+      "summary": "Timofey Solonin demonstrates importing SwiftPM dependencies like Firebase and Google Maps into Kotlin Multiplatform",
+      "url": "https://www.youtube.com/watch?v=GrO-bTnn_Ng",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Teaching Kotlin for the AI Era: Tips, Tools, and Practical Insights",
+      "summary": "Daniil Karol discusses how AI is reshaping the way Kotlin programming should be taught today",
+      "url": "https://www.youtube.com/watch?v=mA1-0LoU-KQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Advanced Kotlin Native Integration - Tadeas Kriz",
+      "summary": "Tadeas Kriz examines the challenges of linking multiple Kotlin Native binaries within a single project",
+      "url": "https://www.youtube.com/watch?v=Qk2aClaCZgY",
+      "sponsored": false
+    }
+  ]
+}

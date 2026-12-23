@@ -1,0 +1,182 @@
+{
+  "number": 334,
+  "date": "2018-11-04",
+  "href": "/issues/issue-334",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 中建立 ViewModel",
+      "summary": "Felipe Magalhães 介紹如何建立 ViewModel 實例，並指出函式庫提供的建立方式有哪些缺點，以及如何改進。",
+      "url": "https://medium.com/@felipemagalhes_92947/view-model-creation-in-android-android-architecture-components-kotlin-ce9f6b93a46b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Gradle 和 Buddy.Works 將 Android 函式庫發布到 Bintray",
+      "summary": "開發 Android 函式庫時，你很可能會需要發布套件。Emerson Cloud 透過範例逐步示範做法。",
+      "url": "https://medium.com/camerakit/publishing-android-library-to-bintray-with-gradle-buddy-works-dd50cbd03df5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2019 年 Android 課程表出爐！",
+      "summary": "想上世界知名講師親授的 Android 課程嗎？現在就預約名額，也可選擇通勤上課！",
+      "url": "https://www.bignerdranch.com/bootcamps/platforms/android/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "阻塞執行緒與暫停協程",
+      "summary": "Roman Elizarov 比較阻塞執行緒與暫停協程的差異。",
+      "url": "https://medium.com/@elizarov/blocking-threads-suspending-coroutines-d33e11bf4761",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用「import as」替 Kotlin 保留關鍵字取別名",
+      "summary": "Nick Galbraith 經過一番摸索與嘗試，發現 Kotlin 的 import as 可以隨時為匯入的名稱指定別名。他示範如何在專案程式碼中運用這個語法。",
+      "url": "http://woogienoogie.com/2018/10/replacing-reserved-kotlin-keywords-and-reused-class-names-with-import-as/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Vettery 找 Android 工作",
+      "summary": "Vettery 專注於開發者職缺，求職者完全免費。提交個人檔案並通過平台審核後，就有機會直接收到正在擴編行動開發團隊的頂尖企業面試邀請。",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MVVM 建置 Android 版 Shopify POS",
+      "summary": "Richa Khanna 介紹 Shopify 的銷售點（POS）應用程式如何依循 Google 的應用程式架構指南，採用 Model-View-ViewModel（MVVM）模式。",
+      "url": "https://engineering.shopify.com/blogs/engineering/building-shopify-pos-android-using-mvvm",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用協程和 Retrofit 處理 Android 網路請求",
+      "summary": "Joe Birch 示範如何將原本使用 RxJava 的網路請求流程改為使用協程。",
+      "url": "https://medium.com/exploring-android/android-networking-with-coroutines-and-retrofit-a2f20dd40a83",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的堆疊溢位錯誤",
+      "summary": "與 Java 互通是 Kotlin 的一大優點，但有時也會帶來意想不到的問題。Jeroen Mols 說明他在 Java 程式碼中使用 Kotlin 欄位時遇到的問題，以及欄位為何無法如預期運作。",
+      "url": "https://jeroenmols.com/blog/2018/11/01/kotlinstackoverflow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 應用程式中使用 Kotlin Coroutines",
+      "summary": "這個新的程式設計實作課程帶你在 Android 應用程式中使用 Kotlin Coroutines。",
+      "url": "https://codelabs.developers.google.com/codelabs/kotlin-coroutines/#0",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Material Design Awards 2018",
+      "summary": "Material Design Awards 每年表揚將 Material 融入產品的團隊。這些傑出作品各有自己的風格，展現了這套設計系統的彈性。",
+      "url": "https://design.google/library/material-design-awards-2018/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "我們正在尋找有經驗的 Android 工程師，協助 Grammarly Keyboard 及其配套應用程式提供世界級的使用者體驗。你將從構思階段就與設計團隊密切合作，一路將想法化為實際功能。",
+      "url": "https://www.grammarly.com/jobs/engineering/software-engineer-android?gh_jid=1036676",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidVeil",
+      "summary": "這個函式庫可在資料載入期間顯示遮罩式骨架畫面與掃光動畫。",
+      "url": "https://github.com/skydoves/AndroidVeil",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MultiLamp",
+      "summary": "這個 Android 函式庫可在同一個覆蓋層中展示或突顯多個 View。",
+      "url": "https://github.com/ujwalthote/MultiLamp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "JustifiedTextView",
+      "summary": "JustifiedTextView 是可讓文字左右對齊的 Android View。由於 setJustificationMode 到 API 26 才加入，這個元件也讓舊版 Android 能使用此功能。",
+      "url": "https://github.com/amilcar-sr/JustifiedTextView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "autoplay",
+      "summary": "將 Android 建置產物發布到 Google Play 的 Gradle 外掛程式。",
+      "url": "https://github.com/beworker/autoplay",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.3 有哪些新功能？",
+      "summary": "Todd Ginsberg 盤點 Kotlin 1.3 的大部分語言新功能。",
+      "url": "https://todd.ginsberg.com/post/kotlin-1.3-features/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.3 正式發布",
+      "summary": "Kotlin 1.3 正式發布，帶來 Coroutines、Kotlin/Native Beta 等更新。",
+      "url": "https://blog.jetbrains.com/kotlin/2018/10/kotlin-1-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon London 2018",
+      "summary": "droidcon London 2018 的完整演講影片。",
+      "url": "https://skillsmatter.com/conferences/10301-droidcon-london-2018#skillscasts",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Summit 2018",
+      "summary": "在布拉格舉行的 Firebase Summit 2018 全部場次影片。",
+      "url": "https://www.youtube.com/playlist?list=PLl-K7zZEsYLnqdlmz7iFe9Lb6cRU3Nv4R",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 在 Android 上實踐 TDD",
+      "summary": "Heather Downing 以實際專案為例，分享團隊如何用 Kotlin 開發 Android 應用程式，以及他們為了成功推行測試驅動開發所做的努力。",
+      "url": "https://vimeo.com/297303175",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：預先擷取與 Paging",
+      "summary": "本集 Chet 和 Yigit Boyar 再次邀請 Android Toolkit 團隊的 Chris Craik，聊聊 RecyclerView 的預先擷取機制與新的 Paging 函式庫。",
+      "url": "https://androidbackstage.blogspot.com/2018/10/episode-101-prefetch-and-paging.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "預覽 Android Drawable",
+      "summary": "Nate Ebel 的週二兩分鐘技巧介紹 Android Drawable 預覽工具，讓你直接在 Android Studio 中查看 Drawable 的外觀，省去執行應用程式的步驟。",
+      "url": "https://www.youtube.com/watch?v=TlLc77kMCbU&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Droidcon San Francisco，11 月 19–20 日",
+      "summary": "droidcon San Francisco 回來了！800+ 名參與者、2 天議程、5 個主軸、70+ 場技術演講，涵蓋 Android 與 Kotlin 的最新發展。使用優惠碼 ANDROIDWEEKLY 可折抵 25%。",
+      "url": "https://www.sf.droidcon.com/",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "number": 620,
+  "date": "2024-04-28",
+  "href": "/issues/issue-620",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "DoorDash 如何管理行動應用程式的版本發布",
+      "summary": "想知道大型行動開發團隊如何協調人員、順利發版嗎？團隊很少談起這一面。熟悉 DoorDash 發布流程的 Manolo Sañudo，帶你一窺這個全球頂尖行動開發團隊的發版實務。",
+      "url": "https://doordash.engineering/2023/11/28/how-doordash-manages-mobile-releases/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的共用元素轉場",
+      "summary": "Jaewoong Eum 探討如何用最新版 Compose UI，在不同情境中實作流暢的共用元素轉場與容器轉換動畫。",
+      "url": "https://skydoves.medium.com/shared-element-transition-in-jetpack-compose-provide-enriched-user-experiences-163d4e435869",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何有效地為應用程式功能進行耗電量 A/B 測試",
+      "summary": "本文示範如何用 A/B 測試比較同一功能的不同版本，了解應用程式的耗電情形會如何改變。",
+      "url": "https://android-developers.googleblog.com/2024/04/how-to-effectively-ab-test-power-consumption-for-your-android-app-features.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "機器學習故事第 3 篇：在 Android 上部署 Gemma",
+      "summary": "在系列最終篇中，Nitin Tiwari 帶你逐步將微調過的 Gemma 模型部署到 Android。",
+      "url": "https://medium.com/google-developer-experts/part-3-deploy-gemma-on-android-5bac532c54b7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 協程機制：runBlocking 與 launch",
+      "summary": "Amanda Hinchman-Dominguez 透過有趣的範例探討協程的行為。",
+      "url": "https://medium.com/google-developer-experts/kotlin-coroutine-mechanisms-runblocking-v-launch-386e1ae8e3c2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓使用者切換圖示標籤：個人化無障礙體驗",
+      "summary": "Eevis Panula 舉例說明如何透過設定解決無障礙問題。",
+      "url": "https://eevis.codes/blog/2024-04-21/toggle-labels-with-icons-personalizing-accessibility/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "星星較少的那條路：開發 Markdown Twain 函式庫的心得",
+      "summary": "Colin Lee 分享發布 Markdown Twain 的歷程。這是一款為 Jetpack Compose 打造的所見即所得 Markdown 編輯器。",
+      "url": "https://colintheshots.com/blog/2024/04/22/perfectly-imperfect-lessons-learned-from-my-markdown-twain-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "泛型變異",
+      "summary": "Dave Leeds 詳解 Kotlin 的泛型變異。",
+      "url": "https://typealias.com/start/kotlin-variance/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "iOS 上的 Jetpack Compose：與原生元件互通",
+      "summary": "Gustavo Fão Valvassori 探討 Compose 的一大特色：互通性。在 iOS 上，Compose 可以和 UIKit 及 Swift UI 搭配使用。",
+      "url": "https://touchlab.co/jetpack-compose-ios-interop",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "改善應用程式體驗的 5 種觸覺回饋實作",
+      "summary": "sinasamaki 示範如何在 Jetpack Compose 中輕鬆加入震動效果。",
+      "url": "https://www.sinasamaki.com/haptic-feedback-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的共用元素轉場",
+      "summary": "Francesc Vilarino Guell 探討 Jetpack Compose 近期推出的跨畫面共用元素轉場功能。",
+      "url": "https://fvilarino.medium.com/shared-element-transitions-in-jetpack-compose-8f553078101e",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。來這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "survey-compose",
+      "summary": "用 Jetpack Compose 撰寫的問卷函式庫，支援動態題目與答案，題目、答案及 UI 皆可完整自訂。",
+      "url": "https://github.com/zekierciyas/survey-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MarkdownTwain",
+      "summary": "以 Markwon 為基礎的 Jetpack Compose UI 函式庫，可在 Android 上編輯 Markdown 內容。",
+      "url": "https://github.com/colintheshots/MarkdownTwain",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "使用繼承前，先看看這支影片！",
+      "summary": "Charfaoui Younes 探討一條重要的軟體設計規則，以及為何連資深工程師也會寫出至今仍在使用的缺陷程式碼。",
+      "url": "https://www.youtube.com/watch?v=cTBWs1fPtbE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Composable 打造多款應用程式：Mohit Sarveiya",
+      "summary": "Mohit Sarveiya 介紹 Jetpack Compose Multiplatform 的設定流程，並示範如何設計應用程式架構，用這個函式庫共用 UI。",
+      "url": "https://www.youtube.com/watch?v=mNzp5apxYXA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "跟著 Florian Denu 在 Android 上打造 AI 醫師助理",
+      "summary": "GDG Montreal 2024 年 4 月 Android 聚會。",
+      "url": "https://www.youtube.com/watch?v=bUmWI0_VmFY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "跟著 Éric Boissonneault 用 Android 打造街機",
+      "summary": "了解 Android 應用程式如何與硬體 I/O 元件互動，把你的下一個遊戲點子做成可實際遊玩的街機。",
+      "url": "https://www.youtube.com/watch?v=VyZhQMQW4LY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Erik Hellman 一起逆向分析 Bluetooth LE 裝置通訊協定",
+      "summary": "Code with the Italians 在 AliExpress 隨手買了一個 Bluetooth LE 裝置，決定逆向分析它的 BLE 通訊協定，並自行開發應用程式！",
+      "url": "https://www.youtube.com/watch?v=0UY6pDpSQ48",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 全新官方共用元素轉場，效果亮眼！",
+      "summary": "Stevdza-San 示範如何使用 Jetpack Compose 即將推出的共用元素轉場。",
+      "url": "https://www.youtube.com/watch?v=F3AYIuajrng",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中模糊圖片：適用於 Android 12 以上版本",
+      "summary": "Daniel Atitienei 示範如何用 Jetpack Compose 為圖片加上模糊效果。",
+      "url": "https://www.youtube.com/watch?v=yQRmD4rJNk0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "掌握 Compose Multiplatform 的 i18n 與資源管理",
+      "summary": "Yanneck Reiß 探討 Compose Resources 函式庫，聚焦於 Compose Multiplatform 的國際化（i18n）、在地化（l10n）與資源管理。",
+      "url": "https://www.youtube.com/watch?v=eW3b4aIIPK4",
+      "sponsored": false
+    }
+  ]
+}

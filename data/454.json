@@ -1,0 +1,273 @@
+{
+  "number": 454,
+  "date": "2021-02-21",
+  "href": "/issues/issue-454",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 12 的統一多媒體內容 API",
+      "summary": "首個 Android 12 Developer Preview 發布後，Joe Birch 開始探索新的統一多媒體內容 API，了解它如何簡化應用程式之間的媒體傳輸。",
+      "url": "https://joebirch.co/uncategorized/exploring-android-12-unified-rich-content-api/?preview=true&_thumbnail_id=3645",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的 GitHub Actions 指南",
+      "summary": "Enrique López-Mañas 分享使用 GitHub Actions 建置 Android 應用程式的實務心得。",
+      "url": "https://medium.com/google-developer-experts/github-actions-for-android-developers-6b54c8a32f55",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在背景測試新版建置工具",
+      "summary": "多數主流建置工具都提供公開的 alpha、beta、RC 或 snapshot 管道，讓開發者試用新版本與功能。Zac Sweers 分享團隊如何持續測試即將發布的版本，及早發現問題。",
+      "url": "https://slack.engineering/shadow-jobs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Glide 或 Picasso 測量並縮減點陣圖大小",
+      "summary": "點陣圖可能大幅增加記憶體用量。Paulina Sadowska 示範如何查出載入記憶體的點陣圖大小，以及如何縮減用量。",
+      "url": "https://proandroiddev.com/measure-and-optimize-bitmap-size-using-glide-or-picasso-3273b4a569cd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 中的 ShapeableView，第 2 篇",
+      "summary": "Rasul Aghakishiyev 在前文示範如何建立切角的 Shape，這次接著為 ShapeableView 加入圓角等新功能。",
+      "url": "https://proandroiddev.com/shapeableview-in-jetpack-compose-part-2-f52cf6fb1509",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Gradle 中為存放庫的建置產物設定允許清單",
+      "summary": "Mark Murphy 示範如何利用 Gradle 的建置產物允許清單，提升建置安全性。",
+      "url": "https://commonsware.com/blog/2021/02/20/using-repository-safelist-gradle.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Firebase Crashlytics 與 Kotlin 提升應用程式穩定性",
+      "summary": "Akua Prempeh 說明使用 Kotlin 開發如何減少當機，以及應用程式發布後如何用 Firebase Crashlytics 監控穩定性。",
+      "url": "https://firebase.googleblog.com/2021/02/improve-app-stability-with-firebase-crashlytics-and-kotlin.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發 Android 函式庫時的注意事項",
+      "summary": "Enrique López-Mañas 探討開發 Android 函式庫時該公開哪些功能與資源、Kotlin 與 Java 如何互通，以及處理遞移相依性的策略。",
+      "url": "https://medium.com/google-developer-experts/considerations-when-creating-android-libraries-c80940d79ae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Mac 轉到 Ubuntu 開發 Android",
+      "summary": "Nick Skelton 去年決定從 OSX 轉用自行組裝、安裝 Ubuntu 的 PC。他分享轉換的原因、過程與實際成果。",
+      "url": "https://medium.com/google-developer-experts/switching-from-mac-to-ubuntu-for-android-development-a0806c3d0a41",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Activity Result Contract 基礎入門",
+      "summary": "Mark Allison 介紹 AndroidX Activity 中較新的 ActivityResultContracts，說明它如何簡化執行階段的權限請求。",
+      "url": "https://blog.stylingandroid.com/activity-result-contract-basics/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines 的 suspend 函式",
+      "summary": "Rechee Jozil 探討 suspend 函式的底層運作，以及 Kotlin 究竟會產生什麼程式碼。",
+      "url": "https://medium.com/microsoft-mobile-engineering/kotlin-coroutines-the-suspend-function-571ee8237a7b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 中收集 Flow 的最佳方式",
+      "summary": "Sam Edwards 示範如何在 Kotlin Coroutine 中收集 Flow，也就是接收這個反應式資料流發出的項目。",
+      "url": "https://handstandsam.com/2021/02/19/the-best-way-to-collect-a-flow-in-kotlin-launchin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Aircall 導入 Android App Bundle 的歷程",
+      "summary": "Julien Salvi 分享導入 Android App Bundle 的動機與過程，從應用程式端的修改，到在 CI 中使用 CircleCI 與 fastlane 發布至 Play Store。",
+      "url": "https://medium.com/inside-aircall/aircall-journey-to-android-app-bundle-14d0df0d0ea7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓單元測試與程式碼同等重要",
+      "summary": "有人認為測試無法帶來價值，或是太過複雜。Rob Holmes 試著改變這些看法，說明測試為何和程式碼本身一樣重要。",
+      "url": "https://robholmes.app/posts/unit-testing-as-a-first-class-citizen/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "明確宣告設有 intent-filter 的元件是否對外開放",
+      "summary": "Nicole Borrelli 介紹 Android 12 提升應用程式與平台安全性的一項變更。凡是宣告 intent-filter 的 Activity、Service 與 BroadcastReceiver，都必須明確宣告是否對外開放。",
+      "url": "https://medium.com/androiddevelopers/lets-be-explicit-about-our-intent-filters-c5dbe2dbdce0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "寫好 Kotlin 程式碼的一家之見",
+      "summary": "Gabor Varadi 分享實用技巧與風格建議，幫你寫出品質更好、讀起來更順暢的 Kotlin 程式碼。",
+      "url": "https://medium.com/@Zhuinden/an-opinionated-guide-on-how-to-make-your-kotlin-code-fun-to-read-and-joy-to-work-with-caa3a4036f9e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Multik：Kotlin 的多維陣列",
+      "summary": "許多資料密集型任務與最佳化問題，最終都要對多維陣列進行運算。Maria Khalusova 介紹專為這類 Kotlin 運算打造的函式庫首個預覽版。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/02/multik-multidimensional-arrays-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "加入 Fundrise，讓人人都能參與新一代房地產投資！我們的團隊精實且持續成長，正在招募優秀的 Android 工程師，一起邁向下一階段。如果你熱愛 Kotlin、CI/CD、測試與整潔架構，歡迎寄履歷來聊聊！",
+      "url": "http://fundrise.com/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "加入全球首家擁有自營網路商店的全通路暢貨中心，和最酷的團隊一起運用最新技術開發應用程式。須精通德語。",
+      "url": "https://outletcity.jobbase.io/job/z5pexqq01f3ia4idv1vosmtijn6k0vx",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Perry Street Software 推出兩款名列全球規模前茅的男同志與酷兒社交約會應用程式。現招募熟悉設計與架構模式、Android SDK、Kotlin、RxJava，並對易用性與產品有敏銳判斷力的 Android 開發者。",
+      "url": "https://www.scruff.com/en/careers/ase",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Monzo Android 工程師",
+      "summary": "Monzo 正在打造一家公平、透明且服務用起來令人愉快的銀行。我們希望有產品思維、熱衷打造優質 UI 與 UX 的 Android 工程師加入。",
+      "url": "https://grnh.se/be5d9ff21us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Staff 級 Android 工程師",
+      "summary": "加入負責健身車與跑步機兩大核心產品會員體驗的團隊。我們在自行維護的 AOSP 分支中大量使用 Kotlin，重視架構、測試，也相信團隊合作能走得更遠。Staff 級工程師在 Peloton 擔任技術領導者。",
+      "url": "https://grnh.se/b727a60f1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端）",
+      "summary": "我們是一家你可能沒聽過、卻致力於技術創新的公司。我們開發的 PhotoEditor SDK 與 VideoEditor SDK 為網頁與行動平台提供可完全客製化的相片及影片編輯功能，已有世界各地的知名品牌採用。現在邀請你一起打造下一代 SDK。",
+      "url": "https://imgly.kenjo.io/senior-android-architect-remote-210211",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "karavel",
+      "summary": "適用於 Compose for Desktop 的輕量級導覽函式庫。",
+      "url": "https://github.com/app-outlet/karavel",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Bindables",
+      "summary": "適用於 MVVM 架構的 Android DataBinding 工具組，可將 Model 層的資料變更通知 UI 層。",
+      "url": "https://github.com/skydoves/Bindables",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "multik",
+      "summary": "Kotlin 多維陣列函式庫。",
+      "url": "https://github.com/Kotlin/multik",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Material Design Components for Android 1.3.0",
+      "summary": "Google 發布 Material Design Components（MDC）1.3.0，加入多項新功能、修正多處錯誤，並改善無障礙支援。",
+      "url": "https://material.io/blog/android-stable-release-1-3-0",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack WindowManager 更新",
+      "summary": "Jetpack WindowManager 函式庫可讓應用程式辨識螢幕摺痕與鉸鏈等新裝置特徵。Kenneth Ford 介紹最新版本的幾項更新。",
+      "url": "https://medium.com/androiddevelopers/jetpack-windowmanager-updates-8bee061aa2fb",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 12 首個預覽版",
+      "summary": "Google 發布下一版 Android，也就是 Android 12 的首個 Developer Preview，供開發者測試並提供意見。",
+      "url": "https://android-developers.googleblog.com/2021/02/android-12-dp1.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "大型科技公司與新創公司如何給軟體工程師股權",
+      "summary": "Gergely Orosz 整理常見的股權薪酬方案，幫你了解這些方案的價值，並提供延伸資源。",
+      "url": "https://blog.pragmaticengineer.com/equity-for-software-engineers/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "以 Kotlin Flow 建構宣告式 UI",
+      "summary": "Raul Hernandez Lopez 在 FOSDEM 分享如何運用 Kotlin Coroutines 實作單向資料流，為開發宣告式 UI 做準備。",
+      "url": "https://ftp.osuosl.org/pub/fosdem/2021/D.kotlin/declarative_ready_unidirectionaldataflow_with_coroutines.webm",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Kilo Loco 聊 AWS Amplify",
+      "summary": "本集《Talking with Apples》邀請 Kilo Loco（Kyle）深入介紹 AWS Amplify 工具組，探討 API、資料庫、儲存空間等功能能為行動開發者帶來什麼。",
+      "url": "https://anchor.fm/talkingwithapples/episodes/Talking-AWS-Amplify-with-Kilo-Loco-eqc9fh",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Friends App Android 用戶端，第 3 集",
+      "summary": "Jovche Mitrejchevski 設定部署指令稿，要求單元測試與 UI 測試通過後才能發布至 Play Store。他使用 Firebase Test Lab 在實體裝置執行 UI 測試，並逐步示範 Firebase Console 所需的設定。",
+      "url": "https://www.youtube.com/watch?v=OecIJo5dCO0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：回顧早期 Android 執行環境",
+      "summary": "Dan Bornstein 與 Tor、Romain、Chet 聊起 Dalvik 開發初期暫用的虛擬機器、Dalvik 的設計決策，以及執行環境、垃圾回收器與最佳化的技術細節。",
+      "url": "http://androidbackstage.blogspot.com/2021/02/episode-156-android-runtime-classic.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Arnaud Giuliani 聊 Koin",
+      "summary": "Kotlin GDE Arnaud Giuliani 也是熱門 Kotlin 相依性注入框架 Koin 的作者，這次上台聊相依性注入。",
+      "url": "https://thebakery.dev/06/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "深入了解 Kotlin 集合",
+      "summary": "Cody Engel 在這個系列中深入介紹 Kotlin 集合提供的功能。",
+      "url": "https://www.youtube.com/playlist?list=PLMZ2RODGNLRKIDSJlSVygPsi5bru4jk4g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#TheAndroidShow: Jetpack Compose",
+      "summary": "Kari Byron 主持本集節目，由 Jetpack Compose 開發團隊親自分享最新消息，並與 Android 的 Dave Burke 進行爐邊對談。",
+      "url": "https://landing.google.com/theandroidshow/",
+      "sponsored": false
+    }
+  ]
+}

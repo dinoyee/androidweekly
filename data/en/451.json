@@ -1,0 +1,231 @@
+{
+  "number": 451,
+  "date": "2021-01-31",
+  "href": "/issues/issue-451",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modelling UI State on Android",
+      "summary": "Stojan Anastasov describes the tradeoffs between the approaches for holding view state and presents a tool to help you decide which one to use.",
+      "url": "https://lordraydenmk.github.io/2021/modelling-ui-state/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Garbage Collection Story",
+      "summary": "Denis Crăciunescu explains visually how garbage collection works on Android.",
+      "url": "https://proandroiddev.com/a-garbage-collection-story-2421b96e4c84",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Helpful ADB commands",
+      "summary": "This article by Alex Zhukovich contains information about a few ADB commands that allow us to interact with devices and test applications more efficiently.",
+      "url": "https://alexzh.com/helpful-adb-commands/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Publish an App on Google Play",
+      "summary": "Karol Wrótniak shares a complete guide for App and Product Owners who want to submit their applications to Google Play successfully.",
+      "url": "https://www.thedroidsonroids.com/blog/how-publish-app-google-play-guide-and-checklist",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating Your Design System to Jetpack Compose Part 3: Interop & Testing",
+      "summary": "In this third article, Adam Bennett talks about how you actually integrate Jetpack Compose into an existing View-based app and how to test your freshly minted Composables.",
+      "url": "https://adambennett.dev/2021/01/migrating-your-design-system-to-jetpack-compose-part-3-interop-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using gradient for styling text",
+      "summary": "While Android’s styling system is pretty powerful, it lacks an out-of-the-box way to style a text using a gradient for coloring its text. Chris Margonis shows a method to achieve this.",
+      "url": "https://medium.com/plum-engineering/using-gradient-for-styling-text-1df9c87c0869",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating From Dagger to Hilt",
+      "summary": "Massimo Carli helps discover how Hilt facilitates working with Dagger by migrating the code of an existing app from Dagger to Hilt.",
+      "url": "https://www.raywenderlich.com/14212867-migrating-from-dagger-to-hilt",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bad Kotlin Extensions",
+      "summary": "Vasya Drobushkov shows several examples of anti-patterns when considering adding Kotlin extensions.",
+      "url": "https://krossovochkin.com/posts/2021_01_25_bad_kotlin_extensions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Customize Android Snackbar",
+      "summary": "Android Snackbar is one of the ways of how we can show a message in Android. Vlad Sonkin examines how to use and customize it.",
+      "url": "https://vladsonkin.com/how-to-customize-android-snackbar/?utm_source=feedly&utm_medium=rss&utm_campaign=how-to-customize-android-snackbar",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava vs. Coroutines",
+      "summary": "In order to evaluate a move from RxJava to coroutines, Dan Lew wrote down a list of pros/cons for each framework.",
+      "url": "https://blog.danlew.net/2021/01/28/rxjava-vs-coroutines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Paging 3 — Easier Way to Pagination",
+      "summary": "Metin Özcura takes a look at the latest Paging 3 library, currently in alpha, and compares how it changed from the previous version.",
+      "url": "https://proandroiddev.com/paging-3-easier-way-to-pagination-part-1-584cad1f4f61",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using WorkManager in multi-process apps",
+      "summary": "Ben Weiss shows how the recent release of WorkManager 2.5.0 enables easier usage in a multi-process environment and provides several stability improvements.",
+      "url": "https://medium.com/androiddevelopers/workmanager-2-5-0-stable-released-701b668cd064",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "UI Testing with Kakao & Testing REST APIs Using MockWebServer",
+      "summary": "UI tests are normally written using Android native testing framework which is Espresso but in this post, Caner Gulgec shows you how to write UI tests with Kakao and mock REST API responses.",
+      "url": "https://labs.armut.com/ui-testing-with-kakao-testing-rest-apis-using-mockwebserver-41be19398e72",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kapt's Hidden Test Costs",
+      "summary": "Zac Sweers noticed that kapt will run on your test builds even if you didn't ask it to, and provides a workaround.",
+      "url": "https://www.zacsweers.dev/kapts-hidden-test-costs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tips for building a quality app with Firebase",
+      "summary": "In this article, Maria Neumayer takes you through some of the things she and her team do with Firebase to ensure our app is always at its best.",
+      "url": "https://medium.com/googleplaydev/tips-for-building-a-quality-app-with-firebase-dd21cbbb7b99",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigating in a pure jetpack compose project — part #1",
+      "summary": "Karan Dhillon demonstrates how to use navigation component in the compose world where there are no fragments",
+      "url": "https://proandroiddev.com/navigating-in-a-pure-jetpack-compose-project-part-1-8654533d6670",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Standard Library Safari: Strings",
+      "summary": "In the \"Kotlin Standard Library Safari\" series, Jetbrains is going through the useful functionality the standard library in Kotlin has to offer. This episode is all about strings – how we manipulate them, extract information, compare them, and much more",
+      "url": "https://dev.to/kotlin/kotlin-standard-library-safari-strings-3lj1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software Engineer",
+      "summary": "This Android Engineer will participate in the development of Android applications that enable consumers to capture, relive and share their experiences + passions by developing media management, editing + story-telling features for use with GoPro cameras, media + cloud content.",
+      "url": "https://grnh.se/06008cf71us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Citizen is the No. 1 safety app in the U.S., with a mission to make the world a safer place. Citizen provides 911 alerts so people can use their phones to keep themselves, and the people and places they love, safe. This Engineer will drive our mobile product execution for the Android Platform.",
+      "url": "https://boards.greenhouse.io/citizen/jobs/4014185003",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Balloon",
+      "summary": "A lightweight popup like tooltips, fully customizable with an arrow and animations.",
+      "url": "https://github.com/skydoves/balloon",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "#AndroidDevJourney spotlight - January edition",
+      "summary": "Google shines the spotlight on several talented Android developers with .#AndroidDevJourney",
+      "url": "https://android-developers.googleblog.com/2021/01/androiddevjourney-spotlight-january.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Expanding the reach of your Android Auto apps",
+      "summary": "You can now reach more drivers by publishing navigation, parking, and charging apps to open testing tracks in the Google Play Store",
+      "url": "https://android-developers.googleblog.com/2021/01/expanding-reach-of-your-android-auto.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Firebase Experimental Extensions",
+      "summary": "Firebase Extensions are a convenient way to add new functionality to your app with the click of a button. Google announces two new kinds: Experimental and Community Extensions.",
+      "url": "https://firebase.googleblog.com/2021/01/firebase-extensions-experimental.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "New tool for visualizing ProGuard rules",
+      "summary": "Guardsquare, makers of ProGuard have released an online tool for visualizing the effects of ProGuard rules on your APK.",
+      "url": "https://playground.proguard.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Standard Library Safari: Strings",
+      "summary": "Tune in to this new multi-part YouTube series “Kotlin Standard Library Safari” to learn all about useful functionality #Kotlin has to offer by default.",
+      "url": "https://www.youtube.com/watch?v=n4WBip822A8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "gRPC with Kotlin Coroutines",
+      "summary": "Mohit Sarveiya presentation about gRPC, a technology that allows you to call server side logic from any platform using protocol buffers.",
+      "url": "https://www.youtube.com/watch?v=3ARWVHKVBfk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Hilt: Dependency Injection on Android",
+      "summary": "Joe Birch provides a series of videos where he steps through implementing an app using Hilt for dependency injection.",
+      "url": "https://www.youtube.com/playlist?list=PLygXnm_B3n4yj5emi83WOL1cN7tynfAH4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Motion Layout: Using keyframes",
+      "summary": "Sean demonstrates how to use keyframes to modify a path in Motion Layout by adding rotation and translation to change the path of a single view as it moves across the screen.",
+      "url": "https://www.youtube.com/watch?v=n_om_WcfSOM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "JAI Conversational Framework",
+      "summary": "Vitaliy Gorbachev talks about JAI Conversational Framework - a tool that allows you to build a conversational interface to your application without the need to use any of the big players on the market.",
+      "url": "https://talkingkotlin.com/jaicf/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Intent in Modern Android Development",
+      "summary": "Intents facilitate communications between components in Android. Vlad Sonkin explores Intents in the age of Jetpack and examines how they are used in apps",
+      "url": "https://www.youtube.com/watch?v=9HVMqj0nTJY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Getting started with Google Analytics for Firebase",
+      "summary": "Patrick Martin goes over the basics of using Google Analytics in your Kotlin Android application",
+      "url": "https://www.youtube.com/watch?v=aaQoqGELrQ4&feature=emb_title",
+      "sponsored": false
+    }
+  ]
+}

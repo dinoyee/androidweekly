@@ -1,0 +1,140 @@
+{
+  "number": 695,
+  "date": "2025-10-05",
+  "href": "/issues/issue-695",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Non-Blocking Splash Screens Cut Android App Launch Time by 90%",
+      "summary": "A case study on optimizing Android splash screen performance through architectural innovation, including the trade-offs you need to know.",
+      "url": "https://sankalpchauhan.com/breaking-the-speed-barrier-how-non-blocking-splash-screens-cut-android-app-launch-time-by-90",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Art of Shadows in Jetpack Compose",
+      "summary": "Stefano Natali demonstrates techniques for creating nuanced shadows in Compose using layered shadow modifiers, blending blur and spread to enrich UI depth.",
+      "url": "https://proandroiddev.com/the-art-of-shadows-in-jetpack-compose-63a75070882f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Visibility APIs in Jetpack Compose 1.9",
+      "summary": "Pablo Costa finds Compose 1.9’s visibility APIs easier but still imperfect, with less consistency than manual visibility-tracking techniques.",
+      "url": "https://proandroiddev.com/visibility-apis-in-jetpack-compose-1-9-easier-cleaner-but-not-quite-there-yet-9bbfdb60bd6b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android App Startup Library: Boost Launch Speed",
+      "summary": "Sivavishnu shows how Jetpack App Startup unifies initialization under one provider to reduce startup cost and ContentProvider overhead.",
+      "url": "https://proandroiddev.com/app-startup-library-eliminate-slow-launches-and-contentprovider-bloat-f946d42c0e5c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🫧 Morphing Blobs with Jetpack Compose: From Circle to Organic Waves",
+      "summary": "Prashant Panwar demonstrates morphing a circular dot pattern into an organic blob in Compose using drawWithCache and dynamic point calculations.",
+      "url": "https://proandroiddev.com/morphing-blobs-with-jetpack-compose-from-circle-to-organic-waves-901759190d3b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Let's talk security: Answering your top questions about Android developer verification",
+      "summary": "Matthew Forsythe from Google explains how developer verification improves Android app security while preserving sideloading freedom and standard development workflows.",
+      "url": "https://android-developers.googleblog.com/2025/09/lets-talk-security-answering-your-top.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Optimize your app battery using Android vitals wake lock metric",
+      "summary": "Alice Yuan from Google outlines how Android vitals detects and helps mitigate excessive wake lock usage to optimize app battery performance.",
+      "url": "https://android-developers.googleblog.com/2025/09/guide-to-excessive-wake-lock-usage.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Busting drawWithCache in Compose",
+      "summary": "Mark Murphy shows how adding a referenced key to drawWithCache() forces recomposition when its state changes.",
+      "url": "https://commonsware.com/blog/2025/10/04/busting-drawwithcache-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Mutex: Thread-Safe Concurrency for Coroutines",
+      "summary": "Ignacio Carrión explains how Kotlin’s Mutex provides coroutine-friendly, non-blocking synchronization with guidance on safe usage and common pitfalls.",
+      "url": "https://carrion.dev/en/posts/kotlin-mutex-concurrency-guide/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Input to Your Inputs - What Invalidates Gradle Configuration Cache?",
+      "summary": "Aurimas Liutikas' call to action is to reduce the inputs to the configuration cache in your build as much as possible and report issues to plugins that cause excessive inputs.",
+      "url": "https://www.liutikas.net/2025/09/30/Input-to-Your-Inputs.html",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Help shape a new Android Developer Console account for students and hobbyists",
+      "summary": "Google is designing a lightweight, no-fee account type that won't require ID verification for distributing apps to a small number of devices, and would like your feedback to get it right.",
+      "url": "https://goo.gle/verification-feedback-survey",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Amper Update, October 2025 – Compose Hot Reload and UX Improvements",
+      "summary": "Joffrey Bion from JetBrains announces Amper 0.8.0 with Compose Hot Reload, new Kotlin and platform support, and Gradle integration removal.",
+      "url": "https://blog.jetbrains.com/amper/2025/10/amper-update-october-2025/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The New Material3 Expressive Explained In 7 Minutes",
+      "summary": "Philipp Lackner provides an introduction to all the changes from the Material3 Expressive theme including the new motion physics, UI components, text styles and shapes.",
+      "url": "https://www.youtube.com/watch?v=Yx-zMcIh8A4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android developer verification",
+      "summary": "To protect users from malware and scams, Android has launched Android developer verification, a program that verifies developers identities.",
+      "url": "https://www.youtube.com/watch?v=A7DEhW-mjdc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Avoid this App Crash Issue in a Production!",
+      "summary": "Avoid this App Crash Issue in a Production!",
+      "url": "https://www.youtube.com/watch?v=zNT6thZzJJM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Build Custom Layouts In Jetpack Compose",
+      "summary": "Jov Mit shows how to build custom layouts in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=mgrjpbzeTgE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Under the hood with Google AI on Android",
+      "summary": "Join a panel of Developer Relations Engineers and Product Managers across Android, AI/ML, Google AI Edge, and Firebase as they deep dive into advanced technologies and research behind intelligent experiences on Android.",
+      "url": "https://www.youtube.com/watch?v=QuHQ5khEn9U",
+      "sponsored": false
+    }
+  ]
+}

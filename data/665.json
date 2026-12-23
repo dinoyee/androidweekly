@@ -1,0 +1,210 @@
+{
+  "number": 665,
+  "date": "2025-03-09",
+  "href": "/issues/issue-665",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "AI 如何讓 App 免維護？",
+      "summary": "觀看 Instabug 產品長 Kenny Johnston 的線上講座錄影，了解最新 AI 技術如何改變行動 App 的可觀測性與品質管理。AI 能自動偵測並修復 App 品質問題，讓行動開發團隊專注於新功能與創新。",
+      "url": "https://www.instabug.com/blog/webinar-how-ai-transforms-mobile-observability-to-deliver-zero-maintenance-mobile-apps?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-q424-webinar-7-nov-24",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 TrustedTime API 在 Android 上可靠計時",
+      "summary": "Victor Brandalise 介紹 TrustedTime API。它從 GPS、NTP 等安全來源取得時間，為 Android App 提供防竄改的時間來源，即使系統時鐘遭更動也能準確計時。",
+      "url": "https://victorbrandalise.com/trustedtime-api-a-reliable-approach-to-time-keeping-in-android-apps/?utm_source=rss&utm_medium=rss&utm_campaign=trustedtime-api-a-reliable-approach-to-time-keeping-in-android-apps",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Strong skipping 無法完全解決 Jetpack Compose 中的 Kotlin 集合問題",
+      "summary": "Jorge Castillo 說明為什麼 Jetpack Compose 的 strong skipping 無法完全解決 Kotlin 集合的重組問題，並提出更好的狀態管理方式。",
+      "url": "https://newsletter.jorgecastillo.dev/p/strong-skipping-does-not-fix-kotlin-collections",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的測試工具拖慢了團隊嗎？",
+      "summary": "受夠了漫長的測試週期、分散的工具和頻繁的工作切換嗎？BrowserStack Test Platform 開放又有彈性，提供 AI 驅動的工作流程、20,000+ 台實體裝置與即時分析，讓高品質軟體的交付速度最多提升 50%。立即試用，打造團隊想要的測試環境！",
+      "url": "https://www.browserstack.com/test-platform?utm_source=newsletter&utm_medium=email&utm_platform=&utm_content=product-updates&utm_campaign=Newsletter-to-landing-page-10-Feb-2025-GA-Launch-Test-Platform&utm_campaigncode=701OW00000JYOElYAP&utm_term=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 開發時兼顧無障礙，讓每位使用者都能參與：第 1 部分",
+      "summary": "Bhoomi Vaghasiya Gadhiya 強調 App 開發中的無障礙設計，鼓勵開發者打造能滿足所有使用者需求的 App。",
+      "url": "https://medium.com/@bhoomigadhiya/composing-with-accessibility-in-mind-because-every-user-matters-part-1-6a4647449191",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 ProperShot Android App 中實作 Magic Eraser",
+      "summary": "Guillaume Béranger 說明 ProperShot Android App 的 Magic Eraser 如何結合精細操作工具與自動化功能，讓使用者移除不想要的物件。",
+      "url": "https://medium.diffuse.ly/implementing-the-magic-eraser-feature-in-the-propershot-android-app-0a1dc5296ee4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin runCatching 與 try-catch：更簡潔的例外處理方式",
+      "summary": "Elena van Engelen - Maslova 介紹 Kotlin 的 runCatching 函式。它封裝操作並回傳 Result 物件，提供比傳統 try-catch 區塊更簡潔的例外處理方式，提升程式碼的可讀性與安全性。",
+      "url": "https://proandroiddev.com/kotlin-tips-and-tricks-you-may-not-know-7-goodbye-try-catch-hello-trycatching-7135cb382609",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Koin 在 Kotlin Multiplatform 中整合 Swift 套件",
+      "summary": "Mirzamehdi Karimov 說明如何將 Swift 套件整合到 Kotlin Multiplatform，並用 Koin 管理相依性。",
+      "url": "https://proandroiddev.com/how-to-use-swift-packages-in-kotlin-multiplatform-using-koin-c7d24fdbbbd7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用平行執行加快 Android UI 測試",
+      "summary": "Mohamed Fotouh Shalan 說明如何在 Firebase Test Lab 和 Flank 中將測試分片執行，大幅縮短 Android UI 測試時間。",
+      "url": "https://proandroiddev.com/accelerating-android-ui-testing-through-parallelization-da40dc03fdb2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Automotive OS 架構完整指南",
+      "summary": "Rashik 解析 Android Automotive OS 架構，說明各個主要層級，以及系統如何整合車輛硬體，提供車載資訊娛樂功能。",
+      "url": "https://proandroiddev.com/mastering-android-automotive-os-architecture-expert-guide-33b7fa73bf8c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Jetpack Compose 中顯示帶樣式的字串",
+      "summary": "Joseph James 示範如何用自訂的 toAnnotatedString() 擴充函式，將 strings.xml 中帶有樣式的文字轉成 AnnotatedString，再顯示於 Jetpack Compose 中。",
+      "url": "https://proandroiddev.com/how-to-display-styled-strings-in-jetpack-compose-decd6b705746",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Widget Canonical Layouts 設計小工具",
+      "summary": "本文介紹 Widget Canonical Layouts，這些常見的版面配置模式可適用於多種螢幕尺寸。",
+      "url": "https://android-developers.googleblog.com/2025/03/design-with-widget-canonical-layouts.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Media3 Transformer 處理常見媒體編輯工作",
+      "summary": "Jetpack Media3 的 Transformer API 提供 Android 原生解決方案，可有效率地進行轉碼、剪裁、靜音與調整尺寸等媒體編輯工作。",
+      "url": "https://android-developers.googleblog.com/2025/03/media-processing-performance-jetpack-media3-transformer.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Compose 與 View 互通",
+      "summary": "Julien Salvi 示範如何運用 Jetpack Compose 的 CompositionLocal，讓 Compose 與傳統 Android View 順暢地協同運作並交換資訊。",
+      "url": "https://juliensalvi.medium.com/bridging-compose-and-view-seamless-interop-communication-with-compositionlocal-4b0a273bf15f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Kotlin 的熱 Flow 與冷 Flow",
+      "summary": "Ignacio Carrión 說明 Kotlin 中熱 Flow 與冷 Flow 的差異。",
+      "url": "https://carrion.dev/en/posts/kotlin-flows-hot-cold/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。來這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "鎖定畫面小工具常見問題",
+      "summary": "Google 宣布 Pixel Tablet 的鎖定畫面現已支援小工具！",
+      "url": "https://android-developers.googleblog.com/2025/03/widgets-on-lock-screen-faq.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Koin Annotations 2.0 正式發布！",
+      "summary": "Arnaud Giuliani 宣布推出 Koin Annotations 2.0，改進編譯器與程式碼產生功能，並完整支援 Kotlin Multiplatform。",
+      "url": "https://blog.insert-koin.io/koin-annotations-2-0-release-is-out-445c27a569b9",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 讓小工具更容易被發現，提升 App 互動率",
+      "summary": "Google 鼓勵開發者重新檢視 App 策略，思考小工具的潛力。",
+      "url": "https://android-developers.googleblog.com/2025/03/google-play-enhances-widget-discovery.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "認識 Android 小工具品質分級",
+      "summary": "Google 推出 Android Widget Quality Tiers，協助開發者打造高品質的小工具。",
+      "url": "https://android-developers.googleblog.com/2025/03/introducing-widget-quality-tiers.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Imagen 3 在 Android App 中產生精美圖像",
+      "summary": "Google 最先進的圖像生成模型 Imagen 3 現已可透過 Vertex AI in Firebase 使用，讓開發者更容易將它整合到 Android App。",
+      "url": "https://android-developers.googleblog.com/2025/03/imagen3-via-vertex-ai-in-firebase.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Vinay Gaba 談 AI 時代的 Android 開發前景",
+      "summary": "Vinay Gaba 分享多位頂尖 Android 開發者在訪談中對未來 3 年的預測，也提出自己的看法。",
+      "url": "https://fragmentedpodcast.com/episodes/257/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Genkit 正式推出、Vertex AI SDK 支援 Imagen 3，以及 Apple SDK 更新",
+      "summary": "本期 Firebase 版本說明彙整 2025 年 2 月的更新。",
+      "url": "https://www.youtube.com/watch?v=YUgXJkNqH9Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 執行階段與效能",
+      "summary": "Tor 和 Romain 與 Compose 團隊的 Leland、Chuck 暢談效能，討論近期完成的最佳化、即將推出的改進，以及面臨的挑戰。",
+      "url": "https://www.youtube.com/watch?v=Fr_e7jwTpk0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "2025 年初學者還值得學 Android 原生開發嗎？",
+      "summary": "Philipp Lackner 分享現階段入門 Android 原生開發的建議。",
+      "url": "https://www.youtube.com/watch?v=_tqvevHzom0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "小工具",
+      "summary": "本週 Spotlight Series 深入探討小工具的優點、設計與實作，以及如何讓使用者發現它們。",
+      "url": "https://www.youtube.com/watch?v=tdV6OPC5lEc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "動手寫小工具版面配置",
+      "summary": "要寫出善用 Android 豐富視覺設計的小工具並不容易。跟著開發者關係工程師 Summers Pittman 一起動手寫。",
+      "url": "https://www.youtube.com/watch?v=I9LmiasL104",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Chris Sinco 示範如何用 Mesh 簡化 Compose 漸層設計",
+      "summary": "Chris Sinco 介紹他最新開發的工具 Mesh，讓建立與編輯網格漸層更容易。",
+      "url": "https://www.youtube.com/watch?v=mKu7LGqssF8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Android Studio 的 Koin 外掛找出 Kotlin App 問題",
+      "summary": "Arnaud Giuliani 和 Miguel Valdes-Faura 示範如何使用 Koin 為 IntelliJ 和 Android Studio 推出的官方外掛，直接在 IDE 中找出 Kotlin App 的問題。",
+      "url": "https://www.youtube.com/watch?v=uD2KUySdkNY",
+      "sponsored": false
+    }
+  ]
+}

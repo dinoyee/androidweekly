@@ -1,0 +1,203 @@
+{
+  "number": 477,
+  "date": "2021-08-01",
+  "href": "/issues/issue-477",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose: styling Text",
+      "summary": "In this article, Alex Zhukovich explores the possibilities of a Text composable function and how we can apply multiple styles to text with the AnnotatedString.",
+      "url": "https://alexzh.com/jetpack-compose-styling-text/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "eBook reader sample with Jetpack Window Manager",
+      "summary": "In this blog, Raymond walks through an eBook reader sample that demonstrates how the Two Page layout for foldable devices can naturally spread content across multiple screens.",
+      "url": "https://devblogs.microsoft.com/surface-duo/jetpack-window-manager-ebook-sample/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How does suspension work in Kotlin coroutines?",
+      "summary": "Suspending functions are the hallmark of Kotlin coroutines. With this chapter, Marcin Moskała's goal is to help you forge a solid understanding of how it works.",
+      "url": "https://kt.academy/article/cc-suspension",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "World's First Jetpack Compose Chat SDK!",
+      "summary": "Stream's new Jetpack Compose team has worked hard for the past few months to build the first Compose Chat SDK out there! Please try it out and let us know what you think.",
+      "url": "https://getstream.io/chat/compose/tutorial/?utm_source=android_weekly&utm_medium=promoted_newsletter&utm_content=developer&utm_campaign=08_01_2021&utm_term=jetpack",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines (Part I) – Grasping the Fundamentals",
+      "summary": "Victor Brandalise starts a series of articles on how to use Kotlin Coroutines well.",
+      "url": "https://victorbrandalise.com/coroutines-part-i-grasping-the-fundamentals/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Vocabulary of Jetpack Compose Terms",
+      "summary": "Jetpack Compose often has terms that are used without explanation. This article by Pamela Hill aims to clarify these terms for readers unfamiliar with their meaning.",
+      "url": "https://www.pamelaahill.com/post/a-vocabulary-of-jetpack-compose-terms",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Sleep API Tutorial",
+      "summary": "Roberto Orgiu shows how to use the Android Sleep API in your Kotlin apps to track when the user is asleep, awake, how long they slept, and the confidence of the results.",
+      "url": "https://www.raywenderlich.com/24765589-android-sleep-api-tutorial-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NavigationRailView MaterialDesign 1.4.0 Stable",
+      "summary": "In this article, Nav Singh writes about NavigationRailView which has hit the stable channel.",
+      "url": "https://proandroiddev.com/navigationrailview-materialdesign-1-4-0-stable-6054ecc46eca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Atomic Updates on MutableStateFlow",
+      "summary": "Michael Ferguson writes about a new feature in the 1.5.1 release of Kotlin Coroutines; extension functions to help with “atomic” updates of values for a mutable state flow.",
+      "url": "https://medium.com/geekculture/atomic-updates-with-mutablestateflow-dc0331724405",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Create an animated Instagram-like progress bar with Jetpack Compose",
+      "summary": "Thomas Pucci shows how to build a segmented, timer-based progress bar similar to Instagram.",
+      "url": "https://blog.bam.tech/developer-news/create-an-animated-instagram-like-progress-bar-with-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Composing a Text line with InlineTextContent in Jetpack Compose",
+      "summary": "In this article, Shreyas Sharad Patil shows how to use InlineTextContent in Jetpack Compose to create a line of text.",
+      "url": "https://blog.shreyaspatil.dev/composing-composable-in-the-text-line-with-inlinetextcontent-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a Kotlin Multiplatform Mobile Proof of Concept Conclusions",
+      "summary": "This article contains information about Aleksander Jaworski's experiences with Kotlin Multiplatform, which hopefully might be useful for others.",
+      "url": "https://akjaw.com/kotlin-multiplatform-mobile-poc-conclusions/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Lead",
+      "summary": "Eimy is a new technology startup in the consumer electronics space. We’re building a team of talented and thoughtful people who will work together to create innovative new products that are life-changing for over a billion users.",
+      "url": "https://www.geteimy.com/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pluto",
+      "summary": "Pluto is a on-device debugger for Android applications, which helps in inspection of HTTP requests/responses, capture Crashes and ANRs and manipulating application data on-the-go.",
+      "url": "https://github.com/mocklets/pluto",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-richtext",
+      "summary": "A collection of Compose libraries for advanced text formatting and alternative display types.",
+      "url": "https://github.com/halilozercan/compose-richtext",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Why Compose",
+      "summary": "Jetpack Compose is Android’s modern toolkit for building native UI. It simplifies and accelerates UI development on Android bringing your apps to life with less code, powerful tools, and intuitive Kotlin APIs",
+      "url": "https://developer.android.com/jetpack/compose/why-adopt",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Accessing car hardware APIs in your app for cars",
+      "summary": "Google announced the availability of CarHardwareManager APIs as part of version 1.1 alpha02 to get developer feedback.",
+      "url": "https://android-developers.googleblog.com/2021/07/accessing-car-hardware-apis-in-your-app.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing Policy Updates To Bolster Privacy and Security",
+      "summary": "Looking to make Google Play a safer and more trustworthy experience for developers and consumers, Google announced new policy updates to bolster user control, privacy, and security.",
+      "url": "https://android-developers.googleblog.com/2021/07/announcing-policy-updates-to-bolster.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Preparing for Google Play’s new safety section",
+      "summary": "Google announces additional details for the upcoming safety section in Google Play.",
+      "url": "https://android-developers.googleblog.com/2021/07/new-google-play-safety-section.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack Compose is now 1.0",
+      "summary": "Google has launched version 1.0 of Jetpack Compose, Android's modern, declarative UI toolkit to help you build better apps faster. It's stable, and ready for you to adopt in production.",
+      "url": "https://android-developers.googleblog.com/2021/07/jetpack-compose-announcement.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Arctic Fox (2020.3.1) Stable",
+      "summary": "Google announced that Android Studio Arctic Fox is now available to download in the stable release channel.",
+      "url": "https://android-developers.googleblog.com/2021/07/android-studio-arctic-fox-202031-stable.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Material Components: Text Fields",
+      "summary": "Text fields allow users to add text into an app’s UI. Learn best practices for text fields from Material Design and how to make them discoverage, clear, and efficient",
+      "url": "https://www.youtube.com/watch?v=S2RjxTHsA0Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introducing Android Game Development Kit",
+      "summary": "Dan Galpin introduces the Android Game Development Kit, which includes tools and libraries that simplify Android game development, improve development workflows, and help you optimize your Android games.",
+      "url": "https://www.youtube.com/watch?v=l1Duu5hEJBs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Android Studio Arctic Fox",
+      "summary": "Get an overview of what tools and features are available in Android Studio Arctic Fox and the new updates and requirements to Android Gradle Plugin 7.0.",
+      "url": "https://www.youtube.com/watch?v=-8tSZr7iMcw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Announcing Jetpack Compose 1.0",
+      "summary": "Google has launched version 1.0 of Jetpack Compose, Android's modern, declarative UI toolkit to help you build better apps faster. It's stable, and ready for you to adopt in production.",
+      "url": "https://www.youtube.com/watch?v=kLA1QwDjioc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "FastHub with Kosh Sergani",
+      "summary": "Discussions with Kosh Sergani, author and maintainer of FastHub, one of the most popular (and open-source) Github clients for Android.",
+      "url": "https://thebakery.dev/16/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Live coding an Android app with Jetpack Compose",
+      "summary": "Two Italian coders live stream their sweary, mostly unsuccessful attempts at coding stuff. They stream live on Twitch twice a week, and post their past streams archive in this playlist.",
+      "url": "https://www.youtube.com/playlist?list=PLwyapr5YxyilhqlW8vWDI3sFZp-6HBGGs",
+      "sponsored": false
+    }
+  ]
+}

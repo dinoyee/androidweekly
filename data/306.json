@@ -1,0 +1,168 @@
+{
+  "number": 306,
+  "date": "2018-04-22",
+  "href": "/issues/issue-306",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "為應用程式商店頁面製作宣傳影片",
+      "summary": "Christoph Wiesner 想提高應用程式商店頁面的轉換率，於是決定加入宣傳影片。他分享了製作簡單影片的方法。",
+      "url": "https://medium.com/@christophwies/creating-a-promo-video-for-your-app-store-entry-c9e0c6a80f77",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Dagger 元件設定多個作用域",
+      "summary": "Remco Mokveld 介紹 Dagger 2 一項較少人知道的作用域功能。當應用程式多處重複使用同一個模組時，這項功能特別實用。",
+      "url": "https://proandroiddev.com/multi-scoping-dagger-components-89b6f4bdb73b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "軟體開發的道德與倫理",
+      "summary": "電腦倫理涵蓋的議題廣泛，也相當主觀。Sam Warner 分享他對這個重要議題的看法。",
+      "url": "https://dev.to/sjwarner/morality-and-ethics---caring-is-everything-22eo",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為行動應用程式打造持續整合與交付流程",
+      "summary": "Bitrise 為 Fox、InVision、Grindr、PagerDuty 及 40K+ 名開發者自動執行建置、測試與部署。透過 170+ 項整合服務打造工作流程，再用 CLI 在本機執行相同設定。註冊 Bitrise，幾分鐘內就能部署 Android 應用程式。",
+      "url": "https://www.bitrise.io/?utm_source=android_weekly&utm_medium=newsletter&utm_campaign=w16",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google 的 Android 開發者問卷",
+      "summary": "Android 團隊想聽聽你的意見！請花幾分鐘填寫開發者問卷。",
+      "url": "http://goo.gl/qEvYXm",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 ImageDecoder 解碼動態 GIF",
+      "summary": "Mark Allison 先前介紹了 ImageDecoder 的基本用法，當時看不出它比 BitmapFactory 有什麼明顯優勢。它的一大特色是能解碼動態 GIF 檔案，並以新的 AnimatedImageDrawable 型別傳回結果。",
+      "url": "https://blog.stylingandroid.com/imagedecoder-animated-gif/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android Design Support Library v28 的新增功能",
+      "summary": "Android Support Library 28 版最近公布了。Joe Birch 帶你認識這次新增的一系列 Material 檢視元件。",
+      "url": "https://medium.com/exploring-android/exploring-the-v28-android-design-support-library-2c96c6031ae8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DevConf 2018 應用程式背後的故事",
+      "summary": "想像一下，你接下了為軟體開發社群一大盛會打造行動應用程式的任務。Velaphi Mathebula 分享他開發這款應用程式的經驗。",
+      "url": "https://medium.com/@VejaTheGreat/the-story-behind-the-devconf-2018-app-bdc64fd621ef",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "新手如何讀懂陌生的程式碼",
+      "summary": "Anastasiia Zhuravleva 分享幾個訣竅，說明剛接手陌生程式碼時該留意哪些地方。",
+      "url": "https://pspdfkit.com/blog/2018/code-navigation-for-beginners/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 如何在 Chrome OS 上執行",
+      "summary": "這份文件概述 Android 在 Chrome OS 的 Linux 容器中執行的過程。",
+      "url": "https://chromium.googlesource.com/chromiumos/platform2/+/master/arc/container-bundle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Kotlin 的作用域函式",
+      "summary": "Simon Wirtz 介紹 Kotlin 標準函式庫中的一組「作用域函式」，包括 let、run、also、apply 和 with。",
+      "url": "https://kotlinexpertise.com/coping-with-kotlins-scope-functions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "新版 GO-JEK 乘客應用程式架構概覽",
+      "summary": "Abhay Sood 分享公司如何重新設計 Android 應用程式的架構。",
+      "url": "https://blog.gojekengineering.com/an-architectural-overview-of-the-new-go-jek-rider-app-bb1dbd174323",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 64k 名 Android 開發者",
+      "summary": "你可以直接在我們的網站刊登職缺，也可以聯絡 Martin 刊登贊助文章，推廣能協助 Android 開發者工作的產品或服務。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（男女皆可）",
+      "summary": "Vivira.com 讓每個人都能以可負擔的價格取得優質的身體復健課程。目前正在招募資深 Android 工程師。",
+      "url": "https://vivira.workable.com/j/A1A95AC9C5",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Paris",
+      "summary": "Paris 讓你用程式碼定義樣式並套用到 Android 檢視元件，也支援自訂屬性。",
+      "url": "https://github.com/airbnb/paris",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CounterView",
+      "summary": "簡單的 Android 計數元件，可顯示 EditText 的字元數。",
+      "url": "https://github.com/bufferapp/CounterView",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 平台版本分布儀表板已更新",
+      "summary": "儀表板已更新，顯示各平台版本的最新占比。",
+      "url": "https://developer.android.com/about/dashboards/index.html#Platform",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "全新 Podcast《Inside Facebook Mobile》",
+      "summary": "Facebook 工程師 Emil 和 Pascal 將在《Inside Facebook Mobile》訪問公司內的行動開發者，介紹全球工程團隊的技術工作。",
+      "url": "https://www.facebook.com/careers/life/inside-facebook-mobile",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Things 候選發布版",
+      "summary": "Google 公布 Android Things Developer Preview 8，這是穩定版推出前的最後一個預覽版。",
+      "url": "https://android-developers.googleblog.com/2018/04/android-things-release-candidate.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Emulator 27.2.5 Canary",
+      "summary": "Emulator 27.2.5 已在 Canary 頻道推出。",
+      "url": "https://androidstudio.googleblog.com/2018/04/emulator-2725-canary.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ProGuard 的運作原理",
+      "summary": "Jeb Ware 在 Droidcon Boston 2018 的演講中，示範 ProGuard 如何分析及轉換應用程式。",
+      "url": "https://www.youtube.com/watch?v=F9ymcWoDEtc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Twitch 與 ARCore",
+      "summary": "Huyen 到舊金山參加 KotlinConf 期間，與 Twitch 的 Android 開發者 Joaquim Verges 聊了聊 Twitch Extensions，也深入探討他用 ARCore 做的各種實驗。",
+      "url": "https://www.youtube.com/watch?v=aLUmZZU7L1g&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Chicago Roboto 2018 回顧",
+      "summary": "Nate Ebel 回顧 Chicago Roboto 2018，分享他最喜歡的幾個大會片段。",
+      "url": "https://www.youtube.com/watch?v=3d_o1AKw8z4&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

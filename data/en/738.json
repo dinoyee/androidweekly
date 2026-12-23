@@ -1,0 +1,196 @@
+{
+  "number": 738,
+  "date": "2026-08-02",
+  "href": "/issues/issue-738",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "One Save Updates Your Android Device and Desktop Window Together",
+      "summary": "Jaewoong Eum explains how HotSwan 2.0 hot reloads Compose Multiplatform apps on Android and desktop simultaneously.",
+      "url": "https://hotswan.dev/blog/compose-multiplatform-desktop-hot-reload",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Yet Another Way to KMP: One Pattern, Three Seams",
+      "summary": "Gabor Berenyi examines three KMP architectural seams for platform interfaces, hardware sensors, and shared Compose UI.",
+      "url": "https://medium.com/proandroiddev/yet-another-way-to-kmp-one-pattern-three-seams-8435459b8d88",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Routing Modes Are Not a Routing Policy",
+      "summary": "Gabor Berenyi explains why on-device AI routing needs type-enforced policies, not passable modes, in a KMP chess app.",
+      "url": "https://medium.com/proandroiddev/routing-modes-are-not-a-routing-policy-9feccfac2ae7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why We Chose KMP Over React Native: It's an Architecture Bet, Not a Framework Preference",
+      "summary": "Yassine Beldi contrasts KMP's native compilation model with React Native's JS bridge, using a battery-level code example.",
+      "url": "https://medium.com/@Y4583L/why-we-chose-kmp-over-react-native-its-an-architecture-bet-not-a-framework-preference-e9ad0a7dffd5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fuel Strategy: Paging in Compose Multiplatform",
+      "summary": "KMP Bits walks through wiring Paging 3 into commonMain for Compose Multiplatform, including load state and refresh gotchas.",
+      "url": "https://medium.com/@kmpbits/fuel-strategy-paging-in-compose-multiplatform-kmp-bits-c238a239219d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How R8 made Kotlin Coroutines on Android 2x faster",
+      "summary": "Andrei Shikov and Jonathan Starup explain how R8 optimizes AtomicFieldUpdater calls, speeding up Kotlin coroutines up to 2x.",
+      "url": "http://android-developers.googleblog.com/2026/07/how-r8-made-kotlin-coroutines-2x-faster.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Practical Kotlin Multiplatform: Implementing the Firebase Sign-up Operation with Ktor",
+      "summary": "Joe Birch walks through implementing a Firebase sign-up API call in a KMP authentication repository using Ktor.",
+      "url": "https://joebirch.co/android/practical-kotlin-multiplatform-implementing-the-firebase-sign-up-operation-with-ktor/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adding a Koog AI assistant (with structured output) to the FantasyPremierLeague CMP sample",
+      "summary": "John O'Reilly demonstrates adding a Koog AI assistant with structured output to a Compose Multiplatform app.",
+      "url": "https://johnoreilly.dev/posts/fpl-koog-structured-output/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The One-Liner That Was Eating Our Memory",
+      "summary": "Daniel Bertoldi walks through diagnosing a Compose Multiplatform memory leak using heap dumps and Eclipse MAT.",
+      "url": "https://touchlab.co/the-one-liner-that-was-eating-our-memory",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "strata",
+      "summary": "A Gradle plugin that enforces explicit dependency direction between architectural layers in multi-project builds.",
+      "url": "https://github.com/jzbrooks/strata",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "deferred-awaittuple-kt",
+      "summary": "A Kotlin library that awaits multiple Deferreds into typed tuples of 2 to 36 elements.",
+      "url": "https://github.com/Zhuinden/deferred-awaittuple-kt",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Celebrating 5 years of Jetpack Compose",
+      "summary": "Google celebrates five years of Jetpack Compose, recapping its origins, adoption growth, and shift to Compose-first UI development.",
+      "url": "http://android-developers.googleblog.com/2026/07/five-years-of-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KotlinLLM is Going Open Source",
+      "summary": "JetBrains open-sources KotlinLLM, a research prototype letting Kotlin/JVM code delegate runtime logic to LLM-generated code.",
+      "url": "https://blog.jetbrains.com/research/2026/07/kotlinllm-open-source/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Know Kotlin? Ship It Everywhere and Win at Shipaton 2026",
+      "summary": "JetBrains sponsors a Kotlin Multiplatform award at RevenueCat's Shipaton 2026 hackathon, offering a $30,000 prize pool.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/07/know-kotlin-ship-it-everywhere-and-win-at-shipaton-2026/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Delivering safer, age-appropriate experiences on Google Play",
+      "summary": "Google Play expands its Age Signals API globally, letting parents share children's age ranges for tailored in-app safety.",
+      "url": "http://android-developers.googleblog.com/2026/07/google-play-age-signals-api-safer-experiences.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Opinionated Ktor Services",
+      "summary": "Simon Vergauwen demonstrates opinionated patterns and trade-offs for building services with Ktor.",
+      "url": "https://www.youtube.com/watch?v=JOZFZ__3M7Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Setting Kotlin Free with Native Tooling - Sam Gammon",
+      "summary": "Sam Gammon demonstrates building a Kotlin command-line tool with Elide, packaged as a Native Image container.",
+      "url": "https://www.youtube.com/watch?v=51BHmVSd9OY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "10 Behavioral Tips That Make You CRUSH Your Next Android Interview",
+      "summary": "Philipp Lackner shares behavioral interview tips for landing your next Android developer role.",
+      "url": "https://www.youtube.com/watch?v=IvLbLUh17n8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin as a Safety Net: Type Driven Reliability in the Finance Industry",
+      "summary": "Yuri Geronimus shows how Kotlin's type system prevents costly reliability failures in payment systems.",
+      "url": "https://www.youtube.com/watch?v=XFwhtftwp6s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 5th-Anniversary: Livestream Birthday Party",
+      "summary": "Android Developers celebrates Jetpack Compose's 5th anniversary, looking back at its journey from prototype to industry standard.",
+      "url": "https://www.youtube.com/watch?v=Np7RsqtkF1Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Why I'm Not Much Using Compose Multiplatform Anymore",
+      "summary": "Philipp Lackner explains why he's moved away from Compose Multiplatform for making Kotlin Multiplatform apps feel native.",
+      "url": "https://www.youtube.com/watch?v=uEGT1qVeHZM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Breaking Frozen Frames: Phased Rendering for Feature Rich UIs",
+      "summary": "Sinan Kozak demonstrates phased Compose rendering to eliminate frozen frames in feature-rich UIs.",
+      "url": "https://www.youtube.com/watch?v=4hU0szPv8cM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The inside story of Jetpack Compose",
+      "summary": "Android Developers shares the origin story of Jetpack Compose, from unbundling the UI toolkit to adopting Kotlin's declarative approach.",
+      "url": "https://www.youtube.com/watch?v=HEqXwUm6vd0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Moments When Things Go Wrong - Aurimas Liutikas",
+      "summary": "Aurimas Liutikas walks through diagnosing race conditions and flaky, non-deterministic build and tooling failures.",
+      "url": "https://www.youtube.com/watch?v=bavxLLEGX4w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Hot-Reloading Kotlin/Native",
+      "summary": "Gabriele Pappalardo explains how hot-reload was brought to Kotlin/Native on iOS without a custom VM.",
+      "url": "https://www.youtube.com/watch?v=hXDw2cOxnpo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose beyond UI: Display and Print! - Salomon Brys",
+      "summary": "Salomon Brys shows how Jetpack Compose can render presentations, social images, and printable PDFs beyond app screens.",
+      "url": "https://www.youtube.com/watch?v=gi3R122UpgM",
+      "sponsored": false
+    }
+  ]
+}

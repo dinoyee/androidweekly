@@ -1,0 +1,140 @@
+{
+  "number": 668,
+  "date": "2025-03-30",
+  "href": "/issues/issue-668",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "New: Secure In-Person Payments for Mobile Apps",
+      "summary": "Highlights of Square’s Mobile Payments SDK: *PCI-compliant, embedded payment system *Supports diverse hardware for in-person payments *Reliable on the move, over the counter, & at a kiosk *Free to integrate and no API usage costs. Try Square Mobile Payments now.",
+      "url": "https://fnf.dev/4kNHQPs",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture - Fetchers update",
+      "summary": "Zsolt Bertalan updates his fetcher functions for Android data retrieval, introducing safeCall functions to handle network requests and exceptions more effectively.",
+      "url": "https://herrbert74.github.io/posts/fetchers-update/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Home sweet home: some thoughts on storing files",
+      "summary": "Thomas Künneth discusses strategies for managing file storage in Compose Multiplatform applications, focusing on platform-specific implementations for retrieving appropriate directories",
+      "url": "https://dev.to/tkuenneth/home-sweet-home-some-thoughts-on-storing-files-49b7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Setting up a translation system for your Android and iOS app",
+      "summary": "Anil Kumar Beesetti explains how to set up a cross-platform translation system using Weblate, with scripts to automate syncing translations for Android and iOS apps.",
+      "url": "https://www.paleblueapps.com/rockandnull/setting-up-a-translation-system-for-your-android-and-ios-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "3 neat animations you can create with Modifier.animateBounds",
+      "summary": "TJ Dahunsi explores the animateBounds feature in Jetpack Compose 1.8, demonstrating its ability to animate both size and position changes of composables.",
+      "url": "https://www.tunjid.com/articles/3-neat-animations-you-can-create-with-modifieranimatebounds-67e474130e9ba862fe18b5e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Automatically Test Jetpack Compose Navigation",
+      "summary": "Oliver Vicente demonstrates automating navigation testing in Jetpack Compose by first implementing traditional navigation, developing corresponding tests, and then migrating to type-safe navigation introduced in Navigation Component 2.8.0.",
+      "url": "https://proandroiddev.com/how-to-automatically-test-jetpack-compose-navigation-179d6106a2e3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Integrating GraphQL in Compose Multiplatform project",
+      "summary": "Abhiraj Khare demonstrates integrating GraphQL into a Compose Multiplatform project using Apollo GraphQL’s open API.",
+      "url": "https://proandroiddev.com/integrating-graphql-in-compose-multiplatform-project-f232cf824721",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Make WebViews edge-to-edge",
+      "summary": "Ash Nohe explains how to make WebViews compatible with Android 16’s enforced edge-to-edge rendering by handling insets appropriately.",
+      "url": "https://medium.com/androiddevelopers/make-webviews-edge-to-edge-a6ef319adfac",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Media3 1.6.0 — what’s new?",
+      "summary": "Google announces Media3 1.6.0, introducing Compose UI support, smoother playback with decoder pre-warming, and improved media extraction features.",
+      "url": "https://android-developers.googleblog.com/2025/03/media3-1-6-0-is-now-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Open the default browser across platforms",
+      "summary": "Thomas Künneth demonstrates how to implement a function in Compose Multiplatform that opens a URL in the default web browser across Android, iOS, and desktop platforms.",
+      "url": "https://dev.to/tkuenneth/open-the-default-browser-across-platforms-3cbh",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "State Management Patterns in Jetpack Compose",
+      "summary": "Ignacio Carrión explores key state management patterns in Jetpack Compose, highlighting single source of truth, immutable state, event-based updates, and testable architectures for building robust apps.",
+      "url": "https://carrion.dev/en/posts/state-management-patterns-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KotlinConf 2025, May 21–23, Copenhagen",
+      "summary": "KotlinConf 2025, happening May 21–23, is the must-attend event for Kotlin developers, featuring hands-on workshops and 100+ talks on Multiplatform, Compose, coroutines, Ktor, Spring, functional programming, and more. Learn from experts at JetBrains, Google, AWS, and beyond—don’t miss this chance to level up your Kotlin skills and connect with the global community!",
+      "url": "https://jb.gg/tf37vx",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Enhanced Tools for Secure & Efficient Development",
+      "summary": "Google announces enhanced tools and policies to bolster app security and developer support on Google Play.",
+      "url": "https://android-developers.googleblog.com/2025/03/keeping-google-play-safe.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Applying the Observer Pattern in Kotlin",
+      "summary": "Dave Leeds examines the Observer design pattern allows one or more objects to get notified whenever a subject's state changes.",
+      "url": "https://www.youtube.com/watch?v=WUVFmr7NbbQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Refactor Legacy Android Code With a Clear Step-By-Step Approach",
+      "summary": "Philipp Lackner examines the most common anti-patterns in Android codebases and how you can refactor your codebase to follow proper architectural standards again with a clear step-by-step plan.",
+      "url": "https://www.youtube.com/watch?v=WhlpElaeYHE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to the SDK Runtime",
+      "summary": "Enhance user privacy, app stability, and SDK integrity with a new Android 14 environment that allows third-party SDKs to run in isolation from the app process, providing stronger safeguards for user data, and many more benefits.",
+      "url": "https://www.youtube.com/watch?v=ta3QdhHHJwU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Workshop-26-03-2025 - Test-Driving Network Calls and Responses",
+      "summary": "Jov Mit's live-coding session for test-driving network calls and responses.",
+      "url": "https://www.youtube.com/watch?v=XUGZ9NXH3cM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Validating the chaos of RSS feeds with JetBrains’ Junie",
+      "summary": "Code with the Italians to explore validating messy RSS with domain modeling, a sprinkle of logic, and JetBrains' Junie. Grab popcorn. It gets wild.",
+      "url": "https://www.youtube.com/watch?v=MdrAJm8gDt4",
+      "sponsored": false
+    }
+  ]
+}

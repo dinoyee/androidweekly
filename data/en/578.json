@@ -1,0 +1,154 @@
+{
+  "number": 578,
+  "date": "2023-07-09",
+  "href": "/issues/issue-578",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "User-Centric Mobile Performance",
+      "summary": "Pierre-Yves Ricau discusses why mobile app teams should primarily track user-centric performance metrics that represent the experience of using the app.",
+      "url": "https://blog.p-y.wtf/user-centric-mobile-performance",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Blast Off: Managing Hundreds of UI Updates for an Emoji Cannon",
+      "summary": "In this blog post, Piotr Prus shares how to update state in Jetpack Compose without freezing your UI, even with hundreds of elements on your screen.",
+      "url": "https://proandroiddev.com/blast-off-managing-hundreds-of-ui-updates-for-an-emoji-cannon-37ecb25c2e88",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Unit test private methods in Java and Kotlin",
+      "summary": "Should a developer test the private methods in their codebase? The decision is up to you, but Govind Dixit shows how it's possible.",
+      "url": "https://medium.com/mindorks/how-to-unit-test-private-methods-in-java-and-kotlin-d3cae49dccd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lottie Animation and Jetpack Compose",
+      "summary": "Caner Kaşeler focuses on using Lottie animations in Jetpack Compose and managing them according to business logic.",
+      "url": "https://proandroiddev.com/lottie-animation-and-jetpack-compose-b0a2c92d74e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to build a Clean SSEClient Flow",
+      "summary": "Mário A M Martins provides a recommended set of well-known technologies and architectures to achieve a feature that a server updates in real time.",
+      "url": "https://proandroiddev.com/how-to-build-a-clean-sseclient-flow-69c623fcc9e2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Multiplatform Android & iOS",
+      "summary": "exyte examines how Compose Multiplatform is the next stage in the development of Multiplatform for the Kotlin language after KMM.",
+      "url": "https://proandroiddev.com/jetpack-compose-multiplatform-android-ios-4a87ba417caa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Native UI and multiplatform Compose with Redwood",
+      "summary": "Jake Wharton announces the release of Redwood 0.5 “beta”. Redwood is Cash App’s take on multiplatform mobile client UI using Compose.",
+      "url": "https://code.cash.app/native-ui-and-multiplatform-compose-with-redwood",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Text Will Not Always Scale",
+      "summary": "Mark Murphy writes some suggestions about Android's font scaling, and how Android 14 supports non-linear font scaling.",
+      "url": "https://commonsware.com/blog/2023/07/08/text-will-not-always-scale.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Converting Callback-based SDK methods to Coroutines in Kotlin",
+      "summary": "Using Kotlin Coroutines, but have a library implemented with callbacks? Bevan Steele shows how to convert them into coroutines.",
+      "url": "https://www.rockandnull.com/convert-callbacks-coroutines-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A look into Google's Health Connect",
+      "summary": "Sanskar examines Health Connect, Google's new system for safely storing users' health data on-device, with full control and transparency over access.",
+      "url": "https://www.roro.io/post/a-look-into-health-connect",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Guide to Filament for Android",
+      "summary": "Victor Brandalise shows you how to use Filament to render a model created in Blender, using Jetpack Compose.",
+      "url": "https://victorbrandalise.com/a-guide-to-filament-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Teach Kotlin Now With Our New Pre-made Course",
+      "summary": "As the Kotlin community and ecosystem are expanding – and the demand for Kotlin developers is on the rise – we’re looking to equip computer science educators with the relevant tools and up-to-date resources necessary to meet this need.",
+      "url": "https://blog.jetbrains.com/kotlin/2023/07/teach-kotlin-with-our-new-course/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing Kotlin Notebook",
+      "summary": "The first experimental version of the Kotlin Notebook plugin for IntelliJ IDEA is now available! This post will offer insight into the plugin’s functionality and use cases.",
+      "url": "https://blog.jetbrains.com/kotlin/2023/07/introducing-kotlin-notebook/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.9.0 Released",
+      "summary": "The Kotlin 1.9.0 release is out and the K2 compiler for the JVM is now in Beta. This release contains new language features as well as improvements for Kotlin Multiplatform and Kotlin/Native.",
+      "url": "https://blog.jetbrains.com/kotlin/2023/07/kotlin-1-9-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Extract parameter refactoring - let the tool do the job",
+      "summary": "A quick tip from Jov Mit: how to use the Extract parameter refactoring.",
+      "url": "https://www.youtube.com/watch?v=lPhDb0zUMVU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Foreground Services - Android Basics 2023",
+      "summary": "In this video, Philipp Lackner teaches about services and foreground services on Android and how you can use them.",
+      "url": "https://www.youtube.com/watch?v=YZL-_XJSClc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Kotlin 1.9.0",
+      "summary": "Kotlin 1.9.0 stabilizes several language features, including data objects, the 'entries' property for Enum classes, secondary constructors for inline value classes, and the \"range until\" operator.",
+      "url": "https://www.youtube.com/watch?v=fvwTZc-dxsM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Learn rememberCoroutineScope - Mastering Side Effects 😁!",
+      "summary": "In This Mini series, Charfaoui Younes teaches about Compose Side Effects API. Get to know all the options you have to create outstanding compose UIs.",
+      "url": "https://www.youtube.com/watch?v=Gf5esAfQ87A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introducing Kotlin Notebook",
+      "summary": "Kotlin Notebook is a new plugin for IntelliJ IDEA Ultimate that combines the power of Kotlin with the concept of “notebooks”.",
+      "url": "https://www.youtube.com/watch?v=2PLYlDJPelQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Developer Expert Series: Ahmed Tikiwa",
+      "summary": "Meet Ahmed Tikiwa, an Android #GDE from the Netherlands. Ahmed explains how the GDE program has evolved to expand the ways you can become a GDE.",
+      "url": "https://www.youtube.com/watch?v=Rl2dmjb2hQo",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "number": 154,
+  "date": "2015-05-24",
+  "href": "/issues/issue-154",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用影像辨識測試 Android",
+      "summary": "本文以基礎範例示範如何用影像辨識測試手機遊戲，並說明需要哪些素材與測試腳本。",
+      "url": "http://testdroid.com/news/how-to-use-image-recognition-for-mobile-app-and-game-testing",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Wear 最新更新帶來多項實用新功能",
+      "summary": "Android 開發者推廣工程師 Adam Koch 介紹新版 Wearable UI 函式庫的幾項變更。",
+      "url": "https://plus.google.com/+AdamKoch/posts/82sxpJEiaXJ",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Transitions API 製作 Android 應用程式動畫",
+      "summary": "Android 自 4.4 KitKat 起提供 Transitions API。支援函式庫也提供這套 API，因此幾乎所有 Android 版本都能用它製作動畫。",
+      "url": "http://cases.azoft.com/create-android-app-animations-using-transitions-api/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "復仇者聯盟遇上 Dagger2、RxJava 與 Retrofit：用 Clean Architecture 串起三者",
+      "summary": "如果你是 Android 開發者，還不熟悉 Dagger 2、RxJava 或 Retrofit，這個系列會從 Clean Architecture 的角度，介紹如何搭配使用這些框架。",
+      "url": "http://saulmm.github.io/when-Thor-and-Hulk-meet-dagger2-rxjava-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OkHttp 2.4.0-RC1 新增 HttpUrl",
+      "summary": "Java 的兩套內建 API 都不方便讀取 URL 查詢參數，往往得搭配好幾個類別才能辦到。OkHttp 2.4-RC1 新增的 HttpUrl 類別讓 URL 更容易處理。",
+      "url": "https://publicobject.com/2015/05/17/okhttp-2-4-0-rc1-has-httpurl/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "手動實作版面配置轉場（第 2 篇）",
+      "summary": "Mark Allison 進一步探討如何在兩種不同的版面配置狀態之間自動產生轉場動畫。",
+      "url": "https://blog.stylingandroid.com/manual-layout-transitions-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Stinson 的 Mosby 攻略",
+      "summary": "Hannes Dorfmann 實作了一個電子郵件用戶端範例，示範如何使用 Android 的 Model-View-Presenter 函式庫 Mosby，並解答常見問題。",
+      "url": "http://hannesdorfmann.com/android/mosby-playbook/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fragmented Podcast 第 8 集",
+      "summary": "Donn 與 Kaushik 訪問 Pocket Casts Android 版的主力開發者之一 Philip Simpson，聊聊哪些工具、訣竅與技巧幫助獨立應用程式開發者擴大規模、持續成長並提升效率。",
+      "url": "http://fragmentedpodcast.com/episodes/8/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android 應用程式能做單元測試，我學到了什麼？",
+      "summary": "本文整理「讓 Android 應用程式能做單元測試」系列文章的結論。",
+      "url": "http://philosophicalhacker.com/2015/05/22/what-ive-learned-from-trying-to-make-an-android-app-unit-testable/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "該用哪些裝置測試？",
+      "summary": "應用程式測試要有用，就得涵蓋客戶實際使用的行動裝置。最新一期 Mobile Test Coverage Index 分析 360,000 名應用程式使用者與 4,000 種裝置配置，幫你選定測試裝置，更有把握地進行測試。可在這裡取得報告。",
+      "url": "http://go.perfectomobile.com/test-coverage-index/?utm_source=tcr-aw",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "掌握求職主動權",
+      "summary": "在 Hired 建立個人檔案，科技公司就會在 1 週內主動邀請你加入。你可以一開始就看到薪資與股權條件，也能自由決定是否接受。有興趣就加入 Hired！",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-q2_15-androidweeklyspons",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Mizuu",
+      "summary": "Mizuu 是一款容易上手的 Android 開源媒體中心，可管理所有電影與影集檔案，並自動取得片名、劇情簡介、封面與演員等資訊。",
+      "url": "https://github.com/MizzleDK/Mizuu",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rx-android-architecture",
+      "summary": "這個企圖心十足的範例專案以資料串流為基礎，示範使用 RxJava 的 Android 應用程式參考架構。",
+      "url": "https://github.com/tehmou/rx-android-architecture",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxRecyclerView",
+      "summary": "專為採用 RxJava 的應用程式設計，極易上手的 RecyclerView Adapter。",
+      "url": "https://github.com/exallium/RxRecyclerView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "JumpingBeans",
+      "summary": "這個以 Span 為基礎的函式庫能讓文字像墨西哥跳豆一樣跳動，更像是 Hangouts 用來表示對方正在輸入的「...」，也能用來表示其他活動仍在進行。",
+      "url": "https://github.com/frakbot/JumpingBeans",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "用 Android Wear 開發智慧手錶應用程式",
+      "summary": "Paul Lammertsma 在阿姆斯特丹 mdevcon 2015 的 Android Wear 議程中談穿戴式裝置。",
+      "url": "https://www.youtube.com/watch?v=Qn_aaJIJlvY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "深入了解 Android 啟動流程",
+      "summary": "Dave Smith 概述從按下電源鍵到顯示 Launcher 的 Android 開機流程，也探討 Android 應用程式的啟動過程。",
+      "url": "https://youtu.be/5SQP0qfUDjI",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "調查：你使用哪些工具？",
+      "summary": "Developer Economics 研究計畫追蹤不同平台、市場區隔與地區的開發者對收益、應用程式、工具及 API 等議題的看法。這是該計畫至今規模最大的開發者調查，涵蓋行動裝置、IoT、桌面與雲端。主要調查結果將於 7 月下旬開放社群免費下載。",
+      "url": "http://vmob.me/DE3Q15AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Android 有什麼新功能？Hack@Home",
+      "summary": "無論在家、辦公室或學校，都能參加 Google 的兩小時開發者直播活動。你可以試用 Google I/O 發表的 Android 新功能，並直接向介紹這些功能的 Google 團隊成員提問。",
+      "url": "https://events.withgoogle.com/whats-new-in-android-hackhome/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Droidcon NYC，8 月 27–28 日",
+      "summary": "一起參加全球規模最大的社群主辦 Android 開發者大會！",
+      "url": "http://droidcon.nyc/2015/",
+      "sponsored": false
+    }
+  ]
+}

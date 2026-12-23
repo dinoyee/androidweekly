@@ -1,0 +1,154 @@
+{
+  "number": 611,
+  "date": "2024-02-25",
+  "href": "/issues/issue-611",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Stop Using Test Tags in the Jetpack Compose Production Code",
+      "summary": "Tomáš Repčík considers ways to replace test tags with semantics that bring more than just testing capabilities.",
+      "url": "https://proandroiddev.com/stop-using-test-tags-in-the-jetpack-compose-production-code-b98e2679221f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Survey Results: 2024 Mobile App Builders Report",
+      "summary": "Grab your copy of our latest report, with results found in a survey of 1,000+ global mobile app builders, including engineers, engineering managers, CTOs, and VPs. Discover their priorities and pain points, how these factors affect app building, and how you can leverage the key take-aways to improve your mobile app.",
+      "url": "https://get.embrace.io/mobile-app-builders-report/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-2-18-24&campaign_id=701Ux000005ubusIAA",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Navigation - Full Guide",
+      "summary": "Narayan Panthi's deep dive into Compose Navigation with nested, multiple backstack & dialog navigation.",
+      "url": "https://blog.kotlin-academy.com/mastery-navigation-in-jetpack-compose-db00b0a0ef75",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile releases are broken, but that’s OK… right?",
+      "summary": "You may not realize it, but mobile engineers are likely treated as second-class citizens in your org. The steady stream of busywork required to get an app shipped is a huge time and resource sink that gets shrugged off because it’s just how things work. This status quo isn’t good enough. Read why.",
+      "url": "https://get.runway.team/releases-are-broken?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=febsponsors",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Evolving our Android CI to the Cloud (2/3): Dockerizing the Tasks",
+      "summary": "Victor Caveda dives into the nitty-gritty of dockerizing your Android build tasks — the foundation of a Cloud-based CI.",
+      "url": "https://medium.com/bestsecret-tech/evolving-our-android-ci-to-the-cloud-2-3-dockerizing-the-tasks-0d0493dea77f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Refining Compose API for design systems",
+      "summary": "Yury takes a look at possible implementations of a design component and how to find a balance making Compose components both easy to use and enforce design system guidelines.",
+      "url": "https://medium.com/bumble-tech/refining-compose-api-for-design-systems-d652e2c2eac3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ins and Outs of Kotlin Variance",
+      "summary": "Udit Verma plays with the Kotlin concept of variance and shows how it can be applied to an implementation.",
+      "url": "https://proandroiddev.com/ins-and-outs-of-kotlin-variance-5db6f45a474e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Overlapping Lists — Custom Composable Vs RecyclerView",
+      "summary": "Rahul Ray takes a look at implementing a very often used UI design called overlapping list.",
+      "url": "https://proandroiddev.com/overlapping-lists-custom-composable-vs-recyclerview-9d0655c5a20e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Container transform animation with Jetpack Compose",
+      "summary": "Ruslan Myhal examines container transform, an animation pattern that transforms one container into another, typically using a shared element to connect two UI elements.",
+      "url": "https://proandroiddev.com/container-transform-animation-98e5e74a15c9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Preferences Datastore is slow",
+      "summary": "Ishan Vohra considers why preferences Datastore is slow, but you should still choose it over Shared Preferences.",
+      "url": "https://proandroiddev.com/preferences-datastore-is-slow-but-you-should-still-choose-it-over-shared-preferences-heres-why-a5dc51c4a29e",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior UI/UX Engineer for Android / Remote",
+      "summary": "Join IMG.LY as a Senior UI/UX Engineer for Android. In this role, you'll be at the forefront of crafting and deploying high-quality user interfaces across IMG.LY’s products using Kotlin & Jetpack Compose. The ideal candidate is passionate about mobile development, user-experience, and has a keen eye for detail.",
+      "url": "https://imgly.jobs.personio.com/job/618721?_pc=691446&display=en",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (UK, Ireland, Spain, Hungary, Czechia, Poland)",
+      "summary": "You'll be leading projects from proposal through postmortem, taking ownership of delivering, maintaining and improving major application features. In our remote and collaborative environment, you'll work with various stakeholders to raise the standard of trust online.",
+      "url": "https://duckduckgo.recruitee.com/o/senior-android-engineer-remote-2024",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeOClock",
+      "summary": "Draw Wear OS Watch Faces with Compose Canvas (& runtime)",
+      "url": "https://github.com/Splitties/ComposeOClock",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "New HexFormat Tooling in Kotlin 1.9",
+      "summary": "Dave Leeds checks out Kotlin 1.9's new experimental HexFormat class and its related functions!",
+      "url": "https://www.youtube.com/watch?v=8EZTn3oGqt8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Voyager: Navigation Solution for Compose Multiplatform",
+      "summary": "Learn about Voyager, a navigation solution for Compose Multiplatform.",
+      "url": "https://www.youtube.com/watch?v=7Xv38k4cCMc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Getting started with anonymous authentication and account linking on Android",
+      "summary": "Learn how to implement a smooth onboarding process for your Android app using Anonymous Authentication and Account Linking.",
+      "url": "https://www.youtube.com/watch?v=moZssMRVoWI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fan’otations",
+      "summary": "Tor, Romain, and Chet talk about one of Tor’s favorite topics: Lint.",
+      "url": "https://www.youtube.com/watch?v=IQijvxZZaPg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Mastering Jetpack Compose Previews - Test your UI before it tests you!",
+      "summary": "Priya Sindkar explores various techniques for using Jetpack Compose Previews to build and test state-of-the-art Android apps across different form factors.",
+      "url": "https://www.youtube.com/watch?v=3r4QPMug5Kg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Define REST Endpoints Using Ktor Part 2 - Build a Fullstack Kotlin Application",
+      "summary": "Nate Ebel continues stubbing out REST endpoints using Ktor in this series of livecasts.",
+      "url": "https://www.youtube.com/watch?v=zLylSzGkyAQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "derivedStateOf VS. remember(key) - THIS is Really the Difference",
+      "summary": "Philipp Lackner shows you the difference of derivedStateOf VS. remember(key).",
+      "url": "https://www.youtube.com/watch?v=_bb0PVBe3eQ",
+      "sponsored": false
+    }
+  ]
+}

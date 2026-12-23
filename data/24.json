@@ -1,0 +1,77 @@
+{
+  "number": 24,
+  "date": "2012-04-23",
+  "href": "/issues/issue-24",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上使用點陣字型",
+      "summary": "想在 Android 遊戲或其他應用程式中使用點陣字型嗎？這篇文章說明如何實作自己的 SurfaceView。",
+      "url": "http://obviam.net/index.php/using-bitmap-fonts-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "該選哪個 API 等級作為目標？",
+      "summary": "這篇文章清楚說明如何設定 targetSdkVersion 和 minSdkVersion。",
+      "url": "http://simonvt.net/2012/02/07/what-api-level-should-i-target/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android C2DM 的 Client Login 金鑰即將到期",
+      "summary": "接下來幾週，部分較舊的 Client Login 驗證金鑰將陸續到期。如果你目前用來向 C2DM 伺服器驗證身分的權杖是在 2011 年 10 月前產生的，就會失效。",
+      "url": "http://android-developers.blogspot.de/2012/04/android-c2dm-client-login-key.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 31 天：第 3 天，複習 Java",
+      "summary": "",
+      "url": "http://chrisrisner.com/31-Days-of-Android--Day-3---A-Java-Refresher",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DataDroid",
+      "summary": "DataDroid 是一套協助開發 RESTful Android 應用程式的函式庫。",
+      "url": "https://github.com/foxykeep/datadroid",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ViewFlow UI",
+      "summary": "ViewFlow UI 元件是可水平捲動的 ViewGroup，由 Adapter 提供項目。這個元件最近已更新並有所改進。",
+      "url": "https://github.com/pakerfeldt/android-viewflow",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Mock Http Server",
+      "summary": "測試 HTTP 服務有時很麻煩。Vladimir Vivien 製作了一個模擬 HTTP 伺服器，方便你測試自己的服務。",
+      "url": "https://github.com/vladimirvivien/workbench/tree/master/android-tutorials/MockHttpServer",
+      "sponsored": false
+    },
+    {
+      "section": "Screencasts",
+      "title": "Android REST 用戶端應用程式",
+      "summary": "這場演講將介紹在 Android 平台開發 RESTful 應用程式時，需要考量哪些架構問題。",
+      "url": "http://watchlaterapp.com/wEP",
+      "sponsored": false
+    },
+    {
+      "section": "Screencasts",
+      "title": "掌握 C2DM 的螢幕錄影教學",
+      "summary": "",
+      "url": "http://watchlaterapp.com/arYY",
+      "sponsored": false
+    },
+    {
+      "section": "App of the Week",
+      "title": "Spotify",
+      "summary": "Spotify 將數百萬首歌曲帶到 Android，讓音樂隨時與你相伴。",
+      "url": "https://play.google.com/store/apps/details?id=com.spotify.mobile.android.ui&feature=search_result&hl=en",
+      "sponsored": false
+    }
+  ]
+}

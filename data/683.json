@@ -1,0 +1,203 @@
+{
+  "number": 683,
+  "date": "2025-07-13",
+  "href": "/issues/issue-683",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🚀 用自動化 QA 加快 Android 應用程式發布",
+      "summary": "Android 手動測試耗時、零散且不可靠，測試裝置涵蓋不足時，重大錯誤也容易漏網。QA Wolf 能在數週內達到 80% 自動化測試涵蓋率，透過高擬真 Android 模擬器執行測試，完整支援手勢、感測器與視覺測試。測試可 100% 平行執行，沒有偶發性失敗，讓你更快、更有把握地發布應用程式。瞭解更多。",
+      "url": "https://www.qawolf.com/solutions/android-testing?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=ACQ_All_Demo_Conversions__NewsletterAudience_-_Newsletter_FasterAndroidAppReleases_20250712-None_Experiment-FALSE&utm_term=cta-LearnMore&utm_content=FasterAndroidAppReleases_LearnMore_None_Headline%3AFasterAndroidAppReleasesWithAutomatedQA_3B3BEF_0DF2CC%2CFFFFFF_1200x1200_Newsletter-PrimaryPlacement_20250712_v1_QAWolfIllustration",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 專案中用 Detekt 提升 Kotlin 程式碼品質",
+      "summary": "Anand Gaur 示範如何在 Android 專案中搭配 Detekt 與自訂規則，確保 Kotlin 程式碼簡潔、易於維護。",
+      "url": "https://medium.com/@anandgaur2207/improve-your-kotlin-code-quality-with-detekt-in-android-135615ab8caf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 文字轉語音完整指南",
+      "summary": "Ashiq Fury 說明如何在 Android 應用程式中實作進階 TTS 功能，包括暫停、繼續朗讀，以及醒目標示正在朗讀的字詞。",
+      "url": "https://proandroiddev.com/mastering-android-text-to-speech-the-ultimate-guide-8932b21afcda",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "模組化 Ktor：打造可擴充的後端",
+      "summary": "瞭解如何將 Ktor 服務模組化，提升後端的擴充性、可測試性與開發效率。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/07/modular-ktor-building-backends-for-scale/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "休眠時也能運作：用 KMP 實作跨平台背景同步",
+      "summary": "學習如何在 KMP 中搭配 Android 的 WorkManager 與 iOS 的 BGTaskScheduler，設定跨平台背景同步。",
+      "url": "https://medium.com/@kmpbits/sleeping-but-working-cross-platform-background-sync-with-kmp-70811e1dbd90",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何打造吸睛的動畫進度按鈕",
+      "summary": "Jyotimoy Kashyap 示範如何在 Jetpack Compose 中以填滿按鈕的動畫呈現進度，讓使用者更清楚掌握進展。",
+      "url": "https://proandroiddev.com/creating-an-engaging-progress-button-in-jetpack-compose-29ff8d5e383c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔍 用實測取代猜測：自製應用程式效能追蹤系統",
+      "summary": "Akniyet Arysbayev 說明如何運用 Systrace 與自訂追蹤，打造能準確量測應用程式效能的追蹤系統。",
+      "url": "https://proandroiddev.com/stop-guessing-start-measuring-diy-app-performance-tracing-for-android-0dd044ca33e9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "snapshotFlow 還是 collectAsState？如何為 Jetpack Compose 選對工具",
+      "summary": "Dmitry Glazunov 說明，collectAsState 適合直接更新 UI 狀態，而 snapshotFlow 適合將 Compose 狀態變化轉為 Flow，讓 UI 更順暢地處理變化。",
+      "url": "https://proandroiddev.com/snapshotflow-or-collectasstate-how-to-pick-the-right-tool-for-jetpack-compose-d6f1cc9d2123",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Multiplatform + Ktor：安全的網路連線",
+      "summary": "Arul mani 說明如何設定 Ktor，讓 Compose Multiplatform 各目標平台共用網路程式碼與 Bearer 驗證。",
+      "url": "https://proandroiddev.com/compose-multiplatform-ktor-secure-networking-with-bearer-auth-and-shared-code-93a5e32b2c4e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Now in Android #119",
+      "summary": "本期涵蓋 Android 16、桌面體驗、自適應應用程式、測試影片、AndroidX 等主題。",
+      "url": "https://medium.com/androiddevelopers/now-in-android-119-7b86ad2b3e81",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "談 Compose 的無障礙焦點",
+      "summary": "Eevis Panula 釐清 Compose 中無障礙焦點與鍵盤焦點的差異，並分享如何管理焦點與巡覽順序，改善使用者體驗。",
+      "url": "https://eevis.codes/blog/2025-07-07/its-all-about-accessibility-focus-and-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Victor Brandalise 談 Jetpack Compose 的巢狀捲動",
+      "summary": "Victor Brandalise 說明如何協調巢狀 Compose 版面配置的捲動行為，讓互動更流暢。",
+      "url": "https://victorbrandalise.com/nested-scrolling-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 程式碼中使用 Google 的 Agent Development Kit for Java",
+      "summary": "John O’Reilly 示範如何在 Kotlin 中使用 Google 的 ADK Java 工具套件，涵蓋 Gradle 設定、Gemini 模型設定、AI 代理工具與開發者介面。",
+      "url": "https://johnoreilly.dev/posts/kotlin-adk/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向全球超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LazyTimetable",
+      "summary": "為 Android Jetpack Compose 打造的高效能時間表 composable，支援延遲載入。",
+      "url": "https://github.com/MoyuruAizawa/LazyTimetable",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MBCompass",
+      "summary": "MBCompass 是使用 Jetpack Compose 開發的 Android 指南針應用程式，簡單易用且功能豐富。",
+      "url": "https://github.com/MubarakNative/MBCompass",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-mcp-sdk",
+      "summary": "這個 Android 函式庫整合 MCP Kotlin SDK，讓 Android 應用程式能架設 MCP（Model Context Protocol）伺服器。",
+      "url": "https://github.com/kaeawc/android-mcp-sdk",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 搶先體驗計畫推出 Canary 頻道",
+      "summary": "Google 宣布推出持續更新的 Android Canary 頻道，讓開發者能持續取得早期建置版本並提供意見回饋。",
+      "url": "https://android-developers.googleblog.com/2025/07/android-canary.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓 Android 應用程式改用 16 KB 記憶體分頁",
+      "summary": "Google 呼籲原生應用程式開發者在 2025 年 11 月 1 日前採用 16 KB 記憶體分頁，以提升效能並符合 Android 15 的要求。",
+      "url": "https://android-developers.googleblog.com/2025/07/transition-to-16-kb-page-sizes-android-apps-games-android-studio.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Jason Pearson 一起探索 Android MCP SDK",
+      "summary": "跟著 Jason Pearson，透過 Android MCP（Model Context Protocol）SDK 探索 AI 的世界。",
+      "url": "https://thebakery.dev/99/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "一次掌握 Material 的最新演進",
+      "summary": "一次掌握 Material 最新演進的重點。",
+      "url": "https://www.youtube.com/watch?v=StTkiL8IXus",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play PolicyBytes：2025 年 7 月政策更新",
+      "summary": "Google Play 信任與安全團隊北美區域營運部門的 Bohdan 分享 2025 年 7 月 Google Play 政策公告的重點。",
+      "url": "https://www.youtube.com/watch?v=fE8YRPejcnM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "備份與還原，讓每筆資料都找得回來",
+      "summary": "主持人 Tor 與 Chet 邀請 Android Consumer Experience 團隊的 Graham、Piyush，以及 Android Studio 團隊的 Alon，一起討論 Android 的備份與還原。",
+      "url": "https://www.youtube.com/watch?v=X_wUmfatDe0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "開發者為什麼該測試應用程式，又該怎麼做？",
+      "summary": "mohsenoid 與 Vitaly Sharovatov 深入探討軟體開發中常被忽略卻影響深遠的做法：由開發者測試自己寫的程式碼。",
+      "url": "https://www.youtube.com/watch?v=2ouS1rMTM74",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 中有狀態與無狀態的 composable 有何差異？",
+      "summary": "Philipp Lackner 比較兩種 Composable UI 元件：一種使用 remember 與 mutableStateOf 保存本機狀態，另一種本身無狀態，從外部接收 UI 狀態，通常由 ViewModel 提供。",
+      "url": "https://www.youtube.com/watch?v=C8IfGDrmwiE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "逐步讓舊專案重新上架",
+      "summary": "Jov Mit 逐步示範如何將 2 年前的應用程式升級至最新版本，以便重新發布到 Play 商店。",
+      "url": "https://www.youtube.com/watch?v=zFfKqlmlfPE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與語言演進團隊一起看 Kotlin 2.2 直播",
+      "summary": "隨著 Kotlin 2.2 推出，JetBrains 的 Kotlin 團隊持續改進語言。這場直播將介紹 Kotlin 2.2 的新功能。",
+      "url": "https://www.youtube.com/watch?v=jne3923lWtw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 16、測試、桌面體驗、AndroidX 等最新消息",
+      "summary": "Meghan 分享 Android 16 發布等消息，並介紹桌面視窗體驗的開發者預覽版、自適應應用程式的開發等主題。",
+      "url": "https://www.youtube.com/watch?v=fZ6HrQb2EYY",
+      "sponsored": false
+    }
+  ]
+}

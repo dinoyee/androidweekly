@@ -1,0 +1,231 @@
+{
+  "number": 710,
+  "date": "2026-01-18",
+  "href": "/issues/issue-710",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Curious about building with React Native?",
+      "summary": "An Android developer's guide to React Native breaks down the mental shift, from XML & Activities to components, hooks and state management - especially if you’re coming from View-based or Jetpack Compose. Read the full guide.",
+      "url": "https://fandf.co/49cCAl0",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dependency Injection with Koin, the minimal setup (KMP)",
+      "summary": "Tezov outlines a minimal Koin configuration approach tailored for Kotlin Multiplatform projects.",
+      "url": "https://itnext.io/dependency-injection-with-koin-the-minimal-setup-kmp-d696ae2db09f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Journey to Compose Hot Reload 1.0",
+      "summary": "Sebastian Sellmair and Azat Abdullin describe stable Compose Hot Reload 1.0 enabling zero-configuration dynamic UI updates in Compose Multiplatform.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/01/the-journey-to-compose-hot-reload-1-0-0/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NavEntryScope: The missing scope in Android Hilt",
+      "summary": "Luca presents NavEntryScope to bridge Hilt’s scope gaps and manage shared dependencies per navigation entry.",
+      "url": "https://engineering.mercari.com/en/blog/entry/20260108-naventryscope-the-missing-scope-in-android-hilt/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building AI Agents in Kotlin – Part 4: Delegation and Sub-Agents",
+      "summary": "Bruno Lannoo shows how delegation and sub-agents help structure scalable AI agent architectures in Kotlin.",
+      "url": "https://blog.jetbrains.com/ai/2026/01/building-ai-agents-in-kotlin-part-4-delegation-and-sub-agents/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Update your Kotlin projects for Android Gradle Plugin 9.0",
+      "summary": "Márton Braun explains the essential changes developers must apply to keep Android projects compatible with Android Gradle Plugin 9.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/01/update-your-projects-for-agp9/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Easiest Way to Add Haptic Feedback in Compose Multiplatform",
+      "summary": "Suhyeon Kim showcases a declarative haptic-feedback library that makes implementing cross-platform tactile interactions in Compose Multiplatform easy.",
+      "url": "https://proandroiddev.com/the-easiest-way-to-add-haptic-feedback-in-compose-multiplatform-31fc4cb85ea2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "in, out, reified: A Practical Guide to Kotlin Generics",
+      "summary": "Anshul Vyas breaks down how Kotlin’s in, out, and reified generics enable safer, more flexible type-safe code with examples.",
+      "url": "https://proandroiddev.com/in-out-reified-a-practical-guide-to-kotlin-generics-2beb6b9eb67a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Beyond Flat Lists: Build Expressive Material 3 Lists in Compose",
+      "summary": "Nav Singh showcases Material3 ListItem upgrades, adding segmented variants and integrated selection and click behaviors with expressive elevation, shape, and motion support.",
+      "url": "https://proandroiddev.com/beyond-flat-lists-build-expressive-material-3-lists-in-compose-65e6f8f355fb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Supercharging Android Studio AI",
+      "summary": "Angélica Oliveira and Aline Ayres explain configuring Android Studio’s AI with MCP servers, alternate models, and prompt libraries to enhance development workflows.",
+      "url": "https://medium.com/google-developer-experts/supercharging-android-studio-ai-e59e609a84dd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines Cancellation and Exception Handling",
+      "summary": "Vasya Drobushkov clarifies cancellation and exception handling in Kotlin coroutines and suggests relying on safe return types over exceptions.",
+      "url": "https://krossovochkin.com/posts/2026_01_11_kotlin_coroutines_cancellation_and_exception_handling/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reducing Unnecessary Recompositions in Jetpack Compose",
+      "summary": "Victor Brandalise outlines practical techniques to minimize unnecessary recompositions in Jetpack Compose for better performance.",
+      "url": "https://victorbrandalise.com/reducing-unnecessary-recompositions-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Custom Text Rendering with Jetpack Compose",
+      "summary": "Segun Famisa shows how custom text rendering in Compose enables deeper control using TextMeasurer and Canvas.",
+      "url": "https://segunfamisa.com/posts/exploring-custom-text-rendering-in-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a Responsive Tab Row in Jetpack Compose",
+      "summary": "Joe Birch demonstrates a responsive Compose TabRow that adapts layout based on available space.",
+      "url": "https://joebirch.co/android/building-a-responsive-tab-row-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Beyond Font Scaling: Large Content Viewer with Compose",
+      "summary": "Eevis Panula shows how Compose layouts can adapt content structure, not just text size, to improve accessibility.",
+      "url": "https://eevis.codes/blog/2026-01-17/beyond-font-scaling-large-content-viewer-with-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "flinger",
+      "summary": "Customizable Fling Physics for Jetpack Compose. Take full control of scroll momentum in LazyColumn, LazyRow, Pagers, and more with 9+ presets, snap behavior, and adaptive physics.",
+      "url": "https://github.com/iamjosephmj/flinger",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Mozart",
+      "summary": "Mozart is a library that allows you to create Android Live Wallpapers using Jetpack Compose.",
+      "url": "https://github.com/creativedrewy/Mozart",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "jindong",
+      "summary": "Declarative Haptic Feedback Library for Compose Multiplatform",
+      "url": "https://github.com/compose-jindong/jindong",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform: Navigation 3, and Stable Compose Hot Reload & more",
+      "summary": "Elvira Mustafina introduces Compose Multiplatform 1.10.0 with performance, API, and stability improvements across all supported platforms.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/01/compose-multiplatform-1-10-0/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Gradle plugin 9.0.0 - January 2026",
+      "summary": "Android Gradle plugin 9.0 is a major release that brings API and behavior changes.",
+      "url": "https://developer.android.com/build/releases/agp-9-0-0-release-notes",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "LLM flexibility, Agent Mode improvements in Android Studio Otter 3 Feature Drop",
+      "summary": "Google introduces more flexible LLM selection and enhanced Agent Mode capabilities in Android Studio to support complex, multi-step developer workflows.",
+      "url": "https://android-developers.googleblog.com/2026/01/llm-flexibility-agent-mode-improvements.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What’s new in Android Studio Otter",
+      "summary": "Discover the new features and updates in Android Studio Otter Feature Drops 1, 2, and 3.",
+      "url": "https://www.youtube.com/watch?v=WQhiA25aExI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "XR: Virtually here",
+      "summary": "Join hosts Tor, Chet, and Romain as they sit down with Diego Perez (Android Studio) and Patrick Fuentes (Developer Relations) to explore the new frontiers of Android XR.",
+      "url": "https://www.youtube.com/watch?v=1TYeFGufawk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to get the right CoroutineScope",
+      "summary": "We know we're not supposed to use `GlobalScope`. Dave Leeds examines what CoroutineScope we should use instead.",
+      "url": "https://www.youtube.com/watch?v=fngzEKzTVfc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "From Vibe coding to Software engineering - Fragmented",
+      "summary": "Fragmented is changing. New direction, new cohost. Kaushik explains the pivot from Android to AI development and introduces Iury Souza.",
+      "url": "https://fragmentedpodcast.com/episodes/300/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Nav2 vs. Nav3 - Which Library For a Production Android App In 2026?",
+      "summary": "Philipp Lackner talks about which navigation library in Jetpack Compose is recommended in a real production Android app in early 2026.",
+      "url": "https://www.youtube.com/watch?v=R4sTHK2QoWw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Configure MCP Servers and Custom Models in Android Studio",
+      "summary": "Angélica Oliveira and Aline Ayres show how to enhance Android Studio AI with MCP servers, external models, and custom prompt libraries.",
+      "url": "https://www.youtube.com/watch?v=W9d06eRyNU8",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Once Upon a Time, there was a podcast",
+      "summary": "Chet Haase tells a \"fictional\" podcast origin story to reflect on how creative projects change once reality meets initial enthusiasm.",
+      "url": "https://chethaase.medium.com/once-upon-a-time-there-was-a-podcast-5851ebd6a063",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Make nice tools",
+      "summary": "Paul Samuels shares insights from evolving a developer tool to improve developer experience by reducing friction, enhancing usability, and fostering broader contribution",
+      "url": "https://paul-samuels.com/blog/2026/01/15/make-nice-tools/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "3-minute Android Developers Survey",
+      "summary": "JetBrains is running a quick 3-minute survey for Android developers about cross-platform development, including Kotlin-based code sharing: what you’ve heard of, how you feel about different approaches, and what influences the decision to use them (or not). As a thank you, thoughtful responses can enter a raffle to win either a $50 Amazon gift card or a 6-month JetBrains All Products Pack subscription.",
+      "url": "https://surveys.jetbrains.com/s3/8723a6b7c448",
+      "sponsored": false
+    }
+  ]
+}

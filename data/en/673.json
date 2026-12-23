@@ -1,0 +1,168 @@
+{
+  "number": 673,
+  "date": "2025-05-04",
+  "href": "/issues/issue-673",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build faster than your coffee cools ☕️🚀",
+      "summary": "Tired of builds slower than Monday mornings? This Bitrise guide spills the secrets to turbocharging your Android workflow, locking down security, and launching apps smoother than a bug-free pull request. Ready to push code faster and hit green builds?",
+      "url": "https://bitrise.io/streamlining-android-app-development-and-mobile-release-best-practices?utm_medium=paid_other&utm_source=android%20weekly&utm_campaign=all_ebook_streamlining-android-app-development-and-mobile-release_all_2025-04-24&utm_content=nl_sponsorship",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering LinkAnnotation: The Modern Approach to Text Links",
+      "summary": "Nav Singh explains how to replace deprecated ClickableText with LinkAnnotation in Jetpack Compose, enabling more flexible and maintainable in-app link handling.",
+      "url": "https://proandroiddev.com/mastering-linkannotation-the-modern-approach-to-text-links-26fbde09b158",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Effective Strategies for Testing Asynchronous Kotlin Code",
+      "summary": "Ignacio Carrión shares patterns for reliably testing Kotlin coroutines and flows, focusing on controlling coroutine execution in unit tests.",
+      "url": "https://carrion.dev/en/posts/coroutine-testing-patterns/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Get modern mobile observability built on OTel",
+      "summary": "Are you tired of using error tracking tools that do not communicate with backend teams or solve complex issues? Check out this quick video to learn how Embrace can help your entire organization keep a finger on the pulse of app performance and user experience.",
+      "url": "https://embrace.io/video/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-5-4-2025",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin runCatching Explained: A Cleaner Alternative to try-catch?",
+      "summary": "Arpit Choudhary explains how Kotlin’s runCatching provides a cleaner, functional alternative to try-catch for handling exceptions.",
+      "url": "https://medium.com/@arpit.choudhary/kotlin-runcatching-explained-a-cleaner-alternative-to-try-catch-5010a326062d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How I Built a Plugin to Solve My Most Annoying KMM Dev Problem",
+      "summary": "Abdelraouf Sabri built the OpenInTools plugin to simplify KMM development by enabling quick access to Xcode and other tools directly from IntelliJ IDEA.",
+      "url": "https://medium.com/@abd3lraouf/how-i-built-a-plugin-to-solve-my-most-annoying-kmm-dev-problem-91acf3ab2c60",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ensure public interface reliability: Tracking API compatibility for Android and Kotlin",
+      "summary": "Jaewoong Eum explains how to ensure Android SDK stability by using tools like Binary Compatibility Validator and Metalava to track and prevent unintended public API changes.",
+      "url": "https://www.revenuecat.com/blog/engineering/binary-compatability/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Room Database",
+      "summary": "Nathan Kayumba introduces the Room persistence library as a way to give Android apps local memory, enabling structured data storage and retrieval through a simplified abstraction over SQLite.",
+      "url": "https://nathan79c.hashnode.dev/room-giving-your-android-app-a-memory",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Securing Android: Behind a few seconds of payment transaction",
+      "summary": "Sofien Rahmouni outlines a multi-layered approach to securing Android payment apps, including runtime checks for debugging, root access, and developer options, along with code obfuscation and integrity verification.",
+      "url": "https://proandroiddev.com/securing-android-behind-a-few-seconds-of-payment-transaction-630b65905b9a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Use Kotlin Notebooks for Productive Development",
+      "summary": "Ilya Muradyan introduces Kotlin Notebooks in IntelliJ IDEA 2025.1, highlighting their use for interactive development, rapid prototyping, and seamless code execution within the IDE.",
+      "url": "https://blog.jetbrains.com/idea/2025/04/how-to-use-kotlin-notebooks-for-productive-development/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Structuring Ktor Projects Using Domain-Driven Design (DDD) Concepts",
+      "summary": "Anton Arhipov provides a step-by-step guide to structuring Ktor projects using Domain-Driven Design principles, demonstrating the approach by building a minimalistic CRM system.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/04/domain-driven-design-guide/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Proto vs JSON: When to Use Which (and Why)",
+      "summary": "Rahul Ray compares JSON and Proto, recommending Proto for performance-critical apps and JSON for human-readable configurations and public APIs.",
+      "url": "https://proandroiddev.com/proto-vs-json-when-to-use-which-and-why-525256a4d4ed",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Avoid using Array in the data class constructor in Kotlin",
+      "summary": "Anatolii Frolov warns that using Array in Kotlin data classes can cause equality issues and suggests using List instead for correct comparisons.",
+      "url": "https://proandroiddev.com/avoid-using-array-in-the-data-class-constructor-in-kotlin-ebc308e46a95",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "night-clock",
+      "summary": "A simple, elegant, and always-on digital clock",
+      "url": "https://github.com/amitmerchant1990/night-clock",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Announcing Android support of digital credentials",
+      "summary": "Google introduces native support for digital credentials in Android via the Credential Manager’s DigitalCredential API, enabling apps to issue and verify verifiable credentials like IDs and memberships using OpenID standards",
+      "url": "https://android-developers.googleblog.com/2025/04/announcing-android-support-of-digital-credentials.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Push Notification Flow using FCM",
+      "summary": "Learn about Android push notification flow using Firebase Cloud Messaging.",
+      "url": "https://www.youtube.com/watch?v=TrufwW4ILHg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Sergio Sastre, Screenshot testing and TDD",
+      "summary": "Sergio Sastre discusses screenshot testing and test-driven development (TDD) in Android, sharing insights on how visual regression testing can improve UI reliability and developer confidence.",
+      "url": "https://open.spotify.com/episode/4JamG9Gg5XHKjp0B4I9z7i",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Productive Day In The Life Of a Software Engineer",
+      "summary": "Daniel Atitienei takes you through a productive day in the life of a developer!",
+      "url": "https://www.youtube.com/watch?v=LNINtTQKuIc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How Kotlin Developers Use JetBrains AI Assistant in IntelliJ IDEA",
+      "summary": "JetBrains AI Assistant is built into IntelliJ IDEA to help you write Kotlin stay focused and code faster. In this video, we walk you through how it works and what it can do – from smarter code completion to multi-file edits and context-aware chat.",
+      "url": "https://www.youtube.com/watch?v=XJm9slEgRFQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Why 99% Are Using Coroutine Dispatchers WRONG!",
+      "summary": "Philipp Lackner looks at two bad examples of using coroutine dispatchers, the differences between coroutines and threads, Dispatchers.IO & Dispatchers.Default and which one is better for what and why?",
+      "url": "https://www.youtube.com/watch?v=J5h0IJs8aV0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Testing in Android: What to Test, and How to Test It",
+      "summary": "Jov Mit's coding livestream with integrated vs. integration tests, doing outside-In TDD on Android, testing in a modularized setup, and more.",
+      "url": "https://www.youtube.com/watch?v=KNmeOD8QAlA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Using JetBrains AI Assistant to code turned out great",
+      "summary": "In this episode, Code with the Italians and walk through what works, what doesn't, and how to adapt machine-generated logic to real-world chaos.",
+      "url": "https://www.youtube.com/watch?v=AoI2qIu4-pI",
+      "sponsored": false
+    }
+  ]
+}

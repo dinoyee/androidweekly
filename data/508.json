@@ -1,0 +1,238 @@
+{
+  "number": 508,
+  "date": "2022-03-06",
+  "href": "/issues/issue-508",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 中單用 remember 與搭配 mutableStateOf 的差異",
+      "summary": "James Shvarts 分析在 Jetpack Compose 中單用 remember，以及搭配 mutableStateOf 使用的差別。",
+      "url": "https://www.valueof.io/blog/jetpack-compose-remember-vs-mutablestateof",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "大規模開發行動 App 免費電子書",
+      "summary": "全書 140+ 頁，收錄 Google、Uber、Amazon 等團隊大規模開發行動 App 的經驗。免費下載！",
+      "url": "https://www.bitrise.io/downloads/scaling-mobile-apps-ebook?utm_source=sponsorship&utm_medium=cpc&utm_campaign=androidweekly_2022Q1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Install Referrer 的 Kotlin 擴充",
+      "summary": "Google Play 的 InstallReferrer 函式庫沒有對應的 Kotlin 擴充函式庫（KTX）。Sam Edwards 分享如何封裝這套 API，讓它更符合 Kotlin 的使用習慣。",
+      "url": "https://handstandsam.com/2022/02/28/install-referrer-kotlin-extension/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "參加 Embrace 的 Mobile March Madness，最高可贏得 $1000",
+      "summary": "辛勤的行動開發從業者終於有專屬的 NCAA 錦標賽賽果預測活動了！來考驗你的眼光，挑戰最高 $1000 獎金。",
+      "url": "https://go.embrace.io/EVNT-Mobile-March-Madness_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-508",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 無障礙設計",
+      "summary": "加入無障礙功能能讓更多人使用你的 App。Victoria Gonda 示範如何在 Jetpack Compose UI 中正確實作無障礙功能。",
+      "url": "https://www.raywenderlich.com/30117730-jetpack-compose-accessibility-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "優先使用資料類別取代 Pair",
+      "summary": "Matt Robertson 說明需要回傳多個值時，為什麼值得定義資料類別來取代 Pair 或 Triple。",
+      "url": "https://proandroiddev.com/prefer-data-classes-over-pairs-42b8a39e5e37",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 13 的個別 App 語言偏好設定",
+      "summary": "Heitor Paceli 示範如何使用 Android 13 的新功能，讓 App 以不同於系統的語言顯示。",
+      "url": "https://proandroiddev.com/exploring-the-new-android-13-per-app-language-preferences-8d99b971b578?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用註解產生 GraphQL 查詢的 Kotlin DSL",
+      "summary": "Moataz Hisham 分享一項實驗，嘗試以 Kotlin DSL 搭配註解處理來撰寫 GraphQL 查詢。",
+      "url": "https://proandroiddev.com/generating-a-graphql-query-dsl-with-kotlin-b4bfc9def9a8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin 的註解",
+      "summary": "Arnaud Giuliani 分享一個新專案，提供在 Koin 中宣告模組與元件的新方式。",
+      "url": "https://medium.com/koin-developers/koin-annotations-c06c2b876ebe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform 團隊如何分工",
+      "summary": "Kevin Schildhorn 說明多人協作的 KMM 專案該如何有效分工，避免團隊成員的工作互相干擾。",
+      "url": "https://dev.to/touchlab/dividing-kotlin-multiplatform-work-in-teams-2cad",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在電腦上分析 Android 專案歷次 Gradle 建置時間",
+      "summary": "每次用 Gradle 建置 Android 專案，系統都會留下紀錄。Danielle Emma Vass 示範如何取得這些資料。",
+      "url": "https://dev.to/daniellevass/how-to-analyse-all-your-android-gradle-build-times-from-your-computer-5cd0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2022 Android 開發者學習路線圖：第 2 部分",
+      "summary": "Jaewoong 接續介紹路線圖的三個主題：App 元件、Intent 和 App 進入點。",
+      "url": "https://getstream.io/blog/android-developer-roadmap-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Lint 規則偵測不具包容性的用語",
+      "summary": "Simon Ransome 逐步示範如何建立自訂 Lint 規則。",
+      "url": "https://medium.com/microsoft-mobile-engineering/a-non-inclusive-language-detector-lint-rule-for-swiftkey-c94ac63669d6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "縮減過大的 Gradle 快取",
+      "summary": "Nishant Srivastava 分享檢查 Gradle 快取大小的技巧，以及如何移除很少存取的檔案。",
+      "url": "https://crushingcode.nisrulz.com/posts/reducing-mammoth-gradle-caches/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 製作愛心飄浮動畫",
+      "summary": "Aida Issayeva 逐步說明如何用 Jetpack Compose 實作 Instagram 風格的愛心動畫。",
+      "url": "https://cupsofcode.com/post/implementing_flying_hearts_animation_in_jetpack_compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 建立身分驗證表單",
+      "summary": "Joe Birch 在系列文章的第一部分示範如何用 Jetpack Compose 建立身分驗證表單。",
+      "url": "https://joebirch.co/android/building-an-authentication-form-using-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（倫敦或英國境內遠端）",
+      "summary": "Monzo 正在打造一家讓人人都能善用金錢的銀行。我們剛募得 $600M，客戶已超過 5 百萬人，並獲 LinkedIn 評為 2021 年英國排名第 1 的新創公司。加入十多位頂尖 Android 工程師，一起使用 Kotlin、Compose 和 MVVM 開發。薪資 £75-126k，另有股票選擇權。",
+      "url": "https://grnh.se/ec52b41c1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（美國遠端）",
+      "summary": "我們開發全原生 Android App，協助醫療專業人員提升日常工作效率與病患照護品質。App 採用 100% Kotlin 和最新的 Jetpack 函式庫，目前正轉用 Jetpack Compose。歡迎加入全面遠端工作的 Android 團隊！",
+      "url": "https://grnh.se/10c6adfb1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（美國）",
+      "summary": "GoPro 的 Android 軟體工程師負責開發、實作與測試 Android 裝置上的軟體，讓裝置成為串連相機、雲端、手機與使用者的生態系統一環。",
+      "url": "https://grnh.se/4f91616b1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（安大略省多倫多、卑詩省溫哥華）",
+      "summary": "Konrad 招募各種資歷的 Android 開發者，加入行動團隊，為全球備受矚目的企業開發原生 App。我們的團隊有 200+ 名開發者，樂於解決難題、持續學習，也享受開發的樂趣！",
+      "url": "https://grnh.se/288422e83us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 架構師（遠端）",
+      "summary": "你將參與 Android 版 PhotoEditor SDK 和 VideoEditor SDK 的開發，涵蓋架構、編碼、解碼、算繪到 UI。這些工具是為和你一樣的開發者打造，因此每個環節都重視開發者體驗。",
+      "url": "https://imgly.jobs.personio.de/job/399317?_pc=517328#apply",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（德國柏林）",
+      "summary": "我們的工程師全權負責自己開發的產品，從開發到維運一手包辦。你在意自己打造的產品，也能開發出色的 Android App 嗎？想在開放、健康的工作環境中解決大規模系統的難題嗎？歡迎應徵。",
+      "url": "https://bit.ly/3rdiJfd",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "warden",
+      "summary": "Android 權限處理可能很複雜。Warden 能減少樣板程式碼，讓你從專案中的任何協程要求權限並取得結果，包括 ViewModel 裡的協程。",
+      "url": "https://github.com/alexstyl/warden",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "koin-annotations",
+      "summary": "讓你快速、直覺地宣告 Koin 定義，並自動產生所需的全部底層 Koin DSL。",
+      "url": "https://github.com/InsertKoinIO/koin-annotations",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidUiTestingUtils",
+      "summary": "提供一組 TestRules、ActivityScenarios 和工具，方便在特定設定下進行 UI 與螢幕截圖測試，適用於各種 UI 測試框架。截圖測試支援 Jetpack Compose、Android View（如自訂 View、ViewHolder）及 Activity。",
+      "url": "https://github.com/sergio-sastre/AndroidUiTestingUtils",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "carthage-gradle-plugin",
+      "summary": "讓 KMM 專案能整合 Carthage 相依套件。",
+      "url": "https://github.com/wireapp/carthage-gradle-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 維護平台安全的 2022 年重點計畫",
+      "summary": "保障 Google Play 使用者與開發者的安全，仍是 Google 的首要任務。Google 提前分享 2022 年的規劃，讓大家有充足時間準備。",
+      "url": "https://android-developers.googleblog.com/2022/03/privacy-and-security-direction.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 建立 StateFlow",
+      "summary": "Mohit Sarveiya 介紹運用 Compose 建立 StateFlow 的 Molecule 函式庫，示範如何設定與使用，並深入說明其內部運作原理。",
+      "url": "https://www.youtube.com/watch?v=BFZ9jLVdVUc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "何時該優先使用屬性而非函式？",
+      "summary": "了解在 Kotlin 類別中，何時適合使用函式，何時適合使用唯讀屬性。",
+      "url": "https://www.youtube.com/watch?v=R38bW3AItf8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Security 函式庫加密 Android App 的敏感資料",
+      "summary": "這部影片示範如何使用 AndroidX Jetpack Security 函式庫，加密並保護 Android App 的敏感資料。",
+      "url": "https://www.youtube.com/watch?v=k0KcHTkm6GQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin DataFrame 基本操作概覽",
+      "summary": "Kotlin DataFrame 主要開發者之一 Anatoly Nikitin 介紹這套函式庫的主要功能與基本操作。",
+      "url": "https://www.youtube.com/watch?v=qGou8F2asNw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 的 Lottie 動畫",
+      "summary": "跟著 Eric 一起認識 Android 上的 Lottie 動畫。",
+      "url": "https://youtu.be/eT7dlLa-a4A?t=84",
+      "sponsored": false
+    }
+  ]
+}

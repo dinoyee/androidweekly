@@ -1,0 +1,182 @@
+{
+  "number": 659,
+  "date": "2025-01-26",
+  "href": "/issues/issue-659",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why mobile releases need to be managed [webinar]",
+      "summary": "The hidden costs of mobile releases—wasted time, rising risks, and developer frustration—add up quickly. Watch our on-demand webinar to learn why mobile releases are challenging—and how teams are cutting release times by 25% to deliver features faster and with confidence.",
+      "url": "https://www.runway.team/webinar/why-mobile-releases-need-to-be-managed?utm_source=newsletter&utm_medium=android-weekly&utm_campaign=jan-26-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Preview Screenshot Testing test drive",
+      "summary": "Anil Kumar Beesetti writes about Compose preview screenshot testing for catching unintended UI changes.",
+      "url": "https://www.paleblueapps.com/rockandnull/compose-preview-screenshot-testing-test-drive/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin Framework 2025 Roadmap: From 4.0 to Future Milestones",
+      "summary": "Arnaud Giuliani outlines the Koin project roadmap for 2025, including updates on Koin 4.0 and plans for Koin 4.1 and beyond.",
+      "url": "https://blog.insert-koin.io/koin-framework-2025-roadmap-from-4-0-to-future-milestones-68b0558e56a9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Discover How AI Enables Zero-Maintenance Apps",
+      "summary": "Watch Instabug’s CPO, Kenny Johnston in this recorded webinar as he showcases how cutting-edge AI is changing the mobile observability and app quality game. Discover how AI automates the detection and fixing of app quality issues, leaving mobile teams to focus on new features and innovation.",
+      "url": "https://www.instabug.com/blog/webinar-how-ai-transforms-mobile-observability-to-deliver-zero-maintenance-mobile-apps?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-q424-webinar-7-nov-24",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Coroutines Dispatchers",
+      "summary": "Jaewoong Eum delves into the role of Coroutine Dispatchers in Kotlin, explaining how they determine the thread or thread pool where a coroutine executes, and discusses their critical role in managing coroutine execution contexts.",
+      "url": "https://skydoves.medium.com/understanding-coroutines-dispatchers-2578dc577851",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "LazyGrids in Jetpack Compose",
+      "summary": "Oğuzhan Aslan provides an overview of LazyGrids in Jetpack Compose, explaining how to create efficient and flexible grid layouts in Android applications.",
+      "url": "https://oguzhanaslann.medium.com/lazygrids-in-jetpack-compose-ec8a08bbb064",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Quiz #3 Coroutines and Flow",
+      "summary": "Marcin Adamczewski presents the third installment of the Android Quiz series, focusing on Kotlin Coroutines and Flow.",
+      "url": "https://proandroiddev.com/android-quiz-3-coroutines-and-flow-72654f18c2ce",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Faking Network Responses with MockK (Featuring Ktor)",
+      "summary": "Ioannis Anifantakis explains how to speed up Android tests by mocking network calls using MockK, Koin, and Ktor, providing a practical guide with examples.",
+      "url": "https://proandroiddev.com/faking-network-responses-with-mockk-featuring-ktor-5e5dc11dc95f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Create a spotlight effect with CameraX and Jetpack Compose",
+      "summary": "Jolanda Verhoef demonstrates how to create a spotlight effect by overlaying Compose UI elements on top of a CameraX preview, utilizing the new camera-compose artifact and Compose’s gesture and graphics systems.",
+      "url": "https://medium.com/androiddevelopers/create-a-spotlight-effect-with-camerax-and-jetpack-compose-8a7fa5b76641",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture - Data Layer",
+      "summary": "Zsolt Bertalan describes the architecture of the data layer in Android applications, covering Data Service, Data Source, Repository, and Interactor layers.",
+      "url": "https://herrbert74.github.io/posts/architecture-data-layer/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modularization in Gradle Projects with Kotlin",
+      "summary": "Ignacio Carrión discusses Gradle modularization with Kotlin, highlighting its benefits like faster build times, scalability, and reusability.",
+      "url": "https://carrion.dev/en/posts/gradle-modularization/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using new Camera extensions API",
+      "summary": "Victor Brandalise explains the Camera Extensions API in this article, highlighting its Night and Bokeh features.",
+      "url": "https://victorbrandalise.com/using-new-camera-extensions-api/?utm_source=rss&utm_medium=rss&utm_campaign=using-new-camera-extensions-api",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "vat",
+      "summary": "vat renders vector graphics (SVG & Android Vector Drawables) to your terminal.",
+      "url": "https://github.com/jzbrooks/vat",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "meshGradient.kt",
+      "summary": "A Compose modifier for applying a gradient mesh to a view.",
+      "url": "https://gist.github.com/sinasamaki/05725557c945c5329fdba4a3494aaecb",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Results of Google Summer of Code 2024 With the Kotlin Foundation",
+      "summary": "Ksenia Shneyveys reports on the successful completion of four projects during the Google Summer of Code 2024 with the Kotlin Foundation.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/01/google-summer-of-code-2024-with-kotlin-results/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How 'Hot Reload' is implemented for Compose",
+      "summary": "Sebastian Sellmair explains of how 'Compose Hot Reload' aka project firework is implemented.",
+      "url": "https://www.youtube.com/watch?v=I_FMnPaEBEA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Don't Fall For This Trap Using Kotlin Flow Combine",
+      "summary": "Yanneck Reiß warns of a common issue that can stop your UI from updating if you are using Kotlin’s Flow combine in your Jetpack Compose or Ktor app.",
+      "url": "https://www.youtube.com/watch?v=340s3Hc-lHs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "InputStreams & OutputStreams In Kotlin - IO Essentials",
+      "summary": "Philipp Lackner teaches about input and output streams in Kotlin and how we can use these to read data from and write data to files.",
+      "url": "https://www.youtube.com/watch?v=SYHcP2FJ8Hk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Becoming a KMP Expert | Talking Kotlin #136",
+      "summary": "Sebastian and Pamela discuss what it means to be an expert in Kotlin Multiplatform, with the help of a panel of experts!",
+      "url": "https://www.youtube.com/watch?v=qD-Gh7zugMI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Pass Args To Destination in Compose Navigation",
+      "summary": "Learn how to pass args to destination in Compose Navigation with Jov Mit.",
+      "url": "https://www.youtube.com/watch?v=c2h83WV2_Sc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Happy birthday, Android Studio!",
+      "summary": "Chet, Romain and Tor chat with Xav and Jamal from the Android Studio team to talk about the history of Android’s IDE.",
+      "url": "https://www.youtube.com/watch?v=IhP4xwRPJGY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio’s 10th birthday 🎂🎁",
+      "summary": "Happy 10th birthday to Android Studio!",
+      "url": "https://www.youtube.com/watch?v=R1uWWjQMYOI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Now in Android: 113",
+      "summary": "Learn more about the Second Developer Preview of Android 16, Android XR, the Spotlight Week on Android Camera and Media, the Android Studio Ladybug Feature Drop and more!",
+      "url": "https://www.youtube.com/watch?v=Advtp0qApEI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Mesh Gradients in Jetpack Compose",
+      "summary": "Learn how to create a mesh gradient in Jetpack Compose for Android & other Kotlin Multiplatform targets.",
+      "url": "https://www.youtube.com/watch?v=C7iq8m2dQOo",
+      "sponsored": false
+    }
+  ]
+}

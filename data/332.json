@@ -1,0 +1,189 @@
+{
+  "number": 332,
+  "date": "2018-10-21",
+  "href": "/issues/issue-332",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Google Play App Signing",
+      "summary": "Joe Birch 撰文介紹應用程式簽署，說明簽署金鑰遺失或外洩時該如何處理。",
+      "url": "https://medium.com/@hitherejoe/exploring-google-play-app-signing-b4d296f4ee9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Coroutines 執行非同步作業：第 1 篇",
+      "summary": "Mayowa Adegeye 在這個系列中介紹如何運用 Kotlin 協程執行非同步作業。",
+      "url": "https://medium.com/@mayojava/async-operations-with-kotlin-coroutines-part-1-c51cc581ad33",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TextClassification：第 3 篇",
+      "summary": "API 26（Oreo）引進 TextClassification 系統，API 28（Pie）又進一步改良。Mark Allison 在這個短篇系列中介紹系統的用途與用法，以及如何加入品牌專屬的自訂動作。",
+      "url": "https://blog.stylingandroid.com/textclassification-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用一個 @Rule 關閉所有系統動畫",
+      "summary": "Bartek Lipinski 分享一個簡單的 @Rule 實作，可在執行 Espresso 測試時關閉系統動畫。",
+      "url": "https://proandroiddev.com/one-rule-to-disable-them-all-d387da440318",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Vettery 找 Android 工作",
+      "summary": "Vettery 專注於開發者職缺，求職者完全免費。提交個人檔案並通過平台審核後，就有機會直接收到正在擴編行動開發團隊的頂尖企業面試邀請。",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "拆分 Plaid：從單體應用程式到模組化",
+      "summary": "Ben Weiss 介紹如何重構 Plaid，將原本採用單體架構的通用版應用程式改為模組化的 App Bundle。",
+      "url": "https://medium.com/androiddevelopers/a-patchwork-plaid-monolith-to-modularized-app-60235d9f212e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 中建立可展開的浮動動作按鈕",
+      "summary": "新的 Material Theming 帶來許多改變，其中一項重大更新，是重新設計了最早隨 Material Design 亮相的浮動動作按鈕（FAB）。本文示範可展開式 FAB 的實作方式。",
+      "url": "https://medium.com/@Tunji_D/creating-an-expandable-floating-action-button-in-android-6626b968559e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Android 執行緒優先順序",
+      "summary": "Anubhav Gupta 介紹 Android 或 Java 執行環境中執行緒排程的基本原理。",
+      "url": "https://medium.com/mindorks/exploring-android-thread-priority-5d0542eebbd1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用組合語言寫出第一個 Android 應用程式",
+      "summary": "Uri Shaked 分享用組合語言寫出第一個應用程式的驚奇經歷！",
+      "url": "https://medium.com/@urish/writing-your-first-android-app-in-assembly-30e8e0f8c3fe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Geofencing API 教學",
+      "summary": "Fernando Sproviero 示範如何使用 Android 的 Geofencing API，打造可自訂地理圍欄的應用程式。",
+      "url": "https://www.raywenderlich.com/7372-geofencing-api-tutorial-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "現代 Android 的背景工作執行方式",
+      "summary": "Android 執行背景工作的方式歷經多年演變。要開發現代應用程式，就得掌握目前的做法。這裡整理了 Google 的最新說明。",
+      "url": "https://android-developers.googleblog.com/2018/10/modern-background-execution-in-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android P 新功能：ImageDecoder 與 AnimatedImageDrawable",
+      "summary": "Mariusz Dąbrowski 介紹新增的 ImageDecoder 與 AnimatedImageDrawable 類別。",
+      "url": "https://medium.com/appnroll-publication/what-is-new-in-android-p-imagedecoder-animatedimagedrawable-a65744bec7c1",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Fabulous 徵 Android 開發者",
+      "summary": "Fabulous 曾獲 Material Design 獎、入圍 Google Play Award 最佳應用程式，也曾在 Google IO 主題演講與議程中亮相。我們與《誰說人是理性的！》作者 Dan Ariely 密切合作，幫助使用者養成更健康的習慣。團隊支持遠端工作，歡迎加入！",
+      "url": "https://blog.thefabulous.co/jobs-opening/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Badoo 徵 Android 開發者",
+      "summary": "加入規模最大、成長最快的交友社群，擔任 Android 開發者！平台擁有 400M+ 名使用者，Google Play 安裝量達 170M。除了優質辦公環境、堅強團隊與優渥薪資，還有餐點、按摩、裝置、派對等福利！",
+      "url": "https://jobs.lever.co/hiring/08420336-b491-472d-9ae8-30d9a02335a0?lever-origin=applied&lever-source%5B%5D=Android%20Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "SCRUFF 是 Android 上規模最大的男同志社交約會應用程式之一，全球會員超過 14M。我們正在尋找有經驗的 Android 開發者，一起打造下一代核心 UI/UX。",
+      "url": "https://www.scruff.com/en/careers/ase",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SnapTabLayout",
+      "summary": "這個 Android 函式庫可做出像 Snapchat 一樣流暢的分頁列動畫。",
+      "url": "https://github.com/nirukk52/SnapTabLayout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlinx.coroutines 1.0.0-RC1",
+      "summary": "Kotlin 協程函式庫 1.0.0-RC1 已推出。所有供開發者使用的核心 API 都將隨 Kotlin 1.3 發布進入穩定版，現在是提供意見的最後幾次機會之一。",
+      "url": "https://github.com/Kotlin/kotlinx.coroutines/releases/tag/1.0.0-RC1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Dagger 2.18",
+      "summary": "Dagger v2.18 帶來多項更新，包括支援 Gradle 增量註解處理！",
+      "url": "https://github.com/google/dagger/releases/tag/dagger-2.18",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-GoldenEye",
+      "summary": "封裝 Camera1 與 Camera2 API，提供簡單易用的介面。",
+      "url": "https://github.com/infinum/Android-GoldenEye",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Time",
+      "summary": "運用泛型，在 Kotlin 中進行型別安全的時間運算。",
+      "url": "https://github.com/kizitonwose/Time",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Academy for App Success",
+      "summary": "專為 Android 開發者提供的免費培訓，帶你學習如何在 Google Play 上取得成功。",
+      "url": "https://developer.android.com/google-play/academy/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "進一步提升交易安全性",
+      "summary": "Google 在 Android Pie 中推出 Android Protected Confirmation。這是主流行動作業系統中首個運用硬體保護的使用者介面（Trusted UI），讓關鍵交易能完全在主要行動作業系統外執行的 API。",
+      "url": "https://android-developers.googleblog.com/2018/10/android-protected-confirmation.html?linkId=58446239",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "申請搶先使用預先註冊功能",
+      "summary": "預先註冊是 Google Play 為應用程式與遊戲提供的一項重要上市推廣功能。你可以在推出前培養需求、吸引有興趣的使用者註冊，讓上市初期的安裝量更快成長。",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9098022?hl=en",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "動態設計與 Material Design 原型製作",
+      "summary": "Mustafa 與 Google 設計與開發者推廣專員 Nick Butcher 討論動態設計、原型製作，以及 Material Design 的三個層次。",
+      "url": "https://www.youtube.com/watch?v=5VUQ_IJ-R6Y&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 腳本設計",
+      "summary": "介紹如何用 kscript 撰寫 Kotlin 腳本，涵蓋優缺點、環境設定等內容。",
+      "url": "http://fragmentedpodcast.com/episodes/138/",
+      "sponsored": false
+    }
+  ]
+}

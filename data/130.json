@@ -1,0 +1,168 @@
+{
+  "number": 130,
+  "date": "2014-11-30",
+  "href": "/issues/issue-130",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓應用程式在總覽畫面上更出色",
+      "summary": "想讓 Android 應用程式在 Lollipop 上更精緻嗎？不少開發者都忽略了總覽畫面也有改進空間。",
+      "url": "http://www.bignerdranch.com/blog/polishing-your-Android-overview-screen-entry/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在模擬器上安裝 Android 版 Chrome",
+      "summary": "在模擬器上安裝 Chrome 並不容易，但可以使用 Chromium Test Shell，也就是省去 Chrome 瀏覽器介面的 Chromium。",
+      "url": "http://paul.kinlan.me/installing-chrome-for-android-on-an-emulator/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的 Intent 是什麼？",
+      "summary": "Ryan Harter 介紹 Android 功能強大卻有時被忽略的 Intent 系統。透過 Intent，應用程式不必熟悉彼此的內部細節也能互動。",
+      "url": "http://ryanharter.com/blog/2014/11/26/whats-your-intent/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 格線間距",
+      "summary": "格線將使用者介面切成對齊的方格，再將方格合併成區塊。Cyril Mottier 分享管理動態格線介面的技巧。",
+      "url": "http://cyrilmottier.com/2014/11/17/grid-spacing-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Mockito 進行單元測試",
+      "summary": "Stephan Linzner 分享 Android 測試技巧，示範如何使用 Mockito 為程式碼進行單元測試。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/Xw8qbKRwMxx",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material 系列第 5 篇",
+      "summary": "上一篇將 Adapter 的實作改用 RecyclerView.Adapter，開始從 ListView 遷移到 RecyclerView。本篇完成遷移，也一併解決途中遇到的小問題。",
+      "url": "https://blog.stylingandroid.com/material-part-5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "留言視窗的轉場效果",
+      "summary": "本系列示範如何在 Android 應用程式中實作 Material Design。本篇實作動態消息與留言兩個 Activity 之間的轉場效果。",
+      "url": "http://frogermcs.github.io/Instagram-with-Material-Design-concept-part-2-Comments-transition/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發 Android TV 遊戲很簡單",
+      "summary": "Google 發表小遊戲 Pie Noon，展示 Nexus Player 的多人遊戲功能。Pie Noon 是以 C++ 撰寫的開源跨平台遊戲，最多支援 4 名玩家使用 Bluetooth 控制器同樂，也支援 Google Play Games Services 登入與排行榜等功能。",
+      "url": "http://android-developers.blogspot.com/2014/11/coding-android-tv-games-is-easy-as-pie.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 ListView 遷移到 RecyclerView",
+      "summary": "Google 在支援函式庫中推出 RecyclerView，作為新一代 ListView。本指南逐步示範如何以 RecyclerView 取代既有的 ListView、GridView、StaggeredGridView 或 ExpandableListView 實作。",
+      "url": "http://andraskindler.com/2014/11/22/migrating-to-recyclerview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "製作一鍵將手機靜音的小工具",
+      "summary": "本教學示範如何製作一鍵靜音的小工具。在 Lollipop 上，它會將手機切換至優先模式並關閉鈴聲，讓使用者仍可收到通知，手機也不會震動。",
+      "url": "http://ptrprograms.blogspot.com/2014/11/building-widget-to-silence-phone.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 顯示上下堆疊的分數",
+      "summary": "Android Lollipop 的 TextView 和 XML 支援 CSS 風格的 fontFeatureSettings，可自行指定 OpenType 功能。Chiu-Ki Chan 示範如何在程式碼中利用這項功能。",
+      "url": "http://blog.sqisland.com/2014/11/android-stacked-fractions.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我不需要你的權限！",
+      "summary": "Dan Lew 示範哪些操作可以直接執行，省去請求權限的步驟。",
+      "url": "http://blog.danlew.net/2014/11/26/i-dont-need-your-permission/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Android 開發者給設計師的建議",
+      "summary": "作者分享歷來累積的技巧，讓設計師在 Android 裝置上實現設計時更輕鬆。",
+      "url": "http://vinsol.com/blog/2014/11/20/tips-for-designers-from-a-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "如何決定 Material 導覽抽屜的寬度",
+      "summary": "Sebastiano Poggi 探討導覽抽屜的寬度有何規律，以及如何為應用程式選擇合適的寬度。",
+      "url": "https://medium.com/sebs-top-tips/material-navigation-drawer-sizing-558aea1ad266",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們的 Android 應用程式上個月推出，下載量已達 100K。我們是位於柏林、獲創投支持的 14 人團隊，希望改寫家庭計畫的歷史。如果你連做夢都在寫 Java，對使用者體驗也一絲不苟，歡迎加入，讓應用程式更出色！",
+      "url": "https://clue.workable.com/jobs/26729",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Expensify 徵 Android 開發者",
+      "summary": "我們打造了採用原生控制項的跨平台行動框架 YAPL。Android 版距離我們的標準還有一段差距，希望借重你的專長改善實作。我們已有超過 2M 名使用者，正招募 Android 開發者，協助我們擴大規模！",
+      "url": "http://we.are.expensify.com/why-work-here/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Etsy 徵資深軟體工程師",
+      "summary": "我們的團隊持續成長，成員協力負責手機與平板 Android 應用程式的完整開發流程，朝著讓每部行動裝置都能使用 Etsy 的長期目標邁進。這是位於紐約布魯克林的全職職缺。",
+      "url": "https://hire.jobvite.com/j?cj=otD9WfwV&s=Android_Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Trello 徵 Android 開發者",
+      "summary": "Trello 正在尋找優秀開發者，一起改進 Android 應用程式。Trello for Android 採全原生開發，minSdkVersion 為 15，並獲選為編輯精選。如果你熱愛 RxJava，也有開發高度互動應用程式的經驗，歡迎加入！",
+      "url": "https://trello.com/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Centralway 正招募有經驗的 Android 開發者，加入蘇黎世的 Numbrs 團隊，一起改變銀行業。如果你熱愛科技，也能在高強度、快速變動的環境中發揮所長，歡迎應徵。",
+      "url": "https://www.centralway.com/en/careers/o36GZfwy?utm_campaign=hr&utm_source=android-weekly&utm_medium=post&utm_content=android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Galgo",
+      "summary": "想在螢幕上直接顯示執行記錄時，這個小巧的 Android 函式庫就能派上用場。",
+      "url": "https://github.com/inaka/galgo/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidProgressLayout",
+      "summary": "如果你厭倦了為了加入 ProgressBar 而在 View 外層包一個 RelativeLayout，這個小巧的 View 可以幫上忙。",
+      "url": "https://github.com/antonkrasov/AndroidProgressLayout",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Maven Plugin 4.0.0 推出",
+      "summary": "如果你使用 Maven 作為建置系統，現在可以慶祝 Android Maven Plugin 4.0.0 正式推出了。",
+      "url": "http://www.simpligility.com/2014/11/android-maven-plugin-4-0-0-ships/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Mobile+Web Dev Con 將於 2015 年重返舊金山",
+      "summary": "Mobile+Web DevCon 為期 3 天，協助開發者與軟體工程師掌握最新開發工具與趨勢，以及設計和 UX 的最佳實務，打造出色的應用程式與網站。使用折扣碼 TDWEEKLY10 可省下 10%。",
+      "url": "http://mobilewebdevconference.com/",
+      "sponsored": false
+    }
+  ]
+}

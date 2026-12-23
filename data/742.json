@@ -1,0 +1,259 @@
+{
+  "number": 742,
+  "date": "2026-08-30",
+  "href": "/issues/issue-742",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動 App 除錯：免取樣，掌握完整脈絡",
+      "summary": "行動 App 除錯常遇到棘手狀況：連線時斷時續、使用者在新手引導中途離開，或是從未測過的裝置出現罕見問題。bitdrift 免取樣，即時擷取 100% 的資料，工程師和代理程式都能立即查詢。試試為真實使用情境打造的行動 App 可觀測性工具 bitdrift。",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Torque Spec：在 KMP 共用表單狀態與驗證邏輯",
+      "summary": "KMP Bits 打造共用表單狀態函式庫 Composure，支援具型別的驗證、追蹤欄位是否已互動或修改，以及跨欄位驗證規則。",
+      "url": "https://medium.com/@kmpbits/torque-spec-shared-form-state-and-validation-in-kmp-kmp-bits-f86bc0dad79f?source=rss-7a64779f2182------2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose & kotlinx.html",
+      "summary": "Jake Wharton 使用 Molecule 和 kotlinx.html，透過 WebSockets 將 Compose 狀態的變化即時串流為 HTML 更新。",
+      "url": "https://jakewharton.com/compose-and-kotlinx-html/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何使用 Xcode Cloud 建置 KMP 函式庫",
+      "summary": "Darryl Bayliss 說明如何透過 Homebrew 安裝 JDK，讓 Xcode Cloud 能用 Gradle 建置 KMP 函式庫。",
+      "url": "https://darrylbayliss.net/how-to-build-a-kmp-library-using-xcode-cloud/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 SwiftUI 中使用 SKIE Flow",
+      "summary": "Gustavo Fão Valvassori 示範如何透過 SKIE，在 SwiftUI 檢視中更輕鬆地使用 Kotlin Flow。",
+      "url": "https://touchlab.co/skie-swiftui",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "那些「不存在」的重組！",
+      "summary": "Qamar A Safadi 從記憶體配置資料找出 Layout Inspector 漏掉的 Compose 重組，並修正造成重組的問題。",
+      "url": "https://medium.com/@qamar_safadi/the-recompositions-that-werent-there-d2cf429c47f2?sharedUserId=qamar_safadi",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose Multiplatform 在 iOS 實作逼真的捲頁動畫",
+      "summary": "Zeyad Gasser 從 Android 的 pagecurl 函式庫建立分支，透過 Compose Multiplatform 將逼真的捲頁動畫帶到 iOS。",
+      "url": "https://medium.com/@zeyad.gasser/turning-the-page-a-real-page-curl-on-ios-with-compose-multiplatform-608ffd4acbdd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 螢幕截圖測試中處理非同步圖片",
+      "summary": "Alex Zhukovich 示範如何使用 coil-test 的模擬圖片載入器或 Compose 檢查模式，讓螢幕截圖測試每次都得到一致的結果。",
+      "url": "https://alexzh.com/handling-asynchronous-images-in-android-screenshot-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Jetpack Compose 全新的 SelectionState API",
+      "summary": "Nav Singh 探討如何使用 Jetpack Compose 全新的 SelectionState API，將文字選取狀態提升到上層，再以程式碼控制選取範圍。",
+      "url": "https://medium.com/proandroiddev/mastering-jetpack-composes-new-selectionstate-api-13dfa05f49db",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從底層開始，逐層手動建置 Android App",
+      "summary": "Rifqi M Fahmi 從單一 .class 檔案開始，逐層手動加入 javac、kotlinc 和 Gradle，重新建置 Android App。",
+      "url": "https://rifqimfahmi.dev/blog/building-an-android-app-by-hand-one-layer-at-a-time",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向全球超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MLKitShowcase",
+      "summary": "這款 Jetpack Compose 範例 App 示範如何搭配 CameraX，使用 ML Kit 掃描條碼、辨識文字及掃描文件。",
+      "url": "https://github.com/iVamsi/MLKitShowcase",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Live-Notifications-Demo",
+      "summary": "這款範例 App 結合 Notification.ProgressStyle 和 Jetpack Compose，示範如何用 Android 16 Live Updates 追蹤配送進度。",
+      "url": "https://github.com/iVamsi/Live-Notifications-Demo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Compose Gradients：給 Android 開發者的漸層色庫",
+      "summary": "可搜尋的 Jetpack Compose 漸層色庫，每款設計都附有可直接複製使用的程式碼。",
+      "url": "https://composegradients.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MBCompass",
+      "summary": "一款自由開源的 Android 指南針與導航 App，支援感測器融合、即時位置追蹤及離線地圖，無廣告，也不追蹤使用者。",
+      "url": "https://github.com/CompassMB/MBCompass",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ShrinkGuard",
+      "summary": "這款 Gradle 外掛可偵測 R8 程式碼縮減造成的退化問題，並靜態檢查 Kotlin/Android 函式庫提供給使用端的規則，找出有害設定。",
+      "url": "https://github.com/iVamsi/ShrinkGuard",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "arkive",
+      "summary": "這款 Gradle 外掛可將 Compose 預覽和 XML 檢視整理成網頁目錄，方便瀏覽 App 的 UI。",
+      "url": "https://github.com/infinum/arkive",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndrORM",
+      "summary": "這款 Kotlin ORM 使用 KSP 產生的資料類別和 SQL 建構器，讓開發者仍能直接控制 SQLite 查詢。",
+      "url": "https://github.com/kawanagare-git/AndrORMProject",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "AAOS SDV：從設計著手確保安全",
+      "summary": "Google 詳解 AAOS SDV 的安全架構，包括 VM 隔離、預設拒絕存取的 SELinux、APEX 簽署、Rust，以及以 DICE 為基礎的網狀驗證機制。",
+      "url": "http://android-developers.googleblog.com/2026/08/aaos-sdv-secure-by-design.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 路線圖",
+      "summary": "JetBrains 更新 Kotlin 路線圖，加入促使 Wasm 達到穩定版的計畫、Swift Export Beta 版，以及統一的 Kotlin Toolchain 進入點。",
+      "url": "https://kotlinlang.org/docs/roadmap.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform 1.12.0 發布",
+      "summary": "JetBrains 發布 Compose Multiplatform 1.12.0，新增供 AI 代理程式使用的 MCP 伺服器、網頁備援字型，以及新的視窗與對話框 API。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/08/compose-multiplatform-1-12-0/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "提升 App 品質：減少記憶體用量，改善裝置移轉體驗",
+      "summary": "Google Play 推出新的記憶體用量門檻，並要求 App 在裝置移轉時支援 Zero-Tap Sign-In。",
+      "url": "http://android-developers.googleblog.com/2026/08/app-quality-memory-optimization-secure-onboarding.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "守護生成式 AI 生態系：保護使用者免受未經同意的私密內容侵害",
+      "summary": "Google Play 詳解其多層防護措施，並分享開發者可採用的最佳做法，防止 AI 生成未經當事人同意的私密內容。",
+      "url": "http://android-developers.googleblog.com/2026/08/ensuring-safety-genai-preventing-non-consensual-intimate-content.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "WhatsApp 如何透過通行金鑰，讓 1 Billion 名使用者安全順暢地登入",
+      "summary": "Google 說明 WhatsApp 如何透過 Credential Manager API 導入通行金鑰，為十億名使用者提供可防範網路釣魚的登入方式。",
+      "url": "http://android-developers.googleblog.com/2026/08/whatsapp-passkeys-secure-sign-in.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TDD 會是 Android AI 代理開發的下一波趨勢嗎？",
+      "summary": "Philipp Lackner 實測在使用 AI 代理程式開發 Android App 時，測試驅動開發能否改善成果。",
+      "url": "https://www.youtube.com/watch?v=tIleL7dExPo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 AGENTS.md 讓 Android 功能模組骨架的建立速度提升至 10x：Android Studio、Kotlin、Gemini AI",
+      "summary": "Dmitri Chernysh 示範如何使用 AGENTS.md 檔案，以十倍速度建立 Android 功能模組的骨架。",
+      "url": "https://www.youtube.com/watch?v=Iaakg8xgU1s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "網頁開發同事如何在熟悉的環境中開始使用 Kotlin？— Denis Ambatenne",
+      "summary": "Denis Ambatenne 示範如何搭配 Kotlin LSP 和 Hot Reload，在 Cursor 中開發 KMP App。",
+      "url": "https://www.youtube.com/watch?v=yzIoilQB02Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 重新定義機器學習：裝置優先的 AI 開發方式 — Michal Harakal",
+      "summary": "Michal Harakal 介紹開源 Kotlin 框架 SKaiNET，讓 Kotlin 開發者能在裝置上執行機器學習。",
+      "url": "https://www.youtube.com/watch?v=uTmCE0SlvSM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "別爆雷，福爾摩斯！用裝置端 AI 打造書籍問答 App — Code, Commit, Deploy, Repeat（S2E1）",
+      "summary": "Firebase 直播示範如何使用裝置端 AI 和 Firestore，打造可離線使用又不爆雷的書籍問答 App。",
+      "url": "https://www.youtube.com/watch?v=w12tp0NfAfI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Reflection 是萬惡之源 — Jeffrey van Gogh",
+      "summary": "Jeffrey van Gogh 說明為何在 JVM 和 Kotlin 應用程式中使用 Reflection 可能引發問題。",
+      "url": "https://www.youtube.com/watch?v=bxpmPZOWJOQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#100：回顧 99 集，以及我搞錯的那些事",
+      "summary": "The Developers' Bakery 迎來第 100 集，回顧五年來的開源訪談，並歡迎兩位新主持人加入。",
+      "url": "https://thebakery.dev/100/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 持續整合（CI）入門：使用 GitHub Actions",
+      "summary": "Philipp Lackner 示範如何用 GitHub Actions 為 Android 設定 CI，從建立第一條建置管線到自動檢查程式碼品質。",
+      "url": "https://www.youtube.com/watch?v=WOAchfTm1t4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build Tools API：Kotlin 編譯器的穩定介面",
+      "summary": "Wojtek Kalicinski 示範如何使用 Kotlin Build Tools API，將編譯器可靠地整合到自訂建置系統。",
+      "url": "https://www.youtube.com/watch?v=Jpc4xXTuBeU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為網頁、桌面和 Android 開發音樂創作 App",
+      "summary": "Phil Burk 說明如何使用 Kotlin Multiplatform 的 expect/actual 類別，為音樂 App 實作跨平台的低延遲音訊功能。",
+      "url": "https://www.youtube.com/watch?v=WbKUf1CC-fg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "不到 30 分鐘學會 GraphQL 與 Apollo Kotlin",
+      "summary": "Stevdza-San 示範如何在 Android 專案中搭配使用 GraphQL 和 Apollo Kotlin。",
+      "url": "https://www.youtube.com/watch?v=YmaG8O9c-0U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 逆向拆解最強 Android 計時器",
+      "summary": "sinasamaki 使用自己的 ChromaDial 函式庫，在 Jetpack Compose 中重現一款搶眼計時器的設計與動畫。",
+      "url": "https://youtu.be/Tn_ZnFsJ9lE?is=06RVLytYjNgWTD2E",
+      "sponsored": false
+    }
+  ]
+}

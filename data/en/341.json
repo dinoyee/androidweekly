@@ -1,0 +1,147 @@
+{
+  "number": 341,
+  "date": "2018-12-23",
+  "href": "/issues/issue-341",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing WorkManager",
+      "summary": "This blog post by Pietro Maggi is the first in a new series on WorkManager. He’ll explore the basics of WorkManager, how and when to use it, and what’s going on behind the scenes.",
+      "url": "https://medium.com/androiddevelopers/introducing-workmanager-2083bcfc4712",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Designing Errors with Kotlin",
+      "summary": "Artur Dryomov compares error handling across various languages to see how you can best handle them in Kotlin.",
+      "url": "https://arturdryomov.online/posts/designing-errors-with-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Who is (not) a Tech Leader",
+      "summary": "Mirek Stanek writes a message to himself 3–4 years ago when he was a beginner team leader, who tried hard to be at his best, yet who made so many mistakes affecting great people working with him.",
+      "url": "https://medium.com/@froger_mcs/who-is-not-a-tech-leader-a98aab27ad93",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Dagger-Android in a multi-module project",
+      "summary": "In this article second article, Marcos Holgado talks about dagger-android and re-implement what he did in the last article but this time using dagger-android instead.",
+      "url": "https://proandroiddev.com/using-dagger-android-in-a-multi-module-project-e751afaa53ba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 2 on Android: The Guidelines You Should Be Following",
+      "summary": "Fred Porciúncula wants to make sure we're properly using Dagger the way we're supposed to — which might often lead to performance improvements.",
+      "url": "https://proandroiddev.com/dagger-2-on-android-the-official-guidelines-you-should-be-following-2607fd6c002e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting started with feature modularization in Android Apps",
+      "summary": "In the last few weeks, Joe Birch has started to think and plan about how he can modularize an application into feature modules and in this post, he shares some of the thoughts, steps, and learnings that have come from this initial process of architecting for feature modularisation.",
+      "url": "https://overflow.buffer.com/2018/12/20/getting-started-with-feature-modularization-in-android-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Developing Secure Android Apps",
+      "summary": "Ahmed Abd-Elmeged shares 16 tips with detailed resources that will help increase your app security.",
+      "url": "https://medium.com/@Ahmed.AbdElmeged/developing-secure-android-apps-8edad978d8ba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout in the LIMELIGHT",
+      "summary": "The purpose of this article is to make one complete source of information about ConstraintLayout. Even if you are familiar with the library, you will definitely still learn something new. It includes 17 parts in which Rami Jemli meticulously covers every feature and possible tricks of the library in detail.",
+      "url": "https://android.jlelse.eu/constraintlayout-in-the-limelight-6c22b54d9726",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Android LaunchMode Animated CheatSheet",
+      "summary": "Todd Greenberg decided he would write a blog about the various launch modes for Activities, animate some gifs to illustrate the concepts, and then share it with everyone.",
+      "url": "https://itnext.io/the-android-launchmode-animated-cheatsheet-6657e5dd9b0f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rialto: Downloadable Fonts",
+      "summary": "Rialto is a new Android text styling library based upon Annotation Spans by Mark Allison. Here he describes an interesting new feature he recently added to v1.2.",
+      "url": "https://blog.stylingandroid.com/rialto-downloadable-fonts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger Recipes",
+      "summary": "Arunkumar Sampathkumar provides an illustrative step by step guide to achieve constructor injection in WorkManager.",
+      "url": "https://www.arunkumarsampath.in/dagger-recipes-illustrative-step-by-step-guide-to-achieve-constructor-injection-in-workmanager/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "News from the trenches — What’s next for Koin?",
+      "summary": "Kotlin native Dependency Injection system Koin 1.0 has been launched, the first version tagged as production-ready. Arnaud Giuliani describes what he's working on to continue to improve the library.",
+      "url": "https://medium.com/koin-developers/news-from-the-trenches-whats-next-for-koin-994791d572d5",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 65k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "transition-x",
+      "summary": "Declarative Kotlin DSL for choreographing Android transitions",
+      "url": "https://github.com/arunkumar9t2/transition-x",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-EditText-Validations",
+      "summary": "Easily Validate EditTexts. This library is best used with Kotlin to help reduce boilerplate code when writing validation rules for EditText fields.",
+      "url": "https://github.com/thomhurst/Android-EditText-Validations",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "katana",
+      "summary": "Katana is a lightweight, minimalistic dependency injection library (similar to the service locator pattern) for Kotlin on the JVM, designed especially with Android in mind",
+      "url": "https://github.com/rewe-digital-incubator/katana",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "In reviews we trust",
+      "summary": "User trust is a top priority for Google Play, and they are continuously working to make sure that the ratings and reviews shown are not being manipulated.",
+      "url": "https://android-developers.googleblog.com/2018/12/in-reviews-we-trust-making-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Pie à la mode: Security & Privacy",
+      "summary": "Read on for a summary of security and privacy features introduced in Android Pie this year.",
+      "url": "https://android-developers.googleblog.com/2018/12/android-pie-la-mode-security-privacy.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AndroidTO 2018",
+      "summary": "A playlist of all the presentations from AndroidTO 2018 conference.",
+      "url": "https://www.youtube.com/playlist?list=PL2Cx8HzYqQQDnNg519oZYRnSDJzXaYAFd",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Beginner's Guide to Android Development podcast",
+      "summary": "Podcast was recorded on, and questions supplied by, the Android Dev discord",
+      "url": "https://soundcloud.com/jakesteam/android-dev-podcast",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "number": 335,
+  "date": "2018-11-11",
+  "href": "/issues/issue-335",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "What Are Kotlin Contracts and How Are They Useful?",
+      "summary": "Anastasiia Zhuravleva shows that the main purpose of Kotlin contracts is to help the Kotlin compiler with complicated code analysis in cases where the developer knows more details about the code than the compiler can see.",
+      "url": "https://pspdfkit.com/blog/2018/kotlin-contracts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "5 common mistakes when using Architecture Components",
+      "summary": "Michal Baran describes 5 subtle oversights with more or less serious consequences - that are worth keeping in mind to avoid running into some problems in the future.",
+      "url": "https://proandroiddev.com/5-common-mistakes-when-using-architecture-components-403e9899f4cb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile testing: you’re probably doing it wrong if",
+      "summary": "If you can’t test web, native & hybrid mobile apps in a common platform. If you can’t see test data for real devices (both on-premise & in the cloud), or if you can’t use automation frameworks/mobile tools you already have and love. It’s time to check out Kobiton.",
+      "url": "https://goo.gl/Rqrnd1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Detecting Kotlin Code Smells with Detekt",
+      "summary": "In this article, Mario Sanoguera de Lorenzo shows how to improve your Kotlin codebase with Detekt, a Kotlin Static Analysis Tool.",
+      "url": "https://proandroiddev.com/detecting-kotlin-code-smells-with-detekt-e79c52a35faf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "PSPDFKit — The Industry-Leading Mobile PDF Library",
+      "summary": "Trusted by Atlassian, DocuSign, IBM, and more — PSPDFKit is the industry-leading PDF library that helps you achieve seamless viewing, annotation editing, and fast indexed search in PDFs. Download a trial and discover why thousands of developers build their apps with PSPDFKit.",
+      "url": "https://pspdfkit.com/pdf-sdk/android/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Effective migration to Kotlin on Android",
+      "summary": "This article by Aris Papadopoulos presents a collection of practical advice and tricks to help you out in the transition of your Android Java code to Kotlin.",
+      "url": "https://android.jlelse.eu/effective-migration-to-kotlin-on-android-cfb92bfaa49b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How To Customize Logcat Appearance in Android Studio",
+      "summary": "The default color scheme for logcat output in Android Studio only uses a couple of colors so most of the log looks exactly alike! By applying a new color scheme, it makes it significantly easier to find the output you might be looking for. It’s also a lot nicer to look at, in general.",
+      "url": "https://stablekernel.com/how-to-customize-logcat-appearance-in-android-studio/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A guide for Android ImageView ScaleType and adjustViewBounds",
+      "summary": "Marcos Holgado dives into the meaning of the various flags used in an ImageView's scaleType attribute.",
+      "url": "https://medium.com/@marcosholgado/a-guide-for-android-imageview-scaletype-and-adjustviewbounds-64a1e4a35503",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Room with a View",
+      "summary": "Mike Nakhimovich goes over the good, the bad, and the ugly of using Room.",
+      "url": "https://medium.com/s23nyc-tech/room-with-a-view-8cc759b312cb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Get your app ready for foldable phones",
+      "summary": "Here are a set of recommendations and information to make sure your application provides a great user experience on the new foldable form factor.",
+      "url": "https://android-developers.googleblog.com/2018/11/get-your-app-ready-for-foldable-phones.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines Concurrency",
+      "summary": "Simon Wirtz writes about Kotlin Coroutines and how concurrency is different from parallelism.",
+      "url": "https://kotlinexpertise.com/kotlin-coroutines-concurrency/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Playing with elevation in Android - Part 2",
+      "summary": "Sebastiano Poggi's ambition had been crushed by the cruel design of elevation shadows APIs, which impose some severe limitations, thus making even the most lively shadow a pale disappointment. Except that he found some workarounds!",
+      "url": "https://tips.seebrock3r.me/playing-with-elevation-in-android-part-2-2b415795ceb6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SHIP IT!",
+      "summary": "Ivan Morgillo describes how he started on a project without any documentation of builds, cleaned it up and got a CI service up and running.",
+      "url": "https://proandroiddev.com/shiiiiiiip-iiiiiit-1-1-15a0de4c6f19",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Investigating Unauthorized Screenshots",
+      "summary": "In this post Michael Altfield investigates the different methods of detecting and preventing unauthorized screenshots. TL;DR: If your app has sensitive data in any way, consider setting FLAG_SECURE, which prevents android from taking snapshots of your app.",
+      "url": "https://tech.michaelaltfield.net/2018/11/09/android-security-auditing-investigating-unauthorized-screenshots/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "UX best practices: How to design scannable app screenshots",
+      "summary": "Girish Rawat studied the top 100 apps and their screenshots using the data gathered by Incipia. Here he takes a random app and shows through many examples how the screenshots can be improved.",
+      "url": "https://medium.freecodecamp.org/ux-best-practices-how-to-design-scannable-app-screenshots-89e370bf433e",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Eva Icons",
+      "summary": "Eva Icons is a pack of more than 480 beautifully crafted Open Source icons for common actions and items. Download to use them in your digital products for Web, iOS and Android",
+      "url": "https://akveo.github.io/eva-icons/#/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "RESPONSIBILITIES: Own and build new features on a well-established Android application. Take architectural and technical decisions on the development of new features. Maintain existing features, and ensure app stays stable. Lead a team of 2 Android engineers.",
+      "url": "https://peak.workable.com/jobs/777072",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer (£38k-50k)",
+      "summary": "Hello! We're Ocasta - a friendly team who create things for apps, web and everything in-between. We are looking for an experienced Android developer with good Kotlin skills who can help us deliver great Android apps.",
+      "url": "http://join.ocasta.com/o/lead-android-developer-38k50k",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer, Android",
+      "summary": "We are looking for an experienced Android Engineer who will help us level up the Grammarly Keyboard and its companion app to a world-class user experience. You will partner closely with the design team from the ideation stage to ultimately bring your ideas to life.",
+      "url": "https://www.grammarly.com/jobs/engineering/software-engineer-android?gh_jid=1036676",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Transition X",
+      "summary": "Declarative Kotlin DSL for choreographing Android transitions",
+      "url": "https://github.com/arunkumar9t2/transition-x",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MotionLayoutCarousel",
+      "summary": "Simple Carousel built with Android MotionLayout",
+      "url": "https://github.com/faob-dev/MotionLayoutCarousel",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CookieBar2",
+      "summary": "CookieBar2 is a lightweight library for fancy toast messages at the top or bottom of the screen",
+      "url": "https://github.com/AviranAbady/CookieBar2",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PreferenceRoom",
+      "summary": "Android compiler Library for managing efficiently and structurally SharedPreferences persistence.",
+      "url": "https://github.com/skydoves/PreferenceRoom",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Unfolding right now at #AndroidDevSummit!",
+      "summary": "Many interesting announcements from Android Dev Summit!",
+      "url": "https://android-developers.googleblog.com/2018/11/unfolding-right-now-at-androiddevsummit.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Important fix for novoda/bintray-release plugin",
+      "summary": "A new version of novoda/bintray-release Gradle plugin has been released that fixes the compatibility issue with Android projects running on Gradle 4.5+.",
+      "url": "https://github.com/novoda/bintray-release/releases/tag/0.9",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Webcast: What's new in Gradle 5.0",
+      "summary": "Gradle 5.0 is much faster and more memory efficient than previous versions of Gradle, has better tools to inspect and manage transitive dependencies, and a new Kotlin DSL. This 1-hour live webcast demonstrates 4 key themes of Gradle 5.0. Sign up before Nov 29th.",
+      "url": "https://gradle.org/training/whats-new-in-gradle-5/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Developing Android Apps with Kotlin",
+      "summary": "Free course by Google: Learn to architect and develop Android apps in the Kotlin programming language using industry-proven tools and libraries. With these techniques, you'll create apps in less time, writing less code, and with fewer errors.",
+      "url": "https://www.udacity.com/course/developing-android-apps-with-kotlin--ud9012",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.3 Beta 2 is available",
+      "summary": "Android Studio 3.3 Beta 2 is now available in the Beta channel",
+      "url": "https://androidstudio.googleblog.com/2018/10/android-studio-33-beta-2-is-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "R8, the new code shrinker from Google",
+      "summary": "Google is investing in improving code shrinking to make it faster and more efficient. We're excited to announce that the next generation code shrinker, R8, is available for preview as part of Android Studio 3.3 beta.",
+      "url": "https://android-developers.googleblog.com/2018/11/r8-new-code-shrinker-from-google-is.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ConstraintLayout 2.0",
+      "summary": "ConstraintLayout 2.0 was recently released at Google I/O, this talk by Andrew Kelley covers the new aspects of v2.0 and give practical examples of how to use it within your apps.",
+      "url": "https://vimeo.com/298940679",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dev Summit 2018",
+      "summary": "Watch all the talks from Android Dev Summit 2018",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc8WFYCR9esqGGY0vOZm2l6e",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Keynote: Iterative Mobile Development",
+      "summary": "In the web world, developers can ship and iterate on features very quickly. How can mobile developers use this same process when there is overhead to doing a full release? Learn how Andrea Falcone and her team do iterative product development.",
+      "url": "https://vimeo.com/298838980",
+      "sponsored": false
+    }
+  ]
+}

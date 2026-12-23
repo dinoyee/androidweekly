@@ -1,0 +1,245 @@
+{
+  "number": 168,
+  "date": "2015-08-30",
+  "href": "/issues/issue-168",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的常備工具",
+      "summary": "這份投影片帶你認識 Android 開發者手上一項常被低估的資源：支援工具。",
+      "url": "https://speakerdeck.com/rock3r/tools-of-the-trade-droidcon-nyc-2015",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓你的 App 跑得更快",
+      "summary": "Udi Cohen 透過使用 Systrace、Traceview、Hierarchy Viewer、Allocation Tracker、Eclipse MAT 等工具的案例，示範許多 App 常見的效能問題與解法。",
+      "url": "https://speakerdeck.com/udinic/speed-up-your-app-droidcon-nyc-2015",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Camera 2 API",
+      "summary": "概覽 Android Camera 2 API，從底層相機子系統與硬體抽象層的變動，了解相機 API 全面改寫的基礎。（Droidcon NYC，2015）",
+      "url": "https://speakerdeck.com/randomlytyping/android-camera-2-api",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android UI 工程有哪些新進展？",
+      "summary": "Nick Butcher、Roman Nurik 和 Chris Banes 在 Droidcon NYC 2015 介紹 Android UI 工程最新進展的演講投影片。",
+      "url": "http://t.co/0eAFQxtlI7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 API 7+ 使用偏好設定 Fragment",
+      "summary": "Preferences Support v7 Library 讓任何 Activity 類別都能搭配 PreferenceFragmentCompat，並沿用同一份偏好設定 XML 新增設定項目。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/9kZ3SsXdT2T",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Retrofit 2 簡化 HTTP 請求",
+      "summary": "Retrofit 2 解決了一些長期困擾開發者的問題，也加入幾項新功能，比以往更強大。（Droidcon NYC，2015）",
+      "url": "https://speakerdeck.com/jakewharton/simple-http-with-retrofit-2-droidcon-nyc-2015",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 RecyclerView 版面配置",
+      "summary": "Dave SMith 一步步示範如何用一套但願不會讓人抓狂的方法，為 Android 的 RecyclerView 建立自訂 LayoutManager。（Droidcon NYC，2015）",
+      "url": "https://speakerdeck.com/devunwired/mastering-recyclerview-layouts",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發易於維護的 App",
+      "summary": "出色的 Android App 只納入達成產品目標所需的功能，不會為了讓開發者的履歷更亮眼而加料。這場演講分享交付高品質 Android App 的四個技巧。（Droidcon NYC，2015）",
+      "url": "http://www.slideshare.net/AnnyceDavis/develop-maintainable-apps-droidcon-2015",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Data Binding 技巧",
+      "summary": "Data Binding 即將結束候選發布階段，現在正適合開始在專案中使用。（Droidcon NYC，2015）",
+      "url": "https://speakerdeck.com/jacobtabak/data-binding-techniques-at-droidcon-nyc-2015",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 架構",
+      "summary": "在 Android 專案中使用 MVC、MVP 和 MVVM 的簡明指南。",
+      "url": "https://medium.com/android-news/android-architecture-2f12e1c7d4db",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Facebook 的 Stetho 為 Android App 除錯",
+      "summary": "Stetho 是 Facebook 開發的開源除錯平台，為 Android 開發者提供功能豐富、互動性高的除錯體驗。",
+      "url": "http://code.tutsplus.com/tutorials/debugging-android-apps-with-facebooks-stetho--cms-24205",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用執行階段權限打造更好的 App",
+      "summary": "Android 6.0 Marshmallow 引進執行階段權限，是權限模型的一大變革。當 App 的目標版本為 API 23，且在 Android 6.0+ 裝置上執行時，新模型會取代原本的安裝時權限模型。",
+      "url": "http://android-developers.blogspot.com/2015/08/building-better-apps-with-runtime.html?linkId=16595022",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Design 世界裡的品牌設計",
+      "summary": "Liam Spradlin 分享他在 Droidcon NYC 以品牌與 Material Design 為題的演講投影片與筆記。",
+      "url": "http://www.liamspradlin.com/your-brand-in-a-material-world-droidcon-nyc-2015-talk/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Auto Desktop Head Unit 登場",
+      "summary": "Google 為 Android Auto 開發者推出新的測試工具 Desktop Head Unit（DHU）。DHU 能讓工作站充當 Android Auto 車載主機，模擬車內使用體驗以供測試。",
+      "url": "http://android-developers.blogspot.com/2015/08/announcing-android-auto-desktop-head.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Percent 第 1 篇",
+      "summary": "Mark Allison 在這個短篇系列介紹新的 Percent 支援函式庫，提供另一種分配版面空間的方法，不必在 LinearLayout 中設定權重。",
+      "url": "https://blog.stylingandroid.com/percent-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆用好樣式與主題",
+      "summary": "Dan Lew 在 Droidcon NYC 2015 分享如何使用樣式與主題而不被搞瘋。",
+      "url": "https://speakerdeck.com/dlew/using-styles-and-themes-without-going-crazy-1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava：將監聽器轉成 Observable",
+      "summary": "Java 經常用到監聽器，使用 RxJava 時則會偏好 Observable。如果必須使用某個函式庫，卻不能修改它的原始碼，該怎麼辦？",
+      "url": "http://www.andreamaglie.com/rxjava-listener-to-observable/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AndroidFillableLoaders 在 Canvas 上玩轉 SVG 路徑",
+      "summary": "Jorge Castillo 推出新的函式庫，可沿指定的 SVG 路徑為自訂輪廓呈現有趣的填色效果，也開放 Android 社群自由擴充。",
+      "url": "http://jorgecastillo.xyz/2015/08/16/android-fillable-loaders/?utm_source=androiddevdigest",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "UI for Android：補足 UI 框架缺少的控制項",
+      "summary": "用原生 Android 控制項加快開發：支援 10+ 種資料系列的圖表、支援多種手勢與額外版面配置的 ListView、卡片堆疊版面配置、可快速建立行動表單的 DataForm，以及 Calendar 和 SideDrawer 控制項。立即下載免費試用版！",
+      "url": "http://www.telerik.com/android-ui?utm_medium=email-external&utm_source=androidweekly&utm_campaign=dt-android-generic-august30",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "行動數據分析，免去自己分析的功夫",
+      "summary": "Answers 讓你即時掌握使用者在 App 裡的行為，看出數據中真正重要的事。Google Play 上的 Spotify、Buzzfeed 等熱門 App 都信賴 Answers，每天處理的事件超過 50 億筆。今天就免費開始使用！",
+      "url": "https://answers.io?utm_source=sponsor&utm_medium=androidweekly&utm_campaign=androidweekly_8.30.2015&utm_content=sponsor_link",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "取得遠端測試服務的免費測試時數",
+      "summary": "Intel® Software 贊助免費 App 測試，讓你在搭載 Intel 處理器的 Android 實機上，使用 Espresso、uiautomator、robotium、JUnit 或內建測試指令碼遠端執行自動化測試。從這裡開始。",
+      "url": "https://software.intel.com/en-us/android/app-testing?cid=&utm_content=General_Developers&utm_medium=Newsletter%20Placement&utm_source=Android%20Weekly&utm_campaign=Android%20ASMO%20Q3%2015%20Digital%20Marketing%20Campaign",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "給開發者的 Android 設計課",
+      "summary": "這門免費課程教你如何把定義 Android 視覺語言的 Material Design 原則運用在 App 中。8 月 31 日星期一開課。",
+      "url": "https://www.udacity.com/course/android-design-for-developers--ud862",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 技術推廣者／開發者",
+      "summary": "Contentful 以 API 為核心，讓開發者更容易管理內容。你將負責開發我們的開源 Android SDK 與範例 App，並在研討會和使用者社群聚會演講，向 Android 社群推廣 Contentful。",
+      "url": "http://contentful.workable.com/jobs/93482",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們正在尋找工程師，一起開發直接影響使用者體驗的軟體。團隊為多種裝置開發不同的 Android App，每隔幾週就在 Google Play Store 和 Amazon Appstore 發布更新。現在正是加入 DramaFever 的好時機！",
+      "url": "http://www.jsco.re/3c4l",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Tidal Android 開發者",
+      "summary": "我們正在尋找喜愛音樂、積極主動的 App 開發者。你需要從產品角度思考，寫出幾年後回頭維護仍覺得愉快的程式碼，也要留意設計細節，讓使用者喜愛你的作品。",
+      "url": "http://www.finn.no/finn/job/fulltime/object?finnkode=63116384",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "ask.com 資深 Android 工程師",
+      "summary": "@APN 招募資深 Android 工程師，工作地點為奧克蘭與紐約。",
+      "url": "https://www.smartrecruiters.com/IAC/84648354-senior-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師：一起開發 SDK！",
+      "summary": "PSPDFKit 為包括 Dropbox 在內的數千款 App 提供核心功能，從 Lufthansa 駕駛艙到倫敦地鐵都有它的身影。這會是你至今參與過最有趣、也最複雜的專案之一。我們正在為這支人才濟濟的團隊招募新成員。",
+      "url": "https://pspdfkit.com/jobs/#section_android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Awesome-Material",
+      "summary": "這個 Android 函式庫讓開發者輕鬆在 App 中加入帶圖示的 Material Design 與 Bootstrap 按鈕，或使用圖示主題的簡易 TextView。",
+      "url": "https://github.com/android-awesome/Awesome-Material",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Aftermath",
+      "summary": "以註解產生 onActivityForResult 處理常式的簡易 Android 函式庫。",
+      "url": "https://github.com/MichaelEvans/Aftermath",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GAlette",
+      "summary": "透過註解觸發 Google Analytics for Android 的追蹤功能。",
+      "url": "https://github.com/uPhyca/GAlette",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MVVM_Hacker_News",
+      "summary": "採用 MVVM 架構與官方 Data Binding 函式庫開發的實驗性 Hacker News 閱讀器。",
+      "url": "https://github.com/hitherejoe/MVVM_Hacker_News",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Assertj-rx",
+      "summary": "這個函式庫擴充 AssertJ 核心，提供簡潔的斷言來測試 RxJava Observables。",
+      "url": "https://github.com/ribot/assertj-rx",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SCViewPager",
+      "summary": "簡單的 ViewPager 擴充元件，可隨捲動播放動畫，效果類似 iOS 的 Jazz Hands。",
+      "url": "https://github.com/sacot41/SCViewPager",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidFillableLoaders",
+      "summary": "這個 Android 開源函式庫可搭配 SVG 路徑，以逐步填色的方式顯示進度。",
+      "url": "https://github.com/JorgeCastilloPrz/AndroidFillableLoaders",
+      "sponsored": false
+    }
+  ]
+}

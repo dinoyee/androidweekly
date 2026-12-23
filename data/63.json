@@ -1,0 +1,77 @@
+{
+  "number": 63,
+  "date": "2013-06-09",
+  "href": "/issues/issue-63",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cloud Save（第 1 篇）",
+      "summary": "Mark Allison 本週展開新系列，介紹如何透過 Cloud Save 跨裝置保存應用程式狀態。",
+      "url": "http://blog.stylingandroid.com/archives/1837",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "正確使用 LayoutInflater 載入版面配置",
+      "summary": "用 LayoutInflater 載入版面配置是 Android SDK 的常見做法，但你可能沒料到它也有容易用錯的地方，自己的應用程式或許就踩過坑。Doubleencore 團隊撰文說明正確用法。",
+      "url": "http://www.doubleencore.com/2013/05/layout-inflation-as-intended/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在導覽抽屜加入帳戶選擇器",
+      "summary": "導覽抽屜是上屆 I/O 發表的新 UI 模式。本文示範如何搭配新版 Google Service API 與 Drive SDK，建立內含帳戶選擇器的導覽抽屜。",
+      "url": "http://www.survivingwithandroid.com/2013/06/navigation-drawer-with-account-picker.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play 開發者的 8 步驟檢查清單",
+      "summary": "Google 官方檢查清單提醒開發者，發布應用程式時有哪些細節要留意，以及哪些好處可以善用。",
+      "url": "http://android-developers.blogspot.de/2013/06/google-play-developer-8-step-checkup.html?utm_source=feedly&utm_medium=feed&utm_campaign=Feed:+PlanetAndroidCom+(Planet+Android)",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ActionBar-PullToRefresh",
+      "summary": "Chris Banes 推出支援下拉重新整理的開源 ActionBar，效果類似新版 Gmail 應用程式的 ActionBar。",
+      "url": "https://github.com/chrisbanes/ActionBar-PullToRefresh",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "用 Merlin 監控網路狀態",
+      "summary": "Merlin 是輕巧的函式庫，可監控裝置連線或離線等網路狀態變化，並提供實用的回呼函式。可下載 jar 檔或透過 Maven 取得。",
+      "url": "https://github.com/novoda/merlin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Google Glass Mirror API 範例應用程式",
+      "summary": "Tristan Waddington 寫了一個小型範例應用程式，示範如何與 Google Glass 的 Mirror API 互動。",
+      "url": "https://github.com/twaddington/mirror-quickstart-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "在 Gradle 建置系統中使用 keystore 密碼",
+      "summary": "Jacob Peddicord 找不到方便的方式將 keystore 密碼傳給 Gradle 建置系統，於是寫了一小段指令碼，用來建置並簽署發布版 APK。",
+      "url": "https://gist.github.com/jpeddicord/5710705",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Siminov Android ORM",
+      "summary": "Siminov Android ORM 是適用於 Android 的開源物件關聯對映工具，可在物件模型與關聯式資料模型之間雙向對映資料。",
+      "url": "http://siminov.github.io/android-orm/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Android Studio 使用技巧（第 1 篇）",
+      "summary": "Android Studio 雖然還在發展初期，卻已是相當好用的 IDE。Donn Felker 錄製了一段短片，分享幾個使用技巧。",
+      "url": "http://blog.donnfelker.com/2013/06/06/android-studio-tips-and-tricks-part-1/",
+      "sponsored": false
+    }
+  ]
+}

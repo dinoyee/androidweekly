@@ -1,0 +1,168 @@
+{
+  "number": 733,
+  "date": "2026-06-28",
+  "href": "/issues/issue-733",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式的發布流程拖慢了產品計畫嗎？",
+      "summary": "83% 的行動開發工程主管表示，改善發布流程就能加快產品計畫的推進。《2026 工程主管決策指南》解析五項決策，說明如何讓發布管理從瓶頸變成競爭優勢，以及該從何處著手。免費閱讀。",
+      "url": "https://www.runway.team/whitepapers/2026-decision-guide-modern-mrm-for-em?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=june-28-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Composables UI 登場",
+      "summary": "這套 Compose Multiplatform 元件庫可立即使用，完整支援無障礙功能，提供可自訂的元件，並內建深色模式。",
+      "url": "https://composables.com/blog/introducing-composables-ui",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "了解 Google Play 的 Billing Choice",
+      "summary": "RevenueCat 工程部落格逐一說明 Billing Choice 的四種整合情境、外部交易權杖，以及使用者體驗須遵守的規範。",
+      "url": "https://www.revenuecat.com/blog/engineering/play-billing-choice/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "LLVM：塑造現代程式設計卻鮮少被提起的工具",
+      "summary": "Marcin Moskala 解釋 LLVM 是什麼，以及它如何支援 Kotlin Native 和 Rust 等現代語言。",
+      "url": "https://kt.academy/article/LLVM",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DrawBox 邁向多平台",
+      "summary": "Akshay Nandwana 示範如何將原本僅支援 Android 的 DrawBox 繪圖函式庫移植到 Compose Multiplatform，包括以 MVI 完整重寫的過程。",
+      "url": "https://ak1.io/blog/2026/06/23/drawbox-goes-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從畫面設計產生符合 Clean Architecture 的功能",
+      "summary": "Ali Sadeghi 介紹 KMPilot，這套以規格驅動的工作流程可確保 AI 產生的每項 Kotlin Multiplatform 功能都遵循 Clean Architecture。",
+      "url": "https://medium.com/p/c134ffc9bfc2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何讓 KMP 上的 Ktor JSON 解析加快 66%，記憶體用量減少 50%",
+      "summary": "Juan Hurtado 介紹 Ghost Serializer。這套優先以位元組處理資料的 KMP JSON 函式庫，讓 Ktor 解析速度提升 66%，記憶體用量減少 50%。",
+      "url": "https://dev.to/juan_hurtado/how-we-made-ktor-json-parsing-66-faster-with-50-less-memory-on-kmp-2pca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose Multiplatform 打造 3D 遊戲",
+      "summary": "Gabor Berenyi 示範如何用純 Kotlin 搭配 Compose Multiplatform 與 Filament，讓 3D 西洋棋遊戲在 Android、iOS、桌面與網頁上執行。",
+      "url": "https://medium.com/p/f6a983db0e45",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在實際應用程式中部署裝置端 Gemini Nano：沒人提醒你的限制",
+      "summary": "Dennis Vorobyov 逐一說明在正式上線的 Android 應用程式中，於裝置端執行 Gemini Nano 的三項硬性限制。",
+      "url": "https://dev.to/d_v_/shipping-gemini-nano-on-device-in-a-real-app-the-constraints-nobody-warns-you-about-2pdi",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kempt 登場",
+      "summary": "Zac Sweers 介紹 Kempt，這款 CLI 工具整合 Kotlin、Java 與 Rust 的程式碼格式化流程，並可搭配 git hook 使用。",
+      "url": "https://www.zacsweers.dev/introducing-kempt/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（Labs 團隊），Utrecht / Groningen",
+      "summary": "加入 Chordify 的 Labs 團隊，擔任 Android 開發者，為全球音樂人打造創新的音樂學習功能。你將運用 Kotlin、Jetpack Compose 與音訊技術，參與產品實驗，並協助翻新 Android 應用程式。",
+      "url": "https://jobs.chordify.net/android-developer-labs/en",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Composables UI",
+      "summary": "這套現代化 Compose Multiplatform 元件庫完整支援無障礙功能，提供可複製貼上的元件，並支援深色模式。",
+      "url": "https://composables.com/ui",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CookiePrime Android SDK",
+      "summary": "這款 Android SDK 會依使用者的同意設定，在執行階段阻止未獲同意的第三方追蹤 SDK 初始化。",
+      "url": "https://github.com/samirmoukhliss-dev/cookieprime_android_sdk",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DrawBox",
+      "summary": "這款為 Compose Multiplatform 設計的 Kotlin Multiplatform 繪圖 SDK 支援徒手繪圖、形狀、註記，以及 SVG、JSON 和點陣圖匯出。",
+      "url": "https://github.com/akshay2211/DrawBox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Poseidon",
+      "summary": "這套函式庫會在各層 SDK 強制套用 manifest 宣告的網路允許清單，無需 VPN 或 root 即可阻擋或稽核第三方對外連線。",
+      "url": "https://github.com/iamjosephmj/Poseidon",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kempt",
+      "summary": "適合在提交前執行的原始碼格式化流程，支援 Kotlin、Java 與 Rust，並可在檔頭插入授權聲明。",
+      "url": "https://github.com/zacsweers/kempt",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Toolchain 0.11：Amper 的下一步",
+      "summary": "JetBrains 將 Amper 更名為 Kotlin Toolchain，目前進入 Alpha 階段，新增 JVM 函式庫發布功能與全域 CLI 安裝程式。",
+      "url": "https://blog.jetbrains.com/amper/2026/06/kotlin-toolchain-0-11/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 擴大計費選擇，調降費用並分項計費",
+      "summary": "Google Play 宣布將於 6 月 30 日在美國、歐洲經濟區（EEA）與英國推出替代計費選項，以及新的分項服務費制度。",
+      "url": "https://android-developers.googleblog.com/2026/06/play-expanded-billing.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Iñaki Villar 聊 Emu",
+      "summary": "Anton Malinski 示範獨立的 Android 裝置管理工具 Emu，包括模擬器控制、除錯、網路檢查與 AI 驅動測試。",
+      "url": "https://www.youtube.com/watch?v=DlINwm22V8A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "看懂 Google Play 新增的計費選項與調降後的費率",
+      "summary": "Android Developers 頻道說明 Google Play 為應用程式開發者提供的新計費選項，以及更新後的低費率方案。",
+      "url": "https://www.youtube.com/watch?v=hcvvo6Sag0Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "這就是 Android 應用程式未來的溝通方式嗎？探索全新 AppFunctions",
+      "summary": "Philipp Lackner 探討 Android 全新的 AppFunctions API，說明如何用它實現跨應用程式通訊並整合自然語言指令。",
+      "url": "https://www.youtube.com/watch?v=ShwsRM4THAY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "輕點即可驗證：以 Firebase Phone Number Verification 省去簡訊驗證步驟",
+      "summary": "Firebase 示範如何用 Phone Number Verification 取代簡訊 OTP，為 Kotlin Android 應用程式打造安全、順暢的新手引導流程。",
+      "url": "https://www.youtube.com/watch?v=A8zq0xfXlvY",
+      "sponsored": false
+    }
+  ]
+}

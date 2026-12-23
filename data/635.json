@@ -1,0 +1,189 @@
+{
+  "number": 635,
+  "date": "2024-08-11",
+  "href": "/issues/issue-635",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓版本發布波瀾不驚的訣竅",
+      "summary": "Squarespace 的 Unfold 團隊分享行動 App 發布流程如何從波折不斷變得平順，帶你看看過去與現在的發布情況，以及為什麼每次都能平穩發布是一大優勢。",
+      "url": "https://engineering.squarespace.com/blog/2024/unfolds-modern-mobile-release-process-and-the-subtle-art-of-making-them-boring",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Google 的開源 Android 安全性 lint 函式庫",
+      "summary": "Mickco Lai 介紹幾項現成的安全性 lint 檢查，可協助找出程式碼中的安全問題。",
+      "url": "https://medium.com/@mickcolai/first-look-using-google-open-source-android-security-lint-library-eeaf183ef642",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 工程師的進階 Kotlin Flow 速查表",
+      "summary": "這份速查表彙整 Kotlin Flow 各面向的核心概念，Gaëlle Minisini 也分享了過程中累積的心得。",
+      "url": "https://medium.com/@galou.minisini/advanced-kotlin-flow-cheat-sheet-for-android-engineer-cb8157d4f848",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android UI 資源打造實用的抽象層",
+      "summary": "Michell Bak 示範如何建立具彈性且型別安全的抽象層，管理 Android 開發中的字串、drawable 等 UI 資源。",
+      "url": "https://medium.com/@michellbak/building-an-effective-abstraction-layer-for-ui-resources-on-android-1806448caf50",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 發布自動化：邁向全自動每週發布",
+      "summary": "Marjana Karzek 分享每週發布全面自動化後的流程變化：新功能推送到 100% 使用者所需的時間從 21-25 天縮短到 9 天，全程無須工程師介入。",
+      "url": "https://www.getyourguide.careers/posts/android-release-automation---our-journey-to-fully-automated-weekly-releases",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 SplashScreen API 在 Jetpack Compose 實作啟動畫面",
+      "summary": "了解如何使用 SplashScreen API 建立簡單的啟動畫面。",
+      "url": "https://blog.kotlin-academy.com/how-to-implement-a-splash-screen-in-jetpack-compose-with-the-splashscreen-api-6f2767ede9d9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MutableState 還是 MutableStateFlow？",
+      "summary": "Kerry Bisset 探討 MutableState 和 MutableStateFlow 的功能，比較兩者的適用情境，以及它們如何滿足 Compose 生態系中的不同需求。",
+      "url": "https://proandroiddev.com/mutablestate-or-mutablestateflow-a-perspective-on-what-to-use-in-jetpack-compose-ccec0af7abbf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的 Material3 PullToRefresh",
+      "summary": "Stefano Natali 探討如何用改良後的新方式，在 Compose UI 中實作 PullToRefresh。",
+      "url": "https://proandroiddev.com/material3-pulltorefresh-for-jetpack-compose-ebce277b9bca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "組合暫停函式",
+      "summary": "Tanya Arora 深入介紹如何用 Kotlin 協程撰寫非同步程式，充分發揮並行運算與平行處理的能力。",
+      "url": "https://proandroiddev.com/composing-suspend-functions-a4ad61703442",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在分塊式算繪硬體上高效率執行 Render Pass",
+      "summary": "Shahbaz Youssefi 說明 TBR 硬體的特性與高效率用法，介紹 Vulkan 如何簡化這些操作，以及使用 OpenGL ES 時為何容易拖累效能。",
+      "url": "https://medium.com/androiddevelopers/efficient-render-passes-on-tile-based-rendering-hardware-621070158e40",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 無障礙檢查清單",
+      "summary": "Eevis Panula 為 Android 開發者整理了一份無障礙檢查清單，協助找出各種可能的無障礙問題。",
+      "url": "https://eevis.codes/blog/2024-08-07/android-accessibility-checklist/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform 容易試行，難在擴大採用",
+      "summary": "Kevin Galligan 探討為何必須降低擴大採用 KMP 的難度，才能讓團隊充分受益，也讓 KMP 平台得以成功發展。",
+      "url": "https://touchlab.co/kmp-teams-piloting-vs-scaling",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Anvil-KSP 登場",
+      "summary": "歷經超過一年的開發，加上社群貢獻，Zac Sweers 宣布 Anvil 程式碼產生器的 KSP 實作已具備完整功能。",
+      "url": "https://www.zacsweers.dev/introducing-anvil-ksp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發中代理本機 HTTP 端點的簡單方法",
+      "summary": "Mike Yerou 介紹如何使用 dev tunnels，只需少量設定與程式碼變更，就能在開發 Android App 時方便、安全地轉送本機 HTTP 流量。",
+      "url": "https://www.paleblueapps.com/rockandnull/proxy-local-http-android-dev-tunnels/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shukan",
+      "summary": "Shukan 是一款極簡的習慣追蹤工具，以 Kotlin 搭配 Jetpack Compose 和 Room 打造。",
+      "url": "https://github.com/eesuhn/Shukan",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "krossbow",
+      "summary": "以 Kotlin 協程為基礎的跨平台 STOMP 用戶端，透過 WebSocket 通訊，並內建轉換功能。",
+      "url": "https://github.com/joffrey-bion/krossbow",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Bottom Sheet - Composables Core",
+      "summary": "用於建置底部面板的高效能基礎元件，本身不繪製畫面，提供豐富的樣式設定，同時兼顧無障礙與鍵盤操作。",
+      "url": "https://composablescore.com/bottom-sheet/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 精選：聚焦 Ktor",
+      "summary": "Daria Voronina 介紹 Ktor，這個框架可用來為連網系統建置非同步伺服器與用戶端。",
+      "url": "https://blog.jetbrains.com/kotlin/2024/08/kotlin-roundup-ktor-in-focus/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "透過 Koin 3.5 長期支援穩定 Kotlin 開發",
+      "summary": "Kotzilla 宣布推出 Koin 的長期支援（LTS）版本。",
+      "url": "https://blog.kotzilla.io/koin-3.5-lts",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Kotlin 中套用策略模式",
+      "summary": "Dave Leeds 說明策略模式的優點，示範如何在 Kotlin 中實作，再運用 Kotlin 的語言特性改寫成更現代的形式。",
+      "url": "https://www.youtube.com/watch?v=-Ak44LFwlwI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 背景工作：策略與最佳實務",
+      "summary": "Aayush Chaudhary 回顧 Android 背景工作的發展歷程，說明各版本管理背景工作的方式如何演變，以及改變的原因。",
+      "url": "https://www.youtube.com/watch?v=ALHMmcCrFQA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "改善程式碼重構的 3 個小技巧",
+      "summary": "Charfaoui Younes 探討密封類別與密封介面如何改善程式碼，並比較兩者的差異。",
+      "url": "https://www.youtube.com/watch?v=u5iI58ozAK8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "以 Android 15 為目標：你的 App 為什麼還沒準備好？",
+      "summary": "Philipp Lackner 介紹 Android 15 新增的私人空間，以及這項功能為何會讓多種類型的 App 遇到問題。",
+      "url": "https://www.youtube.com/watch?v=Xr77_wimcFs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從 Jetpack Compose 到 SwiftUI 的入門指南",
+      "summary": "Daniel Atitienei 從 Jetpack Compose 使用者的角度簡介 SwiftUI。",
+      "url": "https://www.youtube.com/watch?v=iT2gaA7DyZs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Lifecycle 邁向多平台之路",
+      "summary": "Google 近期將 AndroidX Lifecycle 函式庫轉為支援 Kotlin Multiplatform（KMP），涵蓋 ViewModel、Lifecycle Runtime 與 Compose 支援。",
+      "url": "https://www.youtube.com/watch?v=k1PIzEIO6jo",
+      "sponsored": false
+    }
+  ]
+}

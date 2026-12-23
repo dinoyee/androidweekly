@@ -1,0 +1,217 @@
+{
+  "number": 453,
+  "date": "2021-02-14",
+  "href": "/issues/issue-453",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Backdrop Scaffold",
+      "summary": "Joe Birch 介紹 Backdrop Scaffold，這個 composable 可建立兩層內容，並在兩層之間切換。",
+      "url": "https://compose.academy/blog/building_a_user_interface_with_the_backdrop_scaffold",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "談程式碼風格與一致性",
+      "summary": "Bevan Steele 說明團隊為何需要對程式碼風格有共同的理解。",
+      "url": "https://www.rockandnull.com/code-style/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何讓 Dropbox Android 應用程式啟動加快 30%",
+      "summary": "Marianna Budnikova 分享 Dropbox Android 團隊如何量測啟動時間、找出並修正拖慢啟動的問題，最終讓啟動加快 30%。",
+      "url": "https://dropbox.tech/mobile/how-we-sped-up-dropbox-android-app-startup-by-30-",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Stream Chat 在幾小時內整合聊天功能",
+      "summary": "這套聊天 SDK 易用、開源、以 Kotlin 為優先，且持續有人維護，支援頻道、訊息、附件、表情回應、離線使用與即時事件。立即免費試用，看看為什麼超過 10 億名使用者的動態消息與聊天功能都由 Stream 支援！",
+      "url": "https://getstream.io/chat/sdk/android/?utm_medium=promoted&utm_source=android_weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上只用 JUnit 5 的斷言夠嗎？",
+      "summary": "Vlad Sonkin 探討標準 JUnit 5 斷言是否足以應付測試需求，以及是否還需要第三方函式庫。",
+      "url": "https://vladsonkin.com/junit-5-assertions-in-android-is-it-enough/?utm_source=feedly&utm_medium=rss&utm_campaign=junit-5-assertions-in-android-is-it-enough",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將舊有建置產物從 JCenter 遷移至 MavenCentral",
+      "summary": "JCenter 將於 2021 年 5 月關閉。Marco Gomiero 示範如何將既有建置產物與發布流程遷移至 MavenCentral。",
+      "url": "https://www.marcogomiero.com/posts/2021/move-libray-jcenter-to-maven/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "救命，找不到 adb 指令！",
+      "summary": "Patrick Martin 說明執行 adb 時若遇到找不到指令的錯誤，該如何處理。",
+      "url": "https://medium.com/androiddevelopers/help-adb-is-not-found-93e9ed8a67ee",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "進階註解處理",
+      "summary": "註解處理能讓你在程式碼中加入更多資料，再利用這些資料產生新的程式碼。",
+      "url": "https://www.raywenderlich.com/18934681-advanced-annotation-processing",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow 的背壓處理",
+      "summary": "Nick Skelton 說明背壓為何重要，並協助你為 Flow 選擇合適的背壓策略。",
+      "url": "https://medium.com/google-developer-experts/backpressure-in-your-kotlin-flows-3eec980869c7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的主題與排版",
+      "summary": "Alex Zhukovich 探討使用 Jetpack Compose 開發 UI 時，主題扮演什麼角色。",
+      "url": "https://alexzh.com/jetpack-compose-theme-and-typography/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons：可見性 V3",
+      "summary": "Mark Allison 示範如何使用 Animated Vector Drawables 製作動畫，並分享幾項實用的 AVD 技巧。",
+      "url": "https://blog.stylingandroid.com/animatedicons-visibility-v3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 輕鬆實作視差效果",
+      "summary": "Julien Salvi 曾實作具有視差捲動背景的畫面，這次示範如何用 Jetpack Compose 重現這個動畫，並讓圖片逐漸淡出。",
+      "url": "https://juliensalvi.medium.com/parallax-effect-made-it-simple-with-jetpack-compose-d19bde5688fc",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Staff 級 Android 工程師",
+      "summary": "加入負責健身車與跑步機兩大核心產品會員體驗的團隊。我們在自行維護的 AOSP 分支中大量使用 Kotlin，重視架構、測試，也相信團隊合作能走得更遠。Staff 級工程師在 Peloton 擔任技術領導者。",
+      "url": "https://grnh.se/b727a60f1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Monzo Android 工程師",
+      "summary": "Monzo 正在打造一家公平、透明且服務用起來令人愉快的銀行。我們希望有產品思維、熱衷打造優質 UI 與 UX 的 Android 工程師加入。",
+      "url": "https://grnh.se/be5d9ff21us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Linkt",
+      "summary": "輕量易用的 Kotlin 函式庫，可在 Android 上處理深層連結 🔗",
+      "url": "https://github.com/jeziellago/Linkt",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "McCompose",
+      "summary": "🍔 使用 Jetpack Compose 打造的 McDonald’s 應用程式。",
+      "url": "https://github.com/hitanshu-dhawan/McCompose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "name-that-color-desktop",
+      "summary": "Compose 桌面應用程式示範專案。",
+      "url": "https://github.com/theapache64/name-that-color-desktop",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Symbol Processing（KSP）Alpha 版發布",
+      "summary": "Kotlin Symbol Processing（KSP）推出 alpha 版，這項新工具可用 Kotlin 建立輕量級編譯器外掛程式。KSP 的功能與 KAPT 相近，速度最高可達 2 倍，可直接存取 Kotlin 編譯器功能，開發時也已將多平台相容性納入考量。",
+      "url": "https://android-developers.googleblog.com/2021/02/announcing-kotlin-symbol-processing-ksp.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "供教師教授 Android 應用程式開發的新課程",
+      "summary": "Google 推出由講師帶領的 Kotlin Android 開發課程，適用於線上或實體教學。",
+      "url": "https://android-developers.googleblog.com/2021/02/new-curriculum-for-educators-to-teach-android-app-development.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Cloud Firestore for Games 進入 Beta 階段",
+      "summary": "Firebase 宣布 Cloud Firestore for Games 已開放 C++ 與 Unity 開發者參與公開 Beta 測試。",
+      "url": "https://firebase.googleblog.com/2021/02/cloud-firestore-for-games-is-now-in-beta.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "從命令式轉向反應式程式設計",
+      "summary": "下一場 Virtual Kotlin User Group 聚會開放報名，Nicolas Fränkel 將分享如何從命令式轉向反應式程式設計。",
+      "url": "https://www.meetup.com/Virtual-Kotlin-User-Group/events/276228340/?utm_medium=social&utm_source=twitter&utm_campaign=postfity&utm_content=postfity5728a",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "http4k 入門",
+      "summary": "Dmitry Kandalov 介紹 Kotlin 函式庫 http4k。它只靠函式互相呼叫，就能以測試驅動的方式開發 HTTP 伺服器與用戶端。",
+      "url": "https://www.youtube.com/watch?v=FVvn-aFO--Q&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 開發者故事",
+      "summary": "聽世界各地的客戶、合作夥伴與 Android 開發者分享成功經驗。",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc9ofd2f-_-xmUi07wIGZa1c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Podcast 專訪 Joe Birch",
+      "summary": "Joe Birch 在《Living By The Code》訪談中分享透明協作與非同步工作的樂趣。",
+      "url": "https://www.raywenderlich.com/20575610-joe-birch-podcast-s11-e05",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Friends App Android 用戶端，第 2 集",
+      "summary": "Jovche Mitrejchevski 逐步示範如何設定自動發布流程，將應用程式上架至 Google Play Store。",
+      "url": "https://www.youtube.com/watch?v=-mRyruJZgyo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Motion Layout 製作可收合的頁首",
+      "summary": "Sean 示範如何使用 Motion Layout 建立可收合的工具列。",
+      "url": "https://www.youtube.com/watch?v=xXR9bOHJ648",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何支援不同 Android 版本",
+      "summary": "各種裝置執行的 Android 版本不盡相同。Vlad Sonkin 說明 minSdkVersion、compileSdkVersion 與 targetSdkVersion 在版本支援上各自的作用。",
+      "url": "https://www.youtube.com/watch?v=7hwXQexzFrQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "2021 年 Kotlin 現況",
+      "summary": "Nate Ebel 探討 Kotlin 在 2021 年的發展現況，包括新增了哪些功能、資源投入哪些方向，以及開發者如何運用 Kotlin。",
+      "url": "https://www.youtube.com/watch?v=fYcibo2BF3U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 Kotlin Multiplatform Mobile",
+      "summary": "本系列首集介紹 Kotlin Multiplatform Mobile 是什麼，以及如何在專案中使用它。",
+      "url": "https://www.youtube.com/watch?v=mdN6P6RI__k",
+      "sponsored": false
+    }
+  ]
+}

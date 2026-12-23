@@ -1,0 +1,182 @@
+{
+  "number": 270,
+  "date": "2017-08-13",
+  "href": "/issues/issue-270",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RxJava2 打造符合 SOLID 原則的 Android 分析系統",
+      "summary": "Aris Papadopoulos 說明如何遵循 SOLID 原則建構分析系統，並把繁重的處理工作交給 RxJava2。",
+      "url": "https://medium.com/@aristides.papadopoulos/solid-android-analytics-with-rxjava2-6270ce8c26f9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "給凡人的時間處理指南（第 1 篇）",
+      "summary": "在 Java 中正確處理時間並不容易。Mark Allison 展開新系列，介紹如何讓時間處理更簡單，也更不容易出錯。",
+      "url": "https://blog.stylingandroid.com/time-for-non-time-lords-part-1/#comment-82546",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Things：用 GPIO 控制 Rainbow Hat 的 LED",
+      "summary": "本文示範如何透過 GPIO 協定控制 Rainbow Hat 擴充板上的 LED。這個協定也適用於許多其他感測器和周邊裝置。",
+      "url": "http://blog.blundellapps.co.uk/tut-android-things-leds-gpio-on-the-rainbow-hat/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 從零開始：變數、基本型別與陣列",
+      "summary": "Kotlin 從零開始系列的第 1 篇教學介紹語言基礎，包括註解、變數、基本型別、陣列與型別推論。",
+      "url": "https://code.tutsplus.com/tutorials/kotlin-from-scratch-variables-basic-types-arrays-type-inference-and-comments--cms-29328",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Nearby Connections 2.0",
+      "summary": "新版 Nearby Connections API 支援離線運作，頻寬更高、延遲更低，較初版大幅改進。Caren Chang 以範例示範用法。",
+      "url": "https://medium.com/@calren24/exploring-nearby-connections-2-0-bd0681ac8e64",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Buddybuild：為行動開發打造、開箱即用的 CI 與 CD 平台",
+      "summary": "Buddybuild 專為 iOS 與 Android 開發者整合 CI、CD 和使用者意見回饋。Slack、Meetup、Mozilla 等數千家公司採用 buddybuild，讓團隊能專心打造使用者喜愛的 App。立即註冊。",
+      "url": "https://www.buddybuild.com/?utm_source=newsletter&utm_medium=email&utm_campaign=android_weekly_0722&utm_term=Android",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "精進 Android 開發技巧的 30+ 則實用訣竅",
+      "summary": "作者從自身經驗整理出一系列簡短實用的訣竅，幫你精進 Android 開發技巧。",
+      "url": "https://blog.aritraroy.in/30-bite-sized-pro-tips-to-become-a-better-android-developer-b311fd641089",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 搭配使用 Dagger、ButterKnife 與 MVP",
+      "summary": "Vandolf Estrellado 示範如何搭配使用 Dagger、ButterKnife 與 Model-View-Presenter（MVP）。這是系列的第 2 篇，共 3 篇。",
+      "url": "https://proandroiddev.com/how-to-android-dagger-2-10-2-11-butterknife-mvp-part-2-6eaf60965df7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 中用 RxJava 簡化複雜請求",
+      "summary": "Tamás Kozmér 示範如何用 RxJava 和 Kotlin 簡化複雜的 API 請求，並將多個請求的結果組成一個模型。",
+      "url": "https://blog.mindorks.com/how-to-make-complex-requests-simple-with-rxjava-in-kotlin-ccec004c5d10",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 雙向資料繫結：用 XML 觀察 View",
+      "summary": "Big Nerd Ranch 團隊示範如何搭配 BindingAdapters 與 XML 實作雙向資料繫結。",
+      "url": "https://www.bignerdranch.com/blog/two-way-data-binding-on-android-observing-your-view-with-xml/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RxJava 為即時回應的 UI 減輕後端負載",
+      "summary": "Ricardo Belchior 示範如何用 RxJava 緩衝特定操作，減輕後端負載。",
+      "url": "https://medium.com/@belchii/save-your-backend-from-a-responsive-ui-using-rxjava-929dbcc33c3a",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Atomic Robot 是位於辛辛那提的顧問公司，專為 iOS 和 Android 開發客製化 App。團隊專注於原生 App 設計與開發，客戶涵蓋已獲投資的新創公司與 Fortune 100 企業。我們正在招募資深 Android 開發者。",
+      "url": "https://atomicrobot.io/careers/senior-android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "徵求勇於創新的 Android 開發者",
+      "summary": "想參與塑造電視、電影與影集串流服務的未來嗎？我們的服務持續成長，正在招募經驗豐富的 Android 開發者，一起提升串流 App 的體驗。",
+      "url": "https://tdc.csod.com/ats/careersite/jobdetails.aspx?site=2&c=tdc&id=3083",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "emptyview",
+      "summary": "可顯示載入中、錯誤、無資料等畫面狀態的 View。",
+      "url": "https://github.com/santalu/emptyview",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "droidbot",
+      "summary": "輕量級 Android 測試輸入產生器，類似 Monkey，但更聰明，也提供更多實用功能。",
+      "url": "https://github.com/honeynet/droidbot",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-clean-architecture-boilerplate",
+      "summary": "採用 Clean Architecture 的 Android 專案範本，100% 以 Kotlin 撰寫，包含 UI 測試與單元測試。",
+      "url": "https://github.com/bufferapp/android-clean-architecture-boilerplate",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ArcSeekBar",
+      "summary": "需要弧形滑桿嗎？試試 Marcin Moskała 開發的 ArcSeekBar。",
+      "url": "https://github.com/MarcinMoskala/ArcSeekBar",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "新一代 Dex 編譯器開放預覽",
+      "summary": "Google 持續投入改善 dex 編譯器，並宣布新一代編譯器 D8 已隨 Android Studio 3.0 Beta 開放預覽。",
+      "url": "https://android-developers.googleblog.com/2017/08/next-generation-dex-compiler-now-in.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Things 開發人員預覽版 5",
+      "summary": "Google 已推出 Android Things Developer Preview 5，其中一項重大變更是改以 Android O 為基礎。",
+      "url": "https://developer.android.com/things/preview/releases.html#developer_preview_5",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.0 Beta 2 已推出",
+      "summary": "Android Studio 3.0 Beta 2 已在 Canary 與 Dev 管道開放下載。",
+      "url": "https://androidstudio.googleblog.com/2017/08/android-studio-30-beta-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "App Store 截圖產生器",
+      "summary": "只需幾分鐘，就能製作精美的 iOS 與 Android App 截圖。",
+      "url": "https://www.appstorescreenshot.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：如何籌辦研討會",
+      "summary": "Google I/O 期間，Jerrell 與 Chiu-Ki 聊到如何透過 Chicago Roboto 將 Android 研討會帶到美國中西部，以及籌辦過程中的挑戰與收穫。",
+      "url": "https://www.youtube.com/watch?v=2a7E9xMeYU8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "學習 Kotlin",
+      "summary": "在學習 Kotlin 系列的第 2 集，團隊討論 Kotlin 對靜態成員的支援……又或者，究竟有沒有支援？",
+      "url": "http://fragmentedpodcast.com/episodes/92/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Espresso 的 IdlingRegistry 等待 OkHttp 呼叫完成",
+      "summary": "Android Testing Support Library 1.0 新增 IdlingRegistry，可在 App 中註冊 IdlingResource。本文示範如何在 App 的 debug flavor 中註冊 OkHttp3IdlingResource，讓 Espresso 測試等到 OkHttp 呼叫完成才繼續。",
+      "url": "https://caster.io/lessons/espreso-idling-registry-for-okhttp/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "你看得懂我的程式碼嗎？",
+      "summary": "Ivan Morgillo 分享日常工作中的習慣與訣竅，幫助團隊維持良好的程式碼品質，營造愉快的工作環境。",
+      "url": "https://www.youtube.com/watch?v=YpxWYglKwI4&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

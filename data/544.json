@@ -1,0 +1,203 @@
+{
+  "number": 544,
+  "date": "2022-11-13",
+  "href": "/issues/issue-544",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "我們也加入 Mastodon 了",
+      "summary": "我們跟著數千位 Android 開發者加入了 Android 開發者的 Mastodon 伺服器。你也在 Mastodon 上的話，來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose 中依條件顯示 BottomBar",
+      "summary": "使用 BottomBar 做底部導覽的應用程式，通常有些畫面不需要顯示 BottomBar。James Shvarts 示範如何用 Jetpack Compose 實作。",
+      "url": "https://www.valueof.io/blog/should-show-bottombar-conditionally-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "立即試用 Stream 的 Jetpack Compose 聊天 SDK！",
+      "summary": "這份教學示範如何只用幾行程式碼加入應用程式內的訊息功能，也介紹 SDK 的使用彈性與自訂選項。",
+      "url": "https://getstream.io/chat/sdk/compose/?utm_source=AndroidWeekly&utm_medium=Promoted_Newsletter&utm_content=Developer&utm_campaign=AndroidWeekly_September2022_ComposeChatSDK_klmh22",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Twitter 社群的下一步做準備",
+      "summary": "Mark Murphy 分享對 Twitter 上 Android 社群的看法，並探討如何讓社群繼續拓展到其他社群平台。",
+      "url": "https://commonsware.com/blog/2022/11/11/when-twitter-have-plan.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Design 1.7.0 有哪些新功能？",
+      "summary": "Nav Singh 介紹 Material Design 1.7.0 帶來的變更。",
+      "url": "https://navczydev.medium.com/whats-new-material-design-1-7-0-18c3eabb618b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "防止攻擊者封鎖行動應用程式廣告",
+      "summary": "你知道攻擊者能輕易對行動應用程式進行逆向工程，藉此封鎖廣告、繞過付費功能限制，甚至使用原本無法使用的功能嗎？參加線上研討會，學習可實際運用的安全技巧，防範這類攻擊並守住收益。",
+      "url": "https://www.guardsquare.com/webinar/the-invisible-thief?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=demandgen-novwebinar",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造設計系統：什麼是 Flamingo Design？",
+      "summary": "Anton Popov 從 Android 開發者的角度探討如何打造設計系統。",
+      "url": "https://proandroiddev.com/building-a-modern-design-system-using-jetpack-compose-8bd8084e8b0c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何成功維護 Android 開源函式庫",
+      "summary": "Jaewoong（又名 skydoves）分享他成功開發與維護開源軟體的策略。",
+      "url": "https://proandroiddev.com/becoming-a-successful-open-source-librarian-3a008b50b808",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "初探 Relay",
+      "summary": "Jamie Sanson 探索 Relay，說明它如何從 Figma 設計產生 Jetpack Compose 程式碼。",
+      "url": "https://medium.com/google-developer-experts/a-foray-into-relay-a95a899fb85f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DpadRecyclerView：專為 Android TV 打造的 RecyclerView",
+      "summary": "Rúben Sousa 分享為 Android TV 開發這個新元件的動機。",
+      "url": "https://rubensousa.com/2022/11/08/dpadrecyclerview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava Subject：Publish、Replay、Behavior 與 Async",
+      "summary": "Amit Shekhar 介紹 RxJava 的四種 Subject：Publish、Replay、Behavior 與 Async。",
+      "url": "https://amitshekhar.me/blog/rxjava-subject-publish-replay-behavior-async",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Apollo Kotlin Data Builders 進行測試",
+      "summary": "Data Builders 可輕鬆建立 GraphQL 回應類別。Aleksander Jaworski 示範如何用它改善測試。",
+      "url": "https://akjaw.com/using-apollo-kotlin-data-builders-for-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Android 對話方塊：別照著 Google 官方指南做",
+      "summary": "Patryk Kosieradzki 說明他認為 Google 對話方塊指南有何問題，以及遵循指南可能為開發者和應用程式帶來哪些風險。",
+      "url": "https://medium.com/codex/mastering-android-dialogs-dont-follow-official-google-guides-3821f8e9dd91",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Security Crypto 1.1.0-alpha04 有哪些更新？",
+      "summary": "Ed Holloway-George 介紹 Jetpack Security Crypto 函式庫最新 alpha 版的變更。",
+      "url": "https://www.spght.dev/articles/09-11-2022/jetpack-security-1-1-0-alpha04",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Maestro Cloud 登場",
+      "summary": "行動裝置 UI 測試變簡單了。Maestro Cloud 讓你用最簡單的方式在 CI 中執行 Flow。",
+      "url": "https://blog.mobile.dev/introducing-maestro-cloud-4233d58852fb",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 80k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "提升資料視覺化無障礙體驗的技巧",
+      "summary": "Kent Eisenhuth 與 Gerrit de Vries 分享 6 個策略，讓資料視覺化兼顧無障礙、擴充性與實用性。",
+      "url": "https://material.io/blog/data-visualization-accessibility",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（美國賓州 Fort Washington，遠端）",
+      "summary": "Chariot Solutions 是位於費城的顧問公司，致力於打造產品公司的文化。我們積極爭取與全球頂尖企業合作的精彩專案，也協助員工兼顧工作與生活。",
+      "url": "https://apply.workable.com/chariot-solutions/j/303CCCC08B/?utm_source=website&utm_medium=careerspage",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 委派屬性輕鬆操作 SharedPreferences",
+      "summary": "Dave Leeds 示範如何用 Kotlin 的屬性委派自訂屬性行為。影片以 Android 的 SharedPreferences 為例，將它封裝成委派物件，說明委派屬性的運作方式。",
+      "url": "https://www.youtube.com/watch?v=KFgb6l1PUJI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Molecule 建立 Flow",
+      "summary": "學習如何使用 Molecule 建立 Flow，再用 Turbine 進行測試。",
+      "url": "https://www.youtube.com/playlist?list=PLY-K9deHTAW7w28X1RL1YKAk9gCrvVr54",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Firebase Crashlytics 與 Performance 監控 Android 應用程式",
+      "summary": "Charfaoui Younes 帶你依循最佳實務，將 Firebase 監控功能整合到 Android 應用程式。監控正式環境對改善應用程式至關重要，做起來卻不容易。Firebase 讓這項工作更簡單直覺。",
+      "url": "https://www.youtube.com/watch?v=infKu-sxCFQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 的延遲載入版面配置",
+      "summary": "開發者關係團隊的 Rebecca Franks 擔任客座主持人，與 Chet 一同訪問 Jetpack Compose 工程團隊的 Andrei Shikov、Matvei Malkov 和 Andrey Kulikov，聊聊版面配置，特別是 Compose 中對應 RecyclerView 的延遲載入版面配置。",
+      "url": "https://adbackstage.libsyn.com/episode-191-compose-lazy-layouts",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "提升 Jetpack Compose UI 效能的 3 個方法",
+      "summary": "當 Jetpack Compose UI 運作不夠流暢時，可以從哪裡著手？Philipp Lackner 在影片中示範 3 個一開始可能想不到的最佳化方法。",
+      "url": "https://www.youtube.com/watch?v=EVVFhyuVV5g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Health Connect by Android",
+      "summary": "這份播放清單帶你開始整合 Health Connect，學習如何請求權限，以及讀寫資料。",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc_m5mZzWneZ6MbLDBhKcyMS",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Worldwide 2022 年 10 月場",
+      "summary": "收錄 Android Worldwide 10 月所有演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLjQD4n5Df70Gn_e2IL1FeXW1z1au78Zit",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "將 Figma 的 UI 元件轉成 Composable 函式",
+      "summary": "Stevdza-San 在影片中介紹 Relay，示範如何將 Figma 的 UI 設計轉成 Android Studio 中的 Composable 函式。",
+      "url": "https://www.youtube.com/watch?v=CMXXHLwA2io",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly 的 RSS 訂閱已修復",
+      "summary": "我們調整了 RSS 訂閱內容，希望這次終於好讀一些。如果還有較嚴重的問題，請告訴我們。",
+      "url": "https://androidweekly.net/rss.xml",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "我如何通過 Staff Software Engineer 面試，拿到多份錄取通知",
+      "summary": "Omid Ghenatnevi 分享他如何應對每場面試、回答問題，也提供參加科技公司面試的另一種思路。",
+      "url": "https://crocsandcoffee.medium.com/how-i-aced-the-staff-software-engineer-interviews-and-earned-multiple-offers-spoiler-no-aa08523243",
+      "sponsored": false
+    }
+  ]
+}

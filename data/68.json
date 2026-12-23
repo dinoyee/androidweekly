@@ -1,0 +1,119 @@
+{
+  "number": 68,
+  "date": "2013-09-12",
+  "href": "/issues/issue-68",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "從開發人員控制台挖掘更多實用資料",
+      "summary": "Google 開發者 Rich Hyndman 分享如何從 Google Play 控制台的統計資料中找出重要資訊。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/RwCDKm1ohPz",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 適合新創公司",
+      "summary": "audobox 創辦人 Will Whitney 說明 Android 和 Play 商店如何幫助行動應用新創公司。",
+      "url": "http://blog.audobox.com/android-is-for-startups/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NotificationListenerService 與 Dashclock 的 Whatsapp 擴充套件",
+      "summary": "Gabriele Mariotti 介紹 Android 4.3（API 18）新增的 NotificationListenerService，示範應用程式如何在取得使用者授權後監聽接連送達的通知。",
+      "url": "http://gmariotti.blogspot.de/2013/08/notificationlistenerservice-and.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升應用程式資源使用效率的 10 個技巧",
+      "summary": "Anna Orlova 從整體設計著眼，介紹如何更有效率地使用記憶體與電力等資源。",
+      "url": "http://blog.azoft.com/android-application-development-tips/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ActionBarCompat",
+      "summary": "Mark Allison 已發布 ActionBarCompat 教學第 2 篇。錯過第 1 篇可到這裡閱讀：http://blog.stylingandroid.com/archives/2020",
+      "url": "http://blog.stylingandroid.com/archives/2020",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "用 AndroidSerialSQL 解決 Android 上的 SQLite 問題",
+      "summary": "這個 Android 函式庫旨在解決多個執行緒同時嘗試寫入 Android SQLite 資料庫的問題。",
+      "url": "http://www.recursiverobot.com/post/60276620485/androidserialsql-solving-some-problems-with-sqlite-in",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Roundr",
+      "summary": "不論裝置外殼是什麼顏色，螢幕四周都有純黑邊框，而四個角落很少被碰觸。Roundr 在螢幕四角各放一小塊覆蓋圖層，模擬圓角螢幕。完整原始碼已公開在 GitHub。",
+      "url": "https://github.com/MohammadAdib/Roundr",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AppRater",
+      "summary": "AppRater 是 Android 函式庫，方便開發者提示使用者前往 Google Play 商店為應用程式評分。至少經過 4 天且使用滿 7 次才會顯示提示，若使用者選擇稍後評分，就會重新計算。",
+      "url": "https://github.com/codechimp-org/AppRater",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "用 EdgeEffectOverride 自訂捲動超出邊界時的光暈",
+      "summary": "EdgeEffectOverride 函式庫可替換 EdgeEffect 類別使用的藍色 overscroll_edge 和 overscroll_glow 效果。",
+      "url": "https://github.com/AndroidAlliance/EdgeEffectOverride",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "輕鬆顯示更新紀錄",
+      "summary": "ChangeLog Library 讓你輕鬆在 Android 應用程式中顯示更新紀錄。",
+      "url": "https://github.com/gabrielemariotti/changeloglib",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 正在改善 Android 碎片化問題",
+      "summary": "Ron Amadeo 在 Ars Technica 撰文，介紹 Google 如何透過多項措施，讓新版本與各項變更更快送達使用者手中。",
+      "url": "http://arstechnica.com/gadgets/2013/09/balky-carriers-and-slow-oems-step-aside-google-is-defragging-android/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android KitKat",
+      "summary": "新的甜點要來了。即將推出的 Android 4.4 可能會採用針對低記憶體環境最佳化的新 Linux 核心。傳聞將在 2013 年 10 月或 11 月推出，慶祝 Android 的生日。",
+      "url": "http://www.android.com/kitkat/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 0.2.8 發布",
+      "summary": "新版 Android Studio 為 Lint、Gradle 等工具帶來多項更新。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudio028released",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "DevBytes：翻牌動畫",
+      "summary": "Daniel Olshansky 深入介紹卡片翻面與旋轉動畫。影片示範如何用基本的圖形與動畫 API，從不同視角旋轉、翻轉 View，並在 View 上加上使畫面變暗的陰影效果。",
+      "url": "https://www.youtube.com/watch?v=pMcu35-tVls",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Android Design in Action：常見的使用者體驗問題",
+      "summary": "Nick Butcher、Adam Koch 和 Roman Nurik 一起探討 Android 設計。本週以十大清單的形式，盤點他們在審查應用程式時最常遇到的使用者體驗問題。",
+      "url": "https://www.youtube.com/watch?v=pEGWcMTxs3I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Netflix API 中的函數式反應式程式設計",
+      "summary": "這場簡報介紹 Java 的反應式程式設計模式（RxJava），也適用於 Android 開發。",
+      "url": "http://www.infoq.com/presentations/netflix-functional-rx",
+      "sponsored": false
+    }
+  ]
+}

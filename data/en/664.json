@@ -1,0 +1,175 @@
+{
+  "number": 664,
+  "date": "2025-03-02",
+  "href": "/issues/issue-664",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing Session Replay for Jetpack Compose",
+      "summary": "This post recounts our difficult but rewarding journey of building one of our most popular features - Session Replay - for Android. Session Replay is one of many features teams rely on to run mobile observability with Bitdrift. Read more on our process & unique approach to observability here.",
+      "url": "https://blog.bitdrift.io/post/implementing-session-replay-android-compose?utm_campaign=sp&utm_medium=email&utm_source=aw",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin inline reified to Solve Type Erasure",
+      "summary": "Ioannis Anifantakis explores how Kotlin’s inline and reified keywords address type erasure, and provides a practical guide on using noinline and crossinline modifiers to control lambda inlining behavior.",
+      "url": "https://proandroiddev.com/kotlin-inline-reified-to-solve-type-erasure-and-a-practical-guide-on-noinline-crossinline-and-63ecbf693250",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dynamic Delivery for a Android apps",
+      "summary": "Monika Kumar Jethani discusses how Google’s Dynamic Delivery utilizes advanced capabilities of app bundles, allowing certain features of your app to be delivered conditionally or downloaded on demand.",
+      "url": "https://medium.com/google-developer-experts/dynamic-delivery-for-a-android-apps-7360fc71c1bf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fraud and Compliance for Mobile Banking Apps",
+      "summary": "With over 3.6 billion mobile banking users across the globe, mobile banking apps are a prime target for threat actors. Learn how to protect mobile banking apps and ensure regulatory compliance by implementing strong security controls. Register for the webinar now.",
+      "url": "https://hubs.la/Q0370gQ00",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Localization - Per app Language - Jetpack Compose",
+      "summary": "Narayan Panthi explains how to implement per-app language preferences in Jetpack Compose, covering locale configuration, storage, and a custom language picker.",
+      "url": "https://blog.kotlin-academy.com/localization-in-jetpack-compose-71b7f7233243",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Secrets: 7 Powerful Features Used By Advanced Developers",
+      "summary": "Nirav Tukadiya highlights seven powerful Kotlin features, including enhanced error handling, type safety, optimized collections, and better state management in Jetpack Compose.",
+      "url": "https://proandroiddev.com/kotlin-secrets-7-powerful-features-the-top-1-of-developers-use-daily-161e16e2464d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Beware of READ_MEDIA_IMAGES: not just a feeling of rejection",
+      "summary": "Alejandra Stamato explains how the READ_MEDIA_IMAGES permission in Android can cause release issues, including blocking deployment to the Alpha channel.",
+      "url": "https://proandroiddev.com/beware-of-read-media-images-not-just-a-feeling-of-rejection-aa1ddacaff5d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Jetpack Compose Advanced Navigation in a Multi Modules Project",
+      "summary": "Philippe Boisney explores advanced navigation strategies in Jetpack Compose for multi-module projects, proposing a dedicated module to manage public routes and nested graphs.",
+      "url": "https://proandroiddev.com/exploring-jetpack-compose-advanced-navigation-in-a-multi-modules-project-30dc91e02292",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform Scalability Challenges on a Large Project",
+      "summary": "Andrei Beriukhov discusses scalability challenges in adopting Kotlin Multiplatform for a large project, focusing on library migration and native integration.",
+      "url": "https://proandroiddev.com/kotlin-multiplatform-scalability-challenges-on-a-large-project-b3140e12da9d",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Mesh",
+      "summary": "Chris Sinco built a small tool in Compose Desktop to more easily iterate through building fancy mesh gradients.",
+      "url": "https://github.com/c5inco/Mesh",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Apply for Google Summer of Code 2025 and Contribute to the Kotlin Ecosystem",
+      "summary": "The Kotlin Foundation is once again participating in Google Summer of Code (GSoC), offering contributors an opportunity to work on open-source projects that shape the Kotlin ecosystem.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/02/google-summer-of-code-2025-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Rapid prototyping with Kotlin",
+      "summary": "Kaushik Gopal dives into the power of rapid prototyping for Android developers using Kotlin.",
+      "url": "https://fragmentedpodcast.com/episodes/256/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Koin creator Arnaud and DI",
+      "summary": "Arnaud Giuliani discusses the inception of Koin, a lightweight dependency injection framework for Kotlin, and shares insights into dependency injection practices on the Kotlin Khronicles podcast.",
+      "url": "https://open.spotify.com/episode/2heDcO3N56YlYr46blPVD1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Single State Fields VS. State Data Class In Your ViewModel - What's Best?",
+      "summary": "Philipp Lackner compares the two most popular approaches to state management (MVVM vs. MVI) and shares the advantages and disadvantages of each.",
+      "url": "https://www.youtube.com/watch?v=ZTebNp-FyYY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "New AI Coding Agent from JetBrains - Can it build a Compose app?",
+      "summary": "Dave Leeds takes a look a Junie, a new AI coding agent from JetBrains.",
+      "url": "https://www.youtube.com/watch?v=XZuwlXNMm04",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Supabase Auth with Email and Google + Login UI + Credentials Manager",
+      "summary": "Daniel Atitienei integrates ‪Supabase‬ Google and Email authentication and builds a custom registration UI for the app.",
+      "url": "https://www.youtube.com/watch?v=ZgYvexniGDA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Should Developers Be Afraid of AI?",
+      "summary": "Philipp Lackner shares some thoughts on AI coding trends, which scenarios could happen and how likely they are.",
+      "url": "https://www.youtube.com/watch?v=4EA9Ne7mKxw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Port your Android App to the Web - Part 1",
+      "summary": "kt whisperer's 3-part mini-series on converting an Android app to run on the web using Kotlin/Wasm and Compose Multiplatform!",
+      "url": "https://www.youtube.com/watch?v=lxya-Ssy9pk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "3 Navigation issues that you MUST Avoid!",
+      "summary": "This video highlights three common navigation issues that developers face when using a type-safe navigation library.",
+      "url": "https://www.youtube.com/watch?v=QpRuoxKd5SY",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "A Conversation with Engineering Director, Tor Norbye",
+      "summary": "Meet Tor Norbye, an Engineering Director at Google leading the development of Android Studio.",
+      "url": "https://android-developers.googleblog.com/2025/02/meet-android-studio-team-tor-norbye.html",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "A Conversation with Android Developer UX Manager, Dan Dole",
+      "summary": "Meet Dan Dole, a UX Manager for Android Developer UX, who offers a unique perspective on the Android development journey.",
+      "url": "https://android-developers.googleblog.com/2025/02/meet-android-studio-team-dan-dole.html",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "GitHub Merge Strategies: A Visual Explanation",
+      "summary": "Matt McKenna provides a visual explanation of GitHub’s merge strategies—merge commit, squash and merge, and rebase and merge—illustrating how each affects commit history and project workflows.",
+      "url": "https://blog.mmckenna.me/github-merge-strategies-a-visual-explanation",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Follow us on BlueSky",
+      "summary": "We're there as well!",
+      "url": "https://androidweekly.bsky.social/",
+      "sponsored": false
+    }
+  ]
+}

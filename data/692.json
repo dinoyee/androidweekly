@@ -1,0 +1,175 @@
+{
+  "number": 692,
+  "date": "2025-09-14",
+  "href": "/issues/issue-692",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Android Studio 中最強大的 AI 👊",
+      "summary": "讓寫程式的速度提升至 10 倍。告訴 Firebender 你想建立完整畫面、推出功能或修正錯誤，它就會代勞。Tinder、Adobe 與 Instacart 等公司的頂尖 Android 團隊都已實際驗證過它的能力。",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Google ML Kit 的條碼與文字辨識",
+      "summary": "Vamsi Vaddavalli 示範如何搭配 ML Kit、CameraX 與 Compose 實作條碼掃描與 OCR，並兼顧效能、隱私、錯誤情境與測試。",
+      "url": "https://proandroiddev.com/building-smart-android-apps-mastering-googles-ml-kit-for-barcode-and-text-recognition-4c7e23ede96f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "16KB 的關鍵問題：Android 為何大幅調整記憶體分頁？",
+      "summary": "Ahmed Tikiwa 說明 Android 15 自 2025 年 11 月起強制採用 16 KB 記憶體分頁，含原生程式碼的應用程式因此必須更新以確保相容。",
+      "url": "https://proandroiddev.com/the-16kb-question-why-androids-big-memory-change-matters-and-how-to-prepare-your-app-5a18d34df6e9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Stream 打造即時通訊體驗",
+      "summary": "只要幾行程式碼，Stream 的 Android SDK 就能為應用程式加入可上線使用的聊天、語音與視訊通話、動態消息及 AI 內容審核功能。全球邊緣網路與額度充裕的免費 Maker 方案，讓你今天就能做出原型，日後擴充至數百萬名使用者。",
+      "url": "https://getstream.io/chat/sdk/android/?utm_source=newsletter&utm_medium=referral&utm_content=&utm_campaign=androidweekly_2025",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Room、WorkManager 與 Paging 3 如何讓應用程式在離線時照常運作",
+      "summary": "Vaibhav Shakya 示範如何搭配 Room、WorkManager、Paging 3、DataStore 與 Compose 等 Jetpack 元件，讓 Android 應用程式離線時仍能使用並維持良好效能。",
+      "url": "https://proandroiddev.com/offline-first-or-bust-how-room-workmanager-paging-3-keep-your-app-alive-without-internet-55c65258d138",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 從 Retrofit/OkHttp 遷移至 Ktor：首次遷移實務",
+      "summary": "Ignacio Carrión 示範如何在 KMP 將 Retrofit/OkHttp 換成 Ktor，把網路處理集中到共用程式碼，同時維持領域層與儲存庫層穩定，並封裝平台差異。",
+      "url": "https://carrion.dev/en/posts/migrating-retrofit-okhttp-to-ktor-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "HDR 與使用者介面",
+      "summary": "Alec Mouri 說明 UI 混用 HDR 與 SDR 內容時，SDR 元素可能變得難以看清，因此兩者並存時應調整或限制 HDR 亮度。",
+      "url": "https://android-developers.googleblog.com/2025/09/hdr-and-user-interfaces.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為何 Koog 是打造 AI 代理最先進的 JVM 框架",
+      "summary": "Vadim Briliantov 探討 JetBrains 的 Koog 如何為 JVM 上的企業級 AI 代理提供經過實戰驗證的工具與架構，兼具彈性，並內建持久化與可觀測性支援。",
+      "url": "https://medium.com/@vadim.briliantov/why-koog-is-the-most-advanced-jvm-framework-for-ai-agents-e12ab5d24a16",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 擴充深色主題：用更智慧的反色改善無障礙體驗",
+      "summary": "Nav Singh 說明 Android 的擴充深色主題如何改善無障礙體驗：在深色模式下，系統會自動反轉外觀偏亮的應用程式 UI 元素色彩，同時保留自訂繪製內容的呈現方式。",
+      "url": "https://navczydev.medium.com/expanded-dark-theme-in-android-smarter-inversion-for-a-more-inclusive-ui-4ddec8da4604",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不靠 Activity 顯示 Compose UI",
+      "summary": "Ahmed El-Helw 說明如何透過虛擬顯示器或 WindowManager，搭配手動管理的生命週期與 SavedState 登錄機制，在沒有 Activity 的情況下繪製 Composable。",
+      "url": "https://helw.net/2025/08/31/compose-ui-without-an-activity/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 使用 GraphQL",
+      "summary": "Anand Gaur 示範如何搭配 GraphQL 與 Apollo Kotlin，讓 Android 應用程式精準、高效地擷取資料，同時支援即時更新，並內建快取與錯誤處理。",
+      "url": "https://medium.com/@anandgaur2207/graphql-in-android-107947af5c95",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SnapNotify：我如何簡化 Jetpack Compose 的 Snackbar",
+      "summary": "Vamsi Vaddavalli 示範 SnapNotify 如何代為管理底層狀態與執行緒，讓你只用一行程式碼就能在 Compose 顯示 Snackbar。",
+      "url": "https://levelup.gitconnected.com/snapnotify-how-i-simplified-jetpack-compose-snackbars-from-15-lines-to-one-line-fdf93fe7d9a5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Koog 設計有彈性的圖形策略",
+      "summary": "Vadim Briliantov 說明 Koog 如何在 Kotlin 中運用以圖為基礎的策略，建立靈活、可組合且能因應故障的 AI 代理工作流程。",
+      "url": "https://blog.kotlin-academy.com/how-to-design-a-flexible-graph-based-strategy-in-koog-52b1fb24802d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 16KB 分頁：看似「浪費記憶體」，卻讓應用程式快了 30%",
+      "summary": "Subhankar Bag 示範在 Android 15 讓原生函式庫按 16KB 分頁對齊，如何實際提升效能，同時符合 Play 即將上路的要求。",
+      "url": "https://proandroiddev.com/androids-16kb-pages-the-memory-waste-that-actually-makes-apps-30-faster-9b31697b8e47",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過最佳化資源刪減提升應用程式效能",
+      "summary": "Johan Bay 介紹 AGP 8.12.0 中 R8 的最佳化資源刪減功能，可移除與未使用程式碼相關的資源，讓應用程式更小、更快、更有效率。",
+      "url": "https://android-developers.googleblog.com/2025/09/improve-app-performance-with-optimized-resource-shrinking.html",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SnapNotify",
+      "summary": "專為 Jetpack Compose 設計的輕量、執行緒安全 Snackbar 函式庫，設定簡單。可從任何地方顯示 Snackbar，支援美觀的主題樣式、佇列管理，也能選擇整合 Hilt。100% 以 Kotlin 撰寫。",
+      "url": "https://github.com/ivamsi/snapnotify",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 2.2.20 發布",
+      "summary": "Kotlin 2.2.20 強化網頁支援，包括 Wasm beta 與 JS 互通性，也改善跨平台開發，並產生更小、更安全的二進位檔。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/09/kotlin-2-2-20-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebender - TypeAlias Show #8",
+      "summary": "Dave Leeds 邀請特別來賓 Kevin Tang 為秋季節目揭開序幕，示範 Firebender 能做些什麼。",
+      "url": "https://www.youtube.com/watch?v=rXc1hgJGzMM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何將 Android Views 專案逐步全面轉為 Compose",
+      "summary": "Jov Mit 逐步示範如何將 Android Views 專案轉為 Compose。",
+      "url": "https://www.youtube.com/watch?v=kRueIuz6qK4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase After Hours: Nano Banana",
+      "summary": "知名的 kirupa 加入 Firebase After Hours，帶來一場使用 Firebase Studio 與 Nano Banana 的實作直播！",
+      "url": "https://www.youtube.com/watch?v=hYthCDbt-pA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 效能監控工具大對決",
+      "summary": "這場線上研討會將直接比較 Firebase Performance Monitoring 與以 Koin 為基礎的創新工具 Kotzilla Platform。",
+      "url": "https://www.youtube.com/watch?v=tQowdt8RDmg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KotlinConf'25",
+      "summary": "收錄 KotlinConf 2025 所有演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLlFc5cFwUnmz2P7lOnSLBBULWXGv-sJWz",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "DroidKaigi 2025",
+      "summary": "收錄 DroidKagi 2025 所有演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLaOdaBFokChxaOXJWpabH4s9t7cqTCHc_",
+      "sponsored": false
+    }
+  ]
+}

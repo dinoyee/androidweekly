@@ -1,0 +1,182 @@
+{
+  "number": 382,
+  "date": "2019-10-06",
+  "href": "/issues/issue-382",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Formatting Code Analysis Rule with Android Lint",
+      "summary": "Balázs Ruda shows that it’s worth writing a custom code analysis rule to enforce code conventions and that in addition to Checkstyle and ktlint, Android Lint should also be considered when creating a formatting-related code analysis rule.",
+      "url": "https://www.kotlindevelopment.com/formatting-code-analysis-rule-with-android-lint/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Securing API Keys using Android NDK",
+      "summary": "In this blog post, you will learn how to secure API keys using the Android Native Development Kit.",
+      "url": "https://blog.mindorks.com/securing-api-keys-using-android-ndk",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "New Android and Kotlin Books!",
+      "summary": "Boost your programming career with new Android & Kotlin books from raywenderlich.com: Android TDD, Data Structures and Algorithms in Kotlin, Saving Data on Android ...and even more! It’s absolutely the best investment you’ll ever make in your development career.",
+      "url": "https://store.raywenderlich.com",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build an API with Kotlin on Google Cloud Platform",
+      "summary": "In this tutorial, Pablo Gonzalez Alonso shows how to build a server-side API using Kotlin and Ktor that you can host on Google Cloud Platform and use with your Android app.",
+      "url": "https://www.raywenderlich.com/4656683-build-an-api-with-kotlin-on-google-cloud-platform",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tired of job applications? 🙄",
+      "summary": "So are we 😜. Join Hired, the #1 career marketplace for Android Engineers where companies apply to you, not the other way around. Get salary details and equity upfront, before the interview. Choose the tech stack. Plus, no more applications.",
+      "url": "http://hired.com/join?utm_source=sponsor&utm_medium=cpc&utm_campaign=(b2c)(r-swe)(q3-19-android-weekly)&utm_content=job-apps",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Recursion, Tail Recursion and Y Combinator",
+      "summary": "Uberto Barbini helps you understand how Kotlin's tailrec keyword works and how to take advantage of recursion in Kotlin.",
+      "url": "https://proandroiddev.com/kotlin-pearls-8-recursion-tailrecursion-and-ycombinator-in-kotlin-3ec6975e9b6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons: Strikethru",
+      "summary": "In this occasional series, Mark Allison looks at how to create some icon animations as Animated Vector Drawables and will show some useful AVD techniques.",
+      "url": "https://blog.stylingandroid.com/animatedicons-strikethru/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Maybe Don't Inject That",
+      "summary": "Matt Dupree reflects on why you might not want to use dependency injection in certain situations.",
+      "url": "https://www.philosophicalhacker.com/post/maybe-dont-inject-that/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Async Text Loading in Android with PrecomputedText",
+      "summary": "Robert Levonyan describes the solution for slower or high quality text rendering in TextViews: PrecomputedText. It was added from the Android P and with it, we can do all text measurements on any thread we want.",
+      "url": "https://medium.com/@RobertLevonyan/async-text-loading-in-android-with-precomputedtext-93aa131b0e5b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Split layouts into sub-folders in Android Studio",
+      "summary": "Tam H. Doan shares a trick to organizing your layouts folder in Gradle and Android Studio.",
+      "url": "https://proandroiddev.com/split-layout-into-subfolder-in-android-5bf76f805e90",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Chasing Swallowed Exceptions",
+      "summary": "After a while, Ralf Wondratschek noticed suspicious stack traces in the error log for several tests. The stack traces looked like normal crashes as one would expect using RxJava, but the tests were successful nonetheless.",
+      "url": "https://developer.squareup.com/blog/chasing-swallowed-exceptions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Firebase on Android with Kotlin Coroutines",
+      "summary": "Joe Birch used Kotlin Coroutines for all of the asynchronous task handling in a project of his, so when integrating Firebase, ideally he wanted to keep any calls to use the same approach.",
+      "url": "https://joebirch.co/2019/10/03/using-firebase-on-android-with-kotlin-coroutines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Functional Programming with Kotlin and Arrow",
+      "summary": "In this tutorial, Massimo Carli teaches the fundamentals of functional programming and how various Kotlin language features enable functional programming concepts.",
+      "url": "https://www.raywenderlich.com/9527-functional-programming-with-kotlin-and-arrow-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TextureView transforms on Android",
+      "summary": "Erik Hellman simply describes the complexity of how to properly transform a video or camera stream to a TextureView of a different size.",
+      "url": "https://www.hellsoft.se/textureview-transforms-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Awesomeness of ConstraintLayout Flow",
+      "summary": "Flow is a virtual layout first introduced in Constraint Layout 2.0.0-alpha5. Lin Min Phyo shows how it adds even more power to Constraint Layout.",
+      "url": "https://proandroiddev.com/awesomeness-of-constraintlayout-flow-aa0b5edd5df",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "At Onfido we develop an Android library used by millions of users as part of the onboarding flows of apps like Revolut, Barclays, Couchsurfing or Babylon Health. Also, very interesting greenfield projects in the identity field on our roadmap.",
+      "url": "https://onfido.workable.com/jobs/672450",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Valtech is busy building the future, and we’re looking for Senior Android Engineers that want to help us make sure it works.",
+      "url": "https://www.valtech.com/career/jobs/androidengineerstdiego/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "material-design-components-showcase",
+      "summary": "A glorified layout file to which you can apply your Android theme",
+      "url": "https://github.com/ataulm/material-design-components-showcase",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ConstraintFlowPlayground",
+      "summary": "Playground app for Constraint Layout Flow",
+      "url": "https://github.com/hashlin/ConstraintFlowPlayground",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "conceal",
+      "summary": "Conceal provides easy Android APIs for performing fast encryption and authentication of data",
+      "url": "https://github.com/facebook/conceal",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ExpandableLayout",
+      "summary": "An expandable layout that shows a two-level layout with an indicator",
+      "url": "https://github.com/skydoves/ExpandableLayout",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Continuous testing with new Android emulator tools",
+      "summary": "Developers are increasingly using the emulator in their CI systems to run a larger suite of automated tests. To better support this use-case, Google is open-sourcing the Android Emulator Container Scripts and improving the developer experience around deployability and debuggability.",
+      "url": "https://android-developers.googleblog.com/2019/10/continuous-testing-with-new-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Screenshot Testing for Android",
+      "summary": "Screenshot Testing is a fast, simple, and fun way to develop UI while keeping your sanity and avoid visual regression bugs. In this talk, Nikos and Christoforos will explain what is Screenshot Testing and how it protects and speeds up UI development.",
+      "url": "https://www.youtube.com/watch?v=rarEKpt9Ugo&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin’s !! Operator is a Code Smell",
+      "summary": "In this episode, Donn walks through why Kotlin’s Not Null Assertion Operator (!!) is a code smell and what you can do to alleviate it.",
+      "url": "https://fragmentedpodcast.com/episodes/176/",
+      "sponsored": false
+    }
+  ]
+}

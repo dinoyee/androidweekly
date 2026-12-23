@@ -1,0 +1,217 @@
+{
+  "number": 418,
+  "date": "2020-06-14",
+  "href": "/issues/issue-418",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger Hilt 入門",
+      "summary": "Android 社群提出了多種依賴注入方案。Joe Birch 介紹這些方案，包括 Google 新推出的 Dagger Hilt。",
+      "url": "https://joebirch.co/android/exploring-dagger-hilt-an-introduction/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Symbol Processing 初探",
+      "summary": "Google 今天發表 Kotlin Symbol Processing（KSP），這套新 API 以編譯器外掛為基礎，可在 Kotlin 中處理註解。Zac Sweers 分享他的初步心得。",
+      "url": "https://www.zacsweers.dev/kotlin-symbol-processor-early-thoughts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Instabug SDK 讓 99% 的工作階段不發生當機",
+      "summary": "用 Instabug 找出並修復應用程式當機問題，速度可達 4 倍。你可以看到造成當機的程式碼行、網路記錄與詳細重現步驟。25,000+ 位開發者信賴 Instabug，將它評為回報錯誤與當機的首選 SDK。立即免費試用，體驗更多功能，看看它為何獲得肯定。",
+      "url": "https://try.instabug.com/crashlytics-alternative?utm_source=&utm_medium=newsletter&utm_campaign=androidweekly-newsletters-q220-may",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack 有哪些新功能？",
+      "summary": "Florina Muntenescu 彙整 Jetpack 的最新動態。",
+      "url": "https://medium.com/androiddevelopers/whats-new-in-jetpack-1891d205e136",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 位 Android 開發者",
+      "summary": "在 Android Weekly 電子報刊登職缺或贊助文章，觸及全球超過 66k 位訂閱者！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Fake 測試反應式資料流",
+      "summary": "Adam McNeilly 說明 Fake 實作與 Mock 的差異，以及如何用 Fake 在單元測試中完全掌控依賴項目，精確且完整地測試反應式資料流。",
+      "url": "https://tech.okcupid.com/using-fakes-to-test-reactive-flows-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Presenter 的實用寫法",
+      "summary": "Cash App 的 Android 應用程式採用 Presenter，因為它容易撰寫與審查，產生的程式碼平實又可靠。Benoît Quenaudon 示範有無 RxJava 都能使用 Presenter 的做法。",
+      "url": "https://cashapp.github.io/2020-06-09/android-presenters",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MotionLayout 中 View 的可見性",
+      "summary": "MotionLayout 很適合製作複雜的版面配置動畫。Mark Allison 探討版面中 View 的可見性有哪些出乎意料的行為。",
+      "url": "https://blog.stylingandroid.com/motionlayout-visibility/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger Hilt 的基礎、架構與疑慮",
+      "summary": "Dagger Hilt 是 Google 的新函式庫，在 Dagger 2 依賴注入框架上做了一層輕量封裝。Vasiliy Zukanov 詳述它的用法，並探討是否值得採用。",
+      "url": "https://www.techyourchance.com/dagger-hilt/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 中定義網路呼叫介面",
+      "summary": "該如何在 Kotlin 中定義網路呼叫介面？Bevan Steele 示範使用 Kotlin Coroutines 發出網路呼叫的最佳做法。",
+      "url": "https://www.rockandnull.com/network-call-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 與例外",
+      "summary": "Kotlin 的例外是什麼，又該如何使用？Kotlin 負責人 Roman Elizarov 帶你深入了解。",
+      "url": "https://medium.com/@elizarov/kotlin-and-exceptions-8062f589d07",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "可拖曳的底部導覽抽屜",
+      "summary": "Francisco Franco 示範如何製作可拖曳的底部導覽抽屜。",
+      "url": "https://medium.com/snapp-mobile/draggable-bottom-navigation-drawer-c56aba594f1e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Fake 取代 Mock",
+      "summary": "隨著測試與程式設計經驗累積，Ryan Harter 越來越少使用 Mock 物件，甚至在既有專案中也改用 Fake。",
+      "url": "https://ryanharter.com/blog/2020/06/replacing-mocks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ProGuard／R8 如何讓 Android 應用程式出問題",
+      "summary": "Paul Woitaschek 最近將 Android Gradle Plugin 更新到 4.0.0 後，發現網路呼叫會卡住。他分享追查過程，以及造成問題的那條 ProGuard 規則。",
+      "url": "https://medium.com/@woitaschek/how-to-break-your-android-app-with-proguard-r8-6566bc387b63",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用非同步 Flow 驅動反應式應用程式：第 3 篇",
+      "summary": "Raul Hernandez Lopez 準備將 RxJava + Java 應用程式遷移到 Kotlin + Coroutines/Flows。第 3 篇深入說明資料層的細節。",
+      "url": "https://proandroiddev.com/fueled-reactive-apps-with-asynchronous-flow-part-3-data-layer-implementation-f6754d3f880",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用非同步 Flow 驅動反應式應用程式：第 2 篇",
+      "summary": "Raul Hernandez Lopez 準備將 RxJava + Java 應用程式遷移到 Kotlin + Coroutines/Flows。第 2 篇詳述如何透過串流進行非同步通訊。",
+      "url": "https://proandroiddev.com/fueled-reactive-apps-with-asynchronous-flow-part-2-asynchronous-communication-streams-ed5b98f1fff8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用非同步 Flow 驅動反應式應用程式：第 1 篇",
+      "summary": "Raul Hernandez Lopez 準備將 RxJava + Java 應用程式遷移到 Kotlin + Coroutines/Flows。第 1 篇介紹使用情境與遷移策略。",
+      "url": "https://proandroiddev.com/fueled-reactive-apps-with-asynchronous-flow-part-1-use-case-migration-strategy-68840be77cf0",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Compose Academy",
+      "summary": "提供在 Android 平台使用 Jetpack Compose 的程式碼片段與指南。",
+      "url": "https://compose.academy/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sample-materials-shop",
+      "summary": "Romain Guy 為 Jetpack Compose Developer Preview 2 製作的範例應用程式。",
+      "url": "https://github.com/romainguy/sample-materials-shop",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "StateMachine",
+      "summary": "用於描述有限狀態機的 Kotlin DSL。",
+      "url": "https://github.com/Tinder/StateMachine",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 遊戲開發新動態",
+      "summary": "Google 分享今年 3 月在 Google for Games Developer Summit 發表的各項新功能有哪些進展。",
+      "url": "https://android-developers.googleblog.com/2020/06/whats-new-in-android-gaming.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "11 週看 Android",
+      "summary": "接下來 11 週，我們將推出新的開發者內容，深入探討 Android 的不同領域。每週聚焦一個主題，從 UI、Android Jetpack 到機器學習都有。",
+      "url": "https://developer.android.com/11weeksofandroid",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "全新 Google Play Console Beta 登場",
+      "summary": "Play Console 從頭重新設計，讓你在未來幾年都能持續拓展 Google Play 業務。立即試用 Beta 版！",
+      "url": "https://android-developers.googleblog.com/2020/06/introducing-new-google-play-console-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "揭開 Android 11 Beta 面紗，掌握更多開發動態",
+      "summary": "Google 發表 Android 11 Beta，並分享 Kotlin coroutines 的更新、Jetpack Compose 工具套件的進展、Android Studio 建置速度的提升，以及改版後的 Play Console。",
+      "url": "https://android-developers.googleblog.com/2020/06/unwrapping-android-11-beta-plus-more.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "掌握遊戲效能",
+      "summary": "為協助開發者替更多 Android 使用者打造更好的遊戲體驗，Google 推出 Android Game SDK 的新函式庫 Android Performance Tuner，讓你能在 Android Vitals 查看遊戲效能分析。",
+      "url": "https://android-developers.googleblog.com/2020/06/performance-insights-for-games.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "認識 Google Play Billing Library 版本 3",
+      "summary": "Google 已推出 Billing Library 版本 3，新增付款方式、訂閱促銷與遊戲購買歸因功能，並提升購買流程的可靠性與安全性。",
+      "url": "https://android-developers.googleblog.com/2020/06/meet-google-play-billing-library.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 版本分布資料",
+      "summary": "這款網頁應用程式從 Android Studio 取得最新的 Android 版本分布資料，也提供歷史資料供查閱。",
+      "url": "https://androiddistribution.io/#/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Makers 2020",
+      "summary": "Android Makers 2020 線上大會的播放清單，收錄所有演講。",
+      "url": "https://www.youtube.com/playlist?list=PLn7H9CUCuXAsILGb3mNo654e2G-d9K_I1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 11 全覽：影片播放清單",
+      "summary": "Android 11 首個 Beta 版已推出，聚焦人際互動、控制與隱私。這份播放清單介紹本次發行內容，以及 Jetpack、Android Studio、Kotlin、Google Play Console Beta 和 Jetpack Compose Developer Preview 2 等函式庫與工具的進展。",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc9hqKx4qZWolQxy59Bt20t_",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 專家座談",
+      "summary": "Android 工程專家 Jake Wharton、Sha Sha Chu、Donn Felker 與 Alex Chioua 參與線上座談。",
+      "url": "https://www.youtube.com/watch?v=7HPfx6i-bvA&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

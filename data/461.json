@@ -1,0 +1,203 @@
+{
+  "number": 461,
+  "date": "2021-04-11",
+  "href": "/issues/issue-461",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "SlidingPaneLayout",
+      "summary": "Android 在設計之初就支援多種裝置形態，因此適配摺疊裝置相對容易。Mark Allison 介紹讓這項工作更簡單的新 Jetpack 函式庫 SlidingPaneLayout。",
+      "url": "https://blog.stylingandroid.com/slidingpanelayout/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發大型 Android 應用程式的 39 項挑戰",
+      "summary": "規模最大的 Android 應用程式是怎麼打造的？前 Uber Android 工程師 Gergely Orosz 撰寫的《Building Mobile Apps at Scale》帶你克服最常見的挑戰。本書限時免費，現在就領取。",
+      "url": "https://go.mobileatscale.com/android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "start(\"展開你的科技職涯\"); 🚀",
+      "summary": "剛踏入科技業，難免感到不知所措。Rebecca Franks 分享幾個技巧，幫助你在新的職涯中找到方向。",
+      "url": "https://riggaroo.dev/startyour-career-in-tech/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "符合資格的團隊可免費使用聊天與動態消息 API",
+      "summary": "符合資格的團隊可透過 Stream Maker Account 免費使用 Stream 的完整 Chat 與 Activity Feed API，個人專案和新創團隊也用得起，無須信用卡。",
+      "url": "https://getstream.io/blog/maker-account/?utm_medium=promoted_newsletter&utm_source=android_weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Flow 與 combine 運算子協調多個 View 的顯示狀態",
+      "summary": "當每個 UI 元件是否顯示都取決於 ViewModel 中的多項狀態時，Aidan Low 示範如何用 Flow 與 combine 運算子簡潔地協調這些元件。",
+      "url": "https://proandroiddev.com/coordinating-multiple-view-visibility-with-flow-and-the-combine-operator-6ecceaadd37c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Bindables 函式庫改善 Android DataBinding 的用法",
+      "summary": "Jaewoong Eum 介紹如何運用 Bindables 函式庫，更有效地使用 DataBinding。",
+      "url": "https://proandroiddev.com/improving-android-databinding-with-bindables-library-cf4b0874d56b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android WorkManager 排程工作",
+      "summary": "Harun Wangereka 在這篇 WorkManager 教學中示範如何為各類工作安排執行時間，以及如何測試與除錯。",
+      "url": "https://www.raywenderlich.com/20689637-scheduling-tasks-with-android-workmanager",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 作用域函式如何讓程式碼變嘈雜 🗣",
+      "summary": "在 Kotlin 專案裡，隨處可見 let、run、apply、also 等作用域函式。Chetan Gupta 探討為何使用這些函式，往往只是讓程式碼更難讀。",
+      "url": "https://proandroiddev.com/noisy-code-with-kotlin-scopes-331c632739de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ADB 指令：無障礙功能",
+      "summary": "Alex Zhukovich 介紹幾個 ADB 指令，讓你能更改 Android 裝置的無障礙設定，更有效率地測試應用程式。",
+      "url": "https://alexzh.com/adb-commands-accessibility/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "簡化整合程式碼，做好分層",
+      "summary": "Jake Wharton 建議函式庫作者將對接持續變動系統的程式碼封裝成獨立的整合函式庫，方便後續調整或移除。",
+      "url": "https://jakewharton.com/integration-verbosity-and-good-layering/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "remember { mutableStateOf() } 速查表",
+      "summary": "Zach Klippenstein 拆解 Compose 的 View 狀態函式，說明各部分的用途，以及它們如何搭配運作。",
+      "url": "https://dev.to/zachklipp/remember-mutablestateof-a-cheat-sheet-10ma",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 IntelliJ Live Template 讓開發更輕鬆",
+      "summary": "IntelliJ 能提升開發效率。Jarosław Michalik 示範如何建立自訂 Live Template，進一步加快撰寫測試的速度。",
+      "url": "https://kotlintesting.com/intellij-live-template-that-makes-my-life-little-easier/#",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 位 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Kiva 是 501(c)3 非營利組織，致力於讓更多人取得金融服務，幫助資源不足的社群蓬勃發展。你將在成長與創新的時期，成為成熟團隊的核心成員。",
+      "url": "https://boards.greenhouse.io/kivaorg/jobs/2937723?gh_jid=2937723",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "謙遜自信的資深 Android 開發者",
+      "summary": "我們打造了真正改變人們生活的軟體 You Need A Budget（YNAB）。團隊友善包容，重視誠信、公平與尊重，一直採 100% 遠端工作。如果你準備好迎接正向改變，我們的 Android 應用程式有許多大計畫等你參與！",
+      "url": "https://ynab.recruiterbox.com/jobs/fk0urrx?source=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Bindables",
+      "summary": "適用於 MVVM 架構的 Android DataBinding 工具組，可將 Model 層的資料變更通知 UI 層。",
+      "url": "https://github.com/skydoves/bindables",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CompoSnake",
+      "summary": "用 Compose for Desktop 實作的簡單貪食蛇遊戲。",
+      "url": "https://github.com/arkivanov/composnake",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EitherNet",
+      "summary": "可插拔的密封 API 結果型別，用於表示 Retrofit 回應。",
+      "url": "https://github.com/slackhq/EitherNet",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Scriptum",
+      "summary": "介面簡潔的筆記應用程式，支援分類、垃圾桶、清單或文字輸入、通知提醒、色彩標籤與自動儲存。採用 Dagger、Coroutines、Mockk、ViewModel 和 Room。",
+      "url": "https://github.com/SerjantArbuz/Scriptum",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓新款 Android Auto 應用程式正式上線！",
+      "summary": "Google 宣布，Android Auto 的導航、停車與充電應用程式現已可發布至正式環境。",
+      "url": "https://android-developers.googleblog.com/2021/04/start-your-engines-launch-new-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "幫助開發者打造良好使用者體驗的工具",
+      "summary": "Google 介紹幾款免費工具，讓開發者能為所有人提供更安全的使用體驗。",
+      "url": "https://android-developers.googleblog.com/2021/04/tools-to-help-developers-provide.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dalvik 和 ART 如何運作",
+      "summary": "Paulina 在影片中介紹 Android Runtime 的運作方式，解釋 ART、DALVIK、JIT 和 AOT，並回顧 Android Runtime 多年來如何演進，讓應用程式跑得更快。",
+      "url": "https://www.youtube.com/watch?v=0J1bm585UCc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Arkadii Ivanov 聊 MVIKotlin 和 Decompose",
+      "summary": "認識 Model-View-Intent 架構模式，看看 Decompose 如何幫你用 Kotlin 寫出更好的宣告式跨平台 UI，也體驗一下時間旅行，至少在除錯時辦得到。",
+      "url": "https://www.youtube.com/watch?v=pjcUBQwcdfo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何學習新技術",
+      "summary": "Donn 分享從零開始學習一項新技術的最佳方式。想學點新東西？這集就是為你準備的。",
+      "url": "https://fragmentedpodcast.com/episodes/205/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 隨選模組",
+      "summary": "Amr Yousef 示範如何將動態功能模組加入應用程式，從基本設定一路談到導覽、依賴注入等進階主題。",
+      "url": "https://www.youtube.com/playlist?list=PLQ-kWxQHnfyxLosF2Lc9wVJNFvCe8V2rc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack 進行反應式狀態管理",
+      "summary": "Gábor Váradi 說明在 Android 上處理狀態時應考量哪些情況、如何運用狀態非同步載入資料，以及如何搭配 Jetpack 元件，減少需要處理的邊界情況。",
+      "url": "https://www.youtube.com/watch?v=PH9_FjiiZvo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 開發的複雜度",
+      "summary": "光是一款應用程式就有許多細節要照顧，Android 開發常讓人應接不暇。Márton Braun 概覽 Android 開發者需要考量、實作與測試的種種事項。",
+      "url": "https://www.youtube.com/watch?v=oviKxLOkFlU",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "大型行動應用程式的 39 項工程挑戰",
+      "summary": "Gergely Orosz 宣布推出《Building Mobile Apps at Scale: 39 Engineering Challenges》。在贊助商支持下，本書 PDF 版可免費取得。",
+      "url": "https://www.mobileatscale.com/",
+      "sponsored": false
+    }
+  ]
+}

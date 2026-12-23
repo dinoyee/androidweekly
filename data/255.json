@@ -1,0 +1,168 @@
+{
+  "number": 255,
+  "date": "2017-04-30",
+  "href": "/issues/issue-255",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "LCE：在 RxJava 中為資料載入建立模型",
+      "summary": "介紹如何用 RxJava 呈現載入中、內容與錯誤三種狀態。",
+      "url": "https://tech.instacart.com/lce-modeling-data-loading-in-rxjava-b798ac98d80",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android O 中容易錯過的亮點",
+      "summary": "Ian Lake 細讀 API Diff，找出多個讓他眼睛一亮的變更。",
+      "url": "https://medium.com/@ianhlake/hidden-gems-of-android-o-7def63136629",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在遷移過程中維持穩定",
+      "summary": "Warren Smith 與 Molly Vorwerck 說明他們如何讓 Uber App 改用不可變集合。",
+      "url": "https://eng.uber.com/immutable-collections/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別在 Presenter 裡檢查 view != null",
+      "summary": "介紹一種能免去 Presenter 中 view 空值檢查的做法。",
+      "url": "https://android.jlelse.eu/dont-put-view-null-checks-in-your-presenters-4b6026c67423",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 中使用 Dagger 2 進行依賴注入",
+      "summary": "Joe Howard 深入探討 Android 上的依賴注入。",
+      "url": "https://www.raywenderlich.com/146804/dependency-injection-dagger-2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何讓 Basecamp 3 的 Android App 全面採用 Kotlin，達到 100%",
+      "summary": "Dan Kim 說明將 Basecamp 的 Android App 移植到 Kotlin 的過程。",
+      "url": "https://m.signalvnoise.com/how-we-made-basecamp-3s-android-app-100-kotlin-35e4e1c0ef12",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Gradle 外掛程式從 Groovy 遷移到 Kotlin",
+      "summary": "Annyce Davis 最近將一個 Gradle 外掛程式從 Groovy 遷移到 Kotlin，並整理出遷移的 4 個主要步驟。",
+      "url": "http://adavis.info/2017/04/migrate-a-gradle-plugin-from-groovy-to-kotlin.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何打造繽紛的選單動畫",
+      "summary": "Irina Galata 說明她如何使用 OpenGL 與 JBox2D，打造以物理模擬為基礎的動畫選單。",
+      "url": "https://yalantis.com/blog/how-we-created-bubblepicker-a-colourful-animation-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Java 程式碼更易讀，無須改動程式碼",
+      "summary": "這款新的 IntelliJ／Android Studio 外掛程式提供比現有工具更強大的程式碼摺疊功能，讓 Java 程式碼更容易閱讀。",
+      "url": "https://medium.com/@andrey_cheptsov/making-java-code-easier-to-read-without-changing-it-adeebd5c36de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "物件導向技巧 #4：Starter Pattern",
+      "summary": "Arun Sasidharan 分享撰寫 Activity 導覽方法的實用小技巧。",
+      "url": "https://hackernoon.com/object-oriented-tricks-4-starter-pattern-android-edition-1844e1a8522d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Firebase 用作即時系統",
+      "summary": "Enrique López Mañas 簡介 Firebase Real Time Database 能做到哪些事。",
+      "url": "https://medium.com/google-developer-experts/using-firebase-as-a-real-time-system-d360265aa678",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Fabric 上的 Zendesk 套件加入 App 內客服",
+      "summary": "使用 Fabric 上的新 Zendesk 套件，就能開始提供 App 內客服。透過 Zendesk 的 Mobile SDK，你也能像 Rovio Games 和 Swiftkey 一樣，快速輕鬆地在 App 內加入功能豐富的原生客服服務。立即試用。",
+      "url": "https://www.fabric.io/kits/android/zendesk",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "輕點即可列印：Android App 挑戰賽",
+      "summary": "為 Android App 加入列印功能既快速又簡單，還有機會拿獎！前 100 款投稿的 App 可獲得禮品卡，其中將有 10 件作品各獲 $500 大獎與宣傳機會。加入列印功能也能提高使用者參與度，讓他們更願意再次使用 App。",
+      "url": "http://taptoprint.bemyapp.com?utm_source=androidweekly&utm_medium=sponsoredpost&utm_content=&utm_campaign=taptoprint",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "讓職缺直接寄達全球超過 55000 位 Android 開發者的收件匣！",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Bubble-Picker",
+      "summary": "易於使用的 Android 動畫元件，可用來選取內容。",
+      "url": "https://github.com/igalata/Bubble-Picker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "UltimateAndroidReference",
+      "summary": "這個專案精選各式 Android 資源，從函式庫、工具、開源專案，到書籍、部落格與教學都有。",
+      "url": "https://github.com/aritraroy/UltimateAndroidReference",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Litho Picasso",
+      "summary": "Litho 是 Facebook 推出的新 UI 框架，能依一組不可變的輸入資料配置 UI，類似 Java／Android 版的 React。Vasilis Charalampakis 已將 Picasso 函式庫移植到 Litho 的新架構上。",
+      "url": "https://github.com/charbgr/litho-picasso",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Assistant SDK 登場",
+      "summary": "Google 已推出 Google Assistant SDK。",
+      "url": "https://developers.googleblog.com/2017/04/introducing-google-assistant-sdk.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.1.2 已發布",
+      "summary": "JetBrains 宣布推出 Kotlin 1.1.2。",
+      "url": "https://blog.jetbrains.com/kotlin/2017/04/kotlin-1-1-2-is-out/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+kotlin+%28Project+Kotlin%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.4 Preview 7 已推出",
+      "summary": "Android Studio 2.4 即將推出正式版。",
+      "url": "https://androidstudio.googleblog.com/2017/04/android-studio-24-preview-7-is-now.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon Boston 2017 演講影片",
+      "summary": "Droidcon Boston 2017 精彩落幕，這裡收錄了所有演講影片。",
+      "url": "https://slideslive.com/droidconbos/droidcon-boston-2017",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "LayoutInflater 是敵是友？",
+      "summary": "Chris Jenx 在開發 Calligraphy 時，發現 LayoutInflater 一些有趣的特性與鮮為人知的副作用。他將說明 LayoutInflater 的運作方式，以及 Calligraphy 如何介入生命週期，在從版面配置建立 View 時執行注入。",
+      "url": "http://news.realm.io/news/layoutinflater-droid-kaigi-2017-jenx",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Assistant SDK 入門",
+      "summary": "Wayne Piekarski 介紹 Google Assistant SDK。從玩具、遊戲到日常裝置，開發者現在都能在自己的專案中內建 Google Assistant。",
+      "url": "https://www.youtube.com/watch?v=Wsic12MXlsc",
+      "sponsored": false
+    }
+  ]
+}

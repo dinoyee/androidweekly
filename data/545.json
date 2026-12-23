@@ -1,0 +1,196 @@
+{
+  "number": 545,
+  "date": "2022-11-20",
+  "href": "/issues/issue-545",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly x Mastodon",
+      "summary": "我們跟著數千位 Android 開發者加入了 Android 開發者的 Mastodon 伺服器。你也在 Mastodon 上的話，來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AGSL：玩轉著色器",
+      "summary": "Chet Haase 延續 Android 圖形系列，這次聚焦 Android 13 的像素著色器。",
+      "url": "https://chethaase.medium.com/agsl-made-in-the-shade-r-7d06d14fe02a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Relay 的運作原理",
+      "summary": "Kevin Schildhorn 檢視透過 Relay 匯入設計後產生的程式碼，並與手寫的 Compose 程式碼比較。",
+      "url": "https://touchlab.co/under-the-hood-of-relay/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Maestro Cloud 登場",
+      "summary": "行動裝置 UI 測試變簡單了。Maestro Cloud 讓你用最簡單的方式在 CI 中執行 Flow。",
+      "url": "https://blog.mobile.dev/introducing-maestro-cloud-4233d58852fb",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 drawText API 在 Canvas 上繪製文字",
+      "summary": "Radhika 探索 Jetpack Compose 新增的 DrawScope.drawText() API。",
+      "url": "https://blog.canopas.com/exploring-text-on-canvas-using-drawtext-api-in-jetpack-compose-402e1285935c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Baseline Profiles 提升應用程式效能",
+      "summary": "Kateryna Semenova 說明 Baseline Profiles 如何改善應用程式與函式庫的效能，其中啟動時間最多可縮短 40%。",
+      "url": "https://medium.com/androiddevelopers/improving-app-performance-with-baseline-profiles-aefb909a6184",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "找到對的字型：Compose 中的可變字型",
+      "summary": "Alejandra Stamato 說明，從 Compose UI 1.3.0 起，Android O 以上版本即可使用可變字型。",
+      "url": "https://medium.com/androiddevelopers/just-your-type-variable-fonts-in-compose-5bf63b357994",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 App Startup 與 Baseline Profile 加速混用 Compose 與 View 的應用程式",
+      "summary": "Sagar Begale 帶你縮短混用 View 與 Compose UI 的應用程式啟動時間。",
+      "url": "https://medium.com/androiddevelopers/faster-jetpack-compose-view-interop-with-app-startup-and-baseline-profile-8a615e061d14",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用泛型解決 Moshi 的列舉解析問題",
+      "summary": "Lucas Cavalcante 示範如何用 reified 型別參數解析列舉，省去反覆複製貼上程式碼的麻煩。",
+      "url": "https://proandroiddev.com/solving-moshi-enum-parsing-2f24446af48d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "大螢幕設計模式",
+      "summary": "Craig Dunn 說明設計師與開發者如何結合摺疊裝置與大螢幕裝置的設計指南，打造能適應兩種裝置的使用者體驗。",
+      "url": "https://devblogs.microsoft.com/surface-duo/large-screen-design-patterns/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 實例：BoxWithConstraints",
+      "summary": "BoxWithConstraints 這個 Composable 可依可用高度、寬度及其他限制調整版面配置。James Shvarts 以實例說明它的用途。",
+      "url": "https://www.valueof.io/blog/compose-boxwithconstraints-boxwithconstraintsscope",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Flutter 對決 Jetpack Compose：十年一遇的較量",
+      "summary": "Ishan Khanna 比較 Jetpack Compose 與 Flutter，列出兩者各自的優缺點。",
+      "url": "https://www.droidchef.dev/flutter-vs-jetpack-compose-the-battle-of-the-century/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 80k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Cloudy",
+      "summary": "支援所有 Android 版本的 Jetpack Compose 模糊效果函式庫。",
+      "url": "https://github.com/skydoves/Cloudy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rebound",
+      "summary": "介面美觀、功能豐富的健身紀錄應用程式。",
+      "url": "https://github.com/AnkitSuda/Rebound",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MastodonCompose",
+      "summary": "以 Kotlin 開發的多平台 Mastodon 用戶端，為 androiddev.social 社群及所有喜愛 #Fediverse 的人打造。專案正積極開發中，歡迎參閱說明，了解如何加入團隊。",
+      "url": "https://github.com/AndroidDev-social/MastodonCompose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "combo-breaker",
+      "summary": "Romain Guy 為 Compose 打造的文字版面配置，可讓文字環繞任意形狀排列。",
+      "url": "https://github.com/romainguy/combo-breaker",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "為 Android Privacy Sandbox Beta 做好準備",
+      "summary": "Google 公布更多 Privacy Sandbox Beta 細節，協助開發者提前準備。",
+      "url": "https://android-developers.googleblog.com/2022/11/preparing-for-android-privacy-sandbox-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "多款主流健康與健身應用程式陸續整合 Health Connect",
+      "summary": "Google 已在 Google Play 開放下載 Health Connect (Beta)。使用者可集中管理隱私設定，細部調整存取權限，隨時查看哪些應用程式能存取資料。",
+      "url": "https://android-developers.googleblog.com/2022/11/leading-health-and-fitness-apps-roll-out-health-connect-integrations.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developer Summit '22 平台議程",
+      "summary": "本文概覽 Android Developer Summit 最後一個主題議程 Platform Track，聚焦 Android 13 的開發者功能與開發指引。",
+      "url": "https://android-developers.googleblog.com/2022/11/platform-track-at-android-developer-summit-22.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 將如何在 2023 年解決你的開發難題",
+      "summary": "Ekaterina Petrova 分享首次 Kotlin 調查的主要發現、解決常見問題的計畫，以及現在就能採用的應對技巧。",
+      "url": "https://blog.jetbrains.com/kotlin/2022/11/how-kotlin-is-going-to-fix-your-pains-in-2023/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何加入 Baseline Profiles",
+      "summary": "本集中，Google 的 Rahul Ravikumar 與 Ivan Morgillo 和 Sebastiano Poggi 一起大幅提升了他們的應用程式效能！",
+      "url": "https://www.youtube.com/watch?v=m7oRRdud-mY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何量測 Android 應用程式效能：YouTube",
+      "summary": "Philipp Lackner 示範如何用 Jetpack Benchmarking 函式庫輕鬆量測應用程式效能，包括啟動時間與 UI 效能。",
+      "url": "https://www.youtube.com/watch?v=XHz_cFwdfoM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "深入了解具名參數與預設引數的運作原理",
+      "summary": "Charfaoui Younes 探討 Kotlin 如何實作具名參數與預設引數，並透過反編譯後的程式碼說明實際運作方式。",
+      "url": "https://www.youtube.com/watch?v=IF2043QSnaY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 或 XML：Android 開發者該先學哪個？",
+      "summary": "本集中，Donn 與 Kaushik 分享使用 Jetpack Compose 和 XML 建立 Android 版面配置的看法，並討論該先學哪個。",
+      "url": "https://fragmentedpodcast.com/episodes/237/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dev Summit '22 平台議程",
+      "summary": "Android Dev Summit ’22 在 11 月 14 日的最後一場活動深入介紹 Android 平台的最新動態。在這裡可以觀看所有 #AndroidDevSummit 平台議程！",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc8PO99T1QQLrPAJILqxJXW6",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon London 2022",
+      "summary": "droidcon London 2022 的演講影片。",
+      "url": "https://www.droidcon.com/content/?filter_postyear=2022&filter_post_event_tag=droidcon-london",
+      "sponsored": false
+    }
+  ]
+}

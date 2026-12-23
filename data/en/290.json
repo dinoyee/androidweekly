@@ -1,0 +1,154 @@
+{
+  "number": 290,
+  "date": "2017-12-31",
+  "href": "/issues/issue-290",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lessons learned implementing Redux on Android",
+      "summary": "Nish Tahir introduces how Redux architecture isn't just for the web and gives examples of implementing it in Kotlin.",
+      "url": "https://blog.pusher.com/lessons-learned-implementing-redux-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "In and out type variant of Kotlin",
+      "summary": "Ever wonder about the use of \"in\" and \"out\" in Kotlin Generics? This is a way to define contravariance and covariance. This article dives in to explain what that means and how to use it.",
+      "url": "https://android.jlelse.eu/in-and-out-type-variant-of-kotlin-587e4fa2944c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a distributed MIDI Controller with Android Things and Nearby API #2",
+      "summary": "In this second part, Tomasz Rykała gets down to implementing the hardware and software of this project.",
+      "url": "https://proandroiddev.com/building-a-distributed-midi-controller-with-android-things-and-nearby-api-2-b4b0531d645e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Meaningful Motion: Circular Reveal & Shared Elements",
+      "summary": "In this post, Jossi Wolf writes about implementing a Google-Play-like circular reveal effect with shared elements.",
+      "url": "https://medium.com/@jossiwolf/meaningful-motion-circular-reveal-shared-elements-ea495b99adf4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Training by Big Nerd Ranch - few seats remain",
+      "summary": "Students receive training from instructors who are also authors and developers. Gain new skills, meet other developers and even get help with a specific project.",
+      "url": "https://www.bignerdranch.com/training/courses/advanced-android/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxAndroid: Handle Interrupt With “switchMap”",
+      "summary": "Here's an example of how, when combining RxJava Observables, to handle canceling state anywhere along the chain.",
+      "url": "https://tech.pic-collage.com/rxandroid-handle-interrupt-with-switchmap-3a650393299f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The curious case of haunting fragments",
+      "summary": "Seemingly simple Fragment transactions can sometimes have unintended side effects which Jeroen Mols encountered. While investigating, he’ll show how Fragment transactions actually work.",
+      "url": "https://jeroenmols.com/blog/2017/12/18/fragmentback/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unit testing protected lifecycle methods with Kotlin",
+      "summary": "Danny Preussler shows a simple technique for unit testing parts of an Activity in Kotlin (for any code that isn't in your Presenter or ViewModel).",
+      "url": "https://medium.com/@dpreussler/unit-testing-activity-lifecycle-4e740f71e68a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coding Conventions",
+      "summary": "The new official Kotlin style guide.",
+      "url": "http://kotlinlang.org/docs/reference/coding-conventions.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lessons from my first multi-platform Kotlin project",
+      "summary": "Marcin Moskala recently finished a Kotlin multi-platform project with 3 different clients: Android, Web in React and Desktop in TornadoFX.",
+      "url": "https://blog.kotlin-academy.com/lessons-from-my-first-multiplatform-kotlin-project-d4e311f15874",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture Components LiveData with Data Binding",
+      "summary": "In the newest version of Android Studio, Google introduced support for LiveData with Data Binding. Paulina Szklarska shows you briefly how to use it in your project.",
+      "url": "https://android.jlelse.eu/android-architecture-components-livedata-with-data-binding-7bf85871bbd8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Briefly about RxJava Logging",
+      "summary": "Tired of writing code to log the behavior of your Observables, Flowables, and more? Check out these Kotlin helper functions by Tomek Polański!",
+      "url": "https://proandroiddev.com/briefly-about-rxjava-logging-20308b013e6d",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer at Tophatter",
+      "summary": "Tophatter is like eBay, but auctions last 90 seconds. We're currently selling over $1 million / day and growing quickly. We're looking for experienced Android developers who enjoy building consumer-facing apps with great people in a startup environment. Tophatter is built in Java and Kotlin.",
+      "url": "https://jobs.lever.co/tophatter/1a2e822c-c185-485e-b7e2-735c6d88775f",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TableView",
+      "summary": "TableView is a powerful Android library for displaying complex data structures and rendering tabular data composed of rows, columns and cells.",
+      "url": "https://github.com/evrencoskun/TableView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "retrofit2-kotlin-coroutines-adapter",
+      "summary": "Jake Wharton's Retrofit 2 CallAdapter.Factory for Kotlin coroutine's Deferred.",
+      "url": "https://github.com/JakeWharton/retrofit2-kotlin-coroutines-adapter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxTest",
+      "summary": "RxTest is a Kotlin library for testing RxJava",
+      "url": "https://github.com/RubyLichtenstein/RxTest",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MockK",
+      "summary": "Mocking library for Kotlin. Provides concise DSL to mock object behavior.",
+      "url": "http://mockk.io/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KotlinAndroidViewBindings",
+      "summary": "Bindings for properties with Kotlin types (Boolean, String) to layout traits (visibility, text).",
+      "url": "https://github.com/MarcinMoskala/KotlinAndroidViewBindings",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "litho-kotlin",
+      "summary": "Kotlin DSL for Litho ComponentLayout Builders. Litho is a declarative API to define UI components.",
+      "url": "https://github.com/vinc3m1/litho-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-math",
+      "summary": "Set of Kotlin APIs by Romain Guy to make graphics math easier to write.",
+      "url": "https://github.com/romainguy/kotlin-math",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "(Try to) Get rich quick by making an app!",
+      "summary": "By all accounts, 2017 should have been a banner year for Looxie, Antonis Tsagaris' location-based photo request app. Here are some of the challenges he encountered.",
+      "url": "https://hackernoon.com/get-rich-quick-by-making-an-app-d575f70b39a0",
+      "sponsored": false
+    }
+  ]
+}

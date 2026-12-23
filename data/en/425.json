@@ -1,0 +1,154 @@
+{
+  "number": 425,
+  "date": "2020-08-02",
+  "href": "/issues/issue-425",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "A few experiments with Android drawable gradients",
+      "summary": "Drawable gradients seem to be rarely used despite their simple syntax, so Jake Lee shows several examples of what's possible.",
+      "url": "https://blog.jakelee.co.uk/a-few-experiments-with-android-drawable-gradients/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow Retry Operator with Exponential Backoff Delay",
+      "summary": "In this tutorial, Amit Shekhar teaches about the Kotlin Flow retry and retryWhen operators and how to retry the task with exponential backoff delay using it.",
+      "url": "https://blog.mindorks.com/kotlin-flow-retry-operator-with-exponential-backoff-delay",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform + Rx + MVVM",
+      "summary": "What is better for a developer than writing code once and run it on various platforms, natively. Hossein Abbasi shows how to write reactive MVVM implementation using Kotlin Multiplatform.",
+      "url": "https://proandroiddev.com/kotlin-multiplatform-rx-mvvm-1fb21280a0b5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding your build with the Build Analyzer",
+      "summary": "Michael Hazard examines the Build Analyzer, a tool designed to help all developers understand what determines the duration of their build and how it can be minimized.",
+      "url": "https://medium.com/androiddevelopers/understanding-your-build-with-the-build-analyzer-5c15688ec72e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Configuration Caching deep dive",
+      "summary": "Configuration caching is a fundamental building block in making builds faster. Ivan Gavrilovic shows some upcoming features (available experimentally for now) that can potentially make your builds faster than before.",
+      "url": "https://medium.com/androiddevelopers/configuration-caching-deep-dive-bcb304698070",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing the Motion Editor",
+      "summary": "This blog is a quick tour of the new Motion Editor and how to use the latest features during your animation development.",
+      "url": "https://android-developers.googleblog.com/2020/07/introducing-motion-editor.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Design Tools Suite UX enhancements in Android Studio 4.1",
+      "summary": "Paris Hsu takes a closer look at some of the design tool enhancements in Android Studio 4.1",
+      "url": "https://medium.com/androiddevelopers/design-tools-suite-ux-enhancements-in-android-studio-4-1-60c11f54ddb0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Vitals - Rising to the first drawn surface",
+      "summary": "Py continues the series on stability and performance monitoring. This post is a continuation of the deep dive on cold start, where it goes from the launch of the first activity to the first draw on a surface.",
+      "url": "https://dev.to/pyricau/android-vitals-rising-to-the-first-drawn-surface-1j9e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Multiple navigation graphs (with bottom navigation bar)",
+      "summary": "Bevan Steele describes why you need to build two navigation graphs when transitioning between a logged out and logged in state in your app.",
+      "url": "https://www.rockandnull.com/jetpack-navigation-bottom-navigation-view/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Android 11: Data Access Auditing",
+      "summary": "Joe Birch describes the introduction of the new Data Access Auditing API, used to help developers become more aware of user data they are accessing – both from their own code and that of third party dependencies within the project.",
+      "url": "https://joebirch.co/android/exploring-android-11-data-access-auditing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hidden pitfalls when using Elvis operator",
+      "summary": "Danny Preussler describes how the elvis operator can lead to some hidden pitfalls if you are not aware of how it works.",
+      "url": "https://medium.com/google-developer-experts/the-hidden-pitfalls-of-the-elvis-operator-da536ba68161",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Database Inspector",
+      "summary": "Murat Yener describes a new tool in Android Studio 4.1 called Database Inspector, which helps you inspect, query, and modify databases in your running app.",
+      "url": "https://medium.com/androiddevelopers/database-inspector-9e91aa265316",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modern Security in Android (part 4)",
+      "summary": "Dinorah Tovar continues the series on “Modern Security for Android Developers”, this time covering the use of biometrics for local auth.",
+      "url": "https://medium.com/@dinorahto/modern-security-in-android-part-4-495655c7d4fe",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "can-i-drop-jetifier",
+      "summary": "Gradle plugin that checks if there are dependencies using support library instead of AndroidX",
+      "url": "https://github.com/plnice/can-i-drop-jetifier",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "New dual-screen controls preview",
+      "summary": "Cristian describes some updates to Microsoft Surface Duo Android support SDKs.",
+      "url": "https://devblogs.microsoft.com/surface-duo/new-dual-screen-controls-preview/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The winners of the Google Play Indie Games Festival are...",
+      "summary": "Google wrapped up the Indie Games Festivals in Europe, Japan, and South Korea. You can now check out the three winners and Top 10 finalists from each of the contests.",
+      "url": "https://android-developers.googleblog.com/2020/07/the-winners-of-google-play-indie-games.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.4.0-RC: Debugging coroutines",
+      "summary": "This post highlights an upcoming change in the Kotlin 1.4 release, which includes new functionality to conveniently debug coroutines.",
+      "url": "https://blog.jetbrains.com/kotlin/2020/07/kotlin-1-4-rc-debugging-coroutines/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Debugging UI issues with Layout Inspector",
+      "summary": "Android Studio 4.0 comes with an updated Layout Inspector that lets you debug your Android app UI in a way that’s similar to Chrome dev tools.",
+      "url": "https://www.youtube.com/watch?v=jyMo18IERLc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Motion Tags Ep1 - MotionLayout + MotionScene",
+      "summary": "This series of short clips introduces you to all the tags associated with MotionLayout. This episode starts by talking about MotionLayout and MotionScene.",
+      "url": "https://www.youtube.com/watch?v=o8c1RO3WgBA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Compose Design Tools",
+      "summary": "Have a sneak peek at some of the tooling Google is working on to help you develop your Jetpack Compose applications.",
+      "url": "https://www.youtube.com/watch?v=exjL2kGPngI&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

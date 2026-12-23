@@ -1,0 +1,266 @@
+{
+  "number": 258,
+  "date": "2017-05-21",
+  "href": "/issues/issue-258",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "DebugPort 2.0",
+      "summary": "Jason Feinstein 介紹 DebugPort 2.0。DebugPort 是 SQLite REPL，可在 App 執行時除錯。",
+      "url": "https://medium.com/@JasonWyatt/introducing-android-debugport-2-0-88ec4ed4db94",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Law of Demeter",
+      "summary": "良好的軟體設計重視類別之間的鬆散耦合，這能讓程式碼更容易測試，也更容易替換元件。Ankit Sinhal 透過範例說明這個不易掌握的概念，以及如何套用 Law of Demeter。",
+      "url": "https://medium.com/@ankit.sinhal/design-principal-understand-law-of-demeter-4a44ac18e923",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "物件導向技巧 #6：用 SLAP 精簡函式",
+      "summary": "Arun Sasidharan 提醒大家，可以把一段註解對應的程式碼抽成函式，讓函式簡短易讀。",
+      "url": "https://hackernoon.com/object-oriented-tricks-6-slap-your-functions-a13d25a7d994",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 與架構",
+      "summary": "Google 發布 Android App 架構指南，並推出 Architecture Components 預覽版。這些工作也借鏡了熱門 Android 函式庫的既有成果，避免重複造輪子。",
+      "url": "https://android-developers.googleblog.com/2017/05/android-and-architecture.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼選 Kotlin？",
+      "summary": "Dan Lew 以短文說明，Kotlin 的多項功能如何讓程式碼比 Java 更精簡易懂，同時兼顧效能與安全性。",
+      "url": "http://blog.danlew.net/2017/05/17/why-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "重新思考 Android App 架構",
+      "summary": "Israel Ferrer 介紹新的架構策略，以及如何避開 burrito pattern。",
+      "url": "http://blog.israelferrer.com/post/160777825719/android-app-architecture-reloaded",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我對 Architecture Components 的看法",
+      "summary": "Yonatan V. Levin 搶先試用 Google 的 Architecture Components，並將一款採用 MVP 架構的 App 移植到這些新元件上。",
+      "url": "https://medium.com/@yonatanvlevin/weighing-in-on-the-holy-architecture-war-my-take-on-architecture-components-31f7025e9c66",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Kotlin，第 1 部分",
+      "summary": "Victoria Gonda 反編譯 Kotlin 產生的 JVM 程式碼，與 Java 實作對照，藉此講解 Kotlin 基礎。",
+      "url": "https://collectiveidea.com/blog/archives/2017/05/16/kotlin-uncovered-part-1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Kotlin，第 2 部分",
+      "summary": "Victoria Gonda 反編譯 Kotlin 產生的 JVM 程式碼，與 Java 實作對照，藉此講解 Kotlin 基礎。",
+      "url": "https://collectiveidea.com/blog/archives/2017/05/19/kotlin-uncovered-part-2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout.com",
+      "summary": "Mark Allison 宣布推出 ConstraintLayout.com，由社群共同編寫，集中收錄 ConstraintLayout 文件。",
+      "url": "https://blog.stylingandroid.com/constraintlayout-com/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Room 與 LiveData，第 1 部分",
+      "summary": "Rebecca Franks 使用 MVVM 模式與新的 Android Architecture Components，打造一款可自行新增事件並分別倒數計時的 App。",
+      "url": "https://riggaroo.co.za/android-architecture-components-looking-room-livedata-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Room 入門",
+      "summary": "Room 是新的 Android Architecture Components 中負責資料持久化的函式庫。Tony Owen 示範如何搭配 Kotlin 和 RxJava 使用 Room。",
+      "url": "https://medium.com/@tonyowen/a-room-with-a-view-getting-started-ec010f9f5448",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 AndroidThings 上使用 Android Architecture Components",
+      "summary": "Paul Blundell 使用新的 Android Architecture Components，重構 Android Things 的 Edison 蠟燭範例程式碼。",
+      "url": "http://blog.blundellapps.co.uk/android-architecture-components-meets-androidthings/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 KotlinPoet 產生 Kotlin 程式碼",
+      "summary": "Jake Wharton 宣布推出 KotlinPoet，這是一套用來產生 Kotlin 程式碼的函式庫。",
+      "url": "https://medium.com/square-corner-blog/generating-kotlin-code-with-kotlinpoet-119dc20f74d4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼值得全面改用 Kotlin？",
+      "summary": "Magnus Vinther 列出值得全面改用 Kotlin 的理由。",
+      "url": "https://medium.com/@magnus.chatt/why-you-should-totally-switch-to-kotlin-c7bbde9e10d5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "30 個新的 Android 函式庫",
+      "summary": "Michal Bialas 依個人喜好，選出自 2017 年 3 月以來發布的 30 個 Android 函式庫，排名不分先後。",
+      "url": "https://medium.com/@mmbialas/30-new-android-libraries-released-in-the-spring-of-2017-which-deserve-your-attention-faea359a1915",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Fabric 上的 Zendesk 套件加入 App 內客服",
+      "summary": "使用 Fabric 上的新 Zendesk 套件，就能開始提供 App 內客服。透過 Zendesk 的 Mobile SDK，你也能像 Rovio Games 和 Swiftkey 一樣，快速輕鬆地在 App 內加入功能豐富的原生客服服務。立即試用。",
+      "url": "https://www.fabric.io/kits/android/zendesk",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild：為 Android 開發者打造的 CI/CD 平台",
+      "summary": "Slack、Meetup、Firefox 等團隊都使用 Buddybuild 這個持續整合與部署平台，可靠地建置、測試及部署行動 App。它能省下架設與維運 CI/CD 系統的時間，讓你專心打造使用者喜愛的 App。來看看為什麼有數千家公司愛用 Buddybuild。",
+      "url": "https://www.buddybuild.com/?androidweekly0217",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "重新設計 Android Emoji",
+      "summary": "Google 在 I/O 2017 宣布全面重新設計 Android 的 Emoji 字型。",
+      "url": "https://medium.com/google-design/redesigning-android-emoji-cb22e3b51cc6",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深行動軟體測試開發工程師",
+      "summary": "Instructure 誠徵可遠端工作的資深行動軟體測試開發工程師（SDET），負責擴大 iOS EarlGrey 與 Android Espresso 在雲端的自動化測試規模。Canvas 及其行動 App 的原始碼皆已在 GitHub 公開。",
+      "url": "https://jobs.lever.co/instructure/12b727a6-e8c5-4fe9-99d0-12d1c88ca84c?lever-origin=applied&lever-source%5B%5D=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發主管",
+      "summary": "Once 是一款交友 App，下載量達 4M+，已募得 8m EUR。我們正在尋找重視持續交付與品質、具備技術領導能力的開發者。如果你精通 RxJava 和 Dagger 2，也想打造出色的產品，歡迎加入位於 Angel 的新創團隊，帶領團隊繼續成長。",
+      "url": "http://getonce.com/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-architecture-counter-sample",
+      "summary": "Dan Lew 以簡單的範例 App 示範 Android Architecture Components 的部分功能，整款 App 都以 Kotlin 撰寫。",
+      "url": "https://github.com/dlew/android-architecture-counter-sample",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlinpoet",
+      "summary": "KotlinPoet 提供 Kotlin 與 Java API，可用來產生 .kt 原始碼檔案。",
+      "url": "https://github.com/square/kotlinpoet",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "memechat",
+      "summary": "這款 Flutter 聊天 App 範例支援迷因，整合了 Firebase、Google Sign In 與裝置相機。MemeChat 也包含 Android 和 iOS 各自專屬的元件。",
+      "url": "https://github.com/efortuna/memechat",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 新消息：O Developer Preview 2 等更新",
+      "summary": "Google 推出 O Developer Preview 2，這是首個達到 Beta 品質的候選版本，可在日常使用的手機或平板上測試。",
+      "url": "https://android-developers.googleblog.com/2017/05/whats-new-in-android-o-developer.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play Console 更新總覽",
+      "summary": "Google 公布多項新增與改良的功能，協助開發者提升 App 效能與品質，並拓展 Google Play 上的業務。",
+      "url": "https://android-developers.googleblog.com/2017/05/whats-new-in-google-play-at-io-2017.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Architecture Components",
+      "summary": "這組新函式庫可協助你設計穩健、易於測試與維護的 App。可以先從管理 UI 元件生命週期與處理資料持久化的類別著手。",
+      "url": "https://developer.android.com/topic/libraries/architecture/index.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "新的複雜功能工具與適合手錶的 UI 函式庫",
+      "summary": "Google 推出一套 complication API 工具，方便開發者為錶面加入複雜功能，也推出新的 Wear UI 函式庫，協助打造適合手錶的使用者介面。",
+      "url": "https://android-developers.googleblog.com/2017/05/android-wear-new-complications-tools.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 宣布支援 Kotlin",
+      "summary": "Android 團隊宣布正式支援 Kotlin 程式語言。",
+      "url": "https://android-developers.googleblog.com/2017/05/android-announces-support-for-kotlin.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Instant Apps 向所有開發者開放",
+      "summary": "Google 已向所有開發者開放 Android Instant Apps，現在任何人都能建置及發布免安裝 App。",
+      "url": "https://android-developers.googleblog.com/2017/05/android-instant-apps-is-open-to-all.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developers Blog：Android Studio 3.0 Canary 1",
+      "summary": "Android Studio 3.0 有三大更新：新增一套 App 效能分析工具，可快速診斷效能問題；支援 Kotlin 程式語言；加快大型 App 專案的 Gradle 建置速度。",
+      "url": "https://android-developers.googleblog.com/2017/05/android-studio-3-0-canary1.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Actions on Google 挑戰賽",
+      "summary": "為 Google Home 上的 Google Assistant 打造 App，把靈感化為行動，參賽就有機會贏得超過 20 個獎項。",
+      "url": "https://developers.google.com/actions/challenge/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Chicago Roboto 2017 議程影片",
+      "summary": "收錄 Chicago Roboto 2017 所有演講的錄影。",
+      "url": "http://chicagoroboto.com/session-videos/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：聊聊 Kotlin！",
+      "summary": "Chet 和 Tor 邀請 Romain Guy 與 Yigit Boyar 聊聊 Android 新近正式支援的程式語言 Kotlin。",
+      "url": "http://androidbackstage.blogspot.com/2017/05/episode-66-kotlin.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2017 全部議程",
+      "summary": "收錄 Google I/O 所有場次的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsIKC8eODk_RNCWv3fBcLvMMy",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Architecture Components 改善 App 設計",
+      "summary": "使用新的 Architecture Components 打造穩健的 Android App。ViewModel、LiveData 和 LifecycleObserver 等新類別與介面，讓你更容易存取及管理 Activity 與 Fragment 的生命週期。",
+      "url": "https://www.youtube.com/watch?v=vOJCrbr144o",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "德國波鴻 RUB 的 Android 黑客松",
+      "summary": "波鴻魯爾大學將舉辦免費的 Android 黑客松，歡迎到場打造一款令人難忘的 App。",
+      "url": "https://www.eventbrite.com/e/android-rub-hackathon-tickets-33657751240",
+      "sponsored": false
+    }
+  ]
+}

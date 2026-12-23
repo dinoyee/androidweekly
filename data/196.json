@@ -1,0 +1,189 @@
+{
+  "number": 196,
+  "date": "2016-03-13",
+  "href": "/issues/issue-196",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 Model View Presenter，第 2 部分",
+      "summary": "系列第 2 篇中，Tin Megali 採用標準形式實作自己的 MVP，只使用 Android SDK 與 Java 內建功能。",
+      "url": "http://www.tinmegali.com/en/model-view-presenter-mvp-in-android-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "進階 RxJava：回顧 RxJava 的設計",
+      "summary": "RxJava 推出至今已超過 3 年，歷經多次重大版本變更。Dávid Karnok 回顧其中一些設計與實作決策，分享他個人認為不理想的地方。",
+      "url": "http://akarnokd.blogspot.it/2016/03/rxjava-design-retrospect.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Dagger 2 進行依賴注入：Producers",
+      "summary": "Miroslaw Stanek 介紹 Dagger Producers。這個 Dagger 2 擴充套件能在 Java 中實作非同步依賴注入。",
+      "url": "http://frogermcs.github.io/dependency-injection-with-dagger-2-producers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android N 開發者預覽版觀察隨筆",
+      "summary": "每次 Google 推出開發者預覽版，Mark Murphy 都會翻查 API 差異報告與功能概覽。概覽介紹的內容固然有趣，底層的變動似乎比概覽透露的還要多。",
+      "url": "https://commonsware.com/blog/2016/03/09/random-musings-n-developer-preview.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不定進度指示器，第 5 部分",
+      "summary": "Mark Allison 正在仿作 Material Design 的圓形不定進度 ProgressBar，並向下相容至 API 11。本篇微調 Interpolator，讓動畫更接近 Lollipop+ 的實作效果。",
+      "url": "https://blog.stylingandroid.com/indeterminate-part-5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "以共用元素實作 Fragment 轉場",
+      "summary": "讓畫面以有意義的動態效果銜接，是 Material Design 的核心原則之一。Bryan Herbst 很少看到文章說明如何在 Fragment 之間使用這類轉場，於是寫了這篇教學。",
+      "url": "https://medium.com/@bherbst/fragment-transitions-with-shared-elements-7c7d71d31cbb#.lgy5ki9si",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼我還不想用 Kotlin 開發 Android App",
+      "summary": "Artem Zin 認為，雖然 Kotlin 在許多方面優於 Java，仍有幾項明顯缺點。本文列出這些問題。",
+      "url": "http://artemzin.com/blog/why-i-dont-want-to-use-kotlin-for-android-development-yet/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "分析堆疊追蹤（Android Studio 實用技巧 #2）",
+      "summary": "Sebastiano Poggi 分享第 2 個 Android Studio 技巧，示範除錯時如何利用堆疊追蹤快速跳到對應的程式碼。",
+      "url": "https://medium.com/@seebrock3r/analyse-a-stack-trace-android-studio-protips-2-7d452056223a#.uz1faqy82",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "比較依賴注入函式庫的效能",
+      "summary": "依賴注入（DI）在 Android 開發中越來越普遍。引入各種函式庫很方便，但也要留意依賴注入可能對 App 效能造成的影響。",
+      "url": "http://blog.nimbledroid.com/2016/03/07/performance-of-dependency-injection-libraries.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 buddybuild 更快推出更好的 App",
+      "summary": "Buddybuild 可輕鬆自動建置、部署 Android App 並收集意見。透過內建的電子郵件與 Slack 部署系統，就能立刻將建置版本送到使用者手上。使用者只需一張螢幕截圖，就能連同重要的裝置中繼資料送出回饋，讓你掌握他們遇到的錯誤。用 buddybuild 更快推出更好的 App，免登入即可試用示範版！",
+      "url": "https://buddybuild.com/?ref=androidweekly0307",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired：Android 開發者求職平台",
+      "summary": "Android 開發者正搶手，何不讓公司主動找你？在 Hired，只要申請 1 次，就能收到 Uber、Stripe、Facebook 等公司提供的 5+ 份工作邀約。現在加入 Hired，找到工作還可獲得 1k 獎金！",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Yelp 幫助全球消費者找到各地的優質商家。我們招募各種資歷的 Android 開發者，歡迎樂於為數百萬人打造愉快使用體驗、主動為產品負責的你加入。",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "MileIQ（Microsoft）Android 開發者",
+      "summary": "一起重新構想提升個人工作效率的方式。MileIQ 為現代工作者打造行動生產力工具，免去行政庶務的麻煩，幫使用者省下時間與金錢，專心投入最在意的事。",
+      "url": "http://aka.ms/Nz0n5e",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dart：Android 的 Extras「注入」函式庫推出 2.0 版",
+      "summary": "使用 Dart 時，只要用 @InjectExtra 標註 Activity 欄位，註解處理器就會將欄位對應到 Intent 的 Bundle 或其他 Bundle 中的值。Dart 2 新增的註解處理器 Henson 還能產生用來建立 Intent 的小型 DSL。",
+      "url": "https://github.com/f2prateek/dart/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android N 首個預覽版：開發者 API 與工具",
+      "summary": "Google 已公布 Android N 開發者預覽版！今年的做法有點不同，預覽版比往年早了許多。",
+      "url": "http://android-developers.blogspot.com/2016/03/first-preview-of-android-n-developer.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Support Library 23.2.1 現已推出",
+      "summary": "這個版本修正了 Support v4、AppCompat、CardView、RecyclerView、MediaRouter、Leanback、Design 與 Vector Drawable Compat 的多項錯誤。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/BZgzpAqkd8G",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "teshi：DroidKaigi 與 App",
+      "summary": "這是 Chiu-ki 第一次用日文訪談！她和 teshi 聊了聊 teshi 開發的 App。",
+      "url": "https://www.youtube.com/watch?v=ASS1sjypG_o&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "解析 build.gradle 檔案",
+      "summary": "Annyce Davis 帶你深入了解 Gradle 建置檔。本集介紹 build.gradle 的結構、buildScript 區塊的用途，以及如何將外掛程式加入建置流程。",
+      "url": "https://caster.io/episodes/breaking-down-the-build-gradle-file/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android N 有哪些新功能？",
+      "summary": "了解如何讓 App 支援 Doze、多視窗、子母畫面、Data Saver、重新設計的通知（含 Direct Reply 與通知分組）、Direct Boot、Scoped Directory Access、背景執行最佳化、JobScheduler 等功能。",
+      "url": "https://www.youtube.com/watch?v=CsulIu3UaUM&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin 與 Gradle 改善 Android 開發體驗",
+      "summary": "Ty Smith 與 Yohan Hartanto 在 Bay Area Gradle Users 聚會的演講。",
+      "url": "https://www.youtube.com/watch?v=Hm37rWYdfv4&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 開發者的 Effective Java：第 8 條",
+      "summary": "這段迷你單元介紹 Joshua 的第 8 條建議。這條內容頗具挑戰，可能是 Effective Java 系列中篇幅最長的幾條之一，也相當重要。",
+      "url": "http://fragmentedpodcast.com/episodes/31/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 效能測試工具",
+      "summary": "Rebecca Franks 介紹多種效能測試工具及其用法，協助你避免 App 運作緩慢或掉格，讓它在更多裝置上順暢執行。",
+      "url": "https://www.youtube.com/watch?v=gk2D7A8MjDo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TheContext 第 3 集第 1 部分：與核心開發者 David Karnok 聊 RxJava",
+      "summary": "本集邀請 RxJava 核心開發者之一 David Karnok。過去約 8 個月或更久，他一直是 RxJava 最活躍的開發者，也啟動了 RxJava 2 的開發，並參與其他反應式函式庫的開發。",
+      "url": "https://github.com/artem-zinnatullin/TheContext-Podcast/releases/tag/Episode_3_Part_1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TheContext 第 2 集：與 Mike Evans 聊測試",
+      "summary": "Artem Zinnatullin 與 Mike Evans 討論 Android 測試的各種議題。",
+      "url": "https://github.com/artem-zinnatullin/TheContext-Podcast/releases/tag/Episode_2",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 第 44 集：開機",
+      "summary": "",
+      "url": "http://androidbackstage.blogspot.com/2016/03/episode-44-power-on.html",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "參加 Droidcon SF 的最後機會！",
+      "summary": "首屆 Droidcon SF 就在下週！別錯過和頂尖 Android 講者及社群成員見面的機會。快來看看講者陣容與議程，使用優惠碼 DROIDCON4AW20 購票可享 25% 折扣。期待在 Droidcon SF 見到你！",
+      "url": "http://sf.droidcon.com",
+      "sponsored": false
+    }
+  ]
+}

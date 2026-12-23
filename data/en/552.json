@@ -1,0 +1,147 @@
+{
+  "number": 552,
+  "date": "2023-01-08",
+  "href": "/issues/issue-552",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly x Mastodon",
+      "summary": "We followed thousands of Android developers to the Android dev Mastodon server. So if you are on Mastodon, say hello 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to handle focus in Jetpack Compose with examples",
+      "summary": "This guide by Alex Styl shows you how to handle text focus in Jetpack Compose.",
+      "url": "https://www.composables.co/blog/focus-text",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Quick tip: Finetune your Android Studio Welcome screen",
+      "summary": "Did you know that you can tweak the looks of Android Studio & IntelliJ's Welcome screen? Thomas Künneth shows you how in this quick tip.",
+      "url": "https://dev.to/tkuenneth/quick-tip-finetune-your-android-studio-and-intellij-welcome-screen-42m6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Deliver Superior App Performance with Instabug",
+      "summary": "Look at one north metric that reflects app’s overall perceived quality “App APDEX”. With Instabug you can see how many users are seeing a satisfying, tolerable, or frustrating experience. Get Started with Instabug and start monitoring, prioritizing, and debugging performance and stability issues.",
+      "url": "https://www.instabug.com/product/app-performance-monitoring??utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q123-jan&utm_content=spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Developing for Android with a local REST API server",
+      "summary": "What if the API for your app isn't ready yet? Sanskar Agrawal shows how to build a local set of responses that mimic a live service.",
+      "url": "https://sanskar10100.hashnode.dev/developing-for-android-with-a-local-rest-api-server",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Health Connect Android API",
+      "summary": "Zahid Rasheed teaches how to use the Health Connect Android API to create an app that reads and writes health data and manages health permissions.",
+      "url": "https://www.kodeco.com/35028713-health-connect-android-api",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tooltips for Jetpack Compose: Improve User Experience",
+      "summary": "Jaewoong Eum shows you how to implement tooltips in Jetpack Compose using his Balloon library.",
+      "url": "https://skydoves.medium.com/tooltips-for-jetpack-compose-improve-user-experience-to-the-next-level-68791ab8e07f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Everything You Need to Know About RecyclerView",
+      "summary": "Burak covers everything that you might need to understand RecyclerView.",
+      "url": "https://proandroiddev.com/everything-you-need-to-know-about-recyclerview-577bf9248298",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Applying Kotlin context receivers",
+      "summary": "Yves Kalume demonstrates one of the many use cases and problems that Kotlin context receivers have come to solve by using a real-life case.",
+      "url": "https://proandroiddev.com/applying-kotlin-context-receivers-5f2ad2ec4043",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Is your app accessible? Check it out with Accessibility Scanner",
+      "summary": "Is your app usable for audiences with disabilities? Ayushi Gupta brings accessible engineering into the picture.",
+      "url": "https://proandroiddev.com/is-your-app-accessible-check-it-out-with-accessibility-scanner-78bc6ac07aaf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unit testing on Android – test pyramids",
+      "summary": "Jarosław Michalik explains the various types of unit tests that should be considered, along with examples of each.",
+      "url": "https://kotlintesting.com/unit-testing-on-android-test-pyramide/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adding a domain layer",
+      "summary": "Don Turner explains how he added a domain layer to the Now in Android app for improved readability, scalability, and portability.",
+      "url": "https://medium.com/androiddevelopers/adding-a-domain-layer-bc5a708a96da",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "onNewIntent in Jetpack Compose",
+      "summary": "FunkyMuse explores how to handle the onNewIntent when your UI is built with Jetpack Compose.",
+      "url": "https://funkymuse.dev/posts/compose-on-new-intent/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "seqdiag",
+      "summary": "A library for rendering sequence diagrams in Compose UI. The library supports Kotlin Multiplatform and currently supports Android and JVM targets. Both left-to-right and right-to-left layout directions are supported.",
+      "url": "http://www.zachklipp.com/compose-seqdiag/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Lights ON with Multiplatform",
+      "summary": "Listen to Maxwell Anselm discuss everything from tea preferences to how Lutron, a leader in the luxury smart lighting industry, evaluated, adopted, and scaled KMM to meet their needs.",
+      "url": "https://www.youtube.com/watch?v=uKY5BYm0k34",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "onStart & onCompletion Lifecycle Operators",
+      "summary": "In this video, Lukas Lechner teaches all about the lifecycle operators \"onStart\" and \"onCompletion\".",
+      "url": "https://www.youtube.com/watch?v=9GGBC8crV44",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Create a Magic Text That Always Fits Its Container",
+      "summary": "Ever had a text that was sometimes too large to fit in its container on some devices? Philipp Lackner shows you how you can create an auto-scaling text in Jetpack Compose that will surely always fit.",
+      "url": "https://www.youtube.com/watch?v=ntlyrFw0F9U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android and Kotlin Interview Questions You Don't Want to Miss!",
+      "summary": "Charfaoui Younes shares nine random Android and Kotlin interview questions that are so valuable to know.",
+      "url": "https://www.youtube.com/watch?v=Xe6eKYoxeKg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "CameraX concepts",
+      "summary": "Take a look at the CameraX Jetpack library, which is the easiest way to add rich camera functionality to your Android application.",
+      "url": "https://www.youtube.com/watch?v=I4rDx90Nlus",
+      "sponsored": false
+    }
+  ]
+}

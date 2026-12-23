@@ -1,0 +1,175 @@
+{
+  "number": 601,
+  "date": "2023-12-17",
+  "href": "/issues/issue-601",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animating Inside and Outside the Box with Jetpack Compose",
+      "summary": "Nirbhay Pherwani shares many examples of building creative animations with Compose in Android.",
+      "url": "https://proandroiddev.com/animating-inside-and-outside-the-box-with-jetpack-compose-a56eba1b6af6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile App Stability Benchmark Report 2023",
+      "summary": "We analyzed the aggregate stability data for the top apps in the world to shed light on the current state of mobile app stability and provide a benchmark for mobile teams to set the right targets on their path to excellence. This gives us unprecedented insight into what makes for the most successful qualities of the world’s biggest and best apps. Download the Mobile App Stability Outlook Benchmark Report and see how your app stacks up to industry benchmarks.",
+      "url": "https://www.instabug.com/mobile-app-stability-outlook-2023?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q423-december",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The ViewModel’s leaked Flow collectors problem",
+      "summary": "Juan Mengual describes one of the not-so-obvious risks that you need to understand when using Flows.",
+      "url": "https://medium.com/adidoescode/the-viewmodels-leaked-flow-collectors-problem-239a327f4b56",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Glassmorphic Bottom Navigation in Jetpack Compose",
+      "summary": "Sinasmaki creates a bottom navigation bar in a glassmorphic design style using the new Haze library by Chris Banes.",
+      "url": "https://www.sinasamaki.com/glassmorphic-bottom-navigation-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building Passive UI in Jetpack Compose",
+      "summary": "Donovan LaDuke considers how building passive UI with state changes tracked separately might make a better Composable.",
+      "url": "https://dladukedev.com/articles/024_creating_dumb_ui_in_compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Crash course on the Android UI layer - Part 1",
+      "summary": "Manuel Vivo aims to summarise the Android Developer guidance on the UI layer, explore all the entities involved in it, understand the role each part plays, and discuss best practices.",
+      "url": "https://medium.com/bumble-tech/crash-course-on-the-android-ui-layer-part-1-2094221a9be3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kandy: the new Kotlin plotting library by JetBrains",
+      "summary": "Pavel Gorgulov introduces Kandy, a new Kotlin plotting library by JetBrains. It provides a new, powerful DSL for creating charts of various kinds.",
+      "url": "https://blog.jetbrains.com/kotlin/2023/12/kandy-the-new-kotlin-plotting-library-by-jetbrains/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Release Train in mobile development",
+      "summary": "Max Kach shares the experience of implementing a release train and what problems led to implementing it.",
+      "url": "https://proandroiddev.com/release-train-in-mobile-development-4c67954ab1b3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin Wrapped",
+      "summary": "The Koin crew recaps the 2023 milestones of the Kotlin Integration Framework.",
+      "url": "https://blog.cloud-inject.io/koin-2023-highlights",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Preferences DataStore in Kotlin Multiplatform",
+      "summary": "FunkyMuse shows how to read and write preferences on multiple platforms using the KMP DataStore library.",
+      "url": "https://funkymuse.dev/posts/create-data-store-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose walk-through part 1: Basic components",
+      "summary": "Mike Yerou introduces some of the fundamental components, providing a basic overview and practical examples for developing with Jetpack Compose.",
+      "url": "https://www.rockandnull.com/jetpack-compose-ui-fundamentals-guide-android-developers/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ClimateTraceKMP",
+      "summary": "Kotlin/Compose Multiplatform project to show climate related emission data from https://climatetrace.org/data.",
+      "url": "https://github.com/joreilly/ClimateTraceKMP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "peekaboo",
+      "summary": "Kotlin Multiplatform library for Compose Multiplatform, designed for seamless integration of an image picker feature in iOS and Android applications",
+      "url": "https://github.com/TEAM-PREAT/peekaboo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-PiP",
+      "summary": "Android Picture-in-Picture feature helper library",
+      "url": "https://github.com/mohsenoid/Android-PiP",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "material3-windowsizeclass-multiplatform",
+      "summary": "The androidx.compose.material3:material3-window-size-class library is available for Jetpack Compose, but it is not currently available for Compose Multiplatform. This library changes that, by providing the WindowSizeClass for many of the platforms supported by Compose Multiplatform.",
+      "url": "https://github.com/chrisbanes/material3-windowsizeclass-multiplatform",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KotlinConf Global 2024: Uniting Kotlin Enthusiasts Worldwide!",
+      "summary": "KotlinConf Global returns next year, in May. This means that no matter where you are in the world, you can join us in celebrating all things Kotlin",
+      "url": "https://blog.jetbrains.com/kotlin/2023/12/kotlinconf-global-2024-uniting-kotlin-enthusiasts-worldwide/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Leverage Gemini in your Android apps",
+      "summary": "Google has introduced new ways for Android developers to access the Gemini Pro model – which runs off-device, in Google's data centers.",
+      "url": "https://android-developers.googleblog.com/2023/12/leverage-generative-ai-in-your-android-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Demystifying Pixel Shaders (AGSL)",
+      "summary": "Timo Drick demystifies the art of writing pixel shaders. Learn the ins and outs of AGSL syntax, important features, and advanced techniques that will help you create fascinating graphical effects and animations.",
+      "url": "https://www.youtube.com/watch?v=k7_kX2yc83g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Top 5 new features in Android Studio Hedgehog",
+      "summary": "Learn more about how Android Studio Hedgehog can help supercharge your developer productivity.",
+      "url": "https://www.youtube.com/watch?v=9hSygJTvii8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Should You Use a Navigation Library in Jetpack Compose?",
+      "summary": "Philipp Lackner considers if it's a good idea to use the Navigation Library in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=JAGLOaWztBc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Network-Resilient Applications with Store5",
+      "summary": "Dive into the world of Kotlin Multiplatform with three special guests, Mike Nakhimovich, Yigit Boyar, and Matthew Ramotar, the minds behind the popular library 'Store' — a Kotlin Multiplatform library for building network-resilient applications.",
+      "url": "https://www.youtube.com/watch?v=a32Otwx7c0w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Now in Android: Gemini, AICore, ML Kit, Android Studio Hedgehog",
+      "summary": "Covers updates on the most capable AI model yet Gemini, ML Kit Subject Segmentation API, Android Studio Hedgehog, articles, videos, and more!",
+      "url": "https://www.youtube.com/watch?v=kD-noc33FKw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Getting started with Cloud Functions",
+      "summary": "Cloud Functions allows you to write server code that responds to events. You can respond to HTTP requests and events from within the Firebase ecosystem.",
+      "url": "https://www.youtube.com/watch?v=2u6Zb36OQjM",
+      "sponsored": false
+    }
+  ]
+}

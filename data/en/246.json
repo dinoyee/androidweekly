@@ -1,0 +1,196 @@
+{
+  "number": 246,
+  "date": "2017-02-26",
+  "href": "/issues/issue-246",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Shared Element Transitions with RecyclerView",
+      "summary": "In part 4 Mike Scamell looks at implementing shared element transitions with RecyclerView.",
+      "url": "http://mikescamell.com/shared-element-transitions-part-4-recyclerview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sharing files through Intents (part 2)",
+      "summary": "Since writing his post about how to use FileProvider to add compatibility with Nougat, Lorenzo Quiroli discovered some issues happening in older versions and shares how to fix them.",
+      "url": "https://medium.com/@quiro91/sharing-files-through-intents-part-2-fixing-the-permissions-before-lollipop-ceb9bb0eec3a#.ci4hqoauq",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What Unit Tests are Trying to Tell us about Activities: Pt. 1",
+      "summary": "This series of posts is about the connection between the testability of android-centric architecture and the other problems that are now leading Android developers to reject it.",
+      "url": "https://www.philosophicalhacker.com/post/what-unit-tests-are-trying-to-tell-us-about-activities-pt1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Discovering the I²C API: Creating a capacitive sensor driver",
+      "summary": "Physical buttons are nice, but sometimes, you may want to include capacitive buttons instead in your Android Things projects.",
+      "url": "http://nilhcem.com/android-things/discovering-the-I2C-api-creating-a-capacitive-sensor-driver",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build flexible layouts with FlexboxLayout",
+      "summary": "Google open sourced FlexboxLayout to bring the same functionalities of the CSS Flexible Layout module to Android. Here are some cases where FlexboxLayout is particularly effective.",
+      "url": "https://android-developers.googleblog.com/2017/02/build-flexible-layouts-with.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making RxJava code tidier with doOnSubscribe and doFinally",
+      "summary": "As Valentin Hinov got more comfortable with Rx, he noticed that a lot of use cases for RxJava follow the same pattern in their setup and finish logic. He shares a technique for reusing some of the common logic.",
+      "url": "https://medium.com/@ValCanBuild/making-rxjava-code-tidier-with-doonsubscribe-and-dofinally-3748f223d32d#.vmx5qzxn7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing In-App Billing in Android",
+      "summary": "Sergey Solovyev shows some alternative ways to implement In-App Billing in your Android app.",
+      "url": "https://hackernoon.com/implementing-in-app-billing-in-android-4896232c7d6b#.scggjiasz",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Composite Views in Android: Composition over Inheritance",
+      "summary": "Manuel Vicente Vivo shares an example of how to use the new CompositeAndroid library for composing your activities from extensible objects.",
+      "url": "https://medium.com/@manuelvicnt/composite-views-in-android-composition-over-inheritance-4a7114609560#.ya6a0kk70",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild - a CI & CD built for Android developers",
+      "summary": "Buddybuild is the continuous integration & deployment platform trusted by companies like Slack, Meetup, Firefox to reliably build, test & deploy their mobile apps. It saves you the time required to setup & operate a CI / CD system so you can stay focused on crafting apps users love - start your free trial today",
+      "url": "https://www.buddybuild.com/?androidweekly0217",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @Dashlane",
+      "summary": "Dashlane is solving the password problem for millions of users, but we need your help to raise the bar. As part of our small and mighty Android team, you’ll make a huge impact, collaborating with talented designers, product people and fellow engineers on a Google Editor’s Choice app. Join us today!",
+      "url": "http://grnh.se/47p1rc1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Want to work on the world's leading video platform and community for gamers? Join us at Twitch!",
+      "url": "https://jobs.lever.co/twitch/8957b377-85c7-49a1-9329-282f04aab78b?lever-source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "Agoda is the largest and fastest growing online hotel booking platform in Asia, and as a Priceline Group company, we are part of the largest online travel company in the world. Our Android app is core to our business. You’ll work on a product that’s evolved tremendously and still has room to grow.",
+      "url": "http://grnh.se/gpxu2b1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ShapeShifter",
+      "summary": "Shape Shifter is a web-app that simplifies the process of creating SVG-based path morphing animations.",
+      "url": "https://github.com/alexjlockwood/ShapeShifter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shuttle",
+      "summary": "Shuttle is an open source, local music player for Android",
+      "url": "https://github.com/timusus/Shuttle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cortado",
+      "summary": "Fluent API wrapper for Android Espresso ☕️",
+      "url": "https://github.com/blipinsk/cortado",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "fragment-navigation-2.0",
+      "summary": "Fragment navigator is a simple way to navigate between fragments.",
+      "url": "https://github.com/gyorgygabor/fragment-navigation-2.0",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "flexbox-layout",
+      "summary": "FlexboxLayout is a library project which brings the similar capabilities of CSS Flexible Box Layout Module to Android",
+      "url": "https://github.com/google/flexbox-layout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-coroutines-retrofit",
+      "summary": "This is small library that provides Kotlin Coroutines suspending extension Call.await() for Retrofit 2",
+      "url": "https://github.com/gildor/kotlin-coroutines-retrofit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "StatefulLayout",
+      "summary": "StatefulLayout by Gökhan Türedi is a layout to show most common state templates like loading, empty, error. All you need to do is to wrap the target view with StatefulLayout.",
+      "url": "https://github.com/gturedi/StatefulLayout",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ConstraintLayout 1.0 is now available",
+      "summary": "After months of intensive development, Google has announced the 1.0 release of the ConstraintLayout library.",
+      "url": "https://sites.google.com/a/android.com/tools/recent/constraintlayout10isnowavailable",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Recent Support Library Revisions",
+      "summary": "Support Library v25.2.0 is now available with numerous bug fixes.",
+      "url": "https://developer.android.com/topic/libraries/support-library/revisions.html#25-2-0",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Early Preview of Android Gradle Plugin 2.5",
+      "summary": "The Android Tools team is releasing an early preview of Android Gradle plugin 2.5, which aims to address performance issues of large Android projects.",
+      "url": "http://tools.android.com/tech-docs/new-build-system/2-5-alpha-gradle-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Release Dagger 2.10-rc1",
+      "summary": "Dagger 2.10-rc1 release adds dagger.android classes to simplify injection of Android core types",
+      "url": "https://github.com/google/dagger/releases/tag/dagger-2.10-rc1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Functional on Android",
+      "summary": "How do we use lambdas, streams, and Rx effectively on Android? What about orientation changes and background tasks? Stop worrying about the lifecycle, and cache your way into a blissful user experience.",
+      "url": "https://realm.io/news/mobilization-eric-kok-functional-android-lambdas-rx-streams-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jono Poltrack: Android Wear 2.0",
+      "summary": "Jono Poltrack shares his experience updating watch faces to Android Wear 2.0.",
+      "url": "https://www.youtube.com/watch?v=hul2KkPEjsc&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Ben Oberkfell talks Fingerprint API",
+      "summary": "It’s almost a given these days that most phones will have Fingerprint APIs. Ben Oberkfell breaks it down for us in great detail. Listen on!",
+      "url": "http://fragmentedpodcast.com/episodes/74/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Episode 63: Dagger",
+      "summary": "In this episode, Chet and Tor talk with Gregory Kick from the Java Core Libraries team at Google about Dagger, as well as Auto, AutoValue and Guava.",
+      "url": "http://androidbackstage.blogspot.com/2017/02/episode-63-dagger.html",
+      "sponsored": false
+    }
+  ]
+}

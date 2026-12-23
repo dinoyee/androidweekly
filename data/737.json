@@ -1,0 +1,189 @@
+{
+  "number": 737,
+  "date": "2026-07-26",
+  "href": "/issues/issue-737",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "如果負責人離職，誰能接手發布？",
+      "summary": "只有 7% 的行動開發工程主管有信心讓團隊裡任何一人獨立完成整套發布流程。其餘團隊只要一人離職，發布就可能停擺。免費閱讀《2026 決策指南》，了解誰真正掌握發布流程，以及速度最快的團隊如何讓更多人掌握這些知識。",
+      "url": "https://www.runway.team/whitepapers/2026-decision-guide-modern-mrm-for-em?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=july-26-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "驗證是下一個瓶頸",
+      "summary": "Ishan Khanna 探討 AI 產生程式碼的速度如何讓瓶頸從生成轉向驗證，也讓開發團隊更需要快速、能產生確定結果的測試框架。",
+      "url": "https://blog.droidchef.dev/verification-is-the-next-bottleneck/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform 實戰：用 Ktor 建立 Firebase Auth 遠端資料來源",
+      "summary": "Joe Birch 示範如何用 Ktor 為 Kotlin Multiplatform 應用程式建構 Firebase Auth 遠端資料來源。",
+      "url": "https://joebirch.co/android/practical-kotlin-multiplatform-creating-the-firebase-auth-remote-store-with-ktor/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式除錯：掌握完整情境，無須取樣",
+      "summary": "行動應用程式除錯常遇到特殊狀況：連線時斷時續、使用者在新手引導中途離開，或從未測過的裝置出現罕見問題。bitdrift 不經取樣，即時擷取 100% 的資料，讓工程師和代理程式能立刻查詢。試用專為真實使用情境打造的行動可觀測性工具 bitdrift。",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "再見，cw-json！你好，kPointer！",
+      "summary": "Mark Murphy 停用自己的 cw-json 函式庫，改用支援 JSON Pointer 的 kPointer，並透過自訂轉接器走訪 YAML 和 HTML/XML。",
+      "url": "https://commonsware.com/blog/2026/07/22/goodbye-cwjson-hello-kpointer.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用一個對話框產生可上線的 Kotlin Multiplatform 應用程式（Compose、Room 3、Navigation 3、Koin）",
+      "summary": "Atanas Oreshkov 示範如何以 Compose、Room 3、Navigation 3 和 Koin 建構適合正式環境的 Kotlin Multiplatform 架構。",
+      "url": "https://dev.to/aoreshkov/generate-a-production-grade-kotlin-multiplatform-app-compose-room-3-navigation-3-koin-in-one-n6m",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 實機測試：何時比模擬器更重要？",
+      "summary": "Device Changer 探討哪些情況下必須使用真正的 Android 裝置，才能掌握效能、電池、感測器與硬體行為的關鍵資訊。",
+      "url": "https://dev.to/deviceschanger/android-testing-on-device-when-real-device-testing-matters-more-than-emulators-2m0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "再探 AppFunctions",
+      "summary": "Thomas Künneth 針對 alpha10 更新 AppFunctions 指南，詳述新的 @AppFunctionServiceEntryPoint 模式與遷移步驟。",
+      "url": "https://dev.to/tkuenneth/appfunctions-revisited-4n90",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一套 Kotlin 程式碼，三個平台：用 Compose Multiplatform 打造 Multidex",
+      "summary": "Kunal Das 示範如何用同一套 Kotlin Multiplatform 程式碼打造寶可夢圖鑑應用程式 Multidex，並發布到 Android、iOS 和桌面平台。",
+      "url": "https://kunal26das.github.io/blog/multidex-kotlin-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android XR 開發完整入門指南",
+      "summary": "Akshay Nandwana 整理從既有 Android 技能銜接到 Android XR 開發的實作路線，涵蓋工具、裝置類型與環境設定。",
+      "url": "https://medium.com/@anandwana/the-complete-guide-to-getting-started-with-android-xr-development-65bb057ec1b1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "找出漏寫的 return，讓我的 Android 測試時間縮短 72%",
+      "summary": "James Cullimore 發現一個測試輔助函式漏了 return，導致整套測試多處必須等到逾時。",
+      "url": "https://levelup.gitconnected.com/how-one-missing-return-cut-my-android-test-runtime-by-72-74ab4ccd5aa7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 retain：Jetpack Compose 保留狀態的新方式",
+      "summary": "Richa Sharma 探討 Jetpack Compose 用於狀態管理的新 retain API，以及何時適合用它取代 ViewModel。",
+      "url": "https://medium.com/@sharmaricha7724/understanding-retain-a-new-way-to-retain-state-in-jetpack-compose-5542962e56fa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何不用 init 載入 ViewModel 的資料",
+      "summary": "Mykhailo Vasylenko 探討 ViewModel 的 init 區塊為何會引發資料競爭，並示範以組態設定為基礎的 MVI 解法。",
+      "url": "https://newsletter.androidlead.com/p/ui-state-restoration",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們說這是跨平台應用程式，實際共用的只有 848 行",
+      "summary": "Shiva Thapa 回顧如何重建已上線的 KMP 農業應用程式，透過 Compose Multiplatform 讓兩個平台共用 93% 的程式碼。",
+      "url": "https://medium.com/@shivathapaa/we-called-our-app-multiplatform-848-lines-actually-were-01d95643cb3f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 DroidconKotlin 新增 Web 目標平台的挑戰",
+      "summary": "Kevin Schildhorn 探討用 Compose Multiplatform 為 Kotlin Multiplatform 專案加入 Web 支援時遇到的挑戰。",
+      "url": "https://touchlab.co/adding-web-target-to-droidcon",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 架構測試是什麼？為何重要？",
+      "summary": "Bao Le 探討如何在 Kotlin 撰寫及使用架構測試，確保程式碼遵守模組邊界與 API 契約。",
+      "url": "https://medium.com/proandroiddev/kotlin-architecture-tests-what-they-are-and-why-they-matter-389ce9a1204c",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣 Android 開發相關服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kPointer",
+      "summary": "實作 RFC 6901 JSON Pointer 的 Kotlin Multiplatform 函式庫，可搭配自訂轉接器走訪 JSON、YAML 和 HTML/XML 物件樹。",
+      "url": "https://codeberg.org/commonsguy/kPointer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Library Insight",
+      "summary": "可掃描 Java/Kotlin 函式庫的 MCP 伺服器與 CLI，用來查詢特定版本的 API 資訊。",
+      "url": "https://github.com/Coding-Meet/Library-Insight",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sweepwave",
+      "summary": "高效能函式庫，可在主執行緒以外即時繪製 ECG/PPG 波形。",
+      "url": "https://github.com/chaudhary-lakshay/sweepwave",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DebugOverlay-Android",
+      "summary": "免設定的除錯浮層，提供即時指標、日誌、網路監控與一鍵診斷。",
+      "url": "https://github.com/Manabu-GT/DebugOverlay-Android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "core-globe",
+      "summary": "Kotlin Multiplatform 函式庫，為 Android 提供可互動的 3D 地球儀 Composable。",
+      "url": "https://github.com/advait8/core-globe",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Livewire",
+      "summary": "Kotlin Multiplatform 遠端 Compose 框架，用來建構桌面端的除錯輔助工具。",
+      "url": "https://github.com/livewire-kt/livewire",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TextKit",
+      "summary": "Compose Multiplatform 的富文字編輯器，支援格式設定、連結、清單、表格、復原與重做。",
+      "url": "https://github.com/jjrodcast/TextKit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "storeshots-mcp",
+      "summary": "MCP 伺服器，可產生附裝置外框、可直接用於 App Store 和 Play 商店頁面的螢幕截圖。",
+      "url": "https://github.com/mtbun/storeshots-mcp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Traccar Client SDK",
+      "summary": "Kotlin Multiplatform SDK，支援在 Android、iOS、Flutter 和 React Native 中進行背景定位追蹤。",
+      "url": "https://github.com/traccar/traccar-client-sdk",
+      "sponsored": false
+    }
+  ]
+}

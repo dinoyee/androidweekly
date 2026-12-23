@@ -1,0 +1,203 @@
+{
+  "number": 282,
+  "date": "2017-11-05",
+  "href": "/issues/issue-282",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Moving from Dagger to Koin",
+      "summary": "In this post Arnaud Giuliani explains how to migrate from Dagger to the Kotlin based dependency injection framework Koin. No proxy/CGLib, no code generation, no introspection. Just functional Kotlin and DSL magic.",
+      "url": "https://medium.com/@giuliani.arnaud/moving-from-dagger-to-koin-simplify-your-android-development-e8c61d80cddb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Firebase Predictions",
+      "summary": "Joe Birch describes the new Firebase Predictions which allow you to predict the behavior of users in your app and use it to improve retention in your applications.",
+      "url": "https://medium.com/@hitherejoe/exploring-firebase-predictions-fa22d093f98d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Architecture Components pitfalls — Part 1",
+      "summary": "Christophe Beyls focuses on important pitfalls that are mostly undocumented and rarely discussed and may cause issues in your applications if you miss them.",
+      "url": "https://medium.com/@BladeCoder/architecture-components-pitfalls-part-1-9300dd969808",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Playing with elevation in Android",
+      "summary": "Sebastiano Poggi shows that there's so much more beyond elevation that you can do to tweak the shadows your UI elements cast.",
+      "url": "https://blog.usejournal.com/playing-with-elevation-in-android-91af4f3be596",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Grox: The Art of the State",
+      "summary": "In this blogpost Alin Turcu introduces the latest Groupon Open Source Library: Grox. Grox helps you maintain the state of any application. The concepts of Grox can be compared to JavaScript frameworks like Redux or Flux. It's unidirectional dataflow and it encourages immutable data structures.",
+      "url": "https://medium.com/groupon-eng/grox-the-art-of-the-state-b5223f48d696",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Canvas : The Real Play Ground!",
+      "summary": "In this post Saurabh Pant will explain how to directly draw on a views canvas.",
+      "url": "https://medium.com/@saurabhpant/canvas-the-real-play-ground-android-c0faa4b79943",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RadialGradient – Layers",
+      "summary": "In previous articles, RadialGradiant rendering was done using a software layer rather than a hardware layer. In this short series, Mark Allison takes a look at what the differences are.",
+      "url": "https://blog.stylingandroid.com/radialgradient-layers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Free Mobile App Testing on Real Devices with Kobiton",
+      "summary": "Kobiton is a mobile device cloud that lets you test your mobile app on real Android devices. Manual, automation and DevOps testing. Video recordings and automatically generated activity logs help you track progress and resolve issues faster. Sign up for a free trial to start testing!",
+      "url": "http://www.kobiton.com/freetrial?utm_source=Android%20Weekly%2010.8%20Placement&utm_medium=Android%20Weekly%20Newsletter&utm_campaign=Android%20Weekly%2010.8%20Placement&utm_term=Video%20Recording&utm_content=Free%20Mobile%20App%20Testing",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using the ADS1015 analog to digital converter driver library",
+      "summary": "This post explains how to use the ADS1015 Analog to Digital converter with Android Things.",
+      "url": "http://blog.blundellapps.co.uk/tut-android-things-using-the-ads1015-analog-to-digital-converter-driver-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adopting Kotlin",
+      "summary": "Nate Ebel describes why and how the Udacity mobile team has adopted Kotlin into everyday development.",
+      "url": "https://engineering.udacity.com/adopting-kotlin-c12f10fd85d1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture Components: Room — Relationships",
+      "summary": "Paulina Szklarska introduces you to creating relationships in a database with Room.",
+      "url": "https://android.jlelse.eu/android-architecture-components-room-relationships-bf473510c14a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Clean App with Kotlin & Architecture Components - Part 2",
+      "summary": "This is Marek Langiewicz's second blog post about using Kotlin Coroutines and Android Architecture Components in one simple weather app.",
+      "url": "https://blog.elpassion.com/create-a-clean-code-app-with-kotlin-coroutines-and-android-architecture-components-part-2-4f585050d7d7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improving performance with background data prefetching",
+      "summary": "The Instagram team recently decided to focus on effective background prefetching as a way to break the dependency of Instagram usability from network availability and a user’s data plan.",
+      "url": "https://engineering.instagram.com/improving-performance-with-background-data-prefetching-b191acb39898",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "My take from Droidcon London 2017",
+      "summary": "A very good recap by Michele Marchetti of the Droidcon 2017.",
+      "url": "https://medium.com/@michele.marchetti/my-take-from-droidcon-london-2017-d870c82e41c1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Practical Data Structures Guide for Android developers",
+      "summary": "Nice post by Shikher Verma where he explains some common data structures - applies also for non Android developers.",
+      "url": "https://blog.mindorks.com/practical-data-structures-guide-for-android-developers-73fdec190802",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How “Effective Java” may have influenced the design of Kotlin - Part 3",
+      "summary": "In this third post by Lukas Lechner he'll walk through some nice features of Kotlin and explain their origins.",
+      "url": "http://www.lukle.at/blog/2017/08/how-effective-java-may-have-influenced-the-design-of-kotlin%E2%80%8A-%E2%80%8Apart-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post and reach more than 60k Android devs",
+      "summary": "With Android Weekly you can reach more than 60k Android devs direct in their inbox. Show your product that helps them build greater apps with a sponsored post.",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Mobile Developer, Android (Mid-Senior)",
+      "summary": "UrbanThings have a unique opportunity to shape our transport and mobile ticketing apps, powering millions of journeys. You'll help build out bleeding-edge features such as beacon and NFC-based travel (see ticketless.travel) using new code patterns and modern constructs, including Kotlin and Rx.",
+      "url": "https://www.workable.com/j/7602900D84",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Mobile Engineer",
+      "summary": "We want people to be able to blog and manage their site or shop wherever they are on their iOS and Android devices, taking advantage of the things that make our mobile devices our most important ones such as media and notifications.",
+      "url": "https://automattic.com/work-with-us/mobile-engineer/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rings",
+      "summary": "A simple chart for Android with 3 indicators and one more to indicate overall.",
+      "url": "https://github.com/lalongooo/rings",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ads1015",
+      "summary": "AndroidThings Analog to Digital Converter Driver which supports ADS1015 peripherals using the I2C protocol.",
+      "url": "https://github.com/blundell/ads1015",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlinconf-app",
+      "summary": "This is the official KotlinConf App! All pieces of the application are implemented in Kotlin: Backend, frontend, and mobile apps.",
+      "url": "https://github.com/JetBrains/kotlinconf-app",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "grox",
+      "summary": "Grox helps to maintain the state of Java / Android apps.",
+      "url": "https://github.com/groupon/grox",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Official Kotlin Guides",
+      "summary": "This site contains Kotlin Style and Java Interop Guides for Android.",
+      "url": "https://android.github.io/kotlin-guides/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Update on Kotlin for Android",
+      "summary": "Google's update on the latest state of Kotlin support on Android.",
+      "url": "https://android-developers.googleblog.com/2017/11/update-on-kotlin-for-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon NYC 2017",
+      "summary": "Videos of all the presentations and keynotes from droidcon NYC 2017",
+      "url": "https://www.youtube.com/playlist?list=PLdb5m83JnoaATBUkWTVxT_kGyhYBozZ4F",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin visibility modifiers, internal modifier, modules",
+      "summary": "In this episode, Kaushik walks through the concept of visibility modifiers.",
+      "url": "http://fragmentedpodcast.com/episodes/101/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon London 2017",
+      "summary": "Videos of all the presentations from droidcon London 2017.",
+      "url": "https://skillsmatter.com/conferences/8265-droidcon-london-2017#skillscasts",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "number": 32,
+  "date": "2012-07-20",
+  "href": "/issues/issue-32",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Maven 與 Android 第 1 篇",
+      "summary": "Maven 是 Java 的相依套件管理與建置工具，功能強大，對初學者來說有時稍嫌複雜。用於 Android 開發前還需要額外設定，Mark Allison 在五篇〈Maven 與 Android〉系列文章中完整說明做法。",
+      "url": "http://blog.stylingandroid.com/archives/1067",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Maven 與 Android 第 2 篇",
+      "summary": "",
+      "url": "http://blog.stylingandroid.com/archives/1072",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Maven 與 Android 第 3 篇",
+      "summary": "",
+      "url": "http://blog.stylingandroid.com/archives/1024",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Maven 與 Android 第 4 篇",
+      "summary": "",
+      "url": "http://blog.stylingandroid.com/archives/1089",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Maven 與 Android 第 5 篇",
+      "summary": "",
+      "url": "http://blog.stylingandroid.com/archives/1114",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別宣告不屬於你的 Intent Filter",
+      "summary": "Mark Murphy 說明盲目複製貼上程式碼有什麼問題，以及為何不該宣告不屬於自己的 Intent Filter。",
+      "url": "http://commonsware.com/blog/2012/07/09/dont-advertise-intent-filters-that-are-not-yours.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 31 天：Android 專案結構",
+      "summary": "",
+      "url": "http://chrisrisner.com/31-Days-of-Android--Day-8%E2%80%93The-Android-Project-Structure",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android 的 gles2 範例",
+      "summary": "Lawrence D'Oliveiro 發布了一個小型範例應用程式，示範如何撰寫自訂 Open GLES 著色器。",
+      "url": "https://github.com/ldo/gles2_sample_android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LoadingImageView",
+      "summary": "開發者 John Hostile 在 Github 發布了 LoadingImageView，這個檢視元件能以 Holo 風格的動畫顯示進度或載入狀態。很高興看到他公開第一個開源作品，也希望更多開發者這麼做。",
+      "url": "https://github.com/JohnHostile/LoadingImageView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "HanselAndGretel",
+      "summary": "Hansel und Gretel 是 Android 函式庫，可為支援函式庫中的 Fragment 提供麵包屑導覽。",
+      "url": "http://jakewharton.com/hanselandgretel/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓應用程式準備好支援 Jelly Bean 與 Nexus 7",
+      "summary": "Android 4.1 官方 SDK 昨天發布，可透過下載管理員取得。〈讓應用程式準備好支援 Jelly Bean〉提供了實用的開發訣竅。",
+      "url": "http://android-developers.blogspot.de/2012/07/getting-your-app-ready-for-jelly-bean.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Action Bar Style Generator",
+      "summary": "Jeff Gilfelt 剛更新了 Action Bar Style Generator，現在支援即時預覽！",
+      "url": "http://jgilfelt.github.com/android-actionbarstylegenerator/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android 文件",
+      "summary": "這個輕巧的 Chrome 擴充功能讓 Android 官方文件更好用，可查閱類別、方法等項目的說明。",
+      "url": "https://chrome.google.com/webstore/detail/omakkdelnjjgfmohpfkejgfcckpkbhbj",
+      "sponsored": false
+    },
+    {
+      "section": "App of the Week",
+      "title": "Github 官方 Android 應用程式",
+      "summary": "使用 Github 官方 Android 應用程式，外出時也能維護程式碼儲存庫。",
+      "url": "https://play.google.com/store/apps/details?id=com.github.mobile",
+      "sponsored": false
+    }
+  ]
+}

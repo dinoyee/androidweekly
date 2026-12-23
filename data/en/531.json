@@ -1,0 +1,231 @@
+{
+  "number": 531,
+  "date": "2022-08-14",
+  "href": "/issues/issue-531",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building Plugable Features on Android",
+      "summary": "Modularization becomes an important tool to help ensure developers can continue to be productive without stepping on each other’s toes. Ryan Harter examines a way to do this, and how to simplify it with Dagger or Hilt.",
+      "url": "https://ryanharter.com/blog/2022/08/building-plugable-features-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why You Should Care About Android Vitals",
+      "summary": "The Google Play Store penalizes Android apps if they don't meet performance and stability thresholds. Join this webinar for a deep dive on Android vitals, including why it has gaps and what you can do to solve the toughest issues that are tanking your ranking.",
+      "url": "https://go.embrace.io/WBNR-Why-You-Should-Care-About-Android-Vitals_1GET.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-8-14",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Guide to Android app modularization",
+      "summary": "Google's “Guide To Android App Modularization\" just landed! This guide encompasses best practices and recommended patterns for developing multi-module Android apps.",
+      "url": "https://developer.android.com/topic/modularization",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Comparing Jetpack Compose performance with XML",
+      "summary": "Pratham Arora decided to measure the performance differences between Compose and XML-based layouts.",
+      "url": "https://medium.com/okcredit/comparing-jetpack-compose-performance-with-xml-9462a1282c6b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scalable Apple silicon in the cloud, for iOS CI/CD",
+      "summary": "Accelerate your transition to Apple Silicon through our fully virtualized, scalable M1 compute options, and build and test faster than ever.",
+      "url": "https://www.bitrise.io/why/technologies/virtualized-m1-environment?utm_source=sponsorship&utm_medium=cpc&utm_campaign=androidweekly_m1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Nitpicks: Language and Standard Library",
+      "summary": "Niklas Lochschmidt has been developing in Kotlin for several years and shares some nitpicking about the language and standard library",
+      "url": "https://niklaslochschmidt.com/blog/2022/kotlin-nitpicks-language-and-stdlib/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to measure and improve your Android App Startup times",
+      "summary": "Maxi Rosson explores the different ways to measure and improve your Android App launch times.",
+      "url": "https://blog.dipien.com/how-to-measure-and-improve-your-android-app-startup-times-b174a758b40",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Appyx vs Jetpack Compose Navigation",
+      "summary": "Andrey Kovalev compares Appyx, a fundamentally different approach compared to how you would do things with Jetpack Compose Navigation! In this article, he focuses on a few use-cases and compares them in practice.",
+      "url": "https://medium.com/bumble-tech/appyx-vs-jetpack-compose-navigation-b91bd23369f2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Effect Handlers",
+      "summary": "Jorge Castillo shares how to write lifecycle-aware side effects in Compose.",
+      "url": "https://effectiveandroid.substack.com/p/jetpack-compose-effect-handlers",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Demystifying Github Actions",
+      "summary": "In this article, Ankur Anurag demonstrates how to use Github Actions to automate your Android build and deployment process.",
+      "url": "https://proandroiddev.com/android-ci-cd-pipeline-with-github-actions-demystifying-github-actions-83258e76a18f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why We Adopted Jetpack Compose",
+      "summary": "Chen Zhang summarizes 3 reasons why his team adopted Compose and thinks it is the future for Android UI development.",
+      "url": "https://proandroiddev.com/why-we-adopted-jetpack-compose-b66bfd3dbde5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lazy Layouts in Jetpack Compose",
+      "summary": "Enzo Lizama teaches how to use Lazy Composables in Jetpack Compose to simply display data in your app.",
+      "url": "https://www.raywenderlich.com/34398400-lazy-layouts-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Important Performance Metrics",
+      "summary": "Ben Weiss's article on important performance metrics will introduce you to startup and frame rate metrics and bring in important data points for the rest of this series on performance.",
+      "url": "https://medium.com/androiddevelopers/important-performance-metrics-c7dacf018eb3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing the MAD Skills series on Performance",
+      "summary": "Ben Weiss introduces another series of MAD (Modern Android Development) Skills on Performance.",
+      "url": "https://medium.com/androiddevelopers/introducing-the-mad-skills-series-on-performance-7dbb26e8b17f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Consuming flows safely in Jetpack Compose",
+      "summary": "Manuel Vivo examines why, if you’re building an Android app with Jetpack Compose, use the collectAsStateWithLifecycle API to collect flows in a lifecycle-aware manner from your UI.",
+      "url": "https://medium.com/androiddevelopers/consuming-flows-safely-in-jetpack-compose-cde014d0d5a3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Optimizing Recomposition in Jetpack Compose: Stability System",
+      "summary": "Ji Sungbin dives into Jetpack Compose’s stability -- what it is and why it's important.",
+      "url": "https://betterprogramming.pub/optimizing-recomposition-in-jetpack-compose-stability-system-f8ec0c92de33",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Jetpack Compose’s Hot-Reload Feature",
+      "summary": "Ji Sungbin examines how the Jetpack Compose hot reload feature works in Android Studio.",
+      "url": "https://betterprogramming.pub/exploring-jetpack-composes-hot-reload-feature-3fdb5fa43ba1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The control center for your Android team and toolchain",
+      "summary": "Runway integrates with all of your tools to automate releases and centralize collaboration, so you can build & ship more confidently — without all the headaches.",
+      "url": "https://www.runway.team/integrations/app-store/google-play?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=aug_14",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a job post & reach over 70k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software Engineer (Remote )",
+      "summary": "At Scandit, we develop real-time computer vision solutions for smartphones, wearables, and robots that combine modern machine learning approaches with computer vision. To expand our engineering team, we are looking for an Android Software Engineer.",
+      "url": "https://www.scandit.com/careers/job-description/?gh_jid=2598368",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer @ GoDaddy Studio (Remote: UK, India, South Africa, Spain, Germany)",
+      "summary": "We focus on easy to use, but powerful features that allows everyone to be able to create the content that they need to grow their side hustle into a success. If you want make a real impact on people’s livelihood and build a great mobile experience at the same time we would love to hear from you!",
+      "url": "https://grnh.se/d580bcd03us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PokeCardCompose",
+      "summary": "A Pokemon Card demo app using Jetpack Compose and Koin based on MVI architecture. Fetching data from the network with Ktor and integrating persisted data in Room database with usecase/repository pattern.",
+      "url": "https://github.com/lopspower/PokeCardCompose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sealedx",
+      "summary": "SealedX generates extensive sealed classes & interfaces based on common sealed classes for each different model. You can reduce writing repeated sealed classes for every different model by auto-generating based on KSP",
+      "url": "https://github.com/skydoves/sealedx",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Build apps for the new Samsung devices",
+      "summary": "Prepare your app so it looks great across the entire Android device ecosystem!",
+      "url": "https://android-developers.googleblog.com/2022/08/build-apps-for-the-new-Samsung-devices.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Firebase Summit (online and NYC) - October 18, 2022",
+      "summary": "Firebase Summit is BACK and this year they are bringing the spark to the Big Apple! Join online or in-person on October 18, 2022. More details coming soon.",
+      "url": "https://twitter.com/Firebase/status/1557407809624481792",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ktor 2.1.0 Released and it comes with goodies!",
+      "summary": "Jetbrains just released Ktor 2.1.0, and in addition to the new features and bug fixes, they have a few new things they’d love for you to try out.",
+      "url": "https://blog.jetbrains.com/ktor/2022/08/12/ktor-2-1-0-released-and-it-comes-with-goodies/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Surprising Journey of Android Activity Creation!",
+      "summary": "In this video, Charfaoui Younes steps through the Android source code to see what is happening behind the scenes for launching one activity and examines some surprising stuff.",
+      "url": "https://www.youtube.com/watch?v=o5YepBU7x6A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Let's build Facebook feed in Compose using Firestore, Firebase Auth",
+      "summary": "In this recording, Alex Styl builds a version of a Newsfeed using Jetpack Compose, authenticate via Facebook using Firebase Auth, and posts status updates using Firestore.",
+      "url": "https://www.youtube.com/watch?v=CD15HtjmrWA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Performance: Important metrics",
+      "summary": "In this MAD Skills video, learn about important performance metrics -- data that helps you understand how an app is performing and where you should spend time and effort to improve it.",
+      "url": "https://www.youtube.com/watch?v=8ORC7SeYF5E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Observe Internet Connectivity in Android",
+      "summary": "In this video, Philipp Lackner shows how you can monitor whether the user is connected to the internet or not.",
+      "url": "https://www.youtube.com/watch?v=TzV0oCRDNfM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to Performance - MAD Skills",
+      "summary": "This week starts a new series of videos and articles on Performance.",
+      "url": "https://www.youtube.com/watch?v=6R0jrJp1Uwg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "More Product. Less Architecture?",
+      "summary": "Donn and Kaushik talk about how many Android applications seem to suffer from the disease of over-architecture while neglecting the product (UI/UX) itself.",
+      "url": "https://fragmentedpodcast.com/episodes/234/",
+      "sponsored": false
+    }
+  ]
+}

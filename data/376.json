@@ -1,0 +1,189 @@
+{
+  "number": 376,
+  "date": "2019-08-25",
+  "href": "/issues/issue-376",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 版 SQLDelight 1.x 快速入門指南",
+      "summary": "專門介紹如何在 Android 上使用 SQLDelight 的文件不多，因此 Sam Edwards 撰寫這份指南，幫助開發者快速上手。",
+      "url": "https://handstandsam.com/2019/08/23/sqldelight-1-x-quick-start-guide-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Koin 獨立測試 Fragment",
+      "summary": "架構設計得當，就能輕鬆將受測畫面的相依物件換成 fake 或 mock。Oleg Osipenko 示範如何用 Koin 做到這點。",
+      "url": "https://medium.com/@olegosipenko/testing-your-isolated-fragments-with-koin-9d9d39f7b17e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何快速打造影音直播 App",
+      "summary": "在 2019 年，將影音直播整合到 App 是吸引使用者參與的最佳方式。Wowza Media Systems 在這篇教學中介紹 Android 版 GoCoder SDK，示範如何輕鬆開始直播。",
+      "url": "https://medium.com/@streamingdev/tutorial-quickly-integrate-live-streaming-into-an-android-app-576eedb42fe4?source=friends_link&sk=196ddc447f5a69ee140a048b585036cf",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 圖片 PorterDuff 模式實務應用",
+      "summary": "這篇教學示範如何運用 PorterDuff 圖片混合方式，調整圖片形狀或製作視覺效果。",
+      "url": "https://medium.com/@elye.project/practical-image-porterduff-mode-usage-in-android-3b4b5d2e8f5f?source=friends_link&sk=a5e444362f924a860026b903ad7c9224",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你與夢想工作，天生一對",
+      "summary": "Hired 就像求職版 Tinder，會依你的技能、經驗與產業媒合夢想工作。只想加入新創公司？想改變一個產業？加入 Hired，讓我們幫你找到下一份理想工作。#matchmaking ❤️",
+      "url": "http://hired.com/join?utm_source=sponsor&utm_medium=cpc&utm_campaign=(b2c)(r-swe)(q3-19-android-weekly)&utm_content=match",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 Custom Tabs 完成 OAuth 授權",
+      "summary": "Joe Birch 探討如何透過 Chrome Custom Tabs 執行 OAuth2 流程，為 App 取得授權，滿足驗證需求。",
+      "url": "https://joebirch.co/2019/08/22/oauth-on-android-with-custom-tabs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何管理 Android App 的大量記憶體需求",
+      "summary": "Tomáš Šurín 介紹管理記憶體用量的基本技巧，適用於網頁瀏覽器、相片編輯器及 PDF 閱讀器等需要大量記憶體的 App。",
+      "url": "https://pspdfkit.com/blog/2019/android-large-memory-requirements/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android App 無障礙設計，第 2 篇",
+      "summary": "Pamela Hill 在系列第 2 篇介紹無障礙設計的基本原則，幫助設計師讓更多人都能使用他們的作品。",
+      "url": "https://www.pamelaahill.com/post/android-for-everyone-part-2-designing-your-android-app-for-accessibility",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "正確處理點陣圖",
+      "summary": "Yaroslav Berezanskyi 分享有效率地解碼點陣圖的技巧。",
+      "url": "https://proandroiddev.com/image-decoding-bitmaps-android-c039790ee07e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android App 中實作 Firebase Smart Reply",
+      "summary": "Domenico Rotolo 介紹 Firebase ML Kit 的 Smart Reply API。只要提供對話內容，就能取得 3 則建議回覆，讓對話延續下去。",
+      "url": "https://proandroiddev.com/implementing-firebase-smart-reply-in-your-android-app-97e91bb29495",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bottom Navigator 登場",
+      "summary": "Miguel Vargas 發布新的 Android 底部導覽函式庫，支援多個返回堆疊。",
+      "url": "https://engineering.pandora.com/announcing-bottom-navigator-64f6e426a6b1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AndroidX Tech 登場",
+      "summary": "Mark Murphy 推出並維護 AndroidX Tech（https://androidx.tech），補充官方文件以外的各種 androidx 函式庫資訊。",
+      "url": "https://commonsware.com/blog/2019/08/22/introducing-androidx-tech.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android 建立自訂進度對話框",
+      "summary": "John Codeos 示範如何為 Android App 正確實作自訂進度對話框。",
+      "url": "https://johncodeos.com/how-to-create-custom-progress-dialog-in-android-using-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實作深色模式",
+      "summary": "Aviv Yogev 與團隊花了數月研究、設計與開發，才發布 App 首個支援深色模式的版本。他分享專案心得及過程中最關注的重點。",
+      "url": "https://medium.com/design-juno/implementing-dark-mode-e57cccab19f9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "當 Android 主題進入深夜",
+      "summary": "實作深色主題牽涉的細節比想像中多，影響也遍及整個 App。Artur Dryomov 整理導入深色主題的步驟，寫成一份相當完整的指南。",
+      "url": "https://arturdryomov.online/posts/midnight-in-android-themes/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Doist 的使命是打造簡單又強大的生產力工具，啟發未來的工作型態，讓工作與生活更充實。加入我們的五人 Android 團隊，一起開發新功能，持續改善 Android 版 Todoist。",
+      "url": "https://doist.com/jobs/#senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ProgressView",
+      "summary": "精緻且靈活的 ProgressView，支援動畫，可完全自訂。",
+      "url": "https://github.com/skydoves/ProgressView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "BottomNavigator",
+      "summary": "Bottom Navigator 可管理多個 Fragment 返回堆疊，由 BottomNavigationView 的分頁控制。它的 API 簡單易用，功能豐富。",
+      "url": "https://github.com/PandoraMedia/BottomNavigator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Showcase",
+      "summary": "示範 Android 開發最佳實務的 App，涵蓋 Kotlin、Coroutines、Clean Architecture、功能模組、測試與 MVVM。",
+      "url": "https://github.com/igorwojda/android-showcase",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.3.50 正式發布",
+      "summary": "JetBrains 宣布推出 Kotlin 1.3.50，提升品質、改善開發工具，也加入幾項新功能。",
+      "url": "https://blog.jetbrains.com/kotlin/2019/08/kotlin-1-3-50-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "App 開發問卷調查",
+      "summary": "Android 團隊想進一步了解你的開發習慣，請花幾分鐘填寫這份開發者問卷！",
+      "url": "https://google.qualtrics.com/jfe/form/SV_6WOIUarXICUPmo5?link=gv27t5w01",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "語音互動設計",
+      "summary": "Mark Webster 探討語音如何改變數位互動，分享建立語音設計流程的入門方法，並為創作者與設計師提供可實際運用的建議。",
+      "url": "https://www.youtube.com/watch?v=1lxqIa-Qnjg&app=desktop",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 品牌再進化",
+      "summary": "Android 的品牌識別持續演進，這次推出更現代、也更容易辨識的新面貌！",
+      "url": "https://www.youtube.com/watch?v=l2UDgpLz20M&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon Berlin 2019",
+      "summary": "收錄 Droidcon Berlin 2019 所有演講的影片。",
+      "url": "https://www.droidcon.com/videos?path=Berlin/2019",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio 3.5 有哪些新功能？",
+      "summary": "Yacine Rezgui 介紹 Android Studio 3.5 的新功能。",
+      "url": "https://www.youtube.com/watch?v=OJ3K90FpQ6A&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

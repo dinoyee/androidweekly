@@ -1,0 +1,182 @@
+{
+  "number": 417,
+  "date": "2020-06-07",
+  "href": "/issues/issue-417",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting Started with the Motion Editor in Android Studio 4.0",
+      "summary": "Rebecca Franks takes a look at the different aspects of the new Motion Editor and how you can create a MotionLayout animation within the Editor.",
+      "url": "https://riggaroo.dev/getting-started-with-the-motion-editor-in-android-studio-4-0/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Run an expensive calculation with Kotlin Coroutines",
+      "summary": "With coroutines, Lukas Lechner shows it is possible to perform expensive computations without ever leaving the main thread. However, he will also tell you why you should never follow this approach in a real production app.",
+      "url": "https://www.lukaslechner.com/how-to-run-an-expensive-calculation-with-kotlin-coroutines-on-the-android-main-thread-without-freezing-the-ui/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "PathSense Android Geofence, 6x Faster Than Google",
+      "summary": "PathSense Geofence for Android is 6x faster and 6x more accurate than Google Play Services geofencing, and will reliably wake your app from the background. It is optimized for Android O, P, and Q. Get the SDK and try it for FREE in your own app today!",
+      "url": "https://www.pathsense.com/android-geofence.html?utm_source=androidweekly&utm_medium=email&utm_content=androidgeofence",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Testing",
+      "summary": "Jarosław Michalik introduces his portal dedicated to testing with Kotlin.",
+      "url": "https://kotlintesting.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Don't Miss mDevCamp 2020 in Virtual 3D World",
+      "summary": "This 9th edition of the largest mobile development conference in CEE will be held inside an MMO-like virtual 3D world. It’s two days (June 10 & 11) of deep dives into the hottest topics of the mobile development industry — a must-attend for any Android/Kotlin enthusiast. Tickets only €19 + VAT!",
+      "url": "https://mdevcamp.eu/?utm_source=newsletter&utm_medium=email&utm_campaign=AndroidWeekly07062020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "My IntelliJ Plugin Collection – Kotlin Fill class",
+      "summary": "Ivan Morgillo starts a series of articles on useful IntelliJ/Android Studio plugins.",
+      "url": "https://ivanmorgillo.com/2020/06/05/kotlin-fill-class/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Moving and swiping with RecyclerView",
+      "summary": "Bevan Steele found the RecyclerView docs lacking a bit on more advanced topics like swiping items or drag&drop, so he wrote this guide to help",
+      "url": "https://www.rockandnull.com/drag-and-drop-recyclerview-example/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing GraphQL Kotlin Client",
+      "summary": "Dariusz Kuc introduces a new lightweight, type-safe GraphQL HTTP Client.",
+      "url": "https://medium.com/expedia-group-tech/introducing-graphql-kotlin-client-b32dc3061a6f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons: Infinity",
+      "summary": "The animation Mark Allison looks at building this time is an indefinite loading indicator that’s based upon the infinity symbol!",
+      "url": "https://blog.stylingandroid.com/animatedicons-infinity/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android MVI with Kotlin Coroutines & Flow",
+      "summary": "In this article, Stavro Xhardha uses Kotlin Coroutines & the Kotlin Flow API to implement an MVI architecture, specifically exploring the new StateFlow API.",
+      "url": "https://quickbirdstudios.com/blog/android-mvi-kotlin-coroutines-flow/?utm_source=reddit.com",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines: Suspending State Machines",
+      "summary": "Coroutines make our asynchronous code look sequential. Coroutines help us escape the callback hell. Coroutines save us from the complex reactive chains. Garima Jain looks under the hood at how coroutines really work!",
+      "url": "https://medium.com/google-developer-experts/coroutines-suspending-state-machines-36b189f8aa60",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Thoughts about State Handling on Android",
+      "summary": "One of the frequent challenges on Android is keeping the UI of the application in a consistent, sensible state. Márton Braun continues his series by looking at state handling on Android.",
+      "url": "https://zsmb.co/thoughts-about-state-handling-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Designing accessible text for Android: variable font and screen sizes",
+      "summary": "In this article, Doug Stevenson writes about designing for variable font and screen sizes on Android.",
+      "url": "https://medium.com/mesmerhq/designing-accessible-text-for-android-variable-font-and-screen-sizes-392fd386aea5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating to AndroidX: The time is right! Let’s summarize it!",
+      "summary": "Why migrate to Jetpack AndroidX libraries? Anoop M Madasseri lists the reasons why.",
+      "url": "https://medium.com/@anoopmmadasseri/migrating-to-androidx-the-time-is-right-lets-summarize-it-f95edb33792a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What is suspend function in Kotlin Coroutines?",
+      "summary": "Amit Shekhar teaches about the suspend function in Kotlin, which is the building block of the Coroutines.",
+      "url": "https://blog.mindorks.com/suspend-function-in-kotlin-coroutines",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android storage use cases and best practices",
+      "summary": "Google has added a new documentation section on storage use cases and best practices.",
+      "url": "https://developer.android.com/training/data-storage/use-cases",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Pokedex",
+      "summary": "Android Pokedex using Dagger Hilt, Motion, Coroutines, Jetpack (Room, ViewModel, LiveData) based on MVVM architecture.",
+      "url": "https://github.com/skydoves/Pokedex",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "state-delegator",
+      "summary": "Collection of classes that helps you to manage a screen state",
+      "url": "https://github.com/RedMadRobot/state-delegator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-fill-class",
+      "summary": "Intellij plugin that provides intention action for empty constructor",
+      "url": "https://github.com/suusan2go/kotlin-fill-class",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "graphql-kotlin",
+      "summary": "Libraries for running GraphQL in Kotlin",
+      "url": "https://github.com/ExpediaGroup/graphql-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dsl-api-generator",
+      "summary": "IntelliJ IDEA and Android Studio plugin to generate binary compatible and Java interoperable DSL boilerplate",
+      "url": "https://github.com/Hariofspades/dsl-api-generator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlinpoet",
+      "summary": "A Kotlin API for generating .kt source files.",
+      "url": "https://github.com/square/kotlinpoet",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ViewBinding + ViewModel + LiveData",
+      "summary": "This week's lecture by Nate Ebel will teach you how to implement simple MVVM using ViewBinding, ViewModel and LiveData.",
+      "url": "https://www.youtube.com/watch?v=cWEVIOm-ipo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Bubbles!",
+      "summary": "In this episode, Romain, Chet and Tor talked with Mady Melor and Artur Tsurkan from the System UI team about... Bubbles!",
+      "url": "http://androidbackstage.blogspot.com/2020/06/episode-140-bubbles.html",
+      "sponsored": false
+    }
+  ]
+}

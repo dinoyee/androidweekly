@@ -1,0 +1,196 @@
+{
+  "number": 614,
+  "date": "2024-03-17",
+  "href": "/issues/issue-614",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Lookahead 在 Jetpack Compose 中製作動畫",
+      "summary": "Pushpal Roy 探討 Jetpack Compose 的新實驗性 API LookaheadScope，示範如何根據版面的未來狀態製作預測動畫。",
+      "url": "https://proandroiddev.com/animations-with-lookahead-in-jetpack-compose-60423fe0d1a7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動 App 發布流程出了問題，但沒關係……對吧？",
+      "summary": "你可能沒察覺，團隊裡的行動開發工程師很可能受到二等待遇。App 每次上線都有做不完的雜事，耗費大量時間與資源，大家卻因為「一直都是這樣」而視為理所當然。看看為什麼現狀值得改變。",
+      "url": "https://get.runway.team/releases-are-broken?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=febsponsors",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何準備 Staff+ 層級的面試",
+      "summary": "Manuel Vivo 介紹如何準備不同公司各類 Staff 層級的面試。",
+      "url": "https://medium.com/@manuelvicnt/interviewing-at-staff-level-7a31836285e6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "影片：用 Embrace 解決行動 App 的各種問題",
+      "summary": "Embrace 幫助 Android 工程師輕鬆、快速地解決影響使用者的問題。每位使用者都有完整的工作階段時間軸，讓你從單一問題出發，幾秒內就能找到根本原因。看看實際做法！",
+      "url": "https://get.embrace.io/see-embrace-in-action/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-3-17-24&campaign_id=701Ux000007SAmnIAG",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用七個範例理解 Kotlin 的 Flow 與非同步處理",
+      "summary": "Tom Colvin 解析非同步處理的運作方式，並介紹 Flow。",
+      "url": "https://proandroiddev.com/seven-recipes-to-understand-flows-and-asynchrony-in-kotlin-1bd7fe041480",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 輕鬆實作滿版顯示",
+      "summary": "Costa Fotiadis 示範如何重現最新版 YouTube App 中影片邊緣的光暈效果。",
+      "url": "https://proandroiddev.com/going-edge-to-edge-with-compose-without-losing-it-be6cd093aef7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 JDK 版本相容性旗標",
+      "summary": "Jake Wharton 探討實際使用的 JVM 版本與 Android 建置設定不一致時，可能出現哪些問題。",
+      "url": "https://jakewharton.com/kotlins-jdk-release-compatibility-flag/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 專案中加入 Ktlint",
+      "summary": "Victor Brandalise 示範如何在 Android 專案中加入並設定 Ktlint。",
+      "url": "https://victorbrandalise.com/adding-ktlint-to-your-android-project/?utm_source=rss&utm_medium=rss&utm_campaign=adding-ktlint-to-your-android-project",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "程式碼是一種負債",
+      "summary": "Mike Yerou 探討為什麼可以把程式碼視為負債。",
+      "url": "https://www.paleblueapps.com/rockandnull/code-is-liability/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "分析 Gradle 相依套件",
+      "summary": "Segun Famisa 分享分析 Gradle 相依套件與排查相關問題的技巧。",
+      "url": "https://segunfamisa.com/posts/analyze-gradle-dependencies",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "觀點：Jetpack Compose 需要設計系統層",
+      "summary": "Nick Rout 認為，隨著 Compose Multiplatform 的發展，UI 也需要透過品牌識別與細部設計展現差異，Material Design 應該是可選方案，而非預設值。",
+      "url": "https://medium.com/@ricknout/opinion-jetpack-compose-needs-a-design-system-layer-dc579fde79b2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Jetpack Compose 的穩定性，提升 App 效能",
+      "summary": "Jaewoong E. 說明 Jetpack Compose 中穩定性的基本概念，並分享有效管理穩定性的策略。",
+      "url": "https://getstream.io/blog/jetpack-compose-stability/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 的 Lookahead 製作容器轉換動畫",
+      "summary": "Pushpal Roy 用簡單易懂的方式，說明如何用 Lookahead API 製作容器轉換動畫。",
+      "url": "https://medium.com/@pushpalroy2007/container-transform-animation-with-lookahead-in-jetpack-compose-1c0db2a9b0a9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 製作 Glovo 風格的主畫面動畫（第 1 篇）",
+      "summary": "Andrii Veremiienko 示範如何用 Jetpack Compose 製作有趣的主畫面動畫。",
+      "url": "https://proandroiddev.com/how-to-create-glovo-like-main-screen-animation-using-jetpack-compose-part-1-90c7f50a6230",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。來這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin_essentials_sources",
+      "summary": "Marcin Moskała 著作《Kotlin Essentials》的原始碼。",
+      "url": "https://github.com/MarcinMoskala/kotlin_essentials_sources",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google for Games 即將登場 GDC 2024",
+      "summary": "Google for Games 即將來到舊金山 GDC！3 月 18 日至 3 月 22 日，來體驗 Google 完整的跨平台遊戲開發工具組，探索 Play Pass 的新功能。",
+      "url": "https://developers.googleblog.com/2024/03/google-for-games-is-coming-to-gdc-2024.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "5 月 14 日線上收看 Google I/O",
+      "summary": "今年的 Google I/O 將於 5 月 14 日登場，邀請你線上參與！",
+      "url": "https://developers.googleblog.com/2024/03/google-io-2024-save-the-date.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ktor 的 2024 年發展藍圖",
+      "summary": "JetBrains 分享 Ktor 正在推進的計畫與目標。",
+      "url": "https://blog.jetbrains.com/kotlin/2024/03/the-ktor-roadmap-for-2024/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "5 個值得動手做的 Android App 點子",
+      "summary": "Charfaoui Younes 分享 5 個 Android App 點子，讓你在解決不同問題的過程中磨練開發能力，也為作品集增添專案。",
+      "url": "https://www.youtube.com/watch?v=yE2IUeQkOtc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose Multiplatform 全新的 Composable 預覽功能",
+      "summary": "Yanneck Reiß 示範如何在 Compose Multiplatform 1.6.0 搭配 JetBrains Fleet，直接從 commonCode 預覽 Composable。",
+      "url": "https://www.youtube.com/watch?v=HeRhF_tVfVA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "跟 Eeva-Jonna Panula 一起改善資料視覺化的無障礙體驗",
+      "summary": "Eeva-Jonna Panula 分享實用技巧，示範如何改善圖表的無障礙設計，讓使用或未使用輔助科技的人都能閱讀。",
+      "url": "https://www.youtube.com/watch?v=EWwFaQgwGu8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "跟 Tor Norbye 一起撰寫 Android Lint 檢查規則",
+      "summary": "這集特別節目帶你深入 Android 開發，在 Tor Norbye 的指導下，跟著直播動手撰寫 Lint 檢查規則。",
+      "url": "https://www.youtube.com/watch?v=YeGSUtfqsVo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 ML Kit 與 Jetpack Compose 製作文件掃描器",
+      "summary": "Daniel Atitienei 用 Jetpack Compose 與 ML Kit 實作文件掃描器。",
+      "url": "https://www.youtube.com/watch?v=ia_VymkDcbg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio Iguana 有哪些新功能？",
+      "summary": "Android Studio Iguana 已開放從穩定版管道下載，帶來多項新工具，協助解決 App 執行緩慢、當機及相依套件問題。",
+      "url": "https://www.youtube.com/watch?v=kVZ1QNMMub0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "我每天都會用到的實用包裝類別",
+      "summary": "認識 Jetpack Compose 中一個日常開發就用得上的包裝類別。",
+      "url": "https://www.youtube.com/watch?v=LM6B03sCFxY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Playtime EMEA 2023",
+      "summary": "Playtime EMEA 2023 演講播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc-rRLeQ1My8aRtBF2djzetu",
+      "sponsored": false
+    }
+  ]
+}

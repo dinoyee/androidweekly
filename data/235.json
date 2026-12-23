@@ -1,0 +1,189 @@
+{
+  "number": 235,
+  "date": "2016-12-11",
+  "href": "/issues/issue-235",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "建立、發布並開源 Android 自訂 View",
+      "summary": "示範如何以 Android 自訂 View 實作環形 SeekBar，封裝成函式庫，在 GitHub 公開原始碼，並發布到 JCenter。",
+      "url": "https://medium.com/dualcores-studio/make-an-android-custom-view-publish-and-open-source-99a3d86df228#.hfnmb5wa9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "動畫：跳躍穿越",
+      "summary": "Nick Butcher 用 AnimatedVectorDrawables 在 Android 上實作「正在取得位置」的精巧動畫。",
+      "url": "https://medium.com/google-developers/animation-jump-through-861f4f5b3de4#.psphnug0b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "什麼讓 Android 應用程式容易測試？",
+      "summary": "The Philosophical Hacker 繼續探討哪些因素能讓 Android 應用程式更容易測試。",
+      "url": "http://www.philosophicalhacker.com/post/what-makes-android-apps-testable/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DownloadManager，第 3 篇",
+      "summary": "Mark Allison 延續 Android DownloadManager 系列，上回介紹如何控制個別下載工作，這回則探討 DownloadManager 本身值得留意的功能。",
+      "url": "https://blog.stylingandroid.com/downloadmanager-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OkHttp 會默默重送請求，你的 API 準備好了嗎？",
+      "summary": "當連線緩慢或不穩定時，OkHttp 可能會積極重送請求，直到成功為止。",
+      "url": "https://medium.com/inloop/okhttp-is-quietly-retrying-requests-is-your-api-ready-19489ef35ace#.8pa1c2er5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android N 的 Intent 不再允許使用 file 配置",
+      "summary": "在 Intent 中附上 file URI 會拋出例外，可能導致應用程式立即當機。本文介紹 Android N 上的解決方式。",
+      "url": "https://inthecheesefactory.com/blog/how-to-share-access-to-file-with-fileprovider-on-android-nougat/en",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android Studio 的 Gradle 建置快取加快建置",
+      "summary": "介紹 Android Studio 2.3 Canary 2 為 Android 開發帶來的建置快取，有望大幅縮短建置時間。",
+      "url": "http://zeroturnaround.com/rebellabs/using-build-cache-in-android-studio-makes-gradle-build-faster/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為下個十億使用者打造離線應用程式架構",
+      "summary": "為下個十億使用者設計與開發 Android 應用程式的討論正熱烈，但為什麼要做、該做什麼、該怎麼做，都容易讓人不知從何下手。Arun Sasidharan 從整體架構說明做法。",
+      "url": "https://medium.com/@arunsasidharan/so-you-want-to-develop-for-the-next-billion-9eb072c26bc8#.1zklimr3o",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "撰寫並整合自訂 lint 規則",
+      "summary": "Adam Buicke 示範如何建立自訂 lint 規則。",
+      "url": "https://medium.com/@mosesJay/writing-custom-lint-rules-and-integrating-them-with-android-studio-inspections-or-carefulnow-c54d72f00d30#.5y0o98bor",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Epoxy：Airbnb 的 Android View 架構",
+      "summary": "Eli Hart 介紹 Airbnb 的新函式庫 Epoxy，能以組合元件的方式在 RecyclerView 中建立清單。",
+      "url": "https://medium.com/airbnb-engineering/epoxy-airbnbs-view-architecture-on-android-c3e1af150394#.81psxeod6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 FragmentStatePagerAdapter",
+      "summary": "許多 Android 開發者不清楚 FragmentPagerAdapter 與 FragmentStatePagerAdapter 的差異，甚至不知道兩者有別。Danial Novak 深入解析兩者的不同。",
+      "url": "https://medium.com/inloop/adventures-with-fragmentstatepageradapter-4f56a643f8e0#.iud5r4ixt",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "投一份履歷，掌握 4,000+ 個機會：試試 Hired",
+      "summary": "正在尋找下一個理想的 Android 職缺嗎？透過 Hired 接觸 4,000+ 家創新公司，它們都在尋找下一位 Android 好手。",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=q4-16-one-app-thousands",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "為德國最具創新力的私人健康保險公司打造一流的 Android 應用程式，讓客戶享有更快速、更細緻的服務。你將與積極且技術純熟的後端開發者及 UI/UX 設計師密切合作。",
+      "url": "https://www.ottonova.de/en/jobs/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發主管",
+      "summary": "Rocket Insights 是一家專為頂尖客戶打造精美應用程式的精品開發公司。我們正在尋找聰明、有才華且謙遜的資深 Android 開發者，熱愛開發過程，也樂於直接與客戶合作。",
+      "url": "https://angel.co/rocket-insights/jobs/178003-lead-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "軟體工程主管／資深軟體工程師",
+      "summary": "Magic Leap 匯集了電影、機器人、視覺化、軟體、運算與使用者體驗領域的遠見者與專家。團隊正快速成長，招募各類軟體工程人才加入應用程式及應用程式框架團隊。",
+      "url": "https://www.magicleap.com/#/job-post/482566",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KeepActivitiesTile",
+      "summary": "透過快速設定圖塊，快速切換「不保留活動」選項。",
+      "url": "https://github.com/Stocard/KeepActivitiesTile",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WaveLoading",
+      "summary": "這個函式庫以 Drawable 提供波浪載入動畫。",
+      "url": "https://github.com/race604/WaveLoading",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "coordinators",
+      "summary": "為 Android 上的 MVWhatever 提供簡單的生命週期。真的沒開玩笑。",
+      "url": "https://github.com/square/coordinators",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "epoxy",
+      "summary": "Epoxy 是 Android 函式庫，可用來在 RecyclerView 中建立複雜畫面。",
+      "url": "https://github.com/airbnb/epoxy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android 螢幕錄影",
+      "summary": "Said Tahsin Dane 改良了一個腳本，可在裝置進入展示模式時錄製螢幕。",
+      "url": "https://gist.github.com/tasomaniac/93cefd97af13e2ea2b2f248affb373bd",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "2016 年 12 月 Android 平台版本分布",
+      "summary": "KitKat 終於讓出榜首，Nougat 的占比變化不大。",
+      "url": "http://www.androidpolice.com/2016/12/05/android-platform-distribution-december-2016-kitkat-is-finally-toppled-nougat-doesnt-move-much/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.2.3 已推出",
+      "summary": "這是 Android Studio 2.2 的小幅更新，主要修正 Gradle、IDE 核心與 lint 的錯誤。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudio223isnowavailable",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "迎接 Android 7.1.1 Nougat",
+      "summary": "Android 7.1.1 是漸進式更新，延續 Pixel 與 Pixel XL 裝置已有的功能，並在 Android 7.1 平台上為使用者新增幾項功能，同時進行最佳化與錯誤修正。",
+      "url": "https://android-developers.blogspot.com/2016/12/welcoming-android-711-nougat.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Firebase Crash Reporting 正式推出",
+      "summary": "Firebase Crash Reporting 正式推出，新增多項功能與改進，協助你更有效地診斷及處理影響 iOS 與 Android 應用程式使用者的當機問題。",
+      "url": "https://firebase.googleblog.com/2016/12/firebase-crash-reporting-full-release.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Constraint Layout",
+      "summary": "John Hoford 與 Nicolas Roard 解釋 Constraint Layout 是什麼、為何需要它，以及它與版面配置編輯器的關係，也談到動畫與轉場的執行效率，以及 ConstraintSet。",
+      "url": "https://www.youtube.com/watch?v=yBcnL6F1Mh8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Ty Smith 聊開發者平台工程",
+      "summary": "這集 Kaushik 與 Donn 邀請 Ty Smith 暢談開發者平台，從打造易於整合的 SDK、為函式庫設計良好的 API，到開發 Android 整合功能。",
+      "url": "http://fragmentedpodcast.com/episodes/65/",
+      "sponsored": false
+    }
+  ]
+}

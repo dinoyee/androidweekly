@@ -1,0 +1,217 @@
+{
+  "number": 702,
+  "date": "2025-11-23",
+  "href": "/issues/issue-702",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "You should use AndroidX betas",
+      "summary": "Jake Wharton argues that AndroidX beta and RC releases are equivalent to stable releases since their APIs are locked and production-ready.",
+      "url": "https://jakewharton.com/you-should-use-androidx-betas/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin IDE Plugin 1.5.1: Koin Annotations 2.2 Support with JSR-330 Compatibility",
+      "summary": "Artem Krivolapov shows how Koin IDE Plugin 1.5.1 adds JSR-330 and Android-scope support for Koin Annotations 2.2.",
+      "url": "https://blog.kotzilla.io/koin-ide-plugin-1-5-1-annotations-2-2-jsr-330-android-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Port Your Android App to Meta Quest: A Step-by-Step Guide",
+      "summary": "Sriyank Siddhartha guides Android developers through porting their apps for Meta Quest by covering UI adaptation, permission handling, and platform-specific polish.",
+      "url": "https://proandroiddev.com/port-your-android-app-to-meta-quest-a-step-by-step-guide-a3a8b84cc2ce",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation 3: The Future of Android Navigation",
+      "summary": "Akshay Nandwana shows how Navigation 3 delivers a Compose-first, type-safe navigation paradigm for Android apps.",
+      "url": "https://proandroiddev.com/navigation-3-the-future-of-android-navigation-f07f4c5f8444",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Real Difference Between withContext and launch",
+      "summary": "Anatolii Frolov clarifies that withContext is synchronous within a suspend function and launch is asynchronous fire-and-forget on Dispatchers.IO.",
+      "url": "https://proandroiddev.com/the-real-difference-between-withcontext-dispatchers-io-and-launch-dispatchers-io-b70ec00a33f2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fully Optimized: Wrapping up Performance Spotlight Week",
+      "summary": "Ben Weiss and Sara Hamilton recap essential Android app performance optimisations, from R8 and profiling to measurement and debugging.",
+      "url": "https://android-developers.googleblog.com/2025/11/fully-optimized-wrapping-up-performance.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Leveling Guide for your Performance Journey",
+      "summary": "Alice Yuan maps out a five-stage performance journey for Android teams—from basic field monitoring to full custom performance tracking.",
+      "url": "https://android-developers.googleblog.com/2025/11/leveling-guide-for-your-performance.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Navigation 3 is stable",
+      "summary": "Google marks Navigation 3 v1.0 as stable, delivering a Compose-first back-stack and adaptive layout system.",
+      "url": "https://android-developers.googleblog.com/2025/11/jetpack-navigation-3-is-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Protect your growth with the Play Integrity API",
+      "summary": "Dom Elliott & Eric Lynch show how the Play Integrity API makes it easier to detect threats and recover user trust with integrated remediation.",
+      "url": "https://android-developers.googleblog.com/2025/10/stronger-threat-detection-simpler.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Deeper Performance Considerations",
+      "summary": "Ben Weiss, Breana Tate and Jossi Wolf show how profile-guided optimizations and Compose’s latest features deliver meaningful performance wins in Android apps.",
+      "url": "https://android-developers.googleblog.com/2025/11/deeper-performance-considerations.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Uber is reducing manual logins with the Restore Credentials API",
+      "summary": "Niharika Arora and Thomás Oliveira Horta show how Uber’s integration of Restore Credentials cut millions of manual logins by enabling seamless new-device sign-in.",
+      "url": "https://android-developers.googleblog.com/2025/11/how-uber-is-reducing-manual-logins-by-4.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Configure and troubleshoot R8 Keep Rules",
+      "summary": "Ajesh R Pai and Ben Weiss present best practices for writing and debugging R8 Keep Rules to ensure safe and efficient code shrinking.",
+      "url": "https://android-developers.googleblog.com/2025/11/configure-and-troubleshoot-r8-keep-rules.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gemini 3 is now available for AI assistance in Android Studio",
+      "summary": "Tor Norbye reveals that Gemini 3 Pro is now built into Android Studio Otter, enabling advanced AI agent workflows for Android developers.",
+      "url": "https://android-developers.googleblog.com/2025/11/gemini-3-is-now-available-for-ai.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Reddit used the R8 optimizer for high impact performance improvements",
+      "summary": "Ben Weiss discusses how Reddit’s Android app delivered major performance gains—faster startup, fewer ANRs, smoother UI, and smaller size—by enabling full-mode R8.",
+      "url": "https://android-developers.googleblog.com/2025/11/how-reddit-used-r8-optimizer-for-high.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Use R8 to shrink, optimize, and fast-track your app",
+      "summary": "Ben Weiss details how enabling R8 full mode in AGP 9 unlocks major performance gains for Android apps.",
+      "url": "https://android-developers.googleblog.com/2025/11/use-r8-to-shrink-optimize-and-fast.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Hands-On Feedforward and Backpropagation Exercise",
+      "summary": "Juan Guillermo Gómez Torres provides a step-by-step manual demonstration of feedforward and backpropagation to demystify how neural networks learn.",
+      "url": "https://medium.com/google-developer-experts/exploring-the-fundamentals-of-deep-learning-a-hands-on-feedforward-and-backpropagation-exercise-f1c4dd9b56f5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Develop an on-device RAG system powered by Gemma models",
+      "summary": "Georgios Soloupis shows how to implement an on-device RAG pipeline using Gemma embeddings and Gemma 3 generation entirely on mobile with no server dependency.",
+      "url": "https://medium.com/google-developer-experts/develop-an-on-device-rag-system-powered-by-gemma-models-f7cdb7bca221",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Navigation 3 with Compose Multiplatform",
+      "summary": "John O’Reilly shows how to use Navigation 3 in a Compose Multiplatform project for full back-stack control and adaptive layouts.",
+      "url": "https://johnoreilly.dev/posts/navigation3-cmp/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Register for the JetBrains KMPLevelUp career webinar",
+      "summary": "Registration for our KMPLevelUp career webinar is now open! Get your questions ready for legends like Jake Wharton, Zac Sweers, and other Android experts.",
+      "url": "https://jb.gg/jvi6lr",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TOP 3 Best App Niches in 2025",
+      "summary": "Daniel Atitienei takes a look at 3 app niches",
+      "url": "https://www.youtube.com/watch?v=TGS9FYeeZ5Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "App Performance #AskAndroid",
+      "summary": "The #AskAndroid app performance live Q&A.",
+      "url": "https://www.youtube.com/watch?v=RMnZuoozZ5w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Boost Android app performance with the R8 optimizer",
+      "summary": "Learn why you should enable the R8 optimizer in your app, what it does to improve your Android app's performance, and how to enable the R8 optimizer.",
+      "url": "https://www.youtube.com/watch?v=QqO2jZ-NZko",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Data Connect, Kotlin & SQL: A New Firebase Stack",
+      "summary": "On this Firebase After Hours, dive into Firebase Data Connect, with a special focus on what it means for you: the new type-safe Kotlin SDK.",
+      "url": "https://www.youtube.com/watch?v=EwYT8dIcqkE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to debug and troubleshoot R8 optimizer",
+      "summary": "Learn how to debug and troubleshoot R8, best practices on diagnosing issues, and how to fix them.",
+      "url": "https://www.youtube.com/watch?v=A0I6pNSM14o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Work With Chips In Compose",
+      "summary": "Jov Mit shows how to work with Chips in Compose.",
+      "url": "https://www.youtube.com/watch?v=v97B-kQU3-4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Floating Toolbars In Material3 Expressive",
+      "summary": "Philipp Lackner showcases the different types of floating toolbars that have been added to the M3 expressive update.",
+      "url": "https://www.youtube.com/watch?v=RgXib0TrdoI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "App performance improvements",
+      "summary": "Join Ben and Alice for a dynamic Google I/O session on low-effort, high-impact app optimization.",
+      "url": "https://www.youtube.com/watch?v=xMylnxek5a4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigation 3 library is now STABLE! 🎉",
+      "summary": "A look at the Navigation 3 library, which is now stable.",
+      "url": "https://www.youtube.com/watch?v=j8SZsutnl38",
+      "sponsored": false
+    }
+  ]
+}

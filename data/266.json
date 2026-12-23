@@ -1,0 +1,196 @@
+{
+  "number": 266,
+  "date": "2017-07-16",
+  "href": "/issues/issue-266",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android MVVM 的禪意",
+      "summary": "延續上週的 Okuki 函式庫介紹，Cain Wong 分享如何打造簡潔的架構，也讓開發者保有好心情。",
+      "url": "https://medium.com/@cainwong/zen-android-mvvm-160c26f3203c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 App 遷移至 Clean Architecture",
+      "summary": "Joe Birch 分享如何將一款原本幾乎沒有架構的 App 逐步遷移至 Clean Architecture。",
+      "url": "https://news.realm.io/news/converting-an-app-to-use-clean-architecture/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何製作 Android 小工具",
+      "summary": "介紹 App 開發的文章很多，談小工具開發的卻少見。本文從基礎講起，整理開發小工具時該注意的細節與限制。",
+      "url": "https://tecsynt.com/blog/development/how-to-make-widgets-on-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "告別 Roboguice 3（第 1 篇）",
+      "summary": "Mark Ng 說明為何決定遷離已停止維護的 Roboguice 3 函式庫，也可接著閱讀第 2 篇。",
+      "url": "https://medium.com/@markchristopherng/migrating-off-roboguice-3-part-1-cee0875f6620",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "告別 Roboguice 3（第 2 篇）",
+      "summary": "Mark Ng 延續上一篇，比較多種 DI 框架的實作方式。",
+      "url": "https://medium.com/@markchristopherng/migrating-off-roboguice-3-part-2-c06644d2d1ef",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ShimmerLayout",
+      "summary": "Tamas Vegh 分享開發 ShimmerLayout 函式庫的歷程。本期的程式碼專區也收錄了專案儲存庫。",
+      "url": "https://medium.com/supercharges-mobile-product-guide/shimmerlayout-26978ab53c28",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture Components：認識生命週期（第 3 篇）",
+      "summary": "Rebecca Franks 介紹用來處理 Lifecycle 變化的新類別。",
+      "url": "https://riggaroo.co.za/android-architecture-components-looking-lifecycles-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 2：自訂作用域、Component 相依關係與 Subcomponent",
+      "summary": "Eugene Matsyuk 帶來 Dagger 2 進階教學。",
+      "url": "https://proandroiddev.com/dagger-2-part-ii-custom-scopes-component-dependencies-subcomponents-697c1fa1cfc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Assistant 知識問答遊戲",
+      "summary": "Google 公開了一款 Google Assistant 知識問答遊戲的原始碼，讓你能看到遊戲的設計與運作邏輯，以及它如何運用 Google Assistant 開發平台 Actions on Google。",
+      "url": "https://medium.com/@leonnicholls/google-assistant-trivia-game-742f38cae5de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Architecture Components：LiveData",
+      "summary": "Mark Allison 在這個系列介紹新的 Architecture Components，以及它們能為開發帶來哪些好處。第 2 篇聚焦 LiveData。",
+      "url": "https://blog.stylingandroid.com/architecture-components-livedata/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 WebRTC：P2P 迴路通話",
+      "summary": "點對點視訊通話已流行一段時間，如今各款 App 都內建語音或視訊通話。這個系列用初學者容易理解的方式，探討如何實作這項功能。",
+      "url": "https://vivekc.xyz/peer-to-peer-video-calling-webrtc-for-android-4132fd0ac54",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發中的 Kotlin 委派（第 2 篇）",
+      "summary": "Fabio Collini 分兩篇說明如何在 Kotlin 實作委派模式，這是第 2 篇。",
+      "url": "https://medium.com/@fabioCollini/kotlin-delegates-in-android-development-part-2-2c15c11ff438",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android O：使用 SMS 權杖驗證電話號碼",
+      "summary": "本教學介紹 Android O 新增的 SMS 權杖功能。你會學到如何產生 App 專用權杖，讓裝置首次收到含有該權杖的簡訊時觸發 PendingIntent，藉此驗證電話號碼。",
+      "url": "https://code.tutsplus.com/tutorials/android-o-phone-number-verification-with-sms-token--cms-29141",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 FSM：如何讓 App 模組化？",
+      "summary": "Romain Rochegude 示範如何實作有限狀態機來組織 App 架構。",
+      "url": "https://medium.com/@romain.rochegude/fsm-on-android-how-to-reach-app-modularity-f62d0a0054a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 初階開發者的知識補給（第 I 篇）",
+      "summary": "本文幫助初學者避開常見陷阱，快速上手。即使是資深 Android 開發者，也可能在清單中發現新知。",
+      "url": "https://medium.com/@ffvanderlaan/knowledge-boost-for-junior-android-developers-part-i-b3250fe4b622",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 做不了選擇",
+      "summary": "Benjamin Monjoie 介紹 Kotlin 在處理 lambda 時的一個語言特性，以及它出人意料的表現。",
+      "url": "https://medium.com/@xzan/kotlin-cant-choose-6ef1fe8d5bcd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android O、N 與更早版本的元件生命週期與背景工作",
+      "summary": "Android O 改變了啟動背景工作的方式。其中一項主要差異是，Activity 離開畫面後，沒有常駐通知的 Started Service 就無法繼續在背景執行。本文說明如何在 Android O 正確實作背景工作。",
+      "url": "https://developerlife.com/2017/07/10/android-o-n-and-below-component-lifecycles-and-background-tasks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 ResultReceiver 與 IntentService 通訊",
+      "summary": "Bakhtar Sobat 示範如何用 ResultReceiver 取得 IntentService 的執行結果。IntentService 是服務的基底類別，會依需要處理以 Intent 表示的非同步請求。這是將工作移出主執行緒的常見做法，只是傳遞資料稍嫌繁瑣。",
+      "url": "https://proandroiddev.com/intentservice-and-resultreceiver-70de71e5e40a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 面試題集",
+      "summary": "想拿到理想的 Android 開發職缺，可以參考這份題集。部分題目著重冷門細節，面試時未必得全部答得出來，整體仍值得一讀。",
+      "url": "https://github.com/MindorksOpenSource/android-interview-questions",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "讓數萬名 Android 開發者看見你的職缺",
+      "summary": "在 Android Weekly 刊登職缺，就能觸及全球超過 57000 名 Android 開發者。今天就來刊登徵才訊息。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DropDownView",
+      "summary": "內建動畫的簡易下拉檢視元件。",
+      "url": "https://github.com/AnthonyFermin/DropDownView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxIdler",
+      "summary": "供 Espresso 使用的 IdlingResource，封裝了 RxJava Scheduler。",
+      "url": "https://github.com/square/RxIdler",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "whorlwind",
+      "summary": "以反應式介面封裝 Android 指紋 API，透過指紋驗證處理敏感資料的加密與解密。",
+      "url": "https://github.com/square/whorlwind",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "adbons",
+      "summary": "封裝 Android adb 工具，提供功能更強的 adb。",
+      "url": "https://github.com/dbaelz/adbons",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ShimmerLayout",
+      "summary": "Supercharge 為 Android App 打造的微光閃動效果，記憶體用量低。",
+      "url": "https://github.com/team-supercharge/ShimmerLayout",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "學習 Kotlin：屬性是語言的一級特性",
+      "summary": "在這集迷你 Fragment 中，KG 分享從零開始學 Kotlin 的歷程。",
+      "url": "http://fragmentedpodcast.com/episodes/89/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Android Architecture Components 入門（7 月 20 日）",
+      "summary": "由 Google Developer Experts Rebecca Franks、Alex Koller 和 Dario Mungoi 帶你認識 Google I/O 2017 發表的 Android Architecture Components。",
+      "url": "https://medium.com/@riggaroo/google-developers-africa-experts-on-air-intro-to-android-architecture-components-20-july-3aba471f1c04",
+      "sponsored": false
+    }
+  ]
+}

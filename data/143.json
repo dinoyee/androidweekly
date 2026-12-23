@@ -1,0 +1,133 @@
+{
+  "number": 143,
+  "date": "2015-03-08",
+  "href": "/issues/issue-143",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發的過去、現在與未來",
+      "summary": "Android 的市占率超過 80%，是當前主流的行動作業系統，運行在無數款智慧型手機、平板及其他裝置上。照這麼看，為 Android 寫程式應該很容易。真是如此嗎？",
+      "url": "https://www.infinum.co/the-capsized-eight/articles/the-past-present-and-future-of-android-development",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Androguard 進行逆向工程，第 1 篇",
+      "summary": "本篇介紹如何下載、設定 Androguard，並用它反編譯 APK、進行逆向工程，也預告本系列後續將探討的深入分析。",
+      "url": "http://www.technotalkative.com/part-1-reverse-engineering-using-androguard/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一機多用的 Android 測試裝置",
+      "summary": "許多人升級到 Nexus 5 後，Nexus 4 就被冷落了。Scott Alexander-Bown 示範如何讓它變成測試多個 Android 版本的瑞士刀。",
+      "url": "http://intohand.com/blog/post/nexus-4-multirom-the-ultimate-android-testing-device",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RecyclerView 捲動，第 3 篇",
+      "summary": "Mark Allison 示範如何為大型 View 自行實作平滑捲動。",
+      "url": "https://blog.stylingandroid.com/scrolling-recyclerview-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Android Wear API 製作錶面",
+      "summary": "本教學帶你為搭載 Android Wear 的智慧型手錶製作數位錶面。首篇從基本專案結構開始，示範如何使用 Wear API 做出第一個錶面。",
+      "url": "http://catinean.com/2015/03/07/creating-a-watch-face-with-android-wear-api/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 持續交付",
+      "summary": "本文介紹 BigNerdRanch 團隊如何用 Jenkins 實現 Android 持續交付。",
+      "url": "http://www.bignerdranch.com/blog/continuous-delivery-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "保持呼叫鏈完整：使用 RxJava 的 compose() 運算子",
+      "summary": "本文示範如何透過 Transformer 重複使用 RxJava 運算子。",
+      "url": "http://blog.danlew.net/2015/03/02/dont-break-the-chain/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Android Studio 動態資源管理外掛程式",
+      "summary": "這款新外掛程式會將 SDK 整合到應用程式，讓你即時管理語言資源。管理主控台可掌握使用者翻譯、機器翻譯與專業翻譯資源的建立、發布及使用情形。內建即時翻譯也能讓使用者更快貢獻譯文。",
+      "url": "http://www.transround.com/developer?utm_source=androidweekly&utm_medium=cpc&utm_campaign=androidweekly0308",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "2015 會是 Android 應用程式的解除安裝之年嗎？",
+      "summary": "AppJolt 的 SDK 只需一行程式碼，就能利用自家應用程式的解除安裝流量挽回使用者，減少每日流失，還能交叉推廣其他應用程式與遊戲，免費帶來安裝量。所有 Android 開發者現在都能使用免費版。",
+      "url": "http://www.appjolt.com/product?utm_source=andweekly&utm_medium=newsletter021415&utm_campaign=winback&utm_content=sponsor",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android/C++ 工程師",
+      "summary": "我們正以 RxJava 與 C++14 開發 Android 版 PSPDFKit。這個專案將用於許多應用程式，還有不少具挑戰性的工作待完成。我們的團隊人才濟濟，也享受遠端工作的好處。想接受挑戰，歡迎寄履歷給我們。",
+      "url": "https://pspdfkit.com/jobs/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "觸及超過 21600 位 Android 開發者",
+      "summary": "正在為專案或團隊尋找頂尖 Android 開發者嗎？在本週報刊登職缺，就能觸及全球數千位 Android 開發者！",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Bee",
+      "summary": "Bee 是一款品質保證與偵錯工具，可在任何應用程式中像小工具一樣運作。",
+      "url": "https://github.com/orhanobut/bee",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MaterialLoadingProgressBar",
+      "summary": "MaterialLoadingProgressBar 提供自訂樣式的 ProgressBar，外觀類似 SwipeRefreshLayout 的載入指示器。",
+      "url": "https://github.com/lsjwzh/MaterialLoadingProgressBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SharedPreferenceInspector",
+      "summary": "提供簡單的方式查看及編輯共用偏好設定，方便測試。",
+      "url": "https://github.com/orhanobut/dialogplus",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Caeser",
+      "summary": "Caesar 是一款小型 Java 函式庫，可為同步 bean 建立非同步代理物件。你可以沿用原有服務、bean 或物件的概念，直接呼叫其方法，省去自行撰寫並行程式碼的工作。",
+      "url": "https://github.com/vbauer/caesar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Wasp",
+      "summary": "Wasp 是一套輕巧、功能完整且易用的整合式網路方案。",
+      "url": "https://github.com/orhanobut/wasp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DragSortAdapter",
+      "summary": "這款 RecyclerView 配接器支援拖放排序。作者提醒：「這是進階函式庫，著重彈性與自訂能力，因此整合起來較複雜，無法直接套用。」",
+      "url": "https://github.com/vinc3m1/DragSortAdapter",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play services 7.0：Places 登場！",
+      "summary": "官方部落格介紹 Google Play Services 的大幅改版，包括全新的 Location Settings Dialog 與 Places API、Google Fit 更新、簡化的 App Indexing API 等。",
+      "url": "http://android-developers.blogspot.de/2015/03/google-play-services-70-places-everyone.html?m=1",
+      "sponsored": false
+    }
+  ]
+}

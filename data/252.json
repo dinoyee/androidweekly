@@ -1,0 +1,203 @@
+{
+  "number": 252,
+  "date": "2017-04-09",
+  "href": "/issues/issue-252",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上製作動態漸層背景",
+      "summary": "這篇簡短教學示範如何在 Android 上做出會移動的漸層背景。",
+      "url": "http://thetechnocafe.com/make-a-moving-gradient-background-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者也能用 Kotlin 1.1 的新功能",
+      "summary": "Kotlin 的所有新功能都支援 Java 6，因此 Android 開發者也能使用。Antonio Leiva 示範其中幾項功能，以及它們如何簡化 Android 應用程式開發。",
+      "url": "https://blog.jetbrains.com/kotlin/2017/04/kotlin-1-1-is-also-for-android-developers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "正確測試 Parcelable",
+      "summary": "Dan Lew 分享一個小技巧，說明如何避免 Parcelable 的常見問題，以及如何正確測試 Parcelable。",
+      "url": "http://blog.danlew.net/2017/04/03/proper-parcelable-testing/amp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 RecyclerView 與動態標記互動（第 3 篇）",
+      "summary": "Mariusz Brona 延續 Workcation App 實作系列，介紹如何打造令人印象深刻的轉場動畫。",
+      "url": "https://www.thedroidsonroids.com/blog/workcation-app-part-3-recyclerview-interaction-with-animated-markers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何讓 Android 工具列像果凍般晃動",
+      "summary": "這篇文章展示一個用 Kotlin 製作的工具列動畫。",
+      "url": "https://yalantis.com/blog/toolbar-jelly-animation-kotlin-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我對 Model View Intent（MVI）的看法（第 1 篇）：狀態渲染器",
+      "summary": "Zak Taccardi 示範如何運用 MVI 模式，在 UI 執行緒之外進行自動化 UI 測試，同時保有彈性，讓狀態可預測。",
+      "url": "https://hackernoon.com/model-view-intent-mvi-part-1-state-renderer-187e270db15c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "高效的遠距團隊",
+      "summary": "Danny Preussler 分享與遠距團隊合作的挑戰與收穫。",
+      "url": "http://blog.viacom.tech/2017/04/07/effective-remote-teams/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "物件導向技巧 #2：迪米特法則",
+      "summary": "本文介紹迪米特法則（Law of Demeter）的意義。",
+      "url": "https://hackernoon.com/object-oriented-tricks-2-law-of-demeter-4ecc9becad85",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 Drawable 動畫",
+      "summary": "透過 AnimationDrawable，可以依序顯示一組 Drawable，並指定每個 Drawable 的顯示時間，在 Android 上做出逐格動畫。",
+      "url": "http://www.zoftino.com/drawable-animation-in-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 中使用 JUnit 5",
+      "summary": "Mark Allison 示範如何搭配 JUnit 5 與 Kotlin 撰寫單元測試。",
+      "url": "https://blog.stylingandroid.com/junit-5-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "JRebel For Android 已支援企業使用！",
+      "summary": "你的 Android 開發流程準備好因應企業需求了嗎？這篇 RebelLabs 部落格文章介紹團隊如何打造這個最新、最出色的版本。",
+      "url": "https://zeroturnaround.com/rebellabs/introducing-jrebel-for-android-enterprise/?utm_source=androidweekly&utm_medium=sponsored_post&utm_campaign=jrae",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "【影片課程】用 NativeScript 開發行動應用程式",
+      "summary": "NativeScript 框架讓原生 Android 與 iOS 應用程式更容易開發。使用 JavaScript、CSS 等網頁技術，只需一套程式碼就能打造快速、美觀的跨平台應用程式。2017 年 4 月 30 日前可免費報名。",
+      "url": "http://www.telerik.com/campaigns/building-a-mobile-application-with-nativescript?utm_medium=cpm&utm_source=androidweekly&utm_campaign=nativescript-video-nscourse",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild：為 Android 開發者打造的 CI/CD 平台",
+      "summary": "Slack、Meetup、Firefox 等團隊都信賴 Buddybuild，透過這個持續整合與部署平台穩定地建置、測試及部署行動應用程式。省下架設與維護 CI/CD 系統的時間，就能專心打造使用者喜愛的應用程式。看看數千家公司為何選用 Buddybuild。",
+      "url": "https://www.buddybuild.com/?androidweekly0217",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "用動態效果提升易用性：UX in Motion 宣言",
+      "summary": "Issara Willenskomer 研究使用者介面動態效果超過 15 年，歸納出 12 種能在 UX 專案中運用動態效果提升易用性的時機。",
+      "url": "https://medium.com/@ux_in_motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Material Design 指南更新",
+      "summary": "新版 Material Design 指南收錄了文字欄位的最新設計指引，還有許多其他更新。",
+      "url": "http://goo.gl/QyHs2w",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "設計出讓人感覺更快的體驗",
+      "summary": "效能、轉換率與品牌互動密不可分。效能會形塑顧客對品牌的觀感，也可能影響購買意願。",
+      "url": "https://medium.com/mobify-design-team/designing-for-the-appearance-of-speed-aaabc7f568c2",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Tinder 招募資深 Android 工程師",
+      "summary": "你擅長 Android 開發、喜歡簡潔的程式碼，也想打造數千萬名使用者都看得到的產品嗎？Tinder 正在招募資深 Android 工程師，帶領產品更上一層樓。請由下方應徵。",
+      "url": "https://www.gotinder.com/jobs?gh_jid=264208",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "spruce-android",
+      "summary": "Spruce 是輕量級動畫函式庫，可協調畫面上各個動畫的播放。",
+      "url": "https://github.com/willowtreeapps/spruce-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Traceur",
+      "summary": "提供更清楚的堆疊追蹤資訊，讓 RxJava2 更容易除錯。",
+      "url": "https://github.com/T-Spoon/Traceur",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "scratch",
+      "summary": "清除使用者資料後，在前景重新啟動應用程式，就像從頭開始。",
+      "url": "https://github.com/willowtreeapps/scratch",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "what_the_thing",
+      "summary": "把相機對準物品，就能學會用另一種語言說出它的名稱。這是用 React Native 開發的原生 Android 應用程式。",
+      "url": "https://github.com/vigzmv/what_the_thing",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Things 開發人員預覽版 3",
+      "summary": "Android Things DP3 更新，現在支援 Bluetooth 與 USB 主機模式！",
+      "url": "https://android-developers.googleblog.com/2017/04/android-things-developer-preview-3.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 版本更新",
+      "summary": "Android Studio 2.4 Preview 5 已推出！",
+      "url": "https://androidstudio.googleblog.com/2017/04/android-studio-24-preview-5-is-now.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Realtime Database 提高並行連線數上限",
+      "summary": "Google 已為採用 Flame 和 Blaze 方案的 Firebase Realtime Database 開發者提高並行連線數上限。",
+      "url": "https://firebase.googleblog.com/2017/04/increasing-realtime-database.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon Italy 2017",
+      "summary": "收錄 Droidcon Italy 2017 所有演講的影片。",
+      "url": "https://www.youtube.com/playlist?list=PL4ebO4PmeAi4MgpaaK9Hej0P6ooIhmfms",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Michael Bailey 分享 10 種測試策略",
+      "summary": "這集 Donn 與同為 Android GDE 的 Michael Bailey 討論 10 種測試策略，幫你開始為應用程式做測試，並確保測試環境品質良好。",
+      "url": "http://fragmentedpodcast.com/episodes/78/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Gradle 大幅加快 Android 建置",
+      "summary": "Hans Dockter 和 Xavier Ducrohet 詳談 Gradle 在 Android 建置效能上的最新改進。",
+      "url": "https://www.youtube.com/watch?v=BKRK4SvMtRk&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "全新 Android Things 實作教學",
+      "summary": "這個實作練習會帶你打造氣象站，從 BMP280 感測器讀取環境溫度與氣壓，並在 Rainbow HAT 上直接顯示最新讀值。",
+      "url": "https://codelabs.developers.google.com/codelabs/androidthings-weatherstation/index.html#0",
+      "sponsored": false
+    }
+  ]
+}

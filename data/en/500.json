@@ -1,0 +1,161 @@
+{
+  "number": 500,
+  "date": "2022-01-09",
+  "href": "/issues/issue-500",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "KMPizza",
+      "summary": "Lena Stepanova introduces her series about Kotlin Multiplatform, mobile apps, and pizza.",
+      "url": "https://hlnstepanova.github.io/kmpizza/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Key Metrics to Monitor for Your Next App Release",
+      "summary": "[Join Us Live] Setup, monitor and benchmark key performance metrics for your mobile apps. Instabug experts will share insights on how monitoring Apdex, Crash-free sessions, UI Hangs and other key metrics can enable you to hit your mobile adoption and engagement goals. Register Free.",
+      "url": "https://try.instabug.com/apm-series/key-metrics-to-monitor/?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q122-jan&utm_content=spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Manual CoroutineScopes: how to avoid GlobalScope",
+      "summary": "Bevan Steele makes it a bit clearer how to create and manage your own CoroutineScopes and to avoid GlobalScope whenever possible.",
+      "url": "https://www.rockandnull.com/coroutinescope-vs-globalscope/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Screen templates — using Compose, SwiftUI & KMM",
+      "summary": "In this post, Ian Alexander writes about creating application-specific screen templates for Compose & SwiftUI, which cut down the amount of code needed and make apps far more consistent.",
+      "url": "https://medium.com/mobile-at-octopus-energy/creating-better-mobile-apps-with-screen-templates-using-compose-swiftui-kmm-8dd7ce801c91",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Customizing the Compose Chat SDK with ChatTheme",
+      "summary": "Learn how to customize your app's colors, shapes, and typography using Stream's Compose ChatTheme component.",
+      "url": "https://getstream.io/blog/compose-chat-chattheme/?utm_source=AndroidWeekly&utm_medium=Newsletter_Content_Ad&utm_content=Developer&utm_campaign=AndroidWeekly_Jan2022_ChatTheme",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Detect text overflow in Jetpack Compose",
+      "summary": "Sinan Kozak shares a way to make a smarter composable when the text doesn't fit on the screen and you need to show some details about the rest.",
+      "url": "https://medium.com/@sinankozak/detect-text-overflow-in-jetpack-compose-56c0b83da5a5?source=friends_link&sk=d85751c8bf89530076ca5e76e3a57ee7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tiny things on big screens",
+      "summary": "What if your app doesn't need all that space running on a large device? This article explores how to deal with too much room.",
+      "url": "https://dev.to/tkuenneth/tiny-things-on-big-screens-43ik",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Automatic screenshot testing for all your Compose @Previews",
+      "summary": "Android Studio renders composables with @Preview annotations. What if all of them could be automatically turned into screenshot tests? David Vávra shares a neat technique to do just that.",
+      "url": "https://proandroiddev.com/automatic-screenshot-testing-for-all-your-compose-previews-6add202fecc7?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing Jetpack Compose into an existing project",
+      "summary": "Ziv Kesten examines creating a custom button with Jetpack Compose, including custom animations, and using it in an existing project.",
+      "url": "https://proandroiddev.com/introducing-jetpack-compose-into-an-existing-project-80a29771bd9a?source=collection_archive---------1-----------------------",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Things you should know about Coroutines. Part 4",
+      "summary": "Max Kim continues the series on Kotlin Coroutines, taking a closer look at exception handling.",
+      "url": "https://maxkim.eu/things-every-kotlin-developer-should-know-about-coroutines-part-4-exception-handling",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "WorkManager multi-process for libraries",
+      "summary": "Pierre-Yves Ricau reveals how Leakcanary leverages WorkManager multi-process.",
+      "url": "https://py.hashnode.dev/workmanager-multi-process-for-libraries",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "You’ll team up with four world-class Android engineers and take over full responsibility for our Android app. You’ll work on all parts of the Android app and make outdoor adventures easily accessible to our users.",
+      "url": "https://www.komoot.com/jobs/EBFDAAA6FF/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Strike is looking for a Senior Android Engineer to work across the Android app, creating and maintaining new products, features, and building tools to help scale Strike. We’re looking for a hire that will grow with the company and is excited about Strike’s mission and potential.",
+      "url": "https://strike.me/en/jobs/?gh_jid=4021712004",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software Engineer",
+      "summary": "We are Scruff & Jack'd, two of the world's largest LGBTQ+ dating apps on Android. We are hiring experienced Android developers to help us build the next-generation version of Scruff and Jack’d. We're looking to hire experienced engineers from South America, North America, and Europe.",
+      "url": "https://jobs.smartrecruiters.com/PerryStreetSoftware/743999769227537-remote-android-software-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Konfetti",
+      "summary": "New version: 2.0.0 is now released! Jetpack compose support - improved animations and API",
+      "url": "https://github.com/DanielMartinus/Konfetti",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Premo",
+      "summary": "Premo is a Kotlin Multiplatform library that helps you implement the Presentation Layer and share it on Android, iOS, Desktop and Web. Focus on writing logic instead of solving common and boring UI related issues.",
+      "url": "https://github.com/dmdevgo/Premo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kmpizza-repo",
+      "summary": "This repository accompanies a series of blog posts on the process of building an app with Kotlin Multiplatform",
+      "url": "https://github.com/hlnstepanova/kmpizza-repo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kotlin Multiplatform Wizard",
+      "summary": "A web-based wizard for creating new Kotlin Multiplatform projects.",
+      "url": "https://terrakok.github.io/kmp-web-wizard/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Overcome Imposter Syndrome in Tech",
+      "summary": "What you'll learn from this talk by Rahul Pandey: The impacts of imposter syndrome, seeing it as a growth opportunity, tips on overcoming it, and fostering a friendly environment to help others on your team grow.",
+      "url": "https://www.youtube.com/watch?v=b6JbvYhrgP4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Developing & Publishing a Modern Android App",
+      "summary": "This session by Bhavna Thacker covers various Tools, Technologies, Libraries and App Architecture - recommended by Google for Modern Android Development (MAD) Skills",
+      "url": "https://www.youtube.com/watch?v=grpJuckO1H4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin News December 2021",
+      "summary": "Check out the most interesting developments around Kotlin in December 2021!",
+      "url": "https://www.youtube.com/watch?v=4rj5pYiV8Wc",
+      "sponsored": false
+    }
+  ]
+}

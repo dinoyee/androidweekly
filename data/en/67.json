@@ -1,0 +1,126 @@
+{
+  "number": 67,
+  "date": "2013-09-03",
+  "href": "/issues/issue-67",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "FragmentTransactions & Activity State Loss",
+      "summary": "Alex Lockwood recently published a blog post on FragmentTransactions & Activity State Loss, a subject that has always been a little confusing, at least until now!",
+      "url": "http://www.androiddesignpatterns.com/2013/08/fragment-transaction-commit-state-loss.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What to Expect When Being Featured on Google Play",
+      "summary": "In the beginning of August Hashnote was featured on Google Play in the Play Picks section. Author Ryan Harter describes how it went.",
+      "url": "http://ryanharter.com/blog/2013/08/20/what-to-expect-when-being-featured-on-google-play/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Respecting Audio Focus",
+      "summary": "Kristan Uccello, Google Developer Relations, reminds developers that with multiple apps potentially playing audio it's important to think about how they should interact.",
+      "url": "http://android-developers.blogspot.com/2013/08/respecting-audio-focus.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Read the code: IntentService",
+      "summary": "This article by Android Zeitgeist is about the IntentService class of Android. Extending the IntentService class is the best solution for implementing a background service that is going to process something in a queue-like fashion.",
+      "url": "http://www.androidzeitgeist.com/2013/08/read-code-intentservice.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Gradle - Building Unique Build Variants",
+      "summary": "Brad McManus shares a technique for solving ContentProvider issues when building several app variants via Gradle.",
+      "url": "http://brad-android.blogspot.com/2013/08/android-gradle-building-unique-build.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting Started in Android Game Dev - Part 4",
+      "summary": "This is the fourth part of a libgdx tutorial in which the author creates a 2d platformer prototype modeled after Star Guard.",
+      "url": "http://obviam.net/index.php/getting-started-in-android-game-development-with-libgdx-tutorial-part-4-collision-detection/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Parceler",
+      "summary": "Compared with traditional Serialization, Parcelables take on the order of 10x less time to both serialize and deserialize. Parceler is a code generation library that generates Android Parcelable boilerplate source code quickly and easily.",
+      "url": "https://github.com/johncarl81/parceler",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MonthCalendarWidget",
+      "summary": "Here's a gorgeous responsive Month Calendar app widget for Android 4.1+. by Roman Nurik",
+      "url": "https://github.com/romannurik/Android-MonthCalendarWidget",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Color Pickers",
+      "summary": "Gabriele Mariotti has published a comprehensive list of Color Picker Libraries for Android.",
+      "url": "http://gmariotti.blogspot.de/2013/08/color-pickers-from-google.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "StyledDialogs for Android",
+      "summary": "We covered that library in Issue #64 but it got a major upgrade, so we cover it again: It's a library that makes styling and using dialogs a piece of cake.",
+      "url": "https://github.com/inmite/android-styled-dialogs",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Markdown Viewer plugin for Android Studio",
+      "summary": "Here's a plugin for Android Studio that lets you edit and preview Markdown documents. /via Gabriele Mariotti",
+      "url": "http://plugins.jetbrains.com/plugin?id=5970",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "AppThwack rolls out integrated testing",
+      "summary": "AppThwack rolls out Android app testing with Android Studio and Gradle. It lets you easily run your unit tests on their set of mobile devices direct from Studio or your Gradle build.",
+      "url": "https://plus.google.com/113900368693663829761/posts/6o94jAGCyPh",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio plugin",
+      "summary": "SelectorChapek is an Android Studio plugin that automatically generates drawable selectors from appropriately named Android resources.",
+      "url": "https://github.com/inmite/android-selector-chapek",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Droid Inspector",
+      "summary": "This tool gives you a 3D display of the Views your app, making it easier to find overdraw issues",
+      "url": "http://www.sriramramani.com/droidinspector/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Using Gradle and need to know the dependency string for your favourite library? Check out \"Gradle, please\".",
+      "summary": "Using Gradle and need to know the dependency string for your favourite library? Check out \"Gradle, please\". Just type in the package name and copy and paste the right build entry referencing the package's latest version.",
+      "url": "http://gradleplease.appspot.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Beautiful Design Summer 2013 Highlights",
+      "summary": "Join Nick Butcher, Adam Koch and Roman Nurik as they discuss various elements of Android Design. This week, we'll run through some app design highlights from the 11 apps in the Beautiful Design Summer 2013 collection on Google Play.",
+      "url": "http://www.youtube.com/watch?v=2WsHmjSH2Jo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Dagger Hour",
+      "summary": "Jesse Wilson from Square spend an hour introducing Square's dependency injection framework called Dagger. Interesting bits start",
+      "url": "http://www.youtube.com/watch?v=3mGf6b6JF00&t=5m29s",
+      "sponsored": false
+    }
+  ]
+}

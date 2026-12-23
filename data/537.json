@@ -1,0 +1,203 @@
+{
+  "number": 537,
+  "date": "2022-09-25",
+  "href": "/issues/issue-537",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 鬧鐘觸發教學",
+      "summary": "Denis Buketa 示範如何用 AlarmManager API 在 Android 應用程式中設定鬧鐘，並介紹精確與非精確鬧鐘及其最佳實務。",
+      "url": "https://www.raywenderlich.com/33899169-triggering-alarms-tutorial-for-android-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "找出解決 ANR 的最佳方法",
+      "summary": "想解決拖累 Google Play Store 排名的 ANR 嗎？這本電子書介紹行動開發團隊處理損失最嚴重的 ANR 時，最有效的做法。如果你已看膩 Google Play Console 裡派不上用場的堆疊追蹤紀錄，這本書就是為你而寫。",
+      "url": "https://go.embrace.io/WEB-Put-the-Freeze-on-ANRs-eBook_1Go.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-9-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "共用 Flow 與隱藏協同程式的陷阱",
+      "summary": "Bill Phillips 拆解短短 4 行程式碼，說明其中至少 3 個難懂的協同程式概念。",
+      "url": "https://www.billjings.com/posts/title/sharp-edges-on-shared-flows-and-hidden-coroutines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你該學會的 5 個實用 Kotlin 作用域函式",
+      "summary": "Simon Wirtz 介紹 Kotlin 函式庫中的作用域函式，以及各自適用的情境。",
+      "url": "https://proandroiddev.com/kotlin-and-its-5-powerful-scope-functions-cc7b1c7a5400",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "11 月 10 日 Mobile DevOps Summit：發揮應用程式的影響力",
+      "summary": "Bitrise 主辦的 Mobile DevOps Summit 2022 是一場為期一天的線上研討會，匯集超過 2500 位行動開發從業者與全球企業領袖，探討行動開發團隊特有的挑戰。加入討論，聽聽業界領袖與專家如何協作、建置、測試、發布及監控行動應用程式。",
+      "url": "https://www.mobiledevops.io/summit?utm_source=sponsorship_androidweekly&utm_medium=cpc&utm_campaign=mobile-devops-summit-2022",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 GitHub pull request 中顯示 Android Lint 與 Detekt 警告",
+      "summary": "Yury 示範如何使用 GitHub 的程式碼掃描功能，直接在 GitHub 介面掃描並顯示警告與錯誤，無須使用機器人。",
+      "url": "https://medium.com/bumble-tech/android-lint-and-detekt-warnings-in-github-pull-requests-2880df5d32af",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines 的設計",
+      "summary": "Aleksandar Zekovic 探討協同程式的建立過程。",
+      "url": "https://proandroiddev.com/design-of-kotlin-coroutines-879bd35e0f34",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 AOSP 的 QuickSearchBox 應用程式遷移至 Kotlin",
+      "summary": "這次遷移歷時 6 週，將 QuickSearchBox 中超過 11,000 行 Java 程式碼轉為 Kotlin，示範 Android 開發的最佳實務，並以 Kotlin 優先的方式實作 QuickSearchBox 的功能。",
+      "url": "https://medium.com/androiddevelopers/migrating-the-aosp-quicksearchbox-app-to-kotlin-1264346619ec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "可組合函式",
+      "summary": "Chris Arriola 深入介紹可組合函式，以及如何用它們建構 UI。",
+      "url": "https://medium.com/androiddevelopers/composable-functions-a505ab20b523",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Composition Tracing",
+      "summary": "Ben Trengrove 介紹 Compose Composition Tracing 的首個 alpha 版。這項新功能可在 Android Studio Flamingo 的系統追蹤分析器中顯示 Jetpack Compose 可組合函式。",
+      "url": "https://medium.com/androiddevelopers/jetpack-compose-composition-tracing-9ec2b3aea535",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Accompanist TwoPane",
+      "summary": "Kristen Halper 介紹 Google 的 Accompanist Adaptive 函式庫提供的 TwoPane 版面配置。",
+      "url": "https://devblogs.microsoft.com/surface-duo/jetpack-compose-accompanist-twopane/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "圓角",
+      "summary": "Ryan Harter 探討 Compose UI 繪製圓角矩形時，如何為圓角大小設定合理上限。",
+      "url": "https://ryanharter.com/blog/2022/09/rounded-corners/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 開發 iOS 介面",
+      "summary": "Júlia Jakubcová 與 Tadeas Kriz 說明如何用 Compose 開發 Droidcon 應用程式的 iOS 與 Android 介面。",
+      "url": "https://touchlab.co/compose-ui-for-ios/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼 iOS 工程師應避免這個被過度吹捧的 KMM 技巧",
+      "summary": "Derek Lee 探討 Kotlin Multiplatform Mobile 的 expect/actual 語法，以及它在多平台 Kotlin 開發中的用法。",
+      "url": "https://artandscienceofcoding.com/science/avoid-this-kmm-technique/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "設計模式與架構：Android 開發者學習路線圖，第 4 部分",
+      "summary": "Jaewoong 介紹 Android 的設計模式、架構與重要解決方案，回顧它們在 Android 發展歷程中的演變。",
+      "url": "https://getstream.io/blog/design-patterns-and-architecture-the-android-developer-roadmap-part-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 80k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（瑞典或遠端）",
+      "summary": "Flightradar24 每天有超過 300 萬名使用者，是全球最受歡迎的航班追蹤服務。加入我們精簡的 Android 團隊，你將參與應用程式各部分的開發，對產品有很大的影響力。我們重視程式碼品質，致力於打造最好的產品，也期待你有同樣的追求。",
+      "url": "https://careers.flightradar24.com/jobs/1961422-senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（美國賓州 Fort Washington，遠端）",
+      "summary": "Chariot Solutions 是一家位於美國賓州費城的顧問公司，致力於建立產品公司的文化。我們積極爭取與全球頂尖企業合作的精彩專案，也協助員工兼顧工作與生活。",
+      "url": "https://apply.workable.com/chariot-solutions/j/303CCCC08B/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（紐西蘭、澳洲及亞太地區，遠端）",
+      "summary": "MEGA 正在招募深入了解 SOLID 原則、單元測試及重構的資深 Android 工程師，加入全球團隊。",
+      "url": "https://careers.mega.nz/jobs/1361789-senior-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "申請 Google Play 在拉丁美洲推出的 $2M Indie Games Fund",
+      "summary": "Google 在拉丁美洲推出 Indie Games Fund，除提供實務支援，也將發放總額 200 萬美元、無須出讓股權的現金獎助。",
+      "url": "https://android-developers.googleblog.com/2022/09/apply-for-support-from-google-play-2m-indie-games-fund-in-latin-america.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "這個 Flow 用法會讓程式碼出錯",
+      "summary": "Philipp Lackner 探討一個 Flow 使用錯誤，說明它如何讓使用 StateFlow 與反應式程式設計的程式碼出現錯誤。",
+      "url": "https://www.youtube.com/watch?v=NW03ZAQcTuY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用可組合函式減少程式碼",
+      "summary": "本集 MAD Skills 的 Compose 基礎課程由 Chris Arriola 介紹構成 Compose 的基本單位：可組合函式。",
+      "url": "https://www.youtube.com/watch?v=fFLBCgoHHys",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 App Check 保護應用程式",
+      "summary": "了解什麼是 App Check，以及如何用它保護應用程式的後端。",
+      "url": "https://www.youtube.com/watch?v=TzLON3oVGE0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何用 Glance 建立 Android 小工具",
+      "summary": "Google 的 Marcel Pinto 示範如何用 Glance 建立 Android 小工具。",
+      "url": "https://www.youtube.com/watch?v=3lFwYWUJQtg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 第 189 集：視訊會議",
+      "summary": "Tor 與 Chet 訪問 Android Media 團隊的 Marc Bächinger、Toni Heidenreich 和 Andrew Lewis，三人負責開發影片技術及 ExoPlayer 等 API。",
+      "url": "https://adbackstage.libsyn.com/episode-189-video-conference",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 逐步整合 Machine Learning Kit（MLKit）",
+      "summary": "Charfaoui Younes 示範如何整合並實作 ML Kit 的文字辨識功能，搭配 CameraX 辨識文字。",
+      "url": "https://www.youtube.com/watch?v=0F9v_TpYUxY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio 的 App Quality Insights 視窗",
+      "summary": "快速認識 Android Studio 新增的 App Quality Insights 視窗。",
+      "url": "https://www.youtube.com/watch?v=lYBeOQWKEYI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 實作入門：CameraX",
+      "summary": "Charfaoui Younes 示範如何在新的 Android Studio 專案中實作 CameraX API。",
+      "url": "https://www.youtube.com/watch?v=Z8DPjPr3UZ0",
+      "sponsored": false
+    }
+  ]
+}

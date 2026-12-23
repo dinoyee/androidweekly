@@ -1,0 +1,189 @@
+{
+  "number": 385,
+  "date": "2019-10-27",
+  "href": "/issues/issue-385",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Scoped Storage 處理檔案",
+      "summary": "Scoped Storage 大幅改變 Android App 處理檔案的方式。Fernando García Álvarez 示範如何透過 Storage Access Framework 選取檔案或資料夾，並以 MediaStore 處理媒體檔案。",
+      "url": "https://proandroiddev.com/working-with-scoped-storage-8a7e7cafea3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的依賴注入",
+      "summary": "依賴注入（DI）是程式設計中常見的技術，也很適合 Android 開發。Google 現已提供使用 Dagger 實作 DI 的文件與指引。",
+      "url": "https://developer.android.com/training/dependency-injection",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Bitrise 加快 Android App 建置與維運",
+      "summary": "從 Android 專用方案到完整的跨平台支援，Bitrise 將開發流程整合到單一易用的服務。無論使用 Kotlin、React Native 或其他框架，都能用 Bitrise 簡化開發。立即註冊免費試用！",
+      "url": "https://www.bitrise.io/features/android-features/?utm_source=newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweekly27102019",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose：Button",
+      "summary": "Joe Birch 在這個系列逐一深入介紹 Jetpack Compose 元件，探討如何在 App 中運用它們。",
+      "url": "https://joebirch.co/2019/10/24/exploring-jetpack-compose-button/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Fragment 有哪些新功能？",
+      "summary": "Amr Yousef 介紹最新版 androidx.fragments 函式庫新增的幾項功能。",
+      "url": "https://www.amryousef.me/new-in-androidx-fragment",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Context 設定 View 主題",
+      "summary": "Jorge Castillo 說明如何在程式碼中，透過載入 View 時使用的 Context 為 View 套用主題。",
+      "url": "https://jorgecastillo.dev/theming-your-custom-views-through-the-context",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons：Plus / X",
+      "summary": "Mark Allison 介紹 useanimations.com 的「Actions」分類中名為 Plus/X 的圖示，示範如何用動畫讓圖示在 + 與 X 之間變形。",
+      "url": "https://blog.stylingandroid.com/animated-icons-plus-x/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼 MVP 在 Android 開發上已經過時？",
+      "summary": "Jintin 分享使用 MVP 2 年後的觀點，說明自己為何從 MVP 轉向 MVVM。",
+      "url": "https://proandroiddev.com/why-mvp-is-outdated-in-android-187083eeb4e6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scoped Storage 系列：SAF 基礎",
+      "summary": "Android 10 大幅限制透過檔案系統 API 存取外部儲存空間。Mark Murphy 從這篇文章開始，介紹如何使用 Storage Access Framework（SAF）。",
+      "url": "https://commonsware.com/blog/2019/10/19/scoped-storage-stories-saf-basics.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "何時該寫程式碼註解？",
+      "summary": "Donn Felker 分享幾個簡單的原則，幫你判斷何時適合為程式碼加上註解。",
+      "url": "https://www.donnfelker.com/code-comments/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android App 中使用 Dagger",
+      "summary": "這個程式碼實作課程說明依賴注入（DI）如何幫你打造穩健、易於擴充且能因應大型專案需求的 App。你將使用 Dagger 進行 DI，管理依賴關係。",
+      "url": "https://codelabs.developers.google.com/codelabs/android-dagger/#0",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "企業級 Android 工程師",
+      "summary": "Symphony 在法國 Sophia Antipolis 招募積極主動、工作有效率且重視團隊合作的資深軟體工程師，加入行動工程團隊，共同開發與維護公司的核心產品：供企業使用的安全協作工具。",
+      "url": "https://symphony.com/company/apply/?gh_jid=1723213&gh_src=a225768f1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "WillowTree 招募希望在團隊合作中精進技術、打造高品質產品的 Android 開發者。我們重視認同軟體工程最佳實務、樂於協助隊友的人才。",
+      "url": "https://grnh.se/1b34a1cc2",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（遠端）",
+      "summary": "加入歐洲最成功的單車與健行 App 團隊，改變人們探索世界的方式！",
+      "url": "https://www.komoot.com/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SmoothBottomBar",
+      "summary": "輕量的 Android Material 底部導覽列函式庫。",
+      "url": "https://github.com/ibrahimsn98/SmoothBottomBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "certificate-transparency-android",
+      "summary": "隨著憑證釘選逐漸退燒，接下來可以怎麼做？憑證透明度是新選擇，這個專案為 Android 和 Java 提供支援。",
+      "url": "https://github.com/babylonhealth/certificate-transparency-android",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用裝置端機器學習實現你的創意",
+      "summary": "Google 再度舉辦 Android Developer Challenge，邀請你運用新興技術打造全新的 Android 體驗，啟發其他開發者。",
+      "url": "https://android-developers.googleblog.com/2019/10/android-developer-challenge.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 更新進展：再談 Project Treble",
+      "summary": "Google 分享 Project Treble 的最新進展。這項計畫旨在協助製造商更快將裝置更新至新版 Android。",
+      "url": "https://android-developers.googleblog.com/2019/10/all-about-updates-more-treble.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用現代方式開發 Android App",
+      "summary": "Google 的 Android 團隊帶你快速了解現代 Android 開發，以及開發者體驗的未來方向。",
+      "url": "https://android-developers.googleblog.com/2019/10/android-dev-summit-2019-keynote.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "大螢幕上的高度使用者參與",
+      "summary": "近期推出的 Chromebook 大多已支援 Android，Google 正鼓勵開發者支援更大的螢幕尺寸。",
+      "url": "https://android-developers.googleblog.com/2019/10/high-engagement-larger-screens-how.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Package Search EAP 登場",
+      "summary": "JetBrains 發表適用於 IntelliJ IDEA/Android Studio 的新外掛程式，讓你更容易搜尋與管理 JVM 專案的依賴項目。",
+      "url": "https://blog.jetbrains.com/idea/2019/10/introducing-package-search-eap/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Emulator Hypervisor Driver for AMD Processors",
+      "summary": "現在可透過 Canary 管道的 SDK Manager 下載 Android Emulator Hypervisor Driver for AMD Processors。",
+      "url": "https://androidstudio.googleblog.com/2019/10/android-emulator-hypervisor-driver-for.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 推出 Advanced Android with Kotlin 課程",
+      "summary": "Udacity 與 Google 今天在 Android Developer Summit 推出免費 Android 課程 Advanced Android with Kotlin。",
+      "url": "https://blog.udacity.com/2019/10/advanced-android-with-kotlin-by-google.html?utm_source=Twitter&utm_medium=social&utm_content=blog&utm_campaign=advanced-android-with-kotlin-by-google",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dev Summit 2019",
+      "summary": "收錄 Android Dev Summit 2019 所有場次的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc_xXXubDti2eRnIKU0p7wHd",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon London 2019",
+      "summary": "droidcon London 2019 全部演講的影片。",
+      "url": "https://skillsmatter.com/conferences/11785-droidcon-london-2019#skillscasts",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "number": 250,
+  "date": "2017-03-26",
+  "href": "/issues/issue-250",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "O-h yeah! What we look forward to in Android O",
+      "summary": "The team at Novoda poured over the Android O documentation to find out what new feature tickles their fancies the most.",
+      "url": "https://www.novoda.com/blog/o-h-yeah-what-we-look-forward-to-in-android-o/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "JUnit 5: Dynamic Tests",
+      "summary": "Mark Allison continues his series on JUnit 5, showing how to further simplify things and reduce boilerplate.",
+      "url": "https://blog.stylingandroid.com/junit-5-dynamic-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Flying Solo with Android Development",
+      "summary": "Are you a solo dev? Here are some tips on how to avoid isolation and stay connected with community.",
+      "url": "https://hackernoon.com/flying-solo-with-android-development-c52d911b62bf#.bdab0pxgy",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ok Google, Charge $2 for Coffee",
+      "summary": "This post shows how to use Google Home to activate the Square Contactless Reader and take a real Apple Pay transaction backed by a Square Cash virtual card.",
+      "url": "https://medium.com/square-corner-blog/ok-google-charge-2-dollars-for-coffee-4d7fdbacd6ef#.gcc2t67r2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introduction to SpringAnimation with examples",
+      "summary": "Dynamic-animation is a new module introduced in revision 25.3.0 of the Android Support Library. It provides a small set of classes for making realistic physics-based view animations.",
+      "url": "https://www.thedroidsonroids.com/blog/android/springanimation-examples/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rewriting Uber Engineering’s Rider App with Deep Scope Hierarchies",
+      "summary": "Uber rewrote their rider apps and subdivided the app into a deep hierarchy of dependency injection scopes to allow more features to be written without knowledge of one another.",
+      "url": "https://eng.uber.com/deep-scope-hierarchies/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reducing networking footprint with OkHttp, Etags & If-Modified-Since",
+      "summary": "You have many options to reduce networking usage of your Android app. Low-hanging fruit is the use of If-Modified-Since or Etags headers. It’s already included in OkHttp3, you will just have to enable it.",
+      "url": "https://android.jlelse.eu/reducing-your-networking-footprint-with-okhttp-etags-and-if-modified-since-b598b8dd81a1#.q7tyqszec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "It’s time to kiss goodbye to your implicit BroadcastReceivers",
+      "summary": "If you want to target Android O and its shiny new features AND you have registered implicit BroadcastReceivers in your AndroidManifest, read this article.",
+      "url": "https://medium.com/@iiro.krankka/its-time-to-kiss-goodbye-to-your-implicit-broadcastreceivers-eefafd9f4f8a#.67j4153n6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Random Musings on the O Developer Preview 1",
+      "summary": "Each time Google releases a new developer preview, Mark Murphy rummages through the API differences report and the high-level overviews, to see if there are things that warrant more attention from developers.",
+      "url": "https://commonsware.com/blog/2017/03/22/random-musings-o-developer-preview-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Writing Concise Code with Kotlin and RxJava",
+      "summary": "Ribeira dos Caldeirões shows how using RxJava with Kotlin can be far more concise and readable than with Java.",
+      "url": "https://pspdfkit.com/blog/2017/writing-concise-code-with-kotlin-and-rxjava/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Nevercode - Continuous Integration for Mobile Pros",
+      "summary": "Save time and build Android apps with just a few clicks. Automate UI, Unit & Instrumentation tests for every commit and distribute to Slack, HockeyApp, TestFairy or Google Play. Trusted by Sainsbury's, Toyota and Pearson. Get started for free.",
+      "url": "https://nevercode.io/?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-250",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Deliver in-app customer service with Zendesk",
+      "summary": "Special offer for Android Weekly readers: save $177 with coupon \"DEV238\". With Zendesk's Mobile SDK, you can join Rovio Games and Swiftkey in bringing rich, native, in-app support to your app quickly and easily. Try it out today.",
+      "url": "https://www.zendesk.com/in-app-customer-service/?utm_medium=email&utm_source=Android_Weekly_Issue_238&utm_campaign=Android%2BWeekly",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer @ Scalable Capital",
+      "summary": "Scalable Capital is a FinTech Start Up with offices in Munich and London and a strong focus on technology and quantitative analysis. We aim to revolutionize investment management and are looking for talented new team members! Join us as an Android Engineer and own the complete App life cycle.",
+      "url": "https://de.scalable.capital/careers/positions/android-engineering-Oct16",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Development Engineer – Mobile",
+      "summary": "If you love music, solving challenging software problems, and doing things the right way every time, we’d like to talk to you. When you join one of our teams, you will be responsible for improving the Sonos applications to seamlessly play what listeners want to hear where they want to hear it.",
+      "url": "https://careers.sonos.com/jobs/JobDetail/Software-Development-Engineer-Mobile/4354",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer @ Clue",
+      "summary": "Want to apply your Android Development skills to empower millions of users and help us scale the role of Technology in female health? Join us at Clue, the world’s fastest growing period tracking and fertility app. We are a 45-person, VC-­backed startup based in Berlin.",
+      "url": "https://clue.workable.com/jobs/26729",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Fakeit",
+      "summary": "The Kotlin fake data generator library!",
+      "url": "https://github.com/moove-it/fakeit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Cicerone",
+      "summary": "Cicerone is a lightweight library that makes the navigation in an Android app easy.",
+      "url": "https://github.com/terrakok/Cicerone",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "data-binding-validator",
+      "summary": "Android fields validation library based on data binding adapters",
+      "url": "https://github.com/Ilhasoft/data-binding-validator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LabCoat",
+      "summary": "GitLab client for Android",
+      "url": "https://github.com/Commit451/LabCoat",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "O-MG, the Developer Preview of Android O is here!",
+      "summary": "Google shares the first developer preview of the next version of the OS: Android O.",
+      "url": "https://android-developers.googleblog.com/2017/03/first-preview-of-android-o.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio meets Slack",
+      "summary": "Share android apk with tester and stake holders on a single click",
+      "url": "https://instapk.com/",
+      "sponsored": false
+    }
+  ]
+}

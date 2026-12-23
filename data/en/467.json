@@ -1,0 +1,266 @@
+{
+  "number": 467,
+  "date": "2021-05-23",
+  "href": "/issues/issue-467",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose: Styles and Themes (Part II)",
+      "summary": "In this second part of the series, Waseef Akhtar looks at how styles and themes work in Compose, taking the app from Part I and giving it the final look that we want to achieve.",
+      "url": "https://www.waseefakhtar.com/android/jetpack-compose-styles-and-themes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "tru.ID SubscriberCheck: A New SMS 2FA Alternative",
+      "summary": "Learn how to embed tru.ID SubscriberCheck into your application as a simpler, stronger alternative to SMS 2FA. You'll verify a mobile number and check for SIM swap fraud at the same time.",
+      "url": "https://developer.tru.id/tutorials/android-sim-card-mobile-auth?utm_source=android_weekly&utm_medium=newsletter&utm_campaign=20210523",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring the Material Navigation Rail",
+      "summary": "In this post, Joe Birch shares his learnings about the new Material Navigation Rail so that you can understand how you can use this in your own apps.",
+      "url": "https://joebirch.co/android/exploring-the-material-navigation-rail/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Prioritize user complaints on Google Play Store",
+      "summary": "Know the impact of every issue across your users and business. With unsampled access to 100% of sessions, your mobile team can look up any complaint, understand what really happened, and see the impact on revenue and retention. Watch this webinar and see the power of actionable data from Embrace!",
+      "url": "https://go.embrace.io/WBNR-The-Fastest-Way-to-Prioritize-Across-User-Complaints-on-Mobile_1Get.html?utm_source=android-weekly-newsletter&utm_medium=webinar",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating from LiveData to Kotlin’s Flow",
+      "summary": "In this post by Jose Alcérreca, you’ll learn how to expose Flows to a view, how to collect them, and how to fine-tune to fit specific needs.",
+      "url": "https://medium.com/androiddevelopers/migrating-from-livedata-to-kotlins-flow-379292f419fb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Guide to Visual Testing in Mobile",
+      "summary": "When 1 in 4 applications are abandoned upon first use, don’t let a visual blocker be the reason users flock to your competitor’s app. Use this guide to learn about the paramount role of visual testing in driving the adoption of your mobile applications.",
+      "url": "https://info.kobiton.com/eguide-mobile-visual-testing?utm_campaign=android-weekly-may-21&utm_source=android-weekly&utm_medium=email&utm_content=visual-testing-eguide",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Random Musings on the Android 12 Beta 1",
+      "summary": "Each time Google releases a follow-on developer preview, Mark Murphy rummages through the incremental API differences report, the release notes, and even the release blog post, to see if there are things that warrant more attention from developers.",
+      "url": "https://commonsware.com/blog/2021/05/19/random-musings-android-12-beta-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "5 Exercises to Prepare Your App for Large Screens",
+      "summary": "What to prioritize when building a responsive experience!",
+      "url": "https://material.io/blog/5-steps-large-screen-apps",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Google’s MLKit and CameraX for Barcode Scanning",
+      "summary": "An in-depth article by Bea Kutis for implementing barcode scanning in your app using MLKit and CameraX.",
+      "url": "https://beakutis.medium.com/using-googles-mlkit-and-camerax-for-lightweight-barcode-scanning-bb2038164cdc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Leak investigation: Rx disposal race in SQLDelight",
+      "summary": "In this blog Py looks into how an easy mistake when using RxJava's Observable.create() can lead to subtle leaks.",
+      "url": "https://dev.to/pyricau/leak-investigation-rx-disposal-race-in-sqldelight-3n06",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Foldables at Google I/O",
+      "summary": "Cesar considers all the announcements at Google I/O pertaining to enhancing apps for dual-screens and supporting larger screens.",
+      "url": "https://devblogs.microsoft.com/surface-duo/google-io-2021-foldables/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle: Version Catalogs",
+      "summary": "Mark Allison examines an experimental feature in the newly release Gradle V7.0 called version catalogs. These can make life easier when we need to maintain consistent dependency versions in multi-module projects.",
+      "url": "https://blog.stylingandroid.com/gradle-version-catalogs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Writing Kotlin Parcelize compiler plugin for iOS",
+      "summary": "Arkadii Ivanov describes his experience writing a Kotlin compiler plugin, where the primary goal was to create a Kotlin compiler plugin for iOS (Kotlin/Native) similar to Android’s kotlin-parcelize.",
+      "url": "https://medium.com/bumble-tech/writing-kotlin-parcelize-compiler-plugin-for-ios-678d81eed27e",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "We’re looking for enthusiastic, product-focused Android developers to join our growing mobile engineering team at M&S and contribute to our Play Store chart topping Android application that’s used by over a million of our loyal customers every month.",
+      "url": "https://jobs.marksandspencer.com/job/paddington/android-developer/1729/18577677/?utm_source=androidweekly.net&utm_medium=job_posting&utm_campaign=head_office&utm_term=uk-london&utm_content=na&ss=paid&dclid=CPfnrMO54PACFZXjuwgdWgAIBg",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (Developer)",
+      "summary": "If you’re looking to build on a highly-rated product with 25+ million users and millions of Play Store installs, TeamSnap is the place for you! We’ve been remote since before remote was cool. You’ll work on a team with big ideas, tiny egos, and a love of sharing party parrot emojis in Slack.",
+      "url": "https://jobs.lever.co/teamsnap/950a04d2-40cb-4814-85b6-523524349afd?lever-origin=applied&lever-source%5B%5D=Android%20Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Lead Developer Kotlin",
+      "summary": "BAM is looking for a lead developer Kotlin to take part in its growth (+500% since 2015). Your goal is going to help our clients tackle their business problems thanks to mobile apps by using the lastest technologies.",
+      "url": "https://www.welcometothejungle.com/fr/companies/bam/jobs/tech-lead-react-kotlin_paris",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "iosched",
+      "summary": "Even in 2021, the iosched team has continued adding several architecture improvements to its codebase and includes an experimental port of some screens to Jetpack Compose.",
+      "url": "https://github.com/google/iosched",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RoundedProgressBar",
+      "summary": "A customizable, animated progress bar that features rounded corners. This Android library is designed to look great and be simple to use",
+      "url": "https://github.com/MackHartley/RoundedProgressBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ConditionWatcher",
+      "summary": "Android tool which helps to synchronize application behaviors with test thread in automation tests.",
+      "url": "https://github.com/AzimoLabs/ConditionWatcher",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Chamber",
+      "summary": "A lightweight Android lifecycle-aware and thread-safe pipeline for communicating between components with custom scopes.",
+      "url": "https://github.com/skydoves/chamber",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Poko",
+      "summary": "A Kotlin compiler plugin for applying generating equals, hashCode, and toString for plain old Kotlin objects in public APIs. It generates fewer functions than using Kotlin data classes.",
+      "url": "https://github.com/drewhamilton/Poko",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new in Android 12 Beta",
+      "summary": "At Google I/O, they've unveiled the first Beta of Android 12, one of the most ambitious releases ever.",
+      "url": "https://android-developers.googleblog.com/2021/05/whats-new-in-android-12-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new in Jetpack",
+      "summary": "Here’s a round-up of the latest updates in Jetpack - an extended version of the What’s new in Jetpack talk!",
+      "url": "https://android-developers.googleblog.com/2021/05/whats-new-in-jetpack.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new with Wear",
+      "summary": "Google announces their biggest update yet to the Wear platform, with new features, APIs and tools to help developers create beautiful, high quality wearable experiences.",
+      "url": "https://android-developers.googleblog.com/2021/05/wear-os-at-io.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new in foldables, tablets, and large screens",
+      "summary": "Users are seeing more value in larger screens, and the benefits of doing more with a single device. Apps designed for large screen devices increase those benefits even further.",
+      "url": "https://android-developers.googleblog.com/2021/05/whats-new-in-foldables-tablets-and.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new in Android Privacy",
+      "summary": "Privacy is core to Android’s product principles. Android 12 continues to expand on this existing foundation by making the platform even more private.",
+      "url": "https://android-developers.googleblog.com/2021/05/android-security-and-privacy-recap.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new with Android for Cars",
+      "summary": "Google is seeing strong momentum across their in-car experiences, Android Auto and Android Automotive OS, and they share the latest updates.",
+      "url": "https://android-developers.googleblog.com/2021/05/whats-new-with-android-for-cars.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new in Android TV (and Google TV!)",
+      "summary": "Google announced several new tools and helpful features to make developing for Android TV OS easier and enable you to create engaging experiences for your users.",
+      "url": "https://android-developers.googleblog.com/2021/05/whats-new-in-android-tv-and-google-tv.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new for Android developers at Google I/O",
+      "summary": "Google covered a few ways that they’re trying to help developers, whether it be through Android 12 - one of the biggest design changes ever, Jetpack, Jetpack Compose, Android Studio, and Kotlin to help you build beautiful high-quality apps.",
+      "url": "https://android-developers.googleblog.com/2021/05/whats-new-for-android-developers-at.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Unveiling Material You",
+      "summary": "Google unveiled Material You, a radical new way to think about design. Material You will transform design for Android, for Google, and for the entire tech industry. Over",
+      "url": "https://material.io/blog/announcing-material-you",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What’s new from Firebase at Google I/O 2021",
+      "summary": "The Firebase team has unveiled updates to the platform that will help you accelerate app development, run your app more effectively, and optimize your user experience so you can grow your business.",
+      "url": "https://firebase.googleblog.com/2021/05/whats-new-from-firebase-at-google-io.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing the Compose Material Catalog",
+      "summary": "The Material Design team announces a new canonical reference of Material Design components, theming, dark theme, and how to implement these features in Jetpack Compose: the Compose Material Catalog",
+      "url": "https://material.io/blog/jetpack-compose-catalog",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The top Google Play updates from I/O ‘21",
+      "summary": "Google announced many great new features, tools, and updates to help you make the most of Google Play. Here's a quick overview of the new capabilities that will help take your business even further, from driving more installs to growing your engagement and revenue.",
+      "url": "https://android-developers.googleblog.com/2021/05/whats-new-in-google-play-2021.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Unveiling Material You",
+      "summary": "Google unveiled “Material You”, a radical new way to think about design.",
+      "url": "https://material.io/blog/announcing-material-you",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Coroutines 1.5",
+      "summary": "Kotlin Coroutines 1.5.0 is out! Here’s what the new version brings: GlobalScope Marked as Delicate, Refined Channels API, and More!",
+      "url": "https://blog.jetbrains.com/kotlin/2021/05/kotlin-coroutines-1-5-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android & Play at Google I/O 2021",
+      "summary": "Over the three days of Google I/O 2021, developers and enthusiasts from around the world came together to share the latest in Android & Play, dive deeper into all things Google, and share feedback and skills through workshops, AMAs, and demos. Watch all the Android & Play Keynotes, Sessions, workshops, AMAs, and more.",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc8dQ8oYOANI4qto-0jj9CQ_",
+      "sponsored": false
+    }
+  ]
+}

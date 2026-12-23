@@ -1,0 +1,224 @@
+{
+  "number": 308,
+  "date": "2018-05-06",
+  "href": "/issues/issue-308",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Custom Alert Dialogs + Kotlin extension functions",
+      "summary": "Mohammed Audhil found an elegant way to write a re-usable Alert Dialog class in Kotlin to be used across an app.",
+      "url": "https://android.jlelse.eu/android-custom-alert-dialogs-kotlin-extension-functions-kotlin-higher-order-functions-life-682305c5322e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SQLite/SQLDelight loves Kotlin Multiplatform",
+      "summary": "Kevin Galligan is working on writing cross-platform apps using Kotlin Multiplatform. There are a lot of pieces missing, but he's now added some of this to help complete this great goal.",
+      "url": "https://touchlab.co/sqlite-sqldelight-%E2%9D%A4%EF%B8%8F-kotlin-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Image Decoder – Post Processing and Masks",
+      "summary": "This article concludes Mark Allison's look at the new ImageDecoder, with some post-processing features. Not only is it a really clean API, but it is also hugely powerful and provides a framework for creating some really interesting effects.",
+      "url": "https://blog.stylingandroid.com/image-decoder-post-processing-and-masks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile Continuous Integration and Delivery for you",
+      "summary": "Bitrise automates build, test and deployment for Fox, InVision, Grindr, PagerDuty and the community of 40K+ developers. Craft powerful workflows with 170+ integrations and run the same config locally with our CLI. Sign up to Bitrise and deploy your Android app in minutes.",
+      "url": "https://www.bitrise.io/?utm_source=android_weekly&utm_medium=newsletter&utm_campaign=w18",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Create a DSL in Kotlin",
+      "summary": "Kotlin as a programming language provides some very powerful features, which allow the creation of custom internal Domain Specific Languages (DSL). Simon Wirtz shows how to create a DSL in Kotlin by introducing a library that offers a DSL as its API.",
+      "url": "https://kotlinexpertise.com/create-dsl-with-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Even smarter async with coroutine actors",
+      "summary": "Erik Hellman previous examples don’t suit the cases where there is a continuous stream of events, like click listeners and other continuous event sources. In this post, he describes how to use an actor in coroutines to solve this.",
+      "url": "https://hellsoft.se/even-smarter-async-with-coroutine-actors-6d35d8f5c8f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nanoscope: An Extremely Accurate Method Tracing Tool for Android",
+      "summary": "The Uber team released Nanoscope: an extremely accurate method tracing tool for Android.",
+      "url": "https://eng.uber.com/nanoscope/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting started with Google ARCore on Android",
+      "summary": "Google’s ARCore platform can create virtual objects, blending them with the real world through your device’s camera. Follow along as the Novoda team explores some key ARCore concepts and delve into creating an augmented reality app from scratch.",
+      "url": "https://blog.novoda.com/getting-started-with-google-arcore-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava to Kotlin coroutines",
+      "summary": "This post is a summary of how Chris Banes refactored an app which uses RxJava pretty heavily, to one which uses Kotlin coroutines too. Specifically, he talks about switching out Single/Maybe/Completable sources to coroutines.",
+      "url": "https://medium.com/@chrisbanes/rxjava-to-kotlin-coroutines-1204c896a700",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Immerse Yourself in the Android Developer Community",
+      "summary": "Tyler McCraw shares a great set of resources to help you get immersed in the greater Android community.",
+      "url": "https://medium.com/@w3bshark/immerse-yourself-in-the-android-developer-community-a15bb299ee1f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Android’s ActionMode",
+      "summary": "For contextual menus, the documentation stipulates that using Android’s ActionMode is the “preferred technique for displaying contextual actions”. Nick Rout shows how to make use of this mode.",
+      "url": "https://medium.com/over-engineering/using-androids-actionmode-e903181f2ee3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Best Practices for Enabling ProGuard",
+      "summary": "Most of these tips by Jeb Ware are focused on the fact that obfuscation can expose problems that are only seen at runtime, and then only when a specific code path is executed. This means that most of these rules are focused on making sure you’re likely to discover those problems.",
+      "url": "https://jebware.com/blog/?p=517",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unidirectional data flow on Android: The blog post (part 2).",
+      "summary": "In part 2, Cesar Valiente is going to show some code, and going to go through each component showing code snippets of their structure and main responsibilities.",
+      "url": "https://proandroiddev.com/unidirectional-data-flow-on-android-the-blog-post-part-2-b8cfedb1265a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Resources for Firebase Developers",
+      "summary": "In this article, Kaan Mamikoglu shares some resources that will let you get started with Firebase, dig deeper, ask questions or stay up-to-date.",
+      "url": "https://medium.com/@iamkaan/resources-for-firebase-developers-a29cd3d41a93",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines — Handling concurrency like a pro with Retrofit 2",
+      "summary": "Kotlin coroutines is a way of doing things asynchronously in a sequential manner. Creating coroutines is cheap vs creating threads. Veeresh Charantimath shows how they work.",
+      "url": "https://medium.com/@veeresh.charantimath8/kotlin-coroutines-handling-concurrency-like-a-pro-retrofit2-coroutines-31cd0611fd91",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Custom Light Drawing in an Android Smart Home app",
+      "summary": "Gabor Novak shares a cool technique for rendering (using vectors) how a light will fill a room.",
+      "url": "https://medium.com/@gabornovak/custom-light-drawing-in-an-android-smart-home-app-2e5f4caeb827",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Configuring Retrofit 2 Client in Android",
+      "summary": "Akshay Moorthy covers how to fully set up a Retrofit 2 client to support SSL certs, Auth headers, and more.",
+      "url": "https://proandroiddev.com/configuring-retrofit-2-client-in-android-130455eaccbd",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 64k Android devs",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android App Developer @ Amazon Key",
+      "summary": "Amazon Key Team is pioneering secure access, delivery, and services. We are looking for an enthusiastic Android developer. Required: BS CS/CE/EE, 4+ years SW development and 2+ years consumer Android apps. Preferred: MS CS; Android frameworks and SDKs, Android Wear, Kotlin; iOS and Cloud experience",
+      "url": "https://www.amazon.jobs/en/jobs/646385/android-software-development-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "Hey there! We are the Apps team at Mercedes-Benz.io, a subsidiary of the Daimler AG. We aim to connect all car users with the services and information they need to make experiencing, maintaining, and using a car simpler and more delightful. We’re looking for you as a senior android developer.",
+      "url": "https://short.sg/j/1810316",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "At MYPINPAD we develop industry changing payment and authentication solutions. We are looking for an Android developer to join our small experienced team. MYPINPAD is remote first, with some time required in Bristol / Cardiff (UK) as required.",
+      "url": "https://www.mypinpad.com/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Infrastructure Engineer",
+      "summary": "Yelp connects people with great local businesses. We’re looking for Senior Android Engineers. We believe in well architectured code, the full testing pyramid, and fast developer tooling. Our modularized app builds in <1m and yes we support Kotlin :)",
+      "url": "https://jobs.lever.co/yelp/7732ce3c-54f1-455d-881d-01b81093b631?lever-source=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Flashbar",
+      "summary": "A highly customizable, powerful and easy-to-use alerting library for Android.",
+      "url": "https://github.com/aritraroy/Flashbar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TlsLibrary",
+      "summary": "Simple TlsLibrary written in Kotlin - Provides DSL for creating TLS connections",
+      "url": "https://github.com/s1monw1/TlsLibrary",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "nanoscope",
+      "summary": "An extremely accurate Android method tracing tool",
+      "url": "https://github.com/uber/nanoscope",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Briar 1.0 RC",
+      "summary": "Briar is an open source decentralized secure messenger that would even work over bluetooth in case there is no internet. The sourcecode is worth checking out: Lot's of \"by the book\" code on how to implement certain things (dependency injection, online / offline checking).",
+      "url": "https://briarproject.org/download.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Investing in startups and the future of the Google Assistant",
+      "summary": "To promote more creativity build voice assistant apps, Google is opening a new investment program for early-stage startups that share their passion for the digital assistant ecosystem, helping to push new ideas forward and advance the possibilities of what digital assistants can do.",
+      "url": "https://www.blog.google/products/assistant/investing-startups-and-future-google-assistant/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon Italy 2018",
+      "summary": "All the presentations from Droidcon Italy 2018",
+      "url": "https://www.youtube.com/playlist?list=PL4ebO4PmeAi4-3fhc8rD-IRQcsiK-tXQP",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Mobile (Android & IOS) Multiplatform Preview",
+      "summary": "The Kotlin/Native side of Multiplatform was discussed a lot after KotlinConf, but not a lot has been built. Kevin goes over some of the libraries coming soon, demo SqlLite and some other architectural libraries on iOS, and walk through the pieces needed to get started.",
+      "url": "https://www.youtube.com/watch?v=_oujlTE0LiY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ADB 90: Spanspanspanspan",
+      "summary": "In this episode, Chet talks with Florina Muntenescu and Clara Bayarri about text. The conversation spans spanning, spannables, spans, and of course spans, and a bunch more.",
+      "url": "http://androidbackstage.blogspot.com/2018/05/episode-90-spanspanspanspan.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Experiences from a first time conference speaker",
+      "summary": "When Nate Ebel finally worked up the courage to submit conference talk proposals, he did so with the intention of documenting the speaking process if I were selected. He hopes that by openly sharing his experiences that perhaps others that are considering taking the same leap will be inspired.",
+      "url": "https://www.youtube.com/watch?v=RGeGRJUSuX8&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

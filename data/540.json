@@ -1,0 +1,196 @@
+{
+  "number": 540,
+  "date": "2022-10-16",
+  "href": "/issues/issue-540",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "為團隊打造的 KMMBridge 登場",
+      "summary": "Touchlab 推出 KMMBridge，這是全新 Faktory 工具套件的一部分。這組建置工具能讓行動開發團隊更快用 Kotlin Multiplatform Mobile 發布共用程式碼。",
+      "url": "https://touchlab.co/introducing-kmmbridge-teams/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你喜愛的應用程式都透過 Runway 發布",
+      "summary": "從專案啟動、送審到發布，頂尖行動開發團隊用 Runway 減少繁瑣的手動作業，將心力放回應用程式開發。立即免費開始使用！",
+      "url": "https://www.runway.team/?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=oct_16",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 reified 關鍵字如何簡化泛型操作",
+      "summary": "Simon Wirtz 示範如何在 Kotlin 函式本體中存取泛型型別。",
+      "url": "https://betterprogramming.pub/how-kotlins-reified-keyword-simplifies-working-with-generics-50a4e0cb254c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play Console 的評論與評分",
+      "summary": "開發者應持續追蹤評分與評論、回覆使用者意見，並處理可採取行動的問題回報。Bevan Steele 示範如何在 Play Console 中完成這些工作。",
+      "url": "https://www.rockandnull.com/google-play-console-reviews/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提高行動電商營收的 4 個好方法",
+      "summary": "電商應用程式的營收難以達標嗎？你的行動開發團隊可能缺乏足夠資訊，無法找出對營收影響最大的問題。參加這場線上講座，了解行動應用程式可觀測性如何幫助業務成長。",
+      "url": "https://go.embrace.io/WBNR-4-Best-Ways-to-Boost-E-commerce-Revenue-With-Mobile-Observability_1GET.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-10-16",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 建立自訂設計系統",
+      "summary": "Semyon Zadoroznyi 透過範例示範如何用自己的實作取代 Android 的 material 套件。",
+      "url": "https://betterprogramming.pub/custom-design-system-using-jetpack-compose-17a59b1ae38d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓同一個 Android 應用程式或函式庫支援多套設計系統",
+      "summary": "Tom Seifert 探討當應用程式的不同部分需要支援不同設計系統時，該如何實作。",
+      "url": "https://medium.com/@Syex/how-to-create-one-android-app-library-for-multiple-design-systems-visually-different-uis-22548c5aa207",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow 的重試運算子",
+      "summary": "Amit Shekhar 介紹 Kotlin Flow 的重試運算子。",
+      "url": "https://amitshekhar.me/blog/retry-operator-in-kotlin-flow",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 Kotlin JSON 效能測試（2022）：Moshi 與 Kotlin Serialization",
+      "summary": "隨著 Kotlin Serialization 的功能與效能最佳化日益成熟，Christophe Beyls 透過基準測試，比較它與 Moshi 在 Android 裝置上的效能。",
+      "url": "https://bladecoder.medium.com/kotlin-json-benchmark-on-android-2022-moshi-vs-kotlin-serialization-18436c0596c3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "適用於 Wear OS 的 Jetpack Compose",
+      "summary": "Shaik Ahron 介紹如何使用 Jetpack Compose 為 Wear OS 製作簡單的天氣應用程式。",
+      "url": "https://proandroiddev.com/jetpack-compose-for-wear-os-building-weather-app-f85c2bf129e3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "免請求權限是 Android 儲存空間存取的未來",
+      "summary": "Yacine Rezgui 說明 Google 如何調整應用程式存取媒體檔案的方式。",
+      "url": "https://medium.com/androiddevelopers/permissionless-is-the-future-of-storage-on-android-3fbceeb3d70a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "摺疊裝置上的 Navigation Rail",
+      "summary": "Sorin Albu 分享一個新函式庫，讓開發者能輕鬆在 Surface Duo 等摺疊裝置上支援 Navigation Rail。",
+      "url": "https://devblogs.microsoft.com/surface-duo/foldable-navigation-rail/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 80k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Calendar",
+      "summary": "高度可自訂的 Android 日曆函式庫，在 View 系統中使用 RecyclerView，在 Compose 中則使用 LazyRow 與 LazyColumn。",
+      "url": "https://github.com/kizitonwose/Calendar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KMMBridge",
+      "summary": "KMMBridge 是一組 Gradle 工具，可簡化預先建置的 KMM（Kotlin Multiplatform Mobile）Xcode Framework 二進位檔的發布與使用。",
+      "url": "https://github.com/touchlab/KMMBridge",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-multiplatform-samples",
+      "summary": "展示實驗性 Kotlin Multiplatform Jetpack 函式庫的範例。",
+      "url": "https://github.com/android/kotlin-multiplatform-samples",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用新功能展示你的 Play 商店資訊",
+      "summary": "Google 發表新功能，讓更多商店資訊素材在 Google Play 上醒目呈現，並分享最佳做法，協助開發者改善商店頁面，吸引更符合目標使用者需求的安裝。",
+      "url": "https://android-developers.googleblog.com/2022/10/optimize-your-play-store-listing.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Multiplatform Mobile 進入 Beta，現在就開始使用！",
+      "summary": "Ekaterina Petrova 宣布 Kotlin Multiplatform Mobile 進入 Beta。這項技術能讓 iOS 與 Android 應用程式共用邏輯，兼具跨平台與原生開發的優勢。",
+      "url": "https://blog.jetbrains.com/kotlin/2022/10/kmm-beta/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform 1.2 推出",
+      "summary": "Sebastian Aigner 宣布 Compose Multiplatform 1.2 正式推出，帶來新的滑鼠與鍵盤 API、ProGuard 支援、線上更新等功能。",
+      "url": "https://blog.jetbrains.com/kotlin/2022/10/compose-multiplatform-1-2-is-out/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack 跨平台函式庫推出實驗性預覽版",
+      "summary": "Márton Braun 宣布 Jetpack 中的 Kotlin Multiplatform 函式庫推出預覽版。",
+      "url": "https://android-developers.googleblog.com/2022/10/announcing-experimental-preview-of-jetpack-multiplatform-libraries.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 的 Text 如何運作",
+      "summary": "Ivan Morgillo 與 Sebastiano Poggi 邀請 Google 的 Zach Klippenstein 和 Halil Ozercan，一起聊 Jetpack Compose 的 Text API。",
+      "url": "https://www.youtube.com/watch?v=BrdjsKq8lgQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Jetpack 教學：如何使用 Preferences DataStore",
+      "summary": "Yanneck Reiß 探討如何搭配輔助函式使用 Android 的 Preferences DataStore。",
+      "url": "https://www.youtube.com/watch?v=W7ua0qCmH1g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 基礎：社群小技巧",
+      "summary": "GDE Adam Bennett 分享加快 Compose 學習進度的方法。",
+      "url": "https://www.youtube.com/watch?v=QssnHu2NcCQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "有效運用 Kotlin Flow 的 3 項最佳做法",
+      "summary": "Charfaoui Younes 分享使用 Kotlin Flow 的 3 項最佳做法，幫助你依照實際需求充分發揮這套 API 的功能。",
+      "url": "https://www.youtube.com/watch?v=Bvjnp6iScV0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Multiplatform Mobile 進入 Beta",
+      "summary": "Kotlin Multiplatform Mobile 現已進入 Beta。這項技術能讓 iOS 與 Android 應用程式共用邏輯，兼具跨平台與原生開發的優勢。",
+      "url": "https://www.youtube.com/watch?v=CngKDGBlFxk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Said Turksever 聊 OpenStreetMap",
+      "summary": "Nicola Corti 邀請 Said Turksever 上台分享使用 OpenStreetMap 的經驗。",
+      "url": "https://thebakery.dev/44/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Multiplatform Mobile：JetBrains 為 iOS 與 Android 推出的新 SDK",
+      "summary": "Sam 介紹 Kotlin Multiplatform Mobile，並分享進一步學習的資源。",
+      "url": "https://www.youtube.com/watch?v=ri6XfKmnC8w",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "number": 452,
+  "date": "2021-02-07",
+  "href": "/issues/issue-452",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "9 個愛用的 Android KTX 擴充功能",
+      "summary": "Vlad Sonkin 探索 Android KTX 的各種擴充功能，並分享他最喜歡的 9 個。",
+      "url": "https://vladsonkin.com/9-beloved-extensions-from-the-android-ktx/?utm_source=feedly&utm_medium=rss&utm_campaign=9-beloved-extensions-from-the-android-ktx",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為宣告式 UI 做準備，第 1 篇",
+      "summary": "Raul Hernandez Lopez 探討為何在 Android 與 Kotlin 中，單向資料流（UDF）能與宣告式 Compose UI 和 Flow 搭配得如此順暢。",
+      "url": "https://proandroiddev.com/getting-ready-for-declarative-uis-8eedb5f8ed0d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "StateFlow 與 SharedFlow：新登場的熱資料流 API",
+      "summary": "Bevan Steele 研究 Kotlin 新推出的 StateFlow 與 SharedFlow，探討是否值得用它們取代 LiveData。",
+      "url": "https://www.rockandnull.com/stateflow-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger、Hilt 與 Koin 的底層有何不同？",
+      "summary": "Paulina Sadowska 說明 Dagger、Hilt 與 Koin 的底層差異，以及這些差異可能對應用程式造成的影響。",
+      "url": "https://proandroiddev.com/how-dagger-hilt-and-koin-differ-under-the-hood-c3be1a2959d7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RecyclerView 的反模式",
+      "summary": "RecyclerView 是 Android 中功能強大但複雜的控制項。Aung Kyaw Paing 分享他在實際使用中觀察到的幾種反模式。",
+      "url": "https://proandroiddev.com/recyclerview-antipatterns-8af3feeeccc7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Fastlane 與 GitHub Actions 改善 Android CI/CD 流程",
+      "summary": "Ashwini Kumar 介紹使用 Fastlane 與 GitHub Actions 建立 Android CI/CD 流程的核心概念。",
+      "url": "https://proandroiddev.com/improving-ci-cd-pipeline-for-android-via-fastlane-and-github-actions-a635162d2c53",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Kotlin Synthetics 快速遷移至 View Binding",
+      "summary": "Abhishek Bansal 分享遷移至 View Binding 的實用技巧。",
+      "url": "https://proandroiddev.com/fast-migration-from-kotlin-synthetics-to-view-binding-tips-and-tricks-66346d34ec0a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "釐清協程、JVM 執行緒與並行問題的關係",
+      "summary": "了解協程在 JVM 上如何執行、與執行緒有何關係，以及使用 JVM 執行緒模型時無可避免的並行問題。",
+      "url": "https://medium.com/androiddevelopers/bridging-the-gap-between-coroutines-jvm-threads-and-concurrency-problems-864e563bd7c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的巢狀 Intent",
+      "summary": "Nicole Borrelli 說明傳遞巢狀 Intent 的問題，並分享如何以更安全的方式讓應用程式提供相同功能。",
+      "url": "https://medium.com/androiddevelopers/android-nesting-intents-e472fafc1933",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Disposable 可能造成記憶體洩漏",
+      "summary": "每個 Disposable 都持有對所綁定觀察者的強參照。Zac Sweers 示範這如何造成意想不到的記憶體洩漏。",
+      "url": "https://www.zacsweers.dev/disposables-can-cause-memory-leaks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material 主題出錯了",
+      "summary": "Mark Allison 分享一個案例，說明使用 Material 主題的應用程式如何在載入版面配置時當機。",
+      "url": "https://blog.stylingandroid.com/broken-material-theme/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 JCenter 遷出",
+      "summary": "Jeroen Mols 說明 JFrog 關閉 Bintray 與 JCenter 會對開發者造成哪些影響。",
+      "url": "https://jeroenmols.com/blog/2021/02/04/migratingjcenter/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2021 年如何將 Android 函式庫發布至 MavenCentral",
+      "summary": "Márton Braun 更新了在 MavenCentral 發布開源函式庫的逐步指南。",
+      "url": "https://getstream.io/blog/publishing-libraries-to-mavencentral-2021/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "你是重視產品的 Android 工程師，想加入精實且經驗豐富的行動開發團隊嗎？加入 Brightwheel，一起改善全球學前教育機構的幼兒教育。我們團隊合作緊密，以使用者為優先，也以用心打造軟體為榮。歡迎聯絡我們！",
+      "url": "https://jobs.lever.co/brightwheel/e47b29e6-ad6b-4947-a88c-96f101716994",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（100% Kotlin）",
+      "summary": "你將運用最新的 Android 與地理空間技術，開發數百萬人使用的頂尖越野 GPS 應用程式。onX 團隊每天都把對戶外活動的熱愛帶進工作，希望喚起每個人心中的冒險精神。",
+      "url": "https://onxmaps.hrmdirect.com/employment/job-opening.php?req=1485116",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Citizen 是美國排名第 1 的安全應用程式，致力於讓世界更安全。Citizen 提供 911 事件警報，讓人們能用手機守護自己、在乎的人與地方。這個職位將負責推動 Android 行動產品開發與交付。",
+      "url": "https://boards.greenhouse.io/citizen/jobs/4014185003",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端）",
+      "summary": "我們是一家你可能沒聽過、卻致力於技術創新的公司。我們開發的 PhotoEditor SDK 與 VideoEditor SDK 為網頁與行動平台提供可完全客製化的相片及影片編輯功能，已有世界各地的知名品牌採用。現在邀請你一起打造下一代 SDK。",
+      "url": "https://imgly.kenjo.io/senior-android-engineer-remote-201106",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Bintray、JCenter、GoCenter 與 ChartCenter 終止服務",
+      "summary": "JFrog 宣布將關閉 Bintray 與 JCenter 存放庫，所有從這些來源取得的相依套件都必須改用 MavenCentral、GitHub Packages 或其他來源。",
+      "url": "https://jfrog.com/blog/into-the-sunset-bintray-jcenter-gocenter-and-chartcenter/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "1.4.30 版發布，帶來多項新功能",
+      "summary": "Kotlin 1.4.30 已發布，除了多項新功能，也開放測試新版 JVM 後端的 beta 版。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/02/kotlin-1-4-30-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "一次認識 AndroidX",
+      "summary": "Vlad Sonkin 在影片中介紹 AndroidX、它比已淘汰的 Android Support Library 有哪些優勢，以及如何輕鬆遷移專案。",
+      "url": "https://www.youtube.com/watch?v=bJ5XDI31pQY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dagger、Hilt 與 Koin 的底層有何不同？",
+      "summary": "Paulina Sadowska 說明 Dagger、Koin 與 Hilt 的底層差異，以及這些差異帶來的影響。",
+      "url": "https://www.youtube.com/watch?v=D0rpUBVXSCw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Hilt：Android 上的相依性注入",
+      "summary": "Joe Birch 分享完整的 24 堂 Hilt 課程。Hilt 是以 Dagger 2 為基礎的 Android 相依性注入系統。",
+      "url": "https://www.youtube.com/playlist?list=PLygXnm_B3n4yj5emi83WOL1cN7tynfAH4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Ralf Wondratschek 聊 Dagger 和 Anvil",
+      "summary": "Anvil 是 Kotlin 編譯器外掛程式，能讓 Dagger 2 更容易使用。本集 Donn 與 Kaushik 訪問 Square 的 Ralf Wondratschek，聊聊他開發並開源的這套函式庫。",
+      "url": "https://fragmentedpodcast.com/episodes/202/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "2021 年行動應用程式開發現況",
+      "summary": "Nate Ebel 探討 2021 年行動應用程式開發的現況。",
+      "url": "https://www.youtube.com/watch?v=fi6fiaqEcwo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識擴充功能：翻譯文字",
+      "summary": "Patrick Martin 介紹可用於 Cloud Firestore 資料庫的 Firebase 文字翻譯擴充功能。",
+      "url": "https://www.youtube.com/watch?v=KTVDOOPXb_4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: WindowManagerManagers",
+      "summary": "本集由 Android Framework 團隊的 Wale Ogunwale 與 Rob Carr 聊 Window Manager。",
+      "url": "http://androidbackstage.blogspot.com/2021/02/episode-155-windowmanagermanagers.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "讓應用程式因應 Android 11 的隱私權變更",
+      "summary": "隱私權仍是 Android 11 的重點。這場簡報說明相關變更，以及如何調整應用程式以維持相容性。",
+      "url": "https://www.youtube.com/watch?v=vaD-DPI6sgU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Vector Drawables 基礎",
+      "summary": "Mark Allison 分享他的 8 堂 Android Vector Drawables 課程。",
+      "url": "https://www.youtube.com/playlist?list=PLjZDZWALa3KKRrPiop-BGfdJWSXoEqUHz",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "給初學者的 Kotlin 程式設計課程",
+      "summary": "Donn Felker 帶你從零開始學習 Kotlin，課程長度超過 9 小時，包含 130+ 堂課。",
+      "url": "https://www.youtube.com/playlist?list=PLVUm4IewkTXqwzuRXZisWg7shMTiQhUtz",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Espresso Test Recorder",
+      "summary": "Sam Edwards 透過系列簡報介紹如何使用 Espresso Test Recorder。",
+      "url": "https://www.youtube.com/playlist?list=PL64pxPe-w0m_7EAvIc1okf-e2AMsrWOqi",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jovche Mitrejchevski 的全新系列",
+      "summary": "Jovche Mitrejchevski 在每週 TDD 螢幕錄影教學中推出新系列，從零打造完整產品。首集先勾勒產品輪廓、建立 Android 專案，再著手設定持續交付（CD）。",
+      "url": "https://www.youtube.com/watch?v=_PwQrEWvSkQ&list=PLqew6vQ7CzHLDK-PshtzTCw3pSQlMLGoC",
+      "sponsored": false
+    }
+  ]
+}

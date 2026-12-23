@@ -1,0 +1,175 @@
+{
+  "number": 190,
+  "date": "2016-01-31",
+  "href": "/issues/issue-190",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "不寫規則也能縮小建置產物",
+      "summary": "Roberto Orgiu 介紹新工具 ClassyShark，說明如何用它縮小建置產物。",
+      "url": "https://medium.com/@_tiwiz/shrinking-your-build-with-no-rules-8d9fb88281ac#.pr6x03stk",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 中不會暫停執行的中斷點",
+      "summary": "Nick Butcher 很喜歡 Android Studio 的這類中斷點，可以在程式持續執行時將訊息寫入主控台。",
+      "url": "https://plus.google.com/+NickButcher/posts/77i2zJohJcx",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "哪些程序會存活？談 Android 的程序優先順序",
+      "summary": "程序終止是應用程式生命週期的正常現象。開發者要確保系統終止程序、回收記憶體時，使用者體驗不受影響。",
+      "url": "https://medium.com/google-developers/who-lives-and-who-dies-process-priorities-on-android-cb151f39044f#.565lzw8kv",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "修正 Android 記憶體洩漏與 OutOfMemoryError",
+      "summary": "在 Android 上很容易造成記憶體洩漏。開發者可能每天都在不知不覺間寫出好幾處會洩漏記憶體的程式碼。",
+      "url": "http://riggaroo.co.za/fixing-memory-leaks-in-android-outofmemoryerror/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "函式庫與危險權限",
+      "summary": "發布 Android 函式庫時，有些基本原則要遵守，尤其要考量 Android 6.0 的執行階段權限。",
+      "url": "https://commonsware.com/blog/2016/01/26/libraries-dangerous-permissions.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Retrofit 和 RxJava 輪詢伺服器並重試失敗的操作",
+      "summary": "開發 REST 應用程式時，經常需要輪詢伺服器及重試失敗的操作。Danylo Volokh 用 RxJava 和 Retrofit 正確實作伺服器輪詢後，寫下了這篇文章。",
+      "url": "https://medium.com/@v.danylo/server-polling-and-retrying-failed-operations-with-retrofit-and-rxjava-8bcc7e641a5a#.kwxp9sdxa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "簡化複雜的 View 階層",
+      "summary": "簡化或重新安排應用程式的 View 階層可以提升效能，在低階裝置和舊版 Android 上尤其明顯。",
+      "url": "https://medium.com/google-developers/simplify-complex-view-hierarchies-5d358618b06f#.1lalyjyhj",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Dagger2Metrics 測量 DI 圖的初始化效能",
+      "summary": "Miroslaw Stanek 寫了一個簡單的函式庫，協助開發者找出使用 Dagger 2 時可能遇到的效能問題。",
+      "url": "http://frogermcs.github.io/dagger2metrics-measure-performance-of-graph-initialization/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "音訊視覺化（第 1 篇）",
+      "summary": "Mark Allison 在這個短篇系列中探討如何將正在播放的音訊串流轉為視覺效果。",
+      "url": "https://blog.stylingandroid.com/visualiser-part1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "反應式革命：我如何終於弄懂 RxAndroid（第 2 篇）",
+      "summary": "系列第 2 篇。",
+      "url": "https://medium.com/@carl.whalley/the-reactive-revolution-rxandroid-and-how-it-finally-clicked-for-me-part-2-of-2-bafefeac9c33#.nfu9rd770",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "反應式革命：我如何終於弄懂 RxAndroid（第 1 篇）",
+      "summary": "Carl Whalley 透過上下兩篇文章，帶你用 RxAndroid 學習反應式程式設計，從遇到的問題、採用這種做法的動機談到解法。",
+      "url": "https://medium.com/@carl.whalley/the-reactive-revolution-rxandroid-and-how-it-finally-clicked-for-me-part-1-of-2-a35122a6091e#.f5gmdftyi",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Genymotion Gradle Plugin 建立穩定的功能測試",
+      "summary": "Tomasz Rykala 深入介紹 Genymotion 2.5 中能簡化 UI 測試的功能。",
+      "url": "https://medium.com/@tomaszrykala/stable-functional-tests-with-genymotion-gradle-plugin-and-test-specific-product-flavors-4fe4b93f7c8c#.cg1bi289e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 的 repeatWhen 與 retryWhen",
+      "summary": "repeatWhen 和 retryWhen 乍看不易理解。它們可以依條件重新訂閱已終止的 Observable。Dan Lew 最近研究了兩者的運作方式，並試著解釋其中原理。",
+      "url": "http://blog.danlew.net/2016/01/25/rxjavas-repeatwhen-and-retrywhen-explained/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "JRebel for Android：即時更新程式碼與資源",
+      "summary": "JRebel for Android 能省下建置、安裝和執行的步驟，立即看到程式碼與資源變更的效果。支援 Android Studio 1.0 以上版本（含 2.0 預覽版）、Android 模擬器與實機，以及增量安裝。免費試用 21 天！",
+      "url": "https://zeroturnaround.com/software/jrebel-for-android/?utm_source=aw_newsletter&utm_medium=aw_email&utm_campaign=jra_1ga",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired：Android 開發者求職平台",
+      "summary": "Android 開發者正搶手，何不讓企業主動找你？在 Hired，只要送出 1 份申請，就能收到 Uber、Stripe、Facebook 等公司的 5+ 份工作邀約。現在加入，找到工作還可獲得 1k 獎金！",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Yammer 徵 Android 開發者",
+      "summary": "世界各地的企業都用 Yammer 讓員工公開交流與協作。我們正在尋找希望發揮影響力的優秀開發者。Microsoft 為全球使用者提供各種情境下最合適的工具，幫助他們成就更多。",
+      "url": "http://aka.ms/T982ji",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Composed 徵 Android 開發者",
+      "summary": "Composed 是古典音樂串流服務的先驅，幫助聽眾發現喜愛的音樂。我們的產品團隊規模小、自主性高，持續改進採用的技術。歡迎加入，一起塑造音樂串流的未來。",
+      "url": "https://composed.recruiterbox.com/jobs/fk0halb/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "frame-gradle-plugin",
+      "summary": "這個 Gradle 外掛程式能為 Android 螢幕截圖加上裝置外框。",
+      "url": "https://github.com/chemouna/frame-gradle-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dagger2metrics",
+      "summary": "用來測量 Dagger 2 初始化效能的函式庫。",
+      "url": "https://github.com/frogermcs/dagger2metrics/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DilatingDotsProgressBar",
+      "summary": "可自訂的不定進度列。",
+      "url": "https://github.com/JustZak/DilatingDotsProgressBar",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Play Games 將於 2016 年調整權限機制",
+      "summary": "Google 正將 Games APIs 改為新模式，以簡化玩家登入流程，減少不必要的權限請求。",
+      "url": "http://android-developers.blogspot.com/2016/01/play-games-permissions-are-changing-in.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Developer Show 第 011 集",
+      "summary": "本週的 The Developer Show 中，Timothy Jordan 突然加入 Twitter 即時對談，話題涵蓋 Udacity Nanodegree 課程與開發者培訓。",
+      "url": "https://www.youtube.com/watch?v=FE1d8BUBSXQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 第 42 集：工具時間",
+      "summary": "本集聚焦 Android Studio。Tor 和 Chet 討論預覽版的最新功能與大幅提升的效能。這個版本曾在 Android Dev Summit 詳細介紹，此後仍持續開發與改進。",
+      "url": "http://androidbackstage.blogspot.com/2016/01/episode-42-tool-time.html",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "贏得 GDC 之旅",
+      "summary": "Appnext 贊助採用其 Rewarded Video SDK 的遊戲開發者前往舊金山參加 GDC，包含機票、大會通行證與住宿。活動至 3 月 5 日止。",
+      "url": "http://lp1.appnext.com/wingdc/?ref=andr",
+      "sponsored": false
+    }
+  ]
+}

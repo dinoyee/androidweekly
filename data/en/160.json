@@ -1,0 +1,161 @@
+{
+  "number": 160,
+  "date": "2015-07-05",
+  "href": "/issues/issue-160",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Use colorPrimary to colorize your App Bar",
+      "summary": "AppCompat makes bringing your UI consistency very straightforward using a technique of providing a color palette for your app. While introduced in the Material themes added in Android 5.0, AppCompat makes this technique available to all Android 2.1+ devices.",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/AV2ooBWY1iy",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Yet Another Deep Dive of Android Binder Framework, Part 1",
+      "summary": "In this series of articles, the author takes a close look at the major classes that form the Android Binder Framework. These user space classes are the foundation for implementing Java service and are the backbones of system native services.",
+      "url": "http://pierrchen.blogspot.com/2015/06/yet-another-deep-dive-of-android-binder.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "New Permissions in Android Mobile",
+      "summary": "At the time of download, before you can even open the app, you get asked to accept a list of permissions. This list can be daunting and long. Thankfully, permissions policies are changing in Android M.",
+      "url": "http://www.phunware.com/blog/micro-moments-make-a-difference-new-permissions-in-android-mobile/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Easy Declaration and Routing of Your Deep Links",
+      "summary": "DeepLinkDispatch is designed to help developers handle deep links easily without having to write a lot of boilerplate code and allows you to supply more complicated parsing logic for deciding what to do with a deep link",
+      "url": "http://nerds.airbnb.com/deeplinkdispatch/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Welcome Snackbar, Goodbye Toast- Part 2",
+      "summary": "In this second part, Paresh Mayani introduces Snackbar, another component available in design support library. Using Snackbar, we can show a quick message at the bottom (mostly) of the screen",
+      "url": "http://www.technotalkative.com/part-2-welcome-snackbar-goodbye-toast/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coloring Android Apps with Palette",
+      "summary": "In Paul Trebilcox-Ruiz's article, you will learn how to create a Palette object from a bitmap. Contained within each Palette is a set of Swatch objects that will allow you to work with specific color profiles and a list of visible colors from the image.",
+      "url": "http://code.tutsplus.com/tutorials/coloring-android-apps-with-palette--cms-24096",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pro-Tip: Android Test + Espresso + JaCoCo",
+      "summary": "If you try to run Espresso tests on a device and at the same time as grabbing code coverage information, you may run into some issues. This tip has a workaround.",
+      "url": "https://plus.google.com/+OleksandrKucherenko/posts/VvykyMrkDMT",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Debugging Android native shared libraries",
+      "summary": "This article introduces all you need to write C/C++ code for Android via the NDK, and how to debug it.",
+      "url": "http://blog.dornea.nu/2015/07/01/debugging-android-native-shared-libraries/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dependency injection with Dagger 2 - Custom scopes",
+      "summary": "This article in a series introduces custom scopes and how to implement in Dagger 2 - functionality which can be a bit problematic for Dependency Injection beginners.",
+      "url": "http://frogermcs.github.io/dependency-injection-with-dagger-2-custom-scopes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Unit Testing RxJava Observables",
+      "summary": "The first step to rx-ify your architecture is to change the methods in the data layer so that they returned Observables. The next question is: how do you unit test this?",
+      "url": "https://medium.com/ribot-labs/unit-testing-rxjava-6e9540d4a329",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Designing For (and With) Color Blindness",
+      "summary": "If 1 out of every 10 users finds your app to be difficult or even impossible to use, your ratings and reviews will drop drastically. So, how do we test for this? How do we fix any issues? And how can we prevent issues from popping up to begin with?",
+      "url": "https://medium.com/@aaron10buuren/designing-for-and-with-color-blindness-48392aab3d87",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer @ Slack",
+      "summary": "Slack is looking for people who are passionate about creating great Android applications. Are you as comfortable composing efficient layouts that work well across various screen sizes and densities as you are debugging performance issues in the persistence layer? Then we need you!",
+      "url": "https://slack.com/jobs/d21e35c9/android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android developer @ The Guardian",
+      "summary": "Guardian News & Media Ltd are looking for experienced Android Developers who really understand what developing for mobile means. This role represents an exciting opportunity to work for one of the most successful and innovative media organisations in the world.",
+      "url": "https://gnm.taleo.net/careersection/ex/jobdetail.ftl?job=KIN0000EM",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software Craftsmen",
+      "summary": "Novoda is a Vibrant App Development Company based in London, Liverpool, Berlin and NYC .If you are passionate about the future of Android interconnected devices we would love to hear from you.",
+      "url": "http://surl.novoda.com/hiring",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "VSCO, the standard of mobile photography, is building world-class Android apps that equip and inspire anyone anywhere with the tools to create, discover, and connect. Devoted to extraordinary UX/UI? Dream of optimizing performance on mobile? Believe there is no higher order than clean code? Join us!",
+      "url": "http://vsco.co/careers",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Deeplinkdispatch",
+      "summary": "DeepLinkDispatch provides a declarative, annotation-based API to declare application deep links.",
+      "url": "https://github.com/airbnb/DeepLinkDispatch",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Storio",
+      "summary": "StorIO is a modern API for SQLiteDatabase and ContentResolver. Offers a powerful & simple set of operations: Put, Get, Delete, via an API with type safety, immutability & thread-safety. Offers RxJava support as well.",
+      "url": "https://github.com/pushtorefresh/storio",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CatKit",
+      "summary": "Android library for cat placeholder images.",
+      "url": "https://github.com/cesarferreira/CatKit",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android DPI Calculator - IDEA/Android Studio Plugin",
+      "summary": "An Android DPI calculator that allows you to calculate different sizes in all available default densities on Android platform, i.e.: xxxhdpi, xxhdpi, xhdpi, hdpi, mdpi, ldpi and tvdpi.",
+      "url": "https://plugins.jetbrains.com/plugin/7832",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "#droidconDE 2015: Layout traversals on Android",
+      "summary": "What happens behind the scenes in requestLayout() call? What kind of layout optimizations Android implements? In this talk, Lucas Rocha goes through some of the key steps that the Android UI framework takes to display your UI on the screen, from a layout perspective.",
+      "url": "https://www.youtube.com/watch?v=sdkcuvZCh1U&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Android Camera2 API by Huyen Tue Dao",
+      "summary": "Huyen Tue Dao presents on the Camera2 API at the GDG Boulder meetup.",
+      "url": "https://www.youtube.com/watch?v=KhqGphh6KPE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Learning RxJava (for Android) by example",
+      "summary": "A presentation aimed at beginners who have heard about RxJava and want to see what all the fuss is about. Kaushik Gopal (co-host of Fragmented podcast) provides primers on RxJava and RxAndroid, then looks at implementing real-world use cases in Android with RxJava.",
+      "url": "https://www.youtube.com/watch?v=k3D0cWyNno4&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

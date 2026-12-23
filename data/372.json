@@ -1,0 +1,189 @@
+{
+  "number": 372,
+  "date": "2019-07-28",
+  "href": "/issues/issue-372",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mandelbrot 基礎理論",
+      "summary": "Mark Allison 介紹碎形圖形的基礎理論，解釋複數的運作方式，以及如何產生這類圖形。",
+      "url": "https://blog.stylingandroid.com/mandelbrot-basic-theory/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的解構宣告",
+      "summary": "你知道 Kotlin 也有類似 JavaScript 的解構宣告嗎？Thomas Sunderland 說明何時使用解構宣告能讓程式碼更簡潔。",
+      "url": "https://proandroiddev.com/kotlin-destructuring-declarations-46aad0ee5261",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "想讓頂尖企業搶著錄用你嗎？💰",
+      "summary": "去年行動開發工程師的需求增加了 15%。加入 Hired，省下找工作的工夫，讓 Wag!、Box、Grubhub 等企業先亮出薪資條件，爭取你加入。理想工作只要點一下 ☝️☝️☝",
+      "url": "https://hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Dagger 學習 Android 模組化開發",
+      "summary": "Rohit Singh 說明如何用 Dagger 將 App 模組化，探討拆分模組的理由，以及如何設計介面並提供對應的實作。",
+      "url": "https://medium.com/@rohitsingh14101992/learning-modular-approach-to-android-with-dagger-4b65fe880309",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "《Living by the Code》省下 30% 的最後機會！",
+      "summary": "向業界高手請益，拓展職涯！這本書集結科技界頂尖開發者、領導者與創新者的親身故事與經驗談，分享如何在職涯、團隊和個人生活中達成目標。立即預購可省 30%。",
+      "url": "https://store.raywenderlich.com/products/living-by-the-code",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Action 打造更聰明的建議按鈕",
+      "summary": "Jessica Dene Earley-Cha 示範如何動態顯示 Actions on Google 的建議按鈕，讓語音 App 更好用。",
+      "url": "https://medium.com/google-developers/creating-smarter-suggestion-chips-for-your-action-f22ff85346ef",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 ktlint 統一 Kotlin 程式碼格式",
+      "summary": "Nate Ebel 介紹如何用 ktlint 格式化 Kotlin 程式碼，重點示範如何將 ktlint 加入 Kotlin 專案。",
+      "url": "https://goobar.io/2019/07/25/adding-ktlint-to-your-kotlin-project/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "處理一次性事件",
+      "summary": "LiveData 很適合儲存與傳遞 ViewStates，但 ViewModel 還需要向 View 傳送事件，這就不是 LiveData 的強項。Ryan Harter 示範一種處理方式。",
+      "url": "https://ryanharter.com/blog/handling-transient-events/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 打造領域專用語言",
+      "summary": "Tino Balint 示範如何運用 Kotlin 帶接收者的 Lambda、Builder 模式與擴充函式建立 DSL。",
+      "url": "https://www.raywenderlich.com/2780058-domain-specific-languages-in-kotlin-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "處理例外的簡單方法",
+      "summary": "Dmitry Si 分享一套簡單的例外處理策略。",
+      "url": "https://proandroiddev.com/handling-exceptions-the-easy-way-3aeade554613",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "裝置上除錯，第 V 篇：秀出你的佈景主題",
+      "summary": "Zarah Dominguez 示範如何在 App 加入 Theme Showcase 頁面，直接從畫面檢查佈景主題問題。",
+      "url": "https://zdominguez.com/2019/07/20/debug-options-demos.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android MotionLayout：洗牌動畫",
+      "summary": "Muhammad Saeed 探討 MotionLayout 的關鍵影格動畫，並用它製作洗牌效果。",
+      "url": "https://medium.com/@sendtosaeed2/motion-layout-card-shuffle-animation-810e7978e8d0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "精簡 Android Gradle 模組的重複設定",
+      "summary": "Pavlos-Petros Tournaris 分享如何在包含許多 Gradle 模組的高度模組化專案中，減少重複的設定程式碼。",
+      "url": "https://medium.com/@p.tournaris/reducing-android-gradle-module-configuration-boilerplate-93ee661c80c4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Kotlin Sequence：自訂序列操作",
+      "summary": "Dave Leeds 再次探討 Kotlin 序列，這次帶你建立自己的序列操作。",
+      "url": "https://typealias.com/guides/inside-kotlin-sequences/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "加入歐洲最成功的自行車與健行 App 團隊，改變人們探索世界的方式！在 komoot，你會用到 Android 的感測器、資料同步、快取與外部儲存等功能。工作地點由你決定，海邊、山上或家裡都可以。",
+      "url": "https://www.komoot.com/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android/Kotlin 工程師",
+      "summary": "Chewy 是歷來成長最快的電商零售商之一，正改變寵物產業。我們正在招募資深 Android/Kotlin 工程師。如果你做事主動、喜歡快節奏的環境，也想發揮影響力，歡迎應徵！",
+      "url": "https://www.chewy.com/jobs/position/1657787?gh_jid=1657787",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "trivago Android 開發者",
+      "summary": "找飯店？trivago！我們的工程團隊運用前沿技術開發並改良原生 App，目前正在 Düsseldorf 總部招募 Android/Kotlin 開發者。如果你能讓我們的 App 更上一層樓，歡迎應徵！",
+      "url": "https://company.trivago.com/jobs/r0001746/?utm_campaign=android-weekly-dev-job-619&utm_medium=newsletter-job-ad&utm_source=androidweekly&utm_content=software-engineering_&utm_term=",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "使用 Kotlin 和 Java 開發原生 Android App 與框架，規劃並實作穩健的 App 架構及複雜的使用者介面。運用對 Android 系統框架的深入了解解決新問題，與設計師、工程師及產品經理合作打造出色的產品。",
+      "url": "http://app.jobvite.com/m?3Il0ukwm",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Submarine",
+      "summary": "可在 Android 上動態列出項目的浮動導覽 View。",
+      "url": "https://github.com/skydoves/submarine",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ulfberht",
+      "summary": "小巧、強大且有明確設計取向的 DI 函式庫，以 Kotlin 撰寫，透過註解處理運作。",
+      "url": "https://github.com/afollestad/ulfberht",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Chamber",
+      "summary": "透過可感知生命週期的自訂作用域，簡化 Android 元件之間的欄位共用與通訊。",
+      "url": "https://github.com/skydoves/chamber",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Expenses",
+      "summary": "以 Kotlin 撰寫的預算追蹤 App，目前只缺授權條款。",
+      "url": "https://github.com/nominalista/expenses",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Q 工程團隊：有問必答！",
+      "summary": "Android 工程團隊將於 8 月 1 日再次參加 Reddit AMA。",
+      "url": "https://www.reddit.com/r/androiddev/comments/ci4tdq/were_on_the_engineering_team_for_android_q_ask_us/?linkId=71126002",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：Kotlin Coroutines",
+      "summary": "本集 Tor、Chet 和 Romain 邀請 DevRel 的 Sean McQuillan 與 Jetpack 團隊的 Yigit Boyar，聊聊什麼是協程、能解決哪些問題，以及該如何使用。",
+      "url": "http://androidbackstage.blogspot.com/2019/07/episode-117-kotlin-coroutines.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Android Dev Summit 將於 10 月 23 至 24 日舉行",
+      "summary": "Android Dev Summit 2019 將於 2019 年 10 月 23 至 24 日在加州 Sunnyvale 的 Google Event Center（MP7）舉行，現已開放報名。",
+      "url": "https://developer.android.com/dev-summit",
+      "sponsored": false
+    }
+  ]
+}

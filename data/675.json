@@ -1,0 +1,203 @@
+{
+  "number": 675,
+  "date": "2025-05-18",
+  "href": "/issues/issue-675",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動平台採用 OpenTelemetry 的最新研究報告",
+      "summary": "這份報告調查 400+ 名 IT 專業人士在行動平台採用 OpenTelemetry 的情形，涵蓋行動可觀測性的成熟度、OpenTelemetry 影響工具採購決策的原因，以及團隊近期計畫投入的 OTel 領域。",
+      "url": "https://get.embrace.io/opentelemetry-for-mobile-whats-now-and-whats-next?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-5-18-2025",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "合併運算，提升效能",
+      "summary": "Romain Guy 示範如何在 Jetpack Compose 的矩陣運算中合併變換函式，將指令數量減少 85%，大幅提升效能。",
+      "url": "https://www.romainguy.dev/posts/2025/merge-your-computations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你可能不知道的 10 個 Jetpack Compose UI 技巧",
+      "summary": "Dobri Kostadinov 示範如何運用較少人知道的 Jetpack Compose 功能，精進 UI 開發技巧。",
+      "url": "https://proandroiddev.com/10-jetpack-compose-ui-tricks-you-probably-dont-know-d3dd63b617c9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "常駐 UI 元件的 UI 層架構",
+      "summary": "TJ Dahunsi 建議在 Compose 中用 Scaffold 為各畫面分別定義常駐 UI 元件，提升模組化程度並降低耦合。",
+      "url": "https://www.tunjid.com/articles/ui-layer-architecture-for-persistent-ui-elements-68248e8ecc8e85f53ce1aa46",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 協程取消機制進階指南",
+      "summary": "Omar 深入介紹 Kotlin 協程的取消機制，聚焦協作式取消、常見陷阱與生命週期管理的最佳實務。",
+      "url": "https://omaroid.medium.com/kotlin-coroutine-cancellation-an-advanced-guide-867cb43b5a48",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 和 Material 3 Expressive 做出更有表現力的設計",
+      "summary": "Nav Singh 介紹 Material 3 Expressive 新增的 Jetpack Compose 元件，包括分割按鈕、載入指示器、FAB 選單與連動按鈕群組，並說明實作方式和設計上的改進。",
+      "url": "https://navczydev.medium.com/express-yourself-designing-with-material-3-expressive-in-compose-215818c18e91",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 實作通行金鑰：全端指南",
+      "summary": "Tom Colvin 分享 Android 通行金鑰的全端實作指南，前端使用 Jetpack Credential Manager，Node.js 後端則搭配 SimpleWebAuthn。",
+      "url": "https://proandroiddev.com/implementing-passkeys-in-android-a-full-stack-guide-9436744af9ab",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 MVVM 中用 Kotlin 協程載入資料",
+      "summary": "Nek.12 整理 Kotlin 資料載入的常見陷阱，包括過早擷取資料和生命週期處理不當，並建議將 combine、stateIn 搭配 SharingStarted.WhileSubscribed，以反應式方式有效管理 UI 狀態。",
+      "url": "https://proandroiddev.com/how-to-load-data-kotlin-898f9add9c6f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "正式環境從 XML 遷移到 Compose：Android 開發實錄（第 2 部分）",
+      "summary": "Iago Fucolo 詳述將一項功能從 XML 遷移到 Compose 的過程，運用可重用元件、以 StateFlow 管理 UI 狀態，並用 Slot API 建立易於擴充的架構。",
+      "url": "https://proandroiddev.com/xml-to-compose-in-production-an-android-journey-part-2-eeb425ed971a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Android Show: I/O Edition：Android 開發者必知重點",
+      "summary": "Google 在 The Android Show: I/O Edition 預覽 Android 16，重點包括 Material 3 Expressive 設計、Wear OS 6 更新、Live Updates API 和全新的專業媒體功能。",
+      "url": "https://android-developers.googleblog.com/2025/05/the-android-show-io-edition.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "測試 Compose 桌面應用程式：準備工作",
+      "summary": "Thomas Künneth 說明如何為 Compose Multiplatform 桌面應用程式準備跨作業系統與 CPU 架構的測試，並強調驗證各平台建置結果的重要性。",
+      "url": "https://dev.to/tkuenneth/testing-compose-desktop-apps-preparations-gg",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "測試會與 Git 互動的 Gradle 外掛程式",
+      "summary": "Marco Gomiero 詳解如何使用 Gradle TestKit 和本機裸儲存庫，自動測試會與 Git 互動的 Gradle 外掛程式。",
+      "url": "https://www.marcogomiero.com/posts/2025/test-gradle-plugin-git/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "消除多餘的陣列邊界檢查",
+      "summary": "Romain Guy 說明 Kotlin 開發者如何運用行內函式和值類別等技巧，減少不必要的陣列邊界檢查。",
+      "url": "https://www.romainguy.dev/posts/2025/eliminating-array-bounds-checks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "靠「魔法」寫程式",
+      "summary": "Dan Lew 檢視「靠魔法寫程式」的問題，指出反射、依賴慣例的邏輯和隱藏的全域狀態等做法，會讓程式碼更難追蹤與重構。",
+      "url": "https://blog.danlew.net/2025/05/13/coding-by-magic/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Glance 探索 Jetpack Compose 小工具開發",
+      "summary": "Joe Birch 示範如何用 Jetpack Glance 建立主畫面小工具，呈現 Buffer 的「streaks」連續紀錄功能。",
+      "url": "https://joebirch.co/android/exploring-jetpack-compose-for-widgets-with-glance/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WikWok",
+      "summary": "WikWok 是一款兼具美感與實用性的 Jetpack Compose 應用程式，將維基百科文章變成像 TikTok 一樣可滑動瀏覽的動態消息，每滑一下都能學到新知！",
+      "url": "https://github.com/terrakok/WikWok",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kdoctor",
+      "summary": "KDoctor 是一款命令列工具，可協助設定 Kotlin Multiplatform Mobile 應用程式的開發環境。",
+      "url": "https://github.com/Kotlin/kdoctor",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "caupain",
+      "summary": "Caupain 能幫你維持 Gradle 版本目錄的更新。它快速易用，並提供精簡報告，列出需要更新的依賴套件。",
+      "url": "https://github.com/deezer/caupain",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "zentone",
+      "summary": "在 Android 上輕鬆產生指定頻率和音量的音調。",
+      "url": "https://github.com/nisrulz/zentone",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "🎬 收看 KotlinConf 2025 直播！",
+      "summary": "無論身在何處，都能透過主會場直播收看現場主題演講與各場議程。📅 5 月 22 日 🕘 直播將於歐洲中部夏令時間（CEST）上午 9:00 以主題演講揭開序幕。",
+      "url": "https://www.youtube.com/live/PYAPymKRKVA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Firebase Studio 體驗 Vibe Coding",
+      "summary": "了解如何使用 Firebase Studio 的 App Prototyper 快速打造 AI 應用程式。跟著示範建立可估算食物三大營養素含量的應用程式，再用 Gemini 自訂功能。",
+      "url": "https://www.youtube.com/watch?v=U0Euvr4DEcE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Notebooks：CMP 的 iOS 支援進入穩定版！",
+      "summary": "Dave Leeds 整理 Kotlin、Android、Jetpack Compose 和 Compose Multiplatform 的近期更新，並探索 IntelliJ IDEA Community Edition 的筆記本新功能。",
+      "url": "https://www.youtube.com/watch?v=3em_mmL8F3g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 開發者直播：在地化與 C̶l̶e̶a̶n̶ 務實架構",
+      "summary": "Jov Mit 延續直播系列，本集聚焦在地化與 C̶l̶e̶a̶n̶ 務實架構。",
+      "url": "https://www.youtube.com/watch?v=J0bj9jD3WYM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "使用協程與 Flow 務必避開的 5 種反模式！",
+      "summary": "Philipp Lackner 分享使用協程與 Flow 時常見的 5 種重大反模式。",
+      "url": "https://www.youtube.com/watch?v=JyBq76N4Zc4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 如何支援全球電視轉播",
+      "summary": "Sebastian 和 Márton 邀請 RIEDEL Communications 的 Denis Borisevich，分享 Kotlin 如何在幕後支援全球數百萬人收看的媒體、體育與娛樂節目轉播。",
+      "url": "https://www.youtube.com/watch?v=SRaVtWFOUw4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "我如何維持軟體工程師的工作效率",
+      "summary": "Daniel Atitienei 分享軟體工程師維持工作效率的實用技巧。",
+      "url": "https://www.youtube.com/watch?v=BRC28RZthX0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Android Show I/O 特別版",
+      "summary": "跟著 Android 生態系總裁 Sameer Samat 和 Android 團隊，了解 Android 即將推出的創新體驗，看看團隊如何讓 Android 更美觀、更聰明也更安全。",
+      "url": "https://www.youtube.com/watch?v=l3yDd3CmA_Y",
+      "sponsored": false
+    }
+  ]
+}

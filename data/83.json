@@ -1,0 +1,140 @@
+{
+  "number": 83,
+  "date": "2014-01-04",
+  "href": "/issues/issue-83",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發食譜 #4：路徑描繪",
+      "summary": "Romain Guy 雖已離開 Android 團隊，仍有許多視覺效果與示範想分享給開發者。本文介紹路徑描繪效果，另外還附上兩個視覺效果。",
+      "url": "http://www.curious-creature.org/2013/12/21/android-recipe-4-path-tracing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 主執行緒",
+      "summary": "Square 開發團隊介紹 Activity 的生命週期，說明螢幕方向改變時會如何影響主執行緒，以及如何解決生命週期相關問題。",
+      "url": "http://corner.squareup.com/2013/12/android-main-thread-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "智慧手錶（第 3 篇）",
+      "summary": "Mark Allison 介紹如何為 Android 智慧手錶開發的系列文章第 3 篇。",
+      "url": "http://blog.stylingandroid.com/archives/2214",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TextClock 第 2 版（第 1 篇）",
+      "summary": "Mark Allison 重訪 2013 年 1 月的文字時鐘專案，加入一些 KitKat 的特色。",
+      "url": "http://blog.stylingandroid.com/archives/2242",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用以 Gradle 為基礎的新 Android 建置系統",
+      "summary": "Cyril Mottier 分享較新的實例，示範如何用新的 Gradle 建置系統設定專業開發專案。",
+      "url": "https://plus.google.com/+CyrilMottier/posts/WRgB2shaeuu",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上撰寫反應靈敏的 REST 用戶端",
+      "summary": "開發 Android 應用程式很容易，要讓它遇到異常也能穩定運作卻很難。Yigit Boyar 分享幾個想法與程式碼，讓這件事容易一些。",
+      "url": "http://birbit.com/a-recipe-for-writing-responsive-rest-clients-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實用技巧：排查應用程式的排程工作錯誤",
+      "summary": "Roman Nurik 分享一個訣竅，介紹兩款可用來排查排程工作相關錯誤的實用工具。",
+      "url": "https://plus.google.com/+RomanNurik/posts/5w3Mi9EoniT",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 與 Android：使用 Subject",
+      "summary": "開發 Android 應用程式時，RxJava 的 Observer 與 Observable 能協助管理多個執行緒與非同步作業。",
+      "url": "http://howrobotswork.wordpress.com/2013/12/23/rxjava-and-android-working-with-subjects/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Dolby 為應用程式帶來更好的音效",
+      "summary": "Dolby Audio API 登場，讓你更容易為應用程式或遊戲打造令人印象深刻的音效。API 100% 免費，整合簡單，效果立竿見影，最佳化後的聲音更自然、均衡。立即下載！",
+      "url": "http://developer.dolby.com",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Social Point 徵求資深遊戲開發者",
+      "summary": "你將參與遊戲開發，每天持續改進遊戲。應徵者需具備扎實的 C++ 基礎、熟悉 2D/3D 圖形與電腦圖學所需的數學，並有遊戲開發經驗。工作地點為巴塞隆納。",
+      "url": "http://hire.jobvite.com/j/?aj=oA1fXfwx&s=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "realtor.com 徵求資深 Android 工程師",
+      "summary": "想開發數百萬人使用的行動應用程式嗎？想深入掌握當今多個主流行動平台嗎？我們正在招募行動工程師，參與旗艦應用程式 realtor.com/mobile 的開發。工作地點為加州聖荷西。",
+      "url": "https://ch.tbe.taleo.net/CH11/ats/careers/requisition.jsp?org=MOVE&cws=1&rid=2857",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidStaggeredGrid",
+      "summary": "這個 Android 錯落式網格檢視元件支援多欄配置，各列大小可不同。",
+      "url": "https://github.com/etsy/AndroidStaggeredGrid",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "給初學者的 Android 範例",
+      "summary": "Nicolas Jafelle 的範例程式碼示範如何建立 Fragment 並與 Activity 關聯、用 SafeAsyncTask 發出非同步呼叫、搭配 Retrofit 與 OkHttp 連接 Foursquare API，以及用 Gson 解析 JSON。",
+      "url": "https://github.com/nicolasjafelle/AndroidDemo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Sprinkles",
+      "summary": "Sprinkles 透過註解擴充模型類別，減少 Android 應用程式操作資料庫所需的樣板程式碼。它支援資料庫遷移、交易，以及開箱即用的游標。依設計不支援資料關聯。原始碼已在 GitHub 公開，函式庫也即將上架 Maven Central。",
+      "url": "https://github.com/emilsjolander/sprinkles",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GhostLog",
+      "summary": "Jeff Gilfelt 已將 Ghost Log 開源。這款 Android 應用程式會在系統疊加視窗中顯示裝置的 logcat 緩衝區內容。",
+      "url": "https://github.com/jgilfelt/GhostLog",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 4.4 中的 SecretKeyFactory API",
+      "summary": "Google 在 Android 4.4 KitKat 微調了 SecretKeyFactory 的行為。採用對稱式加密的應用程式若同時符合以下條件，可能會因這項變更而無法正常運作：使用 SecretKeyFactory 產生對稱金鑰、將 PBKDF2WithHmacSHA1 設為 SecretKeyFactory 的金鑰產生演算法，且允許使用者在通關片語中輸入 Unicode 字元。",
+      "url": "http://android-developers.blogspot.co.uk/2013/12/changes-to-secretkeyfactory-api-in.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "「快速評分」小工具推出後的 1 星評價",
+      "summary": "本月稍早，Play Store 開始分批推出更新，在首頁與各主要分類首頁加入全新的評分小工具。多位開發者表示，原本表現良好的應用程式收到的 1 星評價大幅增加。",
+      "url": "http://www.androidpolice.com/2013/12/30/multiple-developers-seeing-influx-of-unexplained-1-star-ratings-since-launch-of-play-stores-new-quick-rating-widget/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "為 Android 手持裝置開發行動應用程式",
+      "summary": "這門免費 Coursera 課程將於 1 月 21 日開課，介紹如何為執行 Android 的智慧型手機、平板電腦等手持裝置設計與實作應用程式。",
+      "url": "https://www.coursera.org/course/android?from_restricted_preview=1&course_id=971246",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "加州「請勿追蹤」隱私法修正今日生效",
+      "summary": "如果你在美國發布應用程式，務必瞭解加州隱私法 CalOPPA 的「請勿追蹤」（Do Not Track）規定，以及 2014 年 1 月 1 日生效的修正內容。",
+      "url": "https://www.iubenda.com/blog/2014/01/01/track-california-privacy-law-changes-effective-today/",
+      "sponsored": false
+    }
+  ]
+}

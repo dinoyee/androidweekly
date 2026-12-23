@@ -1,0 +1,224 @@
+{
+  "number": 200,
+  "date": "2016-04-10",
+  "href": "/issues/issue-200",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Thank you!",
+      "summary": "Well, this is Issue #200! And we want to say Thank You! Without you, we wouldn't have existed so long. Android Weekly is about four and a half years old and we're close to 40000 email subscribers! We love your awesome feedback and support via Twitter, Facebook and G+. Thank you so much for being such a great community! <3",
+      "url": "http://androidweekly.net",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Java 8 in Android N Preview",
+      "summary": "Android team recently released Android N Preview with many new improvements including Java 8 support by the Jack compiler. In this blog post Sergii Zhuk checks what it actually means for Android developers and how to try new language features.",
+      "url": "https://medium.com/@sergii/java-8-in-android-n-preview-76184e2ab7ad#.lpqzfetrm",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rxlint: an Android lint rule for RxJava code",
+      "summary": "rxlint is currently a single lint rule that detects a subscription without a handler for onError(). Adding rxlint to your project is easy.",
+      "url": "http://www.littlerobots.nl/blog/RxLint-a-lint-rule-for-RxJava/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Share the settings with the whole team",
+      "summary": "Sebastiano Poggi shares a more automated way to share Android Studio settings among team members.",
+      "url": "https://medium.com/sebs-top-tips/share-the-settings-with-the-whole-team-android-studio-protip-6-3cce16eb2ea4#.r6d18pw9p",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A beginners guide to an effective Android testing strategy",
+      "summary": "Testing quite often is one of the most neglected aspect in many Software projects, and in Android this has been particularly a common issue since the beginning of the platform. David Guerrero shares a good approach for writing test coverage.",
+      "url": "https://davidguerrerodiaz.wordpress.com/2016/03/04/a-beginners-guide-to-an-effective-android-testing-strategy/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why Is ClassLoader.getResourceAsStream So Slow?",
+      "summary": "The NimbleDroid team has picked up on a few tricks that help prevent monolithic lags in Android apps, boosting fluidity and response time.",
+      "url": "http://blog.nimbledroid.com/2016/04/06/slow-ClassLoader.getResourceAsStream.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Effortless network response logging on Android",
+      "summary": "If you’ve ever developed an Android app, chances are that your app has loaded some data from a remote server. What options do you have to inspect network responses when using Retrofit? Simon Percic shares a nice technique.",
+      "url": "https://medium.com/@simonpercic/effortless-network-response-logging-on-android-cedf0ebbdae1#.p5qvbt321",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava - the production line",
+      "summary": "Mateusz Budzar tries a different approach to explain what RxJava is and how to use it.",
+      "url": "http://www.thedroidsonroids.com/blog/android/rxjava-production-line/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Deeper Look at AutoValue",
+      "summary": "In his last article, Ryan Harter gave a basic introduction to AutoValue, the code generating annotation processor that makes immutable value types in Java easy. Now he takes a bit of a deeper look at AutoValue and how it works.",
+      "url": "http://ryanharter.com/blog/2016/04/08/autovalue-deep-dive/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Keddit — Part 7: Higher-Order functions & Lambdas",
+      "summary": "Part 7 of the series provides an example of Higher-Order functions and passing a lambda expression as parameter in the Kotlin language.",
+      "url": "https://medium.com/@juanchosaravia/keddit-part-7-infinite-scroll-higher-order-functions-lambdas-3a11fbd5090e#.405rw6zgz",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "To ∞ (~65K) and beyond!",
+      "summary": "These slide focus on analyzing the 65536 method limit from a pragmatic and down-to-earth perspective for developers. You will get to understand the problem and its possible solutions, each one of them presented with pros and cons.",
+      "url": "https://speakerdeck.com/dextor/to-65k-and-beyond",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Droidcon Italy recap",
+      "summary": "A conference about our favorite Green little robots? In sunny Italy? Jeroan Mols shares a recap of what he learned at DroidconIT",
+      "url": "http://jeroenmols.com/blog/2016/04/08/droidconit/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Optimize Battery Life with Android's GCM Network Manager",
+      "summary": "If every app updates their contents all the time it would be a huge problem since turning radio on and off would drain the battery a lot. In this post by the BigNerdRanch guys you'll learn how to optimize the battery life by batching tasks using the GcmTaskService.",
+      "url": "https://www.bignerdranch.com/blog/optimize-battery-life-with-androids-gcm-network-manager/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hassle-free Continuous Integration for Mobile Apps",
+      "summary": "Android developers, it's time to boost your productivity! Greenhouse is a cloud-based continuous integration service that builds, tests and distributes your apps for every commit without any complicated configuration or setup. We help you build higher quality apps that are delivered to end-users faster.",
+      "url": "http://greenhouseci.com/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired - The Marketplace for Android Developer Jobs",
+      "summary": "Android developers are in demand, so shouldn't companies apply to you? On Hired, that's exactly how it works. Get 5+ job offers from companies like Uber, Stripe, and Facebook with 1 application. Join Hired today and get a 1k bonus when you get a job!",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "PhotoEditor SDK for Android",
+      "summary": "The Imgly PhotoEditor SDK provides a solution for developers seeking to add powerful, full-featured photo editing to their Android apps. The super sleek image editing UI and high performance, GPU accelerated processing guarantee an editing experience your users will love.",
+      "url": "https://www.photoeditorsdk.com/?utm_source=Newsletter%20&utm_medium=Android%20Weekly%20&utm_campaign=Android%20Weekly%20Sponsored%20Link%20Issue%20200",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer, Android",
+      "summary": "Centralway’s vision is to create the world’s leading mobile banking platform. Therefore, we are looking for highly skilled Android Engineers, who are interested in changing the future of mobile banking with us.",
+      "url": "https://www.centralway.com/en/careers/open-positions/details#oOgFZfws",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "MetaBrite is using data analysis to change how food is used worldwide. We are offering an opportunity to work with a group of brilliant technologists and successful business executives who are passionate about impacting the lives of real people on a global scale.",
+      "url": "http://www.metabrite.com/jobs/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Applications QA Engineer - Apple",
+      "summary": "Changing the world is all in a day's work at Apple. If you love innovation, here's your chance to make a career of it. You'll work hard. But the job comes with more than a few perks. Apple has a world-class reputation for product quality and we need your help to keep those high standards in our Android Applications.",
+      "url": "https://ars2.equest.com/?response_id=5b136eb36cf3a0f4dab3b33c81035a11",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Applications SW Engineer - Android - Apple",
+      "summary": "Changing the world is all in a day's work at Apple. If you love innovation, here's your chance to make a career of it. You'll work hard. But the job comes with more than a few perks. Imagine what you could do at Apple, where great ideas have a way of becoming great products, services, and customer experiences very quickly.",
+      "url": "https://ars2.equest.com/?response_id=6c106dbdbb26bece33274d74492e4144",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Mobile Developer",
+      "summary": "Khan Academy is on a mission to provide a free, world-class education for anyone, anywhere. See the impact you can make at http://khan.co/ka_stories and come help build apps to deliver free high-quality learning content using the latest Android technologies (RxJava, Dagger, Retrofit, etc)",
+      "url": "http://grnh.se/2cmief",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Yelp connects consumers with great local businesses all across the world. We’re looking for Android developers of all levels who love creating delightful user experiences for millions of people and thrive in taking ownership of the product they work on.",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rxlint",
+      "summary": "rxlint is (currently) a single lint check that checks if a rxjava subscriber is handling the onError() callback.",
+      "url": "https://bitbucket.org/littlerobots/rxlint",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Strictmode-notifier",
+      "summary": "An Android library that enhances the StrictMode reporting, including heads-up notification of violations, custom actions that called when violations occur, and a violation history viewer.",
+      "url": "https://github.com/nshmura/strictmode-notifier",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.0",
+      "summary": "Android Studio 2.0 has been released. The underlying IDE is based on IntelliJ 15 so many great updates here. Lot's of improvements with instant run and a faster Android Emulator. Cloud Test Lab Integration can be used directly from Android Studio. Grab it while it's hot.",
+      "url": "http://android-developers.blogspot.de/2016/04/android-studio-2-0.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Dryrun",
+      "summary": "Try any android library hosted online directly from the command line",
+      "url": "https://github.com/cesarferreira/dryrun",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Spring Cleaning Tech Talks",
+      "summary": "Recently, John Rodriguez, Lisa Neigut, Jake Wharton, and Lisa Wray gave lightning talks and participated in a panel discussion at Squares “Android Spring Cleaning” event.",
+      "url": "https://corner.squareup.com/2016/04/android-spring-cleaning-videos.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon SF 2016",
+      "summary": "Here's the playlist for the full set of recorded videos from Droidcon SF",
+      "url": "https://www.youtube.com/playlist?list=PLnVy79PaFHMXpPlgs1uUny8eb-PEfEQNn",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Effective Java for Android Developers – Item #9",
+      "summary": "In this mini Fragment, Kaushik Gopal introduces Joshua’s ninth Item: Always override hashCode when you override equals.",
+      "url": "http://fragmentedpodcast.com/episodes/34/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Designing Offline Application Case Studies",
+      "summary": "This is a follow up talk to Yigit Boyar's Android Application Architecture IO'15 Session. After a quick review, he goes over a list of case studies and see how they can be implemented for better user experience and performance.",
+      "url": "https://www.youtube.com/watch?v=n8nG5K_3BJM",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "1st round of speakers for #droidconDE announced",
+      "summary": "As droidcon Berlin 2016 is getting closer, the conference program is starting to shape. Find the first round of accepted sessions of the Call for Papers here. As announced earlier this year droidcon Berlin also has two amazing keynote speakers: Joanna Smith and Corey L. Latislaw!",
+      "url": "http://droidcon.de/en/news/first-speakers-and-sessions-online-0",
+      "sponsored": false
+    }
+  ]
+}

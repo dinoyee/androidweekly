@@ -1,0 +1,231 @@
+{
+  "number": 451,
+  "date": "2021-01-31",
+  "href": "/issues/issue-451",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上為 UI 狀態建模",
+      "summary": "Stojan Anastasov 說明保存檢視狀態的各種做法與取捨，並介紹協助你選擇合適做法的工具。",
+      "url": "https://lordraydenmk.github.io/2021/modelling-ui-state/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "圖解垃圾回收",
+      "summary": "Denis Crăciunescu 以圖解說明 Android 的垃圾回收如何運作。",
+      "url": "https://proandroiddev.com/a-garbage-collection-story-2421b96e4c84",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實用的 ADB 指令",
+      "summary": "Alex Zhukovich 介紹幾個 ADB 指令，讓你更有效率地操作裝置與測試應用程式。",
+      "url": "https://alexzh.com/helpful-adb-commands/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Google Play 發布應用程式",
+      "summary": "Karol Wrótniak 為應用程式與產品負責人整理完整指南，協助他們順利將應用程式提交至 Google Play。",
+      "url": "https://www.thedroidsonroids.com/blog/how-publish-app-google-play-guide-and-checklist",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將設計系統遷移至 Jetpack Compose，第 3 篇：互通與測試",
+      "summary": "Adam Bennett 在第 3 篇示範如何將 Jetpack Compose 整合到既有的 View 應用程式，以及如何測試剛寫好的 composable。",
+      "url": "https://adambennett.dev/2021/01/migrating-your-design-system-to-jetpack-compose-part-3-interop-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用漸層為文字上色",
+      "summary": "Android 的樣式系統功能強大，卻沒有內建的文字漸層上色方式。Chris Margonis 示範如何實現這個效果。",
+      "url": "https://medium.com/plum-engineering/using-gradient-for-styling-text-1df9c87c0869",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Dagger 遷移至 Hilt",
+      "summary": "Massimo Carli 將既有應用程式的程式碼從 Dagger 遷移至 Hilt，帶你了解 Hilt 如何簡化 Dagger 的使用。",
+      "url": "https://www.raywenderlich.com/14212867-migrating-from-dagger-to-hilt",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 擴充功能的反模式",
+      "summary": "Vasya Drobushkov 舉出幾個例子，說明新增 Kotlin 擴充功能時應避免的反模式。",
+      "url": "https://krossovochkin.com/posts/2021_01_25_bad_kotlin_extensions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何自訂 Android Snackbar",
+      "summary": "Snackbar 是 Android 顯示訊息的方式之一。Vlad Sonkin 介紹如何使用及自訂 Snackbar。",
+      "url": "https://vladsonkin.com/how-to-customize-android-snackbar/?utm_source=feedly&utm_medium=rss&utm_campaign=how-to-customize-android-snackbar",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 與 Coroutines 比較",
+      "summary": "為了評估是否從 RxJava 改用協程，Dan Lew 列出兩者各自的優缺點。",
+      "url": "https://blog.danlew.net/2021/01/28/rxjava-vs-coroutines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Paging 3 更輕鬆地實作分頁",
+      "summary": "Metin Özcura 介紹仍處於 alpha 階段的新版 Paging 3 函式庫，並比較它與前一版的差異。",
+      "url": "https://proandroiddev.com/paging-3-easier-way-to-pagination-part-1-584cad1f4f61",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在多行程應用程式中使用 WorkManager",
+      "summary": "Ben Weiss 介紹剛發布的 WorkManager 2.5.0，說明它如何簡化多行程環境中的使用方式，並改善穩定性。",
+      "url": "https://medium.com/androiddevelopers/workmanager-2-5-0-stable-released-701b668cd064",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kakao 測試 UI，以 MockWebServer 測試 REST API",
+      "summary": "Android UI 測試通常使用原生測試框架 Espresso。Caner Gulgec 示範如何用 Kakao 撰寫 UI 測試，並模擬 REST API 回應。",
+      "url": "https://labs.armut.com/ui-testing-with-kakao-testing-rest-apis-using-mockwebserver-41be19398e72",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "kapt 隱藏的測試成本",
+      "summary": "Zac Sweers 發現，即使沒有要求，kapt 仍會在建置測試時執行，並分享避開這項額外成本的方法。",
+      "url": "https://www.zacsweers.dev/kapts-hidden-test-costs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Firebase 打造高品質應用程式的技巧",
+      "summary": "Maria Neumayer 分享團隊使用 Firebase 的幾項做法，讓應用程式持續維持最佳狀態。",
+      "url": "https://medium.com/googleplaydev/tips-for-building-a-quality-app-with-firebase-dd21cbbb7b99",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在純 Jetpack Compose 專案中實作導覽，第 1 篇",
+      "summary": "Karan Dhillon 示範如何在沒有 Fragment 的 Compose 專案中使用 Navigation 元件。",
+      "url": "https://proandroiddev.com/navigating-in-a-pure-jetpack-compose-project-part-1-8654533d6670",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Standard Library Safari：字串",
+      "summary": "JetBrains 在《Kotlin Standard Library Safari》系列中探索 Kotlin 標準函式庫的實用功能。本集聚焦字串，介紹如何操作字串、擷取資訊、比較字串等。",
+      "url": "https://dev.to/kotlin/kotlin-standard-library-safari-strings-3lj1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "你將參與 Android 應用程式開發，為 GoPro 相機、媒體與雲端內容打造媒體管理、編輯及故事創作功能，讓使用者記錄、重溫並分享自己的體驗與熱愛的事物。",
+      "url": "https://grnh.se/06008cf71us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Citizen 是美國排名第 1 的安全應用程式，致力於讓世界更安全。Citizen 提供 911 事件警報，讓人們能用手機守護自己、在乎的人與地方。這個職位將負責推動 Android 行動產品開發與交付。",
+      "url": "https://boards.greenhouse.io/citizen/jobs/4014185003",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Balloon",
+      "summary": "類似工具提示的輕量級彈出元件，支援箭頭與動畫，可完全自訂。",
+      "url": "https://github.com/skydoves/balloon",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "#AndroidDevJourney 開發者焦點：1 月號",
+      "summary": "Google 透過 #AndroidDevJourney 介紹幾位出色的 Android 開發者。",
+      "url": "https://android-developers.googleblog.com/2021/01/androiddevjourney-spotlight-january.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓更多駕駛使用你的 Android Auto 應用程式",
+      "summary": "現在可以透過 Google Play Store 的公開測試管道發布導航、停車與充電應用程式，觸及更多駕駛。",
+      "url": "https://android-developers.googleblog.com/2021/01/expanding-reach-of-your-android-auto.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Firebase 實驗性擴充功能",
+      "summary": "Firebase Extensions 讓你只要按一下按鈕，就能為應用程式加入新功能。Google 發表 Experimental Extensions 與 Community Extensions 兩種新類型。",
+      "url": "https://firebase.googleblog.com/2021/01/firebase-extensions-experimental.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ProGuard 規則視覺化新工具",
+      "summary": "ProGuard 開發商 Guardsquare 發布線上工具，可直觀查看 ProGuard 規則對 APK 的影響。",
+      "url": "https://playground.proguard.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Standard Library Safari：字串",
+      "summary": "全新 YouTube 系列《Kotlin Standard Library Safari》帶你認識 #Kotlin 內建的各種實用功能。",
+      "url": "https://www.youtube.com/watch?v=n4WBip822A8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "搭配 Kotlin Coroutines 使用 gRPC",
+      "summary": "Mohit Sarveiya 介紹 gRPC，這項技術讓你能在任何平台透過 Protocol Buffers 呼叫伺服器端邏輯。",
+      "url": "https://www.youtube.com/watch?v=3ARWVHKVBfk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Hilt：Android 上的相依性注入",
+      "summary": "Joe Birch 透過系列影片逐步示範如何開發應用程式，並使用 Hilt 實作相依性注入。",
+      "url": "https://www.youtube.com/playlist?list=PLygXnm_B3n4yj5emi83WOL1cN7tynfAH4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Motion Layout 中使用關鍵影格",
+      "summary": "Sean 示範如何在 Motion Layout 中使用關鍵影格加入旋轉與平移，調整單一 View 在畫面上的移動路徑。",
+      "url": "https://www.youtube.com/watch?v=n_om_WcfSOM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "JAI Conversational Framework",
+      "summary": "Vitaliy Gorbachev 介紹 JAI Conversational Framework，讓你無須採用市場上任何大廠的服務，就能為應用程式建立對話式介面。",
+      "url": "https://talkingkotlin.com/jaicf/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "現代 Android 開發中的 Intent",
+      "summary": "Intent 讓 Android 元件彼此通訊。Vlad Sonkin 探討 Jetpack 時代的 Intent，以及應用程式如何使用它。",
+      "url": "https://www.youtube.com/watch?v=9HVMqj0nTJY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Analytics for Firebase 入門",
+      "summary": "Patrick Martin 介紹如何在以 Kotlin 開發的 Android 應用程式中使用 Google Analytics。",
+      "url": "https://www.youtube.com/watch?v=aaQoqGELrQ4&feature=emb_title",
+      "sponsored": false
+    }
+  ]
+}

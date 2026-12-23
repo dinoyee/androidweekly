@@ -1,0 +1,196 @@
+{
+  "number": 176,
+  "date": "2015-10-25",
+  "href": "/issues/issue-176",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android M: What’s that “Broadcast Tile” for?",
+      "summary": "If you’ve spent any time poking around the System UI Tuner on Android M, you’ve likely noticed the option to add a “Broadcast Tile” to Quick Settings. The article shares some code samples about how to make use of it.",
+      "url": "https://medium.com/@kcoppock/android-m-what-s-that-broadcast-tile-for-d1cd3a477a5f#.kp31dowmi",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Basic Project Architecture for MVP",
+      "summary": "Here's another article describing the Model-View-Presenter approach to Android development.",
+      "url": "https://medium.com/mobiwise-blog/android-basic-project-architecture-for-mvp-72f4b33252d0#.4qajgfbg2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material ProgressBar",
+      "summary": "Mark Allison's challenge was to come up with a lightweight approximation of the material ProgressBar which would work on older devices. In this post he’ll take a look at the solution to that problem.",
+      "url": "https://blog.stylingandroid.com/material-progressbar/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing the Geofencing API",
+      "summary": "Etienne Lawlor found the existing set of tools to test the Geofencing API lacking. This is how he ended up testing the Geofencing API.",
+      "url": "https://medium.com/@etiennelawlor/testing-the-geofencing-api-2e4dcbff94b4#.nb7sy9ou1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What is all this Clean Architecture jibber-jabber about?",
+      "summary": "The author describes what he's found implementing a new architecture's solution called Catan Architecture, a hexagonal architecture for Android.",
+      "url": "http://pguardiola.com/blog/clean-architecture-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using hardware layers to improve animation performance",
+      "summary": "During animations your views may be redrawn each frame. If you use view layers, instead of having to redraw each frame, views render once into an off-screen buffer which can be reused.",
+      "url": "http://blog.danlew.net/2015/10/20/using-hardware-layers-to-improve-animation-performance/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build Material Design App with Design Support Library",
+      "summary": "Here's a new CodeLab from Google that walks you through implementing Material Design in your app.",
+      "url": "http://www.code-labs.io/codelabs/material-design-style/index.html?index=..%2F..%2Findex#0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Maps No Longer Requires Storage Permission!",
+      "summary": "From the next release of the Google Play services SDK, the requirement for the WRITE_EXTERNAL_STORAGE permission will be completely dropped from the Google Maps Android API.",
+      "url": "https://medium.com/google-developer-experts/storage-permission-with-google-maps-on-android-d2bc7ead412a#.645uu32l4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sustainable Android Tests with Page Objects",
+      "summary": "When writing tests for your application's user interface, you will quickly recognize that the same actions are often repeated multiple times. As is always the case in software development, we can address the problem of leaking implementation with another layer of abstraction called Page Objects.",
+      "url": "https://newcircle.com/s/post/1772/2015/10/16/tutorial-sustainable-android-tests-with-page-objects",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Fabulous Goes Material",
+      "summary": "After 264 emails with tons of exchanges, 200+ mock screens, 30+ interaction prototypes, Taylor Ling has released a new app. This articles describes some of that process.",
+      "url": "http://androiduiux.com/2015/10/20/the-fabulous-goes-material/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advanced RxJava: ConnectableObservables (part 1)",
+      "summary": "We learned about constructing cold (i.e., range) and hot observables (i.e., UnicastSubject) but nothing specific so far about how to convert between the two. Here's an article that describes the process.",
+      "url": "http://akarnokd.blogspot.com/2015/10/connectableobservables-part-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Development Tidbits // No. 2",
+      "summary": "Welcome to the 2nd edition of the Android Tidbits series!",
+      "url": "http://willowtreeapps.com/blog/android-development-tidbits-no-2/?utm_source=social&utm_medium=social&utm_campaign=android-development-tidbits-no2_CF",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "New Activity Recognition SDK - 4x as fast/accurate",
+      "summary": "If you use Android Activity Recognition check out the free PathSense SDK that is 4x as fast and more power efficient than Google's homegrown solution. A complete drop-in solution for the Google Play Services Activity Recognition. Join their beta now.",
+      "url": "https://pathsense.com/awesomeactivity/",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "(Senior) Android Developer",
+      "summary": "We're looking for an Android Dev who wants to take serious responsibility and independence with decision making. Apply and join a diverse, smart and friendly bunch of people working on a great product in Berlin.",
+      "url": "https://blinkist.recruiterbox.com/jobs/fk0h8ny",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer - Build an SDK",
+      "summary": "Want to work with cutting-edge technology and a motivated, talented team? You speak Java but are not afraid of touching C++ as well? You love reactive programming? You enjoy API design and building something that is used by millions of people? Come work with us!",
+      "url": "https://pspdfkit.com/jobs/#android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Fontbinding",
+      "summary": "A full example of custom fonts in XML using data binding and including font caching.",
+      "url": "https://github.com/lisawray/fontbinding",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FlowingDrawer",
+      "summary": "Swipe right to display drawer with flowing & bouncing effects.",
+      "url": "https://github.com/mxn21/FlowingDrawer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Lobsterpicker",
+      "summary": "Lobsterpicker is a library for android material design made to support apps and developers if a color should be choosen by a user.",
+      "url": "https://github.com/LarsWerkman/Lobsterpicker",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Development Immersive",
+      "summary": "Google announced that they have teamed up with General Assembly (GA) to create a new Android Development Immersive training course.",
+      "url": "http://android-developers.blogspot.com/2015/10/google-developers-teams-up-with-general.html?linkId=18162703",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "An IntelliJ / Android Studio plugin for WiFi connected devices",
+      "summary": "Here's a new open source IntelliJ / Android Studio plugin to deploy, run and debug your Andorid apps over WiFi (without a USB cable connected) pressing only one button.",
+      "url": "https://plus.google.com/113580734717729548552/posts/D4Hum4Fhw6i",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "ViewInspector",
+      "summary": "Combines several useful tools like Scalpel and Probe into a view inspection toolbar for android development.",
+      "url": "https://github.com/xfumihiro/ViewInspector",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Big Android BBQ 2015",
+      "summary": "The Big Android BBQ (BABBQ) is a developer event like no other; an Android combo meal that delivers super-sized portions of education and entertainment. Here's the playlist of all the published videos from the event.",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc_HyE1QX9heAgTPdAMqc50z",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "IntelliJ IDEA Tips and Tricks",
+      "summary": "Here are many tips and tricks for using IntelliJ IDEA (and Android Studio) to help you be quite productive. I would say it is a plethora of tips & tricks.",
+      "url": "https://www.youtube.com/watch?v=eq3KiAH4IBI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Going Reactive, An Android architectural journey",
+      "summary": "Matthias Käppler gives an overview of what our Android application architecture has evolved into, and how the use of RxJava for dealing with asynchronous streams of events has impacted its design, from data sources, to business logic and presentation.",
+      "url": "https://www.youtube.com/watch?v=R16OHcZJTno&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Annyce Davis",
+      "summary": "Annyce Davis works on video on the Washington Post app. Hear her talk about playing video on Android, build flavors, clean architecture, testing and public speaking",
+      "url": "https://www.youtube.com/watch?v=t1mF7_R59iI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Design notes with Arthur Bodolec",
+      "summary": "This week Liam Spradlin talked to Arthur Bodolec, Design Co-founder of Feedly!",
+      "url": "http://www.designnotes.fm/all/with-arthur-bodolec",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "AnDevCon, November 14-16, San Francisco",
+      "summary": "AnDevCon is the leading technical conference for software developers building Android apps, including for the enterprise, commercial software companies, or hot start-ups. Each event hosts software developers and more than 30 exhibitors, all 100% focused on Android development",
+      "url": "http://www.andevcon.com",
+      "sponsored": false
+    }
+  ]
+}

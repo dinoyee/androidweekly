@@ -1,0 +1,161 @@
+{
+  "number": 420,
+  "date": "2020-06-28",
+  "href": "/issues/issue-420",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "被遺忘的建構子設計藝術",
+      "summary": "Dagger 等工具容易讓建構子出現過多參數，Danny Preussler 探討如何讓這些建構子更好管理。",
+      "url": "https://proandroiddev.com/the-forgotten-art-of-construction-cfedc368e67f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack App Startup：有條理地管理啟動邏輯",
+      "summary": "Bevan Steele 介紹新推出的 Jetpack App Startup 函式庫，說明如何更妥善地掌控 App 啟動時的各項初始化工作。",
+      "url": "https://www.rockandnull.com/app-startup-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Hilt：Application 層級的程式碼產生機制",
+      "summary": "Joe Birch 開始深入解析 Hilt 的內部運作，本篇聚焦於 @HiltAndroidApp 註解。",
+      "url": "http://joebirch.co/android/exploring-dagger-hilt-application-level-code-generation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Flow 與 Channel：第 2 篇",
+      "summary": "Julián Ezequiel Picó 在本系列深入探討 Channel 與 Flow 的 API，第 2 篇接著探討 Flow。",
+      "url": "https://medium.com/swlh/going-deep-on-flows-channels-part-2-flows-c30fee00c2a4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Flow 與 Channel：第 1 篇",
+      "summary": "Julián Ezequiel Picó 在本系列深入探討 Channel 與 Flow 的 API，第 1 篇從冷串流與熱串流談起。",
+      "url": "https://proandroiddev.com/going-deep-on-flows-channels-part-1-streams-5ae8b8491ac4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Surface Duo 測試技巧",
+      "summary": "Cesar 分享幾個技巧，協助開發者在 Surface Duo 模擬器上執行自動化測試。",
+      "url": "https://devblogs.microsoft.com/surface-duo/surface-duo-testing-tips-tricks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "介紹 Luch：在 Android 上掃描 BLE 信標的新函式庫",
+      "summary": "Artem Gapchenko 介紹一個新函式庫，可在 Android 上掃描 BLE 信標。",
+      "url": "https://proandroiddev.com/introducing-luch-a-new-library-for-ble-beacon-scans-on-android-50c1cb1623c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NumberPicker",
+      "summary": "Mark Allison 最近使用 NumberPicker 時遇到不少挫折，本文整理其中幾個問題與替代做法。",
+      "url": "https://blog.stylingandroid.com/numberpicker/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "軟體文件別再用 Foo、Bar、Baz 等名稱",
+      "summary": "Vasiliy Zukanov 說明為何文件與範例程式碼應避免無意義的占位名稱，並改用能表達用途的名稱。",
+      "url": "https://www.techyourchance.com/never-use-foo-bar-baz/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 分析堆疊追蹤",
+      "summary": "Segun Famisa 示範如何快速運用 Android Studio 內建的堆疊追蹤分析工具，讓錯誤更容易偵錯。",
+      "url": "https://segunfamisa.com/posts/analyze-stack-trace-in-android-studio",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 泛型",
+      "summary": "Magda Miu 詳細介紹 Kotlin 泛型。",
+      "url": "https://magdamiu.com/2020/06/21/generics-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "把握 App 重寫的機會",
+      "summary": "準備大規模重寫 App 時，值得先花時間設計並建構核心架構，再陸續加入功能。Snap Android 團隊分享了他們的做法。",
+      "url": "https://eng.snap.com/making-the-most-of-a-rewrite",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "介紹 Hephaestus",
+      "summary": "Square 團隊為了簡化 Dagger 的使用流程、縮短開發週期，推出 Kotlin 編譯器外掛 Hephaestus，自動將 Dagger 模組與元件介面加入指定的 Dagger 元件。",
+      "url": "https://developer.squareup.com/blog/introducing-hephaestus/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用非同步 Flow 驅動反應式 App：第 5 篇",
+      "summary": "Raul Hernandez Lopez 認為將邏輯移出 View 能讓程式碼更容易測試。他在第 5 篇逐步示範如何實作 View Delegate。",
+      "url": "https://proandroiddev.com/fueled-reactive-apps-with-asynchronous-flow-part-5-view-delegate-implementation-61a47a727e95",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "luch",
+      "summary": "這個精簡的函式庫只有一個用途：在 App 於前景執行時監控附近的信標。",
+      "url": "https://github.com/agap/luch",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "hephaestus",
+      "summary": "Hephaestus 是 Kotlin 編譯器外掛，會自動合併 Dagger 模組與元件介面，簡化使用 Dagger 進行相依性注入的流程。",
+      "url": "https://github.com/square/hephaestus",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "公布 #AndroidDevChallenge 得主",
+      "summary": "開發者持續拓展 Android 的應用領域，Google 於 2019 年重啟 Android Developers Challenge，聚焦於運用裝置端機器學習實現「Helpful Innovation」。本文公布得獎名單。",
+      "url": "https://android-developers.googleblog.com/2020/06/dev-challenge-winners.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Kotlin 提升伺服器端開發效率",
+      "summary": "Kotlin 團隊推出全新的 Kotlin Server 頁面，收錄框架、工具、應用案例與教學等資訊。",
+      "url": "https://kotlinlang.org/lp/server-side/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Actions Builder & Actions SDK",
+      "summary": "Actions Builder 與 Actions SDK 可用於開發、測試及部署對話式 Action。",
+      "url": "https://www.youtube.com/playlist?list=PLOU2XLYxmsIJ5qQKAYt45zZNMU9h1Grpm",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：學習機器學習",
+      "summary": "本集由 Chet 和 Tor 與 Hoi Lam 和 Matej Pfajfar 聊聊 Android 上的機器學習。",
+      "url": "http://androidbackstage.blogspot.com/2020/06/episode-142-machine-learning-learning.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Makers 2020",
+      "summary": "Android Makers 2020 的完整影片集。",
+      "url": "https://www.youtube.com/playlist?list=PLn7H9CUCuXAsILGb3mNo654e2G-d9K_I1",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "number": 441,
+  "date": "2020-11-22",
+  "href": "/issues/issue-441",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "There is no copy method for Sealed Classes in Kotlin!",
+      "summary": "Ivan Morgillo shows how ArrowKt's tools can help with writing simpler code when using nested sealed classes.",
+      "url": "https://ivanmorgillo.com/2020/11/19/doh-there-is-no-copy-method-for-sealed-classes-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "5 New Test Automation Frameworks for Android (2020)",
+      "summary": "The year is slowly coming to an end, so it’s just the right time to look into what’s new around test automation frameworks. Petzl Stephan lists 5 new frameworks you might not have heard of yet.",
+      "url": "https://medium.com/@stoefln/5-new-test-automation-frameworks-for-android-2020-a8151535b8cc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Ultimate Guide to Android App I18n and L10n",
+      "summary": "Does your app have the potential to impact millions of people worldwide? Make sure it can reach as many as possible with these best practices for Android app internationalization (i18n) and localization (l10n).",
+      "url": "https://proandroiddev.com/the-ultimate-guide-to-android-app-internationalization-and-localization-89b6c33fe741",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Tutorial for Android: Getting Started",
+      "summary": "In this Jetpack Compose tutorial by Alex Sullivan, you’ll learn to use the new declarative UI framework being developed by the Android team by creating a cookbook app.",
+      "url": "https://www.raywenderlich.com/15361077-jetpack-compose-tutorial-for-android-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fully cross-platform Kotlin applications (almost)",
+      "summary": "Arkadii Ivanov shows that Decompose and JetBrains Compose libraries, when used together, allow us to share most of the code, including navigation and UI with multiple platforms.",
+      "url": "https://proandroiddev.com/fully-cross-platform-kotlin-applications-almost-29c7054f8f28",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building SwipeView using MotionLayout",
+      "summary": "MotionLayout helps us build complex view motions based on user interactions, while automatically reversing that motion, all out of the box. Balarka shows how to do it.",
+      "url": "https://proandroiddev.com/building-swipeview-using-motionlayout-7a80fd06401c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Substituting LiveData: StateFlow or SharedFlow?",
+      "summary": "Kotlin Coroutines introduced two Flow types, SharedFlow and StateFlow. Patrick Steiger writes about substituting LiveData with one of those new types, or both.",
+      "url": "https://proandroiddev.com/should-we-choose-kotlins-stateflow-or-sharedflow-to-substitute-for-android-s-livedata-2d69f2bd6fa5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Guide: Ranges in Kotlin",
+      "summary": "Alex Zhukovich explores ranges in Kotlin to understand how it can simplify development. In the end, he creates a custom range for the delivery time of a restaurant base on open and close time.",
+      "url": "https://alexzh.com/guide-ranges-and-progressions-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ShapedBottomNavigationView - Part 2",
+      "summary": "Sometimes we have designs that are not possible using the Framework or Material Components widgets as-is. Mark Allison walks us through such a case and how he overcame challenges in the implementation.",
+      "url": "https://blog.stylingandroid.com/shapedbottomnavigationview-part-2/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "When is a Type not a Type? Kotlin in the IDE",
+      "summary": "Paul Blundell explains the ‘show type hints’ feature of IntelliJ.",
+      "url": "https://blog.blundellapps.co.uk/when-is-a-type-not-a-type-kotlin-in-the-ide/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android LiveData And Passive Views: 3 Simple Tips",
+      "summary": "LiveData is a part of Android Architecture Components and represents an observable, lifecycle-aware component. In this article, Vlad Sonkin demonstrates the role of LiveData in architecture with 3 simple tips to use it even better.",
+      "url": "https://vladsonkin.com/android-livedata-and-passive-views-3-simple-tips/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting our apps ready for Jetpack Compose",
+      "summary": "There are a collection of things that we can start or continue doing to make the transition to compose smoother when the time comes. Follow Joe Birch's guide to get your apps ready.",
+      "url": "https://joebirch.co/android/getting-our-apps-ready-for-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose: ViewModels",
+      "summary": "Chances are you are familiar with Jetpack's ViewModel and the unidirectional data flow. But how does it fit in with the new Jetpack Compose? Let Bevan Steele explain.",
+      "url": "https://www.rockandnull.com/jetpack-compose-viewmodel/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Effect Handlers",
+      "summary": "Learn how to run your side effects bound to the @Composable lifecycle with this article by Jorge Castillo.",
+      "url": "https://jorgecastillo.dev/jetpack-compose-effect-handlers",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Enforcing Team Rules with Lint: Tests 🧐",
+      "summary": "Zarah Dominguez wraps up here series on how to write a custom lint rule, with a way to write unit tests for the rule.",
+      "url": "https://zarah.dev/2020/11/20/todo-test.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Shared flows, broadcast channels.",
+      "summary": "Roman Elizarov describes Kotlin Flow, SharedFlow & StateFlow, and how they improve the usability of coroutines.",
+      "url": "https://elizarov.medium.com/shared-flows-broadcast-channels-899b675e805c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Practical network for Android Developers (part 1)",
+      "summary": "Check out Dinorah Tovar's series on “Practical Network for Android Developers”, where she'll cover topics from HTTP and Network Layer all the way to Testing, Mocks, and Integration.",
+      "url": "https://medium.com/knowing-android/practical-network-for-android-developers-part-1-e74944f57a85",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer - Java / Kotlin",
+      "summary": "Help build one of the most well-loved recipe apps worldwide. FitMenCook has an average Google Play Store rating of 4.7. You will have autonomy over the codebase, written in Java & Kotlin. This is a part-time position, offering an exciting roadmap of new functionality.",
+      "url": "https://nibbleapps.com/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Join our team as a Senior Android Engineer and help shape the technology that powers the DuckDuckGo search experience. As part of our growing team, you will collaborate with team members at all levels to identify and close major gaps in our products.",
+      "url": "https://duckduckgo.applytojob.com/apply/kRBTdGBZXp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Landscapist",
+      "summary": "Jetpack Compose image loading library which can fetch and display network images using Glide, Coil, Fresco",
+      "url": "https://github.com/skydoves/Landscapist",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Decompose",
+      "summary": "Kotlin Multiplatform lifecycle-aware business logic components (aka BLoCs) with routing functionality and pluggable UI (Jetpack Compose",
+      "url": "https://github.com/arkivanov/Decompose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Getting your app approved for background location access",
+      "summary": "If your app uses background location data, you must submit a form for review and receive approval by January 18, 2021 so your apps can stay on Google Play.",
+      "url": "https://android-developers.googleblog.com/2020/11/tips-for-getting-your-app-approved-for-background-location-access.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Roman Elizarov is the new Project Lead for Kotlin",
+      "summary": "Andrey Breslav is stepping down as the Project Lead for Kotlin. Roman Elizarov is the new Project Lead.",
+      "url": "https://blog.jetbrains.com/kotlin/2020/11/roman-elizarov-is-the-new-project-lead-for-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "New Android App Bundle and target API level requirements in 2021",
+      "summary": "In 2021, Google is continuing with their annual target API level update, requiring new apps to target API level 30 (Android 11) in August and in November for all app updates.",
+      "url": "https://android-developers.googleblog.com/2020/11/new-android-app-bundle-and-target-api.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin flows",
+      "summary": "New Android Developer documentation on Kotlin Flow.",
+      "url": "https://developer.android.com/kotlin/flow",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Built-in delegates",
+      "summary": "Kotlin makes implementing delegates easy and provides several built-in delegates in its library. In this video, we take a close look at these built-in delegates and see how they work.",
+      "url": "https://www.youtube.com/watch?v=s5qn5QhFntY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Summit 2020",
+      "summary": "Videos of all the presentations from Android Summit 2020.",
+      "url": "https://www.youtube.com/playlist?list=PLzJZrgVJE8BYZvsHFe2M3FjjTmjbcT6hH",
+      "sponsored": false
+    }
+  ]
+}

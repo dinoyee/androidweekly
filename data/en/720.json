@@ -1,0 +1,189 @@
+{
+  "number": 720,
+  "date": "2026-03-29",
+  "href": "/issues/issue-720",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Release white-label apps with a single click",
+      "summary": "Shipping white-label apps used to mean repeating the same steps and signing in and out of Google Play Console dozens of times per release. With Runway, ship everything in one place, just once.",
+      "url": "https://www.runway.team/use-case/white-label?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=feb-8-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build Your Own Landscapist Image Plugin in Jetpack Compose",
+      "summary": "Jaewoong Eum (skydoves) explores the ImagePlugin architecture in Landscapist, showing how to build custom plugins for the image loading lifecycle.",
+      "url": "https://doveletter.dev/preview/articles/landscapist-image-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Meet Flexbox: The Powerful New Layout System for Compose",
+      "summary": "navczydev introduces Flexbox, the powerful new layout system for Jetpack Compose inspired by CSS flexbox concepts.",
+      "url": "https://navczydev.medium.com/meet-flexbox-the-powerful-new-layout-system-for-compose-446b1f65cc62",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile Observability: It’s About Time (and Latency)",
+      "summary": "Join Luciq on a new event series exploring how agentic AI is redefining what it means to truly observe, understand, and act on mobile app performance. Through candid conversations, real customer stories, you’ll understand what modern mobile observability looks like and how your team benefits.",
+      "url": "https://www.luciq.ai/events/mobile-observability-day?utm_source=thirdparty&utm_medium=androidweekly &utm_campaign=701PP00001S4oAVYAZ",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Crossing the Finish Line: StateFlow & SharedFlow in Kotlin Multiplatform",
+      "summary": "KMP Bits explores how to share ViewModels with StateFlow and SharedFlow in Kotlin Multiplatform, bridging Android Compose and SwiftUI.",
+      "url": "https://medium.com/@kmpbits/crossing-the-finish-line-stateflow-sharedflow-in-kotlin-multiplatform-2ccf847b5feb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Random Musings on the Android 17 Beta 3",
+      "summary": "Mark Murphy (CommonsWare) shares observations on Android 17 Beta 3's surprisingly large API changes and undocumented additions.",
+      "url": "https://commonsware.com/blog/2026/03/27/random-musings-android-17-beta-3.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Leveraging @RequireOptIn to create composables that can be used only in previews",
+      "summary": "Leonidas Partsas shows how to use @RequiresOptIn to enforce that certain composables are restricted to Compose Preview usage only.",
+      "url": "https://le0nidas.gr/2026/03/22/leveraging-requireoptin-to-create-composables-that-can-be-used-only-in-previews/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rich Content in Text Input in Jetpack Compose",
+      "summary": "Oğuzhan Aslan demonstrates how to handle rich content in Compose text inputs using the contentReceiver modifier.",
+      "url": "https://medium.com/p/0f4c1e8e830f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why HTTPS Alone Is Not Enough for Sensitive Android Payloads",
+      "summary": "James Cullimore explains why TLS is necessary but not sufficient for protecting sensitive payloads in Android apps.",
+      "url": "https://medium.com/gitconnected/why-https-alone-is-not-enough-for-sensitive-android-payloads-9ce0bfb99279",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "87 Results in Find Usages: Fixing Navigation Hell in Jetpack Compose",
+      "summary": "Andrew Malitchuk builds YACT, an IDE plugin that gives CompositionLocal values one-click navigation, visualization, and usage insights in Compose.",
+      "url": "https://proandroiddev.com/87-results-in-find-usages-fixing-navigation-hell-in-jetpack-compose-326567cd3807",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Debug, Fix and Verify Android Apps with a Coding Agent",
+      "summary": "Sergey Yamshchikov walks through DTA, an MCP-based CLI toolkit that gives AI assistants direct access to Android devices for debugging.",
+      "url": "https://yamsergey.medium.com/debugging-android-apps-with-ai-how-i-replaced-android-studios-inspector-with-an-mcp-server-848d17cbc989",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Turning a Wear OS Complication Into a Launcher Shortcut",
+      "summary": "James Cullimore shows how to implement a Wear OS complication that acts as a direct app launcher shortcut on the watch face.",
+      "url": "https://medium.com/gitconnected/turning-a-wear-os-complication-into-a-launcher-shortcut-581620d9de1c",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kstats",
+      "summary": "A Kotlin Multiplatform statistics toolkit covering distributions, hypothesis testing, correlation, descriptive stats, and sampling.",
+      "url": "https://github.com/Oremif/kstats",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "webauthn-kotlin-multiplatform",
+      "summary": "A Kotlin Multiplatform library providing standards-first building blocks for WebAuthn and passkey integrations.",
+      "url": "https://github.com/szijpeter/webauthn-kotlin-multiplatform",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The Third Beta of Android 17",
+      "summary": "Google announces Android 17 Beta 3 reaching platform stability with locked APIs, plus new behavior changes around large screens and security.",
+      "url": "http://android-developers.googleblog.com/2026/03/the-third-beta-of-android-17.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Beyond Infotainment: Extending Android Automotive OS for Software-defined Vehicles",
+      "summary": "Google announces AAOS SDV, an open-source expansion of Android Automotive OS beyond infotainment targeting software-defined vehicle platforms.",
+      "url": "http://android-developers.googleblog.com/2026/03/Beyond-Infotainment-Extending-Android-Automotive-OS-for-Software-defined-Vehicles.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Contact Picker: Privacy-First Contact Sharing",
+      "summary": "Google introduces the Android 17 Contact Picker, letting users grant apps access to only specific contacts instead of the broad READ_CONTACTS permission.",
+      "url": "http://android-developers.googleblog.com/2026/03/contact-picker-privacy-first-contact.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Redefining Location Privacy: New Tools and Improvements for Android 17",
+      "summary": "Google introduces a new location button and privacy improvements in Android 17, giving users easier one-time precise location access controls.",
+      "url": "http://android-developers.googleblog.com/2026/03/location-privacy.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "25 March 2026 Artifact Wave",
+      "summary": "CommonsWare highlights the March 25 Jetpack artifact wave, including new Room3 multiplatform targets and a new Wear Compose Remote artifact.",
+      "url": "https://commonsware.com/blog/2026/03/25/jetpack-artifact-wave.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "In what order are Compose modifiers applied?",
+      "summary": "Marcin Moskała explains the order in which Jetpack Compose modifiers are applied.",
+      "url": "https://youtu.be/ddTkt4aEgEI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 2.3.20, Android Bench, and more - TypeAlias Show #10",
+      "summary": "Dave Leeds covers the latest Kotlin and Android news including the Kotlin 2.3.20 release and Android Bench.",
+      "url": "https://www.youtube.com/watch?v=j5ArH74E38Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase AI Logic KSP (Android)",
+      "summary": "Firebase shows how to get started with Kotlin Symbol Processing (KSP) for the Firebase AI Logic SDK on Android.",
+      "url": "https://www.youtube.com/shorts/-ICdDmgCWUc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio has entered the agentic era",
+      "summary": "Android Developers demonstrates Android Studio's new agentic AI capabilities for building high-quality Android apps.",
+      "url": "https://www.youtube.com/watch?v=zGWbTIArNyk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Top 8 Android developer verification questions answered",
+      "summary": "Android Developers answers the top questions about the new Android developer verification program, including ADB installs and unregistered app flows.",
+      "url": "https://www.youtube.com/shorts/QddeILCKvZo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Explicit Backing Fields are experimental in Kotlin 2.3",
+      "summary": "Kotlin by JetBrains covers the new explicit backing fields syntax introduced as experimental in Kotlin 2.3.",
+      "url": "https://www.youtube.com/watch?v=PU-VdH8HhVA",
+      "sponsored": false
+    }
+  ]
+}

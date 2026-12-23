@@ -1,0 +1,203 @@
+{
+  "number": 281,
+  "date": "2017-10-29",
+  "href": "/issues/issue-281",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Toothpick 讓我愛上單元測試",
+      "summary": "單元測試能提升程式碼品質，但要寫好並不容易，尤其是類別有許多相依項目時。相依性注入函式庫 Toothpick 能讓這件事簡單許多。",
+      "url": "https://medium.com/groupon-eng/how-i-learned-to-love-unit-testing-with-toothpick-13ad305b35d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓應用程式支援 Switch Access",
+      "summary": "Rebecca Franks 解答 Android 無障礙開發的問題：「如何讓我的應用程式支援 Switch Access？」",
+      "url": "https://riggaroo.co.za/android-accessibility-switch-access/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "拖放與滑動移除",
+      "summary": "本文示範如何在 Android RecyclerView 中實作滑動移除與拖放手勢。",
+      "url": "https://therubberduckdev.wordpress.com/2017/10/24/android-recyclerview-drag-and-drop-and-swipe-to-dismiss/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造你的第一個 Google Assistant 技能",
+      "summary": "Mirek Stanek 示範如何為 Google Home 或 Google Assistant 打造對話式應用程式。",
+      "url": "https://medium.com/@froger_mcs/your-first-google-assistant-skill-883cf6c21545",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "線上更新 Android 字串",
+      "summary": "讓產品團隊自行修正錯字、調整 UI 文案，並為 Android 應用程式新增翻譯。整合 Lokalise SDK，每次修改字串都無須發布新版本。立即開始！",
+      "url": "https://lokalise.co",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 很酷，自訂屬性委派也一樣",
+      "summary": "Amanda Hill 很喜歡 Kotlin，她分享最愛的語言功能之一「委派屬性」，並介紹幾種用法。",
+      "url": "https://robots.thoughtbot.com/kotlin-is-dope-and-so-are-its-custom-property-delegates",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遷移至 Android Plugin for Gradle 3.0.0",
+      "summary": "Android Plugin for Gradle 3.0.0 是一次重大升級，大幅提升大型多模組專案的建置效能。為了達成這些改善，外掛程式的行為、DSL 與 API 都有部分不相容變更。",
+      "url": "https://developer.android.com/studio/build/gradle-plugin-3-0-0-migration.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Oreo 的色彩描述檔如何在 Pixel 2 與 2 XL 上運作",
+      "summary": "Carlos Lopez 解說色彩空間，以及 Oreo 為 Android 帶來哪些新的色彩描述檔功能。",
+      "url": "http://www.androidpolice.com/2017/10/25/oreos-color-profiles-work-pixel-2-2-xl/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 8.1 Developer Preview 1 隨筆",
+      "summary": "每當 Google 推出新的開發人員預覽版，Mark Murphy 都會翻閱 API 差異報告與功能概覽，找出值得開發者多加留意的變更。",
+      "url": "https://commonsware.com/blog/2017/10/25/random-musings-android-8p1-developer-preview-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "加入 Robinhood！我們打造免手續費的股票交易應用程式，讓更多人能參與美國金融體系。身為 Android 團隊的核心成員，你將改善這款獲獎應用程式，直接影響公司業務，也會用到 Kotlin、RxJava、Dagger 2 和 Room 等最新技術。",
+      "url": "http://grnh.se/2priaq1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "行動應用程式工程師",
+      "summary": "我們希望善用媒體與通知等讓行動裝置不可或缺的功能，讓使用者隨時隨地都能在 iOS 和 Android 裝置上寫部落格、管理網站或商店。",
+      "url": "https://automattic.com/work-with-us/mobile-engineer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxSSE",
+      "summary": "適用於 Android 與 Java 應用程式的 Server-Sent Events 用戶端。",
+      "url": "https://github.com/EnricSala/RxSSE",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Mezzanine",
+      "summary": "這個註解處理器可在編譯時產生程式碼，讓你同步讀取靜態 UTF-8 檔案。",
+      "url": "https://github.com/anthonycr/Mezzanine",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Time",
+      "summary": "利用泛型，在 Kotlin 中進行型別安全的時間運算。",
+      "url": "https://github.com/kizitonwose/Time",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.0",
+      "summary": "Android Studio 3.0 即日起開放下載。這個在 Google I/O 2017 發表的重大更新，著重於加快 Android 應用程式的開發速度。",
+      "url": "https://android-developers.googleblog.com/2017/10/android-studio-30.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 8.1 Developer Preview",
+      "summary": "Google 帶大家搶先一覽 Android 8.1。",
+      "url": "https://android-developers.googleblog.com/2017/10/android-81-developer-preview.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google's Maven Repository",
+      "summary": "現在可以直接瀏覽 Google 的 Maven Repository。",
+      "url": "https://dl.google.com/dl/android/maven2/index.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.1 Canary 1 現已推出",
+      "summary": "現在可透過 Canary 與 Dev 管道取得 Android Studio 3.1 Canary 1。",
+      "url": "https://androidstudio.googleblog.com/2017/10/android-studio-31-canary-1-now-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "實測 Android 8.1 Developer Preview",
+      "summary": "一覽 Google 這次更新的所有新內容。",
+      "url": "https://arstechnica.com/gadgets/2017/10/android-8-1-developer-preview-hands-on-everything-new-in-googles-latest-update/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "遷移至 Android Gradle Plugin 3.0.0",
+      "summary": "Android Plugin 3.0.0 透過多項改善縮短建置時間，多模組專案尤其受惠。",
+      "url": "https://www.youtube.com/watch?v=oBsbI8ICYKg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "第 100 集：聽眾提問",
+      "summary": "恭喜 Kaushik 與 Donn 的 Podcast 播出第 100 集，節目精彩又充滿實用資訊。",
+      "url": "http://fragmentedpodcast.com/episodes/100/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Android Things 打造 BrailleBox",
+      "summary": "Huyen 訪問 Buffer 的 Android 開發者兼 GDE Joe Birch，暢談他使用 Android Things 和打造 BrailleBox 的經驗。",
+      "url": "https://www.youtube.com/watch?v=vbFwvUbg5-8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Constraint Layout",
+      "summary": "Andrew Kelley 在雪梨 Android 聚會上介紹 ConstraintLayout。",
+      "url": "https://www.youtube.com/watch?v=M4GIr9V4QtM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio 3.0 新功能",
+      "summary": "Android Studio 3.0 帶來多項新功能與改進，包括支援 Kotlin、Android O API 與 Java 8 語言功能，也能偵錯外部 APK，支援 Instant Apps 模組與重構，並整合 Android Profiler。",
+      "url": "https://www.youtube.com/watch?v=0n9sBgds-Hs&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking Kotlin：多平台開發",
+      "summary": "Clue 的 Eugenio 聊聊如何跨平台共用 Kotlin 程式碼，以及 Kotlin 為 Clue 團隊帶來哪些幫助。",
+      "url": "http://talkingkotlin.com/Multiplatform-Development-with-Eugenio-Marletti/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Canvas 講解：Adam Erb",
+      "summary": "這場演講在 Toronto Android Developers 聚會中發表。",
+      "url": "https://www.youtube.com/watch?v=vfnoT4TRmws&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：以 Kotlin 打造的原生富文字編輯器 Aztec",
+      "summary": "Huyen 訪問 Automattic 的 Android 開發者 Ondrej Ruttkay，聊聊專為 WordPress 行動應用程式打造的開源原生富文字編輯器 Aztec。它幾乎完全以 Kotlin 撰寫。",
+      "url": "https://www.youtube.com/watch?v=5liN8Qwe4jI",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "number": 224,
+  "date": "2016-09-25",
+  "href": "/issues/issue-224",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "善用 Alpha／Beta 版 APK 的發布前測試報告",
+      "summary": "Google Play 團隊在 I/O 16 發表多項功能，發布前測試報告是亮點之一。本文說明如何使用報告，根據詳細的測試結果逐一排除錯誤。",
+      "url": "https://medium.com/@AruLNadhaN/awesome-pre-launch-reports-for-alpha-beta-apks-9960ac5c403c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Wear Complications API",
+      "summary": "Daniele Bonaldo 介紹 Wear Complications API 的兩個部分：1. 資料提供者，負責取得資料；2. 錶面，負責顯示資料提供者提供的資訊。",
+      "url": "https://medium.com/@danybony_/wear-complications-api-16ab65290aa1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Android Handler",
+      "summary": "Jag Saund 詳解 Android Handler 的用法，解答你對 Handler 的各種疑問。",
+      "url": "https://medium.com/@jagsaund/android-handler-internals-b5d49eba6977#.xug3y4fie",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 RxAndroid：第 10 篇",
+      "summary": "在本集「Crunching RxAndroid」中，Roberto Orgiu 說明如何使用 Observable.fromCallable 與 Observable.fromAsync。",
+      "url": "https://medium.com/crunching-rxandroid/crunching-rxandroid-part-10-cc0c33108ee2#.ri2xoc35c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pury：分析 Android App 效能的新方法",
+      "summary": "本文介紹用來分析 Android App 效能的函式庫 Pury，也別錯過它的 GitHub 程式庫。",
+      "url": "https://medium.com/@nikita.kozlov/pury-new-way-to-profile-your-android-application-7e248b5f615e#.a7a9lsexj",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "因應 Android 的 65K 方法數限制",
+      "summary": "App 規模過大時，可能碰到單一 APK 的方法數上限。你可以啟用 multi-dex，但這種做法有幾項缺點；另一個選擇是追查方法的來源。本文列出可用來分析 APK 的工具。",
+      "url": "http://bytes.schibsted.com/dealing-65k-methods-limit-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "APK 裡有什麼？",
+      "summary": "好奇 APK 裡有哪些內容嗎？Nishant Srivastava 帶你逐一認識 APK 的組成，並說明如何用工具進一步拆解分析。",
+      "url": "http://crushingcode.co/whats-in-the-apk/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reductor：Android 上的 Redux",
+      "summary": "Redux 是 JavaScript 當前熱門的架構模式，Reductor 將它的概念帶到 Java 與 Android。",
+      "url": "http://yarikx.github.io/Reductor-prologue/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 記憶體洩漏模式：在 View 中訂閱",
+      "summary": "Square 開發團隊介紹一種常見的記憶體洩漏模式，並說明如何避免。",
+      "url": "https://medium.com/@pyricau/android-leak-pattern-subscriptions-in-views-18f0860aa74c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 中處理註解",
+      "summary": "Aitor Viana 示範如何在 Android Studio 中建立自訂註解。享受元程式設計的樂趣吧！",
+      "url": "https://medium.com/@aitorvs/annotation-processing-in-android-studio-7042ccb83024#.khjikdf51",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "寫出更好的 Adapter",
+      "summary": "Danny Preussler 帶你掌握 Android 開發者最常做的工作：撰寫 Adapter。",
+      "url": "https://medium.com/@dpreussler/writing-better-adapters-1b09758407d2#.ngas0y7j1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android App 製作 Material 風格的引導畫面",
+      "summary": "引導畫面是協助新使用者上手的重要環節，也有許多函式庫可用。Filip Skowron 的 Android Material Intro Screen 提供了另一個選擇。本文介紹使用方式，也別錯過專案的程式庫。",
+      "url": "https://medium.com/tangoagency/material-intro-screen-for-android-apps-c4317fbac923?source=latest",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "測試既有程式碼：隱藏的相依性",
+      "summary": "Corneliu Dascalu 這篇文章著重通用程式設計，示範如何處理藏有相依性的既有 Java 程式碼。",
+      "url": "https://medium.com/@corneliu/testing-legacy-code-hidden-dependencies-9b8cd617953f",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "提升 App 內的客服體驗",
+      "summary": "使用 Zendesk 的 Mobile SDK，就能快速輕鬆地為 App 加入功能豐富的原生客服服務。立即開始免費試用！",
+      "url": "https://www.zendesk.com/embeddables/?ref=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Hired 在 1 週內收到 5+ 份工作邀約！",
+      "summary": "只要投一次履歷，就有數千個潛在工作機會。Hired 是 21 世紀的求職平台。",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=1week&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Photo Editor SDK",
+      "summary": "為 App 加入功能與風格豐富的相片編輯器，只要幾分鐘就能依需求完整自訂 SDK。",
+      "url": "https://www.photoeditorsdk.com/?utm_source=androidweekly&utm_medium=email&utm_term=newsletter&utm_content=20160925&utm_campaign=aw-20160925",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們計畫大幅擴編行動工程團隊，招募多位熟練的 Android 開發者，尤其歡迎曾開發多款關鍵業務 App 的資深人才。工作地點在新加坡研發中心，歡迎應徵。",
+      "url": "https://jobs.lever.co/grab/21eef24d-cf21-4af8-817f-3ab26f6d7488",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Register Android 工程師",
+      "summary": "我們正在打造新一代 Android App，以精準嚴謹的工程方法開發行動產品，大力投資測試自動化與工具，提升品質，讓客戶用得開心。",
+      "url": "https://www.smartrecruiters.com/Square/98905122-android-engineer-register",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EncryptedPreferences",
+      "summary": "可在 SharedPreferences 中安全讀寫加密值的 Android 函式庫。",
+      "url": "https://github.com/PDDStudio/EncryptedPreferences",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Pury",
+      "summary": "用來測量多個獨立事件之間時間差的 Android 函式庫。",
+      "url": "https://github.com/NikitaKozlov/Pury",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Floating Navigation View",
+      "summary": "一個簡單的 Floating Action Button，可顯示錨定於按鈕的 Navigation View。",
+      "url": "https://github.com/andremion/Floating-Navigation-View",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Material Intro Screen",
+      "summary": "推薦先讀 Medium 上的介紹。這個函式庫的測試還不夠完整，仍值得一試。",
+      "url": "https://github.com/TangoAgency/material-intro-screen",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Google Maps API 自訂地圖樣式",
+      "summary": "以往若要讓地圖符合品牌風格，Mapbox 是唯一選擇。現在 Google Maps 也能調整配色、隱藏標籤、改變道路顯示密度，以及切換興趣點的顯示狀態。",
+      "url": "https://medium.com/exploring-android/introducing-custom-map-styles-for-google-maps-be2095c38850#.fn540tyy0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ConstraintLayout 入門",
+      "summary": "認識 Android 新的 ConstraintLayout 版面配置系統。",
+      "url": "https://www.youtube.com/watch?v=z53Ed0ddxgM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ConstraintLayout 第 2 篇",
+      "summary": "繼續探索 ConstraintLayout 版面配置系統。",
+      "url": "https://www.youtube.com/watch?v=CTYf1qwrXuw",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Android 研討會",
+      "summary": "世界各地都有 Android 研討會。查看我們整理的清單，了解各場活動的時間與地點，部分活動還提供優惠碼！",
+      "url": "http://androidweekly.net/conferences",
+      "sponsored": false
+    }
+  ]
+}

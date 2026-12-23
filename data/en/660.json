@@ -1,0 +1,203 @@
+{
+  "number": 660,
+  "date": "2025-02-02",
+  "href": "/issues/issue-660",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "App Center Retirement: Why Sentry is Your Next Step",
+      "summary": "Visual Studio App Center is retiring, but sadly….you’re not. See how to make the switch to Sentry for all your crash reporting needs.",
+      "url": "https://blog.sentry.io/visual-studio-app-center-retirement-why-sentry-is-your-next-step/?utm_source=androidweekly&utm_medium=paid-community&utm_campaign=mobile-fy26q1-appcenter&utm_content=newsletter-appblogmigration-read",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating to the Compose PullToRefreshBox",
+      "summary": "Joe Birch discusses the new experimental PullToRefreshBox composable in Jetpack Compose, highlighting its improved discoverability, readability, and reduced boilerplate compared to the previous pullRefresh modifier approach.",
+      "url": "https://joebirch.co/android/migrating-to-the-compose-pulltorefreshbox/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "BasicTextField bubble wrap",
+      "summary": "Zach Klippenstein introduces a technique to add dynamic content padding to Jetpack Compose’s BasicTextField, enhancing user experience by adjusting padding based on scroll position.",
+      "url": "https://blog.zachklipp.com/basictextfield-bubble-wrap/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Effective Map Composables: Collections of Draggable Markers",
+      "summary": "Uli Bubenheimer demonstrates managing collections of draggable markers in android-maps-compose, focusing on marker state and collection changes.",
+      "url": "https://dev.to/bubenheimer/effective-map-composables-collections-of-draggable-markers-1ll3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exercise Caution When Using runBlocking on Android",
+      "summary": "Jaewoong Eum advises caution when using Kotlin’s runBlocking in Android development, explaining that it can block the main thread and lead to Application Not Responding (ANR) errors, thereby degrading user experience.",
+      "url": "https://getstream.io/blog/caution-runblocking-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Seamless shimmer integration with existing Compose code",
+      "summary": "Igor Escodro presents a method to integrate a shimmer effect into existing Jetpack Compose codebases with minimal modifications, utilizing a custom Modifier.",
+      "url": "https://proandroiddev.com/seamless-shimmer-integration-with-existing-compose-code-b95cc3bbcd17",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Draw sleep timeline graph in Compose",
+      "summary": "Viktor Mykhailiv provides a guide on creating a custom sleep timeline graph in Jetpack Compose, illustrating how to represent various sleep stages such as awake, REM, light, and deep sleep using the Canvas composable and DrawScope API.",
+      "url": "https://proandroiddev.com/sleep-timeline-graph-in-compose-15c99f9a4af0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dealing with READ_MEDIA_IMAGES Permissions in Android",
+      "summary": "Dobri Kostadinov explains Android 13’s READ_MEDIA_IMAGES permission changes and demonstrates using a DialogFragment for image selection.",
+      "url": "https://proandroiddev.com/dealing-with-read-media-images-permissions-in-android-62d49abd5767",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The future is adaptive: Changes to orientation and resizability APIs in Android 16",
+      "summary": "Android 16 is removing the ability for apps to restrict orientation and resizability at the platform level, and shifting to a consistent model of adaptive apps that seamlessly adjust to different screen sizes and orientations.",
+      "url": "https://android-developers.googleblog.com/2025/01/orientation-and-resizability-changes-in-android-16.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Production-ready generative AI on Android with Vertex AI in Firebase",
+      "summary": "The Vertex AI in Firebase SDK lets you access Google’s Gemini Cloud models (like Gemini 1.5 Flash and Gemini 1.5 Pro) and add GenAI capabilities to your Android app.",
+      "url": "https://android-developers.googleblog.com/2025/01/production-ready-generative-ai-on-android-with-vertex-ai-firebase-.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Meet the Android Studio Team with Product Manager, Paris Hsu",
+      "summary": "The Android team's short blog series where they pull back the curtain and introduce you to the passionate people who build your favorite Android development tools.",
+      "url": "https://android-developers.googleblog.com/2025/01/meet-the-android-studio-team-paris-hsu.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Kotlin’s Immutable Collections Library",
+      "summary": "Ignacio Carrión explores Kotlin’s Immutable Collections library, highlighting its benefits for thread safety, performance, and efficient state management in Jetpack Compose.",
+      "url": "https://carrion.dev/en/posts/immutable-collections/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "flow-operators",
+      "summary": "Flow operators that enable you to create restartable, pausable, or one-shot StateFlow instances, allowing you to customize and control additional behaviors for StateFlow based on your specific use case.",
+      "url": "https://github.com/skydoves/flow-operators",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Build kids app experiences for Wear OS",
+      "summary": "New Wear OS features enable ‘standalone’ watches for kids, unlocking new possibilities for Wear OS app developers.",
+      "url": "https://android-developers.googleblog.com/2025/01/build-kids-app-experiences-for-wear-os.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The First Beta of Android 16",
+      "summary": "The first beta of Android 16 is now available, which means it's time to open the experience up to both developers and early adopters.",
+      "url": "https://android-developers.googleblog.com/2025/01/first-beta-android16.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Helping users find trusted apps on Google Play",
+      "summary": "Google is introducing a new way to recognize VPN apps that go above and beyond to protect their users: a \"Verified\" badge for consumer-facing VPN apps.",
+      "url": "https://android-developers.googleblog.com/2025/01/helping-users-find-trusted-apps-on-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "SVG to Jetpack Compose Icon",
+      "summary": "Figma plugin that converts vector graphics directly into Jetpack Compose ImageVector code",
+      "url": "https://www.figma.com/community/plugin/1462913557589116167/svg-to-jetpack-compose-icon",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Arrow for Everyone! - Part 2 - TypeAlias Show",
+      "summary": "Dave Leeds shows how Arrow's features are helpful for everyone - no FP experience required!",
+      "url": "https://www.youtube.com/watch?v=wIRYXciUZps",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to set up Android Picture-in-picture mode?",
+      "summary": "Learn how to set up your Android app to switch to PiP mode with some extra user experiences bonus on top.",
+      "url": "https://www.youtube.com/watch?v=bvCKd_XctNg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Data Connect: SQL or NoSQL, that is no longer the question",
+      "summary": "Firebase now has SQL. Yes, that's right! You can now choose between NoSQL and SQL when it comes to managing your data.",
+      "url": "https://www.youtube.com/watch?v=DgqJMpc0uh4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Authentication on Android with Credential Manager and Firebase Auth",
+      "summary": "Learn what Credential Manager and Firebase Authentication are, and how you can combine them to allow users to sign into your Android apps with their Google Accounts with just one tap.",
+      "url": "https://www.youtube.com/watch?v=eAyq9AWLRlY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Sign in with Google flows with Credential Manager and Firebase Auth",
+      "summary": "Dive deeper into the different authentication flows that you can have in your Android app when signing up or signing in your users with Sign in with Google.",
+      "url": "https://www.youtube.com/watch?v=P-3GmvmIdRo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Implementing authentication with Credential Manager and Firebase Auth",
+      "summary": "Learn how to get started with Sign in With Google in your Android app, using Firebase Authentication and Credential Manager.",
+      "url": "https://www.youtube.com/watch?v=ELB0W7f_Ib4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dagger-Hilt vs. Koin vs. Manual Dependency Injection",
+      "summary": "Philipp Lackner compares all common approaches to dependency injection on Android, highlight advantages and disadvantages and finally give you my recommendation to DI.",
+      "url": "https://www.youtube.com/watch?v=_qb87PN7jlI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fast Feedback Loops & Composable Preview Scanner",
+      "summary": "Jov Mit discusses fast feedback loops & Composable preview scanner with Sergio Sastre.",
+      "url": "https://www.youtube.com/watch?v=SphQelcGdHk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Multi-Module KMP: The Ultimate Guide to Resource Sharing",
+      "summary": "Multi-Module KMP: The Ultimate Guide to Resource Sharing",
+      "url": "https://www.youtube.com/watch?v=_4vUw12BLsY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Testing | Jetpack Compose Tips",
+      "summary": "Behavior tests can use DeviceConfigurationOverride, a new testing API to simulate different device configurations to avoid needing multiple emulators to run a full test suite.",
+      "url": "https://www.youtube.com/watch?v=Y9GWnwi9D0I",
+      "sponsored": false
+    }
+  ]
+}

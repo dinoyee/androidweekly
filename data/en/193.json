@@ -1,0 +1,196 @@
+{
+  "number": 193,
+  "date": "2016-02-21",
+  "href": "/issues/issue-193",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Meaningful Motion with Transitions and Circular Reveal",
+      "summary": "Mariusz Brona shows you a cool transition by using the combination of circular reveal animation, fade animation and shared element transition.",
+      "url": "http://www.thedroidsonroids.com/blog/android/meaningful-motion-with-shared-element-transition-and-circular-reveal-animation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Dagger 1 and Kotlin",
+      "summary": "Michael Evans shows how to make Dagger 1 work with Kotlin.",
+      "url": "http://michaelevans.org/blog/2016/02/17/using-dagger-1-and-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to use Optional values on Java and Android",
+      "summary": "Fernando Cejas explains what Optional is, exposes a few use case scenarios, compare different alternatives and finally, shows you how to effectively make use of the Optional API on Android.",
+      "url": "http://fernandocejas.com/2016/02/20/how-to-use-optional-on-android-and-java/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Avoiding cold starts on Android",
+      "summary": "Saúl Molinero discusses some approaches to loading & splash screens that make the application cold start experience seamless.",
+      "url": "http://saulmm.github.io/avoding-android-cold-starts",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Want to understand how users discover and install your app?",
+      "summary": "It’s now a little easier to understand the sources of your app installs using referrer tracking.",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/E54ae9beKLB",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "6 tips to speed up your Gradle build",
+      "summary": "Oleg Šelajev shares some tips on how to make your Gradle builds faster.",
+      "url": "https://medium.com/@shelajev/6-tips-to-speed-up-your-gradle-build-3d98791d3df9#.sdruhloee",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Android's LayoutInflater.inflate()",
+      "summary": "It’s easy to get comfortable with boilerplate setup code, so much so that we gloss over the finer details. Sean Farrell has experienced this with LayoutInflater and the way it inflates Views inside Fragment’s onCreateView() method.",
+      "url": "https://www.bignerdranch.com/blog/understanding-androids-layoutinflater-inflate/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating comments with timestamps like YouTube",
+      "summary": "This tutorial shows how you can create timestamped messages like the YouTube comments section. For instance a message would be timestamped with “2 hours ago”.",
+      "url": "http://blog.blundellapps.co.uk/creating-comments-with-timestamps-like-youtube/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mock Away Android Application Dependencies",
+      "summary": "Here's a simple approach to writing your tests when using Espresso and Dagger.",
+      "url": "https://medium.com/@yammereng/mock-away-android-application-dependencies-a18c5ba3c041#.yhksxvzqo",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modeling my presentation layer",
+      "summary": "Christian Panadero shares his approach to the presentation layer of a Model-View-Presenter implementation.",
+      "url": "http://panavtec.me/modeling-presentation-layer/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SQLBrite DAO",
+      "summary": "Hannes Dorfmann shows how he used the SQLBrite library to create a special valentines app.",
+      "url": "http://hannesdorfmann.com/android/sqlbrite-dao",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "30 things that experience made me learn the hard way",
+      "summary": "César Ferreira share with you several tips he has learned while doing Android development.",
+      "url": "https://medium.com/@cesarmcferreira/building-android-apps-30-things-that-experience-made-me-learn-the-hard-way-313680430bf9#.4s4gegwk7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "3 unit tests to avoid bad surprises on Android",
+      "summary": "Jeremie Martinez presents 3 unit tests whose goal is to avoid bad surprises by focusing on key aspects of an Android application: Permissions, shared preferences and SQLite database.",
+      "url": "http://jeremie-martinez.com/2016/02/16/unit-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "World-Class Testing Development Pipeline for Android - Part 4",
+      "summary": "This blog post introduces a testing approach that covers the third part of the Testing Development Pipeline under the theme “how to test our user application interface”.",
+      "url": "http://blog.karumi.com/world-class-testing-development-pipeline-for-android-part-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Intercepting everything with CoordinatorLayout Behaviors",
+      "summary": "By attaching a Behavior to a direct child of CoordinatorLayout, you’ll be able to intercept touch events, window insets, measurement, layout, and nested scrolling.",
+      "url": "https://medium.com/google-developers/intercepting-everything-with-coordinatorlayout-behaviors-8c6adc140c26#.6w544992r",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Indeterminate – Part 2",
+      "summary": "In this article Mark Allison turns attention to the Interpolators which will control the positions of the start and end points of the sweep arc of the indeterminate progress indicator over time.",
+      "url": "https://blog.stylingandroid.com/indeterminate-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "PSPDFKit - PDFs on Android never looked better!",
+      "summary": "Trusted by Atlassian, Box, IBM and more - the industry leading mobile PDF framework for seamless viewing, annotation editing and fast indexed search. The SDK can be customized and easily integrated no matter the use case. Used by over 1000 companies and touched by millions of people.",
+      "url": "https://pspdfkit.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired - The Marketplace for Android Developer Jobs",
+      "summary": "Android developers are in demand, so shouldn't companies apply to you? On Hired, that's exactly how it works. Get 5+ job offers from companies like Uber, Stripe, and Facebook with 1 application. Join Hired today and get a 1k bonus when you get a job!",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Designing for Android TV",
+      "summary": "Here’s Joe Birch's little list of things to keep in mind when it comes to designing applications for the Android TV.",
+      "url": "https://medium.com/front-end-dev/designing-for-android-tv-9fecd5cd0c8c#.8slewzhxb",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Mobile Engineer - Lifesum",
+      "summary": "Lifesum is looking for product-aware engineers that are creative builders. If you are someone passionate about building great Android apps, we will love to talk to you.",
+      "url": "http://jobs.lifesum.com/jobs/343-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "MJD Interactive is busy building the future, and we’re looking for a Senior Mobile Engineers that want to help us make sure it works.",
+      "url": "http://www.mjdinteractive.com/job/senior-software-engineer-android-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Mobile Developer / Android / 100% remote",
+      "summary": "We are looking for someone with serious Android Software Development skills, strong interests in all things mobile, and a passion for delivering high quality, rock-solid apps Bachelor’s degree in computer science, engineering or related technical field 1 or more apps in the Google Play Store",
+      "url": "https://washpost.wd5.myworkdayjobs.com/en-US/washingtonpostcareers//job/DC-Washington-TWP-Headquarters/Senior-Mobile-Developer---Android---100--remote----VA---DC---MD_JR-90268268",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kickmaterial",
+      "summary": "Crowdfunding app concept for Android. Created to showcase new trends in Android development with strong focus on Material Design.",
+      "url": "https://github.com/byoutline/kickmaterial",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-ViewModelBinding",
+      "summary": "A lightweight library aiming to speed up Android app development by leveraging the new Android Data Binding together with the Model-View-ViewModel design pattern.",
+      "url": "https://github.com/jakubkinst/Android-ViewModelBinding",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "anvil",
+      "summary": "Anvil is a tiny library to create reactive UI components in Android. It's inspired a lot by React.",
+      "url": "https://github.com/zserge/anvil",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Setup RenderScript Support Libary & How to Blur Images",
+      "summary": "This video shows you how to add the RenderScript Support Library to your android project and how to utilize it to blur images efficiently.",
+      "url": "https://www.youtube.com/watch?v=BRYqVIkCxkQ",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Brace Yourself - the MobileCamp 2016 is coming",
+      "summary": "For the 8th time the largest German barcamp around mobile topics takes place in Dresden, capital of Saxony. From 21. – 22. May up to 300 developers, innovators, early adopters and users come together to share their knowledge. The registration for free Tickets starts soon.",
+      "url": "http://mobilecamp.de",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "number": 172,
+  "date": "2015-09-27",
+  "href": "/issues/issue-172",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓你的 App 跑得更快",
+      "summary": "Udi Cohen 整理了他在 Droidcon NYC 發表的 Android 效能最佳化演講內容，並補上當時來不及介紹的範例。",
+      "url": "http://blog.udinic.com/2015/09/15/speed-up-your-app",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MVVM 開發 Android App",
+      "summary": "Joe Birch 一直想試試 Android 的 Data Binding 函式庫，於是決定用 Model-View-ViewModel 架構做個實驗。",
+      "url": "https://medium.com/ribot-labs/approaching-android-with-mvvm-8ceec02d5442",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "執行階段權限的最佳實務",
+      "summary": "本文透過範例 App 逐步示範如何實作新的權限模型，並解答關於新模型及其對 App 影響的常見問題。",
+      "url": "http://www.captechconsulting.com/blogs/runtime-permissions-best-practices-and-how-to-gracefully-handle-permission-removal",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Maps for Android 入門：基礎篇",
+      "summary": "地圖是 App 能提供給使用者最實用的工具之一。這是 Google Maps v2 for Android 系列教學的第一篇。",
+      "url": "http://code.tutsplus.com/tutorials/getting-started-with-google-maps-for-android-basics--cms-24635",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "PerfMatters 自訂 ViewGroup 入門，第 2 篇",
+      "summary": "內建的 LinearLayout、RelativeLayout 等 ViewGroup 都是通用容器。你可以在自訂 View 中自行測量及排列各個 View，藉此提升效能。",
+      "url": "https://medium.com/android-news/perfmatters-introduction-to-custom-viewgroups-to-improve-performance-part-2-f14fbcd47c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Data Binding 與 Picasso 載入圖片",
+      "summary": "正在試用新的 Android Data Binding 函式庫，卻不知道怎麼把圖片載入 ImageView 嗎？這裡有兩個範例示範做法。",
+      "url": "https://medium.com/@ivanc/loading-images-with-data-binding-and-picasso-555dad683fdc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Data Binding，第 3 篇",
+      "summary": "上一篇中，Mark Allison 示範了基本的 Data Binding，把文字資料繫結到版面配置中的 TextView。本週要再加入圖片，做法稍微複雜一些。",
+      "url": "https://blog.stylingandroid.com/data-binding-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Renderscript 實作修復筆刷",
+      "summary": "這個新的 Renderscript 範例示範如何實作修復筆刷，Android 開發者可以參考。",
+      "url": "https://plus.google.com/+RomainGuy/posts/M3ueUxUpBs1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play services 8.1：準備迎接 Marshmallow！",
+      "summary": "Google Play services 8.1 終於全面推出，這次有許多新版資訊要與開發者分享。",
+      "url": "http://android-developers.blogspot.com/2015/09/google-play-services-81-get-ready-for.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "不用自己解讀數據的行動 App 分析服務",
+      "summary": "Answers 讓你即時掌握使用者在 App 中的行為，看出資料中真正重要的資訊。Spotify、Buzzfeed 等 Google Play 熱門 App 都信賴 Answers，每天處理的事件超過 50 億筆。立即免費使用！",
+      "url": "https://answers.io?utm_source=sponsor&utm_medium=androidweekly&utm_campaign=androidweekly_9.27.2015&utm_content=sponsor_link",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "自動建置與測試 App 的 CI 流程",
+      "summary": "Ship.io 為原生 Android App 提供易用的雲端 CI，可跨平台與裝置建置、測試及部署。Ship 支援 Gradle、最新版 Android OS 等。Android Dev Weekly 讀者註冊後輸入優惠碼 androiddevweekly，即可獲得 $100 抵用額度！",
+      "url": "https://ship.io/landing/?utm_source=androiddevweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Android 開發者正搶手！",
+      "summary": "Hired 讓優秀的 Android 開發者掌握求職主動權。建立個人檔案後，科技公司會在 1 週內主動向你遞出邀約。你可以先看到薪資與股權條件，再自由決定是否接受。感興趣就加入 Hired！",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-q3_15-androidweeklyspons",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Starbucks Android Material Design",
+      "summary": "看看 Starbucks 的數位產品如何因應 Google 的新設計框架而演變。",
+      "url": "https://medium.com/android-news/starbucks-android-material-design-142e2c43feb",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們是位於哥倫布市、快速成長的軟體公司，正招募 Android 開發者加入軟體產品團隊。我們投入發展迅速的行動醫療軟體領域，與業界領導者合作，運用產品提供創新服務。僅招募能在當地全職工作的成員。",
+      "url": "http://columbus.craigslist.org/web/5216365723.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "只要在 Android Weekly 刊登一則職缺，就能觸及全球超過 30500 位 Android 開發者。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SearchBubble",
+      "summary": "Search Bubble 讓你點一下懸浮按鈕就能搜尋，就這麼簡單。",
+      "url": "https://github.com/tunjos/searchbubble",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Archi",
+      "summary": "這個儲存庫用三種方式各做一次相同的範例 App，供你比較：標準 Android、Model View Presenter 與 Model View View-Model。",
+      "url": "https://github.com/ivacf/archi",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Tray",
+      "summary": "Tray 提供類似 SharedPreferences 的跨程序資料管理方式。它的進階 API 內建升級與遷移機制，讓資料存取和維護更容易。",
+      "url": "https://github.com/grandcentrix/tray",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Renderscript 示範：修復筆刷",
+      "summary": "用 Renderscript 實作類似 Photoshop 的修復筆刷。",
+      "url": "https://android.googlesource.com/platform/frameworks/rs/+/master/java/tests/HealingBrush/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Google Play Services 自 7.0.0 以來的方法數量",
+      "summary": "Dan Lew 持續追蹤各版 Google Play Services 的方法數量。",
+      "url": "https://docs.google.com/spreadsheets/d/1XuxyP8_BOrpU30QUO-0s7NK2dUfy-IEqy5nOf1BhZ9M/edit?usp=sharing",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Performance Patterns：定位與耗電",
+      "summary": "能感知位置的 Android App 很實用！不過，正如 Colt McAnlis 示範的，取得位置的方式不當，可能會大幅縮短電池續航時間。",
+      "url": "https://www.youtube.com/watch?v=81W61JA6YHw&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "透過 Android Nearby 探索周遭",
+      "summary": "Google 的 Andrew 與 Akshay 和 Fragmented 的兩位主持人暢談 Android Nearby。",
+      "url": "http://fragmentedpodcast.com/episodes/17/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 第 35 集：Data Bound",
+      "summary": "本集 ADB 邀請 Android UI Toolkit 團隊的 George Mount 與 Yigit Boyar，聊聊兩人參與開發的新功能 Data Binding。",
+      "url": "http://androidbackstage.blogspot.com/2015/09/episode-35-data-bound.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Development Patterns：Android 開發最佳實務",
+      "summary": "Android Development Patterns 影片系列聚焦於對 App 影響最大的基礎元件與開發實務。",
+      "url": "http://android-developers.blogspot.com/2015/09/android-development-patterns-series-on.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用執行階段檢查保護隱含 Intent",
+      "summary": "如果沒有 Activity 能處理你建立的隱含 Intent，就可能拋出 ActivityNotFoundException。執行時先做個簡單檢查，就能避免這個問題。",
+      "url": "https://www.youtube.com/watch?v=HGElAW224dE&linkId=17306832",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "#enumsmatter T 恤",
+      "summary": "穿上這件 #enumsmatter T 恤，大方秀出你對 JSR-201 的熱愛。這個話題大概會讓阿嬤一頭霧水，還會讓各地的 Android Developer Advocates 血壓升高。",
+      "url": "https://plus.google.com/+MichaelEvans/posts/ePRHME8dgoB",
+      "sponsored": false
+    }
+  ]
+}

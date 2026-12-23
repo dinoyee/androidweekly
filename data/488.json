@@ -1,0 +1,280 @@
+{
+  "number": 488,
+  "date": "2021-10-17",
+  "href": "/issues/issue-488",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "建立 Android 函式庫（AAR）",
+      "summary": "Anusree Sajeevan 介紹建立 Android 函式庫的步驟，以及過程中會遇到的障礙與解法。",
+      "url": "https://proandroiddev.com/create-an-android-library-aar-79d2338678ba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "大規模開發行動 App 的 39 項工程挑戰",
+      "summary": "集結 Google、Uber、Amazon 等團隊大規模開發行動 App 的經驗，內容達 140+ 頁。歡迎免費下載！",
+      "url": "https://www.bitrise.io/downloads/scaling-mobile-apps-ebook?utm_source=sponsorship&utm_medium=cpc&utm_campaign=androidweekly_oktober_MEPebook",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解如何在 Android 保護機密資料",
+      "summary": "Ali Azaz Alam 探討 Android Jetpack Security 函式庫的功能。",
+      "url": "https://blog.kotlin-academy.com/secure-secrets-in-android-using-jetpack-security-in-depth-android-security-02-4026b8e012f4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 打造聊天功能",
+      "summary": "試試 Stream 全新的 Jetpack Compose 聊天 SDK！本教學示範如何用幾行程式碼加入 App 內訊息功能，也介紹元件的彈性用法與自訂選項。程式碼全數開源，歡迎提供意見或貢獻程式碼。",
+      "url": "https://getstream.io/chat/compose/tutorial/?utm_source=android_weekly&utm_medium=ne[%E2%80%A6]tm_campaign=androidweekly_oct2021_composechatmessagingtutorial",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Version Catalog 管理 Gradle 相依套件",
+      "summary": "Łukasz Bogusz 示範如何使用 Gradle 7.0 的 Version Catalogs，集中管理相依套件版本。",
+      "url": "https://sourcediving.com/manage-your-gradle-dependencies-with-version-catalog-not-only-in-android-114117647cdb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上模擬記憶體壓力",
+      "summary": "Amanjeet Singh 介紹一款他認為相當實用的工具，可在任何裝置上重現記憶體吃緊的狀況。",
+      "url": "https://www.amanjeet.me/stressing-memory-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose for Wear OS：Scaffold",
+      "summary": "Nikit Bhandari 說明如何在 Wear OS 使用 Scaffold，搭配不同的 Material Design 元件開發 App。",
+      "url": "https://proandroiddev.com/compose-for-wear-os-scaffold-89e0fc5cc033",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "kotlinx.serialization 1.3 有哪些新功能？",
+      "summary": "Nav Singh 介紹 kotlinx.serialization 1.3 的主要新功能，說明如何更有效率地處理 JSON 解析。",
+      "url": "https://proandroiddev.com/kotlin-kotlinx-serialization-1-3-e41313dcb4d2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 fastlane 教學",
+      "summary": "James Nocentini 示範如何用 fastlane 自動產生螢幕截圖、更新 Android App 的中繼資料，並將 App 上傳至 Play Store。",
+      "url": "https://www.raywenderlich.com/26869030-fastlane-tutorial-for-android-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "擷取資料並綁定至 UI",
+      "summary": "TJ 延續 Paging 3.0 函式庫系列，示範如何在 UI 中收集並使用 Flow 的資料。",
+      "url": "https://medium.com/androiddevelopers/fetching-data-and-binding-it-to-the-ui-in-the-mad-skills-series-cea89868b3e1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Paging 3.0 入門",
+      "summary": "TJ 介紹 Paging 3.0 函式庫，並說明如何將它整合進 App 的資料層。",
+      "url": "https://medium.com/androiddevelopers/introduction-to-paging-3-0-in-the-mad-skills-series-648f77231121",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Firebase App Check 保護後端",
+      "summary": "本文示範如何用 Firebase App Check 降低詐欺風險，保護 Firebase 資源或自有後端資源的存取安全。",
+      "url": "https://firebase.googleblog.com/2021/10/protecting-backends-with-app-check.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 CameraX Exposure Compensation API",
+      "summary": "Wenhung 探討 App 開發者處理相機曝光時面臨的挑戰，以及新的 CameraX Exposure Compensation API 如何協助解決這些問題。",
+      "url": "https://medium.com/androiddevelopers/using-camerax-exposure-compensation-api-11fd75785bf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose：拖放清單項目以重新排序",
+      "summary": "雖然原生支援尚未完整，Bevan Steele 示範了一種在 LazyList 中實作拖放排序的方法。",
+      "url": "https://www.rockandnull.com/jetpack-compose-drag-and-drop-list-reorder/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 清單入門",
+      "summary": "Bevan Steele 帶你初探如何在 Jetpack Compose 使用清單這項現代 UI 的基本元件。",
+      "url": "https://www.rockandnull.com/jetpack-compose-list-example/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Konrad 歡迎各種資歷的 Android 開發者加入行動團隊，為全球令人期待的企業打造原生 App。團隊有 200+ 名開發者，喜歡一起解難題、學習並享受開發的樂趣！",
+      "url": "https://grnh.se/72f3d9503us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Konrad 歡迎各種資歷的 Android 開發者加入行動團隊，為全球令人期待的企業打造原生 App。團隊有 200+ 名開發者，喜歡一起解難題、學習並享受開發的樂趣！",
+      "url": "https://grnh.se/ac93d1fa3us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（Kotlin）",
+      "summary": "我們打造全原生 Android App，讓醫療專業人員每天都能提升工作效率、改善病患照護。App 以 100% Kotlin 開發，採用最新的 Jetpack 函式庫，目前正轉用 Jetpack Compose。歡迎加入全遠端 Android 團隊！",
+      "url": "https://grnh.se/10c6adfb1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 全端工程師",
+      "summary": "Nurx 是專注於女性健康及敏感健康議題的新創公司，服務涵蓋避孕、性傳染病篩檢、PrEP 等。你將改造以 Kotlin 封裝的舊版網頁 App、引領產品方向、為 Android 使用體驗發聲，每天幫助數千名病患改善健康狀況！",
+      "url": "https://grnh.se/e40aee282us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "你將設計並開發全新的 Kotlin Android SDK，讓 The Knot、Lyft、ProfitWell 等客戶嵌入 Android App，以原生行動體驗吸引更多人使用 App、帶動成長。我們目前已在網頁 App 提供 14 億次體驗，Android SDK 有望讓這個數字達到 2 倍！",
+      "url": "https://jobs.lever.co/appcues-2/abadf385-30cb-4f92-a0e2-ddeac95519d5",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android／Kotlin 開發者",
+      "summary": "100% 遠端職缺！我們正在招募資深 Android／Kotlin 開發者。你可以在任何地方為全球頂尖品牌工作，獲得支持，投入更多時間做喜歡的事。歡迎加入充滿活力的遠端開發者社群。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_me",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "我們是 Memory，開發了 AI 輔助時間追蹤工具 Timely。你將與跨職能團隊一起規劃、實作並推出 Android App 新功能。我們的程式碼全以 Kotlin 撰寫，UI 大多採用 Jetpack Compose。歡迎加入！",
+      "url": "https://memory.ai/jobs/android-engineer-eu-eea-switzerland-uk-remote",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeReorderable",
+      "summary": "適用於 Jetpack Compose（Android + Desktop）的 Modifier，可讓 LazyList 項目重新排序。",
+      "url": "https://github.com/aclassen/ComposeReorderable",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "komposable-architecture",
+      "summary": "Point-Free 的 The Composable Architecture 的 Kotlin 實作。",
+      "url": "https://github.com/toggl/komposable-architecture",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kmm-awesome",
+      "summary": "精選清單，收錄優質 KMM 函式庫、工具等資源。",
+      "url": "https://github.com/terrakok/kmm-awesome",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "crypto-hash",
+      "summary": "一組協助開發行動 App 的 Kotlin Multiplatform Mobile 函式庫。",
+      "url": "https://github.com/appmattus/crypto",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "sample-wake-me-up",
+      "summary": "Romain Guy 更新了他在 I/O 2021 開發者主題演講中展示的 Jetpack Compose 範例，並公開原始碼。",
+      "url": "https://github.com/romainguy/sample-wake-me-up",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "multik",
+      "summary": "適用於 Kotlin 的多維陣列函式庫。",
+      "url": "https://github.com/Kotlin/Multik",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Multik 0.1 推出",
+      "summary": "JetBrains 推出 Multik 0.1，這是旗下多維陣列函式庫的全新強化版。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/10/multik-0-1-is-out/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 符號處理器",
+      "summary": "Kotlin Symbol Processing（KSP）是 Google 開發的函式庫，提供建立輕量編譯器外掛程式的 API。Alina Grebenkina 宣布 KSP 已推出穩定版。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/10/kotlin-symbol-processors/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ML Community Day 將於 11 月 9 日上午 9 點（PST）登場",
+      "summary": "加入 Google，掌握旗下機器學習產品的最新消息。活動將分享社群亮點、參與生態系的方式，以及 TensorFlow、JAX 和 On-Device ML 的最新進展。",
+      "url": "https://www.tensorflow.org/ml-community-day?utm_source=blog&utm_medium=referral&utm_campaign=mlcd",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose for Wear OS 開發人員預覽版登場",
+      "summary": "Google 宣布 Compose for Wear OS 已進入開發人員預覽階段。",
+      "url": "https://android-developers.googleblog.com/2021/10/compose-for-wear-os-now-in-developer.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Basics in Kotlin 完整課程上線",
+      "summary": "Google 宣布最後一個單元已上線，現在可學習完整的 Android Basics in Kotlin 課程。",
+      "url": "https://android-developers.googleblog.com/2021/10/announcing-android-basics-in-kotlin.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose App 中加入 Hilt",
+      "summary": "Adam McNeilly 以 Hilt 為登入畫面的開發收尾，說明如何用它設定 App 的核心相依性注入機制。",
+      "url": "https://www.youtube.com/watch?v=dvOZep2hCqU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase App Check 介紹",
+      "summary": "Firebase App Check 透過驗證來自 Firebase App 的請求，為後端資源多加一層防護。App Check 可限制對 Firebase 資源、自有伺服器等的存取。",
+      "url": "https://www.youtube.com/watch?v=6nPXQibopYQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 windowed、scan、firstNotNullOfOrNull 操作清單",
+      "summary": "這集 Idiomatic Kotlin 的 AdventOfCode 系列介紹多種操作 Kotlin 清單的解題方法，運用 any、firstOrNull、firstNotNullOfOrNull、windowed、takeIf 和 scan 函式，示範慣用的 Kotlin 寫法。",
+      "url": "https://www.youtube.com/watch?v=vj3J9MuF1mI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Paging：從網路擷取資料",
+      "summary": "在 Modern Android Development Skills 系列的這集 Paging 教學中，Android 開發者關係工程師 TJ Dahunsi 開始使用 Pager 將資料載入 UI。",
+      "url": "https://www.youtube.com/watch?v=C0H54K63Lww",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "2021 年 9 月 Kotlin 新聞",
+      "summary": "回顧 2021 年 9 月最值得關注的 Kotlin 動態。",
+      "url": "https://www.youtube.com/watch?v=bCz-Rogcrh8",
+      "sponsored": false
+    }
+  ]
+}

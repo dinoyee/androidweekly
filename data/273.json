@@ -1,0 +1,126 @@
+{
+  "number": 273,
+  "date": "2017-09-03",
+  "href": "/issues/issue-273",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "開放你的 Android 程式碼",
+      "summary": "將作品開源，就有機會為 Android 社群提供有價值的程式碼、獲得建設性回饋，還能與他人合作，讓作品更上一層樓。本文介紹具體做法。",
+      "url": "https://android.jlelse.eu/open-source-your-android-code-a-complete-guide-bf0032e50f0e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遷移至 Kotlin 的缺點",
+      "summary": "將既有程式碼遷移至 Kotlin 前，有幾項缺點值得留意，本文介紹其中幾項。",
+      "url": "https://medium.com/@xzan/the-drawbacks-of-migrating-to-kotlin-51f49a96107a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 物理動畫",
+      "summary": "一起了解什麼是以物理原理驅動的動畫，以及它與一般動畫的差異。",
+      "url": "https://android.jlelse.eu/android-physics-based-animation-cf0cc125830f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Buddybuild：專為行動開發打造、開箱即用的 CI/CD 平台",
+      "summary": "Buddybuild 專為 iOS 與 Android 開發者整合 CI、CD 和使用者回饋。Slack、Meetup、Mozilla 等數千家公司選用 Buddybuild，讓團隊能專心打造使用者喜愛的 App。立即註冊。",
+      "url": "https://www.buddybuild.com/?utm_source=newsletter&utm_medium=email&utm_campaign=android_weekly_0722&utm_term=Android",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Cloud Functions for Firebase 在裝置間推播通知",
+      "summary": "本教學示範如何在 Android App 中實作裝置間的推播通知。當一位使用者寫入資料庫，其他訂閱該節點（位置）的使用者都會收到通知。",
+      "url": "https://blog.chizobaogbonna.me/device-to-device-push-notification-using-cloud-functions-for-firebase-5e607d74d7a2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 與 Rx2：一對括號讓我白忙了 5 小時",
+      "summary": "同時使用 Kotlin 與 Rx2 時，只把一處的 () 換成 {}，就徹底改變了 App 的行為，編譯時卻沒有任何警告。",
+      "url": "https://android.jlelse.eu/kotlin-and-rx2-how-i-wasted-5-hours-because-of-wrong-brackets-581021717774",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "俐落地建立與顯示 Android 通知",
+      "summary": "本文說明如何接收帶有自訂酬載的推播通知，並依酬載內容顯示不同通知。",
+      "url": "https://medium.com/@jovmit/android-notifications-an-elegant-way-to-build-and-display-7771d65ba3a2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 RecyclerView 中快速捲動",
+      "summary": "Support Library 26 終於為 RecyclerView 帶來眾所期待的快速捲動功能。Shaishav Gandhi 示範如何使用。",
+      "url": "https://android.jlelse.eu/fast-scrolling-with-recyclerview-2b89d4574688",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "智慧家庭 Android 開發者",
+      "summary": "Umbrela（umbrela.co）是一家新創公司，開發可取代傳統電燈開關與插座的智慧家庭裝置。裝置內建居家保全、多房間音訊、語音控制、影像對講及 RGB 洗牆燈等功能。",
+      "url": "https://ca.indeed.com/viewjob?jk=5b21d0a62099ee71",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shot",
+      "summary": "這款 Gradle 外掛程式讓 Android 螢幕截圖測試更方便。",
+      "url": "https://github.com/karumi/shot",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EmoticonGIFKeyboard",
+      "summary": "一款支援表情符號與 GIF 的進階鍵盤。",
+      "url": "https://github.com/kevalpatel2106/EmoticonGIFKeyboard",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "K4Kotlin",
+      "summary": "一組小巧實用的 Kotlin 函式，幫你減少 Android 的樣板程式碼。",
+      "url": "https://github.com/kirtan403/K4Kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ARCore：將擴增實境帶給廣大 Android 使用者",
+      "summary": "Google 推出新 SDK「ARCore」的預覽版，為現有及未來的 Android 手機帶來擴增實境功能。",
+      "url": "https://www.blog.google/products/google-vr/arcore-augmented-reality-android-scale/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Jenkins 的 Android APK 大小監控外掛程式",
+      "summary": "追蹤 .apk 檔案大小的變化，一旦變動幅度超過指定門檻，就將建置判定為失敗。",
+      "url": "https://wiki.jenkins.io/display/JENKINS/Android+Apk+Size+Watcher+Plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Support Library v26 有哪些新功能？",
+      "summary": "Support Library v26 帶來許多新功能，Florina Muntenescu 帶你掌握其中最重要的變更。",
+      "url": "https://www.youtube.com/watch?v=2GTivnMCR-Y&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "EmojiCompat",
+      "summary": "EmojiCompat 是 Support Library 26 的一部分，可讓 App 在 API level 19 以上的裝置上支援向下相容的 Emoji。",
+      "url": "https://www.youtube.com/watch?v=BH33_MhxDOY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Google Agencies Day Europe",
+      "summary": "Google Agencies Day Europe 將於 2017 年 10 月 3 日在我們位於倫敦 Kings Cross 的辦公室舉行。如果你經營行動開發公司，歡迎免費參加，聆聽精彩演講並與專家交流。",
+      "url": "https://events.withgoogle.com/google-agencies-day-europe/",
+      "sponsored": false
+    }
+  ]
+}

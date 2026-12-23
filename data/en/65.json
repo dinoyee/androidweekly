@@ -1,0 +1,105 @@
+{
+  "number": 65,
+  "date": "2013-08-12",
+  "href": "/issues/issue-65",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Write your own Android Sync Adapter",
+      "summary": "Udi Cohen continues a series of articles, this time delving into the difficult implementation of SyncAdapters.",
+      "url": "http://udinic.wordpress.com/2013/07/24/write-your-own-android-sync-adapter/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "New Android 4.3 APIs",
+      "summary": "Android 4.3 (JELLY_BEAN_MR2) is an update to the Jelly Bean release that offers new features for users and app developers. This document provides an introduction to the most notable new APIs.",
+      "url": "https://developer.android.com/about/versions/android-4.3.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bust the Android Fragmentation Myth",
+      "summary": "In Chiu-Ki Chan's OSCON presentation, she covers the techniques to develop Android apps that works on all devices, no matter what screen sizes, aspect ratios and OS versions.",
+      "url": "http://www.slideshare.net/chiuki/bust-the-android-fragmentation-myth",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle Build – Part 6",
+      "summary": "Marc Allison has released the sixth part of his \"Gradle Build\" series.",
+      "url": "https://blog.stylingandroid.com/archives/1948",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android – Volley Library Example",
+      "summary": "Volley is a library that makes networking for Android apps easier and most importantly, faster. Unfortunately the documentation is not very good. This blog post helps you to get started.",
+      "url": "http://java.dzone.com/articles/android-%E2%80%93-volley-library",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rounded Avatars with Android",
+      "summary": "Rounded Avatars are a huge design trend. Evelio Tarazona Cáceres explains in his blog post how to create them with a custom made Drawable class.",
+      "url": "http://evel.io/2013/07/21/rounded-avatars-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ActionBarCompat (Part 1): How to use",
+      "summary": "Google has released a new version of its Support Library and it finally includes ActionBarCompat. We don’t know if ActionBarSherlock days of glory are over, but it’s true that the Android team has been working on ActionBarCompat so hard that it deserves at least one chance.",
+      "url": "http://antonioleiva.com/actionbarcompat-how-to-use/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Binders & Window Tokens",
+      "summary": "Binders are the cornerstone of Android's architecture; they abstract the low-level details of IPC from the developer, allowing applications to easily talk to both the System Server and others' remote service components. Alex Lockwood takes a closer look and explains how they work.",
+      "url": "http://www.androiddesignpatterns.com/2013/07/binders-window-tokens.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Code for Google I/O 2013 released",
+      "summary": "The code for the Google I/O 2013 app has been released. If you want to have a sneak peak about internals and best practices of a cool app that runs on several display sizes then just download the code.",
+      "url": "https://code.google.com/p/iosched/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "More complex ViewPager example",
+      "summary": "An interesting question has popped up by a fellow Android Developer: How do you display two fragments in a ViewPager in portrait and side-by-side in landscape? Jake Wharton wrote a little sample application to tackle that problem.",
+      "url": "https://plus.google.com/108284392618554783657/posts/BrVD19iLKD5",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Hybrid ORM for Android + Phonegap",
+      "summary": "We covered the Siminov before. This variant enables you to use the ORM from PhoneGap via JavaScript.",
+      "url": "http://siminov.github.io/android-hybrid/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "InstantAdapter",
+      "summary": "The InstantAdapter library that helps you to save some time when writing custom adapters has been updated. It can now handle views that inherit from another view.",
+      "url": "https://github.com/ragunathjawahar/instant-adapter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "UI Validation Framework",
+      "summary": "Android Saripaar is a simple, yet powerful rule-based UI validation library for Android. The frameworks is leveraging annotations to inject certain behaviour to the view. The annotations are compatible with other annotation frameworks such as AndroidAnnotations, RoboGuice, etc.",
+      "url": "https://github.com/ragunathjawahar/android-saripaar",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 0.2.2 Released",
+      "summary": "Android Studio 0.2.2 has been released, with the following changes: - Updated Cloud Endpoints to version 0.2.6. - Module dependencies are exported, allowing other modules in the project to use them. - Bug fixes, including the one that forced users to have a local.properties files to build the project inside Android Studio.",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudio022released",
+      "sponsored": false
+    }
+  ]
+}

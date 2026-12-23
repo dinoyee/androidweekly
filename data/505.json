@@ -1,0 +1,273 @@
+{
+  "number": 505,
+  "date": "2022-02-13",
+  "href": "/issues/issue-505",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Android 13：逐項詳解各項變更",
+      "summary": "Mishaal Rahman 記錄所有值得注意的變更，協助你為 App 或裝置升級至 Android 13 做好準備。",
+      "url": "https://blog.esper.io/android-13-deep-dive/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 13 Developer Preview 1 觀察筆記",
+      "summary": "Mark Murphy 翻閱 API 差異報告、功能概覽與版本發布文章，找出值得開發者多加留意的細節。",
+      "url": "https://commonsware.com/blog/2022/02/12/random-musings-android-13-dp1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "JankStats 推出 Alpha 版",
+      "summary": "Chet Haase 介紹 JankStats，這是首款專為量測及回報 App 在使用者裝置上出現的效能問題而打造的 AndroidX 函式庫。",
+      "url": "https://medium.com/androiddevelopers/jankstats-goes-alpha-8aff942255d5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "擴大行動 App 規模的 5 種方法",
+      "summary": "行動開發的一大挑戰，是在快速創新的同時持續提供出色的使用者體驗。參加這場線上講座，了解推動行動 App 成長的最佳實務。",
+      "url": "https://go.embrace.io/WBNR-Ship-Better-Mobile-Apps-With-These-5-Tips_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-505",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自動擷取 Jetpack Compose Android App 的螢幕截圖",
+      "summary": "Piotr Chmielowski 示範如何自動擷取以 Jetpack Compose 撰寫的 Android App 畫面。",
+      "url": "https://dev.to/pchmielowski/automate-taking-screenshots-of-android-app-with-jetpack-compose-2950",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們從 XML 遷移到 Jetpack Compose UI 的歷程",
+      "summary": "Andrew Kelly 記錄如何將原本以 XML 定義畫面配置的 App 遷移到 Jetpack Compose UI。",
+      "url": "https://mx51.tech/blog/2022/02/07/our-journey-from-xml-to-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DataStore 與依賴注入",
+      "summary": "Simona Stojanovic 說明使用 DataStore 時，如何透過 Hilt 進行依賴注入。",
+      "url": "https://medium.com/androiddevelopers/datastore-and-dependency-injection-ea32b95704e3?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 12 上偵錯 App Links",
+      "summary": "Zarah Dominguez 逐步說明如何驗證 App Links 在 Android 12 上是否仍能正常運作。",
+      "url": "https://zarah.dev/2022/02/08/android12-deeplinks.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配 Square 的 Molecule 函式庫使用 Jetpack Compose",
+      "summary": "Mohit Sarveiya 示範如何運用 Square 的 Molecule 函式庫引入的模式，以 Jetpack Compose 建立 StateFlow 資料流。",
+      "url": "https://codingwithmohit.com/mobile/jetpack-compose-square-molecule-library/#molecule-presenter",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cloud Firestore 如何運作？",
+      "summary": "Victor Brandalise 探索 Firestore 的內部機制：監聽器如何運作、如何與後端收發資料，以及如何在本機儲存資料。",
+      "url": "https://victorbrandalise.com/how-does-cloud-firestore-work/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Universal Links 建立 App 與網站的關聯",
+      "summary": "Antoine Thibierge 以 3 個步驟帶你實作 Universal Links，並為各種使用情境提供範例。",
+      "url": "https://blog.bam.tech/developer-news/how-to-make-a-complete-app-/-site-association-with-universal-links",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose Desktop 中用 Skia 沿路徑繪製文字",
+      "summary": "Kirill Grouchnikov 探討如何運用 Skia，在 Compose Desktop 中沿著路徑繪製文字。",
+      "url": "https://www.pushing-pixels.org/2022/02/10/drawing-text-on-a-path-in-compose-desktop-with-skia.html",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助貼文，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "讓動態色彩與自訂色彩更協調",
+      "summary": "了解 Material 如何讓設計者在使用自訂色彩時，也能尊重使用者的色彩選擇。",
+      "url": "https://material.io/blog/dynamic-color-harmony",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端，北美與南美）",
+      "summary": "你將主導 Balance 的後續開發，這款 App 獲選為 Google 2021 年度最佳 App。我們正在尋找經驗豐富、注重細節的 Android 工程師，熱衷於打造出色的使用者體驗，也相信軟體應能幫助使用者。",
+      "url": "https://jobs.lever.co/elevatelabs/594eb9a1-1623-4f48-9bf6-9119f0b4e25b?lever-origin=applied&lever-source%5B%5D=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 架構師（遠端）",
+      "summary": "你將參與 Android 版 PhotoEditor SDK 與 VideoEditor SDK 的開發，範圍從架構、編碼、解碼、算繪到 UI。開發者體驗始終是工作重點，因為使用這些工具的正是和你一樣的開發者。",
+      "url": "https://imgly.jobs.personio.de/job/399317?_pc=517328#apply",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "醫療 App Android 開發者（德國慕尼黑）",
+      "summary": "你將開發直接影響數百萬名病患生活的健康與醫療 App，並加入重視工程品質的團隊。歡迎逛逛我們的 GitHub 頁面，或到擁有超過 130k 名讀者的 Mobile Dev Blog 感受團隊的開發氛圍 :-)",
+      "url": "https://quickbirdstudios.com/jobs-android-developer-en",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（紐約市）",
+      "summary": "Kustomer 招募資深 Android 工程師。Kustomer 是全通路 SaaS 平台，運用最新的 CRM 技術打造出色體驗，重新定義客服。我們的目標不只在於處理客服單，更希望協助客戶……",
+      "url": "https://boards.greenhouse.io/kustomer/jobs/3551185",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（德國杜塞道夫）",
+      "summary": "想和我們一起塑造旅遊業的未來嗎？想加入重質勝於量、測試覆蓋率高、採用現代技術且每天力求進步的團隊嗎？如果兩者都吸引你，就加入 trivago，站到原力有趣的這一邊！＊我們準備的點心是堅果，不是餅乾。",
+      "url": "https://grnh.se/0a1eaf692us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（遠端）",
+      "summary": "你將參與 Android App 各部分的開發，讓使用者更容易投入戶外探險。工作涵蓋導航、路線規劃、社群互動與內容視覺化等功能，兼具挑戰與樂趣。",
+      "url": "https://www.komoot.de/jobs/EBFDAAA6FF/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（德國柏林）",
+      "summary": "團隊裡的工程師對自己的成果全權負責，親手打造，也親自維運。你在乎自己開發的產品、擅長打造出色的 Android App，也想在開放、健康的環境中解決大規模系統的難題嗎？立即應徵。",
+      "url": "https://bit.ly/3rdiJfd",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（美國境內遠端；芝加哥／鹽湖城／美國）",
+      "summary": "我們正在尋找具備 2-3+ 年經驗的 Android 工程師加入產品開發團隊，全程參與 Android App 的開發、維運與後續改進。產品目前廣受好評，Android App 安裝次數已超過 140,000 次。",
+      "url": "https://grnh.se/627fee671us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Andromeda",
+      "summary": "Andromeda 是以 Jetpack Compose 實作的開源設計語言系統。",
+      "url": "https://github.com/aldefy/Andromeda",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Raccoon",
+      "summary": "Raccoon 是輕量級的回應模擬框架，可輕鬆整合進 Android UI 測試。",
+      "url": "https://github.com/iamjosephmj/Raccoon",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeAnimations",
+      "summary": "持續收錄以 Jetpack Compose 製作的精采動畫。",
+      "url": "https://github.com/antonshilov/ComposeAnimations",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用新版測試指南寫出更好的測試",
+      "summary": "Google 全面更新了 d.android.com 上的兩個測試章節。",
+      "url": "https://android-developers.googleblog.com/2022/02/write-better-tests-with-new-testing.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.6.20 預覽版",
+      "summary": "1.6.20 的首個預覽版 Kotlin 1.6.20-M1 登場，帶來 Context Receivers 原型、JVM 平行編譯、JS 增量編譯等功能。",
+      "url": "https://blog.jetbrains.com/kotlin/2022/02/kotlin-1-6-20-m1-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 13 首個開發者預覽版",
+      "summary": "Google 推出 Android 13 Developer Preview 1，讓開發者搶先體驗下一版 Android。",
+      "url": "https://android-developers.googleblog.com/2022/02/first-preview-android-13.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "更多 Android 裝置即將支援 Material You",
+      "summary": "Google 宣布，Material You 的動態色彩功能即將在全球更多 Android 12 手機上推出，涵蓋 Samsung、OnePlus、Oppo、Vivo、realme、Xiaomi、Tecno 等品牌。",
+      "url": "https://android-developers.googleblog.com/2022/02/material-you-coming-to-more-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack Compose 1.1 穩定版登場！",
+      "summary": "Google 宣布推出 Jetpack Compose 1.1，這是 Android 的現代化原生 UI 工具組。",
+      "url": "https://android-developers.googleblog.com/2022/02/jetpack-compose-11-now-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ktor 接下來的發展計畫",
+      "summary": "Hadi Hariri 介紹 Ktor 發展藍圖中的短期計畫。",
+      "url": "https://blog.jetbrains.com/ktor/2022/02/11/ktor-roadmap-what-s-next/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Compose 開發各種裝置的介面！",
+      "summary": "Clara Bayarri 與 Code with the Italians 一起用 Compose 為摺疊裝置、穿戴式裝置、電視等各種裝置開發介面。",
+      "url": "https://www.youtube.com/watch?v=SVYIKAVa5fo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "一起學 Android Jetpack Compose：分頁載入",
+      "summary": "學習如何在 Compose 中實作分頁載入。",
+      "url": "https://www.youtube.com/watch?v=oxe-S4BbLD8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Friends App Android 用戶端第 41 集",
+      "summary": "Jov Mit 示範如何處理 Friends 畫面的不同狀態，為清單加入下拉重新整理功能，並在發生錯誤時顯示對應訊息。",
+      "url": "https://www.youtube.com/watch?v=X1e--vBv4Oc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TOA：使用 JaCoCo 與 Coveralls 回報測試覆蓋率",
+      "summary": "在這段 TOA 直播錄影中，Adam McNeilly 加入 JaCoCo Gradle 外掛程式，收集 App 的測試覆蓋率，並將結果回報至 Coveralls。",
+      "url": "https://www.youtube.com/watch?v=s26bSXp2Tx4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "DataStore 最佳實務",
+      "summary": "探討 DataStore 中的 Kotlin data class 序列化、同步作業，以及如何透過 Hilt 進行依賴注入。",
+      "url": "https://www.youtube.com/watch?v=S10ci36lBJ4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Worldwide 2022 年 1 月場",
+      "summary": "收錄 Android Worldwide 在 2022 年 1 月所有演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLjQD4n5Df70FOVekAd0nYS2eeQLSQzoIz",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "全新 Kotlin Multiplatform Podcast：ATOM",
+      "summary": "Kotlin Multiplatform 社群的朋友們，歡迎收聽 A Touch of Multiplatform（ATOM），這是每月播出、專門探討 Kotlin Multiplatform 技術的全新 Podcast。",
+      "url": "https://www.youtube.com/watch?v=5eVBstHUCyE",
+      "sponsored": false
+    }
+  ]
+}

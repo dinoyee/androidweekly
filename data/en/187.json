@@ -1,0 +1,126 @@
+{
+  "number": 187,
+  "date": "2016-01-10",
+  "href": "/issues/issue-187",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reliable functional tests with Espresso and Dagger",
+      "summary": "In this article Egor Andreevici describes an approach that uses Dagger to create clean and robust functional tests.",
+      "url": "http://blog.egorand.me/reliable-functional-tests-with-espresso-and-dagger/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Inspecting your multidex APK",
+      "summary": "In the first post you learned how ClassyShark was born. In this post Boris Farber discusses how ClassyShark can help you to inspect your APK.",
+      "url": "https://medium.com/@BorisFarber/inspecting-your-apk-f53fb90136da#.nazi1s7l8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Handling Android runtime permissions in UI tests",
+      "summary": "Here's a technique for mixing UIAutomator with your Espresso tests to get past runtime permission dialogs on Marshmallow.",
+      "url": "https://medium.com/@hitherejoe/handling-android-runtime-permissions-in-ui-tests-981f9dc11a4e#.6rh2b1ipe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bluetooth UUIDs and Cross-Platform Advertisements",
+      "summary": "Ever since the Bluetooth Classic days, peripheral devices have exposed their connectable interfaces as services. Each service is represented by a universally unique identifier or UUID.",
+      "url": "https://newcircle.com/s/post/1786/2016/01/04/bluetooth-uuids-and-interoperable-advertisements",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Continous integration on Android with travis CI",
+      "summary": "Christian Panadero shares how to set up a TravisCI for continuous integration builds.",
+      "url": "http://panavtec.me/continous-integration-on-android-with-travis-ci/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Subscribe It While It's Hot: Cached Rest Requests With RxJava",
+      "summary": "Here's an RxJava-based approach to loading cached data vs loading from a REST endpoint.",
+      "url": "http://fedepaol.github.io/blog/2016/01/01/cached-rest-requests-with-rxjava/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Picking your compileSdkVersion, minSdkVersion, targetSdkVersion",
+      "summary": "Ian Lake explains how compileSdkVersion, minSdkVersion, and targetSdkVersion control what APIs are available, what the required API level is, and what compatibility modes are applied.",
+      "url": "https://medium.com/google-developers/picking-your-compilesdkversion-minsdkversion-targetsdkversion-a098a0341ebd?linkId=20147489#.ujieeqj9a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio Tips and Tricks",
+      "summary": "Michael Evans shares some Android Studio tips & tricks.",
+      "url": "http://michaelevans.org/blog/2016/01/06/android-studio-tips-and-tricks/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Android Development Awakens! - JRebel for Android 1.0",
+      "summary": "JRebel for Android is a productivity tool that enables you to see your code and resource changes instantly. JRebel for Android picks up changes to your application and skips the build, install and run steps. Make code or resource file changes and see the effect immediately. All this without changing the state of the application. It works on both emulators and devices.",
+      "url": "http://zeroturnaround.com/blog/announcing-jrebel-for-android-1-0-android-development-awakens/",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired - The Marketplace for Android Developer Jobs",
+      "summary": "Android developers are in demand, so shouldn't companies apply to you? On Hired, that's exactly how it works. Get 5+ job offers from companies like Uber, Stripe, and Facebook with 1 application. Join Hired today and get a 2k bonus when you get a job!",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Misused mobile UX patterns",
+      "summary": "Here are a few patterns that are (or used to be) considered best practices and yet might not be as good as you’d think at first sight.",
+      "url": "https://medium.com/@kollinz/misused-mobile-ux-patterns-84d2b6930570#.ocvw1yojq",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GifView",
+      "summary": "Simple android view to display gifs efficiently. You can start, pause and stop gifView. Example usages can be found in example project.",
+      "url": "https://github.com/Cutta/GifView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DaggerMock",
+      "summary": "Override an object managed by Dagger 2 is not easy, you need to define a TestModule and, if you want to inject your test object, a TestComponent. Here's a JUnit rule to easily override Dagger 2 objects.",
+      "url": "https://github.com/fabioCollini/DaggerMock",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Must Have Libraries",
+      "summary": "Here's a nice collection of must-have open source libraries for Android development.",
+      "url": "https://github.com/codepath/android_guides/wiki/Must-Have-Libraries",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Platform Distribution Numbers Updated",
+      "summary": "It's the beginning of the month, and that means Android platform distribution numbers have been updated.",
+      "url": "http://www.androidpolice.com/2016/01/05/android-platform-distribution-numbers-updated-marshmallow-creeps-upward-and-lollipop-sees-a-big-jump/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Sun, Oracle, Android, Google and JDK Copyleft FUD",
+      "summary": "Commentary about the news coverage and pundit FUD that has quickly come forth from Google's decision to move from the Apache-licensed Java implementation to the JDK available from Oracle.",
+      "url": "http://ebb.org/bkuhn/blog/2016/01/05/jdk-in-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Android Studio Tips, Annotations",
+      "summary": "On this Android Dialogs, Huyen vists Mike Evans to talk about Android Studio tips and tricks and annotations",
+      "url": "https://www.youtube.com/watch?v=s08Jt5YolPY",
+      "sponsored": false
+    }
+  ]
+}

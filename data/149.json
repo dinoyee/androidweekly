@@ -1,0 +1,112 @@
+{
+  "number": 149,
+  "date": "2015-04-19",
+  "href": "/issues/issue-149",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 BroadcastReceiver 讀取 Android 電池狀態",
+      "summary": "本文示範如何使用 BroadcastReceiver 讀取電池狀態。",
+      "url": "http://alexzh.com/tutorials/android-battery-status-use-broadcastreceiver/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android 上回覆任何訊息通知",
+      "summary": "想用程式碼直接回覆待處理的 Messenger 通知嗎？本文示範做法。",
+      "url": "https://medium.com/@polidea/how-to-respond-to-any-messaging-notification-on-android-7befa483e2d7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "判斷應用程式何時開啟或關閉",
+      "summary": "本文示範如何偵測應用程式處於開啟或關閉狀態。",
+      "url": "http://engineering.meetme.com/2015/04/android-determine-when-app-is-opened-or-closed/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼 Android 單元測試這麼難？（第 1 篇）",
+      "summary": "本文延續〈反對 Android 單元測試〉，說明測試 Android 應用程式時會遇到哪些困難。",
+      "url": "http://philosophicalhacker.com/2015/04/17/why-android-unit-testing-is-so-hard-pt-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Intel® INDE 加速原生應用程式開發",
+      "summary": "撰寫原生程式碼，將工具整合到慣用的 IDE，節省開發時間。Intel® Integrated Native Developer Experience（Intel® INDE）是跨架構開發套件，提供工具、支援與 IDE 整合功能，協助你為 Intel® Architecture 打造高效能應用程式。",
+      "url": "https://software.intel.com/en-us/intel-inde?utm_source=Android+Weekly&utm_medium=Banner+Ad&utm_campaign=Android+ASMO+Q2-15+Android+Weekly&utm_content=General+Developers",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Target 資深 Android 工程師（數位工程師）",
+      "summary": "加入 Target，擔任行動應用資深軟體工程師。Target 是全球知名品牌，也是美國主要零售商之一。顧客喜愛我們持續創新的精神，而我們正準備大展身手。",
+      "url": "http://jobs.target.com/minneapolis/information-technology/jobid6631305-sr.-android-engineer-(digital-engineer)-jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Target Android 主任工程師",
+      "summary": "加入 Target，擔任 Android 主任工程師。Target 是全球知名品牌，也是美國主要零售商之一。顧客喜愛我們持續創新的精神，而我們正準備大展身手。",
+      "url": "http://jobs.target.com/minneapolis/information-technology/jobid6664625-lead-android-engineer-jobs/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Vector-Compat",
+      "summary": "為 Lollipop 引入的 VectorDrawable 和 AnimatedVectorDrawable 類別提供相容性支援的函式庫。",
+      "url": "https://github.com/wnafee/vector-compat",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Weatherlib",
+      "summary": "Weatherlib 整合多個第三方專有氣象 API，透過簡單、統一且經過正規化的 API 提供各項功能。",
+      "url": "http://survivingwithandroid.github.io/WeatherLib/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Material Dialogs",
+      "summary": "採用 Material Design 的對話方塊函式庫 Material Dialogs 已推出 0.7.2.4 版。",
+      "url": "https://github.com/afollestad/material-dialogs",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WearViewStub",
+      "summary": "可針對方形、圓形 Android Wear 裝置及 Moto 360 顯示不同版面配置。",
+      "url": "https://github.com/florent37/WearViewStub",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FAB 曲線展開動畫範例",
+      "summary": "這個 UI 動畫示範如何讓圓形流暢地變成一個 View。效果可能太特定，難以直接套用，但你可以從中學習打造出色介面的技巧。",
+      "url": "https://github.com/saulmm/Curved-Fab-Reveal-Example",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Decor",
+      "summary": "Decor 可透過額外屬性，為 Android 版面配置套用裝飾器，省去為每項功能繼承 View 並建立自訂 View 的工夫。",
+      "url": "https://github.com/chemouna/Decor",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "透過 App Indexing 增加應用程式安裝量",
+      "summary": "Google 的 App Indexing 能讓搜尋引擎找到應用程式內容，並直接連結到內容。現在，App Indexing 也會影響 Android 使用者看到的搜尋結果排名。",
+      "url": "http://android-developers.blogspot.de/2015/04/drive-app-installs-through-app-indexing.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Square 如何降低 Android 應用程式的當機率",
+      "summary": "Square Register 的 Android 應用程式很少當機，背後有一套系統性做法：採取防禦式程式設計、蒐集資訊、衡量影響並改進架構。這場演講搭配實際當機案例，從理念到工具，分享團隊降低當機率的具體步驟。",
+      "url": "https://www.youtube.com/watch?v=57P86oZXjXs",
+      "sponsored": false
+    }
+  ]
+}

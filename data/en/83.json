@@ -1,0 +1,140 @@
+{
+  "number": 83,
+  "date": "2014-01-04",
+  "href": "/issues/issue-83",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Recipe #4, path tracing",
+      "summary": "Romain Guy may have left the Android team, but there are still many visual effects and demos he's ready to share with developers. In this article, he writes about path tracing effects (and a couple other bonus visual effects).",
+      "url": "http://www.curious-creature.org/2013/12/21/android-recipe-4-path-tracing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A journey on the Android Main Thread",
+      "summary": "A nice post by the square dev team about lifecycle of an Activity. You'll learn about how orientation changes affects the main thread and how to resolve lifecycle issues.",
+      "url": "http://corner.squareup.com/2013/12/android-main-thread-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Smart Watch – Part 3",
+      "summary": "Third post by Mark Allison on how to develop for the Android Smart Watch.",
+      "url": "http://blog.stylingandroid.com/archives/2214",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TextClock Version 2 – Part 1",
+      "summary": "Mark Allison revisits his text clock project from January 2013 to add some KitKat touches.",
+      "url": "http://blog.stylingandroid.com/archives/2242",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using the new Gradle-based Android build system",
+      "summary": "Cyril Mottier shares a newer example of how to set up a professional project using the new Gradle build system.",
+      "url": "https://plus.google.com/+CyrilMottier/posts/WRgB2shaeuu",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Recipe for writing responsive REST clients on Android",
+      "summary": "Android development is easy but making the app resilient is hard. Yigit Boyar shares some ideas and some code to make it easier.",
+      "url": "http://birbit.com/a-recipe-for-writing-responsive-rest-clients-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ProTip: Troubleshooting app bugs related to scheduled tasks",
+      "summary": "Roman Nurik shares a tip about two awesome tools for troubleshooting bugs related to scheduled tasks.",
+      "url": "https://plus.google.com/+RomanNurik/posts/5w3Mi9EoniT",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava and Android: working with subjects",
+      "summary": "RxJava’s observers and observables offer a great way to manage multiple threads and async processes in Android development.",
+      "url": "http://howrobotswork.wordpress.com/2013/12/23/rxjava-and-android-working-with-subjects/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Dolby Brings Better Audio to Apps",
+      "summary": "Creating an impressive sound experience in your app or game just got easier with the debut of the Dolby Audio API. The API is 100% free, easy to integrate, and the impact is immediate. The result: Optimized audio with more natural, balanced sound. Download today!",
+      "url": "http://developer.dolby.com",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Game Developer @ Social Point",
+      "summary": "As a Senior Game Developer you will build our amazing games and contribute to improve them daily. You need strong background in C++, solid understanding of 2D/3D graphics and math involved in computer graphics and previous game development experience. Location: Barcelona.",
+      "url": "http://hire.jobvite.com/j/?aj=oA1fXfwx&s=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer for realtor.com",
+      "summary": "Do you like to work on mobile applications that interact with millions of users? Would you like to become well versed in many of today’s top mobile platforms? We're hiring Mobile Engineers to work on flagship app - realtor.com/mobile. Location: San Jose, CA.",
+      "url": "https://ch.tbe.taleo.net/CH11/ats/careers/requisition.jsp?org=MOVE&cws=1&rid=2857",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidStaggeredGrid",
+      "summary": "An Android staggered grid view which supports multiple columns with rows of varying sizes.",
+      "url": "https://github.com/etsy/AndroidStaggeredGrid",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Demo for beginners",
+      "summary": "This nice demo code by Nicolas Jafelle shows you how to create a Fragment and associate to an Activity, make asynchronous call using SafeAsyncTask, connect to Foursquare's API using Retrofit with OkHttp and parse Json with Gson.",
+      "url": "https://github.com/nicolasjafelle/AndroidDemo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Sprinkles",
+      "summary": "Sprinkles is a boiler-plate-reduction-library for dealing with databases in android applications. It uses annotations to enrich your model classes and it has a lot of cool features like migrations, transactions and out of the box cursors. It does not support relations and this is by design. The code is on github and soon on maven central.",
+      "url": "https://github.com/emilsjolander/sprinkles",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GhostLog",
+      "summary": "Jeff Gilfelt has released Ghost Log as open source. It's an Android application that displays the device logcat buffer in a system overlay window.",
+      "url": "https://github.com/jgilfelt/GhostLog",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "SecretKeyFactory API in Android 4.4",
+      "summary": "In Android 4.4 KitKat Google made a subtle change to the behavior of SecretKeyFactory. This change may break some applications that use symmetric encryption and meet all of the following conditions: Use SecretKeyFactory to generate symmetric keys, and use PBKDF2WithHmacSHA1 as their key generation algorithm for SecretKeyFactory, and Allow Unicode input for passphrases.",
+      "url": "http://android-developers.blogspot.co.uk/2013/12/changes-to-secretkeyfactory-api-in.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "1-Star Ratings Since 'Quick Rating' Widget",
+      "summary": "Earlier this month an update to the Play Store began rolling out with a brand new ratings widget appearing on the main landing page and within landing pages for each major section. Several developers are reporting a drastic rise in 1-star ratings on otherwise successful apps.",
+      "url": "http://www.androidpolice.com/2013/12/30/multiple-developers-seeing-influx-of-unexplained-1-star-ratings-since-launch-of-play-stores-new-quick-rating-widget/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Programming Mobile Applications for Android Handheld Systems",
+      "summary": "A free Coursera course starting on January 21st: Introduction to the design and implementation of applications for handheld systems, such as smartphones and tablets, running the Android Platform.",
+      "url": "https://www.coursera.org/course/android?from_restricted_preview=1&course_id=971246",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "Do Not Track California Privacy Law Changes Effective Today",
+      "summary": "If you publish apps in the United States, it is important to know about California's Do Not Track privacy law, CalOPPA and changes that went into effect Jan 1, 2014.",
+      "url": "https://www.iubenda.com/blog/2014/01/01/track-california-privacy-law-changes-effective-today/",
+      "sponsored": false
+    }
+  ]
+}

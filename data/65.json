@@ -1,0 +1,105 @@
+{
+  "number": 65,
+  "date": "2013-08-12",
+  "href": "/issues/issue-65",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "撰寫自己的 Android Sync Adapter",
+      "summary": "Udi Cohen 延續系列文章，這次深入探討實作 SyncAdapters 的難點。",
+      "url": "http://udinic.wordpress.com/2013/07/24/write-your-own-android-sync-adapter/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 4.3 的新 API",
+      "summary": "Android 4.3（JELLY_BEAN_MR2）是 Jelly Bean 的更新版本，為使用者與應用程式開發者帶來新功能。這份文件介紹其中最值得關注的新 API。",
+      "url": "https://developer.android.com/about/versions/android-4.3.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "破解 Android 碎片化迷思",
+      "summary": "Chiu-Ki Chan 在 OSCON 演講中分享開發技巧，讓 Android 應用程式能在各種螢幕尺寸、長寬比與作業系統版本的裝置上運作。",
+      "url": "http://www.slideshare.net/chiuki/bust-the-android-fragmentation-myth",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 建置（第 6 篇）",
+      "summary": "Marc Allison 發表了「Gradle Build」系列的第 6 篇文章。",
+      "url": "https://blog.stylingandroid.com/archives/1948",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 Volley 函式庫範例",
+      "summary": "Volley 讓 Android 應用程式的網路操作更容易實作，更重要的是，速度也更快。由於文件寫得不夠好，這篇文章帶你入門。",
+      "url": "http://java.dzone.com/articles/android-%E2%80%93-volley-library",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上製作圓形頭像",
+      "summary": "圓形頭像是熱門的設計趨勢。Evelio Tarazona Cáceres 示範如何用自訂 Drawable 類別製作圓形頭像。",
+      "url": "http://evel.io/2013/07/21/rounded-avatars-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ActionBarCompat（第 1 篇）：使用方式",
+      "summary": "Google 新版 Support Library 終於加入 ActionBarCompat。ActionBarSherlock 的全盛期是否已過仍難定論，但 Android 團隊在 ActionBarCompat 上投入許多心力，值得一試。",
+      "url": "http://antonioleiva.com/actionbarcompat-how-to-use/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Binder 與視窗權杖",
+      "summary": "Binder 是 Android 架構的基石，封裝 IPC 的底層細節，讓應用程式能輕鬆與 System Server 及其他應用程式的遠端服務元件通訊。Alex Lockwood 深入解說其運作方式。",
+      "url": "http://www.androiddesignpatterns.com/2013/07/binders-window-tokens.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Google I/O 2013 應用程式原始碼釋出",
+      "summary": "Google I/O 2013 應用程式的原始碼已釋出。下載後即可一窺這款支援多種螢幕尺寸的應用程式如何運作，以及它採用的開發實務。",
+      "url": "https://code.google.com/p/iosched/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "進階 ViewPager 範例",
+      "summary": "有位 Android 開發者問，如何讓 ViewPager 在直向時分頁顯示兩個 Fragment，橫向時則並排顯示？Jake Wharton 寫了一個小型範例程式示範做法。",
+      "url": "https://plus.google.com/108284392618554783657/posts/BrVD19iLKD5",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "適用於 Android 與 PhoneGap 的混合式 ORM",
+      "summary": "先前介紹過 Siminov，這個版本讓你能在 PhoneGap 中透過 JavaScript 使用它的 ORM。",
+      "url": "http://siminov.github.io/android-hybrid/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "InstantAdapter",
+      "summary": "InstantAdapter 可節省撰寫自訂 Adapter 的時間。新版也能處理繼承自其他 View 的 View。",
+      "url": "https://github.com/ragunathjawahar/instant-adapter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "UI 驗證框架",
+      "summary": "Android Saripaar 是簡單而強大的 Android UI 驗證函式庫，透過註解將規則指定的行為注入 View。這些註解也能與 AndroidAnnotations、RoboGuice 等註解框架搭配使用。",
+      "url": "https://github.com/ragunathjawahar/android-saripaar",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 0.2.2 釋出",
+      "summary": "Android Studio 0.2.2 將 Cloud Endpoints 更新至 0.2.6，並匯出模組的相依項目，供專案中的其他模組使用。此版也修正了多項錯誤，包括先前在 Android Studio 中建置專案時必須具備 local.properties 檔案的問題。",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudio022released",
+      "sponsored": false
+    }
+  ]
+}

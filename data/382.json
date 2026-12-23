@@ -1,0 +1,182 @@
+{
+  "number": 382,
+  "date": "2019-10-06",
+  "href": "/issues/issue-382",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android Lint 撰寫程式碼格式檢查規則",
+      "summary": "Balázs Ruda 說明為何值得自訂程式碼分析規則來落實撰寫慣例，以及為何在撰寫格式檢查規則時，除了 Checkstyle 和 ktlint，也值得考慮 Android Lint。",
+      "url": "https://www.kotlindevelopment.com/formatting-code-analysis-rule-with-android-lint/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android NDK 保護 API 金鑰",
+      "summary": "本文介紹如何使用 Android Native Development Kit 保護 API 金鑰。",
+      "url": "https://blog.mindorks.com/securing-api-keys-using-android-ndk",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 與 Kotlin 新書上市！",
+      "summary": "用 raywenderlich.com 的 Android 與 Kotlin 新書為開發職涯加分！書目包括《Android TDD》、《Data Structures and Algorithms in Kotlin》、《Saving Data on Android》等。這絕對是你在開發職涯中最值得的一筆投資。",
+      "url": "https://store.raywenderlich.com",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 在 Google Cloud Platform 上建置 API",
+      "summary": "Pablo Gonzalez Alonso 示範如何用 Kotlin 和 Ktor 建置伺服器端 API，部署到 Google Cloud Platform，供 Android 應用程式呼叫。",
+      "url": "https://www.raywenderlich.com/4656683-build-an-api-with-kotlin-on-google-cloud-platform",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "厭倦投履歷了嗎？🙄",
+      "summary": "我們也是 😜 加入排名第 1 的 Android 工程師求職平台 Hired，讓企業主動找你。面試前就能掌握薪資與股權條件，還能挑選技術組合，省去投履歷的麻煩。",
+      "url": "http://hired.com/join?utm_source=sponsor&utm_medium=cpc&utm_campaign=(b2c)(r-swe)(q3-19-android-weekly)&utm_content=job-apps",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遞迴、尾端遞迴與 Y Combinator",
+      "summary": "Uberto Barbini 解說 Kotlin 的 tailrec 關鍵字如何運作，以及如何在 Kotlin 中善用遞迴。",
+      "url": "https://proandroiddev.com/kotlin-pearls-8-recursion-tailrecursion-and-ycombinator-in-kotlin-3ec6975e9b6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons：刪除線動畫",
+      "summary": "Mark Allison 在這個不定期更新的系列中，示範如何用 Animated Vector Drawables 製作圖示動畫，並介紹實用的 AVD 技巧。",
+      "url": "https://blog.stylingandroid.com/animatedicons-strikethru/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "有些情況或許不適合依賴注入",
+      "summary": "Matt Dupree 探討為何在某些情況下，你可能會選擇不用依賴注入。",
+      "url": "https://www.philosophicalhacker.com/post/maybe-dont-inject-that/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 PrecomputedText 在 Android 非同步載入文字",
+      "summary": "Robert Levonyan 介紹如何用 PrecomputedText 處理 TextView 文字算繪較慢或需要高品質算繪的情況。這項功能自 Android P 加入，可在任一執行緒完成所有文字測量。",
+      "url": "https://medium.com/@RobertLevonyan/async-text-loading-in-android-with-precomputedtext-93aa131b0e5b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Studio 將版面配置分到子資料夾",
+      "summary": "Tam H. Doan 分享如何在 Gradle 和 Android Studio 中，用子資料夾整理版面配置檔。",
+      "url": "https://proandroiddev.com/split-layout-into-subfolder-in-android-5bf76f805e90",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "追查被吞掉的例外",
+      "summary": "過了一陣子，Ralf Wondratschek 在幾個測試的錯誤記錄中發現可疑的堆疊追蹤。這些記錄看起來就像 RxJava 常見的當機紀錄，測試卻全都通過了。",
+      "url": "https://developer.squareup.com/blog/chasing-swallowed-exceptions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 用 Kotlin Coroutines 搭配 Firebase",
+      "summary": "Joe Birch 在專案中用 Kotlin Coroutines 處理所有非同步工作，也希望整合 Firebase 時能用同一套方式處理每次呼叫。",
+      "url": "https://joebirch.co/2019/10/03/using-firebase-on-android-with-kotlin-coroutines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 與 Arrow 進行函數式程式設計",
+      "summary": "Massimo Carli 講解函數式程式設計的基礎，以及如何用 Kotlin 的各種語言特性實踐這些概念。",
+      "url": "https://www.raywenderlich.com/9527-functional-programming-with-kotlin-and-arrow-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 TextureView 變換",
+      "summary": "Erik Hellman 用淺顯的方式，說明如何將影片或相機串流正確變換到不同尺寸的 TextureView 上。",
+      "url": "https://www.hellsoft.se/textureview-transforms-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout Flow 的妙用",
+      "summary": "Flow 是 Constraint Layout 2.0.0-alpha5 首度引入的虛擬版面配置。Lin Min Phyo 示範它如何擴充 Constraint Layout 的排版能力。",
+      "url": "https://proandroiddev.com/awesomeness-of-constraintlayout-flow-aa0b5edd5df",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Onfido 開發的 Android 函式庫已整合到 Revolut、Barclays、Couchsurfing、Babylon Health 等應用程式的新使用者引導流程，服務數百萬名使用者。我們也規劃了幾個從零開始的身分識別專案，值得期待。",
+      "url": "https://onfido.workable.com/jobs/672450",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Valtech 正在打造未來，誠徵資深 Android 工程師，一起讓構想順利運作。",
+      "url": "https://www.valtech.com/career/jobs/androidengineerstdiego/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "material-design-components-showcase",
+      "summary": "一個講究點的版面配置檔，可套用自己的 Android 主題。",
+      "url": "https://github.com/ataulm/material-design-components-showcase",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ConstraintFlowPlayground",
+      "summary": "用來試玩 Constraint Layout Flow 的應用程式。",
+      "url": "https://github.com/hashlin/ConstraintFlowPlayground",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "conceal",
+      "summary": "Conceal 提供簡單易用的 Android API，可快速加密資料並驗證其真實性。",
+      "url": "https://github.com/facebook/conceal",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ExpandableLayout",
+      "summary": "可展開的雙層版面配置，附有狀態指示器。",
+      "url": "https://github.com/skydoves/ExpandableLayout",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Android 模擬器新工具進行持續測試",
+      "summary": "愈來愈多開發者在 CI 系統中透過模擬器執行更大規模的自動化測試。為支援這種用法，Google 正將 Android Emulator Container Scripts 開源，並簡化部署與除錯流程。",
+      "url": "https://android-developers.googleblog.com/2019/10/continuous-testing-with-new-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 螢幕截圖測試",
+      "summary": "螢幕截圖測試讓 UI 開發快速、簡單又有趣，也能少點煩心事，避免改動造成畫面異常。Nikos 和 Christoforos 將解說什麼是螢幕截圖測試，以及它如何保障 UI 品質並加快開發速度。",
+      "url": "https://www.youtube.com/watch?v=rarEKpt9Ugo&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 的 !! 運算子是一種程式碼異味",
+      "summary": "Donn 解說為何 Kotlin 的非空斷言運算子（!!）是一種程式碼異味，以及如何改善。",
+      "url": "https://fragmentedpodcast.com/episodes/176/",
+      "sponsored": false
+    }
+  ]
+}

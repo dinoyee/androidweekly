@@ -1,0 +1,168 @@
+{
+  "number": 733,
+  "date": "2026-06-28",
+  "href": "/issues/issue-733",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Does your mobile release process block the roadmap?",
+      "summary": "83% of mobile EMs say fixing the release process would accelerate their roadmap. The 2026 Decision Guide for EMs breaks down the five calls that turn release management from a bottleneck into a competitive edge, and where to focus first. Free read.",
+      "url": "https://www.runway.team/whitepapers/2026-decision-guide-modern-mrm-for-em?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=june-28-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing Composables UI",
+      "summary": "A ready-to-use, fully-accessible component library for Compose Multiplatform with customisable components and built-in dark mode.",
+      "url": "https://composables.com/blog/introducing-composables-ui",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Google Play's Billing Choice",
+      "summary": "RevenueCat's engineering blog walks through all four Billing Choice integration scenarios, the external transaction token, and UX compliance rules.",
+      "url": "https://www.revenuecat.com/blog/engineering/play-billing-choice/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "LLVM: The tool that shaped modern programming and no one talks about",
+      "summary": "Marcin Moskala explains what LLVM is and how it enables modern languages like Kotlin Native and Rust.",
+      "url": "https://kt.academy/article/LLVM",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DrawBox Goes Multiplatform",
+      "summary": "Akshay Nandwana walks through porting the DrawBox drawing library from Android-only to Compose Multiplatform, including a full MVI rewrite.",
+      "url": "https://ak1.io/blog/2026/06/23/drawbox-goes-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Design a screen, get a Clean Architecture feature",
+      "summary": "Ali Sadeghi presents KMPilot, a spec-driven workflow that enforces Clean Architecture across AI-generated Kotlin Multiplatform features.",
+      "url": "https://medium.com/p/c134ffc9bfc2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How We Made Ktor JSON Parsing 66% Faster with 50% Less Memory on KMP",
+      "summary": "Juan Hurtado introduces Ghost Serializer, a byte-first KMP JSON library delivering 66% faster Ktor performance with 50% less memory.",
+      "url": "https://dev.to/juan_hurtado/how-we-made-ktor-json-parsing-66-faster-with-50-less-memory-on-kmp-2pca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a 3D Game in Compose Multiplatform",
+      "summary": "Gabor Berenyi shows how to run 3D chess across Android, iOS, desktop, and web in pure Kotlin using Compose Multiplatform and Filament.",
+      "url": "https://medium.com/p/f6a983db0e45",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Shipping Gemini Nano on-device in a real app: the constraints nobody warns you about",
+      "summary": "Dennis Vorobyov walks through three hard production constraints of running Gemini Nano on-device in an Android app.",
+      "url": "https://dev.to/d_v_/shipping-gemini-nano-on-device-in-a-real-app-the-constraints-nobody-warns-you-about-2pdi",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing Kempt",
+      "summary": "Zac Sweers introduces Kempt, a CLI tool that unifies Kotlin, Java, and Rust formatting with git hook integration.",
+      "url": "https://www.zacsweers.dev/introducing-kempt/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer (Labs), Utrecht / Groningen",
+      "summary": "Join Chordify as an Android Developer in our Labs team and build innovative music-learning features used by musicians worldwide. Work with Kotlin, Jetpack Compose, audio tech, and product experiments while helping modernize our Android app.",
+      "url": "https://jobs.chordify.net/android-developer-labs/en",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Composables UI",
+      "summary": "A modern, fully-accessible component library for Compose Multiplatform with copy-paste components and dark mode support.",
+      "url": "https://composables.com/ui",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CookiePrime Android SDK",
+      "summary": "An Android SDK that blocks third-party tracking SDKs at runtime initialization based on user consent preferences.",
+      "url": "https://github.com/samirmoukhliss-dev/cookieprime_android_sdk",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DrawBox",
+      "summary": "A Kotlin Multiplatform drawing SDK for Compose Multiplatform supporting freehand, shapes, annotations, and SVG/JSON/bitmap export.",
+      "url": "https://github.com/akshay2211/DrawBox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Poseidon",
+      "summary": "A library that enforces manifest-declared network allow-lists across all SDK layers, blocking or auditing third-party outbound connections without a VPN or root.",
+      "url": "https://github.com/iamjosephmj/Poseidon",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kempt",
+      "summary": "A pre-commit-friendly source formatting pipeline supporting Kotlin, Java, and Rust with license header insertion.",
+      "url": "https://github.com/zacsweers/kempt",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Toolchain 0.11: The Next Step for Amper",
+      "summary": "JetBrains rebrands Amper as Kotlin Toolchain, now in Alpha, adding JVM library publishing and a global CLI installer.",
+      "url": "https://blog.jetbrains.com/amper/2026/06/kotlin-toolchain-0-11/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play Expands Billing Flexibility with Lower, Separated Fees",
+      "summary": "Google Play announces alternative billing options and a new separated service fee structure launching June 30 in the US, EEA, and UK.",
+      "url": "https://android-developers.googleblog.com/2026/06/play-expanded-billing.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Emu with Iñaki Villar",
+      "summary": "Anton Malinski demos Emu, a standalone Android device management tool covering emulator control, debugging, network inspection, and AI-driven testing.",
+      "url": "https://www.youtube.com/watch?v=DlINwm22V8A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to understand Play's expanded billing options and lower fees",
+      "summary": "Android Developers channel explains Google Play's new billing flexibility options and updated lower fee programs for app developers.",
+      "url": "https://www.youtube.com/watch?v=hcvvo6Sag0Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Is THIS How Android Apps Communicate In Future? - Exploring the NEW AppFunctions",
+      "summary": "Philipp Lackner explores Android's new AppFunctions API for cross-app communication and natural language command integration.",
+      "url": "https://www.youtube.com/watch?v=ShwsRM4THAY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Tap to verify: No SMS, no Friction with Firebase Phone Number Verification",
+      "summary": "Firebase shows how to replace SMS OTPs with Phone Number Verification for frictionless, secure Kotlin Android onboarding.",
+      "url": "https://www.youtube.com/watch?v=A8zq0xfXlvY",
+      "sponsored": false
+    }
+  ]
+}

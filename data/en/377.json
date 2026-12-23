@@ -1,0 +1,210 @@
+{
+  "number": 377,
+  "date": "2019-09-01",
+  "href": "/issues/issue-377",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Make your Android application rock SOLID - Part 1",
+      "summary": "First part of an article series by Jorge Nicolás Nogueiras on how to apply the SOLID principles to your architecture.",
+      "url": "https://medium.com/@nogueiras/make-your-android-application-rock-solid-part-one-ba71774f864e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 2, 2 Years Later",
+      "summary": "Nice and honest retrospective of adopting Dagger 2. It boils down to the fact that the architecture has been messy before and then dependency injection is worsen things instead of being beneficial - but if you're into adopting Dagger 2 for your app this article has some nice gems inside.",
+      "url": "https://www.philosophicalhacker.com/post/dagger-2-years-later/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Meet the New Instabug: More Than Bug Reporting!",
+      "summary": "We empower mobile teams to connect with customers, iterate faster, and release with confidence through real-time feedback and contextual insights. Get to know more about Instabug and how it helps development and product teams to easily collect bugs and feedback from beta testers and customers here.",
+      "url": "https://instabug.com/product-overview?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q319-september",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to unit test Room: runInTransaction",
+      "summary": "In this post Peter Törnhult shares his finding of using MockK to test what’s being called inside runInTransaction.",
+      "url": "https://medium.com/p/how-to-unit-test-room-runintransaction-3bac366e13f7?source=email-29f289d10ae--writer.postDistributed&sk=a689b51fdca093bdc4719d3c1fdb2ccd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Production-ready Code from App Designs",
+      "summary": "Supernova converts Sketch and Adobe XD designs into production-ready code for iOS, Android, React Native and Flutter. Based on modern development best practices while remaining fully flexible, Supernova allows you to laser-focus your development process. Try it now in a free 14-day trial.",
+      "url": "https://supernova.io/?utm_source=androidweekly&utm_medium=partner&utm_campaign=ad",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Git Hooks to improve your development workflow",
+      "summary": "In this example, Enrique López Mañas shows how Git hooks can run scripts which allow you to automatically run checks on your changes, including unit tests and static code checks.",
+      "url": "https://medium.com/@enriquelopezmanas/using-git-hooks-to-improve-your-development-workflow-8f5a1fb81ec7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Core Principles Behind CameraX Jetpack Library",
+      "summary": "In this blog post, Oscar Wahltinez covers the basic principles behind the CameraX Jetpack Library in addition to a few ways in which the library has changed since its announcement at Google I/O 2019",
+      "url": "https://medium.com/androiddevelopers/core-principles-behind-camerax-jetpack-library-8e8380f7604c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using the new list API in Cloud Storage for Firebase",
+      "summary": "Cloud Storage for Firebase recently launched support for listing files in buckets and folders. Doug Stevenson describes this new feature.",
+      "url": "https://medium.com/firebase-developers/using-the-new-list-api-in-cloud-storage-for-firebase-12d667fdc130",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Now in Android: Episode #3",
+      "summary": "Chet Haase shares some things happening in the Android universe recently that are worth checking out.",
+      "url": "https://medium.com/androiddevelopers/now-in-android-episode-3-7965985c39c9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Motional Intelligence: Build smarter animations",
+      "summary": "Nick Butcher presents some techniques for writing smarter animations in your Android applications, specifically for making animations play nicely with reactive architectures",
+      "url": "https://medium.com/androiddevelopers/motional-intelligence-build-smarter-animations-821af4d5f8c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Activity and Fragment Layouts with AndroidX",
+      "summary": "Wouldn’t it be nice if there was a simpler way than setContentView to inflate our views? Bryan Lindsey shows how with a few recent AndroidX library updates, there is a simpler way.",
+      "url": "https://www.bignerdranch.com/blog/activity-and-fragment-layouts-with-androidx/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Publishing an Android library to MavenCentral",
+      "summary": "The process of publishing an open source library to MavenCentral, and especially automating it, can be quite a headache. Márton Braun walks you through step-by-step with this thorough guide.",
+      "url": "https://blog.autsoft.hu/publishing-an-android-library-to-mavencentral-in-2019/amp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Things I Learnt from a Senior Software Engineer",
+      "summary": "Neil Kakkar sat next to, and worked with a senior software engineer for a year. Here’s what he learnt.",
+      "url": "https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Easy Mapping of Actions and UI State",
+      "summary": "Ahmed Rizwan explains a basic example of how we can use LiveData + Coroutine + ViewModel to map actions & UI state.",
+      "url": "https://android.jlelse.eu/architecture-components-easy-mapping-of-actions-and-ui-state-207663e3fdd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Activity and Fragment Layouts with AndroidX",
+      "summary": "Google has added a new way of inflating layouts and the guys at Big Nerd Ranch have written a post about it. It's time to shove some lines of code from your views.",
+      "url": "https://www.bignerdranch.com/blog/activity-and-fragment-layouts-with-androidx/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "To parse or not to parse XML on Android in 2019",
+      "summary": "XML is out of fashion, but if you're still relying on that ancient technology then this article has some nice tips.",
+      "url": "https://infinum.co/the-capsized-eight/to-parse-or-not-to-parse-xml-on-android-in-2019",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Lead Android Developer",
+      "summary": "5+ years of industry experience developing Native Mobile applications, Mastery of Android SDK, Experience with Java and/or Kotlin, REST APIs/third-party SDKs, Agile process, app deployment to google play store.",
+      "url": "https://thelearningcorp.bamboohr.com/jobs/view.php?id=41",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CalendarView",
+      "summary": "A highly customizable calendar library for Android got some updates.",
+      "url": "https://github.com/kizitonwose/CalendarView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "contour",
+      "summary": "Contour is a typesafe, Kotlin-first API for complex layouts on Android from Square.",
+      "url": "https://github.com/cashapp/contour",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MathCoroutinesFlow",
+      "summary": "This sample showcases an Android app that uses both Flow and Channel from Kotlin Coroutines",
+      "url": "https://github.com/manuelvicnt/MathCoroutinesFlow",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Corbind",
+      "summary": "Kotlin Coroutines binding APIs for Android UI widgets from the platform and support libraries. Supports Flow, ReceiveChannel and Actor.",
+      "url": "https://ldralighieri.github.io/Corbind/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Ballon",
+      "summary": "A lightweight popup like tooltips, fully customizable with arrow and animations.",
+      "url": "https://github.com/skydoves/Balloon",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "VerticalSeekBar",
+      "summary": "A nicer, redesigned and vertical SeekBar for Android.",
+      "url": "https://github.com/lukelorusso/VerticalSeekBar",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin/Everywhere Chicago 2019",
+      "summary": "Playlist of all the presentations from Kotlin/Everywhere Chicago 2019.",
+      "url": "https://www.youtube.com/playlist?list=PLb1tSwQ0ReIFFJbVpbNGIvmELaucyBTaL",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What Pattern Should I Use – MVP, MVVM, MVI …?",
+      "summary": "This week Donn talks about what pattern you should use when developing your application. Is it MVP? MVVM? Mabye MVI? Perhaps it’s something else. Find out in this episode.",
+      "url": "https://fragmentedpodcast.com/episodes/173/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to make buttery smooth Interfaces on Android",
+      "summary": "This talk from Anton Spaans of Accenture Interactive explores how Rx and Coroutines can be used to make applications smoother and faster.",
+      "url": "https://www.youtube.com/watch?v=7t1gLQUSYH0&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Stay up to date with new technologies",
+      "summary": "Mayuko explains how to stay up to date with new technologies as a Software Engineer.",
+      "url": "https://www.youtube.com/watch?v=D4MjfyOnbLE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Android Dev Summit, October 23-24",
+      "summary": "#AndroidDevSummit is coming, on October 23-24! While tickets have already gone out, you can sign up to join the live stream.",
+      "url": "https://developer.android.com/dev-summit",
+      "sponsored": false
+    }
+  ]
+}

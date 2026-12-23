@@ -1,0 +1,147 @@
+{
+  "number": 152,
+  "date": "2015-05-10",
+  "href": "/issues/issue-152",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "LeakCanary：揪出所有記憶體洩漏！",
+      "summary": "Square 發表開源 Java 函式庫 LeakCanary，可在偵錯版中偵測記憶體洩漏。",
+      "url": "https://corner.squareup.com/2015/05/leak-canary.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Espresso 入門",
+      "summary": "另一篇深入介紹如何上手 Espresso 測試框架的文章。",
+      "url": "https://androidresearch.wordpress.com/2015/04/04/an-introduction-to-espresso/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "運動還是玩遊戲？兩個一起來！",
+      "summary": "Google 推出開源遊戲範例 Games in Motion，示範開發者如何運用 Google Fit 和 Android Wear 製作有趣的遊戲。",
+      "url": "http://android-developers.blogspot.com/2015/05/exercise-or-games-why-not-both.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 開發 Android（IV）：自訂 View 與 Android Extensions",
+      "summary": "Kotlin 大幅簡化 Android 開發，對 Android 的相容性也持續改善。",
+      "url": "http://antonioleiva.com/kotlin-android-custom-views/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何讓 Android 應用程式能做單元測試（第 2 篇）",
+      "summary": "本系列探討如何讓 Android 應用程式能做單元測試。第 2 篇說明如何拆分 UI 元件。",
+      "url": "http://philosophicalhacker.com/2015/05/08/how-to-make-our-android-apps-unit-testable-pt-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dirty Phrasebook（第 6 篇）",
+      "summary": "Dirty Phrasebook 是根據 Monty Python 的短劇《Dirty Hungarian Phrasebook》製作的應用程式。Mark Allison 在本篇介紹如何在應用程式中實作 Text-To-Speech 語音合成。",
+      "url": "https://blog.stylingandroid.com/dirty-phrasebook-part-6/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自訂 ViewGroup",
+      "summary": "除了自動換行，LinearLayout 幾乎支援 HTML Flexbox 的所有功能。RelativeLayout 則能求解版面配置的約束條件。這些版面配置入門時很夠用，但應用程式的 UI 變複雜時，效能還好嗎？",
+      "url": "https://sriramramani.wordpress.com/2015/05/06/custom-viewgroups/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Espresso：自訂 IdlingResource",
+      "summary": "Chiu-Ki Chan 示範如何編寫自訂 IdlingResource，讓 Espresso 測試框架等到應用程式就緒再繼續。",
+      "url": "http://blog.sqisland.com/2015/04/espresso-custom-idling-resource.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發自動化 — Google Developer Experts — Medium",
+      "summary": "軟體工程師力求讓更多流程自動化。本文整理了如何有效實作持續整合（CI）的想法。",
+      "url": "https://medium.com/google-developer-experts/automating-android-development-6daca3a98396",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 2：更銳利，少了點方正",
+      "summary": "知名依賴注入函式庫 Dagger 的 2.0 版終於正式推出，Mike Gouline 藉此撰文介紹。",
+      "url": "http://blog.gouline.net/2015/05/04/dagger-2-even-sharper-less-square/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Intel® XDK 簡化開發流程",
+      "summary": "設計、偵錯、建置 HTML5 網頁應用程式與混合式應用程式，並部署到多個應用程式商店與裝置。Intel® XDK 簡化開發流程，協助你的 HTML5 應用程式快速上市。點選查看詳情。",
+      "url": "https://software.intel.com/en-us/html5/tools?utm_source=Android+Weekly&utm_medium=Banner+Ad&utm_campaign=Android+ASMO+Q2-15+Android+Weekly&utm_content=General+Developers",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "想接觸新專案、提高薪水嗎？",
+      "summary": "無論正在找工作，或只是想探探行情，Hired 都能幫上忙。1 週內就能收到美國與英國頂尖科技公司的 5+ 份工作邀約。想了解更多？今天就來看看 Hired！",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-q2_15-androidweeklyspons",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "智慧手錶設計隨想",
+      "summary": "Juhani Lehtimäki 從去年 Google I/O 起每天使用 Android Wear 裝置，分享智慧手錶對他生活的影響。",
+      "url": "http://www.androiduipatterns.com/2015/05/thoughts-on-designing-for-smartwatches.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "農業科技徵遠端開發者",
+      "summary": "我們正在擴編，再徵 1 名 Android 開發者，一起為國際農業打造先進解決方案。這是早期加入頂尖團隊的難得機會，團隊已有經過驗證的計畫。具 Bluetooth 或資料庫複寫系統經驗者加分。",
+      "url": "http://onfarminnovations.com",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Expensify 徵 Android 開發者",
+      "summary": "一起解決費用報支的痛點！我們正在尋找能主動做事、充滿熱情、善於合作，且具備紮實 Android 經驗的多面手，一起讓業界最佳的費用報支方案更上一層樓。",
+      "url": "http://grnh.se/0pgbi3",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Prolific Interactive 重視產品的功能，也講究外觀與操作體驗，因此 Angie's List、Udacity 等知名品牌都委託我們開發應用程式。加入團隊，寫出優雅的程式碼，在第一線參與行動產品開發與創新。",
+      "url": "http://grnh.se/2wpugs",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Carbon",
+      "summary": "適用於 Android 2.1+ 的 Material Design 實作。",
+      "url": "https://github.com/ZieIony/Carbon",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Mugen",
+      "summary": "在 Android 上實作無限捲動的微型函式庫。",
+      "url": "https://github.com/vinaysshenoy/mugen",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Material-cab",
+      "summary": "這個簡單的 Android 函式庫可取代內建的情境動作列，提供更多自訂空間。",
+      "url": "https://github.com/afollestad/material-cab",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Droidcon 2015／同步有方",
+      "summary": "Eugenio Marletti 示範如何使用 Couchbase Lite，讓資料在不同裝置及 Android 與 iOS 平台上隨時可用。",
+      "url": "https://www.youtube.com/watch?v=Yp1h3cd8dsg&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

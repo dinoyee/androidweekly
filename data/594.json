@@ -1,0 +1,224 @@
+{
+  "number": 594,
+  "date": "2023-10-29",
+  "href": "/issues/issue-594",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 碎片化的現況",
+      "summary": "Kirill Rozov 探討 Android 碎片化的成因，以及為何如今這已不再是問題。",
+      "url": "https://proandroiddev.com/android-fragmentation-state-0e7be1649e66",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼你的行動應用程式光靠 Firebase 還不夠",
+      "summary": "參加 Embrace 的 30 分鐘線上講座，了解 Firebase 有哪些盲點，以及這些盲點如何讓應用程式付出代價。掌握每次使用體驗的完整脈絡，才能提升效能，逐一排除讓使用者感到挫折的原因。",
+      "url": "https://get.embrace.io/firebase-webinar/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "CatGPT：如何在覆疊層上定位元素",
+      "summary": "Eevis Panula 示範如何在 Jetpack Compose 取得元素的 y 座標，再建立覆疊層，藉此將元素放到畫面上的指定位置。",
+      "url": "https://eevis.codes/blog/2023-10-22/catgpt-or-how-to-position-elements-on-overlays/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose Canvas API 打造速度表",
+      "summary": "Saurabh Arora 說明如何用 Jetpack Compose 製作速度表，並分享過程中遇到的挑戰。",
+      "url": "https://saurabharora.dev/posts/building-a-speedometer-with-compose-canvas-api/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓行動應用程式發版更順利、更快、更輕鬆",
+      "summary": "發版週第 1 步，開啟 12 個瀏覽器分頁。第 2 步，再開 12 個。有了 Runway，就能省下這些麻煩。本週若會參加 Droidcon NYC，歡迎到攤位看現場示範，也可以點選這則廣告前往官網。",
+      "url": "https://www.runway.team/features/build-distro?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=june_25_23",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Koin：Kotlin Multiplatform（KMP）的依賴注入框架",
+      "summary": "Olwethu Pissot 示範 Koin 依賴注入框架如何與 Kotlin Multiplatform 程式碼順暢整合。",
+      "url": "https://blog.cloud-inject.io/koin-for-kotlin-multiplatform",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我是怎麼踩進 Kotlin 的 runBlocking 死結陷阱的",
+      "summary": "Sam Cooper 示範如何用阻塞式協程建構器入門協程，並說明使用風險與替代做法。",
+      "url": "https://betterprogramming.pub/how-i-fell-in-kotlins-runblocking-deadlock-trap-and-how-you-can-avoid-it-db9e7c4909f1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "哪些因素會影響 Jetpack Compose 重組？",
+      "summary": "Sherry Yuan 解釋 @Stable、@Immutable、ImmutableCollection 與 PersistentCollection 的意義，以及它們如何影響 Jetpack Compose 重組。",
+      "url": "https://blog.kotlin-academy.com/understanding-stable-immutable-immutablecollection-and-persistentcollection-in-jetpack-compose-5b352f3a265f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的 Modifier：兼顧彈性與易用性",
+      "summary": "Mahmoud Afarideh 探討如何透過傳入的 Modifier 參數套用修飾器。",
+      "url": "https://proandroiddev.com/harmonizing-modifiers-in-jetpack-compose-a-tale-of-flexibility-and-usability-4792131ea12a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 KMP 將 Android 應用程式移植到 iOS，第 II 篇：資料來源與遷移",
+      "summary": "Igor Escodro 延續本系列，深入探討資料來源、函式庫的選擇，以及如何在遷移過程中維持資料完整性。",
+      "url": "https://proandroiddev.com/migrating-an-android-app-to-ios-with-kmp-part-ii-data-sources-and-migrations-149480546881",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Design Components for Android 1.10.0",
+      "summary": "James Williams 整理 Material Design Components for Android（MDC-Android）1.10.0 的功能變更與各項更新。",
+      "url": "https://material.io/blog/android-stable-release-1-10-0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Firebase Hosting 升級 Dynamic Links",
+      "summary": "Pavel Ryabov 示範如何從已淘汰的 Firebase Dynamic Links 輕鬆遷移，幾分鐘就能完成。",
+      "url": "https://medium.com/firebase-developers/its-time-to-replace-dynamic-links-with-firebase-hosting-647296b082fe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在模擬器中為 Firestore 預先填入資料",
+      "summary": "Tomas Radvansky 示範如何在 Firestore 集合中預先填入資料，供測試與開發使用。",
+      "url": "https://medium.com/firebase-developers/seeding-firestore-data-in-emulator-c8485e797135",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 14 的地區偏好設定",
+      "summary": "Alex Zhukovich 介紹 Android 14 新增的「地區偏好設定」（Regional Preferences）。",
+      "url": "https://alexzh.com/regional-preferences-in-android-14/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "精進 Kotlin：進階函數式程式設計技巧",
+      "summary": "Nirbhay Pherwani 透過實務範例深入介紹函數式程式設計，示範如何寫出更能表達意圖、效率更高的 Kotlin 程式碼。",
+      "url": "https://proandroiddev.com/evolving-with-kotlin-advanced-functional-programming-techniques-ed4b8e0baea3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "分批收集 Flow 的元素",
+      "summary": "Shreyas Patil 示範如何按所需的時間間隔，分批收集 Kotlin Coroutines Flow 的元素，同時保留所有已產生的資料。",
+      "url": "https://blog.shreyaspatil.dev/collecting-items-from-the-flow-in-chunks",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "密封類別：Visitor 模式的替代做法",
+      "summary": "Adib Faramarzi 探討如何結合密封類別與涵蓋所有情況的模式比對，取代 Visitor 模式。",
+      "url": "https://proandroiddev.com/sealed-class-an-alternative-approach-to-the-visitor-pattern-in-kotlin-and-java-21-b7a77ecc7ee2",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shuttle",
+      "summary": "Shuttle 提供具防護機制的現代做法，讓你透過 Intent 傳遞大型 Serializable 物件，或將其存入 Bundle，避免應用程式因 TransactionTooLargeException 閃退。",
+      "url": "https://github.com/grarcht/Shuttle/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Multiplatform 開發者調查",
+      "summary": "如果你是 Kotlin Multiplatform 開發者，JetBrains 想聽聽你的意見！",
+      "url": "https://surveys.jetbrains.com/s3/Kotlin-Multiplatform-User-Survey-Q4-2023",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Xcode Kotlin Plugin 已修正對 Xcode 15 的支援",
+      "summary": "Touchlab 的 Xcode Kotlin Plugin 讓你直接在 Xcode 中瀏覽 Kotlin 程式碼並進行除錯，現已推出適用於 Xcode 15 的修補程式。",
+      "url": "https://touchlab.co/xcode-kotlin-fixed-for-15",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Shuttle 框架避免 Android 應用程式閃退",
+      "summary": "概覽 Shuttle 框架及其為 Android 提供的解決方案。",
+      "url": "https://www.youtube.com/watch?v=4Nl9zlcbwU4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "打造 Android 版 Threads | Richard Zadorozny",
+      "summary": "這場演講分享 Meta 如何首次在整個應用程式中採用 Jetpack Compose，在 5 個月內打造 Android 版 Threads、觸及 50 million 人，以及團隊一路學到的經驗。",
+      "url": "https://www.youtube.com/watch?v=_gESQ2pql1U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "95% 的人不了解協程的這個觀念：主執行緒安全",
+      "summary": "Philipp Lackner 解釋主執行緒安全的意義，以及為什麼它對維持應用程式的流暢體驗很重要。",
+      "url": "https://www.youtube.com/watch?v=4_fDefmI3yI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用自訂 Saver 在設定變更後保留狀態",
+      "summary": "學習撰寫自訂 Saver，在 Jetpack Compose 中儲存狀態。",
+      "url": "https://www.youtube.com/watch?v=o4qbOO2XLZU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "我如何在 Android 專案中導入 Version Catalog",
+      "summary": "Jov Mit 示範如何將 Version Catalog 整合到 Gradle 建置流程。",
+      "url": "https://www.youtube.com/watch?v=Ccbiq3K5XaI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KAYAK 用通行金鑰縮短 50% 登入時間並提升安全性",
+      "summary": "了解 KAYAK 如何搭配 Credential Manager API 與 RxJava，在 Android 上導入通行金鑰，改善身分驗證體驗。",
+      "url": "https://www.youtube.com/watch?v=moeXZ0rjezQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 應用程式中使用自訂字型",
+      "summary": "Charfaoui Younes 示範如何在 Android 上用 Jetpack Compose 套用自訂字型。",
+      "url": "https://www.youtube.com/watch?v=vVrNmM-dtsc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Notebook：視覺化、可互動，又有趣",
+      "summary": "Sebastian Aigner 示範 Kotlin Notebook 這套以儲存格為單位的 Kotlin 程式編寫介面，讓你以全新的方式透過視覺化與互動操作探索程式碼。",
+      "url": "https://www.youtube.com/watch?v=m4Cqz2_P9rI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#TheAndroidShow：更快、更輕鬆地打造跨裝置的優質應用程式",
+      "summary": "透過示範學習如何更快、更輕鬆地為各種裝置開發優質應用程式，節目還有團隊現場座談問答，以及與 Android 的 Dave Burke 的對談。",
+      "url": "https://www.youtube.com/watch?v=_gL7XZy_XsY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Nacho Lopez 聊 compose-rules",
+      "summary": "Nicola Corti 與 Nacho Lopez 討論靜態分析和 Compose Rules 專案。",
+      "url": "https://thebakery.dev/69/",
+      "sponsored": false
+    }
+  ]
+}

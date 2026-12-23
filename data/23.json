@@ -1,0 +1,70 @@
+{
+  "number": 23,
+  "date": "2012-04-13",
+  "href": "/issues/issue-23",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "雲端到裝置訊息傳遞（C2DM）",
+      "summary": "C2DM 是 Android 的推播通知機制，實作起來相當簡單。Lars Vogel 在這篇 C2DM 教學中，一步步帶你掌握所有要點。",
+      "url": "http://www.vogella.com/articles/AndroidCloudToDeviceMessaging/article.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "建立 Android 虛擬裝置（AVD）",
+      "summary": "Android 31 天的第 2 篇教學將帶你建立模擬器使用的 Android 虛擬裝置。",
+      "url": "http://chrisrisner.com/31-Days-of-Android--Day-2---Creating-Android-Virtual-Devices-(AVDs)",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Parcelable 類別封裝資料，在 Activity 之間傳遞",
+      "summary": "要在 Activity 之間傳遞複雜物件，得先做一點例行工作，也就是實作 Parcelable 介面。這篇教學會帶你完成實作。",
+      "url": "http://shri.blog.kraya.co.uk/2010/04/26/android-parcel-data-to-pass-between-activities-using-parcelable-classes/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Snippets",
+      "summary": "想用 Intent 分享電子郵件，卻不確定該傳入哪些參數？Android Snippets 裡就有答案。",
+      "url": "http://www.androidsnippets.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Viewbadger",
+      "summary": "徽章是常見的設計模式。Viewbadger 讓你在執行時輕鬆為任何 Android View 加上徽章，無須事先調整版面配置。",
+      "url": "https://github.com/jgilfelt/android-viewbadger",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Smart Image View for Android",
+      "summary": "SmartImageView 可直接取代 Android 標準的 ImageView，還能從網址或使用者的通訊錄載入圖片。圖片會快取到記憶體與磁碟，大幅提升載入速度。",
+      "url": "https://github.com/loopj/android-smart-image-view",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "更快的模擬器，支援更多硬體",
+      "summary": "Google 剛宣布大幅更新原本慢得讓人受不了的模擬器，測試起來應該會更順暢。想再快一點，可以試試 http://www.android-x86.org/ 提供的 Android x86 映像檔。",
+      "url": "http://android-developers.blogspot.de/2012/04/faster-emulator-with-better-hardware.html",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "Papermill 的頭幾週",
+      "summary": "這篇值得一讀的文章回顧了 Android 應用程式 Papermill 在頭幾週的運作情況。Papermill 是 Instapaper 的用戶端。",
+      "url": "http://www.papermill.me/firstweeks/",
+      "sponsored": false
+    },
+    {
+      "section": "App of the Week",
+      "title": "Google Currents",
+      "summary": "我們先前介紹過 Google Currents，現在美國以外的市場也能使用了。",
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.currents",
+      "sponsored": false
+    }
+  ]
+}

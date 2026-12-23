@@ -1,0 +1,118 @@
+{
+  "number": 56,
+  "date": "2013-03-18",
+  "href": "/issues/issue-56",
+  "items": [
+    {
+      "section": "News",
+      "title": "切換至新版 Google Play Developer Console",
+      "summary": "新版 Google Play Developer Console 已結束預覽，細節也已打磨完成。請留意，舊版將於 4 月 15 日停用。",
+      "url": "http://android-developers.blogspot.ch/2013/03/now-is-time-to-switch-to-new-google.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Tatrick DevCup 2013",
+      "summary": "Tactrick Android Developer Cup 向才思敏捷的 Android 開發者下戰帖。來證明你是最出色的應用程式開發者！",
+      "url": "http://devcup.tactrick.com?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "AnDevCon Spring 2013",
+      "summary": "AnDevCon Spring 將於 5 月 28 至 31 日在波士頓舉行，是為開發或銷售 Android 應用程式的軟體開發者舉辦的技術研討會。從 www.andevcon.com 進入線上報名頁面，依提示輸入優惠碼 MEDIASPONSOR，購買 4 日票或 3 日票均可按當時票價折抵 $100。",
+      "url": "http://andevcon.com/?utm_source=androidweekly&utm_medium=banner&utm_term=partnership&utm_campaign=Androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "反模式：用 Broadcast Receiver 讓 UI 卡住",
+      "summary": "Gabriele Mariotti 示範一種會讓 UI 卡住的 Broadcast Receiver 反模式。他刻意用這個反例說明主執行緒的運作方式，以及如何避免 ANR（應用程式無回應）。",
+      "url": "http://gmariotti.blogspot.ch/2013/02/antipattern-freezing-ui-with-broadcast.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Instant Mustache",
+      "summary": "這系列文章介紹 Instant Mustache 的製作過程。這款有趣的 Android 應用程式運用 Android 4.x 的臉部偵測功能，替每張偵測到的臉加上小鬍子。可在這裡查看最終版原始碼。",
+      "related": [
+        {
+          "title": "Instant Mustache 原始碼",
+          "url": "https://github.com/pocmo/Instant-Mustache"
+        }
+      ],
+      "url": "http://www.androidzeitgeist.com/p/instant-mustache.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "動態圖示",
+      "summary": "Mark Allison 示範如何用遮罩製作可動態變色的圖示。",
+      "url": "http://blog.stylingandroid.com/archives/1471",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "SoundCloud Android 開發人員",
+      "summary": "你熱衷追蹤 Android SDK 的最新發展，也 100% 投入打造出色的使用者體驗、寫出漂亮的程式碼嗎？如果你想為 SoundCloud 的 Android 應用程式開發令人期待的新功能，還有機會拓展到其他平台，這個職缺很適合你。",
+      "url": "http://hire.jobvite.com/j/?cj=oCIeWfwe&s=Android_Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Spotify Android 平台軟體工程師",
+      "summary": "你也希望從 UI 到後端，跨越整個技術堆疊反覆改進一項功能，能像散步一樣輕鬆嗎？你喜歡 Android 嗎？想和我們一起構思、設計能實現這個願景的基礎架構嗎？來聊聊吧！",
+      "url": "https://www.spotify.com/se/jobs/view/oRh7WfwV?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Spotify Android 功能開發人員",
+      "summary": "我們想大幅改善人們與音樂的關係，打造 Android 上最受喜愛的音樂服務。我們從整體思考，透過指標、A/B 測試、訪談等方式驗證並調整想法。有興趣嗎？",
+      "url": "https://www.spotify.com/se/jobs/vacancies?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Network Intents",
+      "summary": "Sebastian Kaspari 開發的 Android Network Intents 函式庫可透過多點傳送（UDP），將 Android Intent 物件送到正在監聽的應用程式或裝置。它原本用來撰寫簡單的應用程式或服務探索協定，也能在無須事先知道接收端的情況下，透過網路收發任意 Intent。函式庫附有聊天應用程式範例，我也能想像用它開發 Android P2P 檔案分享應用程式。",
+      "url": "https://github.com/pocmo/Android-Network-Intents",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PostMan (rings twice) 函式庫",
+      "summary": "Android 版 LibPostman (Rings Twice) 讓應用程式更容易與遠端伺服器進行非同步互動，也省去處理 AsyncTask 與 Activity 綁定時常見問題的麻煩。",
+      "url": "https://github.com/fedepaol/PostmanLib--Rings-Twice--Android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "HorizontalDatePicker",
+      "summary": "簡單又靈活的 Android 日期選擇元件，以水平清單檢視為基礎。",
+      "url": "https://github.com/almozavr/HorizontalDatePicker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LogCat",
+      "summary": "LogCat 是簡單的 adb logcat 檢視器，完全以 Objective-C 撰寫，設計時參考了 Apple 的 Human Interface Guidelines。它使用原生 GUI 元件，比 Eclipse 外掛程式看起來舒服多了。",
+      "url": "https://github.com/YANOUSHek/LogCat",
+      "sponsored": false
+    },
+    {
+      "section": "Screencasts",
+      "title": "DevBytes: PictureViewer",
+      "summary": "這集 DevBytes 示範如何使用 ViewPropertyAnimator，在 ImageView 換上新點陣圖時產生交叉淡化效果。",
+      "url": "http://watchlaterapp.com/CTjV",
+      "sponsored": false
+    }
+  ]
+}

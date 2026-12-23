@@ -1,0 +1,252 @@
+{
+  "number": 191,
+  "date": "2016-02-07",
+  "href": "/issues/issue-191",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin & Android: A Brass Tacks Experiment, Part 1",
+      "summary": "One topic that’s been gaining popularity over the past year in the world of Android development is the Kotlin® language for the JVM from JetBrains.",
+      "url": "https://medium.com/@CodingDoug/kotlin-android-a-brass-tacks-experiment-part-1-3e5028491bcc#.15w4ypfer",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin & Android: A Brass Tacks Experiment, Part 2",
+      "summary": "In Part 2, we’ll actually dive into code and see how some Kotlin language features can be used to do nifty things in an Android project.",
+      "url": "https://medium.com/@CodingDoug/kotlin-android-a-brass-tacks-experiment-part-2-c67661cfdf5f#.9sbgthqmx",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Developing Android apps using the Clean Architecture pattern",
+      "summary": "In this post you'll learn about the different ingredients of a three tiered clean architecture (implementation/presenter/business logic). You'll be walked through the different dataflows and how it will impact framework independence and testability of your app. Be sure to check out the Cost Tracker sample app and the Boilerplate template in the libraries and code section.",
+      "url": "https://medium.com/@dmilicic/a-detailed-guide-on-developing-android-apps-using-the-clean-architecture-pattern-d38d71e94029#.kfszq5yyf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Use RxJava instead of Event Bus libraries",
+      "summary": "This post explains why you should favour RxJava over event busses like Otto.",
+      "url": "https://medium.com/mobiwise-blog/use-rxjava-instead-of-event-bus-libraries-aa78b5023097",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin + RxJava = Functional Powerhouse",
+      "summary": "Thomas Nield shares his experience using RxJava with Kotlin. He found RxJava works better with Kotlin than Java itself; it just expresses functional programming concepts so much better.",
+      "url": "http://tomstechnicalblog.blogspot.com/2016/02/kotlin-rxjava-what-rxjava-should-be.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin awesome tricks for Android",
+      "summary": "There’s no doubt that Kotlin is much more than just an alternative for Android. Kotlin is here to stay, and Antonio Leiva recommends that you to start learning about it.",
+      "url": "http://antonioleiva.com/kotlin-awesome-tricks-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making loading data lifecycle aware",
+      "summary": "Nice walkthrough by Ian Lake that shows you how to load data with the Loaders pattern.",
+      "url": "https://medium.com/google-developers/making-loading-data-on-android-lifecycle-aware-897e12760832#.22ze10z8z",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "An Android Love Affair: Squashing Bugs",
+      "summary": "Zarah Dominguez shares a quick post on Android Studio debugging tips & tricks.",
+      "url": "http://droidista.blogspot.com/2016/02/squashing-bugs.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Visualiser – Part 2",
+      "summary": "Mark Allison previously demonstrated how we can register to receive callbacks containing waveform data and in this concluding article he looks at how we can actually display that data.",
+      "url": "https://blog.stylingandroid.com/visualiser-part2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "EventBus 3 released, now based on @Annotations",
+      "summary": "greenrobot team releases EventBus 3. Previous versions of EventBus rejected to use annotations for performance reasons. Now, version 3 embraces annotations to improve performance.",
+      "url": "http://greenrobot.org/release/eventbus-3-release-annotations",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Recognize User Activity With Activity Recognition",
+      "summary": "Are you planning a fitness app? Then you definitely should know about the Activity Recognition API. Querying it will give a datastructure containing information and confidence wether you're on a bycicle, walking, moving in a car and much more.",
+      "url": "https://code.tutsplus.com/tutorials/how-to-recognize-user-activity-with-activity-recognition--cms-25851",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "10 things you didn’t know about Android’s Service component",
+      "summary": "In this post Eugenio Marletti explains his revealing moments with the Android Services. For those who have used it excessively probably nothing new - but a good refresher nonetheless.",
+      "url": "https://medium.com/@workingkills/10-things-didn-t-know-about-android-s-service-component-a2880b74b2b3#.j9ofuvhtj",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android testing using Dagger 2, Mockito and a custom JUnit rule",
+      "summary": "Testing classes in isolation is hard. In this tutorial you'll learn how to do it the classic way and then you'll learn about DaggerMockRule, which is a custom JUnit rule, that dynamically creates a submodules class. It can be used to reduce the boilerplate when creating test cases like this.",
+      "url": "https://medium.com/p/android-testing-using-dagger-2-mockito-and-a-custom-junit-rule-c8487ed01b56",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Customizing CoordinatorLayout's Behavior",
+      "summary": "In this blog post by Big Nerd Ranch you'll learn how to customize the behavior of a CoordinatorLayout. A CoordinatorLayout can be used to move multiple views (e.g. a floating button) relating to a parent view.",
+      "url": "https://www.bignerdranch.com/blog/customizing-coordinatorlayouts-behavior/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Ship your Android Apps Faster with buddybuild!",
+      "summary": "Buddybuild is the simplest and fastest way to automate building, deploying and gathering feedback for your Android apps. Deploy directly to Google - including the beta, alpha testing and production stages of your app. Take the buddybuild tour to see how thousands of developers ship their apps faster than taking their coffee break.",
+      "url": "https://buddybuild.com/?ref=androidweekly1",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Instabug launched 3.0 to squash mobile bugs faster",
+      "summary": "Instabug offers an SDK that enables testers and users to report bugs and send feedback in-app by just shaking their phones. Then the SDK automatically attaches screenshots, device details and repro-steps. Bugs can then be forwarded to any bug tracker. Integrate Instabug SDK with one line of code.",
+      "url": "http://www.instabug.com/?utm_source=AndroidWeekly&utm_medium=Newsletter&utm_content=AndroidWeekly-Issue191&utm_campaign=Q1-2016",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired - The Marketplace for Android Developer Jobs",
+      "summary": "Android developers are in demand, so shouldn't companies apply to you? On Hired, that's exactly how it works. Get 5+ job offers from companies like Uber, Stripe, and Facebook with 1 application. Join Hired today and get a 1k bonus when you get a job!",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android software developer M/V",
+      "summary": "We are looking for a native Dutch speaking Android Developer with about 2 years worth of experience who is willing to help us build on our publishing platform an accompanying apps. A true software developer.",
+      "url": "http://www.yellowmind.nl/Vacatures/vacature-android-software-developer.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer (m/f) - Premium Network",
+      "summary": "XING is the social network for business professionals with millions of members. Mobile is the fastest growing part of our business and this is a chance to create apps and features that help improve the professional lives of our users. Help us shape the future – for a better working life!",
+      "url": "https://www.xing.com/jobs/hamburg-android-developer-premium-network-23441806",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer - Yammer",
+      "summary": "Companies around the world use Yammer to allow their employees to communicate and collaborate openly. We're looking for great developers who want to have a huge impact. Microsoft is helping people around the globe achieve more by giving them the best possible tools for any moment.",
+      "url": "http://aka.ms/T982ji",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PasswordEditText",
+      "summary": "A custom EditText with a switchable icon which shows or hides the password.",
+      "url": "https://github.com/maksim88/PasswordEditText",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Morphy Toolbar",
+      "summary": "Ever wanted a beautiful transition when switching fragments? Morphy Toolbar is your friend.",
+      "url": "https://github.com/badoualy/morphy-toolbar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Gandalf",
+      "summary": "Easily notify a user with a simple alert, inform them of an optional update, and in dire situations block the user from accessing older versions of the application completely. Maybe you don't need this library since you have your own conventions - but you should use the ideas that are presented here.",
+      "url": "http://btkelly.github.io/gandalf/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CustomShapeImageView",
+      "summary": "Custom shape ImageView using PorterDuffXfermode with paint shapes and SVGs.",
+      "url": "https://github.com/MostafaGazar/CustomShapeImageView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Clean Archtitecture Boilerplate",
+      "summary": "This is starter template for writing Android apps using clean architecture from the articles and tutorials section.",
+      "url": "https://github.com/dmilicic/Android-Clean-Boilerplate",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Cost Tracker (Clean Architecture Example)",
+      "summary": "This is a real world example app applying the clean architecture from the articles and tutorials section.",
+      "url": "https://github.com/dmilicic/android-clean-sample-app",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.0 Release Candidate is Out!",
+      "summary": "Finally, Kotlin has graduated the Beta and we are happy to present the Release Candidate Build!",
+      "url": "http://blog.jetbrains.com/kotlin/2016/02/kotlin-1-0-release-candidate-is-out/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.0 Beta 2 Available in Canary Channel",
+      "summary": "Google has pushed Android Studio 2.0 Beta 2 to the canary channel. It fixes a couple bugs introduced in the first beta.",
+      "url": "http://tools.android.com/recent/androidstudio20beta2availableincanarychannel",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Developer Show 012",
+      "summary": "This week on The Developer Show, join Timothy Jordan from the YouTube Space LA, as he interrupts Developer Advocates (Todd Kerpelman, Ian Lake, Rich Hyndman) with his selfie stick, and gets answers to your “#AskDevShow” questions!",
+      "url": "https://www.youtube.com/watch?v=GfXaluuA10o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Theming with AppCompat",
+      "summary": "Ian Lake explains AppCompat.",
+      "url": "https://www.youtube.com/watch?list=PLWz5rJ2EKKc-lJo_RGGXL2Psr8vVCTWjM&v=BaWMVNRhy_A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fragmented 027 – Realm Realm Realm your boat",
+      "summary": "Realm pro and overall genius Christian Melchior joins us in this episode to talk about all things Realm",
+      "url": "http://fragmentedpodcast.com/episodes/27/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Jesse Wilson",
+      "summary": "So many things to talk about with Jesse Wilson! We ended up picking HTTP, Rounds and Diversity for this episode",
+      "url": "https://www.youtube.com/watch?v=twpNBJATQhs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TheContext - Podcast about Android Development",
+      "summary": "Or as the author states: \"Why another podcast? -> Why not?\"",
+      "url": "https://github.com/artem-zinnatullin/TheContext-Podcast",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Advancing Android Development with Kotlin",
+      "summary": "It's a video by Jake Wharton about Android Development with Kotlin with a transcription of the main topics.",
+      "url": "https://realm.io/news/oredev-jake-wharton-kotlin-advancing-android-dev/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Droidcon Berlin - Meet up for first time submitters",
+      "summary": "Join the droidcon Berlin meet-up on how to submit a convincing abstract to their Call for Papers! The meet-up takes place at the newthinking office (Schönhauser Allee 6/7, Berlin) on Wed, Feb 10, 2016 @ 7:00pm. Coaches will give examples of well written abstracts and show how to improve proposals.",
+      "url": "http://www.meetup.com/de-DE/droidconDE/events/228400203/?eventId=228400203&rv=ea1&rv=ea1",
+      "sponsored": false
+    }
+  ]
+}

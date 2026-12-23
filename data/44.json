@@ -1,0 +1,84 @@
+{
+  "number": 44,
+  "date": "2012-11-02",
+  "href": "/issues/issue-44",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "自訂下拉重新整理樣式",
+      "summary": "Mark Allison 開了新系列，介紹如何自訂下拉重新整理的樣式。",
+      "url": "http://blog.stylingandroid.com/archives/1341",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nexus 10 的啟動器圖示",
+      "summary": "Nick Butcher 在這篇 Google+ 貼文中溫馨提醒大家，記得為 Nexus 10 更新啟動器圖示。",
+      "url": "https://plus.google.com/u/0/118292708268361843293/posts/ePQya3KsTjW",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Scripts",
+      "summary": "Android Scripts 收錄了一組實用的 shell 指令稿，可以加快開發流程。",
+      "url": "http://udinic.wordpress.com/2012/10/24/android-scripts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 儲存 View 的執行個體狀態",
+      "summary": "新手常忽略 Activity 的生命週期，直到旋轉裝置讓 Activity 銷毀再重建、所有狀態都消失時才察覺。Charles Harley 說明如何正確儲存 View 的狀態，並在 View 重建時還原。",
+      "url": "http://www.charlesharley.com/2012/programming/views-saving-instance-state-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "讓世界各地的 Android 開發者看見你的職缺！",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RoboSpice",
+      "summary": "RoboSpice 是模組化的 Android 函式庫，讓非同步網路請求更容易撰寫。它在背景的 AndroidService 中非同步執行網路請求，並透過 Spring Android（http://www.springsource.org/spring-android）直接支援 REST。",
+      "url": "https://github.com/octo-online/robospice",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Websockets",
+      "summary": "Koushik Dutta 為 Android 製作的極簡 WebSocket 和 Socket.IO 用戶端，只提供最基本的功能。",
+      "url": "https://github.com/koush/android-websockets",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android File Chooser",
+      "summary": "Paul Burke 的這套函式庫可讓使用者從檔案系統或外部儲存裝置選取檔案。",
+      "url": "https://github.com/iPaulPro/aFileChooser",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Green Droid Light",
+      "summary": "GreenDroid light 是 GreenDroid 函式庫的輕量版。Nikolaus Klein 移除了 ActionBar 程式碼，因為你可以、也應該使用 ActionBarSherlock。他也移除了部分原有限制。",
+      "url": "https://github.com/foxykeep/GreenDroidLight",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jelly Bean 有哪些新功能？",
+      "summary": "新版 Jelly Bean 已發布。Android 4.2 帶來全新的相機體驗、螢幕鏡像輸出、透過 Beam 傳送內容到其他裝置等眾多功能。",
+      "url": "http://www.android.com/whatsnew/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 的精華，現在有三種尺寸",
+      "summary": "Nexus 系列有三種尺寸：Nexus 4 是手機，Nexus 7 是輕巧的平板，Nexus 10 則是旗艦平板。這些裝置讓人很想入手，只是版本命名有點混亂，以後更新時恐怕會讓人頭痛。",
+      "url": "http://officialandroid.blogspot.de/2012/10/nexus-best-of-google-now-in-three-sizes.html",
+      "sponsored": false
+    }
+  ]
+}

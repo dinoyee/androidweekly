@@ -1,0 +1,168 @@
+{
+  "number": 415,
+  "date": "2020-05-24",
+  "href": "/issues/issue-415",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 低功耗藍牙完整指南",
+      "summary": "Chee Yi Ong 介紹 Android 開發者必備的 BLE 基礎知識，並以實例示範掃描、連線、讀寫，以及設定指示（indication）與通知（notification）等常見操作。",
+      "url": "https://punchthrough.com/android-ble-guide/?utm_source=BlogEmail&utm_medium=Email&utm_campaign=UltimateGuideAndroidBLE&mc_cid=90ca5a8b0b&mc_eid=7aa903ffa8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 RxJava 的 Create 與 fromCallable 運算子",
+      "summary": "Amit Shekhar 比較 RxJava 的 Create 與 fromCallable 運算子，協助你依使用情境選擇。",
+      "url": "https://blog.mindorks.com/understanding-rxjava-create-and-fromcallable-operator",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 SavedStateHandle 保存狀態",
+      "summary": "Patrick Dattilio 說明如何為 AndroidX ViewModel 加入狀態保存能力。",
+      "url": "https://medium.com/making-meetup/savedstatehandle-to-the-rescue-bec7ce8257f1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Bitrise 加快 Android 應用程式的建置與維運",
+      "summary": "從 Android 專屬方案到完整的跨平台支援，Bitrise 用單一、易用的服務簡化開發流程。無論使用 Kotlin、React Native 或其他框架，都能採用 Bitrise。立即註冊免費試用！",
+      "url": "https://www.bitrise.io/features/android-features?utm_source=sponsorship_newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweeklyQ22020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 單向資料流：Kotlin Flow 與 RxJava 比較",
+      "summary": "Adam Hurwitz 比較用 RxJava 和 Kotlin Coroutines 的 Flow 實作單向資料流有哪些異同。",
+      "url": "https://proandroiddev.com/udf-flowvsrx-a792b946d75c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆掌握 Android 作用域",
+      "summary": "Ryan Harter 檢視幾種讓 Presenter 在對應 View 的作用域內運作的既有做法，再分享他用來將 Presenter 正確綁定到 View 生命週期的另一種方式。",
+      "url": "https://ryanharter.com/blog/2020-03-13-easy-android-scopes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "View Binding：在 Android 上存取 View 的首選做法",
+      "summary": "Antonio Leiva 介紹隨 Android Studio 3.6 推出的 View Binding。這套新的 View 存取機制有多項優點，是當前最值得關注的選擇。",
+      "url": "https://antonioleiva.com/view-binding-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🌊 StateFlow 會取代 LiveData 嗎？",
+      "summary": "Shreyas Patil 示範如何在 Android 上以 Kotlin Coroutines 的 StateFlow 取代 LiveData。",
+      "url": "https://medium.com/scalereal/stateflow-end-of-livedata-a473094229b3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AssistedInjection 注入 ViewModel",
+      "summary": "使用 Dagger 注入物件時，如果建構類別需要執行時期才能取得的引數，事情就會變得棘手。Gabor Varadi 示範如何處理這種情況。",
+      "url": "https://proandroiddev.com/dagger-party-tricks-leveraging-assistedinjection-to-inject-viewmodels-with-savedstatehandle-and-93fe009ad874",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Shape：自訂邊緣繪製方式",
+      "summary": "Mark Allison 示範如何改變 Material 2.0 繪製邊緣的方式，讓形狀有更多自訂空間。由於 XML 無法控制邊緣繪製，這次要改用 Kotlin。",
+      "url": "https://blog.stylingandroid.com/material-shape-edges/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓被抹除的型別重新具體化",
+      "summary": "在泛型函式中需要存取型別資訊時，編譯器卻可能告訴你這些資訊不存在。Murat Yener 說明在 Kotlin 中如何透過型別具體化解決這個問題。",
+      "url": "https://medium.com/androiddevelopers/reification-of-the-erased-41e246725d2c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Result Monad",
+      "summary": "Adam Bennett 解釋為什麼需要 Result 類別、它如何運作，以及能解決哪些問題，最後以團隊實例示範用法。",
+      "url": "https://adambennett.dev/2020/05/the-result-monad/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 位 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "徵求謙遜有自信的資深 Android 開發者",
+      "summary": "我們打造了最出色的預算管理軟體「You Need a Budget」。十多年來，使用者購買 YNAB 後，紛紛向朋友分享它如何改變自己的生活。我們正在招募資深 Android 開發者，一起幫助使用者全面掌握財務。",
+      "url": "https://ynab.recruiterbox.com/jobs/fk0qvv6",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Decorator",
+      "summary": "Decorator 是一款 Android 函式庫，可在 RecyclerView 中建立能自由組合的邊距與分隔線。",
+      "url": "https://github.com/cabriole/Decorator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "gradle-static-analysis-plugin",
+      "summary": "讓 Android 與 Java 專案能以簡單、一致的方式設定靜態分析工具。",
+      "url": "https://github.com/GradleUp/gradle-static-analysis-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TransformationLayout",
+      "summary": "運用新版 Material 的 Transformation 動畫，在不同的 View 或 Activity 之間以變形效果轉場。",
+      "url": "https://github.com/skydoves/TransformationLayout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeAcademy-Playground",
+      "summary": "供開發者動手試用 Jetpack Compose API 的範例專案。",
+      "url": "https://github.com/hitherejoe/ComposeAcademy-Playground",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "認識實用的 Firebase Emulator",
+      "summary": "Google 向 Firebase 社群推出 Emulator UI。這款本機網頁應用程式可管理 Firebase Local Emulator Suite 中的各個本機模擬器。",
+      "url": "https://firebase.googleblog.com/2020/05/local-firebase-emulator-ui.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Hosting 的起源",
+      "summary": "David East 講述 Firebase Hosting 的誕生故事。你會聽到產品首位工程師 Chris Raynor 與現任技術負責人 Michael Bleigh 的分享，另一位工程師 Dahlia Salem 還會教你如何在 Firebase Hosting 上執行伺服器端程式碼。",
+      "url": "http://firebasepodcast.googledevelopers.libsynpro.com/-firebase-hosting-an-origin-story",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "第 6 週：Navigation Architecture Component",
+      "summary": "本週 Nate Ebel 示範如何使用 Android Jetpack 的 Navigation Architecture Component，在應用程式中實作 Fragment 導覽。",
+      "url": "https://www.youtube.com/watch?v=f8sBujQmEIw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AndroidX。Jetpack。AndroidX。Jetpack。都行啦。",
+      "summary": "本集 Romain、Chet 與 Tor 邀請 AndroidX 團隊的 Nick Anthony 和 Alan Viverette，一起聊……AndroidX。還有 Jetpack。",
+      "url": "http://androidbackstage.blogspot.com/2020/05/episode-139-androidx-jetpack-androidx.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Joe Birch 聊遠端工作與 Mobile DevOps",
+      "summary": "本集邀請特別來賓 Joe Birch，探討遠端工作的不同面向、Mobile DevOps，以及在家工作如何保持生產力。",
+      "url": "https://blog.bitrise.io/podcast-with-joe-birch",
+      "sponsored": false
+    }
+  ]
+}

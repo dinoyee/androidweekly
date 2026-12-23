@@ -1,0 +1,140 @@
+{
+  "number": 719,
+  "date": "2026-03-22",
+  "href": "/issues/issue-719",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Compose Preview Works Under the Hood",
+      "summary": "Jaewoong Eum traces the full pipeline from @Preview annotation to rendered pixels inside Android Studio.",
+      "url": "https://doveletter.dev/preview/articles/compose-preview-internals",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How I Found a 34% Startup Win in a Modern Compose App",
+      "summary": "James Cullimore's guide to improving your startup speed.",
+      "url": "https://medium.com/gitconnected/how-i-found-a-34-startup-win-in-a-modern-compose-app-84953f77ae52",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Beyond Positions: Kotlin's New Name-Based Destructuring",
+      "summary": "Nav Singh takes a quick look at name-based destructuring declarations.",
+      "url": "https://medium.com/proandroiddev/beyond-positions-kotlins-new-name-based-destructuring-eee347d1bb5c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "CompositionLocal in Jetpack Compose",
+      "summary": "Stefan examines how to use CompositionLocal.",
+      "url": "https://stefma.medium.com/compositionlocal-in-jetpack-compose-96c4052874eb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Monitoring Android Vitals with the Play Developer Reporting API",
+      "summary": "Julien Salvi shows how to automate Android Vitals monitoring using the Play Developer Reporting API and a Gradle task.",
+      "url": "https://juliensalvi.medium.com/monitoring-android-vitals-with-the-play-developer-reporting-api-85edabb772a9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Don't Learn Coroutine Testing with Turbine",
+      "summary": "Tim Malseed argues for learning coroutine testing fundamentals before reaching for Turbine, to avoid flaky, over-specified tests.",
+      "url": "https://programminghard.dev/dont-learn-coroutine-testing-with-turbine/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Syncing Your AI Guidelines Across Workflows",
+      "summary": "Saurabh Arora shows how to keep AI coding guidelines consistent across Android Studio, CLI tools, and CI bots using a git pre-commit hook.",
+      "url": "https://saurabharora.dev/posts/syncing-your-ai-guidelines-across-workflows/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Tracey",
+      "summary": "A Kotlin Multiplatform flight recorder for Compose apps that captures gestures, screen views, breadcrumbs, and crashes for replay and reporting.",
+      "url": "https://github.com/hi-manshu/tracey/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kompass",
+      "summary": "A Compose Multiplatform navigation library built around pure reducers and immutable state for predictable, testable navigation on Android, iOS, and Desktop.",
+      "url": "https://github.com/3xcool/Kompass",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Source Explorer MCP Server",
+      "summary": "An MCP server that gives AI tools on-demand access to AOSP and AndroidX source code for accurate framework understanding.",
+      "url": "https://github.com/mrmike/android-source-explorer-mcp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-agent-skills",
+      "summary": "A collection of AI agent skills for Kotlin projects, installable via the Agent Skills standard.",
+      "url": "https://github.com/Kotlin/kotlin-agent-skills",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Get Inspired and Take Your Apps to Desktop",
+      "summary": "Google launches desktop experience design guidance and the Android Design Gallery for adaptive app development.",
+      "url": "https://android-developers.googleblog.com/2026/03/Get-inspired-and-take-your-apps-to-desktop.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 2.3.20 Released",
+      "summary": "JetBrains releases Kotlin 2.3.20 with Gradle 9.3 compatibility, name-based destructuring, and new C/Objective-C interop.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/03/kotlin-2-3-20-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Summer of Code 2026 Is Here: Contribute to Kotlin",
+      "summary": "The Kotlin Foundation announces participation in GSoC 2026, with four projects open for contributor applications until March 31.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/03/gsoc-2026-contribute-to-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android developer verification: Balancing openness and choice with safety",
+      "summary": "Google announces an advanced sideloading flow and free limited-distribution accounts as part of upcoming Android developer verification requirements.",
+      "url": "https://android-developers.googleblog.com/2026/03/android-developer-verification.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KotlinConf 2026: Talks to Help You Navigate the Schedule",
+      "summary": "JetBrains highlights selected talks from the full KotlinConf 2026 schedule, spanning language design, multiplatform, server-side, and AI.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/03/kotlinconf-2026-talks-schedule/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "6 Ways to Make Your Gradle Builds Super Fast",
+      "summary": "Philipp Lackner covers six practical techniques for speeding up Gradle builds in Android projects.",
+      "url": "https://www.youtube.com/watch?v=u6zVotJ4m-0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "We Don't Need Designers Anymore.",
+      "summary": "Philipp Lackner tests the Figma MCP server to vibe-code Android UI designs using Claude Code.",
+      "url": "https://www.youtube.com/watch?v=El-aCoFSqcQ",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "number": 548,
+  "date": "2022-12-11",
+  "href": "/issues/issue-548",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 CI 上設定 UI 測試",
+      "summary": "Dmytro Shuba 分享在 CI 上設定 UI 測試的重點。",
+      "url": "https://dmytroshuba.com/blog/how-to-set-up-ui-testing-on-ci/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式營利完整指南",
+      "summary": "你曾蒐集過各種應用程式營利策略的資料，比較各自的收益與風險嗎？我們整理了抽成、廣告、資料變現、應用程式內購買，以及較少人知道的策略，一次掌握各種做法。",
+      "url": "http://bit.ly/3W4sSrw",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 SOLID 設計原則",
+      "summary": "Abhishek Saxena 深入探討為什麼 SOLID 的 5 項核心設計原則值得每位開發者了解。",
+      "url": "https://proandroiddev.com/solid-design-principles-in-kotlin-79100c670df1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 與 Material 3 實作深色主題",
+      "summary": "Jetpack Compose 讓主題的建立與管理更容易。Burak 示範實作深色主題的「簡單」與「困難」兩種做法。",
+      "url": "https://burakdev.medium.com/dark-theme-in-jetpack-compose-with-material-3-757e45118259",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "更簡便的 Android 應用程式發布流程",
+      "summary": "反覆切換到 Play Console，既耗費團隊時間，也徒增困擾。不必開啟 Play Console，就能管理 Android 應用程式發布所需的一切工作。",
+      "url": "https://www.runway.team/?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=dec_11",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中設計 Slot API",
+      "summary": "Anton Popov 介紹 Compose 的新概念 Slot API，說明如何透過 layoutId 修飾符限制 Composable Lambda 的內容。",
+      "url": "https://proandroiddev.com/designing-slot-apis-in-jetpack-compose-4a981ddbc776",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從已淘汰的 onBackPressed 函式遷移至新 API",
+      "summary": "以 Android 13 為目標版本時，覆寫 onBackPressed 的做法已淘汰。Dinesh 介紹取代它的新 API。",
+      "url": "https://proandroiddev.com/migrate-the-deprecated-onbackpressed-function-android-13-d0d556244272",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 輪播元件",
+      "summary": "Francesc Vilariño 示範如何用 Jetpack Compose 建立環形輪播元件，讓使用者轉動一圈排列的項目。",
+      "url": "https://www.francescvilarino.com/jetpack-compose-carousel",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用協程放慢程式碼執行速度",
+      "summary": "Jan Vladimir Mostert 舉例說明什麼時候會想刻意放慢程式碼，以及如何用協程做到。",
+      "url": "https://kt.academy/article/slowing-down-coroutines",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Architecture Templates",
+      "summary": "Jose Alcérreca 介紹 Architecture Templates，讓你在做實驗或從零開發新應用程式時能快速起步。",
+      "url": "https://medium.com/androiddevelopers/introducing-the-architecture-templates-3151323e4e34",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "依賴樹深度對 Gradle 建置的影響",
+      "summary": "Ishan Khanna 說明依賴樹的深度如何影響 Gradle 建置。",
+      "url": "https://www.droidchef.dev/impact-of-dependency-tree-depth-on-gradle-builds/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose、Appium 與 UIAutomator 進行 UI 測試",
+      "summary": "Julien Salvi 說明如何運用 Appium 和 UIAutomator 進行自動化測試，驗證遷移至 Compose 的結果。",
+      "url": "https://juliensalvi.medium.com/ui-tests-with-jetpack-compose-and-appium-x-uiautomator-5d276fb655aa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "跨平台使用 Compose",
+      "summary": "Júlia Jakubcová 探討在不同平台上使用 Compose 時會遇到的差異。",
+      "url": "https://touchlab.co/using-compose-across-platforms/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "旋轉你的 UI",
+      "summary": "Thomas Künneth 示範摺疊裝置的開合姿態如何大幅影響各種 UI 元素的位置與大小。",
+      "url": "https://dev.to/tkuenneth/rotate-your-ui-4hp0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cold Flow 與 Hot Flow 的比較",
+      "summary": "Amit Shekhar 介紹 Kotlin 中 Hot Flow 與 Cold Flow 的差異。",
+      "url": "https://amitshekhar.me/blog/cold-flow-vs-hot-flow",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫助 Android 開發者，歡迎與我們聯絡，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "mendable",
+      "summary": "這個 CLI 工具可將多模組的 Jetpack Compose 編譯器指標轉成美觀的 HTML 報表。",
+      "url": "https://github.com/jayasuryat/mendable",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "architecture-templates",
+      "summary": "這套範本遵循應用程式架構指南，採用分層架構，可直接用於全新專案或快速實驗。",
+      "url": "https://github.com/android/architecture-templates",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "komapper",
+      "summary": "支援 JDBC 與 R2DBC 的 Kotlin ORM。",
+      "url": "https://github.com/komapper/komapper",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposePhysicsLayout",
+      "summary": "以物理引擎驅動的自訂 Compose 版面配置。",
+      "url": "https://github.com/KlassenKonstantin/ComposePhysicsLayout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "stream-log",
+      "summary": "適用於 Kotlin 和 Android 的輕量、可擴充日誌函式庫。",
+      "url": "https://github.com/GetStream/stream-log",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 13 for TV 已推出",
+      "summary": "Google 推出最新版 Android TV OS，也就是 Android 13 for TV！",
+      "url": "https://android-developers.googleblog.com/2022/12/android-13-for-android-tv-is-now-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose for Wear OS 1.1 穩定版推出，來看看新功能！",
+      "summary": "Google 推出 Compose for Wear OS 1.1。這套現代宣告式 UI 工具包可協助開發者為 Wear OS 打造美觀、反應靈敏的應用程式。",
+      "url": "https://android-developers.googleblog.com/2022/12/compose-for-wear-os-11-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 版本分布圖",
+      "summary": "Alex Styl 製作了一個網站，呈現各 Android 平台版本的占比。",
+      "url": "https://www.composables.co/tools/distribution-chart",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ktor 2.2.1 與 2.2.0 推出",
+      "summary": "Jetbrains 推出的 Ktor 2.2.0/2.2.1 帶來多項新功能與修正。搭配最新版 IntelliJ IDEA 2022.3，還能透過 Ktor 外掛的專用意圖動作，為伺服器端 Ktor 應用程式產生 OpenAPI 文件。",
+      "url": "https://blog.jetbrains.com/ktor/2022/12/08/ktor-2-2-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "即時編輯 Jetpack Compose",
+      "summary": "聽 Google 的 Leland Richardson 和 Alan Leung 介紹最新版 Android Studio Canary 中的 Compose Live Edit。",
+      "url": "https://www.youtube.com/watch?v=cQAIt9hN7lc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Android Studio 中從 Gradle Groovy 遷移至 Gradle Kotlin DSL",
+      "summary": "Philipp Lackner 示範如何在 Android Studio 專案採用較新的 Gradle 寫法，逐步將舊有的 Gradle Groovy 腳本遷移至 Kotlin DSL。",
+      "url": "https://www.youtube.com/watch?v=xLtF89qMFEI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Room 資料庫：資料存取物件（DAO）",
+      "summary": "Charfaoui Younes 示範如何透過 Room 提供的 DAO 抽象層，使用各種查詢建立及操作實體。只需簡單的註解，就能新增、更新、刪除及查詢資料表中的資料，並享有更完善的編譯期檢查。",
+      "url": "https://www.youtube.com/watch?v=73Cs_UbCmqk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Advanced Kotlin Dev Day 2022",
+      "summary": "Advanced Kotlin Dev Day 2022 所有場次的演講影片。",
+      "url": "https://www.youtube.com/playlist?list=PLC3RVtNPazW_u037_K6FU13BWlIp4y3u6",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "我們跟著數千名 Android 開發者加入 Android 開發者的 Mastodon 伺服器。你也在 Mastodon 上的話，來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

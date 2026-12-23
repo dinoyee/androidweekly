@@ -1,0 +1,161 @@
+{
+  "number": 500,
+  "date": "2022-01-09",
+  "href": "/issues/issue-500",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "KMPizza",
+      "summary": "Lena Stepanova 介紹她以 Kotlin Multiplatform、行動應用程式與披薩為主題的系列文章。",
+      "url": "https://hlnstepanova.github.io/kmpizza/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "下次發布應用程式時該監控的關鍵指標",
+      "summary": "【直播講座】學習設定、監控行動應用程式的關鍵效能指標，並進行基準比較。Instabug 專家將分享如何監控 Apdex、無當機工作階段、UI 停頓等指標，協助你達成使用者採用率與參與度目標。免費報名。",
+      "url": "https://try.instabug.com/apm-series/key-metrics-to-monitor/?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q122-jan&utm_content=spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自行管理 CoroutineScope：如何避免使用 GlobalScope",
+      "summary": "Bevan Steele 說明如何建立並管理自己的 CoroutineScope，盡可能避免使用 GlobalScope。",
+      "url": "https://www.rockandnull.com/coroutinescope-vs-globalscope/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Compose、SwiftUI 與 KMM 建立畫面範本",
+      "summary": "Ian Alexander 介紹如何為應用程式建立專用的 Compose 與 SwiftUI 畫面範本，減少程式碼並提升畫面一致性。",
+      "url": "https://medium.com/mobile-at-octopus-energy/creating-better-mobile-apps-with-screen-templates-using-compose-swiftui-kmm-8dd7ce801c91",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 ChatTheme 自訂 Compose Chat SDK",
+      "summary": "學習使用 Stream 的 Compose ChatTheme 元件，自訂應用程式的色彩、形狀與字體樣式。",
+      "url": "https://getstream.io/blog/compose-chat-chattheme/?utm_source=AndroidWeekly&utm_medium=Newsletter_Content_Ad&utm_content=Developer&utm_campaign=AndroidWeekly_Jan2022_ChatTheme",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中偵測文字溢位",
+      "summary": "當螢幕放不下完整文字，又需要顯示部分剩餘內容時，Sinan Kozak 示範如何讓 Composable 靈活處理這種情況。",
+      "url": "https://medium.com/@sinankozak/detect-text-overflow-in-jetpack-compose-56c0b83da5a5?source=friends_link&sk=d85751c8bf89530076ca5e76e3a57ee7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "大螢幕上的小內容",
+      "summary": "如果應用程式在大尺寸裝置上用不到那麼多空間，該怎麼辦？本文探討如何處理多餘的畫面空間。",
+      "url": "https://dev.to/tkuenneth/tiny-things-on-big-screens-43ik",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為所有 Compose @Preview 自動執行螢幕截圖測試",
+      "summary": "Android Studio 能繪製標有 @Preview 註解的 Composable。能不能自動把這些預覽全部轉成螢幕截圖測試？David Vávra 分享實作技巧。",
+      "url": "https://proandroiddev.com/automatic-screenshot-testing-for-all-your-compose-previews-6add202fecc7?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Jetpack Compose 導入現有專案",
+      "summary": "Ziv Kesten 探討如何用 Jetpack Compose 建立帶有自訂動畫的按鈕，並在現有專案中使用。",
+      "url": "https://proandroiddev.com/introducing-jetpack-compose-into-an-existing-project-80a29771bd9a?source=collection_archive---------1-----------------------",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "關於 Coroutines，你該知道的事：第 4 篇",
+      "summary": "Max Kim 延續 Kotlin Coroutines 系列，深入探討例外處理。",
+      "url": "https://maxkim.eu/things-every-kotlin-developer-should-know-about-coroutines-part-4-exception-handling",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在函式庫中使用 WorkManager 多程序功能",
+      "summary": "Pierre-Yves Ricau 介紹 Leakcanary 如何運用 WorkManager 的多程序功能。",
+      "url": "https://py.hashnode.dev/workmanager-multi-process-for-libraries",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "你將與 4 位世界級 Android 工程師合作，全面接手我們的 Android 應用程式。你會參與各部分的開發，讓使用者更容易展開戶外探險。",
+      "url": "https://www.komoot.com/jobs/EBFDAAA6FF/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Strike 正在招募資深 Android 工程師，參與 Android 應用程式各部分的開發，建立並維護新產品與功能，也開發工具協助 Strike 擴大規模。我們期待你對 Strike 的使命與潛力充滿熱情，願意與公司一起成長。",
+      "url": "https://strike.me/en/jobs/?gh_jid=4021712004",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "Scruff 和 Jack'd 是全球規模最大的 LGBTQ+ Android 交友應用程式之二。我們正在南美洲、北美洲與歐洲招募經驗豐富的 Android 開發者，一同打造新一代 Scruff 和 Jack’d。",
+      "url": "https://jobs.smartrecruiters.com/PerryStreetSoftware/743999769227537-remote-android-software-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Konfetti",
+      "summary": "新版 2.0.0 已發布！支援 Jetpack Compose，並改進動畫與 API。",
+      "url": "https://github.com/DanielMartinus/Konfetti",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Premo",
+      "summary": "Premo 是 Kotlin Multiplatform 函式庫，可協助你實作呈現層，並在 Android、iOS、桌面與網頁平台共用。把時間留給邏輯開發，省去處理常見又乏味的 UI 問題的工夫。",
+      "url": "https://github.com/dmdevgo/Premo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kmpizza-repo",
+      "summary": "此儲存庫搭配一系列文章，介紹使用 Kotlin Multiplatform 開發應用程式的過程。",
+      "url": "https://github.com/hlnstepanova/kmpizza-repo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kotlin Multiplatform Wizard",
+      "summary": "用來建立 Kotlin Multiplatform 專案的網頁精靈。",
+      "url": "https://terrakok.github.io/kmp-web-wizard/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何克服科技業的冒牌者症候群",
+      "summary": "Rahul Pandey 在演講中說明冒牌者症候群的影響、如何將它視為成長機會，也分享克服它的技巧，以及營造友善環境、幫助團隊成員成長的方法。",
+      "url": "https://www.youtube.com/watch?v=b6JbvYhrgP4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "開發與發布現代 Android 應用程式",
+      "summary": "Bhavna Thacker 介紹 Google 在 Modern Android Development（MAD）Skills 中推薦的各種工具、技術、函式庫與應用程式架構。",
+      "url": "https://www.youtube.com/watch?v=grpJuckO1H4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 新聞：2021 年 12 月",
+      "summary": "回顧 2021 年 12 月最值得關注的 Kotlin 動態！",
+      "url": "https://www.youtube.com/watch?v=4rj5pYiV8Wc",
+      "sponsored": false
+    }
+  ]
+}

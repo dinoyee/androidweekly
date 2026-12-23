@@ -1,0 +1,182 @@
+{
+  "number": 277,
+  "date": "2017-10-01",
+  "href": "/issues/issue-277",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "預設方法 + Lambda = 更少程式碼",
+      "summary": "Bartek Lipinski 說明如何運用這兩項 Java 8 功能精簡 Android 程式碼。",
+      "url": "https://medium.com/@blipinsk/default-methods-lambdas-less-code-aa0e63d6c5d9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "關於 Droidcon NYC 2017 的九件事",
+      "summary": "Daniel Heron 以外州訪客、首次參加者的角度，分享 #DCNYC17 的九件事。",
+      "url": "https://medium.com/@superheron/nine-things-about-droidcon-nyc-2017-6261a77479c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造美觀又流暢的 Android UI",
+      "summary": "Instagram 團隊改善使用者介面，讓影片更容易觀看，並以此為例說明團隊如何打造 Android UI。",
+      "url": "https://engineering.instagram.com/beautiful-performant-android-ui-62ce61ca748c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 2 的並行處理",
+      "summary": "Chike Mgbemena 介紹 RxJava 2 的並行處理概念、可用的各種 Scheduler，以及 subscribeOn() 與 observeOn() 運算子的用法。",
+      "url": "https://code.tutsplus.com/tutorials/concurrency-in-rxjava-2--cms-29288",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Buddybuild：專為行動開發打造、開箱即用的 CI 與 CD",
+      "summary": "Buddybuild 為 iOS 與 Android 開發者整合 CI、CD 與使用者意見回饋。Slack、Meetup、Mozilla 等數千家公司在行動開發流程中採用 buddybuild，好專心打造使用者喜愛的 App。立即註冊！",
+      "url": "https://www.buddybuild.com/?utm_source=newsletter&utm_medium=email&utm_campaign=android_weekly_0722&utm_term=Android",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Kotlin 屬性內嵌",
+      "summary": "你知道 Kotlin 的屬性也能內嵌嗎？Egor Andreevici 示範實際用法。",
+      "url": "https://blog.egorand.me/inlining-kotlin-properties/amp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "排解 Android 上的 ProGuard 問題",
+      "summary": "了解啟用 ProGuard 後，App 哪些地方可能出錯，以及一些難以察覺的問題。",
+      "url": "https://medium.com/google-developers/troubleshooting-proguard-issues-on-android-bce9de4f8a74",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Daydream 開發入門",
+      "summary": "Giovanni Laquidara 示範如何用 Unity 與 Google VR SDK 打造 Daydream VR App。",
+      "url": "https://medium.com/@joaolaq/getting-started-with-daydream-development-d9fb92cca652",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Toolbar 更有趣",
+      "summary": "Juhani Lehtimäki 說明 Social Steps App 如何實作 Toolbar 的自訂外觀與動畫。",
+      "url": "https://androiduipatterns.com/toolbar-delight-8c5e4500b899",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 buildSrc 自訂 Gradle 建置邏輯",
+      "summary": "若要推薦一項人人都該知道的 Gradle 功能，Madis Pink 大概會選 buildSrc。這個 Gradle Java/Groovy 專案放在程式碼儲存庫中，所有 build.gradle 檔案都能把它當成函式庫使用。",
+      "url": "https://zeroturnaround.com/rebellabs/using-buildsrc-for-custom-logic-in-gradle-builds/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "介紹 assertk，專為 Kotlin 打造的開源斷言函式庫",
+      "summary": "Evan Tatarka 宣布推出 assertk。這個專為 Kotlin 設計的斷言函式庫以 AssertJ 為藍本，提供可串接的斷言語法與可擴充的 API。",
+      "url": "https://willowtreeapps.com/ideas/introducing-assertk-an-assertion-library-for-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 技巧：Singleton、工具函式與集中初始化物件",
+      "summary": "Mostafa Gazar 分享如何善用 Kotlin 的語言特性，寫出高品質的程式碼。",
+      "url": "https://medium.com/default-to-open/kotlin-tips-singleton-utility-functions-group-object-initialization-and-more-27cdd6f63a41",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MidiPad 簡介",
+      "summary": "Android 從 Marshmallow（V6.0 – API 23）開始對 MIDI 有了不錯的支援。Mark Allison 在這個系列中探討如何打造 MIDI 控制器 App。",
+      "url": "https://blog.stylingandroid.com/midipad-introduction/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture Components：測試 ViewModel 的 LiveData",
+      "summary": "Joe Birch 說明如何測試 ViewModel 中的 LiveData。",
+      "url": "https://medium.com/exploring-android/android-architecture-components-testing-your-viewmodel-livedata-70177af89c6e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發新手該知道的 12 個實務做法，第 1 篇",
+      "summary": "Nilesh Singh 整理了一份適合新手的開發實務清單。",
+      "url": "https://medium.com/@nileshsingh/12-practices-every-android-beginner-should-know-cd43c3710027",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "生命週期與 Fragment 返回堆疊",
+      "summary": "Peter Törnhult 說明如何在 FragmentManager 的返回堆疊中正確使用 LiveData 與 ViewModel。他也發現一個疑似錯誤，並找到了應對方式。",
+      "url": "https://medium.com/citerus/lifecycle-fragments-backstack-f32e34f012d5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Fragment 到 Activity：用 Lambda 傳遞資料",
+      "summary": "Stephane Nicolas 示範如何在 Fragment 與 Activity 之間簡潔、清楚地傳遞資料。",
+      "url": "https://medium.com/groupon-eng/from-fragments-to-activity-the-lambda-way-32c768c72aa9",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Oetker Digital 徵各職級 Android 開發者",
+      "summary": "加入全新的行動開發團隊，打造產品，協助 Oetker Group 旗下公司推動數位轉型！",
+      "url": "https://oetkerdigital.dvinci-easy.com/en/jobs/30/mobile-developer-mf",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SimpleApiClient",
+      "summary": "以 Kotlin 撰寫的 Retrofit 擴充套件。",
+      "url": "https://github.com/jaychang0917/SimpleApiClient",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shadow",
+      "summary": "比 CardView 更有彈性的 Android 自訂陰影 View。",
+      "url": "https://github.com/loopeer/shadow",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "App 成功的機會幾乎為零",
+      "summary": "贊助內容與付費排名逐漸占據搜尋結果，讓缺乏資金、預算有限的開發者，逐步失去最後一個能長期獲得曝光的管道。這就是行動 App 經濟的現況。",
+      "url": "https://venturebeat.com/2017/09/24/your-chances-of-making-a-successful-mobile-app-are-almost-nil/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Instant Apps",
+      "summary": "我們在 Google I/O 前與 Zarah Dominguez 聊聊，聽她分享對 Instant Apps 的見解。",
+      "url": "https://www.youtube.com/watch?v=scf-ewzDwck",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 上的影片處理",
+      "summary": "Namrata Bandekar 分享在 Android 上試用內建與第三方函式庫處理影片的經驗。",
+      "url": "https://academy.realm.io/posts/360-andev-2017-namrata-bandekar-video-processing-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在記憶體有限的電腦上改善 Android Studio 效能",
+      "summary": "如果你在記憶體有限的電腦上開發 Android App，這段影片會介紹讓 Android Studio 執行更順暢的技巧，以及相應的取捨。",
+      "url": "https://www.youtube.com/watch?v=3TENdS9Qqcc&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ADB 78：詳解通知",
+      "summary": "本集 Chet 與 Dan Sandler 邀請 Android System UI 團隊的 Julia Reynolds，暢談通知頻道、零打擾模式、通知圓點等功能。",
+      "url": "http://androidbackstage.blogspot.com/2017/09/episode-78-notification-explication.html",
+      "sponsored": false
+    }
+  ]
+}

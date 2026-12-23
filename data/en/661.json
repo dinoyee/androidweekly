@@ -1,0 +1,175 @@
+{
+  "number": 661,
+  "date": "2025-02-09",
+  "href": "/issues/issue-661",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Comparing FileProvider vs. MediaStore + Top Interview Questions",
+      "summary": "Leo N compares Android’s FileProvider and MediaStore, detailing their roles in file sharing and storage, and offers guidance on implementing each within applications.",
+      "url": "https://proandroiddev.com/android-comparing-fileprovider-vs-mediastore-top-interview-questions-b2d2cf570e8c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Clip or Cut or Mask a Composable with a Custom Shape",
+      "summary": "Souvik Sarkar demonstrates creating custom shapes and masking user profile pictures within these shapes using the Modifier.drawWithContent function in Jetpack Compose.",
+      "url": "https://blog.kotlin-academy.com/design-fut-style-cards-in-jetpack-compose-clip-or-cut-or-mask-a-composable-with-a-custom-shape-e310c13f98be",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Simplify ViewBinding in Android with ViewBindingPropertyDelegate 2.0",
+      "summary": "Kirill Rozov introduces version 2.0 of the ViewBindingPropertyDelegate library, highlighting key changes such as the transition from lifecycle-based to component callbacks, removal of state checks, and updates to the artifact ID and base package.",
+      "url": "https://kirillr.medium.com/whats-new-in-vbpd-2-0-a83565134cff",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Designing Effective UI Components in Jetpack Compose",
+      "summary": "Jaewoong Eum discusses best practices for designing UI components in Jetpack Compose, emphasizing effective use of modifiers, state management, and creating flexible, reusable components.",
+      "url": "https://proandroiddev.com/designing-effective-ui-components-in-jetpack-compose-cb8d18f7f888",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Constants in Android: Top-level vs. Companion-enclosed",
+      "summary": "Aung Thiha analyzes the impact of declaring constants as top-level versus within companion objects in Kotlin, examining their effects on performance, APK size, and memory usage.",
+      "url": "https://proandroiddev.com/top-level-constants-vs-companion-enclosed-constants-using-kotlin-in-android-cbb067732428",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating a Modern Bottom Navigation Bar with a Curved Cut-Out",
+      "summary": "Souvik Sarkar provides a step-by-step guide to designing a modern bottom navigation bar in Jetpack Compose, featuring a curved cut-out for a docked floating action button.",
+      "url": "https://proandroiddev.com/creating-a-modern-bottom-navigation-bar-with-a-curved-cut-out-for-a-docked-floating-action-button-1e4455413024",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A more flexible Checkbox in Material3",
+      "summary": "Nav Singh shows a new API in Material3 that allows developers to customize the stroke of the checkmark and checkbox outline in Jetpack Compose’s Material3 Checkbox component.",
+      "url": "https://proandroiddev.com/a-more-flexible-checkbox-material3-378edc1f9aca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Parallelism with Android SQLite",
+      "summary": "Pierre-Yves Ricau explores SQLite’s parallelism limits in Android and suggests strategies to avoid thread contention for better performance.",
+      "url": "https://blog.p-y.wtf/parallelism-with-android-sqlite",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mesh Gradients in Jetpack Compose",
+      "summary": "sinasamaki shows how to implement beautiful Mesh Gradients on Android.",
+      "url": "https://www.sinasamaki.com/mesh-gradients-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Apollo Kotlin in Android Applications - Part I",
+      "summary": "A hands-on course to learn the basics of Apollo Kotlin: set up the SDK, configure code generation, and send your first queries!",
+      "url": "https://www.apollographql.com/tutorials/apollo-kotlin-android-part1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KAnalytics",
+      "summary": "KAnalytics is a powerful Kotlin Multiplatform library that streamlines analytics integration across Android and iOS applications.",
+      "url": "https://addhen.github.io/kanalytics/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Port flutter features to KMP",
+      "summary": "The new Pebble project is looking for help migrating the mobile app to #Kotlin Multiplatform!",
+      "url": "https://github.com/pebble-dev/mobile-app/issues/301",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Advent of Code in Kotlin: Winners and Community Highlights",
+      "summary": "JetBrains announces the winners of the Advent of Code 2024 in Kotlin, celebrating participants who excelled in solving algorithmic puzzles and contributed to the community.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/02/advent-of-code-2024-in-kotlin-winners/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Meet the Android Studio Team: A Conversation with Jamal Eason",
+      "summary": "Jamal Eason discusses his journey from studying computer science at West Point to his current role, insights on Android Studio’s evolution, and the importance of community engagement in shaping the IDE’s future.",
+      "url": "https://android-developers.googleblog.com/2025/02/meet-the-android-studio-team-Jamal-Eason.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Timeline update: third-party autofill services support on Chrome on Android",
+      "summary": "Chrome on Android will support third-party autofill services natively starting from Chrome 135, following developer feedback and timeline adjustments.",
+      "url": "https://android-developers.googleblog.com/2025/02/chrome-3p-autofill-services-update.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "AYA | Android ADB Desktop App",
+      "summary": "AYA is a open-source desktop application for easily controlling android devices, which can be considered as a GUI wrapper for ADB. Available for Windows, Mac and Linux.",
+      "url": "https://aya.liriliri.io/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Guards in Kotlin 2.1",
+      "summary": "When expressions have always been powerful, but in Kotlin 2.1 it is becoming even more powerful with guards. Learn more in this video!",
+      "url": "https://www.youtube.com/watch?v=FsKCrNenEXc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Automatically Detects Performance Issues in Your Kotlin Apps",
+      "summary": "Learn how to effectively diagnose and solve performance issues in your Koin-powered Kotlin applications using the Kotzilla platform - a new debugging tool specifically designed for applications using the Koin framework",
+      "url": "https://www.youtube.com/watch?v=z_7nJjQcZlI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Get Started With Firebase Test Lab In Android Studio",
+      "summary": "Philipp Lackner shows how you can make use of Firebase Test Lab for your Android app to test your app on various different devices, manufacturers and configurations in the cloud without having to physically possess these devices.",
+      "url": "https://www.youtube.com/watch?v=Nr9C09A9Nl4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Create a Kotlin Coroutine Scope INSIDE suspend Functions",
+      "summary": "Yanneck Reiß shows how to create a coroutine scope inside suspend functions in Kotlin to easily launch async tasks!",
+      "url": "https://www.youtube.com/watch?v=UW4z0IHRNFg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "🔥 NEW: Koin Plugin for IntelliJ & Android Studio - Open Beta Launch!",
+      "summary": "Arnaud Giuliani walks through the open beta of the official Koin Plugin for IntelliJ IDEA and Android Studio that will hopefully make your development experience with Koin smoother and more intuitive.",
+      "url": "https://www.youtube.com/watch?v=UupDkV0qF-0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Remote Config custom signals, Firestore backup scheduling",
+      "summary": "Updates on Firebase Remote Config Custom Signals and Custom Signal Conditions, Crashlytics Event-Specific Custom Keys, AI Assistance In Crashlytics, and more!",
+      "url": "https://www.youtube.com/watch?v=Ss1BmbJ_oKk",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "📕 KMP for Mobile Native Developers: The Book.",
+      "summary": "Santiago Mattiauda's book on using Kotlin Multiplatform for mobile native development.",
+      "url": "https://santimattius.github.io/kmp-for-mobile-native-developers-book/",
+      "sponsored": false
+    }
+  ]
+}

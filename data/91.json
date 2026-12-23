@@ -1,0 +1,105 @@
+{
+  "number": 91,
+  "date": "2014-03-02",
+  "href": "/issues/issue-91",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發技巧：在 API 14 透過 AppCompat 使用 textAllCaps",
+      "summary": "Michael Barany 分享如何透過 AppCompat 函式庫支援 textAllCaps 屬性。",
+      "url": "https://plus.google.com/+MichaelBarany/posts/XomDmWkcwf8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上與 REST 服務互動",
+      "summary": "Federico Paolinelli 根據他在 Droidcon Italy 的演講，分享與 REST 服務互動的心得。",
+      "url": "http://mytechaddiction.blogspot.com/2014/02/rest-interaction-in-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "投影片：Android 上的函數式反應式程式設計",
+      "summary": "Yaroslav Heriatovych 深入介紹函數式反應式程式設計（FRP）在 Android 開發中的應用，並提供多個服務呼叫與 UI 互動範例。",
+      "url": "http://slid.es/yaroslavheriatovych/frponandroid/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "針對 REST API 進行整合測試",
+      "summary": "本文介紹在 Android 應用程式中針對後端服務進行整合測試的幾種做法。",
+      "url": "http://www.mdswanson.com/blog/2014/02/24/integration-testing-rest-apis-for-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發技巧：可捲動容器的內距與捲動指示器",
+      "summary": "Roman Nurik 與 DevRel 團隊經常遇到一個 UI 細節問題：ListView、GridView 和 ScrollView 等設有內距的捲動容器，常未妥善設定內距與捲動指示器。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/LpAA7q4jw9M",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 與 Eclipse：移轉前必知事項",
+      "summary": "Rex St. John 整理了將 Eclipse 專案移轉至 Android Studio 前需要掌握的基本知識。",
+      "url": "http://www.airpair.com/android/android-studio-vs-eclipse",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "精進 Java 技能，找到理想工作",
+      "summary": "跟著 Treehouse 的 Java 與 Android 教學，開發更好的應用程式。沒有程式設計經驗？從零開始，把你的應用程式構想寫出來。立即免費學習！",
+      "url": "http://teamtreehouse.com/join/now?utm_source=android-weekly&cid=1682",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "在 Android 的 3D 物件上播放影片：範例程式碼",
+      "summary": "在 Android 上播放影片或製作具有 3D 圖形表面的遊戲都不難，但要在 3D 物件上播放影片就沒那麼直接。Mark Liu 介紹他為此開發的應用程式，可將影片繪製在 3D 表面上，並讓使用者直接與播放影片的表面互動。",
+      "url": "http://intel.ly/1fgaik6",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Uber 徵 Android 工程師",
+      "summary": "Uber 正從零打造 Android 解決方案，需要你的開發實力。從第一天起，你就能主導新功能、嘗試全新構想並參與設計，讓成果觸及全球數百萬名使用者。",
+      "url": "https://www.uber.com/jobs/4801",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Double Espresso",
+      "summary": "Jake Wharton 將 Android 測試工具 Espresso 移植為純 Gradle 版本。",
+      "url": "https://github.com/JakeWharton/double-espresso",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TypedPreferences",
+      "summary": "這個 Android 函式庫提供用來儲存與讀取偏好設定的類別。",
+      "url": "https://github.com/johnjohndoe/TypedPreferences",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FreeFlow",
+      "summary": "這個 Android 版面配置引擎將版面配置與負責捲動、回收 View 的容器分開，讓你輕鬆建立自訂版面配置，並在資料或版面配置變更時呈現流暢的轉場動畫。",
+      "url": "https://github.com/Comcast/FreeFlow",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Glide",
+      "summary": "Glide 是快速高效的 Android 圖片載入函式庫，將圖片下載、尺寸調整、記憶體與磁碟快取，以及點陣圖回收整合成簡單易用的介面。預設透過以 Google Volley 專案為基礎的實作，以 HTTP 取得圖片，在 Android 上快速平行處理網路請求。",
+      "url": "https://github.com/bumptech/glide",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-ReactiveLocation",
+      "summary": "這個小型函式庫將 Google Play Service API 封裝成 RxJava 的 Observable，把樣板程式碼減到最少。",
+      "url": "https://github.com/mcharmas/Android-ReactiveLocation",
+      "sponsored": false
+    }
+  ]
+}

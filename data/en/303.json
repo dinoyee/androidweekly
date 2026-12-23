@@ -1,0 +1,182 @@
+{
+  "number": 303,
+  "date": "2018-04-01",
+  "href": "/issues/issue-303",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Colour Wheel – Part 2",
+      "summary": "Mark Allison continues this short series on how to render a color wheel dynamically.",
+      "url": "https://blog.stylingandroid.com/colour-wheel-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making your Gradle tasks incremental",
+      "summary": "The easiest way to reduce build times is to not do anything unnecessary. Niklas Baudy shows how to make your custom Gradle tasks support incremental builds.",
+      "url": "https://proandroiddev.com/making-your-gradle-tasks-incremental-7f26e4ef09c3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Generating a changelog based on merge commits",
+      "summary": "Andries shares a quick tip on automating some of your changelogs.",
+      "url": "https://medium.com/@andriesss/generating-a-changelog-based-on-merge-commits-b4b3445c9af3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Spantastic text styling with Spans",
+      "summary": "Florina Muntenescu writes a spantastic article on using Spans to add some flair to your text.",
+      "url": "https://medium.com/google-developers/spantastic-text-styling-with-spans-17b0c16b4568",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Learn Kotlin the Right Way - in 2 days",
+      "summary": "Learn from the author of Big Nerd Ranch Guide: Kotlin in this 2-day intensive. Join us at the Ranch, or $99 Virtual option available. Use these skills to advance your career.",
+      "url": "https://www2.bignerdranch.com/bootcamps/courses/kotlin-weekend-intensive/?utm_source=PaidMedia_AndroidWeekly&utm_medium=KorlinIntensive&utm_campaign=2018_PaidMedia",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin coroutines vs RxJava: an initial performance test",
+      "summary": "Andrea Bresolin was curious to evaluate Kotlin coroutines and RxJava in terms of performance, so I’ve decided to create some simple tests.",
+      "url": "https://proandroiddev.com/kotlin-coroutines-vs-rxjava-an-initial-performance-test-68160cfc6723",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Discord Renders Rich Messages on the Android App",
+      "summary": "This post by Andy Garron details how the Discord clients detect and render markdown and entity mentions in messages.",
+      "url": "https://blog.discordapp.com/how-discord-renders-rich-messages-on-the-android-app-67b0e5d56fbe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "An Android Toolbar and Action Bar Color Guide",
+      "summary": "Vuyiswa Nkosi shares a guide to toolbar and action bar coloring rules that were learned through trial and error, with plenty of examples.",
+      "url": "https://www.codeandkits.com/Blog/2018/03/26/an-android-toolbar-and-action-bar-color-guide/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The death of Presenters and the rise of ViewModels",
+      "summary": "Mario Sanoguera de Lorenzo presents a theory on why Presenters are a thing of the past if we use ViewModel and LiveDate from the Android Architecture Components.",
+      "url": "https://proandroiddev.com/the-death-of-presenters-and-the-rise-of-viewmodels-aac-f14d54b419a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger & Android Thoughts",
+      "summary": "Manuel Vicente Vivo has looked into what it takes to set up Dagger 2 in an Android project, and what an implementation would look like.",
+      "url": "https://medium.com/@manuelvicnt/dagger-android-thoughts-dependency-injection-in-android-d50e799affe3",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 63k Android devs",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Babylon Health is a healthcare startup with a mission to put accessible and affordable healthcare in the hands of every person on earth. We are looking for Android Engineers to join our team, working with Kotlin, Clean Architecture and most popular open source libraries like Dagger 2 and RxJava 2.",
+      "url": "https://jobs.lever.co/babylonhealth/29884d44-ff18-41b8-ac38-4ad66a59f585",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "WillowTree Inc. is a digital product agency based in Durham + Charlottesville. We're looking for engineers who want to make a meaningful impact on our products and team. Our environment is all about craftsmanship, collaboration, and continuous learning. Check out our site for details!",
+      "url": "https://willowtreeapps.com/careers/jobs/odvg1fwJ/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlintest",
+      "summary": "Powerful, elegant and flexible Kotlin test framework.",
+      "url": "https://github.com/kotlintest/kotlintest",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "NullAway",
+      "summary": "A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead.",
+      "url": "https://github.com/uber/NullAway",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SimpleAST",
+      "summary": "Extensible Android library for both parsing text into Abstract Syntax Trees and rendering those trees as rich text",
+      "url": "https://github.com/discordapp/simpleast",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Spark",
+      "summary": "An Android library to create gradient animation like Instagram&Spotify",
+      "url": "https://github.com/TonnyL/Spark",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.1",
+      "summary": "Google announced that Android Studio 3.1 is now available to download in the stable release channel.",
+      "url": "https://android-developers.googleblog.com/2018/03/android-studio-3-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Wear OS by Google developer preview",
+      "summary": "Google launched the Wear OS by Google developer preview and brought Android P platform features to wearables",
+      "url": "https://android-developers.googleblog.com/2018/03/wear-os-by-google-developer-preview.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Coroutine Recipes",
+      "summary": "Android GDE Dmytro Danylyk presents on Kotlin coroutines.",
+      "url": "https://www.youtube.com/watch?v=mj90LSbWpl4&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon Boston 2018 Recap",
+      "summary": "Droidcon Boston 2018 was a terrific #androiddev event. Nate Ebel met so many wonderful people (Editor: Hi Nate!) and was treated to a full slate of great technical content.",
+      "url": "https://www.youtube.com/watch?v=kO-0inZ8ygc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Things: High Level Introduction",
+      "summary": "An overview of the basic concepts behind Android things and its structure and components by Anisha Dattatraya & Geeta Krishna.",
+      "url": "https://www.youtube.com/watch?v=j6gXm6YUJvM&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Deep Dive: Android Things Peripheral IO Manager",
+      "summary": "Deep dive by Sanrio Alvares into the software layers that comprise Peripheral IO Manager for Android Things.",
+      "url": "https://www.youtube.com/watch?v=jVQVN-kpvUA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What’s new in Android Studio 3.1",
+      "summary": "Android Studio 3.1 release introduces numerous highly requested improvements.",
+      "url": "https://www.youtube.com/watch?v=nnnW0nehPEA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to Wear OS Complication Data Provider Development",
+      "summary": "Keep your user up to date with key data that they care about with a complication data provider on Wear OS by Google (formerly Android Wear).",
+      "url": "https://www.youtube.com/watch?v=s8vw6C0YpTM",
+      "sponsored": false
+    }
+  ]
+}

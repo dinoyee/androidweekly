@@ -1,0 +1,168 @@
+{
+  "number": 230,
+  "date": "2016-11-06",
+  "href": "/issues/issue-230",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Extending Mockito",
+      "summary": "Jeroen Mols demonstrates the power of custom Mockito matchers.",
+      "url": "http://jeroenmols.com/blog/2016/10/31/mockitomatchers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout Chains – Part 2",
+      "summary": "In the previous article Mark Allison looked at how we can create a chain, and then saw what we could do with basic spread chains. This article introduces the “inside spread chains.”",
+      "url": "https://blog.stylingandroid.com/constraintlayout-chains-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A glimpse of Async-Await on Android",
+      "summary": "Kotlin 1.1 will bring coroutines to the language, which allows computations to be suspended at some points and continue later on.",
+      "url": "https://medium.com/@haarman.niek/async-await-in-android-f0202cf31088#.bpzsiyz97",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What's different in 2.0",
+      "summary": "Here's what's new in RxJava 2.0.",
+      "url": "https://github.com/ReactiveX/RxJava/wiki/What's-different-in-2.0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Activity Revival and the case of the Rotating Device",
+      "summary": "You never know what might kill your Activity, which is why you need to be prepared. Joanna Smith shows how to make sure your app is ready to deal with configuration changes.",
+      "url": "https://medium.com/google-developers/activity-revival-and-the-case-of-the-rotating-device-167e34f9a30d#.5ycoeubsd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava and Retrofit Throwing a Tantrum",
+      "summary": "Last week, Pierre-Yves Ricau found an interesting API design issue in the Throwable class of the JDK that led to bugs in RxJava and Retrofit. This is a write-up of how he found those bugs.",
+      "url": "https://medium.com/square-corner-blog/no-cause-for-concern-rxjava-and-retrofit-throwing-a-tantrum-96c9e4ba8a6c#.cu18601rx",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Retrofitting Espresso",
+      "summary": "An article on how to get Espresso to wait for RxJava's background schedulers.",
+      "url": "http://collectiveidea.com/blog/archives/2016/10/13/retrofitting-espresso/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Composing functions in Kotlin with extensions and operators",
+      "summary": "Kotlin gives us powerful ways to expand the language, but is there something we can exploit to improve the way functions are invoked?",
+      "url": "https://www.novoda.com/blog/composing-functions-in-kotlin-with-extensions-and-operators/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Authentication sucks. Bad security too.",
+      "summary": "A story about why the old fashioned way of authentication sucks and how we can do better without neglecting our users’ security (using Android KeyStore).",
+      "url": "https://medium.com/@flschweiger/authentication-sucks-bad-security-too-345ed20463d4#.yl40vbtgd",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild: continuous integration & delivery made easy!",
+      "summary": "Buddybuild is a mobile continuous integration and deployment platform that takes minutes to set-up. Our SDK makes it super easy to get feedback and crash reports from users in real-time. Focus on what you do best: creating apps people love!",
+      "url": "https://buddybuild.com/?ref=androidweekly1023",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Get 5+ Job Offers in 1 Week with Hired!",
+      "summary": "Thousands of potential jobs, one application - Hired is the 21st century job platform.",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=1week&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place A Sponsored Post",
+      "summary": "You want to advertise your service or product which helps Android developers in their daily business? Place a sponsored post in Android Weekly and reach more than 48000 Android developers around the world!",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Eight don’ts for your Material Design app",
+      "summary": "Is your app going Material? Here there are my top 8 bad practices to avoid at all costs if you really want to rely on the Material Design system.",
+      "url": "https://blog.prototypr.io/common-material-design-bad-practices-to-avoid-b7995f251329#.uyagbxyzg",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Software Engineer - Android",
+      "summary": "Netflix is the leading video streaming service globally and the Netflix Android application is one of the most widely used mobile applications. We work hard to constantly improve the performance, features, and quality of the app as we expand our coverage to every country in the world.",
+      "url": "https://jobs.lever.co/netflix/ff094eee-e8e2-4581-ac34-7bd3d96589ba?lever-origin=applied&lever-source%5B%5D=ANDROIDWEEKLY",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "Come build the future of money at Circle. We are a fun, easy, and free way to send money to friends. We're rapidly expanding globally and we want you to help us build and improve our Google award-winning Android app.",
+      "url": "https://www.circle.com/en/careers/job_20160608184006_JMIN4LRVVEKJJFIK",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "Constant Contact is one of the best companies that provide email marketing services for SMBs. Come join our fun & easy going team and help us build the next level of Android apps using your creativity, drive for excellence and coding skills.",
+      "url": "http://rolp.co/pTvVa",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-proguards",
+      "summary": "Use one line to apply almost famous libraries of proguard configurations.",
+      "url": "https://github.com/yongjhih/android-proguards",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Moxy",
+      "summary": "Moxy is a library that help to use MVP pattern when you do the Android Application. Without problems of lifecycle and boilerplate code!",
+      "url": "https://github.com/Arello-Mobile/Moxy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "WiseFy",
+      "summary": "Wrapper around WifiManager and ConfigurationManager for Android",
+      "url": "https://github.com/isuPatches/WiseFy",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Support Ended for Eclipse Android Developer Tools",
+      "summary": "With the release of Android Studio 2.2, the time has now come to say goodbye to the Eclipse Android Developer Tools.",
+      "url": "http://android-developers.blogspot.com/2016/11/support-ended-for-eclipse-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Test on Android 7.1 Developer Preview in Firebase Test Lab",
+      "summary": "Google announces the availability of the Android 7.1 Developer Preview on Firebase Test Lab virtual devices.",
+      "url": "http://android-developers.blogspot.com/2016/11/android-dev-preview-in-firebase-test-lab.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ConstraintLayout beta 3 is now available",
+      "summary": "Google has published ConstraintLayout beta 3, with several bug fixes.",
+      "url": "https://sites.google.com/a/android.com/tools/recent/constraintlayoutbeta3isnowavailable",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon NYC 2016",
+      "summary": "All the presentation recorded at Droidcon NYC 2016.",
+      "url": "https://www.youtube.com/playlist?list=PLnVy79PaFHMXJha06t6pWfkYcATV4oPvC",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "number": 648,
+  "date": "2024-11-10",
+  "href": "/issues/issue-648",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "我們也加入 Bluesky 了！",
+      "summary": "多個選擇不是很好嗎？😄",
+      "url": "https://androidweekly.bsky.social",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動開發團隊無意間成了二等公民",
+      "summary": "行動開發團隊的能力與對組織的貢獻都不遜於網頁開發團隊，卻較難取得支援功能開發與版本發布的工具和基礎設施。為什麼會有這種落差？行動團隊又該如何取得同等資源？本文探討原因與做法。",
+      "url": "https://www.runway.team/blog/mobile-teams-are-second-class-citizens-but-not-on-purpose?utm_source=newsletter&utm_medium=android-weekly&utm_campaign=nov-11-24",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "預覽驅動開發",
+      "summary": "Rikin Marfatia 與 Ryan Brooks 分享如何將預覽納入 Compose 開發流程的核心。",
+      "url": "https://www.emergetools.com/blog/posts/preview-driven-development",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModel 入門",
+      "summary": "Nathan Kayumba 深入說明 ViewModel 是什麼、為何不可或缺，以及如何整合到 Android App 架構中。",
+      "url": "https://nathan79c.hashnode.dev/introduction-to-viewmodel-simplifying-communication-between-view-and-data?s=09",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Inspektify 再升級",
+      "summary": "Blaž Vantur 介紹 Inspektify 的新功能，讓它更穩健、直覺，也更容易使用。",
+      "url": "https://blog.kotlin-academy.com/inspektify-got-even-better-93d7fddae8c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "比較 SupervisorScope 與 viewModelScope",
+      "summary": "Leo N 比較兩者處理例外與管理子協程的方式，並說明為何每項任務都需要選對協程範圍。",
+      "url": "https://proandroiddev.com/comparing-supervisorscope-with-viewmodelscope-understanding-their-use-cases-and-differences-in-ae2726a095bc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Credential Manager",
+      "summary": "Kai Cilliers 介紹這個 Jetpack Compose API，說明如何透過單一 API 整合使用者憑證管理，並支援多種登入方式。",
+      "url": "https://pl-coding.com/2024/10/28/credential-manager/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KMP 中 actual 宣告的擴充遮蔽問題",
+      "summary": "Marcello Galhardo 探討為何 Kotlin 2.1.0 預計移除 EXTENSION_SHADOWED_BY_MEMBER 警告。",
+      "url": "https://marcellogalhardo.dev/posts/extension-shadowing-for-actual-declarations-in-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者必知的九道面試題",
+      "summary": "Jaewoong Eum 帶你掌握 Android 開發工作的必備基礎知識，為面試做好準備。",
+      "url": "https://proandroiddev.com/top-9-android-developer-interview-questions-you-should-know-05e8fe2acd2c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "把精靈裝進瓶子裡",
+      "summary": "Iury Souza 示範如何透過 AI Edge SDK 在本機執行 Gemini。",
+      "url": "https://iurysouza.dev/ai-edge-sdk/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 製作置中滑桿",
+      "summary": "sinasamaki 以 Material 3 滑桿為基礎，打造帶有發光效果的置中滑桿。",
+      "url": "https://www.sinasamaki.com/centered-slider-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Swift Bridge 教學",
+      "summary": "這篇教學示範如何使用 touchlab 的 Compose Swift Bridge。",
+      "url": "https://touchlab.co/composeswiftbridge/tutorial",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者都曾犯過的 10 個協程錯誤",
+      "summary": "Dobri Kostadinov 帶你認識並避開使用 Kotlin Coroutines 撰寫非同步程式時的常見陷阱。",
+      "url": "https://proandroiddev.com/top-10-coroutine-mistakes-we-all-have-made-as-android-developers-187d5e14d212",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Haze 1.0",
+      "summary": "Chris Banes 宣布 Haze 1.0 正式推出，讓你盡情打造模糊效果。這個版本大幅改變函式庫的運作方式，也帶來多項新功能。",
+      "url": "https://chrisbanes.me/posts/haze-1.0/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Staff 級 Android 軟體工程師（原生 SDK，美國遠端）",
+      "summary": "我們正在招募 Staff 級 Android 工程師，重新設計可觀測性資料的蒐集與使用方式。你將主導新型 SDK 與函式庫的開發，打造體驗流暢的高效能產品。加入我們，一起改變行動 App 可觀測性的做法！",
+      "url": "https://bitdrift.io/careers/senior-android-software-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Valkyrie",
+      "summary": "IntelliJ IDEA 與 Android Studio 的外掛程式，可將 SVG/XML 轉換為 Compose ImageVector 並提供預覽。",
+      "url": "https://github.com/ComposeGears/Valkyrie",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "alarmee",
+      "summary": "這個 Kotlin Multiplatform 函式庫讓你輕鬆在 Android 與 iOS 上排程鬧鐘和本機通知。",
+      "url": "https://github.com/Tweener/alarmee",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-swift-bridge",
+      "summary": "自動產生在 iOS 上整合 Compose UI 與原生 UI 所需的樣板程式碼。",
+      "url": "https://github.com/touchlab/compose-swift-bridge",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "twine",
+      "summary": "Twine 是以 Kotlin 與 Compose Multiplatform 打造的跨平台 RSS 閱讀器，提供美觀易用的介面，方便瀏覽訂閱內容，並支援依內容產生的 Material 3 動態主題。",
+      "url": "https://github.com/msasikanth/twine",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Coil 3.0：為 Compose Multiplatform 載入圖片",
+      "summary": "Colin White 宣布 Coil 3.0 正式推出，完整支援 Compose Multiplatform。",
+      "url": "https://colinwhite.me/post/coil_3_release/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Amper 2024 年 11 月更新",
+      "summary": "Amper 0.5.0 現已推出，改善了 IDE 使用體驗，也帶來其他多項變更。",
+      "url": "https://blog.jetbrains.com/amper/2024/11/amper-update-november-2024/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 產品更新，助你拓展業務",
+      "summary": "Google 分享最新產品更新，協助你的業務成長。",
+      "url": "https://android-developers.googleblog.com/2024/10/whats-new-in-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "2024 年現代 Android 地圖開發意見調查",
+      "summary": "Android Maps Compose 團隊邀請社群分享看法。",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScE9aBgy4VZAVm2J2pgrhOKgpwqcoEiKLZRB4QBd9xH7hvMiw/viewform",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Splash Screen API",
+      "summary": "Daniel Atitienei 示範如何用 Splash Screen API 製作簡單的啟動畫面。",
+      "url": "https://www.youtube.com/watch?v=5KE4xlPvlBo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KMP 開發新 IDE、Ktor 3.0 與更多消息",
+      "summary": "Philipp Lackner 整理影響 Android 開發者的重要消息。",
+      "url": "https://www.youtube.com/watch?v=N9o0EiZdfok",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Colin Marsch 解析 Compose Multiplatform 的無障礙支援",
+      "summary": "Colin Marsch 全面介紹 Compose Multiplatform 的無障礙支援現況。",
+      "url": "https://www.youtube.com/watch?v=kRekYKQwa4w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "自訂 Compose 文字欄位的 7 種方式",
+      "summary": "Charfaoui Younes 探討自訂 Jetpack Compose 文字欄位的多種做法，著重在外觀與行為。",
+      "url": "https://www.youtube.com/watch?v=93M94tX35WA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為可組合函式建立子型別",
+      "summary": "Dave Leeds 探討如何在 Compose 設計系統中使用插槽 API，讓插槽只接受特定的可組合函式。",
+      "url": "https://www.youtube.com/watch?v=MA6-ONDlXWU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Mishaal Rahman 探索 Android 的 trunk-stable 與 aconfig",
+      "summary": "本集 Code with the Italians 邀請 Mishaal Rahman 深入解說 Android 的 trunk-stable 與 aconfig，探討 Android 如何透過組態管理兼顧穩定性與彈性。",
+      "url": "https://www.youtube.com/watch?v=YggDPkyfLcw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "使用 SQLDelight 與 Ktor 在 KMP App 中快取資料（Compose Multiplatform）",
+      "summary": "使用 SQLDelight 與 Ktor 在 KMP App 中快取資料（Compose Multiplatform）。",
+      "url": "https://www.youtube.com/watch?v=nmKyP-uEUXs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android API 級別與時程更新、Android Studio 中的 Gemini",
+      "summary": "本集介紹 Android API 級別與時程更新、Android Studio 中的 Gemini、Google Play，以及聚焦自適應 Android App 和 Android AI 的主題週等消息。",
+      "url": "https://www.youtube.com/watch?v=WRzkRWxBAZU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Touchlab 的新函式庫在 Compose Multiplatform 混用原生 iOS 檢視畫面",
+      "summary": "混用 Compose 與原生 iOS 檢視畫面原本需要撰寫不少樣板程式碼。Touchlab 即將推出的新函式庫可以自動產生這些銜接用的程式碼。",
+      "url": "https://www.youtube.com/watch?v=UukFp6TbcZ8",
+      "sponsored": false
+    }
+  ]
+}

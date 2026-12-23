@@ -1,0 +1,245 @@
+{
+  "number": 558,
+  "date": "2023-02-19",
+  "href": "/issues/issue-558",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Layout modifiers in Jetpack Compose",
+      "summary": "In this article, Jorge Castillo shares his in-depth knowledge about how Layout Modifiers work under the hood in Jetpack Compose.",
+      "url": "https://www.composables.co/blog/layout-modifiers",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Keep your community connected with Stream",
+      "summary": "Use Stream's world-class Chat APIs & SDKs to design an immersive messaging experience where web and mobile app users can come to connect.",
+      "url": "https://gstrm.io/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Onboarding: Introduction - Edu Course",
+      "summary": "This course is designed by JetBrains for novices in Kotlin and focuses on the basic concepts of the Kotlin language. Each lesson of the course is built in the form of a project: step by step, by completing different small tasks, you will get a finished small project in the end.",
+      "url": "https://plugins.jetbrains.com/plugin/21067-kotlin-onboarding-introduction",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The huge potential of Kotlin/Wasm",
+      "summary": "Sébastien Deleuze writes about the potential of Kotlin/Wasm, with a recent preview release announced as part of Kotlin 1.8.20-Beta.",
+      "url": "https://seb.deleuze.fr/the-huge-potential-of-kotlin-wasm/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The 4 Pillars of Building a Great Mobile App",
+      "summary": "This eBook covers modular architecture design; structuring features and releases; measuring stability, performance, and impact; and how to monitor from early on. Get the eBook for free from Embrace.",
+      "url": "https://go.embrace.io/SPON-4-Pillars-ebook-Android-Weekly-Feb-19_1Get.html",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fun with State in Jetpack Compose",
+      "summary": "Tomas Michalkevic shows that data that has to be reflected in the Jetpack Compose view immediately, is stateful and hence will trigger a recomposition when changed.",
+      "url": "https://blog.kotlin-academy.com/fun-with-state-in-jetpack-compose-745c1174cab6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating Sunflower to Jetpack Compose",
+      "summary": "Chris Arriola takes a look at how to apply a migration strategy from existing View-based apps to Compose in practice by completing the migration of the Sunflower sample app to Compose.",
+      "url": "https://medium.com/androiddevelopers/migrating-sunflower-to-jetpack-compose-f840fa3b9985",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Constraints and modifier order",
+      "summary": "Jolanda Verhoef teaches how to reason about modifier chaining and how it influences the sizes of our composables.",
+      "url": "https://medium.com/androiddevelopers/constraints-and-modifier-order-a3912461ecd6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Glimpse Into the Future of Android Development",
+      "summary": "Miguel shares what he thinks will be important in Android development in the following years, based on his experience and ideas.",
+      "url": "https://molidevwrites.com/a-glimpse-into-the-future-of-android-development/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Consuming Compose for iOS in a SwiftUI application",
+      "summary": "John O'Reilly considers the possibility of using Compose for iOS for some subset of the UI, either a particular screen or some UI component within a screen.",
+      "url": "https://johnoreilly.dev/posts/swiftui-compose-ios/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Launch vs Async in Kotlin Coroutines",
+      "summary": "Amit Shekhar teaches about the Launch vs Async in Kotlin Coroutines, to see how they differ from each other and when to use which one.",
+      "url": "https://amitshekhar.me/blog/launch-vs-async-in-kotlin-coroutines",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Foldable-aware app layout",
+      "summary": "In this sixth article in the series, Thomas Künneth examines one important aspect when considering foldables: navigation.",
+      "url": "https://dev.to/tkuenneth/foldable-aware-app-layout-fei",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform — The Ultimate Guide to Key-Value Storage",
+      "summary": "In this article, Ilyas Ipek shows you the equivalent of SharedPreferences in Android & UserDefaults in iOS to store key-value data using Settings library",
+      "url": "https://blog.protein.tech/kotlin-multiplatform-the-ultimate-guide-to-key-value-storage-ded5cc17cd42",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Structured Concurrency: Part III — Exceptions in coroutines",
+      "summary": "This is Oleksandr Stelmakh's third in a series of blog posts about applying Structural concurrency.",
+      "url": "https://proandroiddev.com/applying-kotlin-structured-concurrency-part-iii-exceptions-c5b043cc9a59",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Layered Approach to Mobile App Security",
+      "summary": "Developers are being called on to reevaluate their mobile application security architecture, educate themselves on security best practices, and implement them throughout their dev lifecycle. Access the new report to discover the layered approach to mobile app security.",
+      "url": "https://www.guardsquare.com/defense-in-depth-layered-approach-to-mobile-app-security?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=longfrom",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Test Automation Engineer (Remote)",
+      "summary": "About the role We’re looking for an outstanding engineer to play a key role in scaling our testing process by automating our manual test suite and enabling our development teams to release faster with confidence. You’ll also have a strong QA mindset with a clear understanding of which user flows are",
+      "url": "https://www.komoot.com/jobs/523F75CD5C/android-test-automation-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RSS-Parser",
+      "summary": "RSS Parser is an Android library to parse any RSS feed. With RSS Parser, you can fetch plenty of useful information from any RSS channel, be it a blog, magazine, or even a podcast feed.",
+      "url": "https://github.com/prof18/RSS-Parser",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-clock",
+      "summary": "Clock face implemented using Jetpack Compose. Inspired on the Particle Clock winner project of the Flutter Clock challenge",
+      "url": "https://github.com/manuel-martos/compose-clock",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Next generation IDs for better Play Games Services",
+      "summary": "To further enhance the privacy of users and their multi-platform gaming experience, Play Games Services (PGS) is introducing next generation Player IDs.",
+      "url": "https://android-developers.googleblog.com/2023/02/enable-next-generation-ids-for-better-play-games-services-support-for-all-google-accounts.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Bringing the best of Chrome to Android developers and users",
+      "summary": "To help developers provide a better in-app web experience, Chrome launched Custom Tabs, which are now supported by most major browsers on Android. Now they're announcing two new features that bring the best of Chrome to Android developers and users.",
+      "url": "https://android-developers.googleblog.com/2023/02/bringing-best-of-chrome-to-android-developers-and-users.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "API desugaring supporting Android 13 and java.nio",
+      "summary": "Google announced the release of a new version of API desugaring based on Android 13 and Java 11 language APIs.",
+      "url": "https://android-developers.googleblog.com/2023/02/api-desugaring-supporting-android-13-and-java-nio.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Feature Engineering in the Google Play Store",
+      "summary": "Let's take a peek behind the curtains to learn what it takes to design the serving infrastructure of the world's largest Android marketplace, the Google Play Store.",
+      "url": "https://android-developers.googleblog.com/2023/02/feature-engineering-in-google-play-store.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Gradle 8.0 Release Notes",
+      "summary": "Gradle 8.0 is out with breaking changes, bug fixes, and improvements to the Kotlin DSL, buildSrc more similar to included builds and configuration cache performance benefits on first use.",
+      "url": "https://docs.gradle.org/8.0/release-notes.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Fast and scalable channels algorithm",
+      "summary": "Roman Elizarov notest that the fast and scalable channels for Kotlin Coroutines have been merged!",
+      "url": "https://github.com/Kotlin/kotlinx.coroutines/issues/3621",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "RSS-Parser with Marco Gomiero",
+      "summary": "Nicola Corti is back in the Kotlin world with Marco Gomiero and his library RSS-Parser for, you guessed it, parsing RSS feeds.",
+      "url": "https://thebakery.dev/52/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Constraints and modifier order",
+      "summary": "Modifiers in Compose can be chained and the order in which we do so matters. But how exactly does it matter? Jolanda Verhoef goes beyond intuition to reason about modifier chaining and how it influences the sizes of our composables",
+      "url": "https://www.youtube.com/watch?v=OeC5jMV342A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The ULTIMATE Permission Handling Guide",
+      "summary": "In this video, Philipp Lackner shows how you can build a scalable permission handling system in Jetpack Compose for Android.",
+      "url": "https://www.youtube.com/watch?v=D3JCtaK8LSU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to drawing in Compose",
+      "summary": "In this video, Rebecca Franks teaches all about how to draw something custom in Compose. After getting to grips with working in Compose, you might want to start drawing your own custom components. This video will cover how to get started with custom drawing.",
+      "url": "https://www.youtube.com/watch?v=1yiuxWK74vI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Animating Canvas With Jetpack Compose",
+      "summary": "In this live stream recording, Adam McNeilly adds a custom stat comparison component to the Pocket League app & shows how to animate it.",
+      "url": "https://www.youtube.com/watch?v=hguThnIVklI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Mainlining",
+      "summary": "Chet and Romain talk to Jeff Hamilton and Anton Hansson from the Mainline team about \"modular system components\", and the new SDK extension framework which lets developers access them.",
+      "url": "https://adbackstage.libsyn.com/episode-195-mainlining",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Custom graphics and animations in Jetpack Compose",
+      "summary": "In this episode, Ivan Morgillo and Sebastiano Poggi look again at Google's JetLagged app and had Rebecca Franks to talk about how those animations work.",
+      "url": "https://www.youtube.com/watch?v=HOwuX1ZvM-c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Basics: More collection operations. Collections Part 4",
+      "summary": "This week Stavro Xhardha examines the plus and minus functions for collections, grouping elements by a certain condition and some other extra operations that come in handy.",
+      "url": "https://www.youtube.com/watch?v=0H1GMZ3-qHA",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "We followed thousands of Android developers to the Android dev Mastodon server. So if you are on Mastodon, say hello 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "number": 242,
+  "date": "2017-01-29",
+  "href": "/issues/issue-242",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 常見設計模式",
+      "summary": "Matt Luedke 介紹幾種開發 Android 應用程式時常用的設計模式。",
+      "url": "https://www.raywenderlich.com/109843/common-design-patterns-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ObjectBox：全新的行動資料庫",
+      "summary": "ObjectBox 是針對效能最佳化的新款行動物件資料庫。greenRobot 團隊透過 ObjectBox，將 NoSQL 伺服器資料庫技術帶到行動裝置。",
+      "url": "http://greenrobot.org/announcement/introducing-objectbox-beta/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 MVC、MVP 與 MVVM 比較",
+      "summary": "過去幾年，將 Android 應用程式拆分成邏輯元件的建議做法持續演變，社群大多已從 MVC 轉向 MVP 和 MVVM。",
+      "url": "https://realm.io/news/eric-maxwell-mvc-mvp-and-mvvm-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Java 開發 Google Actions",
+      "summary": "Mirek Stanek 介紹他開發的非官方 Google Actions Java SDK，並提供使用範例。",
+      "url": "https://medium.com/@froger_mcs/building-google-actions-with-java-696cffedbd01#.cnzde995m",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆做出 Android FAB 的黏液動畫",
+      "summary": "本文示範如何為 Floating Action Button 加上吸睛的動畫效果。",
+      "url": "http://myhexaville.com/2017/01/18/android-gooey-fab-easy/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 1.1 為 Android 開發者帶來哪些變化？",
+      "summary": "Paweł Gajda 研究了前 4 個 EAP 里程碑版本釋出的變更，整理出可能影響 Android 開發的項目。",
+      "url": "https://blog.elpassion.com/what-comes-in-kotlin-1-1-for-android-developers-831d559f780f#.shq79k5ws",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Firebase Security Rules 的功能",
+      "summary": "Femi Taiwo 發現，要正確設定 Firebase 規則來保護資料庫並不容易，因此撰寫了 3 篇系列文章。前 2 篇談 Firebase Realtime Database Rules，第 3 篇談 Firebase Storage Rules。",
+      "url": "https://medium.com/@dftaiwo/understanding-the-power-of-firebase-security-rules-part-1-f46aae773a24#.tdub2ekwi",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Model-View-Intent 開發反應式應用程式，第 3 篇",
+      "summary": "上一篇 Hannes Dorfmann 示範如何用 Model-View-Intent 模式和單向資料流實作簡單畫面。本篇運用狀態歸約器，以 MVI 建構更複雜的畫面。",
+      "url": "http://hannesdorfmann.com/android/mosby3-mvi-3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 資料類別省下大量程式碼",
+      "summary": "Antonio Leiva 示範 Kotlin 資料類別如何精簡程式碼。",
+      "url": "https://antonioleiva.com/data-classes-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Simple Things，第 4 篇",
+      "summary": "在系列最終篇，Mark Allison 為 Android Things 應用程式加入氣壓量測功能。",
+      "url": "https://blog.stylingandroid.com/simple-things-part-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發技巧 #3：color/transparent 的陷阱",
+      "summary": "在 XML 中建立部分區域完全透明的漸層時，使用 @android:color/transparent 要格外小心。",
+      "url": "https://android.jlelse.eu/android-dev-tip-3-99da754151ad#.yumxseqqa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提高下載量的小技巧 🚀",
+      "summary": "為了持續改善應用程式商店最佳化（ASO），Novoda 團隊決定測試在 Play Store 的應用程式簡介中加入表情符號，看看能否提高下載量。",
+      "url": "https://www.novoda.com/blog/downloading-apps-is-emojinal-a-simple-hack-to-get-more-downloads/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 TDD 開發 UI 層",
+      "summary": "Donn Felker 示範如何將測試驅動開發（TDD）用於 UI 層。",
+      "url": "http://www.donnfelker.com/tdd-your-ui-layer/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "過度依賴 Espresso 測試：一種反模式",
+      "summary": "The Philosophical Hacker 擔心 Espresso 和 Espresso Recorder 會讓 Android 社群過度依賴 UI 測試，長期下來反而可能減少測試。",
+      "url": "https://www.philosophicalhacker.com/post/espresso-test-addiction/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "PSPDFKit：業界領先的 PDF 框架",
+      "summary": "輕鬆為 Android 應用程式加入 PDF 支援！由經驗豐富的團隊打造，提供高速檢視器、搜尋、註解和文件編輯功能，UI 可完全自訂，也容易整合。把 PDF 的細節交給我們，讓你專心為使用者提供最佳體驗。",
+      "url": "https://pspdfkit.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Scoop 正在尋找聰明、有創意又積極主動的夥伴！你須能適應步調快速的新創環境，並具備 1 年以上 Android 或行動開發的全職經驗。我們需要你一起透過共乘改善交通，薪資與福利優渥！",
+      "url": "https://jobs.lever.co/takescoop/64d80e73-9ebc-4a5a-b75a-9f954bcd9991",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "VSCO Android 工程師",
+      "summary": "我們正在招募 Android 工程師，擔任行動團隊的核心成員。隨著 Android 社群快速成長，我們需要積極主動的工程師參與多款 VSCO 產品的開發，並與其他團隊密切合作，設計並實作新功能。",
+      "url": "http://vsco.co/about/careers/android-engineer-oakland",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "我們致力於開發全球領先的行動銀行平台，正在尋找積極且經驗豐富的 Android 工程師。希望你重視產品品質與整潔的程式碼，並熟悉 Android UI 設計原則。",
+      "url": "https://goo.gl/eU2gRZ",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PreviewSeekBar",
+      "summary": "可顯示預覽內容的 SeekBar，效果如同 Google Play Movies 的進度列。",
+      "url": "https://github.com/rubensousa/PreviewSeekBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidTestingBox",
+      "summary": "用來試用各種測試工具的 Android 專案。",
+      "url": "https://roroche.github.io/AndroidTestingBox/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FunctionalRx2",
+      "summary": "FunctionalRx2 提供一組程式結構，讓 Java 與 Android 的函數式程式設計更簡單。",
+      "url": "https://github.com/pakoito/FunctionalRx2",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "gradle-completion",
+      "summary": "為 bash 和 zsh 提供 Gradle 指令的 Tab 鍵補全功能。",
+      "url": "https://github.com/eriwen/gradle-completion",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ObjectBox",
+      "summary": "速度極快的行動物件資料庫。",
+      "url": "https://github.com/greenrobot/ObjectBox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "superlightstack",
+      "summary": "輕量函式庫，可建立 View 堆疊來取代 Fragment 和 Activity，並支援轉場與狀態持久化。",
+      "url": "https://github.com/nextdimension/superlightstack",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PicassoFaceDetectionTransformation",
+      "summary": "供 Picasso 使用的 Android 影像轉換函式庫，可偵測人臉並以人臉為中心裁切圖片。",
+      "url": "https://github.com/aryarohit07/PicassoFaceDetectionTransformation",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cwac-netsecurity",
+      "summary": "此函式庫將 Android 7.0 的網路安全設定子系統移植到舊版 Android。",
+      "url": "https://github.com/commonsguy/cwac-netsecurity",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.3 Beta 3",
+      "summary": "Android Studio 2.3 Beta 3 修正了多個錯誤，並改善效能。",
+      "url": "http://tools.android.com/download/studio/builds/android-studio-2-3-beta-3",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "RxJava 2.0.5 發布",
+      "summary": "新版加入 ParallelFlowable API，讓 map、filter、concatMap、flatMap、collect、reduce 等部分運算子可平行執行。",
+      "url": "https://github.com/ReactiveX/RxJava/releases/tag/v2.0.5",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在一起，也能各不相同",
+      "summary": "Huyen 在倫敦訪問 Anastasia López，聊她在 Droidcon London 關於 Android 社群與多元性的演講，以及如何從日常小事改善社群文化，讓不同的人也能同行。",
+      "url": "https://www.youtube.com/watch?v=LM0I1bsB4eo&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "近訪 Jake Wharton",
+      "summary": "團隊與 Jake Wharton 聊他對 Kotlin 的興趣，以及 Square 導入 Kotlin 的過程。訪談也談到 Jake 偏愛的擴充函式與擴充屬性，以及 RxBinding 如何解析 Java 原始碼來產生兩者。",
+      "url": "http://talkingkotlin.com/extensions-with-jake-wharton/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 GDE Raveesh 談 UI/UX 開發",
+      "summary": "本集 Fragmented 團隊換個話題，邀請專精 UI/UX 的設計領域 GDE Raveesh Bhalla 對談。",
+      "url": "http://fragmentedpodcast.com/episodes/71/",
+      "sponsored": false
+    }
+  ]
+}

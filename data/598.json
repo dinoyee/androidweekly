@@ -1,0 +1,189 @@
+{
+  "number": 598,
+  "date": "2023-11-26",
+  "href": "/issues/issue-598",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "為假期的網路故障做好準備",
+      "summary": "Jesse Wilson 說明為什麼 API 應具備冪等性。",
+      "url": "https://publicobject.com/2023/11/20/idempotent-apis/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如果 Mystikal 為 Embrace 的 Bug Shake 寫首歌",
+      "summary": "搖一搖，問題馬上報／搖一搖，讓我瞧瞧你的 App 有什麼料！用 Embrace 免費的錯誤與當機回報服務，在上線前把 App 打磨好。Beta 測試者只要輕搖裝置就能回報問題，完整技術細節一目了然，自己瞧！",
+      "url": "https://embrace.io/product/bug-shake-reporting/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-11-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 手勢處理全攻略，第 2 篇",
+      "summary": "Radhika 深入介紹 Jetpack Compose 如何處理手勢。",
+      "url": "https://blog.canopas.com/gestures-in-jetpack-compose-all-you-need-to-know-part-2-61da0c2bab6f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你真的用過泛型嗎？認識 Kotlin 強大的型別系統",
+      "summary": "Nirbhay Pherwani 以實用又風趣的方式，帶你從基礎再進一步探索 Kotlin 泛型。",
+      "url": "https://levelup.gitconnected.com/have-you-truly-used-generics-understanding-kotlins-powerful-type-system-25bed1141a31",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 inline value class 是什麼？何時該用？",
+      "summary": "Alex Forrester 探討 Kotlin 的 inline value class。",
+      "url": "https://blog.kotlin-academy.com/what-are-inline-value-classes-in-kotlin-and-when-you-should-use-them-7e1ff4d666f0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "優雅處理 Kotlin 事件：重構實例",
+      "summary": "Sven Nähler 示範如何重構處理各種事件的 Kotlin 程式碼，同時改善效能與寫法，讓程式碼更精簡、更好維護，寫起來也更愉快。",
+      "url": "https://proandroiddev.com/elegant-event-handling-in-kotlin-a-refactoring-walkthrough-1289590c3925",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModel：把事件當成狀態是一種反模式",
+      "summary": "Nek.12 延伸討論一則留言，探討如何處理 ViewModel 發出的一次性事件。",
+      "url": "https://proandroiddev.com/viewmodel-events-as-state-are-an-antipattern-35ff4fbc6fb6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Emoji 出錯了！如何在 compileSDK < 34 時使用最新版 Compose",
+      "summary": "想用最新版 Compose，但 App 的 compileSdk 還沒跟上？Paul Blundell 示範如何避開編譯問題。",
+      "url": "https://blog.blundellapps.co.uk/emoji-error-using-the-latest-compose-with-compilesdk-34/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "天啊，又一個 Android 用的型別安全 Compose 導覽函式庫",
+      "summary": "FunkyMuse 介紹一個新的 Jetpack Compose 型別安全導覽函式庫。",
+      "url": "https://funkymuse.dev/posts/nav-type-safe/#until-next-time",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 反應式程式設計：StateFlow",
+      "summary": "Donovan LaDuke 在系列最後介紹的 Flow 型別是 StateFlow，它是 SharedFlow 的子型別。",
+      "url": "https://dladukedev.com/articles/021_kotlin_stateflows/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我參與 Women Developer Academy Europe 2023 的經驗",
+      "summary": "Eevis Panula 分享參與 Women Developer Academy Europe 計畫的經驗。",
+      "url": "https://eevis.codes/blog/2023-11-24/women-developer-academy-europe-2023-my-experience/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 在 Android TV 上使用 Material 元件",
+      "summary": "Joe Birch 介紹專為 Android TV App 設計的 Composable，並說明為什麼應優先選用這些元件，而非原有的版本。",
+      "url": "https://joebirch.co/android/material-components-for-android-tv-using-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 為什麼搖尾巴？它找到更聰明的迴圈寫法了！",
+      "summary": "Nirbhay Pherwani 以實際案例探討 Kotlin 尾端遞迴的用法。",
+      "url": "https://levelup.gitconnected.com/why-is-kotlins-tail-wagging-it-found-a-smarter-way-to-loop-around-2e72c69f885a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "成為 Koin Community Lead",
+      "summary": "Koin 開發團隊正在尋找熟悉且熱愛 Koin、願意推動其成長與普及的社群夥伴。想成為 Koin Community Lead，可以從這篇文章了解詳情。",
+      "url": "https://blog.cloud-inject.io/koin-champions-program",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。來這裡為你的 Android 開發課程刊登廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "foSho",
+      "summary": "Jetpack Compose 的型別安全導覽函式庫。",
+      "url": "https://github.com/FunkyMuse/foSho",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "assertk-lint",
+      "summary": "為 assertk 使用者提供的 Lint 檢查規則。",
+      "url": "https://github.com/jzbrooks/assertk-lint",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.9.21 發布",
+      "summary": "Kotlin 1.9.21 已推出！這次更新修正多項問題，包括回歸問題及 Kotlin Multiplatform 函式庫的問題，也讓 kapt 支援 JDK21。",
+      "url": "https://github.com/JetBrains/kotlin/releases/tag/v1.9.21",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Multiplatform 現況",
+      "summary": "Svetlana Isakova 和 Márton Braun 討論 KMP 的運作方式，以及如何在各類專案中善用它的彈性，充分發揮其效用。",
+      "url": "https://www.youtube.com/watch?v=bz4cQeaXmsI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何將 Android 專案遷移至 Kotlin Multiplatform（KMP）",
+      "summary": "Philipp Lackner 示範如何在 Android Studio 中將既有的原生 Android 專案遷移至 Kotlin Multiplatform，讓 App 也能在 iOS 上執行。",
+      "url": "https://www.youtube.com/watch?v=vb-Pt8SdfEE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用共用邏輯與原生 UI 開發 iOS 和 Android App",
+      "summary": "從設定開發環境、建立 Multiplatform Mobile 專案開始，逐步完成共用資料層與網路層的進階專案。",
+      "url": "https://www.youtube.com/watch?v=zE2LIAUisRI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Room 資料庫：交易！",
+      "summary": "Charfaoui Younes 示範如何簡化 Room 資料庫的交易操作。",
+      "url": "https://www.youtube.com/watch?v=ZRo2D05jeI0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "發布 App 竟然要湊齊 20 人？！Google Play 新政策太瘋狂了",
+      "summary": "Philipp Lackner 介紹 Google Play 新政策的內容，以及規模較小的開發團隊可能擔心的原因。",
+      "url": "https://www.youtube.com/watch?v=bzhmgkuR0dU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Demo Day 2023 重大消息",
+      "summary": "回顧 Firebase Demo Day 的六大消息，包括 Duet AI in Firebase、AI 驅動的 App 自動化測試，以及 Firebase Hosting 與 Project IDX 的整合等。",
+      "url": "https://www.youtube.com/watch?v=zFHp6uj3aJ0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 共用元素轉場動畫完整指南",
+      "summary": "學習如何在 Android 上用 Jetpack Compose 實作共用元素轉場動畫。",
+      "url": "https://www.youtube.com/watch?v=e_lioXeZV8o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Jake Wharton 探索 Molecule 及更多話題",
+      "summary": "想知道 Molecule 在 Jetpack Compose 中有什麼用？來聽 Jake Wharton 在最新訪談中的分享！",
+      "url": "https://www.youtube.com/watch?v=O70beCWbSCY",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "number": 79,
+  "date": "2013-11-30",
+  "href": "/issues/issue-79",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "舊版 WebView 與採用 Chromium 的 WebView 效能比較",
+      "summary": "從 Android 4.4 起，WebView 改用 Chromium 取代原有的算繪引擎。Tim Roes 進行大規模效能測試，並分享測試結果。",
+      "url": "https://www.timroes.de/2013/11/23/old-webview-vs-chromium-webview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上使用 RxJava",
+      "summary": "RxJava 是 Netflix 開發的 Reactive Extensions 的 Java 實作。這篇教學帶你入門 Android 上的反應式程式設計。",
+      "url": "http://howrobotswork.wordpress.com/2013/10/28/using-rxjava-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NotificationListenerService 與 KitKat",
+      "summary": "Android 4.4（API 19）為 NotificationListenerService 新增多項功能，讓開發者取得更多通知資訊。",
+      "url": "http://gmariotti.blogspot.de/2013/11/notificationlistenerservice-and-kitkat.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "轉場動畫：第 3 篇",
+      "summary": "Mark Allison 延續系列文章，探討動畫的各種使用情境，以及不同轉場效果的用法。",
+      "url": "http://blog.stylingandroid.com/archives/2168",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 屬性動畫入門",
+      "summary": "屬性動畫幾乎能讓任何物件動起來，既不受預設動畫類型限制，也不限物件類型。",
+      "url": "http://cogitolearning.co.uk/?p=1290",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 ProgressBar 動畫更流暢",
+      "summary": "Antoine Merle 示範如何重現 GMail 應用程式中那種動畫流暢、不顯示完成比例的水平進度列。",
+      "url": "http://antoine-merle.com/blog/2013/11/12/make-your-progressbar-more-smooth/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發技巧：發揮 Drawable 的威力",
+      "summary": "Flavien Laurent 分享一個善用 Drawable 的小技巧。",
+      "url": "https://plus.google.com/+FlavienLaurent/posts/a9YPAyeyXd4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 效能調校",
+      "summary": "Venmo 推出應用程式後，著手讓操作體驗更流暢。團隊找出幾個需要個別調校的關鍵環節，並分享各自的改善做法。",
+      "url": "http://blog.venmo.com/hf2t3h4x98p5e13z82pl8j66ngcmry/performance-tuning-on-android",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "用 Photoshop 指令碼匯出 Android 素材",
+      "summary": "從 Photoshop 匯出素材往往很費時，這支小指令碼可自動完成這項繁瑣工作。",
+      "url": "http://www.uncorkedstudios.com/blog/export-to-android-photoshop-script",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "SFX Entertainment 與 Arc90 徵 Android 開發者",
+      "summary": "SFX Entertainment 與 Arc90 誠徵 Android 開發者，一起設計並打造全新的音樂平台。你也有機會參與 iOS、網站、設計、Clojure 服務與資料科學等工作。工作地點為紐約，歡迎遠端工作。請來信 brianb@arc90.com。",
+      "url": "http://arc90.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Eventbrite 徵資深 Android 行動工程師",
+      "summary": "我們正在打造改變龐大產業的平台與工具，誠徵行動工程師加入團隊，開發創新的 Android 應用程式。熟悉用戶端 Java 與 Android SDK，且有紮實經驗嗎？歡迎聊聊。工作地點為美國加州舊金山。",
+      "url": "https://hire.jobvite.com/j?cj=okioXfwH&s=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Butterknife 4.0 已推出",
+      "summary": "Jake Wharton 的 View 注入框架推出 4.0 版，新增多項功能。",
+      "url": "https://plus.google.com/+JakeWharton/posts/4huk8jHnBJ5",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android 範例專案 Movies",
+      "summary": "Daniel Lew 釋出了他與設計師 Chris Arvin 近期為 DroidCon UK 2013 演講合作開發的範例應用程式。",
+      "url": "http://daniel-codes.blogspot.com/2013/11/sample-android-project-movies.html",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SmoothProgressBar",
+      "summary": "這個輕量的 Android 函式庫提供可自訂的水平 ProgressBar，適合用流暢動畫呈現進度未定的作業。",
+      "url": "https://github.com/castorflex/SmoothProgressBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Media Chooser",
+      "summary": "這個函式庫可瀏覽並選取儲存裝置中的影片與圖片。",
+      "url": "https://github.com/learnNcode/MediaChooser",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 如何為 Android 4.4 KitKat 瘦身",
+      "summary": "讓 Android 運作流暢的目標達成後，Google 轉而著手降低 Android 的記憶體用量，同時保留高階功能。這項計畫名為「Project Svelte」，成果已隨最新版 Android 4.4 KitKat 推出。",
+      "url": "http://readwrite.com/2013/11/25/how-google-shrunk-android-for-version-44-kitkat",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Screenshot Cleaner",
+      "summary": "Waza_be 正在開發一款能直接在裝置上清理螢幕截圖狀態列的應用程式，讓截圖更整潔，方便上架 Play 商店或用於其他用途。",
+      "url": "https://plus.google.com/108315424589085456181/posts/SVdUhJ1uWEc",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "裝置外框產生器 Android 版",
+      "summary": "這款 Android 應用程式移植自 Roman Nurik 的裝置外框產生器網頁版，並附上原始碼。",
+      "url": "http://f2prateek.com/android-device-frame-generator/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "AnDevCon San Francisco 2013：Google 主題演講",
+      "summary": "Reto Meier 回顧 Android 問世後短短幾年間智慧型手機領域的變化，探討設計、效率與創新為何日益重要，以及使用者如今如何期待應用程式帶來配得上漂亮新裝置的驚豔體驗。",
+      "url": "https://www.youtube.com/watch?v=oVAfV3k2jyM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "專訪：Android 4.4 KitKat 的新功能",
+      "summary": "Romain Guy 與 Chet Haase 在 Devoxx 接受訪問，暢談 Android 4.4 KitKat 最值得關注的新功能。",
+      "url": "https://www.youtube.com/watch?v=WpF2v9zlKuY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "專訪：Android 上的影像處理",
+      "summary": "Nicolas Roard 是 Android KitKat Gallery 的開發工程師之一。他在 Devoxx 接受訪問，談論影像處理。",
+      "url": "https://www.youtube.com/watch?v=c8-0Z6nvJW0",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "number": 561,
+  "date": "2023-03-12",
+  "href": "/issues/issue-561",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 14 Developer Preview 2 隨筆",
+      "summary": "Mark Murphy 翻閱 API 差異報告、功能概覽，連發布公告也仔細看過，帶你一探 DP2 有哪些新變化。",
+      "url": "https://commonsware.com/blog/2023/03/11/random-musings-android-14-dp2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式安全標準的興起",
+      "summary": "參加 3 月 21 日的線上研討會，了解如何運用自動化提升行動應用程式安全測試（MAST）的效率，並持續以一致的方式檢查是否符合 OWASP MASVS。",
+      "url": "https://www.guardsquare.com/webinar/the-rise-of-mobile-app-security-standards?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=marchwebinar2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 建立自訂主題",
+      "summary": "本文示範自訂主題的一種實作方式，這是開發新應用程式時相當重要的一步。",
+      "url": "https://lunabee-studio-dev.medium.com/create-a-custom-theme-with-jetpack-compose-3720fc18e01",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你可能錯過的 Android 開發小知識",
+      "summary": "Ed Holloway-George 分享幾則簡短具體的小知識，這些經驗幫助他成為更出色的 Android 開發者。",
+      "url": "https://www.spght.dev/articles/04-03-2023/android-tidbit-cookbook",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆實作 Android 應用程式內訂閱",
+      "summary": "RevenueCat 提供後端服務，並封裝 Apple 的 StoreKit 與 Google Play Billing，讓你輕鬆實作及管理應用程式內購買與訂閱。幾分鐘即可完成整合，歡迎免費試用。",
+      "url": "https://www.revenuecat.com?utm_source=android_weekly&utm_medium=paid&utm_campaign=feb_2023https://www.revenuecat.com?utm_source=android_weekly&utm_medium=paid&utm_campaign=mar_2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 SDKExtensions 擴充 Android SDK",
+      "summary": "Nav Singh 介紹新框架 SDKExtensions，讓舊版 Android 也能使用新 API，開發更有彈性。",
+      "url": "https://proandroiddev.com/extending-the-android-sdk-sdkextensions-429ef9cca743",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sampling Profiler 與一次異常的應用程式效能分析經驗",
+      "summary": "Akash Khunt 分享一次效能問題誤報的經驗：他花了好幾天除錯、追查根本原因，結果白忙一場。",
+      "url": "https://proandroiddev.com/sampling-profiler-rogue-case-of-app-profiling-54baf646611b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 打造復古資訊看板",
+      "summary": "Francesc Vilariño 示範如何製作老式資訊看板，為應用程式增添特色。",
+      "url": "https://www.francescvilarino.com/ticker-board-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自動更新 Compose 專案的相依套件",
+      "summary": "Jose Alcérreca 示範如何用 Renovate 自動更新應用程式程式碼儲存庫中的相依套件版本。",
+      "url": "https://medium.com/androiddevelopers/automating-dependency-updates-in-a-compose-project-168ef5e89ac5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android TV 的 Jetpack Compose：Carousel",
+      "summary": "Joe Birch 深入探討 Composable，了解如何用它們打造 Android TV 應用程式。",
+      "url": "https://medium.com/google-developer-experts/exploring-jetpack-compose-for-android-tv-carousel-b44df09f842f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中為 Google Maps 加入動畫",
+      "summary": "Sinasamaki 示範如何在地圖上加一層 Compose，透過地圖投影疊加任意 Composable。",
+      "url": "https://www.composables.co/blog/animate-maps-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼 Kotlin Multiplatform Mobile 是最佳行動混合開發技術",
+      "summary": "Miguel 分享在實務專案中使用 KMM 開發應用程式 6 個月的經驗。",
+      "url": "https://molidevwrites.com/kotlin-multiplatform-mobile-kmm-and-why-is-the-best-mobile-hybrid-technology/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "醒目標示：Android 14 為 TextView 加入文字標示功能",
+      "summary": "Thomas Künneth 探討 Android 14 將為 TextView 及其子類別新增哪些方法，讓開發者設定及查詢醒目標示。",
+      "url": "https://dev.to/tkuenneth/spot-on-android-14-adds-highlights-to-textviews-5gko",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報與社群媒體接觸全球超過 80k 名 Android 開發者。如果你的產品或服務能幫上 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Shantell Sans 的故事",
+      "summary": "一位藝術家如何設計出涵蓋拉丁字母與西里爾字母的字體。",
+      "url": "https://material.io/blog/shantell-martin-variable-font",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Readex Pro 的設計",
+      "summary": "探索阿拉伯文字體的辨識度極限。",
+      "url": "https://material.io/blog/readex-pro-legibility-arabic-type-design",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Planning Center 行動應用程式開發者（加州卡爾斯巴德，遠端）",
+      "summary": "我們開發工具，協助教會整理資訊、協調活動、與團隊溝通並聯繫會眾。團隊採全遠端工作，使用 GitHub、Slack、Notion 和 Zoom 等工具，重視非同步工作與團隊協作。覺得適合你嗎？歡迎加入！",
+      "url": "https://apply.workable.com/pco/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "macige",
+      "summary": "行動應用程式持續整合工作流程產生器。",
+      "url": "https://github.com/tramlinehq/macige",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cryptography-kotlin",
+      "summary": "型別安全的 Kotlin 跨平台密碼學函式庫。",
+      "url": "https://github.com/whyoleg/cryptography-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google I/O 2023 來了，一起參加吧！",
+      "summary": "Google I/O 回來了，邀請你在 5 月 10 日線上參加！",
+      "url": "https://android-developers.googleblog.com/2023/03/lets-go-its-google-io-2023.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 14 開發人員預覽版 2",
+      "summary": "Google 發布 Android 14 第 2 個開發者預覽版，進一步改善隱私、安全性、效能、開發效率與使用者自訂功能等面向。",
+      "url": "https://android-developers.googleblog.com/2023/03/android-14-developer-preview-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "掌握大螢幕與摺疊裝置的最新動態",
+      "summary": "回顧最新一集 #TheAndroidShow 及你與 Android 開發社群的對談，本集由 Rebecca Gutteridge 和 Madona Wambua 主持。",
+      "url": "https://android-developers.googleblog.com/2023/03/the-android-show-blog.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android A/B 測試",
+      "summary": "Ivan Morgillo、Sebastiano Poggi 與來自 Google 的來賓 Marina Coelho 一起探索 Firebase Remote Config，設定功能開關與 A/B 測試。",
+      "url": "https://www.youtube.com/watch?v=siqr_G98HpU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 基礎：從集合取出單一元素，第 5 篇",
+      "summary": "在 Kotlin Basics Course 集合系列第 5 篇中，Stavro Xhardha 示範如何從集合取出單一元素。",
+      "url": "https://www.youtube.com/watch?v=QjdubXWdpZI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TOA：遷移至 kotlin.Result",
+      "summary": "Adam McNeilly 示範如何將自行撰寫的 Result 類別換成標準函式庫的 kotlin.Result。",
+      "url": "https://www.youtube.com/watch?v=rjOABsFvOXY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 Android 全新的 Photo Picker API",
+      "summary": "Charfaoui Younes 介紹 Android 的新 Photo Picker API，說明它如何簡化應用程式中的相片選取流程。",
+      "url": "https://www.youtube.com/watch?v=1yjsmMzTUuc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "深入了解 Android Studio 的 App Quality Insights",
+      "summary": "Rebecca Gutteridge 與 Meetup 工程副總裁暨 Google Developer Expert Annyce Davis，一同回顧應用程式當機管理方式的演進。",
+      "url": "https://www.youtube.com/watch?v=qEbLIz6OTUU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#TheAndroidShow：掌握 MWC 摺疊裝置最新動態，開始動手開發！",
+      "summary": "Google Developer Expert Madona Wambua 與 Tecno、OPPO 和 HONOR 的專家聊各家的全新裝置，探索摺疊裝置的最新技術。",
+      "url": "https://www.youtube.com/watch?v=5XilhUqYsu4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 Android 開發者社群",
+      "summary": "認識幾位活躍於 Android 開發者社群的 Google Developer Experts！",
+      "url": "https://www.youtube.com/watch?v=9lqFzyPbHDo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何透過 Bluetooth 傳輸資料",
+      "summary": "在 Bluetooth 聊天應用程式系列的這一集中，Philipp Lackner 示範如何透過 Bluetooth 與另一部 Android 裝置交換資料。",
+      "url": "https://www.youtube.com/watch?v=8ypJkxU4FCw",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "我們跟著數千名 Android 開發者加入了 Android 開發社群的 Mastodon 伺服器。如果你也在 Mastodon，來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "number": 689,
+  "date": "2025-08-24",
+  "href": "/issues/issue-689",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Firebase 指出應用程式變慢，Kotzilla 找出原因",
+      "summary": "參加 Arnaud Giuliani 與 Miguel 的線上研討會，了解 Kotzilla Platform 如何成為現代 Kotlin 應用程式的 Firebase Performance Monitoring 替代方案。現場示範將找出 Firebase 遺漏的阻塞呼叫、依賴項目造成的延遲與執行緒問題，並完整介紹 Koin 應用程式的除錯流程與監控設定。",
+      "url": "https://eu1.hubs.ly/H0md4mq0",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google 如何改變 Android 的更新方式",
+      "summary": "Kirill Rozov 說明 Project Mainline 如何運用 APK、APEX 與 SDK Extensions，透過 Google Play 提供模組化 Android 更新，減少對裝置製造商的依賴。",
+      "url": "https://proandroiddev.com/project-mainline-31151e235d7a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Unstyled：補上 Compose UI 的設計系統層",
+      "summary": "Alex Styl 介紹以 Foundation 為基礎的 Compose Unstyled API。它提供不帶預設樣式的無障礙元件與主題設定功能，簡化跨平台設計系統的開發。",
+      "url": "https://composables.com/blog/introducing-compose-unstyled",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2025 行動應用程式發布管理現況",
+      "summary": "Runway 最新報告指出，單靠自動化仍無法解決行動應用程式發布的核心問題。即使大力投入自動化，團隊每次發布仍要花 6–10 小時處理人工雜務與協調工作，和自動化程度較低的團隊差不多！閱讀完整報告 →",
+      "url": "https://www.runway.team/whitepapers/2025-state-of-mobile-release-management-report?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=aug-17-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 應用程式的架構演進",
+      "summary": "Zsolt Bertalan 提出「超級分層」（super layers）架構模式，從個別功能、功能群組、共用元件與應用程式基礎層組織程式碼，管理持續擴大的 Android 應用程式。",
+      "url": "https://herrbert74.github.io/posts/architectural-evolution-of-an-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "依賴注入搭配依賴反轉，讓程式碼更穩健、更易測試",
+      "summary": "Ignacio Carrión 說明如何結合依賴反轉與依賴注入，在外部建立並組合物件，再透過抽象介面降低 Kotlin 程式碼的耦合度，讓測試更容易。",
+      "url": "https://carrion.dev/en/posts/dependency-injection-benefits/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Claude 能產生無障礙應用程式嗎？",
+      "summary": "Eevis Panula 發現，Claude 產生的應用程式外觀精緻，無障礙設計卻有缺陷，包括多餘的語意標記、憑空指定的元件角色、缺少分組，以及導覽列問題。",
+      "url": "https://eevis.codes/blog/2025-08-22/does-claude-generate-accessible-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-unstyled",
+      "summary": "補上 Compose UI 缺少的設計系統層。",
+      "url": "https://github.com/composablehorizons/compose-unstyled/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "透過裝置端 ML Kit GenAI APIs 使用最新版 Gemini Nano",
+      "summary": "Google 推出可透過 ML Kit GenAI APIs 使用的 Gemini Nano，為 Pixel 10 系列提供高效率的裝置端 AI 功能，並透過評估與 LoRA 配接器確保品質。",
+      "url": "https://android-developers.googleblog.com/2025/08/the-latest-gemini-nano-with-on-device-ml-kit-genai-apis.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 後端開發：KotlinConf 2025 最新動態",
+      "summary": "JetBrains 介紹 Kotlin 後端開發的進展，包括 Spring 整合、Ktor 改進、Exposed 1.0 beta，以及 Koog、Mellum、Junie 等 AI 工具。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/08/kotlin-on-the-backend-what-s-new-from-kotlinconf-2025/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 改為每月發布，加快開發步調",
+      "summary": "Android Studio 將改為每月發布穩定版，發布頻率加倍，在維持品質的同時，更快推出新功能、重要修正與創新成果。",
+      "url": "https://android-developers.googleblog.com/2025/08/accelerating-development-with-monthly-releases-android-studio-2x-more-than-before.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 16 QPR2 Beta 1 登場",
+      "summary": "Android 16 QPR2 Beta 1 引入 SDK 次要版本，加快 API 演進。使用者可強制反轉色彩套用深色主題，應用程式圖示也能自動配合主題。開發工具則新增顯示器拓撲、Linux 終端機的 GUI 支援等功能。",
+      "url": "https://android-developers.googleblog.com/2025/08/android-16-qpr2-beta-1-is-here.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google TV 與 Android TV 的 64 位元應用程式相容性",
+      "summary": "自 2026 年 8 月 1 日起，針對 Google TV 和 Android TV 且含有原生程式碼的應用程式，除了既有的 32 位元程式碼，也必須提供 64 位元（arm64）二進位檔，並符合記憶體分頁大小要求，以提升效能並因應未來需求。",
+      "url": "https://android-developers.googleblog.com/2025/08/64-bit-app-compatibility-for-google-tv-android-tv.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Firebase AI Logic 產生影像",
+      "summary": "Marina 分享如何使用 Gemini 與 Imagen 模型，為用戶端應用程式打造吸睛的視覺素材。",
+      "url": "https://www.youtube.com/watch?v=UznJQ2l7PaA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 的 Autofill",
+      "summary": "主持人 Tor 與 Chet 邀請 Compose 團隊的軟體工程師 Melba 和 Ralston，一起聊聊 Compose 的 Autofill 自動填入功能。",
+      "url": "https://www.youtube.com/watch?v=Tb6bGiha6xg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "🔥 用 Kotlin 與 TDD 打造即時聊天應用程式（第 1 集）",
+      "summary": "kt whisperer 從零開始架設 Ktor 伺服器與 Android 用戶端，踏出開發即時聊天應用程式的第一步。",
+      "url": "https://www.youtube.com/watch?v=_eytmT4bcvc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 自訂設計系統：我的實務心得",
+      "summary": "Philipp Lackner 分享在 Compose 中建立自有設計系統時，最值得留意的實務重點。",
+      "url": "https://www.youtube.com/watch?v=4wTq3mbaYic",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Compose 中使用 Android Views，也在 Android Views 中使用 Compose 函式",
+      "summary": "Jov Mit 示範如何搭配使用 Android Views 與 Compose 函式。",
+      "url": "https://www.youtube.com/watch?v=l4ME8YYWG30",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 2.2 的巢狀型別別名",
+      "summary": "Kotlin 2.2 擴充型別別名的用法，現在也支援巢狀型別別名。",
+      "url": "https://www.youtube.com/watch?v=1W6d45IOwWk",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "開堆高機也要先受訓",
+      "summary": "Zac Sweers 提醒，要求初階開發者用 AI 產生正式環境的程式碼，會剝奪他們的學習機會，妨礙長期成長。",
+      "url": "https://www.zacsweers.dev/forklifts-require-training/",
+      "sponsored": false
+    }
+  ]
+}

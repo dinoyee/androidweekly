@@ -1,0 +1,217 @@
+{
+  "number": 324,
+  "date": "2018-08-26",
+  "href": "/issues/issue-324",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "ARCore Sceneform SDK 入門",
+      "summary": "Dario Coletto 示範如何搭配 ARCore 與 Sceneform，開發 Android 擴增實境應用程式。",
+      "url": "https://www.raywenderlich.com/5485-arcore-sceneform-sdk-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發新手的實習心得",
+      "summary": "Barbara Arango 結束了在 Udacity 的充實實習生活。她分享了實習期間參與的工作。",
+      "url": "https://engineering.udacity.com/reflections-from-an-android-dev-newbie-5576d168c703",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Square 硬體在應用程式中收款",
+      "summary": "透過 Square Reader SDK，讓你的應用程式搭配 Square 硬體，快速打造符合 EMV 與 PCI 規範的現場收款方案。",
+      "url": "https://docs.connect.squareup.com/payments/readersdk/quickstart",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android App Bundle",
+      "summary": "Joe Birch 深入介紹 Android App Bundle 是什麼、如何運作，以及如何讓自己的應用程式支援這種格式。",
+      "url": "https://medium.com/@hitherejoe/exploring-the-android-app-bundle-ca16846fa3d7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用數據為應用程式做出更好的決策",
+      "summary": "好的商業決策來自可靠的數據與洞察。瞭解 Google Play Console 和 Firebase 的最新功能，掌握應用程式使用者在各個階段的情況。",
+      "url": "https://medium.com/googleplaydev/better-stats-for-better-decisions-3661717b4f2d",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為不同 product flavor 搭配不同的 google-services.json",
+      "summary": "Danish Amjad 示範如何在有多種 product flavor 的專案中設定 google-services.json。",
+      "url": "https://android.jlelse.eu/how-to-use-different-google-services-json-file-with-multiple-product-flavors-android-7853d98dd6c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式的錯誤和閃退總是修得不夠快？",
+      "summary": "HeadSpin 讓你查看閃退與 UI 錯誤發生時的用戶端、用戶端與伺服器間的通訊、網路及 UI 指標。追蹤導致閃退的使用者操作流程，輕鬆重現錯誤，更快修正根本問題。點此瞭解更多。",
+      "url": "https://headspin.io/products?utm_campaign=us-betacampaign-18&utm_medium=email&utm_source=androidweekly&utm_content=beta&utm_size=1x1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Firebase In-App Messaging",
+      "summary": "Firebase 本週推出新產品 In-App Messaging，可在應用程式內提示使用者分享應用程式、購買商品等。Kaan Mamikoglu 示範如何導入這項功能。",
+      "url": "https://medium.com/@iamkaan/exploring-firebase-in-app-messaging-2d8c13dd3ed8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓活動議程動起來",
+      "summary": "Google 開發團隊在 I/O 應用程式中加入多種動畫，大幅改善使用體驗。Nick Butcher 挑出幾個例子，分享有趣的實作細節。",
+      "url": "https://medium.com/androiddevelopers/animating-on-a-schedule-8a90d812ae4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Summit 2018 回顧",
+      "summary": "Eric Fung 分享他在美國華盛頓特區近郊、維吉尼亞州 Tysons Corner 參加 Android Summit 並擔任講者的經驗。",
+      "url": "https://code.gnufmuffin.com/android-summit-2018-recap/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Summit 2018 活動回顧",
+      "summary": "今年的 Android Summit 於 2018 年 8 月 16 日星期四舉行，活動內容豐富。Vineeth Chohan 分享他的與會心得。",
+      "url": "https://medium.com/@vineeth.chohan/android-summit-2018-recap-dc099c1445d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google I/O 2018 應用程式的架構與測試",
+      "summary": "今年 Google 開發團隊有機會從零打造 I/O 應用程式，重新選擇工具並思考整體架構。Jose Alcérreca 分享團隊採取的做法。",
+      "url": "https://medium.com/androiddevelopers/google-i-o-2018-app-architecture-and-testing-f546e37fc7eb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "忘了 RxJava 吧：非同步工作交給 Kotlin Coroutines（第 1/2 篇）",
+      "summary": "RxJava 是功能強大的事件處理函式庫，設計目的並非管理非同步工作。Vladimir Ivanov 說明如何改用 Kotlin Coroutines 處理這類工作。",
+      "url": "https://proandroiddev.com/forget-rxjava-kotlin-coroutines-are-all-you-need-part-1-2-4f62ecc4f99b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "接下來看什麼？用無障礙服務輕鬆看 Netflix",
+      "summary": "Ataul Munim 分享他如何運用 Android 的 Accessibility Services 開發 Skipper，讓你在 Netflix 跳出「你還在看嗎？」時也能放鬆繼續看。",
+      "url": "https://proandroiddev.com/whats-next-watching-netflix-with-help-from-accessibility-services-c01d2a4558b4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼收到的 requestCode 跟送出的不同？",
+      "summary": "Victoria Gonda 申請相機權限，並在 onRequestPermissionsResult() 處理結果，卻發現收到的 requestCode 和當初送出的不同。",
+      "url": "https://medium.com/victoriagonda/why-am-i-getting-a-different-request-code-back-51387289652c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation 探險記（第 1 篇）",
+      "summary": "Mark Allison 分享使用 Jetpack Navigation 架構元件時遇到的問題，以及他如何一一解決。",
+      "url": "https://blog.stylingandroid.com/adventures-in-navigation-land-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "如何在設計系統中整理圖示",
+      "summary": "設計系統為應用程式的各種介面元件提供單一依據，讓沿用這套系統的設計檔更容易管理與維護，也因此迅速成為 UI 設計的重要一環。Chris Basha 分享 Novoda 的做法。",
+      "url": "https://blog.novoda.com/organising-icons-in-design-systems/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "行動應用程式開發研究助理",
+      "summary": "Zurich University of Applied Sciences 的 Mobile Services and Usability Lab 正在招募 Android 開發者。你將為研究與業界開發應用程式，涵蓋擴增實境、影像處理、語音辨識及深度學習。",
+      "url": "https://www.zhaw.ch/en/jobs/vacant-positions/job-details/job/detail/ESHU5427.3/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "Snap Inc 正在招募各職級的 Android 工程師！加入工程團隊後，你將參與設計與開發每天有數百萬名 Snapchat 使用者使用的功能，扮演關鍵角色。",
+      "url": "https://grnh.se/1fade58d1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "domic",
+      "summary": "Domic 為 Android UI 層提供抽象介面，以反應式方式對應實際的 Android DOM。",
+      "url": "https://github.com/lyft/domic",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "stylist",
+      "summary": "Stylist 是一款 Gradle 外掛程式，可自動產生一組基礎 Android XML 佈景主題。",
+      "url": "https://github.com/uber/stylist",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxBiometric",
+      "summary": "為 Android 的 Biometric Prompt（指紋掃描器）提供 RxJava 與 RxKotlin 繫結。這項 API 自 Android 9 Pie（API Level 28+）加入。",
+      "url": "https://github.com/pwittchen/RxBiometric",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "簡化即時遊戲的開發流程",
+      "summary": "Google Play Instant 讓使用者無須完整安裝，就能以原生方式體驗遊戲或應用程式。Google 現已取消必須提供網址的要求，讓即時遊戲與應用程式更容易開發。",
+      "url": "https://android-developers.googleblog.com/2018/08/streamlining-developer-experience-for.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 版本更新",
+      "summary": "Android Studio 3.2 Release Candidate 2（RC2）現已在 Beta 管道推出。",
+      "url": "https://androidstudio.googleblog.com/2018/08/android-studio-32-rc-2-now-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "自訂 Google Assistant 的範例 Actions",
+      "summary": "Leon Nicholls 介紹新推出的範例 Actions。這些範例提供最快、最簡單的入門方式，讓你為 Google Assistant 建立 Action，並進一步認識 Actions on Google 平台的強大功能。",
+      "url": "https://medium.com/google-developers/customizing-sample-actions-for-the-google-assistant-43881f5bfe3b",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play Console 獨家新增自然流量分析",
+      "summary": "Google 更新了 Play Console 的使用者取得報表，讓你看出使用者在 Play 商店透過哪些操作發現你的應用程式。這些資料有助於改善應用程式商店最佳化（ASO）與新使用者引導體驗。",
+      "url": "https://android-developers.googleblog.com/2018/08/new-organic-acquisition-insights-now.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "GitHub 入門",
+      "summary": "Nate Ebel 帶你建立帳號與第一個版本庫，直接在 GitHub 新增檔案，再將版本庫複製到本機開發環境，並把變更推送回 GitHub。",
+      "url": "https://www.youtube.com/watch?v=YxTrIlY4TR4&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Britt Barak",
+      "summary": "趁 Britt Barak 前來參加 Chicago Roboto，Huyen 和她聊起在特拉維夫共同創辦與經營 Women Techmakers Israel 的經驗，以及如何組成好團隊、挑選主題並保持動力。",
+      "url": "https://www.youtube.com/watch?v=xp41KWwhtz0",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Android Dev Summit 將於 11 月 7–8 日舉行",
+      "summary": "Android Dev Summit 已開放報名，11 月 7–8 日將有為期 2 天的新消息發表與深入技術分享。請到剛上線的大會網站申請邀請。",
+      "url": "https://developer.android.com/dev-summit/",
+      "sponsored": false
+    }
+  ]
+}

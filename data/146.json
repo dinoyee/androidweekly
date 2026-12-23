@@ -1,0 +1,154 @@
+{
+  "number": 146,
+  "date": "2015-03-29",
+  "href": "/issues/issue-146",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Yahnac：用 RxJava 串接 Firebase 與 Content Providers",
+      "summary": "David Gonzalez 釋出一款新的開源 Hacker News 用戶端，展示 Material Design、RxJava 與 Firebase 的實際應用。",
+      "url": "http://www.malmstein.com/blog/2015/03/28/introducing-yahnac-where-rxjava-meets-content-providers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遊戲效能：版面配置限定詞",
+      "summary": "本文分享 OpenGL Shading Language（GLSL）的使用技巧，幫你提升遊戲效能、簡化開發流程。",
+      "url": "http://android-developers.blogspot.com/2015/03/today-we-want-to-share-some-best.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "只在 Android 偵錯版啟用 Stetho",
+      "summary": "Facebook 最近推出 Stetho，讓你透過 Chrome 開發人員工具檢查 Android 應用程式。這篇短文示範如何只在偵錯版啟用它。",
+      "url": "http://littlerobots.nl/blog/stetho-for-android-debug-builds-only/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自訂色彩 Span",
+      "summary": "Mark Allison 示範如何自行實作 Span，以及如何輕鬆套用這些自訂 Span。",
+      "url": "https://blog.stylingandroid.com/custom-colour-spans/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Lollipop 使用 JobScheduler API",
+      "summary": "本教學示範如何使用 Android Lollipop 提供的 JobScheduler API，建立在特定條件滿足時於背景執行的工作。",
+      "url": "http://code.tutsplus.com/tutorials/using-the-jobscheduler-api-on-android-lollipop--cms-23562",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式分析清單：該衡量什麼、觀察什麼",
+      "summary": "收集使用情形與錯誤資料，有助於了解使用者，以及他們在哪裡遇到困難，讓你能專注排除障礙，更貼近使用者需求。",
+      "url": "http://cogitas.net/blog/2015/03/27/the-analytics-checklist-what-to-measure-and-look-for/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android MVC/MVP 中的 M：Model",
+      "summary": "對於 Model-View-Presenter 或 Model-View-Controller 模式中的 Model 應扮演什麼角色，本文提出另一種看法。",
+      "url": "https://medium.com/@artem_zin/m-model-from-mvc-mvp-in-android-flow-and-mortar-bd1e50c45395",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Android Wear API 製作錶面，第 2 篇",
+      "summary": "Andrei Catinean 在第 2 篇示範如何在 Android Wear 手機應用程式中加入錶面設定面板。",
+      "url": "http://catinean.com/2015/03/28/creating-a-watch-face-with-android-wear-api-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 效能案例研究後續篇",
+      "summary": "Romain Guy 延續先前的案例研究，深入探討如何改善 Android UI 算繪效能。",
+      "url": "http://www.curious-creature.com/2015/03/25/android-performance-case-study-follow-up/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play Android Publisher Plugin for Jenkins",
+      "summary": "Christopher Orr 去年低調推出這款 Jenkins 外掛程式，可透過 Play 商店 API 發布應用程式。",
+      "url": "https://wiki.jenkins-ci.org/display/JENKINS/Google+Play+Android+Publisher+Plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Android 應用程式免費測試與最佳化",
+      "summary": "為採用 Intel 處理器的 Android 裝置開發應用程式？免費測試服務能幫你測試應用程式，讓效能發揮到最好。點選查看詳情。",
+      "url": "https://software.intel.com/en-us/android/app-testing?utm_source=Android+Weekly&utm_medium=Banner+Ad&utm_campaign=Android+ASMO+Q2-15+Android+Weekly&utm_content=General+Developers+sponsored+post",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "給初學者的視覺設計指南",
+      "summary": "作者以行動 UX 設計師的實務經驗為例，介紹良好視覺設計的基本原則。",
+      "url": "http://www.willowtreeapps.com/blog/a-beginners-guide-to-great-visual-design-of-mobile-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 講師",
+      "summary": "Treehouse 是一家教育科技公司。加入 Treehouse 的教學團隊，為世界各地的學生製作一流的影音教材。",
+      "url": "https://teamtreehouse.com/jobs/at-treehouse-ebed6e78-fc74-40f2-aad2-aee0fb682613",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "PopJam 資深 Android 工程師",
+      "summary": "Mind Candy 正在尋找優秀的 Android 工程師，一起打造全球最有趣的兒童社群應用程式 PopJam！你將帶領 Android 團隊，與設計師和高階主管密切合作，打造讓孩子創作、交流的應用程式。",
+      "url": "https://hire.jobvite.com/j?cj=obFI0fwi&s=Android_Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "初階 Android 開發人員（不限性別）",
+      "summary": "如果你熱愛開發、關心技術進展，我們想認識你。加入我們位於德國 Düsseldorf 的團隊，挑戰有趣的任務，每天學習新事物，發揮所長。",
+      "url": "http://www.appcom-interactive.de/karriere/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Storehouse Android 工程師",
+      "summary": "Storehouse 正在尋找思路敏捷、富有創意的工程師，從零開展 Android 開發。你將為專案奠定基礎，決定應用程式的核心運作方式。在這個小團隊裡，你將直接參與塑造公司、產品與團隊文化。",
+      "url": "https://www.storehouse.co/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Bandhook-Kotlin",
+      "summary": "這個專案展示如何完全使用 Kotlin 撰寫一個至少在架構上相當複雜的專案。",
+      "url": "https://github.com/antoniolg/Bandhook-Kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AirMapView",
+      "summary": "AirMapView 是一個 View 抽象層，讓有無 Google Play Services 的裝置都能使用互動式地圖。它可支援多種原生地圖服務，包括 Google Maps V2，也即將支援 Amazon Maps V2。",
+      "url": "https://github.com/airbnb/AirMapView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Fresco：全新的 Android 圖片函式庫",
+      "summary": "大量大型點陣圖耗盡記憶體時，應用程式就會閃退。Facebook 為此開發了 Fresco，統一管理圖片及其占用的記憶體，避免這類閃退。",
+      "url": "https://code.facebook.com/posts/366199913563917/introducing-fresco-a-new-image-library-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "配色主題與字型",
+      "summary": "InteliJ IDEA 與 Android Studio 的主題與字型。",
+      "url": "http://www.ideacolorthemes.org/home/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Joaquim Vergès 談 Falcon Pro 3 的開發歷程",
+      "summary": "Joaquim Vergès 從頭重寫 Falcon Pro 3，分享使用 Android 最新函式庫、以 60fps 算繪、確保使用者付費，以及招募首批 Beta 測試者等經驗。",
+      "url": "http://realm.io/news/joaquim-verges-making-falcon-pro-3/",
+      "sponsored": false
+    }
+  ]
+}

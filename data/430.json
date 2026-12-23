@@ -1,0 +1,196 @@
+{
+  "number": 430,
+  "date": "2020-09-06",
+  "href": "/issues/issue-430",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 用 Kotlin 整合 In-App Reviews",
+      "summary": "John Codeos 示範如何使用 In-App Reviews，讓使用者直接在 App 內評分。",
+      "url": "https://johncodeos.com/how-to-integrate-in-app-reviews-in-android-using-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Scrcpy 和 ADB WIFI 提升 Android 開發效率",
+      "summary": "Swapnil Tiwari 示範如何用開源工具 Scrcpy 將實機畫面投放到筆電，並從筆電操作裝置。",
+      "url": "https://proandroiddev.com/supercharge-android-dev-with-scrcpy-and-adb-wifi-f286091c72fc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "參加互動最豐富的 Android 開發者線上活動",
+      "summary": "活動包含 100+ 場涵蓋 Android 開發各面向的技術演講、工作坊，以及與開發專家一對一交流等。",
+      "url": "https://www.online.droidcon.com/emea2020?utm_source=androidweekly&utm_medium=ad&utm_campaign=websitepromotion",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle Kotlin DSL",
+      "summary": "Alfred 示範如何將以 Groovy 撰寫的 Gradle 設定與指令碼轉成 Kotlin。",
+      "url": "https://proandroiddev.com/gradle-groovy-to-kotlin-dsl-in-15-minutes-d3129aff227e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 複雜介面與動畫",
+      "summary": "Nikhil Panju 探討如何用 MotionLayout 搭配 Coroutines 製作複雜的多階段動畫。",
+      "url": "https://proandroiddev.com/complex-ui-animations-on-android-featuring-motionlayout-aa82d83b8660",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造能應對異常狀況的 Android App",
+      "summary": "Aaron Oertel 探討哪些工具與技巧能讓 Android App 更妥善地應對意外狀況與錯誤。",
+      "url": "https://medium.com/android-microsoft/building-resilient-android-applications-cf8448106e23",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Microsoft Surface Duo 上使用 Jetpack Compose",
+      "summary": "Joy 介紹如何用新的 UI 框架 Jetpack Compose 為 Surface Duo 開發雙螢幕 App。",
+      "url": "https://devblogs.microsoft.com/surface-duo/jetpack-compose-dual-screen-sample/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發工具箱：SDKMAN!",
+      "summary": "在系列第 4 篇文章中，Harsh Shandilya 介紹命令列工具 SDKMAN。",
+      "url": "https://msfjarvis.dev/posts/tools-of-the-trade-sdkman/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "WindowInsetsCompat",
+      "summary": "Mark Allison 介紹如何用新的 Jetpack API 處理視窗邊緣的內距。",
+      "url": "https://blog.stylingandroid.com/windowinsetscompat/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 SQLite 中處理日期與時間",
+      "summary": "Ryan Harter 分享在 SQLite 查詢中處理日期的心得。",
+      "url": "https://ryanharter.com/blog/2020/09/handling-dates-times-in-sqlite/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "20 款你可能沒聽過的 Android 開發工具",
+      "summary": "Michal Bialas 整理了一份實用但少見的 Android 工具與函式庫清單。",
+      "url": "https://medium.com/better-programming/20-android-dev-tools-youve-probably-never-heard-of-c6cc08b4e543",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "揭開 Kotlin data class 的面紗",
+      "summary": "只用來存放資料的類別，為什麼要寫這麼多樣板程式碼？Alfred 示範 Kotlin data class 的價值。",
+      "url": "https://proandroiddev.com/kotlin-data-class-behind-the-mask-51a05ad92ae9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "優先使用 Jetpack DataStore 儲存資料",
+      "summary": "Florina Muntenescu 介紹已進入 alpha 階段的 Jetpack DataStore。這套新的資料儲存方案旨在改善現有做法，取代 SharedPreferences。",
+      "url": "https://android-developers.googleblog.com/2020/09/prefer-storing-data-with-jetpack.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過資源最佳化縮小 APK",
+      "summary": "Jake Wharton 探討 Android 建置過程中資源最佳化的運作原理。",
+      "url": "https://jakewharton.com/smaller-apks-with-resource-optimization/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OkSSE 登場：Kotlin Multiplatform 的 SSE 函式庫",
+      "summary": "Akshay Chordiya 介紹 OkSSE。這套開源的 Server Sent Events 用戶端函式庫以 Kotlin Multiplatform 和 Coroutine 開發，供開發者實作各種應用。",
+      "url": "https://medium.com/bleeding-edge/introducing-oksse-kotlin-multiplatform-sse-library-7e6e804c885b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "重新定義類別結構",
+      "summary": "Alex Light 介紹 Android 11 新增的類別結構重定義功能，以及實作這項功能時的考量與取捨。",
+      "url": "https://medium.com/androiddevelopers/structural-class-redefinition-6fc0cbab9161",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Material Design 與 Flat Design 的差異",
+      "summary": "這兩套設計系統有何不同？",
+      "url": "https://gapsystudio.com/blog/material-design-vs-flat-design/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Big Nerd Ranch 徵 Android 工程師",
+      "summary": "Big Nerd Ranch 專為客戶開發能拓展業務的行動 App，也培訓開發者，並撰寫暢銷的 Big Nerd Ranch Guides。我們正在招募 Android 工程師。認識我們：https://www.bignerdranch.com/about-us/careers/",
+      "url": "https://bignerdranch.applytojob.com/apply/7F7KvYn0Mg/Android-Developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "radiography",
+      "summary": "以文字透視 Android View 的結構，支援傳統 Android View 與 Jetpack Compose。",
+      "url": "https://github.com/square/radiography",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "oksse",
+      "summary": "以 Kotlin 撰寫、由 Coroutines 驅動的跨平台 Server Sent Events（SSE）用戶端函式庫。",
+      "url": "https://github.com/biowink/oksse/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-router",
+      "summary": "為 Jetpack Compose 提供支援返回堆疊的路由功能。",
+      "url": "https://github.com/zsoltk/compose-router",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Material Design Blog",
+      "summary": "Material Design 有部落格了！這裡收錄 Material 相關教學、新聞、研究與討論。",
+      "url": "https://material.io/blog",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Multiplatform Mobile 進入 Alpha 階段",
+      "summary": "Kotlin Multiplatform Mobile（KMM）是一套讓 iOS 與 Android App 共用業務邏輯程式碼的 SDK。現在已進入 Alpha 階段，可以立即用在行動 App 中。",
+      "url": "https://blog.jetbrains.com/kotlin/2020/08/kotlin-multiplatform-mobile-goes-alpha/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "適用於 Kotlin 1.4 的 Dokka Alpha",
+      "summary": "JetBrains 已針對 Kotlin 1.4 推出 Dokka（Alpha）！",
+      "url": "https://blog.jetbrains.com/kotlin/2020/09/dokka-alpha-for-kotlin-1-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Codelab：Jetpack Compose 的藝術",
+      "summary": "Wajahat Karim 在這堂實作課程中介紹 Jetpack Compose 的基礎概念。",
+      "url": "https://www.youtube.com/watch?v=iJYCL1BlTkM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 程式語言",
+      "summary": "Donn Felker 的 Kotlin 程式語言課程現已完整上架 YouTube，總長 9+ 小時！",
+      "url": "https://www.youtube.com/playlist?list=PLVXCHo4qlbd82gyZgwI7xOTDn9mA5M4Xs",
+      "sponsored": false
+    }
+  ]
+}

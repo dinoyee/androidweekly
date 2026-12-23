@@ -1,0 +1,210 @@
+{
+  "number": 654,
+  "date": "2024-12-22",
+  "href": "/issues/issue-654",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Solving ANRs with OpenTelemetry",
+      "summary": "While OpenTelemetry is the new observability standard, it lacks official support for many mobile concepts like ANRs. Learn how Embrace's engineering team adapted its ANR data capture approach to align with OpenTelemetry, including the challenges, benefits, and opportunities for future improvements.",
+      "url": "https://thenewstack.io/how-we-engineered-capturing-android-anrs-in-otel/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-12-22-2024",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Immutable lists and how they protect your Android app from crashing",
+      "summary": "Elyes Mansour shows how to use immutable lists to describe collections in our state objects to protect them against accidental mutations.",
+      "url": "https://shape.dk/news-and-knowledge/immutable-lists",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Naming is Hard",
+      "summary": "Romain Guy looks at another seemingly small or irrelevant change that can have a large impact on performance.",
+      "url": "https://www.romainguy.dev/posts/2024/naming-is-hard/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines: Fix 'Optimised Out' Variables",
+      "summary": "Tom Sabel shows how to dynamically enable debug-friendly settings using the idea.active property, ensuring you can inspect coroutine variables without impacting production performance.",
+      "url": "https://tomsabel.com/debugging-kotlin-coroutines-making-optimised-out-variables-visible-de1cecc0d59e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Is reflection slowing down your code?",
+      "summary": "Marcin Moskała decided to make some benchmarks to see how reflection really performs.",
+      "url": "https://kt.academy/article/benchmark-reflection",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What's new in CameraX 1.4.0 and a sneak peek of Jetpack Compose support",
+      "summary": "Get ready to level up your Android camera apps! CameraX 1.4.0 just dropped with a load of awesome new features and improvements.",
+      "url": "https://android-developers.googleblog.com/2024/12/whats-new-in-camerax-140-and-jetpack-compose-support.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Instagram enabled users to take stunning Low Light Photos",
+      "summary": "When users on Android take a photo in low light environments, they’ll see a moon icon that allows them to activate Night Mode for better image quality. Learn how this is implemented.",
+      "url": "https://android-developers.googleblog.com/2024/12/instagram-on-android-low-light-photos.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Selectively running Android UI tests",
+      "summary": "Segun Famisa shows how to selectively perform checks on specific tests and perform those checks only under certain conditions.",
+      "url": "https://segunfamisa.com/posts/selectively-run-android-ui-tests",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Back to the Future: Compose Previewing Your XML-Based Views!",
+      "summary": "Sergio Sastre Florez shows how Compose Previews can actually be used with XML-based Views.",
+      "url": "https://sergiosastre.hashnode.dev/back-to-the-future-compose-previewing-your-xml-based-views",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A primer into native interactions in Compose Multiplatform apps",
+      "summary": "Anil Kumar Beesetti explores how to set up and use the expect/actual pattern and Koin to create a SystemService that handles interactions seamlessly across platforms.",
+      "url": "https://www.paleblueapps.com/rockandnull/kotlin-expect-actual-compose-multiplatform-native-interactions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Say Hello to 'Compose Hot Reload'",
+      "summary": "Sebastian Sellmair takes a close look at the technology behind 'Compose Hot Reload'.",
+      "url": "https://blog.sellmair.io/say-hello-to-compose-hot-reload-firework",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Writing Maintainable and Readable Tests with MockK - Part 5 of 5",
+      "summary": "Sandeep Kella wraps up the series discussing best practices for writing tests that are maintainable, readable, and efficient when using MockK.",
+      "url": "https://medium.com/@sandeepkella23/writing-maintainable-and-readable-tests-with-mockk-part-5-of-5-6f8266a25198",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin companion object explained",
+      "summary": "Michal Ankiersztajn teaches what a companion object is, how it behaves and what you can use it for in Kotlin!",
+      "url": "https://proandroiddev.com/kotlin-companion-object-explained-a3cef8a9eeed",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Wrapping Android XR For KMP",
+      "summary": "One of the biggest benefits of KMP is how seamless it is to provide platform specific functionality for your shared code. Adam McNeilly does that with Android XR.",
+      "url": "https://androidessence.com/android-xr-kmp",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (New York, NY)",
+      "summary": "Behance gives creatives everything they need to showcase their work, find opportunities, and get paid. You will join an agile team of mobile engineers shipping native apps, quickly integrating new technologies like Jetpack Compose, and shepherding the Adobe app ecosystem into the future.",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/New-York/Senior-Software-Development-Engineer_R150484-1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "app-sizer",
+      "summary": "A tool designed to analyze the download size of Android applications. Provides detailed insights into app binary composition through a Gradle plugin and CLI tool to help developers optimize app size and improve user acquisition.",
+      "url": "https://github.com/grab/App-Sizer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Klibs.io — Search 1400+ KMP libraries",
+      "summary": "A new service designed to make finding Kotlin Multiplatform libraries faster and easier.",
+      "url": "https://klibs.io/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "gadulka",
+      "summary": "A minimalistic player library for Kotlin Multiplatform. It targets Android, jvm and iOS, allowing consumers to play audio files",
+      "url": "https://github.com/kkostov/gadulka",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The Second Developer Preview of Android 16",
+      "summary": "The second developer preview of Android 16 is now available to test with your apps",
+      "url": "https://android-developers.googleblog.com/2024/12/second-developer-preview-android16.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing klibs.io: A New Way to Discover Kotlin Multiplatform Libraries",
+      "summary": "Ekaterina Petrova introduces klibs.io – JetBrains' new service designed to make finding Kotlin Multiplatform libraries faster and easier.",
+      "url": "https://blog.jetbrains.com/kotlin/2024/12/introducing-klibs-io-a-new-way-to-discover-kotlin-multiplatform-libraries/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "FIR Tree Plugin for JetBrains IDEs",
+      "summary": "Visualize the FIR (Frontend Intermediate Representation) and CFG (Control Flow Graph) from a Kotlin file",
+      "url": "https://plugins.jetbrains.com/plugin/23270-fir-tree",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Multi-dollar String Interpolation in Kotlin | $$",
+      "summary": "Kotlin’s string interpolation has been a much-liked feature from the beginning, and in this video, learn about how JetBrains is adding more flexibility to it with multi-dollar string interpolation.",
+      "url": "https://www.youtube.com/watch?v=ULBuIB9lHkc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 2.1 - Pattern Guards, Swift Export, and More!",
+      "summary": "Dave Leeds checks in on the latest news from the Kotlin and Android worlds and explore some rad new features in Kotlin 2.1 like pattern guards and (a very early peek at) direct Swift export.",
+      "url": "https://www.youtube.com/watch?v=CPHi-5Wxp0o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to Draw On a Canvas In Jetpack Compose",
+      "summary": "Philipp Lackner teaches how you can draw custom paths in a Jetpack Compose canvas.",
+      "url": "https://www.youtube.com/watch?v=Eq1ZgoI_QPQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "XR Unlocked '24 in under 8 minutes",
+      "summary": "Google announced Android XR at XR Unlocked. Get a firsthand look at the new platform for headsets and glasses.",
+      "url": "https://www.youtube.com/watch?v=-p9BtBd-Al8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build immersive apps & experiences with OpenXR & Unity",
+      "summary": "Android XR builds on the Android tradition of supporting industry standards and tools familiar to XR developers.",
+      "url": "https://www.youtube.com/watch?v=UhDx9NMqT7o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Adapting Android apps for XR",
+      "summary": "Learn how to build new XR differentiated apps and how to adapt existing Android apps for Android XR devices.",
+      "url": "https://www.youtube.com/watch?v=RQsE0n1xBxo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Designing apps for Android XR",
+      "summary": "Learn how to design intuitive and engaging apps for Android XR",
+      "url": "https://www.youtube.com/watch?v=VzqYmeA0IbE",
+      "sponsored": false
+    }
+  ]
+}

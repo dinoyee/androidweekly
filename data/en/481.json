@@ -1,0 +1,238 @@
+{
+  "number": 481,
+  "date": "2021-08-29",
+  "href": "/issues/issue-481",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Clean Code with Kotlin",
+      "summary": "In this article, Magda Miu recaps what clean code is, highlights the importance of defining meaningful names, and shows how to write clean functions and classes.",
+      "url": "https://magdamiu.com/2021/08/23/clean-code-with-kotlin-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build Function Chains Using Composition in Kotlin",
+      "summary": "Sid Patil shows how we can chain functions together to apply their effects on an object in one go with a composite pattern.",
+      "url": "https://siddroid.com/post/kotlin/build-function-chains-using-composition-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using AdMob banner Ads in a Compose Layout",
+      "summary": "A quick post by Paul Blundell to give you some pointers on how to use Google AdMob banner ads in an Android Jetpack Compose view layout.",
+      "url": "https://blog.blundellapps.co.uk/using-admob-banner-ads-in-a-compose-layout/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Animations Beyond the State Change",
+      "summary": "Gustavo Fão Valvassori discusses the problems he found when trying to implement the AVLoadingIndicatorView library in Compose.",
+      "url": "https://touchlab.co/jetpack-compose-animations-state-change/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin’s Sealed Interfaces & The Hole in The Sealing",
+      "summary": "Sealed interfaces were just introduced in Kotlin 1.5 and are a very powerful new feature. This article teaches when to use and when to not use this newly achieved power.",
+      "url": "https://quickbirdstudios.com/blog/sealed-interfaces-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin delegated property for Datastore Preferences library",
+      "summary": "Yahor Urbanovich demonstrates one of the key benefits of AndroidX Datastore 1.0: the built-in support of Kotlin Flow and Coroutines.",
+      "url": "https://proandroiddev.com/kotlin-property-delegates-for-datastore-preferences-library-5d4e1cdb609b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose — Lists and Pagination (Part 1)",
+      "summary": "Ruben Quadros teaches how to create lists and handle pagination in Jetpack Compose.",
+      "url": "https://proandroiddev.com/learn-with-code-jetpack-compose-lists-and-pagination-part-1-545447c55cb2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Realtime Selfie Segmentation In Android With MLKit",
+      "summary": "Shubham Panchal shows how to perform the fastest-ever image segmentation in Android.",
+      "url": "https://proandroiddev.com/realtime-selfie-segmentation-in-android-with-mlkit-38637c8502ba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Interfaces and Abstract Classes in Kotlin",
+      "summary": "Mattia Ferigutti introduces how to best use interfaces and abstract classes to create class hierarchies in your Kotlin Android apps.",
+      "url": "https://www.raywenderlich.com/25627013-interfaces-and-abstract-classes-in-kotlin-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Do more with your widget in Android 12!",
+      "summary": "Murat Yener takes a look at some of the more advanced features to make your widget more interactive, easier to configure, and provide a better UI experience on Android 12.",
+      "url": "https://medium.com/androiddevelopers/do-more-with-your-widget-in-android-12-e33f12710532",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Performance and Velocity: How Duolingo Adopted MVVM on Android",
+      "summary": "The Duolingo team was able to solve performance problems and regain developer productivity by refactoring to a Model-View-ViewModel architecture and using Android Jetpack’s Dagger and Hilt for dependency injection.",
+      "url": "https://android-developers.googleblog.com/2021/08/android-app-excellence-duolingo.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introduction to Hilt in the MAD Skills series",
+      "summary": "In this article, Manuel Vivo takes a look at why dependency injection (DI) is important for your app and Hilt, Jetpack’s recommended solution for DI on Android.",
+      "url": "https://medium.com/androiddevelopers/introduction-to-hilt-in-the-mad-skills-series-40f0908f2fc0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating to Compose - AndroidView",
+      "summary": "When migrating an app to Jetpack Compose, we might run into a variety of situations where we need to (or it makes more sense to) utilize existing Android Classes instead of a Compose equivalent. Joe Birch shows how it's done!",
+      "url": "https://compose.academy/blog/migrating_to_compose_-_androidview",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin-Multiplatform Shared Test Resources",
+      "summary": "Victoria Gonda shares a way to use test fixture files with Kotlin Multiplatform (KMP) to ensure that each platform is behaving as intended.",
+      "url": "https://developer.squareup.com/blog/kotlin-multiplatform-shared-test-resources/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building Android Conversation Bubbles",
+      "summary": "Mathias Roth describes how he and his team built support for Conversation Bubbles, the challenges they faced along the way, and how they overcame them.",
+      "url": "https://slack.engineering/building-android-conversation-bubbles/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KaMP Kit goes Jetpack Compose",
+      "summary": "Brady Aiello shows how KaMP Kit, a simple-but-not-too-simple sample project to help those considering Kotlin Multiplatform, was updated to use Jetpack Compose.",
+      "url": "https://dev.to/touchlab/kompose-kit-kamp-kit-goes-jetpack-compose-1k43",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Mobile Engineer",
+      "summary": "Your job should be fun and challenging, and we can offer you that at GoDaddy. Our team is on the hunt for a Senior Mobile Engineer (Android/iOS/Java/Kotlin/Swift) to join us remotely in North America. Click below to apply and learn more about #GoDaddyLife!",
+      "url": "https://grnh.se/9ca1860a3us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Software Engineer, Android",
+      "summary": "Doximity is transforming the healthcare industry. Our mission is to help doctors be more productive, informed, and connected. As an Android engineer, you'll work within cross-functional delivery teams alongside other engineers, designers, and PMs in building software to help improve US healthcare.",
+      "url": "https://grnh.se/10c6adfb1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android App Developer at Univrses",
+      "summary": "You will develop, maintain and design solutions for the Android app that is the heart of Univrses' Smart City platform 3DAI™ City. While collaborating closely with designers, scientists and product owners, you will develop cutting-edge technologies that will change the way people live their lives",
+      "url": "https://career.univrses.com/jobs/1303789-android-app-developer-working-with-smart-city-technology",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Full Stack Android Engineer",
+      "summary": "Scruff & Jack'd, two of the world's largest LGBTQ+ dating apps on Android, are looking for full stack developers to help build experimental features that will shape the next generation of their products.",
+      "url": "https://smrtr.io/6rG26",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "At GoDaddy, you can propel your career. You'll have the ability to do so by enabling small business owners to sell and grow their business via easy-to-use Mobile tools. If you're a self-driven, and strong Android developer, you belong at GoDaddy! Click the link to learn more about the #GoDaddyLife.",
+      "url": "https://boards.greenhouse.io/godaddy/jobs/4548805003?gh_src=89361a263us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MovieCompose",
+      "summary": "A demo movie app using Jetpack Compose and Hilt based on modern Android tech stacks",
+      "url": "https://github.com/skydoves/MovieCompose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-animations",
+      "summary": "A group of libraries to help you build better animations with Jetpack Compose",
+      "url": "https://github.com/touchlab-lab/compose-animations",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pluto",
+      "summary": "Pluto is a on-device debugger for Android applications, which helps in inspection of HTTP requests/responses, capture Crashes and ANRs and manipulating application data on-the-go.",
+      "url": "https://github.com/mocklets/pluto",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Essenty",
+      "summary": "Several essential libraries for Kotlin Multiplatform development: Lifecycle state transitions, StateKeeper, InstanceKeeper, and more.",
+      "url": "https://github.com/arkivanov/Essenty",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Making Ratings and Reviews better for users and developers",
+      "summary": "Google is starting a multi-quarter program of improvements to make ratings more personalized and indicative of the experience each individual user can expect, and to make them easier to navigate and use for developers.",
+      "url": "https://android-developers.googleblog.com/2021/08/making-ratings-and-reviews-better-for.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "LazyColumn: An easy way to RecyclerView",
+      "summary": "In this video, Waseef Akhtar explores how easy it is to create a list of items using LazyColumn by creating a simple Puppy Adoption App.",
+      "url": "https://www.youtube.com/watch?v=HcTFQGt4j8A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "I built an app with Jetpack Compose",
+      "summary": "Watch as Coding in Flow updates an app's UI to Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=aIhitNgHjTA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Hilt and dependency injection",
+      "summary": "Manuel Vivo will introduce dependency injection (DI) and Hilt, Jetpack’s recommended solution for DI on Android.",
+      "url": "https://www.youtube.com/watch?v=1Zt6aIqZnqU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Kotlin 1.5.30",
+      "summary": "Anton Arhipov introduces Kotlin 1.5.30, which brings in a number of interesting updates.",
+      "url": "https://www.youtube.com/watch?v=rNbb3A9IdOo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "10 Jetpack Compose Tips From a Production Android App",
+      "summary": "Nate Ebel focuses on 10 tips for building production Android apps using Jetpack Compose. He discusses some concepts and tips that have been helping his team in their current production Android app.",
+      "url": "https://www.youtube.com/watch?v=OLSbdnq5GEo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: More benchmarking",
+      "summary": "In this episode, Chet, Romain, and Tor talk with Chris Craik and Rahul Ravikumar from the toolkit performance team.",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-173-more-benchmarking",
+      "sponsored": false
+    }
+  ]
+}

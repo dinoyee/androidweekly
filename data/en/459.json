@@ -1,0 +1,231 @@
+{
+  "number": 459,
+  "date": "2021-03-28",
+  "href": "/issues/issue-459",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "A safer way to collect flows from Android UIs",
+      "summary": "In this article, Manuel Vivo writes how Android Lifecycle Coroutine extensions protect you from wasting resources and why they’re a good default to use for flow collection in the UI layer.",
+      "url": "https://medium.com/androiddevelopers/a-safer-way-to-collect-flows-from-android-uis-23080b1f8bda",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Free Chat & Activity Feed APIs for Qualifying Teams",
+      "summary": "The Stream Maker Account provides qualifying teams with full and free access to Stream's Chat and Activity Feed APIs, making them accessible to side projects and new startups. No credit card is required.",
+      "url": "https://getstream.io/blog/maker-account/?utm_medium=promoted_newsletter&utm_source=android_weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Do or do not; there is no tryEmit()",
+      "summary": "Dan Lew some subtleties in converting RxJava's onNext to Coroutine Flow's tryEmit.",
+      "url": "https://blog.danlew.net/2021/03/23/do-or-do-not-there-is-no-tryemit/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Learnings from the Android System WebView Crash",
+      "summary": "Critical apps crashed for millions of Android users around the world due to the Android System WebView bug. Read our blog post to get tips on how you can proactively protect your Android apps from similar outages. Never miss a single Android app crash with Bugsnag!",
+      "url": "https://www.bugsnag.com/blog/android-system-webview-causes-apps-to-crash?utm_source=android-wkly&utm_medium=cpc&utm_content=android-webview-blog&utm_campaign=2021-03-android-crash&utm_term=280321",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Open Composables via notification with Jetpack Navigation",
+      "summary": "Igor Escodro examines why Jetpack Navigation Compose is an awesome tool for typing your Compose screens together.",
+      "url": "https://proandroiddev.com/open-composables-via-notification-with-jetpack-navigation-b922384f4091",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Paging 3 library with page and limit parameters",
+      "summary": "Tomislav Smrečki takes a look at the great improvements that v3 of the Paging library brings to developers.",
+      "url": "https://proandroiddev.com/android-paging-3-library-with-page-and-limit-parameters-b5ff523749f5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mocks, fakes and stubs: the stunt doubles of testing",
+      "summary": "Sebastiano Poggi considers mocks, fakes, and stubs: what they are, why they're useful, and what's the difference between each other.",
+      "url": "https://blog.sebastiano.dev/test-doubles-mocks-stubs-fakes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose foldable and dual-screen development",
+      "summary": "Joy showcases some examples of dual-screen development using Jetpack Compose in different use cases.",
+      "url": "https://devblogs.microsoft.com/surface-duo/jetpack-compose-foldable-samples/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How much can we share in Kotlin MultiPlatform",
+      "summary": "There is currently a lot of discussions on how much code it makes sense to share with Kotlin Multiplatform. Daniele Baroncelli presents three different options.",
+      "url": "https://danielebaroncelli.medium.com/how-much-to-share-in-kotlin-multiplatform-a-module-the-data-layer-the-view-model-5bb594eb3a2a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Detecting memory leaks in Android applications",
+      "summary": "Leaks can happen in any program and on any platform, but they’re especially prevalent in Android apps due to complications with activity lifecycles. Lily Chen shows how to track down some of these issues.",
+      "url": "https://dropbox.tech/mobile/detecting-memory-leaks-in-android-applications",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ten Years of Styling Android",
+      "summary": "Mark Allison has reached a milestone of writing excellent Android development articles for the past 10 years 🎉. Congratulations Mark and Thank You 🙏 for all your excellent work!",
+      "url": "https://blog.stylingandroid.com/ten-years/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "viktor: Efficient Vectorized Computations in Kotlin",
+      "summary": "Aleksei Dievskii introduced viktor, an open-source Kotlin library developed by JetBrains Research that aims to make array calculations more efficient.",
+      "url": "https://blog.jetbrains.com/kotlin/2021/03/viktor-efficient-vectorized-computations-in-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Enums Tutorial for Android",
+      "summary": "In this tutorial by Caio Fukelmann Landau, you’ll build an Android app, using the full potential of Kotlin Enums to handle a list of cartoon avatars and help your users easily create their profiles.",
+      "url": "https://www.raywenderlich.com/20517888-kotlin-enums-tutorial-for-android-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "All About PendingIntents",
+      "summary": "Since Android 12 includes important changes to pending intents, Nicole Borrelli talks more about what pending intents do, how the system uses them, and why you might occasionally want a mutable PendingIntent.",
+      "url": "https://medium.com/androiddevelopers/all-about-pendingintents-748c8eb8619",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ten #AndroidLifeHacks You Can Use Today",
+      "summary": "Gabriel Peal shares just a few tips and code snippets, aka #AndroidLifeHacks, that he and his team have found useful that you can use today.",
+      "url": "https://gpeal.medium.com/ten-androidlifehacks-you-can-use-today-9f74186fc207",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Prime Table Generator in Jetpack Compose",
+      "summary": "Márton Braun goes through the exercise of representing prime numbers in an interesting graphical way using Jetpack Compose.",
+      "url": "https://zsmb.co/prime-table-generator-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flows ~ an Android cheat sheet",
+      "summary": "Remy Benza provides a cheat sheet PDF on the Flow API in coroutines for use on Android.",
+      "url": "https://rvbsoftdev.medium.com/kotlin-flows-an-android-cheat-sheet-d71ae772030d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrate existing library artifacts from JCenter to Maven Central",
+      "summary": "While there are many posts on how to publish new artifacts to Maven Central, this post by Jeroen Mols covers all steps required to migrate existing JCenter artifacts as well.",
+      "url": "https://jeroenmols.com/blog/2021/03/24/migrate-artifacts-mavencentral/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Passionate about the Android ecosystem & intuitive, low friction apps? UI & performance obsessed? Experienced with native apps & Kotlin? Got 2 years' experience & familiar with agile practices inc TDD/BDD? Great! Come and help a true market leader overhaul our Android app.",
+      "url": "http://www.spareroom.co.uk/jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer at onX",
+      "summary": "At onX we bring our devotion to the outdoors to work daily with a singular, powerful goal: to awaken the adventurer inside everyone. Using the latest Android and mapping technologies, you'll work on a suite of leading off-the-pavement GPS apps used by millions of explorers.",
+      "url": "https://onxmaps.hrmdirect.com/employment/job-opening.php?req=1513412",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Humbly Confident Senior Android Developer",
+      "summary": "We build You Need A Budget (\"YNAB\"), the best budgeting software around. We’re a software ecosystem that includes apps for web, iPhone, iPad, Apple Watch, and Android phones. We have some big plans for our Android app, and that's where you come in!",
+      "url": "https://ynab.recruiterbox.com/jobs/fk0urrx?source=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "We are looking for passionate Android engineers who are excited to build the identity layer for the internet. As an Android engineer at Persona, you will be responsible for leading development for Persona's Android SDK that enables our customers to seamlessly and securely verify their customers.",
+      "url": "https://boards.greenhouse.io/persona/jobs/4365620003",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Our people are the heart of our business, and we treat them accordingly. We support, uplift, and respect one another – diversity in skills, perspectives, and lived experiences helps us ship impactful products that connect, inspire, and engage audiences.",
+      "url": "https://apply.workable.com/atomicrobot/j/2A3EA66C97/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "viktor",
+      "summary": "viktor implements a restricted subset of NumPy ndarray features in Kotlin.",
+      "url": "https://github.com/JetBrains-Research/viktor/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Channelify",
+      "summary": "A sample Android app that converts your YouTube channel into a native Android app using YouTube Data API v3.",
+      "url": "https://github.com/aculix/Channelify",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "High Performance Game Audio with Oboe",
+      "summary": "Google has added the Oboe C++ audio library to the Android Game SDK. Oboe's support of high-performance, low-latency audio across the widest range of Android devices is the right choice for most game developers.",
+      "url": "https://android-developers.googleblog.com/2021/03/high-performance-game-audio-with-oboe.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "#AndroidDevJourney spotlight - March edition",
+      "summary": "For the March edition of #AndroidDevJourney, Google highlights Android developers from all over the world with many different experiences",
+      "url": "https://android-developers.googleblog.com/2021/03/androiddevjourney-spotlight-march.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "IntelliJ IDEA Tips and Tricks 2021",
+      "summary": "In this talk, Hadi Hariri will show you some new (and some not so new) tips and tricks for using IntelliJ IDEA (applicable to Android Studio as well).",
+      "url": "https://www.youtube.com/watch?v=41CC-F6KRP8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AndroidCafe.in Meetup - 3 awesome talks",
+      "summary": "Special International Women's Day Celebration with 3 awesome talks on DataStore, Kotlin Coroutines, and a case study on digital bank application",
+      "url": "https://www.youtube.com/watch?v=zJrcxlZ5Bio",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Interview with Chris Lacy",
+      "summary": "Chet and Romain host Chris Lacy, a long time independent Android developer. In this episode, Chris explains how he decides what apps to build, how he used various platform APIs to create innovative applications like LinkBubble, and what challenges he faces",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-159-interview-with-chris-lacy",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "A Checklist For First-Time Engineering Managers",
+      "summary": "Gergely Orosz wanted to make the path to becoming a new manager \"easier\", and so he created a \"checklist\" that he wishes he had when starting out as a new EM.",
+      "url": "https://blog.pragmaticengineer.com/checklist-for-first-time-managers/",
+      "sponsored": false
+    }
+  ]
+}

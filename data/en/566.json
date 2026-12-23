@@ -1,0 +1,238 @@
+{
+  "number": 566,
+  "date": "2023-04-16",
+  "href": "/issues/issue-566",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly on LinkedIn",
+      "summary": "We're now on LinkedIn too! Say Hello 👋",
+      "url": "https://www.linkedin.com/company/androidweekly/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Random Musings on the Android 14 Developer Beta 1",
+      "summary": "Mark Murphy digs through the API differences report, the high-level overviews, and even the release blog post to find out what the first Beta has in store for us.",
+      "url": "https://commonsware.com/blog/2023/04/15/random-musings-android-14-beta1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Solve ANR Woes with Embrace’s Free Trial Now!",
+      "summary": "Struggling with ANR issues in your Android app? Embrace's ANR offering is your solution! Detect and fix ANRs in real-time, optimize stability, and enhance user satisfaction. Don't let ANR glitches hinder your app's performance - sign up for Embrace's free trial and level up your Android app today!",
+      "url": "https://get.embrace.io/android-weekly-april2023/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-4-16-2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Drawing edge to edge in Jetpack Compose",
+      "summary": "Alex Styl covers how to use the Insets API so that your app can look incredible on every screen.",
+      "url": "https://www.composables.com/tutorials/insets",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How we reduced our Android startup time by 77%",
+      "summary": "Pavlo Stavytskyi shares the experience of reducing the startup time of the Turo Android app.",
+      "url": "https://medium.com/turo-engineering/how-we-reduced-our-android-startup-time-by-77-650cc113c3dc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build Chat App with Stream’s Jetpack Compose SDK",
+      "summary": "Simple integration, flexibility, customization, AND a free plan? Build your own chat app along with Stream’s Compose Chat Messaging Tutorial today!",
+      "url": "https://getstream.io/chat/sdk/compose/?utm_source=AndroidWeekly_newsletter&utm_medium=sponsorship&utm_content=Developer&utm_campaign=AndroidWeekly_2023April_compose_klmh22",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Now In Android with Koin — part 4",
+      "summary": "Arnaud Giuliani shows how to use Koin Annotations instead of Koin DSL to configure all the app’s components injection.",
+      "url": "https://proandroiddev.com/now-in-android-with-koin-part-4-fbdc855824ad",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines Recipes",
+      "summary": "Explore a collection of practical Kotlin Coroutine recipes that can help streamline your development process.",
+      "url": "https://kt.academy/article/cc-recipes",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Synking all the things with CRDTs: Local first development",
+      "summary": "So you want to build a local first application that works both offline and online seamlessly with no interruption to the end user? CharlieTap introduces the concept and a new library called Synk.",
+      "url": "https://dev.to/charlietap/synking-all-the-things-with-crdts-local-first-development-3241",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KotlinConf 2023: A Look at the Opening Keynote",
+      "summary": "Alina Dolgikh writes up all the information shared during the KotlinKonf '23 opening keynote.",
+      "url": "https://blog.jetbrains.com/kotlin/2023/04/kotlinconf-2023-opening-keynote/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "5 ways to prepare your app build for Android Studio Flamingo release",
+      "summary": "Boris Farber shows how to update your app build files to accommodate five important build behavior changes when you upgrade to Android Studio Flamingo and Android Gradle Plugin (AGP) 8.0.",
+      "url": "https://medium.com/androiddevelopers/5-ways-to-prepare-your-app-build-for-android-studio-flamingo-release-da34616bb946",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adding Compose to Existing Espresso Tests",
+      "summary": "Sam Edwards shows how you can combine both Espresso and Compose in an Android instrumentation test.",
+      "url": "https://handstandsam.com/2023/04/12/adding-compose-to-existing-espresso-tests-with-createemptycomposerule/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Google’s account switcher with Jetpack Compose",
+      "summary": "Victor Brandalise shows you how to build the account switcher Google uses in its applications, using Jetpack Compose.",
+      "url": "https://victorbrandalise.com/googles-account-switcher-with-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "redukks",
+      "summary": "A set of simple, extendable components to build Redux-like architectures for Kotlin Multiplatform",
+      "url": "https://github.com/ianrumac/redukks/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "synk",
+      "summary": "A Kotlin multiplatform CRDT library for building offline/local first applications.",
+      "url": "https://github.com/CharlieTap/synk",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "hlc",
+      "summary": "A Kotlin multiplatform implementation of a hybrid logical clock",
+      "url": "https://github.com/charlieTap/hlc",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Bring your IOT apps to cars",
+      "summary": "To deliver seamless experiences in cars, Google is now enabling developers to bring their internet of things (IOT) apps to cars",
+      "url": "https://android-developers.googleblog.com/2023/04/expanding-options-for-building-apps-for-cars.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Reduce uninstalls for your app with auto-archive",
+      "summary": "To reduce unnecessary uninstalls and help users successfully install new apps, Google has introduced a new feature: auto-archive.",
+      "url": "https://android-developers.googleblog.com/2023/04/reduce-uninstalls-for-your-app-with-auto-archive.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new in multiplatform Jetpack libraries",
+      "summary": "The multiplatform Collections and DataStore libraries are now alpha releases. Annotations, a core Jetpack library, is now also available for multiplatform.",
+      "url": "https://android-developers.googleblog.com/2023/04/whats-new-in-jetpack-multiplatform.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 14 Beta 1",
+      "summary": "Google has released the first Beta of Android 14, building around our core themes of privacy, security, performance, developer productivity, and user customization while continuing to improve the large-screen device experience on tablets, foldables, and more.",
+      "url": "https://android-developers.googleblog.com/2023/04/android-14-beta-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin DSL is Now the Default for New Gradle Builds",
+      "summary": "Google is switching the default language for build scripts to Kotlin.",
+      "url": "https://android-developers.googleblog.com/2023/04/kotlin-dsl-is-now-default-for-new-gradle-builds.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Flamingo is stable",
+      "summary": "Google has announced the stable release of Android Studio Flamingo🦩",
+      "url": "https://android-developers.googleblog.com/2023/04/android-studio-flamingo-is-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Gradle 8.1 Release Notes",
+      "summary": "The Gradle team is excited to announce Gradle 8.1.",
+      "url": "https://docs.gradle.org/8.1/release-notes.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Authentication with Jetpack Compose",
+      "summary": "In this tutorial, Arfin Hosain demonstrates how you can use Firebase Authentication with Jetpack Compose. The tutorial is for beginners who are trying to understand Firebase and use Compose.",
+      "url": "https://www.youtube.com/watch?v=gIuHATUBGvA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Implement Photo Picker using Jetpack Compose",
+      "summary": "In this video, Daniel Atitienei teaches how to create a photo picker using Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=Yl5-96jR43M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Master Kotlin Flow Testing with Turbine: A Step-by-Step Guide!",
+      "summary": "Charfaoui Younes teaches how to test Kotlin Flow using Turbine - a powerful testing library that simplifies the process of testing asynchronous code.",
+      "url": "https://www.youtube.com/watch?v=-0PFpQIRyH4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building Your First Wear OS App with Jetpack Compose",
+      "summary": "Philipp Lackner shows how you can get started with Wear OS development using Jetpack Compose and build your first stopwatch app.",
+      "url": "https://www.youtube.com/watch?v=irIGZj1YON8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Mastering the Art of Switching Careers in Tech with Dan Lew",
+      "summary": "In this episode, Donn and Kaushik talk to long-time friend Dan Lew about his recent career switch from Android developer to TypeScript/Node.js/Progressive Web App Developer (and more).",
+      "url": "https://fragmentedpodcast.com/episodes/243/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "CameraX CameraProvider basics",
+      "summary": "This video explains how to implement Preview and ImageCapture with CameraX’s ProcessCameraProvider class.",
+      "url": "https://www.youtube.com/watch?v=OfjPOUunkc8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KotlinConfersation'23",
+      "summary": "Developer interviews from KotlinKonf `23",
+      "url": "https://www.youtube.com/playlist?list=PLlFc5cFwUnmz2GXIjLXJsP7Ah87eQHqgf",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Android Studio Flamingo",
+      "summary": "Android Studio Flamingo version 2022.2.1 is now available for download on the stable channel. In this version, you can find improvements for building beautiful UIs, new features that help you debug and inspect your apps and more!",
+      "url": "https://www.youtube.com/watch?v=41VZhwrXAKI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KotlinConf’23 - Keynote",
+      "summary": "JetBrains proudly welcomes you to KotlinConf'23",
+      "url": "https://www.youtube.com/watch?v=c4f4SCEYA5Q",
+      "sponsored": false
+    }
+  ]
+}

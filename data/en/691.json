@@ -1,0 +1,203 @@
+{
+  "number": 691,
+  "date": "2025-09-07",
+  "href": "/issues/issue-691",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile DevEx: Hidden Cost of Releases",
+      "summary": "Mobile teams lose 1/3 of release cycles to busywork and firefighting, draining DevEx and slowing the business. On Oct 9, join leaders from Runway and Sentry for a live discussion on why releases hurt so much and what teams can do to break the cycle. Save your spot.",
+      "url": "https://www.runway.team/webinar/mobile-devex-the-hidden-cost-of-releases?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=aug-29-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Wear OS Accessibility Considerations",
+      "summary": "Eevis Panula highlights key accessibility challenges and solutions for Wear OS apps, focusing on screen readers, small screens, input methods, and inclusive design practices.",
+      "url": "https://eevis.codes/blog/2025-09-06/wear-os-accessibility-considerations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Inside Burst’s Test Interceptors",
+      "summary": "Jesse Wilson presents Burst’s reflection-free test interceptors as a Kotlin Multiplatform alternative to JUnit rules.",
+      "url": "https://publicobject.com/2025/09/06/inside-bursts-test-interceptors/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Stop Automated Mobile App Attacks",
+      "summary": "Protecting your mobile app and defending its APIs from bots and automated attacks is more paramount than ever. Learn how modern API protections can help prevent attacks and mitigate bot impact. Start prepping your defenses by registering for our upcoming webinar. Register Now.",
+      "url": "https://hubs.la/Q03DFdx40",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "runBlocking in practice: Where it should be used and where not",
+      "summary": "Marcin Moskała clarifies proper runBlocking usage.",
+      "url": "https://kt.academy/article/run_blocking",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pragmatic KMP for Mobile at Somnox - Part 3",
+      "summary": "Kiran Rao describes a stepwise Kotlin Multiplatform adoption via minimal repo changes, CI tweaks, and eventual monorepo merge.",
+      "url": "https://kiranrao.in/blog/pragmatic-kmp-part-03/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Conditional Layouts in Jetpack Compose: The Flexible Way",
+      "summary": "Akshat Divekar shows how to conditionally show Composables using intrinsic measurements and a custom layout to adapt to available space.",
+      "url": "https://proandroiddev.com/mastering-conditional-layouts-in-jetpack-compose-the-flexible-way-8660d6e5dd0f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Hidden Dangers of Jetpack Compose State, And How to Fix Them",
+      "summary": "Subhankar Bag shows how improper state handling in Compose causes resets across lifecycles and recomposition issues and demonstrates practical fixes.",
+      "url": "https://proandroiddev.com/the-hidden-dangers-of-jetpack-compose-state-and-how-to-fix-them-with-real-examples-9f5bbd1c8e9c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How To Create Custom Toast Notifications In Jetpack Compose",
+      "summary": "Jov Mit shows how to create custom toast notifications in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=5Pk80q86890",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building AI first Android Experiences with Gemini",
+      "summary": "Google unveils an updated Androidify, an AI-powered app using Gemini and Compose to create customizable Android bot avatars.",
+      "url": "https://android-developers.googleblog.com/2025/09/androidify-ai-gemini-android-jetpack-compose-firebase-camerax.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Best practices for migrating users to passkeys with Credential Manager",
+      "summary": "Niharika Arora and Vinisha Athwani share advice for proactively guiding users toward passkeys via contextual prompts using Credential Manager.",
+      "url": "https://android-developers.googleblog.com/2025/09/best-practices-migrating-users-passkeys-credential-manager.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Elevating media playback: Introducing preloading with Media3 - Part 1",
+      "summary": "Mayuri Khinvasara Khabya explains how Media3’s preloading APIs improve playback speed and fluidity.",
+      "url": "https://android-developers.googleblog.com/2025/09/introducing-preloading-with-media3.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Data Structures: What to Use and When=",
+      "summary": "Ignacio Carrión offers a pragmatic overview of Kotlin data structures with performance-driven usage recommendations.",
+      "url": "https://carrion.dev/en/posts/kotlin-data-structures-guide/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "chasm",
+      "summary": "A WebAssembly runtime built on Kotlin Multiplatform",
+      "url": "https://github.com/CharlieTap/chasm",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Resizable Compose Preview, monthly releases and smarter AI",
+      "summary": "Android Studio’s Narwhal 3 Feature Drop adds smarter Gemini support, dynamic Compose preview resizing, Play policy linting, and better app backup/restore testing.",
+      "url": "https://android-developers.googleblog.com/2025/09/android-studio-narwhal-3-smarter-ai-backup-restore-compose-preview.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Unfold new possibilities with Compose Adaptive Layouts 1.2 beta",
+      "summary": "Google unveils Compose Adaptive Layouts 1.2 beta featuring reflow, levitate, and expanded size classes for smoother adaptive UIs on all screen formats.",
+      "url": "https://android-developers.googleblog.com/2025/09/unfold-new-possibilities-with-compose-adaptive-layouts-1-2-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Exposed inline value classes for Java in Kotlin 2.2",
+      "summary": "Kotlin 2.2 lets you generate boxed versions of methods working with value classes to make them consumable from Java code",
+      "url": "https://www.youtube.com/watch?v=KSvq7jHr1lo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "High-Performance Skiko Image Processing",
+      "summary": "Sebastian Sellmair demonstrates how Skia (Skiko) can be used in Kotlin for high-performance image processing.",
+      "url": "https://www.youtube.com/watch?v=bsaqV83LqxI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How You Use an AI Coding Agent the RIGHT Way For Mobile Development",
+      "summary": "Philipp Lackner showcases the best tips when it comes to working with AI agents, specifically Junie, inside Android Studio.",
+      "url": "https://www.youtube.com/watch?v=pOVX-6N6JOI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firestore Enterprise Edition, route-based monitoring in App Hosting, and much more!",
+      "summary": "Explore the latest advancements in Firebase with the August 2025 Release Notes.",
+      "url": "https://www.youtube.com/watch?v=76361rbBvCM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "So Many New Kotlin & Compose Features",
+      "summary": "Philipp Lackner discusses the most trending news about mobile development, especially in the Kotlin & Android ecosystem. There are many changes in Kotlin, KMP, CMP and Jetpack Compose!",
+      "url": "https://www.youtube.com/watch?v=ZmwOO5EfbQ8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Connect Model Context Protocol (MCP) servers to Android Studio",
+      "summary": "Discover how Model Context Protocol (MCP) support in Android Studio is a game changer for productivity.",
+      "url": "https://www.youtube.com/watch?v=B-wzYo7pXaA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Now in Android: 121 – Android Studio Narwhal, Android 16 QPR2 beta, and more!",
+      "summary": "Dan covers Android 16 QPR2 beta 1, the Android Studio Narwhal feature drop, Jetpack Compose 1.9, and more!",
+      "url": "https://www.youtube.com/watch?v=WZioeVSgc24",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Androidify app deep dive",
+      "summary": "Join Rebecca Franks as she explores Androidify, Google's latest open-source sample app.",
+      "url": "https://www.youtube.com/watch?v=p-Oy5lSeegg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Android Studio Narwhal 3 Feature Drop",
+      "summary": "Discover the new features and updates in Android Studio Narwhal 3 Feature Drop.",
+      "url": "https://www.youtube.com/watch?v=sExmeZIdezk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#TheAndroidShow: 2025 Summer recap",
+      "summary": "Unpack the newest features of Gemini and Android Studio Narwhal 3 including Agent Mode and Model Context Portocal (MCP).",
+      "url": "https://www.youtube.com/watch?v=qKvIzWp5Ibs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Putting Kotlin Flows Together",
+      "summary": "Dave Leeds looks at the merge(), combine(), and zip() functions from the Flow API, to see what they do and when you might want to use them.",
+      "url": "https://www.youtube.com/watch?v=Jmwr9vcmWWs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to migrate to 16 KB pages",
+      "summary": "Yacine Rezqui shares how to migrate your app to be compatible with 16 KB memory pages.",
+      "url": "https://www.youtube.com/watch?v=uIVwRPehF6c",
+      "sponsored": false
+    }
+  ]
+}

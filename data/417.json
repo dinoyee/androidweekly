@@ -1,0 +1,182 @@
+{
+  "number": 417,
+  "date": "2020-06-07",
+  "href": "/issues/issue-417",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 4.0 的 Motion Editor 入門",
+      "summary": "Rebecca Franks 介紹新版 Motion Editor 的各項功能，並示範如何在編輯器中製作 MotionLayout 動畫。",
+      "url": "https://riggaroo.dev/getting-started-with-the-motion-editor-in-android-studio-4-0/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Coroutines 執行高成本運算",
+      "summary": "Lukas Lechner 示範如何使用 coroutines，全程在主執行緒上執行高成本運算，也解釋為何正式上線的應用程式絕不該採用這種做法。",
+      "url": "https://www.lukaslechner.com/how-to-run-an-expensive-calculation-with-kotlin-coroutines-on-the-android-main-thread-without-freezing-the-ui/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "PathSense Android Geofence：速度是 Google 的 6 倍",
+      "summary": "PathSense Geofence for Android 的速度與準確度都是 Google Play Services 地理圍欄功能的 6 倍，還能可靠地喚醒背景中的應用程式。它已針對 Android O、P 和 Q 最佳化。立即取得 SDK，在自己的應用程式中免費試用！",
+      "url": "https://www.pathsense.com/android-geofence.html?utm_source=androidweekly&utm_medium=email&utm_content=androidgeofence",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Testing",
+      "summary": "Jarosław Michalik 介紹他專為 Kotlin 測試打造的網站。",
+      "url": "https://kotlintesting.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別錯過在虛擬 3D 世界舉辦的 mDevCamp 2020",
+      "summary": "中東歐規模最大的行動開發大會邁入第 9 屆，這次將在類似大型多人線上遊戲的虛擬 3D 世界舉行。6 月 10 日與 11 日兩天將深入探討行動開發業界最熱門的議題，Android／Kotlin 愛好者別錯過。票價僅 €19，另加 VAT！",
+      "url": "https://mdevcamp.eu/?utm_source=newsletter&utm_medium=email&utm_campaign=AndroidWeekly07062020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我的 IntelliJ 外掛收藏：Kotlin Fill class",
+      "summary": "Ivan Morgillo 展開系列文章，介紹實用的 IntelliJ／Android Studio 外掛。",
+      "url": "https://ivanmorgillo.com/2020/06/05/kotlin-fill-class/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 RecyclerView 中拖曳與滑動項目",
+      "summary": "Bevan Steele 發現 RecyclerView 文件對滑動項目、拖放等進階操作著墨不多，因此撰寫了這份指南。",
+      "url": "https://www.rockandnull.com/drag-and-drop-recyclerview-example/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 GraphQL Kotlin Client",
+      "summary": "Dariusz Kuc 介紹一款輕量、具型別安全性的新 GraphQL HTTP 用戶端。",
+      "url": "https://medium.com/expedia-group-tech/introducing-graphql-kotlin-client-b32dc3061a6f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons：無限符號",
+      "summary": "Mark Allison 這次示範如何以無限符號製作循環播放的載入指示動畫。",
+      "url": "https://blog.stylingandroid.com/animatedicons-infinity/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Coroutines 與 Flow 實作 Android MVI",
+      "summary": "Stavro Xhardha 使用 Kotlin Coroutines 與 Kotlin Flow API 實作 MVI 架構，並深入探討新的 StateFlow API。",
+      "url": "https://quickbirdstudios.com/blog/android-mvi-kotlin-coroutines-flow/?utm_source=reddit.com",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines：可暫停的狀態機",
+      "summary": "Coroutines 讓非同步程式碼讀起來像循序執行，也讓我們擺脫層層巢狀回呼與複雜的反應式呼叫鏈。Garima Jain 深入解析 coroutines 的運作原理。",
+      "url": "https://medium.com/google-developer-experts/coroutines-suspending-state-machines-36b189f8aa60",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "談 Android 的狀態管理",
+      "summary": "讓應用程式 UI 維持在一致且合理的狀態，是 Android 開發常見的挑戰。Márton Braun 延續系列文章，探討 Android 的狀態管理。",
+      "url": "https://zsmb.co/thoughts-about-state-handling-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 無障礙文字設計：因應不同字級與螢幕尺寸",
+      "summary": "Doug Stevenson 說明如何在 Android 上設計能適應不同字級與螢幕尺寸的文字。",
+      "url": "https://medium.com/mesmerhq/designing-accessible-text-for-android-variable-font-and-screen-sizes-392fd386aea5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "現在正是遷移至 AndroidX 的時機：理由一次看",
+      "summary": "為什麼要遷移至 Jetpack AndroidX 函式庫？Anoop M Madasseri 逐一列出理由。",
+      "url": "https://medium.com/@anoopmmadasseri/migrating-to-androidx-the-time-is-right-lets-summarize-it-f95edb33792a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines 的 suspend 函式是什麼？",
+      "summary": "Amit Shekhar 介紹 Kotlin 的 suspend 函式，以及它如何構成 Coroutines 的基礎。",
+      "url": "https://blog.mindorks.com/suspend-function-in-kotlin-coroutines",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 儲存空間的使用情境與最佳做法",
+      "summary": "Google 在文件中新增專節，說明儲存空間的使用情境與最佳做法。",
+      "url": "https://developer.android.com/training/data-storage/use-cases",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 位 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Pokedex",
+      "summary": "採用 MVVM 架構的 Android Pokedex，使用 Dagger Hilt、Motion、Coroutines 與 Jetpack（Room、ViewModel、LiveData）。",
+      "url": "https://github.com/skydoves/Pokedex",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "state-delegator",
+      "summary": "一組協助管理畫面狀態的類別。",
+      "url": "https://github.com/RedMadRobot/state-delegator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-fill-class",
+      "summary": "為空白建構式提供意圖動作（intention action）的 IntelliJ 外掛。",
+      "url": "https://github.com/suusan2go/kotlin-fill-class",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "graphql-kotlin",
+      "summary": "用於在 Kotlin 中執行 GraphQL 的函式庫。",
+      "url": "https://github.com/ExpediaGroup/graphql-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dsl-api-generator",
+      "summary": "適用於 IntelliJ IDEA 與 Android Studio 的外掛，可產生具二進位相容性、能與 Java 互通的 DSL 樣板程式碼。",
+      "url": "https://github.com/Hariofspades/dsl-api-generator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlinpoet",
+      "summary": "用來產生 .kt 原始碼檔案的 Kotlin API。",
+      "url": "https://github.com/square/kotlinpoet",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ViewBinding + ViewModel + LiveData",
+      "summary": "本週 Nate Ebel 示範如何使用 ViewBinding、ViewModel 與 LiveData 實作簡單的 MVVM 架構。",
+      "url": "https://www.youtube.com/watch?v=cWEVIOm-ipo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：聊聊 Bubbles！",
+      "summary": "本集 Romain、Chet 與 Tor 邀請 System UI 團隊的 Mady Melor 和 Artur Tsurkan，一起聊 Bubbles！",
+      "url": "http://androidbackstage.blogspot.com/2020/06/episode-140-bubbles.html",
+      "sponsored": false
+    }
+  ]
+}

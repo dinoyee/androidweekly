@@ -1,0 +1,259 @@
+{
+  "number": 563,
+  "date": "2023-03-26",
+  "href": "/issues/issue-563",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Jetpack Compose 的主題設定",
+      "summary": "Alex Styl 示範如何使用 Material 3 Compose 為 Jetpack Compose 應用程式設定主題。",
+      "url": "https://www.composables.co/tutorials/theming",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆實作 Android 應用程式內訂閱",
+      "summary": "RevenueCat 提供後端服務，並封裝 Apple 的 StoreKit 與 Google Play Billing，讓你輕鬆實作和管理應用程式內購買與訂閱。幾分鐘即可完成整合，歡迎免費試用。",
+      "url": "https://www.revenuecat.com/?utm_source=android_weekly&utm_medium=paid&utm_campaign=mar_2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Trampoline Activities",
+      "summary": "Marcello Galhardo 分享 Trampoline Activities 的實作指南。",
+      "url": "https://marcellogalhardo.dev/posts/2023/trampoline-activities/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發的 Kotlin Flow 指南與範例",
+      "summary": "Daniel Atitienei 深入解說 Kotlin Flow，並探討幾種實際應用方式。",
+      "url": "https://medium.com/@daniel.atitienei/kotlin-flows-guide-with-examples-android-b5b992212333",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓更多玩家發現你的手機遊戲",
+      "summary": "Wildlife Studios 推出過超過 60 款手機遊戲，累計下載超過 30 億次。他們將在這場線上研討會分享提升遊戲效能、讓更多玩家發現遊戲的關鍵技巧。",
+      "url": "https://go.embrace.io/WBNR-Wildlife-Maximizes-Performance-Discoverability_1AndroidWeekly.html",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Jetpack Compose 中為文字加上描邊效果",
+      "summary": "Radhika 探討如何用 Jetpack Compose 的 DrawStyle API 製作文字描邊效果。",
+      "url": "https://blog.canopas.com/how-to-apply-stroke-effects-to-text-in-jetpack-compose-b1c02c9907bd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "簡化 Kotlin 中的 Redux：用 Mutekt「修改」不可變狀態",
+      "summary": "Shreyas Patil 示範如何使用 Mutekt 函式庫簡化 Kotlin 的狀態管理。",
+      "url": "https://blog.shreyaspatil.dev/simplifying-redux-in-kotlin-mutating-immutable-states-with-mutekt",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 UiAutomator 中取得字串資源",
+      "summary": "UiAutomator 無法透過自動產生的 R 類別取得字串，Alex Zhukovich 分享了替代做法。",
+      "url": "https://alexzh.com/get-access-to-string-resources-in-uiautomator/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "緩解 R8 和 D8 的軟性驗證問題",
+      "summary": "Morten Krogh-Jespersen 說明執行階段的程式碼驗證問題，以及為什麼今後使用 R8 和 D8 時可以放心忽略它。",
+      "url": "https://medium.com/androiddevelopers/mitigating-soft-verification-issues-in-r8-and-d8-7e9e06827dfd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 App Quality Insights",
+      "summary": "Rebecca Gutteridge 介紹 Android Studio 的 App Quality Insights（AQI）視窗。開發者可直接在本機 Android Studio 專案中查看、調查並重現 Firebase Crashlytics 回報的問題。",
+      "url": "https://android-developers.googleblog.com/2023/03/evolution-of-crash-management-behind-the-scenes-app-quality-insights.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Material 3 依色調區分的表面色彩",
+      "summary": "Christian Moser 介紹新的表面色彩角色，讓大螢幕介面與豐富色彩功能的設計更有彈性。",
+      "url": "https://material.io/blog/tone-based-surface-color-m3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別預先暖機應用程式功能",
+      "summary": "Tyson Henning 說明預先暖機如何影響應用程式的啟動時間，以及該如何管理這項作業。",
+      "url": "https://medium.com/androiddevelopers/dont-prewarm-app-features-118e0a2d4bb1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 製作漸層環形進度條",
+      "summary": "想為 Jetpack Compose 專案增添色彩嗎？Nicolas Haan 示範如何使用 Canvas API 與 SweepGradient。",
+      "url": "https://www.bam.tech/article/creating-a-circular-progress-bar-with-a-gradient-using-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android CI/CD 第 2 篇：用 GitHub Actions 建置並發布到 Play Store",
+      "summary": "Bevan Steele 在第 2 篇示範如何讓 GitHub Actions 執行指令碼，建立一套在推送程式碼到指定分支時自動觸發的 CI/CD 系統。",
+      "url": "https://www.rockandnull.com/github-actions-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "工廠的工廠",
+      "summary": "寫下「WidgetFactoryFactory」時，Jesse Wilson 開始思考該如何為程式裡的事物命名。",
+      "url": "https://publicobject.com/2023/03/23/factory-factory-factory/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 製作時間選擇器",
+      "summary": "Victor Brandalise 示範如何用 Jetpack Compose 製作 24 小時制的時間選擇對話方塊。",
+      "url": "https://victorbrandalise.com/how-to-build-a-time-picker-with-jetpack-compose/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-build-a-time-picker-with-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫上 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Phosphor Icons",
+      "summary": "Phosphor 是一套用途廣泛的圖示集，適合介面、圖表、簡報等各種場合，採 MIT 授權。",
+      "url": "https://phosphoricons.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（瑞典斯德哥爾摩）",
+      "summary": "Bontouch 的目標很單純，也很有野心：打造世界上最棒的應用程式。我們的產品在 196 個國家有超過 5,000 萬人使用，目前在斯德哥爾摩與卡爾馬招募人才。歡迎加入！",
+      "url": "https://careers.bontouch.com/jobs/1460951-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kmmutils",
+      "summary": "一組 Kotlin Multiplatform 擴充功能，讓程式碼更簡潔、更有效率。",
+      "url": "https://github.com/respawn-app/kmmutils",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MilitaryJet",
+      "summary": "這個程式庫收錄可用於正式環境的範例，示範如何輕鬆撰寫可靠的 Jetpack Compose UI 測試，涵蓋每個 UI 元件及其所有可能的行為與狀態。",
+      "url": "https://github.com/emperorfin/MilitaryJet",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "redwood",
+      "summary": "Redwood 是以 Kotlin 打造 Android、iOS 與網頁反應式 UI 的函式庫。目前仍在開發中，尚不適合使用。",
+      "url": "https://github.com/cashapp/redwood/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FlowMVI",
+      "summary": "FlowMVI 是以協程為基礎的 Kotlin Multiplatform MVI 實作，設計上有幾個主要目標。",
+      "url": "https://github.com/respawn-app/FlowMVI",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Media3 準備好播放了！",
+      "summary": "Google 宣布推出 Jetpack Media3 函式庫正式版。",
+      "url": "https://android-developers.googleblog.com/2023/03/media3-is-ready-to-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Twitter 上的 droidettes",
+      "summary": "串聯全球 Android 領域的女性，支持她們發展。歡迎參加每月第 1 和第 3 個星期一舉辦的 droidette 工作坊。",
+      "url": "https://twitter.com/droidettes",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 的 Bitrise CI 檢查與觸發條件",
+      "summary": "深入了解 Bitrise 的功能，特別是 Bitrise 檢查，以及如何在建立 pull request 或推送程式碼至分支時觸發建置。",
+      "url": "https://www.youtube.com/watch?v=oSF-4swqPm4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 開發者專訪：Nicole Terc（@nicole_terc）",
+      "summary": "Nicole Terc 是 Android 軟體工程主管，她在這場輕鬆的訪談中分享自己的故事與職涯歷程。",
+      "url": "https://www.youtube.com/watch?v=6bVy_1kPgCU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 ktfmt 和 spotless 格式化 Kotlin 程式碼",
+      "summary": "Donn 和 Kaushik 聊起程式碼格式這個爭論已久的話題，並探討如何用工具自動處理。",
+      "url": "https://fragmentedpodcast.com/episodes/242/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin Contracts 實現智慧型別轉換",
+      "summary": "你知道呼叫自己寫的函式，也能讓 Kotlin 自動轉換變數的型別嗎？Dave Leeds 示範如何使用 Kotlin 的實驗性 Contracts 功能做到這一點。",
+      "url": "https://www.youtube.com/watch?v=LFmF6kuYItc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用設計權杖為產品介面配色",
+      "summary": "了解如何使用 Material Design 3 的設計權杖，將配色方案套用至產品 UI。",
+      "url": "https://www.youtube.com/watch?v=KKxpJpbEwew",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio 幕後花絮",
+      "summary": "Raluca Sauciuc 與 Tor、Romain 一起聊 Android Studio 的幕後故事。",
+      "url": "https://adbackstage.libsyn.com/episode-196-android-studio-behind-the-scenes",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 基礎：集合排序，集合系列第 6 篇",
+      "summary": "這是 Stavro Xhardha 介紹 Kotlin 集合的系列文章第 6 篇。",
+      "url": "https://www.youtube.com/watch?v=r1Lv4LYzZcU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "讓偵錯更輕鬆的 Logcat 新功能！",
+      "summary": "Charfaoui Younes 示範如何使用 Android Studio 的 Logcat 新功能，輕鬆為應用程式偵錯。",
+      "url": "https://www.youtube.com/watch?v=Py_Qo6fpdsg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "社群技巧：用 Lazy 版面配置做出有趣的設計",
+      "summary": "Manuel Perera 示範如何微調其中一種 Compose 版面配置，做出有趣而複雜的視覺效果，並說明用 Compose 實作的好處。",
+      "url": "https://www.youtube.com/watch?v=s0CRRJbpHl4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 版面配置與修飾子的 MAD Skills 系列總結",
+      "summary": "Simona Stojanovic 為這個探討 Compose 版面配置與修飾子的 MAD Skills 系列收尾，回顧各場分享的內容。",
+      "url": "https://medium.com/androiddevelopers/compose-layouts-and-modifiers-mad-skills-wrap-up-1fe4621c64",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Leak Canary 作者 P.Y. 聊 Android 效能",
+      "summary": "P.Y. 和 Mitch 聊 Android 效能、記憶體洩漏、效能監控工具、Square 的 Android 開發，以及 P.Y. 在 Square 擔任 L8 Android 開發者的歷程。",
+      "url": "https://www.youtube.com/watch?v=RCcA5f13ESo",
+      "sponsored": false
+    }
+  ]
+}

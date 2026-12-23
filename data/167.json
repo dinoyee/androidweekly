@@ -1,0 +1,189 @@
+{
+  "number": 167,
+  "date": "2015-08-23",
+  "href": "/issues/issue-167",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nearby SDK、API 文件與 GitHub 範例已上線！",
+      "summary": "使用 Nearby.Messages 為 Android 與 iOS App 加入跨平台近距離互動功能。最遠可達 100 英尺，也可用「earshot」將距離限制在 5 英尺內。即使使用者關閉藍牙仍可運作，無須在 manifest 中新增權限，並向下支援至 Gingerbread。",
+      "url": "https://plus.google.com/+AndrewBunner/posts/JePygnbFrbD",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "這項功能該做成函式庫嗎？",
+      "summary": "Ryan Harter 出身顧問業，業界常想把什麼都做成函式庫。他分享幾個判斷技巧，幫你決定哪些功能值得獨立成函式庫。",
+      "url": "http://ryanharter.com/blog/2015/08/20/should-this-be-a-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "和 JR Raphael 聊 M 的正式名稱 Marshmallow",
+      "summary": "Chris Lacy 與來賓 JR Raphael 回顧本週新聞，解讀 M 的正式名稱，討論它對未來 Android 版本編號與標誌可能帶來的影響，也聊到 M Preview 本身的更新。",
+      "url": "http://theblerg.net/podcast/11",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Drawable 著色",
+      "summary": "這篇短文示範如何為 Drawable 和點陣圖著色，讓色彩與目前的主題一致。",
+      "url": "http://andraskindler.com/blog/2015/tinting_drawables/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Percent Support Library 依百分比設定尺寸與邊界",
+      "summary": "Google 推出新的 Percent Support Library。透過 PercentFrameLayout 與 PercentRelativeLayout，就能輕鬆以整體尺寸的百分比指定 View 的大小和外邊距。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/C8oaLunpEEj",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 6.0 SDK 隨筆",
+      "summary": "每當 Google 發布新版 SDK 平台，Mark Murphy 都會翻查各方資訊，找出值得開發者多留意的細節。",
+      "url": "https://commonsware.com/blog/2015/08/17/random-musings-android-6p0-sdk.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Google 信標平台正確使用附件",
+      "summary": "在 Google 信標平台上，你可以透過 Proximity Beacon API 的附件，將資訊與已註冊的信標建立關聯，再用 Nearby Messages API 將附件以訊息形式傳到使用者的裝置。",
+      "url": "http://googledevelopers.blogspot.com/2015/08/whats-in-message-getting-attachments.html?linkId=16440270",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "談「預防性最佳化」",
+      "summary": "Colt McAnlis 解釋，為什麼有些看似「過早」的最佳化，其實是在預防問題。",
+      "url": "https://medium.com/google-developers/the-truth-about-preventative-optimizations-ccebadfd3eb5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android Studio 開發外掛程式",
+      "summary": "為 Android Studio 開發外掛程式的做法與 IntelliJ IDEA 大致相同，只需多幾個步驟。",
+      "url": "http://yvonne.idescout.com/2015/08/writing-plugins-for-android-studio.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TextInputLayout",
+      "summary": "新的 TextInputLayout 擴充了標準 EditText 控制項，讓提示與錯誤文字更好處理。Mark Allison 示範如何使用，並說明如何避開錯誤文字的一個陷阱。",
+      "url": "https://blog.stylingandroid.com/textinputlayout/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "小漏洞也能讓大船沉沒",
+      "summary": "本文源自 Pierre-Yves Ricau 開發 LeakCanary 時的一串內部電子郵件。他發現一處奇怪的記憶體洩漏，於是深入追查原因。",
+      "url": "https://corner.squareup.com/2015/08/a-small-leak.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別打斷使用者的操作流程",
+      "summary": "Hannes Dorfmann 在這篇文章中深入示範如何使用 RecyclerView，讓使用者能一路順暢地完成操作。",
+      "url": "http://hannesdorfmann.com/android/dont-interrupt-user-flow/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "簡單又美觀的 App 內訊息功能",
+      "summary": "在 App 加入 SupportKit，使用者就能像傳訊息給朋友一樣輕鬆聯絡你。他們可以直接在 App 的美觀介面撰寫訊息，送到你的收件匣、Slack 或慣用的 CRM。你的回覆也會立即送回 App。",
+      "url": "https://supportkit.io/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 Intel® XDK 簡化工作流程",
+      "summary": "寫一次，就能在各處發布。容易上手的 Intel® XDK 簡化開發流程，幫助 HTML5 App 快速上市。你可以設計、除錯 HTML5 App，並部署到多種裝置與應用程式商店。詳見介紹。",
+      "url": "https://software.intel.com/en-us/intel-xdk?cid=&utm_content=General_Developers&utm_medium=Newsletter%20Placement&utm_source=Android%20Weekly&utm_campaign=Android%20ASMO%20Q3%2015%20Digital%20Marketing%20Campaign",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "啟動畫面換個名字還是一樣糟",
+      "summary": "Google 不知為何決定把 Splash Screen 納入設計指南。如今雖然改叫「Launch screen」，本質還是一樣：App 載入時讓使用者等候的畫面。",
+      "url": "http://www.androiduipatterns.com/2015/08/splash-screen-with-any-other-name-is.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師：一起開發 SDK！",
+      "summary": "PSPDFKit 為包括 Dropbox 在內的數千款 App 提供核心功能，從 Lufthansa 駕駛艙到倫敦地鐵都有它的身影。這會是你至今參與過最有趣、也最複雜的專案之一。我們正在為這支人才濟濟的團隊招募新成員。",
+      "url": "https://pspdfkit.com/jobs/#section_android",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "我們正在尋找對 Android 開發有熱忱的夥伴，加入科隆總部與多特蒙德新據點，一起開發原生 App。我們提供充滿活力的環境與舒適的工作條件。",
+      "url": "https://www.grandcentrix.net/2015/08/16/news/jobs/senior-android-entwickler-mw-koeln/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師：一起開發 SDK",
+      "summary": "我們使用 RxJava 與 C++ 14 開發 Android 版 PSPDFKit。這個專案已獲許多 App 採用，技術上充滿挑戰，也還有很多工作等著完成。團隊成員各有所長，也享有遠端工作的好處。想接受挑戰，就把履歷寄給我們。",
+      "url": "https://pspdfkit.com/jobs/#section_android",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Constant Contact, Inc. 正在招募資深 Android 開發者，為中小企業打造更好的 Android App。你將與 Android 和 iOS 開發團隊密切合作，運用 RxJava、Dagger 等工具開發整合至 App 的核心技術。",
+      "url": "http://rolp.co/9Liy8",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-Boilerplate",
+      "summary": "這款簡單的範本 App 示範如何下載、持久化儲存及同步資料，並以常見版面配置呈現。它使用 Design Support 函式庫、資料快取與新的 Test Modules，將功能測試與正式程式碼分開。",
+      "url": "https://github.com/hitherejoe/Android-Boilerplate",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CoordinatorLayoutExample",
+      "summary": "這個範例嘗試重現 Hangouts 4.0 的個人資料頁動畫，示範 CoordinatorLayout.Behavior 的用法。",
+      "url": "https://github.com/saulmm/CoordinatorLayoutExample",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Support Library API 差異報告",
+      "summary": "這份報告詳列 Android Support Library 從 22.2.1 到 23 的 API 變更。",
+      "url": "https://developer.android.com/sdk/support_api_diff/23/changes.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Support v23 函式庫修正的問題",
+      "summary": "這份清單列出支援函式庫在最新 v23 版修正的問題。",
+      "url": "https://code.google.com/p/android/issues/list?can=1&q=label:Version-Support-23",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "用 Genymotion 2.5 進行 Android 測試與持續整合",
+      "summary": "這場線上直播講座示範如何使用新版 Genymotion 2.5 進行 Android 插樁測試與持續整合。",
+      "url": "https://www.youtube.com/watch?v=atrjbbLtEHE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Android Dialogs: Katherine Kuan",
+      "summary": "Chiu-Ki 與 Google 開發者倡議者 Katherine Kuan 聊如何教 Android 開發。",
+      "url": "https://www.youtube.com/watch?v=8ZQrdSOvnJE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Apps World London，11 月 18–19 日於倫敦舉行",
+      "summary": "Apps World 匯聚開發者、領導品牌、電信業者、新創公司與投資人，仍是唯一能與全球 App 社群交流、尋找合作夥伴並一同歡聚的平台。活動包含 11 場研討會、300+ 位講者、250+ 家參展商，還有 Start Up Zones 與 The Appsters Awards，預計現場交流熱絡。",
+      "url": "http://europe.apps-world.net/?utm_source=mediapartner&utm_medium=banner&utm_campaign=Andriod%20weekly",
+      "sponsored": false
+    }
+  ]
+}

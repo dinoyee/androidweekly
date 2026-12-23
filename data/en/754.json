@@ -1,0 +1,175 @@
+{
+  "number": 754,
+  "date": "2026-11-22",
+  "href": "/issues/issue-754",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Will your team cause the next front-page outage?",
+      "summary": "Post-release quality is the top concern for 75% of mobile EMs, and it's one of the main areas that causes non-mobile leadership to lose confidence in mobile. See what's at stake for teams like yours in the 2026 State of Mobile Release Management report.",
+      "url": "https://www.runway.team/state-of-mobile-release-management?utm_source=android-weekly&utm_medium=newsletter&utm_campaign=mrm-report&utm_content=2026-11-20",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Resolving Koin Dependencies from Swift",
+      "summary": "Daniel Bertoldi shows how to resolve Koin dependencies from Swift in KMP projects.",
+      "url": "https://touchlab.co/resolving-koin-dependencies-from-swift",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Too many parameters in one composable?",
+      "summary": "Kai Zhu explains why many navigation callback parameters in Navigation 3 are acceptable, and CompositionLocal only hides them.",
+      "url": "https://rengwuxian.com/blog/nav-3-multi-out-en/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile debugging: full context, no sampling",
+      "summary": "Debugging mobile apps is weird: intermittent connections, mid-onboarding drop-offs, edge cases on devices you've never tested. bitdrift captures 100% of data, unsampled and in real time, so it’s immediately queryable by engineers and agents. Try bitdrift: mobile observability for the real world.",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ship smarter keep rules: How library providers can unblock app-level DEX code optimization",
+      "summary": "Breana Tate outlines how library providers can write narrow R8 consumer keep rules that unblock app-level DEX optimization.",
+      "url": "https://developer.android.com/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "An on-device agent for BikeShare using the ML Kit GenAI agent API and AppFunctions",
+      "summary": "John O'Reilly shows how to build an on-device BikeShare chat agent using the ML Kit GenAI agent API and AppFunctions.",
+      "url": "https://johnoreilly.dev/posts/bikeshare-mlkit-agent/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animating Angles in Jetpack Compose",
+      "summary": "Sinasamaki shows how to animate degrees smoothly across the 0° line in Jetpack Compose.",
+      "url": "https://www.sinasamaki.com/animate-degree-as-state-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Teaching a Compose Multiplatform App to Be a Website",
+      "summary": "Vladislav Kochetov shares what broke and changed when turning a Compose Multiplatform app into a website.",
+      "url": "https://vladleesi.dev/posts/2026-11-19-teaching-a-compose-multiplatform-app-to-be-a-website.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "One Codebase, Six Apps on the Play Store: An Architecture Deep Dive",
+      "summary": "Shiva Thapa walks through a Kotlin Multiplatform monorepo that ships six Android apps from one codebase.",
+      "url": "https://medium.com/@shivathapaa/one-codebase-six-apps-on-the-play-store-an-architecture-deep-dive-bdeb266a73ab?sharedUserId=shivathapaa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to avoid burning your rate limit — Autocomplete in Compose Multiplatform",
+      "summary": "Roland Mostoha walks through token-saving autocomplete for place search in Compose Multiplatform using LocationIQ.",
+      "url": "https://medium.com/@RolandMostoha/how-to-avoid-burning-your-rate-limit-autocomplete-in-compose-multiplatform-4e57e28b7c32",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Swift Export in Kotlin Multiplatform: What Changes at the Swift Boundary",
+      "summary": "Ravi Rawal examines how Swift export changes Kotlin Multiplatform's interoperability with Swift, including async and sealed types.",
+      "url": "https://medium.com/proandroiddev/kotlin-swift-export-multiplatform-9ffb4dccc23a",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "mallet-ui",
+      "summary": "A tactile Android Views design system in Kotlin, offering 55 components, theming, and motion without Compose.",
+      "url": "https://github.com/AvalonskyAfar/mallet-ui",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Expanding Android developer verification in 2027",
+      "summary": "Google announces global rollout of Android developer verification beginning January 2027 with seven app distributors.",
+      "url": "https://developer.android.com/blog/posts/android-developer-verification-2027",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Beyond the app: Expanding buyer reach across new surfaces with Google Play",
+      "summary": "Google Play expands product discovery across Play Store search, web, and Gemini with new Merchandising and optimization tools.",
+      "url": "https://developer.android.com/blog/posts/beyond-the-app-google-play-buyer-reach",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Toolchain 0.14: Agentic Development and iOS Publishing",
+      "summary": "JetBrains releases Kotlin Toolchain 0.14, adding iOS TestFlight publishing and agentic development support.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/11/kotlin-toolchain-0-14-agentic-development-and-ios-publishing/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Elevating apps: New adaptive quality standards on Google Play",
+      "summary": "Google Play announces adaptive quality requirements, requiring Tier 3 compliance and foldable screenshots by April 2027.",
+      "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Elevating games: New large screens and foldables quality standards on Google Play",
+      "summary": "Google Play sets new large screen and foldable quality requirements for games, starting with screenshots in 2027.",
+      "url": "https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new in the Jetpack Compose November '26 release",
+      "summary": "Google releases the stable Jetpack Compose November '26 update, bringing Compose 1.13 with progressive blur, polygon shapes, and Material 3 1.5.0.",
+      "url": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "No More StateFlow?! - The New Compose AppState API!",
+      "summary": "Philipp Lackner explores the new Compose AppState API as an alternative to StateFlow for UI state.",
+      "url": "https://www.youtube.com/watch?v=i4PPrVAd0DI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Build your app idea with Kotlin Toolchain and Multiplatform",
+      "summary": "Kotlin by JetBrains shows how to build a multiplatform app using Kotlin Toolchain and Kotlin Multiplatform.",
+      "url": "https://www.youtube.com/watch?v=zsnSF5vqFr8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Yes, Android & KMP Have a New State Management Pattern (Here's Why I'll Use It)",
+      "summary": "Philipp Lackner explains the new AppState API in Jetpack Compose for managing state without RxJava or Flows.",
+      "url": "https://www.youtube.com/watch?v=b181Ay1DDg0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Coroutines: Full 4-Hour Course",
+      "summary": "Kotlin by JetBrains covers coroutines in a free four-hour course on building efficient concurrent systems.",
+      "url": "https://www.youtube.com/watch?v=2kkvXR-J45E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building ReelRoom: A 1M-Token Android Video Editor with Gemini 4 Neon",
+      "summary": "Android Developers demonstrates ReelRoom, a Gemini 4 Neon-powered Android video editor loading ~1K clips into one context window.",
+      "url": "https://www.youtube.com/watch?v=zW-bDDKycmU",
+      "sponsored": false
+    }
+  ]
+}

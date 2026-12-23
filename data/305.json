@@ -1,0 +1,203 @@
+{
+  "number": 305,
+  "date": "2018-04-15",
+  "href": "/issues/issue-305",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造你的第一款 Android 應用程式：時區轉換器",
+      "summary": "Dragos Holban 在這篇 Android 教學中，從頭到尾示範如何打造一款時區轉換應用程式。",
+      "url": "https://dragosholban.com/2018/02/24/build-your-first-android-app-a-time-zone-converter/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 的 kscript 預先處理資料",
+      "summary": "Ken Yee 協助開發 Droidcon Boston 應用程式時，使用開源 Kotlin 腳本環境 kscript 處理 Firebase Realtime Database 所需的資料。他分享了具體做法。",
+      "url": "https://medium.com/@kenkyee/using-kotlin-kscript-for-preprocessing-data-1dbff4eae292",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TDD 與「程式碼工作量固定」的謬誤",
+      "summary": "本文探討為什麼同步撰寫實作與測試如此重要。",
+      "url": "http://geepawhill.org/tdd-the-lump-of-coding-fallacy/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何改善應用程式的轉換策略",
+      "summary": "在 Medium 的 Google Play apps and games 專欄中，參考其他開發者的訣竅與案例，學習如何從多個面向著手，制定適合自家業務的轉換策略。",
+      "url": "https://medium.com/googleplaydev/increase-conversions-in-your-android-app-with-a-multidimensional-approach-e9dd5c659528",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 輕鬆撰寫自訂 Rx 運算子",
+      "summary": "ReactiveX（Rx）以豐富強大的運算子聞名，只需幾行程式碼就能處理資料。Rahul Chowdhury 示範如何用 Kotlin 擴充函式簡化自訂運算子的寫法。",
+      "url": "https://upcurve.engineering/custom-rx-operators-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ImageDecoder 入門",
+      "summary": "Mark Allison 發現 Android P 開發者預覽版加入了新的 ImageDecoder，並介紹它有趣又實用的功能。",
+      "url": "https://blog.stylingandroid.com/imagedecoder-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識反應式 MVP 框架 Slick",
+      "summary": "Reza Nasirloo 介紹 Android 的反應式 MVP 框架 Slick。這個框架雖然剛起步，已頗有看頭。也別錯過「函式庫與程式碼」區的程式碼。",
+      "url": "https://medium.com/@m.reza.nasirloo/introducing-slick-the-reactive-mvp-framework-b083222db5f9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Kotlin 集合，第 1 篇",
+      "summary": "Andrew Khrystian 在首篇文章中深入探討 Kotlin 如何處理集合，說明 List 和 MutableList 在可變性上的差異，以及各自的適用時機。",
+      "url": "https://www.runtastic.com/blog/en/kotlin-collections-inside-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Room 的實戰經驗",
+      "summary": "Mark Ng 分享使用 Room 的實務經驗，從建立 DAO 類別、資料庫遷移一路談到測試。打算在應用程式中採用 Room 的開發者值得一讀。",
+      "url": "https://medium.com/@markchristopherng/using-room-our-real-life-experience-b1e4875cb2f1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 LiveData 和 Retrofit 精簡錯誤處理",
+      "summary": "Egbai Mmumene 說明向 API 請求資料時，如何妥善處理錯誤。",
+      "url": "https://proandroiddev.com/concise-error-handling-with-livedata-and-retrofit-15937ceb555b",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 64k 名 Android 開發者",
+      "summary": "你可以直接在我們的網站刊登職缺，也可以聯絡 Martin 刊登贊助文章，推廣能協助 Android 開發者工作的產品或服務。",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "加入 IDAGIO，擔任 Android 工程師",
+      "summary": "我們是一家科技公司，致力為古典樂愛好者打造全球最好的串流服務。加入我們的開發團隊，親身參與開發流程的每個階段。",
+      "url": "https://idagio-jobs.personio.de/job/22339",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Clue 是全球成長最快的經期與生育力追蹤應用程式。我們是位於柏林、獲創投支持的 55 人新創團隊。Clue 的 Android 版在全球有數百萬名使用者，這也為團隊帶來令人振奮的挑戰。",
+      "url": "https://clue.workable.com/jobs/686950",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-tips-tricks",
+      "summary": "Android 開發技巧速查表。",
+      "url": "https://github.com/nisrulz/android-tips-tricks",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shot",
+      "summary": "Shot 是一款 Gradle 外掛，讓你更容易用 Facebook 的 Screenshot Tests For Android 執行螢幕截圖測試。",
+      "url": "https://github.com/Karumi/Shot",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "chicago-roboto",
+      "summary": "這是 Chicago Roboto 2017 的應用程式，內容完全來自 data.json 中的 Firebase 資料。",
+      "url": "https://github.com/rharter/chicago-roboto",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "BleGattCoroutines",
+      "summary": "這個函式庫讓你在 Android 上更輕鬆、安全地使用 BluetoothGatt。專案所附範例已在 Android Wear 上測試成功，預期在 Android Things 等其他 Android 變體上也能同樣運作。",
+      "url": "https://github.com/Beepiz/BleGattCoroutines",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Slick",
+      "summary": "一款使用起來很順手的反應式 Android MVP 框架。",
+      "url": "https://github.com/MRezaNasirloo/Slick",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Convalida",
+      "summary": "Convalida 是欄位驗證函式庫，從簡單的必填檢查到使用正規表示式的複雜驗證都能處理。開發者可以透過註解設定驗證規則，也能搭配 Dagger、ButterKnife 等多數函式庫使用。",
+      "url": "https://github.com/WellingtonCosta/convalida",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "YoutubeUX",
+      "summary": "這款範例應用程式以 Android Architecture Components 實作 MVVM 架構，並用 ConstraintLayout 示範 YouTube 播放器動畫。所有程式碼皆以 Kotlin 撰寫。",
+      "url": "https://github.com/burhanrashid52/YoutubeUX",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google IO 2018 議程分析",
+      "summary": "這篇文章根據已公布的議程，預測 Google IO 2018 將發表哪些內容。可惜議程沒提到 Fuchsia，屆時再看看有哪些發表。",
+      "url": "https://medium.com/@elye.project/google-io-2018-schedule-analysis-1085e9ae1d4f",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ConstraintLayout 1.1.0",
+      "summary": "這個穩定版修正了 1.0 版的多項問題，並加入新的 Optimizer 以提升版面配置效能。",
+      "url": "https://androidstudio.googleblog.com/2018/04/constraintlayout-110.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.1.1 發布",
+      "summary": "Google 推出 Android Studio 3.1.1，修正「Gradle-aware Make」消失的問題。",
+      "url": "https://developer.android.com/studio/releases/index.html#3-1-0",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Gradle Plugin 3.2 alpha 10 的 Lint 更新",
+      "summary": "AGP 3.2 alpha 10 的 Lint 現在可以一次調整整個類別的檢查項目。",
+      "url": "https://twitter.com/JakeWharton/status/983449849415847936?s=03",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "DroidKaigi：用 Conductor 和 Kotlin 告別 Fragment",
+      "summary": "使用 Fragment 遇到困難，正在找替代方案嗎？Miquel Beltran 試用 Conductor 後相當喜歡，並示範它能做到哪些事。",
+      "url": "https://www.youtube.com/watch?v=rsmvQBGJYcM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin Arrow 進行函數式程式設計",
+      "summary": "Fragmented 在本集展開另一個共 2 集的系列，這次邀請到 Kotlin Arrow 團隊！",
+      "url": "http://fragmentedpodcast.com/episodes/120/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 89：談反射",
+      "summary": "Chet 和 Tor 在本集與 ART 團隊的 Brian Carlstrom 討論 Android P 對非 SDK 介面的新限制。",
+      "url": "http://androidbackstage.blogspot.com/2018/04/episode-89-upon-reflection.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio 導覽快捷鍵",
+      "summary": "Nate Ebel 介紹幾個實用的 Android Studio 導覽快捷鍵，能大幅提升開發效率與生產力。",
+      "url": "https://www.youtube.com/watch?v=989HjIZkM-4&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

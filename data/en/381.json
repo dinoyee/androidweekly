@@ -1,0 +1,203 @@
+{
+  "number": 381,
+  "date": "2019-09-29",
+  "href": "/issues/issue-381",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "WindowInsets — Listeners to layouts",
+      "summary": "You may know that handling window insets can be complex. Chris Banes has come up with some methods which hopefully make handling insets a little easier.",
+      "url": "https://chris.banes.dev/2019/04/12/insets-listeners-to-layouts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Managing your local work in Android Studio",
+      "summary": "Balogh Tamás describes all the ways Android Studio helps you interact with your version control system.",
+      "url": "https://blog.autsoft.hu/managing-your-local-work-in-android-studio/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Access real Android devices from around the world",
+      "summary": "Understand your app's login time, cold startup time, APK size, method count, battery usage, network calls, progressive loading, network requests, image load time, search execution time, third party calls (SDK, API etc) and more. Start your Free Trial",
+      "url": "https://ui.headspin.io/register?utm_source=androidweekly&utm_medium=newsletter&referral=start-testing-androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Drive your UI with SQLDelight’s views",
+      "summary": "Leandro Favarin describes how using SQLite views can simplify the code that SQLDelight generates.",
+      "url": "https://leandrofavarin.com/sqldelight-powerful-codegen",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tired of job applications? 🙄",
+      "summary": "So are we 😜. Join Hired, the #1 career marketplace for Android Engineers where companies apply to you, not the other way around. Get salary details and equity upfront, before the interview. Choose the tech stack. Plus, no more applications.",
+      "url": "http://hired.com/join?utm_source=sponsor&utm_medium=cpc&utm_campaign=(b2c)(r-swe)(q3-19-android-weekly)&utm_content=job-apps",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hidden mistakes with Shared Element Transitions",
+      "summary": "In this article Dmitry Berdnikov covers a few mistakes which have cost him a lot of time when using Shared Element Transition and shows how to avoid them.",
+      "url": "https://medium.com/redmadrobot-mobile/hidden-mistakes-with-shared-element-transitions-65d79831c63",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Swiggy uses In-App Update API for better App adoption",
+      "summary": "In this article, Sarabjeet Singh talks about the recommended approach for implementing In-App Update API using code snippets and also covers how he has implemented the In-App Update Flow in an app.",
+      "url": "https://bytes.swiggy.com/how-swiggy-uses-in-app-update-api-for-better-app-adoption-dc04d2f62e0e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Assistant Smart Home Part 2: API Implementation",
+      "summary": "Daniel Myers continues his series on building voice-controlled devices with Google Assistant. In this part he describes how incoming and outgoing calls work, along with some error handling.",
+      "url": "https://medium.com/google-developers/jdanielmyers-smart-home-eac8f87fd56e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "View Binding: Performance",
+      "summary": "Mark Allison did some benchmarking to determine how much time the new view binding feature of Android Studio & Android Gradle Plugin adds to build times.",
+      "url": "https://blog.stylingandroid.com/view-binding-performance/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "View Binding and Android Studio Versions",
+      "summary": "Mark Murphy explains how the new view binding isn't really tied to Android Studio, but the Android Gradle Plugin 3.6.0-alpha11 or higher.",
+      "url": "https://commonsware.com/blog/2019/09/22/view-binding-android-studio-versions.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 Optimization: Class Reflection and Forced Inlining",
+      "summary": "Jake Wharton describes how R8's replacing calls to getClass() with a class literal is a very small optimization, but enables other optimizations down the line.",
+      "url": "https://jakewharton.com/r8-optimization-class-reflection-and-forced-inlining/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Add custom live templates in Android Studio",
+      "summary": "Jovche Mitrejchevski demonstrates the power of custom live templates in Android Studio, and how you can create your own.",
+      "url": "https://proandroiddev.com/add-custom-live-templates-in-android-studio-11b59dd0284d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Functional Programming with Kotlin and Arrow",
+      "summary": "In this tutorial, Massimo Carli teaches the fundamentals of functional programming and how various Kotlin language features enable functional programming concepts.",
+      "url": "https://www.raywenderlich.com/9527-functional-programming-with-kotlin-and-arrow-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "30 Things We Often Forget When Designing Mobile Apps",
+      "summary": "This article is a memo that will remind you about the things you need to design before sending your app to AppStore/GooglePlay.",
+      "url": "https://uxplanet.org/30-things-we-often-forget-when-designing-mobile-apps-ae30cc3b2c6b",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "We provide a platform for companies to ensure that their employees are happy and have a suitable environment to reach their full potentials. We're in the early stage of developing an app in Kotlin so there are many decisions to be made and, naturally, no technical debt.",
+      "url": "https://peakon.workable.com/jobs/726306",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "At Onfido we develop an Android library used by millions of users as part of the onboarding flows of apps like Revolut, Barclays, Couchsurfing or Babylon Health. Also, very interesting greenfield projects in the identity field on our roadmap.",
+      "url": "https://onfido.workable.com/jobs/672450",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "Valtech is busy building the future, and we’re looking for Senior Android Engineers that want to help us make sure it works.",
+      "url": "https://www.valtech.com/career/jobs/androidengineerstdiego/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AddressPicker",
+      "summary": "A simple light weight android library to pick address from google map and places API",
+      "url": "https://github.com/BilalSiddiqui/AddressPicker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SurveyKit",
+      "summary": "Do you want to display a questionnaire to get the opinion of your users? A survey for a medical trial? A series of instructions in a manual-like style? SurveyKit is an Android library that allows you to create exactly that.",
+      "url": "https://github.com/quickbirdstudios/SurveyKit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "rally",
+      "summary": "Rally, from the Material Design Studies, is a personal finance \"app\" that uses Material Design components and Material Theming to create an on-brand experience with a data-driven aesthetic.",
+      "url": "https://github.com/hashlin/rally",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-lint-checks-demo",
+      "summary": "A demo project that shows how to setup and write some basic custom lint checks.",
+      "url": "https://github.com/alexjlockwood/android-lint-checks-demo",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Unlock your creativity with Google Play Pass",
+      "summary": "Google announces Play Pass, a new subscription service offering access to hundreds of apps and games, completely free of ads and in-app purchases. It is currently invitation-only, though they're regularly inviting more developers to participate.",
+      "url": "https://android-developers.googleblog.com/2019/09/unlock-your-creativity-with-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase Summit 2019",
+      "summary": "All Sessions from Firebase Summit 2019 in Madrid, Spain.",
+      "url": "https://www.youtube.com/playlist?list=PLl-K7zZEsYLk2OolaVXVyYrFErctrZXSX",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introducing Firebase App Distribution",
+      "summary": "Introducing Firebase App Distribution, built as the next evolution of Fabric’s Crashlytics Beta, gives you the ability to manage all of your pre-release testing on Android and iOS in one place",
+      "url": "https://www.youtube.com/watch?v=SiPOaV-5j9o&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin/Everywhere Minsk",
+      "summary": "All the presentations from Kotlin/Everywhere in Minsk. Note that some videos are in Russian, the rest are in English.",
+      "url": "https://www.youtube.com/playlist?list=PL0SwNXKJbuNmNzTBowoiL7tem0-1gOsmo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon NYC 2019",
+      "summary": "Videos of all the presentations from Droidcon NYC 2019",
+      "url": "https://www.droidcon.com/videos?path=NewYork%20City",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin or Java – Which one should you learn?",
+      "summary": "In this episode Donn answers this question and gives points on why both languages are valid options and why you might want to consider one over the other.",
+      "url": "https://fragmentedpodcast.com/episodes/175/",
+      "sponsored": false
+    }
+  ]
+}

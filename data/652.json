@@ -1,0 +1,210 @@
+{
+  "number": 652,
+  "date": "2024-12-08",
+  "href": "/issues/issue-652",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "一行程式碼就能加入付費牆",
+      "summary": "讓應用程式的付費牆更容易設定與測試。使用 RevenueCat Paywalls 即可遠端設定及編輯整個付費牆畫面，無須等待 App Review。",
+      "url": "https://www.revenuecat.com/docs/tools/paywalls?utm_medium=sponsored&utm_source=newsletter&utm_campaign=android_weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "縮短 Android 開發的回饋週期",
+      "summary": "Saket Narayan 分享幾個建議，幫你找出能快速獲得回饋的開發方式。",
+      "url": "https://saket.me/fast-feedback-loops/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 實作即時相機 OCR",
+      "summary": "Anil Kumar Beesetti 探討如何在 Jetpack Compose 中實作具備 OCR 功能的即時相機預覽畫面。",
+      "url": "https://www.paleblueapps.com/rockandnull/live-camera-ocr-jetpack-compose-guide/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 實作 MVI 架構的 5 個步驟",
+      "summary": "Anitaa Murthy 最近為了更了解 MVI 架構，動手做了一款簡單的筆記應用程式，並分享實作方式。",
+      "url": "https://blog.kotlin-academy.com/5-steps-to-implement-mvi-architecture-with-jetpack-compose-383c4f72406f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的螢幕截圖測試",
+      "summary": "Oliver Vicente 介紹一款適合在 Jetpack Compose 中進行螢幕截圖測試的工具。",
+      "url": "https://proandroiddev.com/screenshot-testing-in-jetpack-compose-bbed440ea19a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose 中實作拖放有多容易？",
+      "summary": "Mustafa Khaled 示範現在如何在 Compose 中更輕鬆地實作拖放功能。",
+      "url": "https://proandroiddev.com/how-easy-is-drag-and-drop-in-compose-e66d47ae8e5f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造優質、吸引人且適齡應用程式的四個訣竅",
+      "summary": "Google 分享重要提醒與最新資訊，說明如何協助開發者在 Android 生態系中打造優質、吸引人且適齡的應用程式。",
+      "url": "https://android-developers.googleblog.com/2024/12/build-high-quality-enagaing-age-appropriate-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Vulkan 1.4：應用程式載入更快、卡頓更少、記憶體用量更低",
+      "summary": "Shahbaz Youssefi 探討 Vulkan 最新的 Host Image Copy 功能為何對 Android 影響深遠。",
+      "url": "https://medium.com/androiddevelopers/vulkan-1-4-faster-app-loads-less-stutter-and-less-memory-usage-host-image-copy-is-a-game-53c57e531f5d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "UI 狀態、回呼與相等性陷阱",
+      "summary": "Stojan Anastasov 探討在資料類別中使用函式型別屬性會造成哪些問題，尤其是對相等性判斷的影響。",
+      "url": "https://sanastasov.dev//2024/ui-state-callbacks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Compose Multiplatform 專案中加入平台專屬圖示",
+      "summary": "Alex Zhukovich 探討如何讓 Compose Multiplatform 專案支援各平台專屬的圖示。",
+      "url": "https://alexzh.com/how-to-add-platform-specific-icons-to-a-compose-multiplatform-project/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Compose Animation 的運作原理（第 II 篇）",
+      "summary": "Sagar Viradiya 在第二篇探討 Compose Animation 系統如何以 Animation API 為基礎建構而成。",
+      "url": "https://sagarviradiya.dev/posts/compose-animation-part-02/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 BlockHound 追蹤非阻塞式調度器中的阻塞呼叫",
+      "summary": "Marcin Moskała 示範如何用 BlockHound 追蹤 Kotlin Coroutines 非阻塞式調度器中的阻塞呼叫。",
+      "url": "https://kt.academy/article/blockhound",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Jetpack Compose 文字欄位的提示動起來",
+      "summary": "sinasamaki 示範如何為文字欄位的提示文字製作活潑的動畫。",
+      "url": "https://www.sinasamaki.com/animated-text-field-hint-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 測試不同的導覽方式",
+      "summary": "Eevis Panula 分享多個範例，示範如何為不同的導覽方式撰寫測試。",
+      "url": "https://eevis.codes/blog/2024-12-03/testing-different-navigation-options-with-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "加入 Brilliant.org，改變世界的學習方式（遠端、紐約市或舊金山）",
+      "summary": "Brilliant 的工程師既重視「做對的事」，也重視「把事做好」，對自己、使用者體驗與程式碼品質都抱持高標準。💰 $180k - $225k。加入我們！",
+      "url": "https://brilliant.org/careers/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（倫敦或英國境內遠端）",
+      "summary": "擔任 Treecard 的資深 Android 工程師，你將參與打造新一代行動體驗，每天迎接不同挑戰，與團隊一起交付真正重要的功能。",
+      "url": "https://jobs.lever.co/treecard/2fe125ba-6c6b-4a52-8597-144bc452e27c",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Passage",
+      "summary": "Passage 是 Kotlin Multiplatform 函式庫，用來簡化 Android 與 iOS 的身分驗證流程。",
+      "url": "https://github.com/Tweener/passage",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "認識 PaliGemma 2：功能強大、易於微調的視覺語言模型",
+      "summary": "PaliGemma 2 以高效能的 Gemma 2 模型為基礎，加入視覺能力，讓開發者更容易透過微調取得出色表現。",
+      "url": "https://developers.googleblog.com/en/introducing-paligemma-2-powerful-vision-language-models-simple-fine-tuning/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓 Play Integrity API 更快、更能應對故障，也更能保護隱私",
+      "summary": "Google 分享如何為所有使用者改善 Play Integrity API。",
+      "url": "https://android-developers.googleblog.com/2024/12/making-play-integrity-api-faster-resilient-private.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "精簡 Android WebView 的 User-Agent",
+      "summary": "從 Android 16 開始，Android WebView 預設的 User-Agent 字串也會精簡。",
+      "url": "https://android-developers.googleblog.com/2024/12/user-agent-reduction-on-android-webview.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KMMBridge 1.1.0 發布",
+      "summary": "Kevin Galligan 宣布推出 1.1.0 版。這次大幅重構內部實作，以利持續改進與維護。",
+      "url": "https://touchlab.co/kmmbridge-1.1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Multiplatform 中的 UUID",
+      "summary": "Marton Braun 探討 UUID 在 Kotlin Multiplatform 中的用法。",
+      "url": "https://www.youtube.com/watch?v=V5EOsE_eJLE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 ClassLoaders 熱重載 Compose 應用程式（Firework 實驗）",
+      "summary": "Sebastian Sellmair 說明首次為 Compose 應用程式實作熱重載時，如何運用 ClassLoaders。",
+      "url": "https://www.youtube.com/watch?v=whUy3JfOX9w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Jetpack Compose 中建立一次性密碼 TextField",
+      "summary": "Philipp Lackner 示範如何用 Jetpack Compose 實作 4 位數的一次性密碼輸入欄位。",
+      "url": "https://www.youtube.com/watch?v=onLt6l9LL8o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何管理 Android 與 iOS 的執行階段權限",
+      "summary": "了解如何使用 Compose Multiplatform 管理執行階段權限。",
+      "url": "https://www.youtube.com/watch?v=GWzJI-zVuJM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "不可變串列與持久性串列：TypeAlias Show 精華片段",
+      "summary": "Dave Leeds 在這段直播精華中介紹 kotlinx.collections.immutable 函式庫。",
+      "url": "https://www.youtube.com/watch?v=sGjeknOcqEo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Playtime EMEA 2024",
+      "summary": "Google 的 Playtime EMEA 2024 全部場次簡報。",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc_QaRSspi6yPx_3R8KTXM10",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "跟 Márton Braun 看 Firework 實際示範熱重載",
+      "summary": "這集 Code with the Italians 邀請 JetBrains 開發者倡議者 Márton Braun，一起探索為 Compose 帶來熱重載功能的新工具 Firework。",
+      "url": "https://www.youtube.com/watch?v=l6ec1nXW2Xw",
+      "sponsored": false
+    }
+  ]
+}

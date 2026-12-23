@@ -1,0 +1,252 @@
+{
+  "number": 513,
+  "date": "2022-04-10",
+  "href": "/issues/issue-513",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 View 到 Composable",
+      "summary": "Alex Styl 用簡短的說明，幫你從 Android Views 切換到 Jetpack Compose 的開發思維，並附上速查表。",
+      "url": "https://medium.com/@alexstyl/views-to-composables-d715b92c6055",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 框架如何觸發 ANR？",
+      "summary": "除了主執行緒阻塞 5 秒，還有許多情況會引發 ANR。這場線上研討會深入介紹 Android 如何監控、處理及觸發 ANR，也會說明在正式環境中偵測 ANR 的不同做法。",
+      "url": "https://go.embrace.io/WBNR-How-the-Android-Framework-Monitors-Processes-and-Triggers-ANRs_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-513",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用斜截式思考函式庫設計",
+      "summary": "Jake Wharton 說明如何用斜截式的觀點，思考不同函式庫在設計上的關係。",
+      "url": "https://jakewharton.com/slope-intercept-library-design/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "車載介面的觸控區域該多大？",
+      "summary": "Casper Kessels 分享設計心得，說明如何讓車載觸控介面更好操作。",
+      "url": "https://medium.com/snapp-automotive/how-big-should-touch-areas-be-in-car-interfaces-ae1fce925c96",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆掌握行動應用程式發布流程",
+      "summary": "Runway 是首創的行動團隊發布管理平台，可串接 GitHub、Play Console、Jira 等既有工具，讓全隊共用同一份發布資訊。從啟動、送審到發布都能自動化，連分階段推出也可自訂並自動執行。告別龐大的試算表與 Slack 上來回追問的訊息，立即免費試用 Runway！",
+      "url": "https://www.runway.team/?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=apr_10",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Sequences",
+      "summary": "Ricardo Costeira 介紹什麼是 Sequence、有哪些運算子，以及何時適合用 Sequence 取代集合。",
+      "url": "https://www.raywenderlich.com/31290959-kotlin-sequences-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "12L 的 L 代表什麼？",
+      "summary": "12L 新增多項功能，改善大螢幕裝置的使用體驗。Pietro Maggi 示範其中一項改進：透過更簡單的介面進入分割畫面多視窗模式。",
+      "url": "https://medium.com/androiddevelopers/the-curious-case-of-flag-activity-launch-adjacent-f1212f37a8e0?source=rss----95b274b437c2---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Canvas 入門",
+      "summary": "James Shvarts 帶你建立可重複使用的 Canvas 元件，並探索在 Canvas 上繪圖的基本概念。",
+      "url": "https://www.valueof.io/blog/jetpack-compose-canvas-custom-component-ondraw-drawscope",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Skia 在 Compose Desktop 實作 Shader 算繪效果",
+      "summary": "Kirill Grouchnikov 介紹 Skia 新增的 Shader 影像濾鏡，這些濾鏡可在 Compose Desktop 中作為算繪效果使用。",
+      "url": "https://www.pushing-pixels.org/2022/04/09/shader-based-render-effects-in-compose-desktop-with-skia.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的 composed 修飾子",
+      "summary": "Jorge Castillo 介紹 composed 修飾子，並比較它與一般修飾子的差異。",
+      "url": "https://jorgecastillo.dev/composed-modifiers-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "雙螢幕裝置上的 Snackbar",
+      "summary": "Andrei C 發表新的 SnackbarContainer，可將 Snackbar 放在摺疊裝置的指定顯示區域。",
+      "url": "https://devblogs.microsoft.com/surface-duo/snackbar-dual-screen/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "鯊魚與成堆黏答答的棉花糖",
+      "summary": "Pierre-Yves Ricau 深入探討 Android M 堆積傾印中的 GC roots。",
+      "url": "https://py.hashnode.dev/of-sharks-and-heaps-of-sticky-marshmallows",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（米蘭或遠端）",
+      "summary": "我們是歐洲領先的應用程式開發商之一，擁有數千萬名活躍使用者，每天有數十萬次下載。我們正在招募具實力、對原生 Android 開發充滿熱情的夥伴，一起打造 Play Store 上最出色的應用程式，並改進我們的技術組合。",
+      "url": "https://bendingspoons.com/careers.html?cmp=350&job=5dfc98ae55358a492f023ecb&flt0_0=False",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端）",
+      "summary": "Scruff 與 Jack'd 是全球規模最大的 Android LGBTQ+ 交友應用程式之二，正在招募資深 Android 軟體工程師，一起開發實驗性功能，形塑下一代產品，推動線上交友應用程式產業發展。",
+      "url": "https://boards.greenhouse.io/perrystreetsoftware/jobs/4215724004",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（美國遠端）",
+      "summary": "加入我們的 Android 團隊，你將運用最新技術解決難題，與友善又有實力的夥伴合作，為一款每日活躍使用者超過 500 萬的獨特應用程式貢獻所長。",
+      "url": "https://grnh.se/0006ce001us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（安大略省多倫多或卑詩省溫哥華）",
+      "summary": "Konrad 的行動團隊正在招募各種年資的 Android 開發者，為全球備受矚目的企業打造原生應用程式。我們有 200+ 位開發者，樂於挑戰難題、學習新知，也享受開發的樂趣！",
+      "url": "https://grnh.se/3e62bee73us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Mojito",
+      "summary": "100% 採用 Kotlin，UI 完全以 Compose 撰寫。",
+      "url": "https://github.com/hvsimon/Mojito",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "intro-showcase-view",
+      "summary": "使用 Jetpack Compose 突顯應用程式的各項功能。",
+      "url": "https://canopas.github.io/Intro-showcase-view/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-material-dialogs",
+      "summary": "用於 Jetpack Compose 的 Material 對話方塊建構器。",
+      "url": "https://github.com/vanpra/compose-material-dialogs",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "善用 Google Play，讓你的獨立遊戲成長",
+      "summary": "無論小型工作室目前發展到哪個階段，Indie Games Accelerator 和 Indie Games Festival 都能幫助你的遊戲與事業成長。2022 年活動即將開放報名，有意參加的團隊現在就可以開始準備。",
+      "url": "https://g.co/play/indies",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 擴大目標 API 級別要求，加強使用者安全",
+      "summary": "Google 在最新的 Play 政策中擴大目標 API 級別要求，進一步防止使用者安裝可能缺少最新隱私與安全功能的應用程式。",
+      "url": "https://android-developers.googleblog.com/2022/04/expanding-plays-target-level-api-requirements-to-strengthen-user-security.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.6.20 正式發布",
+      "summary": "Kotlin 1.6.20 開放預覽未來的語言功能，將階層式結構設為多平台專案的預設值，並改善 JVM、JS 和 Native 平台的效能。",
+      "url": "https://blog.jetbrains.com/kotlin/2022/04/kotlin-1-6-20-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Thomas Künneth 聊 Jetpack Compose UI 開發",
+      "summary": "本集 Matt McKenna 和 Madona Wambua 訪問 Thomas Künneth。他是 Android 領域的 Google 開發者專家（GDE）、作家，也是資深開發者。",
+      "url": "https://androiddevdiscussions.substack.com/p/jetpack-compose-ui-development-with?r=1bxg6m&s=w&utm_campaign=post&utm_medium=email",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "你的程式碼要跑多久？",
+      "summary": "Seb 快速介紹 measureTimedValue 函式，示範如何測量程式碼的執行時間。",
+      "url": "https://www.youtube.com/watch?v=j_LEcry7Pms",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Skia 與 AGSL：一窺 Shader 的未來",
+      "summary": "Skia 團隊的 Derek 和 Brian 聊 Skia、像素著色器，以及近期加入 Android T 預覽版的 AGSL API。開發者可透過這項 API 提供像素著色器，實現進階圖形效果。",
+      "url": "https://adbackstage.libsyn.com/episode-184-skia-and-agsl-shaders-of-things-to-come",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "再度同台：主題、VS Code 與更多話題",
+      "summary": "休息一段時間後，Donn 和 Kaushik 再度拿起麥克風，精神飽滿地聊起各種軟體話題，先從 IDE 主題、外掛程式和兩人近況談起。",
+      "url": "https://fragmentedpodcast.com/episodes/226/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "應用程式架構：領域層",
+      "summary": "開發者關係工程師 Don Turner 說明領域層如何簡化應用程式架構，讓架構更容易理解與測試。",
+      "url": "https://www.youtube.com/watch?v=gIhjCh3U88I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為齋戒月最佳化你的遊戲",
+      "summary": "掌握最新市場洞察、趨勢與最佳做法，針對齋戒月調整遊戲與行銷策略。",
+      "url": "https://www.youtube.com/watch?v=L8K46aqeTEo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android TV 與 Google TV 整合 Google Play Billing",
+      "summary": "Thomas 說明如何透過 Google Play Billing，讓 Android TV 應用程式帶來收益。",
+      "url": "https://www.youtube.com/watch?v=gb55CjH7NHY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play 2022 年 4 月政策更新",
+      "summary": "Android 與 Google Play 產品行銷經理 Theresa 分享 2022 年 4 月 Play 政策公告的重要更新。",
+      "url": "https://www.youtube.com/watch?v=O0UwUF2DgQc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 的狀態提升",
+      "summary": "Bhavna Thacker 示範用 Jetpack Compose 打造 BMI 計算機，幫助你理解狀態提升。",
+      "url": "https://www.youtube.com/watch?v=nn2E6Hal120",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中拖曳多個物件",
+      "summary": "這段影片示範如何在 Jetpack Compose 中搭配使用 Modifier 的 pointerInput 與 detectDragGestures 來拖曳物件。",
+      "url": "https://www.youtube.com/watch?v=17WypJzuX7k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Tony Robalik 聊 Dependency Analysis Android Gradle Plugin",
+      "summary": "Nicola Corti 與 Tony Robalik 討論 Gradle 及 Dependency Analysis Android Gradle Plugin（DAAGP）。",
+      "url": "https://thebakery.dev/31/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "DevProdEng Showdown：Android 開發者體驗",
+      "summary": "本集邀請 Android 專家分享值得探討的技術選擇，以及他們推薦哪些做法，讓團隊擴大時仍能保有良好的 Android 開發體驗。",
+      "url": "https://gradle.com/training/devprodeng-showdown-s2e1-android-developer-experience/?utm_campaign=showdown&utm_source=twitter&utm_medium=social",
+      "sponsored": false
+    }
+  ]
+}

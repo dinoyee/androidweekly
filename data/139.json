@@ -1,0 +1,119 @@
+{
+  "number": 139,
+  "date": "2015-02-08",
+  "href": "/issues/issue-139",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "實用的 Android 技術組合 #1：架構",
+      "summary": "系列首篇介紹如何建置開發環境，讓 Android 專案易於擴充、維護與測試，並說明用到的設計模式與函式庫。",
+      "url": "http://saulmm.github.io/2015/02/02/A%20useful%20stack%20on%20android%20%231,%20architecture/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配 UiAutomator 與工廠模式，克服裝置碎片化",
+      "summary": "Russell Collins 分享一種設計模式，協助開發者撰寫能在各式裝置上穩定執行的自動化測試。",
+      "url": "http://everybodytests.blogspot.com/2015/02/crushing-fragmentation-using-factory.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "浮動操作按鈕（第 2 篇）",
+      "summary": "Mark Allison 示範如何為圖示加上動畫，讓它在兩種狀態之間切換。",
+      "url": "https://blog.stylingandroid.com/floating-action-button-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Android Support Annotations",
+      "summary": "Android 工具團隊在 Android Support Library 19.1 版加入了幾個實用的註解，可直接用於專案。",
+      "url": "http://anupcowkur.com/posts/a-look-at-android-support-annotations/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "feedly 的 Material Design 設計探索",
+      "summary": "這次探索旨在打造全面採用 Google Material Design 的新版 feedly，為團隊後續版本確立設計方向。",
+      "url": "https://medium.com/@abrodo/an-exploration-in-material-design-by-feedly-8c1a1cbdfdcd",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "打造美觀 UI 的 7 項原則（第 2 篇）",
+      "summary": "第 2 篇繼續介紹設計清爽簡潔 UI 的原則，即使沒上過藝術學校也能運用。",
+      "url": "https://medium.com/@erikdkennedy/7-rules-for-creating-gorgeous-ui-part-2-430de537ba96",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Foodler 招募 Android 開發主管（麻州波士頓）",
+      "summary": "你熱愛寫程式，想打造人們喜愛的產品。你重視簡潔，堅持把事情做對，也想和聰明投入的人共事。你謙虛、主動精進，真心在乎自己做的事。我們想和你一起工作。聯絡方式：jobs at foodler.com",
+      "url": "http://www.foodler.com/careers#leadAndroid",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "帶領 Basecamp 的 Android 開發團隊",
+      "summary": "帶領我們推進 Android 開發！你熱愛 Android，受不了敷衍移植的 iOS 應用程式。我們是全球排名第 1 的專案管理應用程式，光是去年就協助超過 350,000 家企業處理 4,000,000 個專案。我們需要你帶領 Android 團隊，你願意加入嗎？",
+      "url": "https://basecamp.com/jobs/android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "最快的 Android ORM 資料庫函式庫",
+      "summary": "Raizlabs 開發 DBFlow，希望提供比現有 ORM 更有效率、功能更強的選擇。成果相當出色，據稱是速度最快的 Android ORM 資料庫函式庫。",
+      "url": "http://www.raizlabs.com/dev/2015/02/go-dbflow-fastest-android-orm-database-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RushOrm：Android 的物件關聯對映",
+      "summary": "Android 版 RushOrm（v0.5）會將 Java 類別對映至 SQL 資料表，省去撰寫 SQL 的工作。",
+      "url": "http://www.rushorm.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Beacon-keeper",
+      "summary": "這個專案旨在提供穩定易用的 Android 函式庫，方便開發者定位及使用 iBeacons。",
+      "url": "https://github.com/m039/beacon-keeper",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-styled-dialogs",
+      "summary": "以 DialogFragment 為基礎，讓舊版 Android 也能使用 Material 風格的對話框。支援垂直排列按鈕、中立按鈕，螢幕旋轉後仍可接收回呼。另提供清單、進度、日期與時間選擇器及自訂對話框等類型。",
+      "url": "https://github.com/avast/android-styled-dialogs",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Interpolator Maker",
+      "summary": "Interpolator Maker 可讓使用者直接比較各種插值器在 Android 應用程式中的動畫效果。如果預設選項都不合用，也能在應用程式中輸入自訂插值器，立即查看結果。",
+      "url": "https://play.google.com/store/apps/details?id=com.detroitlabs.interpolatormaker&hl=en",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "支援單元測試",
+      "summary": "Android Studio 與 Android Gradle 外掛程式的 1.1 版支援為程式碼執行單元測試，目前仍屬實驗性功能。",
+      "url": "https://sites.google.com/a/android.com/tools/tech-docs/unit-testing-support",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Gce2retrofit",
+      "summary": "根據 Google Cloud Endpoint（GCE）的探索檔產生 Retrofit 介面與相關模型。",
+      "url": "https://github.com/chiuki/gce2retrofit",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Infinum Android 講座",
+      "summary": "Infinum Android 團隊舉辦的演講與短講，介紹 Android 開發領域新鮮有趣的動態。",
+      "url": "https://www.infinum.co/android-talks/",
+      "sponsored": false
+    }
+  ]
+}

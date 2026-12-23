@@ -1,0 +1,252 @@
+{
+  "number": 506,
+  "date": "2022-02-20",
+  "href": "/issues/issue-506",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何有效運用 Sealed Classes",
+      "summary": "Bhavna Thacker 示範如何搭配 Sealed Classes 與泛型，在使用 Retrofit 時處理不同的 API 回應。",
+      "url": "https://medium.com/@bhavnathacker14/dealing-with-multiple-apis-via-retrofit-learn-how-to-use-sealed-classes-effectively-eee01b2bff45",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "下次發布 App 時該監測哪些關鍵指標？",
+      "summary": "【立即觀看】學習如何設定、監測行動 App 的關鍵效能指標，並建立比較基準。Instabug 專家說明，追蹤 Apdex、無當機工作階段、UI 停滯等指標，如何幫助你達成使用者採用與參與目標。",
+      "url": "https://try.instabug.com/apm-series/key-metrics-to-monitor/?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q122-jan&utm_content=spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Kotlin 的 Context Receivers",
+      "summary": "Simon Vergauwen 介紹 Context Receivers，說明這項功能從 Kotlin 1.6.20 起能帶來哪些好處，以及支援哪些程式設計模式。",
+      "url": "https://nomisrev.github.io/context-receivers/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin 3.2 Beta 與 2022 年發展計畫",
+      "summary": "Arnaud Giuliani 分享 Koin 的 2022 年發展計畫細節。",
+      "url": "https://medium.com/koin-developers/koin-3-2-beta-roadmap-for-2022-b3b4afea69d8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "大規模開發行動 App：免費電子書",
+      "summary": "這本 140+ 頁的電子書彙整 Google、Uber、Amazon 等團隊大規模開發行動 App 的經驗。立即免費下載！",
+      "url": "https://www.bitrise.io/downloads/scaling-mobile-apps-ebook?utm_source=sponsorship&utm_medium=cpc&utm_campaign=androidweekly_2022Q1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ruler：測量 Android App 大小的工具",
+      "summary": "Simon Schiller 介紹剛開放原始碼的 Ruler。這項工具可測量與分析 Android App 的大小，設計時就考量了自動化需求。",
+      "url": "https://engineering.atspotify.com/2022/02/introducing-ruler-our-tool-for-measuring-android-app-size/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SOLID 原則與常見誤解",
+      "summary": "Bevan Steele 整理幾個對 SOLID 原則的常見誤解，並逐一釐清。",
+      "url": "https://www.rockandnull.com/solid-principles-examples/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Jetpack Compose 的 Pager 版面配置撰寫 UI 測試",
+      "summary": "在 Compose 中為可翻頁的版面配置撰寫 UI 測試並不容易。Aleksander Jaworski 分享測試這類畫面的經驗與解法。",
+      "url": "https://akjaw.com/wiriting-ui-tests-for-pager-layouts-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "多模組 Lint 規則續篇：抑制警告",
+      "summary": "Zarah Dominguez 延續本系列，示範如何抑制特定 Lint 規則的警告。",
+      "url": "https://zarah.dev/2022/02/15/deprecated-suppress.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用機器學習改善手機遊戲體驗",
+      "summary": "行動 App 與遊戲開發者可在裝置上執行機器學習，提高使用者參與度與營收。本文介紹 HalfBrick 的實作方式，並提供可動手練習的 codelab。",
+      "url": "https://firebase.googleblog.com/2022/02/custom-ondevice-machine-learning.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RIB 的優點",
+      "summary": "Mehdi Yari 探討 RIB 模式的幾項優點。RIB 是 Router、Interactor 與 Builder 的縮寫。",
+      "url": "https://proandroiddev.com/advantages-of-rib-router-interactor-builder-b3209f504073?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RIB 的缺點",
+      "summary": "Mehdi Yari 探討 RIB 模式的幾項缺點。RIB 是 Router、Interactor 與 Builder 的縮寫。",
+      "url": "https://proandroiddev.com/disadvantages-of-rib-router-interactor-builder-430922d65895?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 13 與文字算繪演算法",
+      "summary": "Julius Uy 說明兩種文字算繪方式，以及 Android 13 如何最佳化文字算繪。",
+      "url": "https://proandroiddev.com/android-13-and-text-rendering-algorithms-f622386025b?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "快速掌握 Kotlin Coroutines Flow",
+      "summary": "Alexey Bykov 說明 Flow 的運作原理、生命週期與調度方式，適合剛接觸 Flow 的讀者，也適合有多年實務經驗的開發者。",
+      "url": "https://proandroiddev.com/kotlin-coroutines-flow-in-a-nutshell-90399fc9aed7?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "推動行動 App 成長的 5 項最佳實務",
+      "summary": "參加這場線上講座，了解行動應用公司如何快速創新，同時提供出色的使用者體驗。",
+      "url": "https://go.embrace.io/WBNR-Ship-Better-Mobile-Apps-With-These-5-Tips_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-506",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助貼文，觸及超過 70k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "認識 Roboto Serif",
+      "summary": "Sarah Daily 介紹 Roboto 字型家族的最新成員 Roboto Serif。無論字級大小或呈現格式，都能讓閱讀更舒適。",
+      "url": "https://material.io/blog/roboto-serif",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "色彩與設計的科學",
+      "summary": "James O'Leary 說明 Material 如何運用色彩科學，讓設計比以往更容易，也更具表現力。",
+      "url": "https://material.io/blog/science-of-color-design",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（遠端，美國、加拿大）",
+      "summary": "Meetup 正招募資深 Android 開發者加入 Apps 團隊，使用 Kotlin/Java 開發旗艦 App。我們勇於嘗試、彼此支持，也熱衷於讓人們在現實生活中相聚，打造人人都能參與的社群。",
+      "url": "https://www.meetup.com/careers/jobs/senior-android-engineer_3935381",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（美國）",
+      "summary": "GoPro 的 Android 軟體工程師負責開發、實作與測試 Android 裝置上的軟體。這些裝置是串連相機、雲端、手機與使用者的生態系統之一環。",
+      "url": "https://grnh.se/4f91616b1us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（安大略省多倫多、不列顛哥倫比亞省溫哥華）",
+      "summary": "Konrad 歡迎各種資歷的 Android 開發者加入行動開發團隊，為全球令人矚目的企業打造原生 App。我們有 200+ 位開發者，喜歡挑戰難題、學習新事物，也享受開發的樂趣！",
+      "url": "https://grnh.se/288422e83us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（遠端，北美與南美）",
+      "summary": "你將主導 Balance 的後續開發，這款 App 獲選為 Google 2021 年度最佳 App。我們正在尋找經驗豐富、注重細節的 Android 工程師，熱衷於打造出色的使用者體驗，也相信軟體應能幫助使用者。",
+      "url": "https://jobs.lever.co/elevatelabs/594eb9a1-1623-4f48-9bf6-9119f0b4e25b?lever-origin=applied&lever-source%5B%5D=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 架構師（遠端）",
+      "summary": "你將參與 Android 版 PhotoEditor SDK 與 VideoEditor SDK 的開發，範圍從架構、編碼、解碼、算繪到 UI。開發者體驗始終是工作重點，因為使用這些工具的正是和你一樣的開發者。",
+      "url": "https://imgly.jobs.personio.de/job/399317?_pc=517328#apply",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（遠端）",
+      "summary": "你將參與 Android App 各部分的開發，讓使用者更容易投入戶外探險。工作涵蓋導航、路線規劃、社群互動與內容視覺化等功能，兼具挑戰與樂趣。",
+      "url": "https://www.komoot.de/jobs/EBFDAAA6FF/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（德國柏林）",
+      "summary": "團隊裡的工程師對自己的成果全權負責，親手打造，也親自維運。你在乎自己開發的產品、擅長打造出色的 Android App，也想在開放、健康的環境中解決大規模系統的難題嗎？立即應徵。",
+      "url": "https://bit.ly/3rdiJfd",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ruler",
+      "summary": "協助分析 Android App 大小的 Gradle 外掛程式。",
+      "url": "https://github.com/spotify/ruler",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Flippable",
+      "summary": "Jetpack Compose 工具函式庫，可建立具有正反 2 面、可翻轉的 Composable 元件。",
+      "url": "https://github.com/wajahatkarim3/flippable",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "viewmodel-lifecycle",
+      "summary": "ViewModel Lifecycle 可追蹤與觀察 Jetpack ViewModel 的生命週期變化。",
+      "url": "https://github.com/skydoves/viewmodel-lifecycle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Intro-showcase-view",
+      "summary": "使用 Jetpack Compose 醒目標示 App 中的各項功能。",
+      "url": "https://github.com/canopas/Intro-showcase-view",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 將移除用於 View 的 synthetics",
+      "summary": "Google 已訂出停用 Kotlin view synthetics 的遷移期限。這個已棄用的外掛程式將在 Kotlin 1.8 移除，該版本預計於 2022 年底前發布。",
+      "url": "https://android-developers.googleblog.com/2022/02/discontinuing-kotlin-synthetics-for-views.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "俄羅斯首四位女性 GDE",
+      "summary": "俄羅斯最早成為 GDE 的四位女性分享她們的歷程，也鼓勵更多人加入。",
+      "url": "https://medium.com/google-developer-experts/russias-first-four-women-gdes-84664f8f93ea?source=rss----a67bd6fa7d58---4",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Material Design Components for Android 1.5.0",
+      "summary": "Google 宣布推出 Material Design Components for Android 1.5.0 穩定版，改進了 Material Design 3 的實作，也提供更多色彩工具。",
+      "url": "https://material.io/blog/android-stable-release-1-5",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Todoist 的 iOS 開發者為何想採用 Kotlin Multiplatform？",
+      "summary": "本集由 Sebastion 與 Hadi 訪問 Goncalo Silva，聊聊 Todoist 如何使用 Kotlin，以及哪些服務功能透過 Kotlin Multiplatform 在 iOS 與 Android 之間共用。",
+      "url": "https://www.youtube.com/watch?v=z-o9MqN86eE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中使用 Square 的 Molecule 函式庫",
+      "summary": "Mohit Sarveiya 在這場演講中示範如何在跨平台 Compose 專案中使用 Square 的 Molecule 函式庫。",
+      "url": "https://www.youtube.com/watch?v=rUpZSZedoHI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "DataStore 最佳實務（第 2 部分）",
+      "summary": "這集 MAD Skills 的 DataStore 系列介紹另外兩個主題：在不同 DataStore 之間遷移資料，以及如何測試。",
+      "url": "https://www.youtube.com/watch?v=ZqlZnSdSqI4",
+      "sponsored": false
+    }
+  ]
+}

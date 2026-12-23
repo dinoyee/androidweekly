@@ -1,0 +1,196 @@
+{
+  "number": 414,
+  "date": "2020-05-17",
+  "href": "/issues/issue-414",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Shape: Gotchas",
+      "summary": "Applying Material Shape is a very powerful tool, and Mark Allison shows why we need to take care and structure our styles, themes, and overlays to avoid maintainability issues while making careful shape choices.",
+      "url": "https://blog.stylingandroid.com/material-shape-gotchas/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Activity, Intent, Bundle",
+      "summary": "For those starting out on Android, Magda Miu shares a cheat-sheet for Activities, Intents, and Bundles.",
+      "url": "https://magdamiu.com/2020/05/13/activity-intent-bundle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Achieve 99% crash-free sessions with Instabug SDK",
+      "summary": "Quickly identify and resolve your app crashes 4x faster with Instabug. Know which line of code caused the crash along with network logs and detailed repro steps. 25,000+ developers trust and rank Instabug as the number one SDK for bug and crash reporting. Find out why and see more features by trying out Instabug for free here.",
+      "url": "https://try.instabug.com/crashlytics-alternative?utm_source=&utm_medium=newsletter&utm_campaign=androidweekly-newsletters-q220-may",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Early learnings in testing with Jetpack Compose",
+      "summary": "Joe Birch dives into a small user flow for an app he's building and looks at how we can write automated UI tests for the screens involved.",
+      "url": "http://joebirch.co/android/early-learnings-in-testing-with-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SDKs and APIs Suck Data From Your App",
+      "summary": "Your app is using SDKs and APIs for background location, geofencing, road snapping, and more. They are sucking user data out of your app and storing, using, and maybe even selling it. PathSense has no access to your data, it never leaves the phone. Try it for FREE.",
+      "url": "https://pathsense.com/privacy.html?utm_source=androidweekly&utm_medium=email&utm_content=privacy",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModel and SavedStateHandle: always retain state",
+      "summary": "ViewModels famously solved the device orientation change problem. So as long as you save the state in ViewModel (instead of the Activity/Fragment) you are safe, right?",
+      "url": "https://www.rockandnull.com/viewmodel-savedstate/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fan(s)tastic: Search for blazing-fast results",
+      "summary": "Viswanathan K P shares how he rewrote a search module and used the power of the Presentation layer to drive the app UI",
+      "url": "https://bytes.swiggy.com/fan-s-tastic-search-for-blazing-fast-results-46aa706313ef",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Kotlin Coroutines with this mental model",
+      "summary": "In this blog post, Lukas Lechner will help you form a solid mental model about coroutines, this new emerging concept for modern software development.",
+      "url": "https://www.lukaslechner.com/understanding-kotlin-coroutines-with-this-mental-model/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Should I use Jetpack ViewModel?",
+      "summary": "In this post, Grégory Lureau goes further into the Jetpack ViewModel to understand the implications of adding this library into a project.",
+      "url": "https://www.glureau.com/2020/05/15/Jetpack-ViewModel-ProCons/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Koin in a Kotlin Multiplatform Project",
+      "summary": "John O'Reilly examines how the Koin library can now be used in a multiplatform project.",
+      "url": "https://johnoreilly.dev/posts/kotlinmultiplatform-koin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why do we need Jetpack Compose?",
+      "summary": "Pamela Hill aims to take a step back and look at the bigger picture to answer the question — why do we need Jetpack Compose?",
+      "url": "https://proandroiddev.com/why-do-we-need-jetpack-compose-d69a5fd20122",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin withContext vs Async-await",
+      "summary": "In this post, Amit Shekhar writes about using withContext and Async-await in Kotlin Coroutines.",
+      "url": "https://blog.mindorks.com/kotlin-withcontext-vs-async-await",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Don't Rewrite Your App, Unless You Have To",
+      "summary": "App rewrites can have positive results, but they are challenging. In this post, the Snap Engineering team outlines some of their decision making processes and lessons learned from the experience.",
+      "url": "https://eng.snap.com/dont-rewrite-your-app-unless-you-have-to",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "oolong",
+      "summary": "MVU for Kotlin Multiplatform",
+      "url": "https://github.com/oolong-kt/oolong/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FernwehApp",
+      "summary": "A little sample app for Jetpack Compose. It searches Unsplash for travel pictures for the destination of your choice, some nice travel eye candy.",
+      "url": "https://github.com/pahill/FernwehApp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AU-COVIDSafe-android",
+      "summary": "Australia's COVIDSafe android app",
+      "url": "https://github.com/AU-COVIDSafe/mobile-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EasyFlipViewPager",
+      "summary": "The library for creating book and card flip animations in ViewPager in Android",
+      "url": "https://github.com/wajahatkarim3/EasyFlipViewPager",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-ecosystem-cheat-sheet",
+      "summary": "This project by Igor Wojda maps the most important parts of the Android ecosystem (200+ tools, services, plugins & libraries).",
+      "url": "https://github.com/igorwojda/android-ecosystem-cheat-sheet",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Learn-Jetpack-Compose-By-Example",
+      "summary": "This project contains various examples that show how you would do things the \"Jetpack Compose\" way",
+      "url": "https://github.com/vinaygaba/Learn-Jetpack-Compose-By-Example",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Fluent UI Unlocks the Next Gen of Microsoft 365 Experiences",
+      "summary": "Microsoft announces the Fluent UI design system, with a common set of controls available for web, Android & iOS.",
+      "url": "https://medium.com/microsoft-design/how-fluent-ui-unlocks-the-next-generation-of-microsoft-365-experiences-8b24809faf06",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Sandbox Show: LeakCanary",
+      "summary": "In this episode of the Sandbox Show, Pierre-Yves Ricau and Emily Kager take a look at using LeakCanary to address some memory leaks in the open-source Firefox android app Fenix.",
+      "url": "https://www.youtube.com/watch?v=kHHOhPPRytc&feature=youtu.be&app=desktop",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking Kotlin: Oolong",
+      "summary": "Sit down with Michael Pardo to discuss the MVU pattern, taking a brief look at all the other patterns that have existed for UI development over the years. We",
+      "url": "https://talkingkotlin.com/oolong/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to foster remote collaboration and culture",
+      "summary": "Head of Design at Novoda, Leonie Brewin and Director of Strategy at Foolproof, Tim Loo, share insight into inclusive remote practises which can shape how your team and company collaborate, improve performance and culture - and why these aspects are so important to success",
+      "url": "https://www.youtube.com/watch?v=1b_iDHNwOV0&feature=emb_title",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AsyncAndroid: Dampfnudel Drop",
+      "summary": "The next AsyncAndroid drop is available, with presentations on Room migrations and Making your app smaller in size.",
+      "url": "https://www.youtube.com/playlist?list=PLU4MI50rsBvbk-4G-1cQf3oV2MtF5L17C",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Marion Hayoun & Eyal Lezmy",
+      "summary": "Android Dialogs is back! Huyen gets on a video call with Eyal Ezmy and Marion Hayoun, Android developers and members of the Android Makers team",
+      "url": "https://www.youtube.com/watch?v=hl_Br5wiLhY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Managing Parallelism Using Coroutines",
+      "summary": "In this presentation, Fabio Collini shows how to leverage the Kotlin coroutines library to manage parallelism, from the basic concepts to some advanced example.",
+      "url": "https://www.youtube.com/watch?v=8js3BVXfsTg&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

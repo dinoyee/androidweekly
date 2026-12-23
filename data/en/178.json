@@ -1,0 +1,210 @@
+{
+  "number": 178,
+  "date": "2015-11-08",
+  "href": "/issues/issue-178",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Perils of Loading Native Libraries on Android",
+      "summary": "Nice review on how to deal with native libraries on Android. Since the Android PackageManager's native library loading is unreliable they created a more robust solution called \"ReLinker\" - check it out in the \"Libraries and Code\" section.",
+      "url": "https://medium.com/keepsafe-engineering/the-perils-of-loading-native-libraries-on-android-befa49dce2db",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Performance ListViews",
+      "summary": "A quick reminder on how to write optimal ListView adapter code.",
+      "url": "http://willowtreeapps.com/blog/performance-listviews/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AppBar – Part 2",
+      "summary": "In part 2 of this series, the next thing Mark Allison turns our attention to is changing the feature image in out collapsing Toolbar when the user swipes between pages in the ViewPager.",
+      "url": "https://blog.stylingandroid.com/appbar-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Debugging RxJava on Android",
+      "summary": "Fernando Cejas walks you through the way he debugs RxJava Observables and Subscribers.",
+      "url": "http://fernandocejas.com/2015/11/05/debugging-rxjava-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sharing code between unit tests and instrumentation tests",
+      "summary": "An excellent tip from Dan Lew on sharing code between unit and instrumentation tests.",
+      "url": "http://blog.danlew.net/2015/11/02/sharing-code-between-unit-tests-and-instrumentation-tests-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "On Activities using Theme.NoDisplay",
+      "summary": "Dianne Hackborn from the Android platform team describes the new requirement to immediately finish an activity if using Theme.NoDisplay.",
+      "url": "https://plus.google.com/105051985738280261832/posts/LjnRzJKWPGW",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fixed aspect ratio with the Percent Support Library 23.1",
+      "summary": "In the 23.1 release of Percent Support Library, it gained the ability to set a custom aspect ratio via app:layout_aspectRatio.",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/ZQS29a5yroK",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Converting Plaid to Kotlin: Lessons learned",
+      "summary": "Antonio Leiva converted the HomeActivity of the recently release Plaid demo app to Kotlin and wanted to compare the resulting code, what things are drastically improved.",
+      "url": "http://antonioleiva.com/plaid-kotlin-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What is all this Clean Architecture jibber-jabber about? - Part 2",
+      "summary": "In this post, Pablo Guardiola mentions some layered architectures, explaining what they have in common and their advantages and disadvantages. He also describes Hexagonal Architecture and some of its potential downsides.",
+      "url": "http://pguardiola.com/blog/clean-architecture-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The build.gradle ubiquity",
+      "summary": "The syntax apply from: allows you to inject Gradle scripts from files.",
+      "url": "http://www.genymobile.com/the-build-gradle-ubiquity/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dynamic Android dependency versions done right",
+      "summary": "Lately I have been reading blog posts on how dynamic Android dependency versions do more harm than good. While it is true that having deterministic builds are extremely important, that does not mean you should throw away all dynamic versioning.",
+      "url": "https://brock.io/post/repeatable_android_builds/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Use cold start time to make your app look much faster",
+      "summary": "This is a new technique that provides visual consistency between window preview and real content, achieving the illusion of quick start up for you app.",
+      "url": "https://plus.google.com/105148560373589648355/posts/V3Tp6xxUWHH",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software Engineer at Dropbox",
+      "summary": "The Dropbox mobile team is focused on innovation within the Dropbox app, constantly improving both the technical foundation and the user interface. Come build the future of Dropbox!",
+      "url": "https://www.dropbox.com/jobs/listing/109128",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developers at X-Team",
+      "summary": "We're looking for developers with extensive knowledge of Android. The perfect candidate would be highly skilled in different frameworks and libraries. We are 100% remote and we provide the funding needed to help you achieve your goals and grow as a remote developer.",
+      "url": "http://bit.ly/1OnVLcN",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Are you an awesome Android developer that likes to work on high-profile projects? Come and join our fun team in a collaborative and creative working environment. We always give ourselves time to research, innovate and develop new approaches that lead our industry.",
+      "url": "https://app.jobvite.com/j?cj=o7YR0fwG&s=Android_Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Frodo",
+      "summary": "Frodo is an android library used for logging RxJava Observables and Subscribers outputs on the logcat.",
+      "url": "https://github.com/android10/frodo",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ReLinker",
+      "summary": "A robust native library loader for Android.",
+      "url": "https://github.com/KeepSafe/ReLinker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Self-compiling Android Application",
+      "summary": "This is a real spooky proof of concept of an application that is capable of self-compilation, mutation and viral spreading. It currently only works on Android 4.3_r3.1 with Galaxy Nexus. Or Cyanogenmod 12.1 of android 5.1.1, confirmed on Nexus 5,6 and 10 devices.",
+      "url": "https://github.com/Tribler/self-compile-Android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EmailAutoCompleteTextView",
+      "summary": "An AutoCompleteTextView with builtin Adapter with the emails in the device. The library automatically adds GET_ACCOUNTS permission into your Manifest. For Android Marshmallow, the library also handles runtime permissions.",
+      "url": "https://github.com/tasomaniac/EmailAutoCompleteTextView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KotlinFPWebinar",
+      "summary": "This is the code written as part of the Kotlin functional programming webinar",
+      "url": "https://github.com/mikehearn/KotlinFPWebinar",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Platform Distribution Numbers Updated",
+      "summary": "Google has updated the developer dashboard with new platform numbers and there's big news. There are now officially more Marshmallow devices in the world than Froyo ones.",
+      "url": "http://www.androidpolice.com/2015/11/05/android-platform-distribution-numbers-updated-marshmallow-makes-its-first-appearance-at-0-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon London 2015 Videos",
+      "summary": "Videos for most of the presentations from Droidcon London 2015 are now available.",
+      "url": "https://skillsmatter.com/conferences/6712-droidcon-2015#skillscasts",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play Services 8.3",
+      "summary": "Google Play services 8.3 is now out enabling you to build better apps with new functionality for: Sign In, Fused Location Provider, App Invites, and the Wearable Data Layer APIs.",
+      "url": "https://www.youtube.com/watch?v=nAUeEJ51Cko",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Design Notes, with Kirill Grouchnikov",
+      "summary": "This week Liam Spradlin talked to Kirill Grouchnikov, UI Engineer at Google and pusher of some pretty remarkable pixels.",
+      "url": "http://www.designnotes.fm/all/with-kirill-grouchnikov",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Functional Programming with Kotlin",
+      "summary": "Mike Hearn provides a brief introduction to programming in Kotlin via practical example: creating a textfield with the autocomplete suggestions while typing.",
+      "url": "https://www.youtube.com/watch?v=AhA-Q7MOre0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Webview",
+      "summary": "Chet talks with Ben Murdoch and Richard Coles from the Android WebView team.",
+      "url": "http://androidbackstage.blogspot.com/2015/11/episode-37-webview.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking Kotlin with Hadi Hariri",
+      "summary": "The Fragmented team got the best person in the business (Hadi Hariri) to take us through what could possibly be our new hope (Kotlin) for Android development.",
+      "url": "http://fragmentedpodcast.com/episodes/20/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What can those toggles do for me?",
+      "summary": "Andrea Falcone walks through some of the more complex options on the Developer Options screen in the Android OS and discusses how a developer can use them to debug problems in their application.",
+      "url": "https://www.youtube.com/watch?v=Fmf9b2EqqIE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Proximity Beacons - GDG Denver",
+      "summary": "Dave Smith's walkthrough of Google's Proximity Beacon API for beacon management and the Nearby Messages API for client-side discovery.",
+      "url": "https://www.youtube.com/watch?v=J7zYSa5wb6w&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

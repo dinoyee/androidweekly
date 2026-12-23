@@ -1,0 +1,168 @@
+{
+  "number": 706,
+  "date": "2025-12-21",
+  "href": "/issues/issue-706",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從手機專用走向自適應：2025 年打造自適應應用程式的三項重要更新",
+      "summary": "Fahd Imtiaz 說明如何運用 Android 16 的自適應 UI 變更、WindowManager 1.5.0 的大型與超大型尺寸級別，以及 Jetpack Navigation 3 的多窗格設計，打造真正的自適應應用程式。",
+      "url": "https://android-developers.googleblog.com/2025/12/goodbye-mobile-only-hello-adaptive.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "編譯快 18%，妥協 0%",
+      "summary": "Santiago Aboy Solanes 與 Vladimír Marko 說明 ART 如何在 2025 年將編譯時間縮短約 18%，同時維持程式碼品質與記憶體用量。",
+      "url": "https://android-developers.googleblog.com/2025/12/18-faster-compiles-0-compromises.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Android Studio 最強 AI 👊",
+      "summary": "寫程式快 10x。只要告訴 Firebender 你想建立哪個完整畫面、推出哪項功能或修正哪個錯誤，就能看它動手完成。Tinder、Adobe、Instacart 等公司的頂尖 Android 團隊都已實戰驗證。",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2025 年行動開發團隊如何使用 Kotlin",
+      "summary": "José Luis González 分享行動開發團隊在 2025 年可採用的 Kotlin 並行處理與監控建議。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/12/how-mobile-development-teams-use-kotlin-in-2025/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Java 為主的環境成功導入 Kotlin 的完整指南 | The Kotlin Blog",
+      "summary": "Alyona Chernyaeva 提出五階段實作路線，說明如何在以 Java 為主的環境中導入 Kotlin，並逐步擴大使用範圍。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/12/the-ultimate-guide-to-successfully-adopting-kotlin-in-a-java-dominated-environment/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 JVM 上測試 Jetpack Compose UI：改變我工作流程的發現",
+      "summary": "KMP Bits 示範如何用 Robolectric 在 JVM 上執行 Compose UI 測試，省去模擬器的額外負擔，讓 UI 測試快速又可靠。",
+      "url": "https://medium.com/@kmpbits/testing-jetpack-compose-ui-on-the-jvm-the-discovery-that-changed-my-workflow-a0b42f83d275",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為應用程式換上節慶主題",
+      "summary": "Katie Barnett 探討如何動態更新 Android 應用程式的主題，隨時增添節慶氣氛。",
+      "url": "https://proandroiddev.com/theming-your-app-for-the-holidays-4245f4f46a05",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Flow 何時需要 channelFlow 與 callbackFlow",
+      "summary": "Anatolii Frolov 說明為何 flow 無法處理並行發送或從回呼發送資料，以及為何這兩種情境分別適合使用 Kotlin Flow 的 channelFlow 與 callbackFlow 建構函式。",
+      "url": "https://proandroiddev.com/when-kotlin-flow-needs-channelflow-and-callbackflow-175e0cea17b2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutine 需要作用域，而這正是好事！",
+      "summary": "Dave Leeds 說明 Coroutine 作用域如何實現結構化並行。了解它的好處後，寫並行程式碼時你就不會想少了它！",
+      "url": "https://www.youtube.com/watch?v=pw17l53waSM",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Low Light Boost 提亮即時相機畫面",
+      "summary": "Donovan McMurray 說明如何實作 Android 的 Low Light Boost，透過硬體 AE Mode 或軟體備援方案，提高即時相機畫面的亮度。",
+      "url": "https://android-developers.googleblog.com/2025/12/brighten-your-real-time-camera-feeds.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Watch Face Push 將 Androidify 帶到 Wear OS",
+      "summary": "Garan Jenkin 示範 Androidify 如何將自拍照製成錶面，再透過 Watch Face Push、驗證權杖與啟用權限，將錶面推送至 Wear OS。",
+      "url": "https://android-developers.googleblog.com/2025/12/bringing-androidify-to-wear-os-with.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "共融 Android 應用程式 #1：大字體讓 Row 跑版",
+      "summary": "Eeva-Jonna Panula 示範 Compose 的 Row 在大字體下為何會跑版，以及如何用 FlowRow 讓內容自動換行，解決無障礙問題。",
+      "url": "https://buttondown.com/inclusive-android-apps/archive/inclusive-android-apps-1-the-problem-of-rows-breaking-with-large-text/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Media3 1.9.0 有哪些更新？",
+      "summary": "Kristina Simakova 詳介 Media3 1.9.0 的新模組、快取與記憶體管理改進、UI Compose Material3 元件、Cast 整合，以及實驗性的 CompositionPlayer，讓 Android 媒體體驗更豐富。",
+      "url": "https://android-developers.googleblog.com/2025/12/media3-190-whats-new.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 2.3.0 發布",
+      "summary": "JetBrains 發布 Kotlin 2.3.0，多項語言功能邁入穩定版，並改進工具與平台、支援 Java 25、強化 Gradle 與 Compose 工具，以及更新標準函式庫。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/12/kotlin-2-3-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Gemini 3 Flash 打造更聰明的應用程式",
+      "summary": "Google 發表速度更快的多模態模型 Gemini 3 Flash，讓開發者能在 Android 應用程式中打造反應迅速的 AI 功能。",
+      "url": "https://android-developers.googleblog.com/2025/12/build-smarter-apps-with-gemini-3-flash.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Now In Android：Android XR、Android Studio Otter 2",
+      "summary": "Dan Galpin 在 Now In Android #123 回顧 Android XR、Android Studio Otter 2、Android 16 QPR2、Compose、Navigation 3、效能工具、相機 API 與 ML Kit 的更新。",
+      "url": "https://medium.com/androiddevelopers/now-in-android-123-7ad94b13d5bc",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 手記：回顧 2025 年助你成長的工具",
+      "summary": "Sam Bright 回顧 Google Play 在 2025 年如何增加應用程式曝光機會、擴充生產力工具與營利功能，並強化安全性，為開發者提供支援。",
+      "url": "https://android-developers.googleblog.com/2025/12/notes-from-google-play-2025.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play 2025 手記：打造成功的應用程式與遊戲",
+      "summary": "跟著 Google Play 與開發者生態系副總裁兼總經理 Sam Bright，回顧今年推出的重要功能與計畫，了解它們如何協助你經營成功的應用程式與遊戲事業。",
+      "url": "https://www.youtube.com/watch?v=zr5dVXL4dlg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigation3 的場景與場景策略（CMP 與原生 Android）",
+      "summary": "Philipp Lackner 探討 Google 新推出的 Nav3 函式庫，介紹場景與場景策略的概念。",
+      "url": "https://www.youtube.com/watch?v=dj6jdWkgwqc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Navigation3 返回上一個畫面並傳回結果（CMP 與原生 Android）",
+      "summary": "Philipp Lackner 示範如何從返回堆疊彈出目前畫面，同時將結果傳回上一個畫面。",
+      "url": "https://www.youtube.com/watch?v=37Q5yQaT7_I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Koin Annotations 教學：在 Android 上用 Kotlin 實作依賴注入",
+      "summary": "在這篇 Koin 入門教學中，Koin 作者 Arnaud Giuliani 說明如何透過註解實作依賴注入，以簡潔、易擴充的程式碼取代冗長的模組定義。",
+      "url": "https://www.youtube.com/watch?v=3OfHnhTHpG0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Now in Android：Android XR、Jetpack Navigation 3 等最新消息",
+      "summary": "Dan 介紹 Android XR 的最新發布、搭載 Gemini 3 的 Android Studio Otter 2 功能更新、Android 16 QPR2、Jetpack Navigation 3 等消息。",
+      "url": "https://www.youtube.com/watch?v=kIe8ha5MxOk",
+      "sponsored": false
+    }
+  ]
+}

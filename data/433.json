@@ -1,0 +1,196 @@
+{
+  "number": 433,
+  "date": "2020-09-27",
+  "href": "/issues/issue-433",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Google Assistant 打造知識問答應用程式",
+      "summary": "Melody Sabouri 示範如何輕鬆為 Google Assistant 打造語音知識問答應用程式。",
+      "url": "https://hackernoon.com/building-a-trivia-app-for-google-assistant-5qr3t5k",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "關於應用程式簽署的棘手問題",
+      "summary": "Mark Murphy 針對 Play Store App Signing，以及這項服務讓哪些事成為可能，提出幾個重要問題。",
+      "url": "https://commonsware.com/blog/2020/09/23/uncomfortable-questions-app-signing.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DataStore 的安全性",
+      "summary": "Mark Allison 繼續介紹可取代 SharedPreferences 的 DataStore，這次探討如何加密其中的資料，達到類似 Jetpack Security 中 EncryptedSharedPreferences 的效果。",
+      "url": "https://blog.stylingandroid.com/datastore-security/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入掌握 Android 11 的 Scoped Storage",
+      "summary": "所有以 Android 11 為目標版本的應用程式都必須使用 Scoped Storage。Carlos Mota 透過為迷因圖產生器新增功能，示範如何運用 Android 11 最新的儲存 API。",
+      "url": "https://www.raywenderlich.com/10768834-scoped-storage-tutorial-for-android-11-deep-dive",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 版 Firebase Emulator Suite 入門",
+      "summary": "Firebase 模擬器能在本機環境中一併測試多項 Firebase 服務。Burhanuddin Rashid 透過幾個範例示範用法。",
+      "url": "http://burhanrashid52.com/2020/09/21/getting-started-with-firebase-emulators-suite-for-android/?utm_source=feedly&utm_medium=rss&utm_campaign=getting-started-with-firebase-emulators-suite-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Jetpack Compose 中處理導覽",
+      "summary": "Compose 的導覽方式與一般 Android 實作略有不同。Gastón Saillén 深入探討一種在 Compose 中處理導覽的做法。",
+      "url": "https://medium.com/google-developer-experts/how-to-handle-navigation-in-jetpack-compose-a9ac47f7f975",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 一行程式碼寫出 RecyclerView",
+      "summary": "Gastón Saillén 示範 Jetpack Compose 的威力，只用一行程式碼就能建立簡單的使用者清單。",
+      "url": "https://medium.com/google-developer-experts/write-recyclerviews-in-one-line-of-code-with-jetpack-compose-82abdf0e8140",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 RecyclerView",
+      "summary": "Meghan Mehta 逐步示範如何建立簡單的 RecyclerView，並拆解所需元件，方便你在自己的應用程式中試用。",
+      "url": "https://medium.com/androiddevelopers/getting-to-know-recyclerview-ea14f8514e6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 物件實際占用多少記憶體",
+      "summary": "Py 正在重新實作 LeakCanary 計算物件保留堆積記憶體大小的方式，並分享其中幾個實作要點。",
+      "url": "https://dev.to/pyricau/the-real-size-of-android-objects-1i2e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android 上以 60 FPS 繪製 2.6 百萬個多邊形",
+      "summary": "Abhishek Bansal 示範如何使用 Android 平台的 Half 資料型別，並探討用它繪製多邊形時的注意事項。",
+      "url": "https://proandroiddev.com/how-to-draw-2-6-million-polygons-on-android-at-60-fps-half-the-data-with-half-float-b0cdca1b4412",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆上手的 Kotlin/Multiplatform 嵌入式 NoSQL 資料庫登場",
+      "summary": "Salomon BRYS 介紹 KodeinDB，這款全新的 Kotlin/Multiplatform 嵌入式 NoSQL 文件資料庫支援索引，可用於 Android、iOS 與用戶端 JVM。",
+      "url": "https://medium.com/kodein-koders/announcing-a-painless-kotlin-multiplatform-nosql-embedded-database-30fed677549c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用本機裝置進行無線 Android 開發",
+      "summary": "Bevan Steele 分享如何用 scrcpy 遠端檢視及操作 Android 裝置或模擬器。",
+      "url": "https://www.rockandnull.com/scrcpy-adb-wifi/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Spannable String：用 Span 設定文字樣式",
+      "summary": "Sumit Mishra 示範如何用 Span 設定應用程式中的文字樣式。",
+      "url": "https://blog.mindorks.com/spannable-string-text-styling-with-spans",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "揭開 Kotlin 快速編譯的祕密",
+      "summary": "Andrey Breslav 探討 Kotlin 中規模龐大卻鮮少受到注意的一部分，說明它如何在日常執行、測試、除錯的循環中，大幅加快小幅修改後的編譯速度。",
+      "url": "https://blog.jetbrains.com/kotlin/2020/09/the-dark-secrets-of-fast-compilation-for-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "加入 Favor 擔任資深 Android 工程師，你將與產品及營運團隊密切合作，了解客戶需求，以簡單的方案解決複雜問題，為所有使用者帶來愉快的體驗。",
+      "url": "https://favordelivery.com/job/senior-android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "PSPDFKit 資深 Android 開發者",
+      "summary": "PSPDFKit 以遠端工作為主，開發的現代化文件編輯與協作工具已獲 Dropbox、Disney、Lufthansa、IBM 等企業採用。我們正在尋找有經驗的開發者，一同參與 Android 函式庫從設計到交付的全程，涵蓋 UI、Kotlin API、開發工具與 NDK。",
+      "url": "https://jobs.lever.co/pspdfkit/f9ee0387-55be-4a1d-9ca7-19b7e7047147",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Ctrl Group 誠徵 Android 工程師，可加入倫敦團隊或遠端工作。我們重視協作，由團隊共同維護程式碼庫。你將與設計師一同開發協助病患與臨床人員合作的功能。",
+      "url": "https://www.ctrl-group.com/careers/android-engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Transformers",
+      "summary": "Android 圖片轉換函式庫，為 Coil、Glide、Picasso 和 Fresco 提供多種圖片轉換效果。",
+      "url": "https://github.com/wasabeef/transformers",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kodein-DB",
+      "summary": "跨平台 NoSQL 資料庫。",
+      "url": "https://github.com/Kodein-Framework/Kodein-DB",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DinoCompose",
+      "summary": "用 Jetpack Compose 開發的 Chrome Dino T-Rex 小恐龍遊戲。",
+      "url": "https://github.com/wajahatkarim3/DinoCompose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android TV 推出 Android 11",
+      "summary": "緊接著行動版發布，Google 也在 Android TV 上推出 Android 11，將最新的平台功能帶到大螢幕。",
+      "url": "https://android-developers.googleblog.com/2020/09/introducing-android-11-on-android-tv.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "依裝置選用紋理壓縮格式，提升遊戲體驗",
+      "summary": "現在可透過 Google Play Asset Delivery，在 Android App Bundle 中加入多種壓縮格式的紋理，系統會自動為每部裝置提供最適合的支援格式。",
+      "url": "https://android-developers.googleblog.com/2020/09/improve-your-game-with-texture.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "所有開發者將於 2020 年 11 月 2 日改用新版 Google Play Console",
+      "summary": "舊版 Play Console 將自 2020 年 11 月 2 日起停用。此後登入帳戶時，系統會自動導向新版 Play Console。",
+      "url": "https://android-developers.googleblog.com/2020/09/all-developers-will-get-new-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "依裝置選用紋理格式，提升遊戲效能",
+      "summary": "主持人 Dan Galpin 說明如何透過 Play Asset Delivery 支援新式紋理壓縮，以縮短載入時間、提高影格率並縮小遊戲體積。",
+      "url": "https://www.youtube.com/watch?v=zXPpQPiPV9U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "iOSDev vs AndroidDev.lazy().not()",
+      "summary": "一位知名科技記者比較 Android 與 iOS 的推文引發熱議。本集 Donn 和 Kaushik 坦率分享對兩個平台的看法，以及為這些平台開發的感受。",
+      "url": "https://fragmentedpodcast.com/episodes/199/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從 Dialogflow 遷移到 Actions Builder",
+      "summary": "這段影片比較 Dialogflow 與 Actions Builder 工作流程的異同，並介紹能加快兩者間遷移作業的工具。",
+      "url": "https://www.youtube.com/watch?v=ULphCg5NZrA",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "number": 738,
+  "date": "2026-08-02",
+  "href": "/issues/issue-738",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣 Android 開發相關服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "儲存一次，Android 裝置與桌面視窗同步更新",
+      "summary": "Jaewoong Eum 說明 HotSwan 2.0 如何在 Android 和桌面平台同步熱重載 Compose Multiplatform 應用程式。",
+      "url": "https://hotswan.dev/blog/compose-multiplatform-desktop-hot-reload",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KMP 的另一種做法：一種模式，三處架構接點",
+      "summary": "Gabor Berenyi 探討 KMP 架構中的三處接點，分別涉及平台介面、硬體感測器與共用 Compose UI。",
+      "url": "https://medium.com/proandroiddev/yet-another-way-to-kmp-one-pattern-three-seams-8435459b8d88",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "路由模式不等於路由策略",
+      "summary": "Gabor Berenyi 以 KMP 西洋棋應用程式說明，為何裝置端 AI 路由需要由型別強制執行策略，光靠傳入模式並不足夠。",
+      "url": "https://medium.com/proandroiddev/routing-modes-are-not-a-routing-policy-9feccfac2ae7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為何選 KMP 而非 React Native：關鍵在架構選擇，無關框架偏好",
+      "summary": "Yassine Beldi 以讀取電池電量的程式碼為例，比較 KMP 的原生編譯模型與 React Native 的 JS 橋接機制。",
+      "url": "https://medium.com/@Y4583L/why-we-chose-kmp-over-react-native-its-an-architecture-bet-not-a-framework-preference-e9ad0a7dffd5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "補給策略：在 Compose Multiplatform 中分頁載入",
+      "summary": "KMP Bits 示範如何在 Compose Multiplatform 的 commonMain 整合 Paging 3，並說明處理載入狀態與重新整理時容易踩的坑。",
+      "url": "https://medium.com/@kmpbits/fuel-strategy-paging-in-compose-multiplatform-kmp-bits-c238a239219d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 如何讓 Android 上的 Kotlin Coroutines 速度提升至 2 倍",
+      "summary": "Andrei Shikov 和 Jonathan Starup 說明 R8 如何最佳化 AtomicFieldUpdater 呼叫，讓 Kotlin Coroutines 的速度最高達到原本的 2 倍。",
+      "url": "http://android-developers.googleblog.com/2026/07/how-r8-made-kotlin-coroutines-2x-faster.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform 實戰：用 Ktor 實作 Firebase 註冊功能",
+      "summary": "Joe Birch 示範如何在 KMP 的驗證資料存取層使用 Ktor 呼叫 Firebase 註冊 API。",
+      "url": "https://joebirch.co/android/practical-kotlin-multiplatform-implementing-the-firebase-sign-up-operation-with-ktor/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 FantasyPremierLeague CMP 範例加入支援結構化輸出的 Koog AI 助理",
+      "summary": "John O'Reilly 示範如何為 Compose Multiplatform 應用程式加入能產生結構化輸出的 Koog AI 助理。",
+      "url": "https://johnoreilly.dev/posts/fpl-koog-structured-output/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "吃掉記憶體的那一行程式碼",
+      "summary": "Daniel Bertoldi 示範如何利用堆積傾印和 Eclipse MAT 診斷 Compose Multiplatform 的記憶體洩漏。",
+      "url": "https://touchlab.co/the-one-liner-that-was-eating-our-memory",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "strata",
+      "summary": "Gradle 外掛程式，可在多專案建置中強制各架構層遵守明訂的相依方向。",
+      "url": "https://github.com/jzbrooks/strata",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "deferred-awaittuple-kt",
+      "summary": "Kotlin 函式庫，可等待多個 Deferred 完成，並將結果組成含 2 至 36 個元素、保留各元素型別的元組。",
+      "url": "https://github.com/Zhuinden/deferred-awaittuple-kt",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "慶祝 Jetpack Compose 5 週年",
+      "summary": "Google 慶祝 Jetpack Compose 5 週年，回顧其起源、採用情形的成長，以及 UI 開發轉向 Compose 優先的歷程。",
+      "url": "http://android-developers.googleblog.com/2026/07/five-years-of-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KotlinLLM 開源了",
+      "summary": "JetBrains 將研究原型 KotlinLLM 開源，讓 Kotlin/JVM 程式碼能將執行階段邏輯交由 LLM 產生的程式碼處理。",
+      "url": "https://blog.jetbrains.com/research/2026/07/kotlinllm-open-source/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "會 Kotlin？把作品推上各平台，挑戰 Shipaton 2026",
+      "summary": "JetBrains 在 RevenueCat 的 Shipaton 2026 黑客松贊助 Kotlin Multiplatform 獎項，總獎金為 $30,000。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/07/know-kotlin-ship-it-everywhere-and-win-at-shipaton-2026/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "在 Google Play 提供更安全、適齡的使用體驗",
+      "summary": "Google Play 將 Age Signals API 推向全球，讓家長可分享孩子的年齡區間，以便應用程式提供適齡的安全措施。",
+      "url": "http://android-developers.googleblog.com/2026/07/google-play-age-signals-api-safer-experiences.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "建構 Ktor 服務的設計取捨",
+      "summary": "Simon Vergauwen 示範建構 Ktor 服務時偏好的設計模式，並說明背後的取捨。",
+      "url": "https://www.youtube.com/watch?v=JOZFZ__3M7Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用原生工具釋放 Kotlin 的潛力 — Sam Gammon",
+      "summary": "Sam Gammon 示範如何使用 Elide 建構 Kotlin 命令列工具，並封裝成 Native Image 容器。",
+      "url": "https://www.youtube.com/watch?v=51BHmVSd9OY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "下次 Android 面試脫穎而出的 10 個行為面試技巧",
+      "summary": "Philipp Lackner 分享行為面試技巧，協助你取得下一份 Android 開發工作。",
+      "url": "https://www.youtube.com/watch?v=IvLbLUh17n8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "讓 Kotlin 成為安全網：用型別提升金融系統可靠性",
+      "summary": "Yuri Geronimus 示範 Kotlin 型別系統如何防止支付系統發生代價高昂的故障。",
+      "url": "https://www.youtube.com/watch?v=XFwhtftwp6s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 5 週年生日派對直播",
+      "summary": "Android Developers 慶祝 Jetpack Compose 5 週年，回顧它從原型發展為業界標準的歷程。",
+      "url": "https://www.youtube.com/watch?v=Np7RsqtkF1Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為何我現在很少用 Compose Multiplatform",
+      "summary": "Philipp Lackner 說明為何他為了讓 Kotlin Multiplatform 應用程式更有原生體驗，逐漸減少使用 Compose Multiplatform。",
+      "url": "https://www.youtube.com/watch?v=uEGT1qVeHZM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "告別畫面凍結：為功能豐富的 UI 分階段繪製畫面",
+      "summary": "Sinan Kozak 示範如何以 Compose 分階段繪製畫面，消除功能豐富的 UI 中出現的凍結影格。",
+      "url": "https://www.youtube.com/watch?v=4hU0szPv8cM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 的幕後故事",
+      "summary": "Android Developers 分享 Jetpack Compose 的起源，從將 UI 工具包獨立出來，談到採用 Kotlin 的宣告式寫法。",
+      "url": "https://www.youtube.com/watch?v=HEqXwUm6vd0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "當問題發生時 — Aurimas Liutikas",
+      "summary": "Aurimas Liutikas 示範如何診斷競爭條件，以及時好時壞、難以穩定重現的建置與工具故障。",
+      "url": "https://www.youtube.com/watch?v=bavxLLEGX4w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "讓 Kotlin/Native 支援熱重載",
+      "summary": "Gabriele Pappalardo 說明如何在不使用自訂 VM 的情況下，讓 iOS 上的 Kotlin/Native 支援熱重載。",
+      "url": "https://www.youtube.com/watch?v=hXDw2cOxnpo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 不只做 UI，也能展示與列印！— Salomon Brys",
+      "summary": "Salomon Brys 示範 Jetpack Compose 除了繪製應用程式畫面，還能產生簡報、社群圖片與可列印的 PDF。",
+      "url": "https://www.youtube.com/watch?v=gi3R122UpgM",
+      "sponsored": false
+    }
+  ]
+}

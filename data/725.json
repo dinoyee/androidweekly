@@ -1,0 +1,182 @@
+{
+  "number": 725,
+  "date": "2026-05-03",
+  "href": "/issues/issue-725",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "該自建行動 App 發布工具嗎？",
+      "summary": "團隊自建行動 App 發布工具，實際付出的成本有多少？AI 讓開發內部工具比以往更容易，許多團隊卻轉用專為發布設計的工具。Monzo、Spotify、Etsy 與 Tuist 的工程師分享一路摸索得來的經驗。時間為 5 月 28 日上午 10 點 PT／下午 1 點 ET。",
+      "url": "https://www.runway.team/webinar/build-vs-buy-mobile-release-tooling?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=may-03-26",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我用 LangGraph 打造 Android 專案稽核代理：架構解析",
+      "summary": "Samuvel Pandian 介紹 Python 命令列工具 DroidDoctor，透過 7 個節點的 LangGraph 狀態機，檢查 Android 專案的 Gradle 設定、Manifest、已棄用的 API 與 Compose 採用情形。",
+      "url": "https://dev.to/samuvelp/i-built-a-langgraph-agent-that-audits-android-projects-heres-the-architecture-53jh",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 語法醒目提示：將 Shiki 引擎帶進 Compose",
+      "summary": "Hossain Khan 探討在 Compose 中原生實作語法醒目提示的兩種方式：使用 Shiki 微服務，或在裝置端使用 TextMate 語法規則。",
+      "url": "https://hossain.dev/posts/syntax-highlighting-on-android-bringing-shiki-engine-to-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "當 Jetpack Compose 的文字輸入欄位成為文件編輯器",
+      "summary": "Sergey Drymchenko 探討如何設計架構，讓 Compose 文字欄位具備完整的區塊式文件編輯功能。",
+      "url": "https://medium.com/proandroiddev/when-text-input-becomes-document-editing-in-jetpack-compose-fa90be6ff013",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Gradle 外掛及早找出版本衝突與來源",
+      "summary": "Daniil Chernyaev 打造 Gradle 外掛，每次同步都會自動列出相依套件的版本衝突與完整解析路徑。",
+      "url": "https://medium.com/@chdanilr/gradle-plugin-to-catch-version-conflicts-and-their-sources-early-bcc75f509766",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 OpenTelemetry 深入觀測分散式系統",
+      "summary": "Kevin Kimani 示範如何在 Kotlin／Spring Boot 服務中加入 OpenTelemetry 追蹤，讓分散式系統除了基本日誌，也能追蹤請求歷程。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/04/next-level-observability-with-opentelemetry/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 樣式設計正在改變：Google 新 Style API 的優點與待改進之處",
+      "summary": "Simon Topchyan 評析 Google 的實驗性 Foundation Style API，探討它對大型 Compose 設計系統的影響。",
+      "url": "https://simtop.medium.com/compose-styling-is-changing-heres-what-google-s-new-style-api-gets-right-9cb52f5065ef",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升 Compose 焦點指示器的無障礙體驗",
+      "summary": "Eevis Jonna 示範如何使用 Indication API，在 Jetpack Compose 中自訂符合無障礙需求的鍵盤焦點指示器。",
+      "url": "https://eevis.codes/blog/2026-04-30/more-accessible-focus-indicators-with-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "現代 Android SDK 開發指南：測試與發布（第 2 篇，共 3 篇）",
+      "summary": "Dmytro Petrenko 介紹 SDK 測試策略、二進位相容性驗證，以及發布到 Maven Central 的流程。",
+      "url": "https://medium.com/proandroiddev/the-modern-guide-to-android-sdk-development-testing-distribution-part-2-of-3-f48503ca7536",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "免重新建置即可調整 Compose 動畫：用熱重載設計動態效果",
+      "summary": "Jaewoong Eum 示範如何用 Compose 熱重載即時調整動畫參數，省去重新建置 App 的時間。",
+      "url": "https://hotswan.dev/blog/compose-animation-hot-reload",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發相關服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深行動開發工程師（KMP，西班牙／葡萄牙／德國／英國遠端工作）",
+      "summary": "Yazio 的產品團隊致力於幫助人們活得更健康。我們正在招募具備產品思維的資深行動開發工程師，為數百萬人打造實用功能。你將與產品、工程及設計團隊密切合作，用 Kotlin Multiplatform 為 iOS 與 Android 推出功能。",
+      "url": "https://www.yazio.com/de/open-positions?ashby_jid=e73a1b14-08a5-4691-8def-29d2480a0635",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MBCompass",
+      "summary": "以 Jetpack Compose 打造的免費開源 Android 指南針與導航 App，支援軌跡記錄、GPX 匯出及 OpenStreetMap 整合。",
+      "url": "https://github.com/CompassMB/MBCompass",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "librootkotlinx v2.0.0-alpha01",
+      "summary": "用於執行 Android root 指令的 Kotlin 協程函式庫。新版以 Flow 串流與 libsu 後端重寫。",
+      "url": "https://github.com/Mygod/librootkotlinx/releases/tag/v2.0.0-alpha01",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ParticleEmitter",
+      "summary": "用於製作物理模擬粒子動畫的 Jetpack Compose 函式庫，提供以 Canvas 或版面配置為基礎的算繪引擎。",
+      "url": "https://github.com/PiotrPrus/ParticleEmitter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dependency-conflict-analyzer",
+      "summary": "這個 Gradle 外掛會在同步時自動偵測相依套件的主要版本衝突，並顯示完整解析路徑。",
+      "url": "https://github.com/Solneo/dependency-conflict-analyzer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-ai-tools",
+      "summary": "這個 Gradle 外掛可將 Jetpack Compose 的 @Preview 可組合函式算繪為 PNG，讓 AI 程式開發代理看見自己正在修改的畫面。",
+      "url": "https://github.com/yschimke/compose-ai-tools",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DeviceIntelligence",
+      "summary": "開源 Android 遙測 SDK，可偵測 root、hooking、開機載入程式狀態與模擬器，並以結構化 JSON 收集這些裝置完整性訊號。",
+      "url": "https://github.com/iamjosephmj/DeviceIntelligence",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-performance-skills",
+      "summary": "精選代理技能集，可用於診斷與修復 Jetpack Compose 效能問題。",
+      "url": "https://github.com/skydoves/compose-performance-skills",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Metro 推出穩定版",
+      "summary": "Zac Sweers 宣布推出 Metro 1.0.0。這套 Kotlin 編譯期 DI 框架，相較於產生原始碼的工具，可縮短 50–80% 的建置時間。",
+      "url": "https://www.zacsweers.dev/metro-is-stable/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers 線上答疑：現代 Android App 效能",
+      "summary": "Android Developers 團隊舉辦線上答疑，討論如何在 Android 生態系中最佳化 App 效能，以及如何在規模擴大時維持效能。",
+      "url": "https://www.youtube.com/watch?v=nF4l7VnlxuY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 推出全新 CLI 工具，改變以 AI 為主的開發方式",
+      "summary": "Philipp Lackner 示範全新的 Android CLI 工具，並介紹在以 AI 為主的開發環境中最重要的指令。",
+      "url": "https://www.youtube.com/watch?v=MLDkhDyvTVI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Exposed 1.0 與未來展望 | Talking Kotlin",
+      "summary": "Talking Kotlin 介紹 Exposed SQL 框架邁入 1.0 的歷程與後續發展。",
+      "url": "https://www.youtube.com/watch?v=5k-jh24CDZw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 重大變更、全新 Android Studio Panda 與更多開發動態",
+      "summary": "Philipp Lackner 整理最新 Android 開發消息，包括 Compose API 的重大變更與新版 Android Studio Panda。",
+      "url": "https://www.youtube.com/watch?v=QViURZf9x1s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Effective Kotlin 第 36 條：優先使用組合而非繼承",
+      "summary": "kt.academy 說明 Kotlin 為何建議優先使用組合，以及組合與繼承各自適用的情境。",
+      "url": "https://youtu.be/jG_8xSPPxqY",
+      "sponsored": false
+    }
+  ]
+}

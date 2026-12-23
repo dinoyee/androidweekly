@@ -1,0 +1,189 @@
+{
+  "number": 628,
+  "date": "2024-06-23",
+  "href": "/issues/issue-628",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "想用開源技術觀測行動 App 嗎？",
+      "summary": "改善 App 效能與使用者體驗，需要合適的資料。Embrace 提供以使用者為核心的行動遙測資料與關鍵效能分析，也讓你更容易與後端團隊協作。採用開源的 OpenTelemetry SDK，具備完整的透明度、可攜性與擴充性。",
+      "url": "https://embrace.io/opensource/?utm_source=newsletter&utm_medium=email&utm_campaign=android-weekly-7-23-24",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Glance",
+      "summary": "Stefano Natali 探討如何用 Compose 的方式打造美觀的 Android 小工具。",
+      "url": "https://proandroiddev.com/jetpack-glance-86a2fc30dd5d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "什麼是動態 App 捷徑？",
+      "summary": "Sandeep Kella 介紹動態 App 捷徑，讓你能為 App 加入可在執行期間變更的捷徑。",
+      "url": "https://proandroiddev.com/what-are-dynamic-app-shortcuts-d76ab680edf1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用一行程式碼加入付費牆",
+      "summary": "簡化 App 付費牆的設定與測試。使用 RevenueCat Paywalls 即可遠端設定、編輯整個付費牆畫面，無須等待 App 審查。",
+      "url": "https://www.revenuecat.com/docs/tools/paywalls?utm_medium=sponsored&utm_source=newsletter&utm_campaign=android_weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines、RxJava、Executor：各自在哪些任務中比較快？",
+      "summary": "想知道哪個多執行緒框架最快嗎？Danil Perevalov 分享多項測試的結果。",
+      "url": "https://proandroiddev.com/what-is-faster-and-in-which-tasks-coroutines-rxjava-executor-952b1ff62506",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Screenshotbot 將 Compose 螢幕截圖測試整合到開發流程",
+      "summary": "Joe Birch 探討 Screenshotbot 如何減少將螢幕截圖測試整合到工作流程時遇到的阻礙。",
+      "url": "https://joebirch.co/android/seamless-screenshot-testing-for-compose-with-screenshotbot/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose 預覽中使用 List",
+      "summary": "Donovan LaDuke 介紹 Compose 預覽的內建做法，可直接使用 List，無須呼叫 asSequence。",
+      "url": "https://dladukedev.com/articles/038_compose_collectionpreviewparameterprovider/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 平台工程入門指南",
+      "summary": "Sid Patil 從建置 AOSP 所需的電腦環境與 IDE 設定講起，帶你在相容裝置上啟動第一個 Android 系統映像檔。",
+      "url": "https://siddroid.com/post/android/the-starter-kit-for-android-platform-engineering/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 屬性",
+      "summary": "了解 Gradle 屬性的運作方式，能省下大量除錯時間。Tadeas Kriz 說明如何設定屬性，以及各種設定的優先順序。",
+      "url": "https://touchlab.co/gradle-properties",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Baseline Profile 提升 App 效能",
+      "summary": "Sagar Khuranaenhanced 分享如何整合 Baseline Profile，讓 App 啟動時間縮短超過 20%，執行時效能提升超過 25%。",
+      "url": "https://www.getyourguide.careers/posts/boosting-app-performance-with-baseline-profile-at-getyourguide",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。來這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "iCore",
+      "summary": "iCore 是功能完整的 Android 函式庫，提供一套穩健的模組化元件，簡化開發流程。",
+      "url": "https://github.com/issever22/iCore",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposablePreviewScanner",
+      "summary": "可從 Composable 預覽自動產生螢幕截圖測試，能搭配任何截圖測試函式庫，包括以 JVM 為基礎的 Paparazzi、Roborazzi，以及以 Instrumentation 為基礎的 Shot、Dropshots、Android-Testify 等。",
+      "url": "https://github.com/sergio-sastre/ComposablePreviewScanner",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Squishy 🦑",
+      "summary": "Squishy 是輕量函式庫，可依使用者輸入控制父容器或子 Composable 的過度捲動效果，並提供參數讓你自訂其行為。",
+      "url": "https://github.com/iamjosephmj/Squishy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "composetheme",
+      "summary": "Compose Theme 提供建構設計系統的 API，讓你彈性定義設計代符與屬性，並可在 Composable 中輕鬆存取。",
+      "url": "https://github.com/composablehorizons/composetheme",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 15 第 3 個 Beta 版",
+      "summary": "Android 15 Beta 3 已達到平台穩定性里程碑（Platform Stability）。開發者 API 與所有影響 App 的平台行為都已定案，可供開發者檢視並整合至 App。",
+      "url": "https://android-developers.googleblog.com/2024/06/the-third-beta-of-android-15.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "由 Firebase 提供支援的 Android Device Streaming 進入 Beta 階段",
+      "summary": "Google 推出由 Firebase 提供支援的 Android Device Streaming，讓開發者能在多種裝置上執行測試。",
+      "url": "https://android-developers.googleblog.com/2024/06/android-device-streaming-powered-by-firebse-now-in-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "在 Google Play 上提供安全的 AI 體驗",
+      "summary": "Google Play 更新了使用生成式 AI 的 App 所須遵守的政策。",
+      "url": "https://android-developers.googleblog.com/2024/06/enabling-safe-ai-experiences.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "I/O '24 的 3 項 Google Play 必知更新",
+      "summary": "用 90 秒回顧 Google Play 的 3 項必知更新。",
+      "url": "https://www.youtube.com/watch?v=ve9_jM39dgQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "打造第一個 Compose Multiplatform Hello World App",
+      "summary": "Philipp Lackner 帶你打造第一個 Compose Multiplatform Hello World App。",
+      "url": "https://www.youtube.com/watch?v=vvP5vnmzY84",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AI 輔助開發",
+      "summary": "本集邀請 Google AIDA 團隊的 Kathy Korevec 介紹 AI 輔助開發工具，包括採用 AIDA 所提供 Gemini AI 模型的 Android Studio。",
+      "url": "https://www.youtube.com/watch?v=tprU6FTZrHc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 MVVM 與 Jetpack Compose 開發採用 Clean Architecture 的 App",
+      "summary": "Daniel Atitienei 示範如何用 MVVM 與 Jetpack Compose 製作採用 Clean Architecture 的動畫作品清單 App。",
+      "url": "https://www.youtube.com/watch?v=3g5OzpsJotY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Ivan Shafran 掌握 Android 大型會議通話的 WebRTC 技術",
+      "summary": "認識 WebRTC 這項常用的網路通話工具。",
+      "url": "https://www.youtube.com/watch?v=1vFELtD3ue4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 KMP App 中監測網際網路連線",
+      "summary": "了解如何在 KMP App 中監測網際網路連線狀態。",
+      "url": "https://www.youtube.com/watch?v=5pGtoiBE39g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "多數開發者忽略的 3 個搜尋技巧",
+      "summary": "Charfaoui Younes 分享 3 種在線上有效搜尋解決方案的策略。",
+      "url": "https://www.youtube.com/watch?v=KLUJBFx9zLg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KotlinConf 2024",
+      "summary": "KotlinConf 2024 的所有場次演講。",
+      "url": "https://kotlinconf.com/talks/",
+      "sponsored": false
+    }
+  ]
+}

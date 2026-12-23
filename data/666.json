@@ -1,0 +1,210 @@
+{
+  "number": 666,
+  "date": "2025-03-16",
+  "href": "/issues/issue-666",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼行動 App 發布需要管理？［線上講座］",
+      "summary": "行動 App 發布的隱形成本很快就會累積，包括浪費的時間、升高的風險和開發者的挫折感。觀看隨選講座，了解發布難在哪裡，以及團隊如何將發布時間縮短 25%，更快、更有把握地推出新功能。",
+      "url": "https://www.runway.team/webinar/why-mobile-releases-need-to-be-managed?utm_source=newsletter&utm_medium=android-weekly&utm_campaign=jan-26-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Compose Multiplatform 的頂層對話視窗置中",
+      "summary": "Thomas Künneth 示範如何在 Compose Multiplatform App 中，讓頂層對話視窗在父視窗內置中，改善桌面平台的使用體驗。",
+      "url": "https://dev.to/tkuenneth/centering-top-level-dialog-windows-in-compose-multiplatform-1nmk",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發中的中間人攻擊（MITM）",
+      "summary": "Dobri Kostadinov 說明 Android 上的 MITM 攻擊，並建議使用 TLS、憑證釘選和安全性函式庫保護 App 通訊。",
+      "url": "https://proandroiddev.com/man-in-the-middle-mitm-attacks-in-android-development-how-to-secure-your-app-062d1fdb3a7e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動 App 現在也能安全收取現場付款",
+      "summary": "Square 的 Mobile Payments SDK 提供符合 PCI 規範的內嵌付款系統，支援多種現場收款硬體，無論是行動收款、櫃檯結帳或自助服務機都能可靠運作。整合免費，也不收 API 使用費。立即試用 Square Mobile Payments！",
+      "url": "https://fnf.dev/4kNHQPs",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 製作霧面玻璃效果的標誌",
+      "summary": "Roman Khrupa 示範如何在 Jetpack Compose 中搭配 Haze 函式庫和自訂 composable，為標誌加上霧面玻璃效果。",
+      "url": "https://proandroiddev.com/creating-a-logo-with-frosted-glass-effect-in-jetpack-compose-bad2453b8512",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 製作滑動動畫流暢的圖片輪播",
+      "summary": "Sahil Thakar 示範如何用 Jetpack Compose 的 HorizontalPager 製作可滑動的圖片輪播，搭配 contentPadding 和 pageSpacing 讓動畫流暢，並露出相鄰圖片的一部分。",
+      "url": "https://proandroiddev.com/swipeable-image-carousel-with-smooth-animations-in-jetpack-compose-76eacdc89bfb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓下拉選單支援搜尋選取",
+      "summary": "Kerry Bisset 示範如何在 Jetpack Compose 下拉選單內加入專用搜尋欄，方便使用者從長清單中找到選項。",
+      "url": "https://proandroiddev.com/enhancing-dropdown-menus-in-jetpack-compose-implementing-searchable-selection-f9ee040b08fc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Developers Blog：Jetpack WindowManager 1.4 穩定版發布",
+      "summary": "Xiaodao Wu 宣布推出 Jetpack WindowManager 1.4 穩定版，新增 Activity 堆疊固定、窗格展開，以及顯示對話框時調暗整個螢幕等功能，改善大螢幕裝置的多視窗體驗。",
+      "url": "https://android-developers.googleblog.com/2025/03/jetpack-windowmanager-14-is-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 ViewModel 單元測試中驗證生命週期與狀態",
+      "summary": "Marcello Galhardo 介紹 Lifecycle 2.9.0-alpha01 的輔助工具 ViewModelScenario，可模擬生命週期事件與狀態還原，方便撰寫 ViewModel 單元測試。",
+      "url": "https://medium.com/androiddevelopers/unit-testing-lifecycle-and-state-in-viewmodels-9d406c08cbd7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何開發 Firebase Genkit Flow",
+      "summary": "Nozomi Koborinai 說明如何整合 Firebase Local Emulator Suite，改善 Firebase Genkit 函式的本機測試環境。",
+      "url": "https://medium.com/firebase-developers/how-to-develop-firebase-genkit-functions-2677b386a227",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Vertex AI 和 Cloud Functions 自動分類不實內容",
+      "summary": "Esther Irawati 示範如何用 Google 的 Vertex AI 和 Vertex AI Endpoints 自動分類不實內容，因應錯誤資訊在網路上快速擴散的問題。",
+      "url": "https://medium.com/google-developer-experts/hoax-classification-with-vertex-ai-and-vertex-ai-endpoints-420a2bb441ed",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 專案中使用 Fastlane",
+      "summary": "Gustavo Fão Valvassori 示範如何將 Fastlane 整合到 Kotlin Multiplatform 專案，在 Fastfile 中為 Android 和 iOS 各自建立 lane，自動執行 App 的建置、測試與部署。",
+      "url": "https://touchlab.co/fastlane-kmp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Kotlin Flow 運算子：buffer、conflate、debounce 與 sample",
+      "summary": "Ignacio Carrión 深入說明 Kotlin Flow 的 buffer、conflate、debounce 和 sample 如何管理資料的發送與收集，尤其適用於生產者快、消費者慢的情境。",
+      "url": "https://carrion.dev/en/posts/flow-operators-buffer-conflate/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。來這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "OpenNote-Compose",
+      "summary": "完全以 Jetpack Compose 打造的 Android Markdown 編輯器與筆記本。",
+      "url": "https://github.com/YangDai2003/OpenNote-Compose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developers Blog：Android 16 Beta 3 發布",
+      "summary": "Android 16 今天隨 Beta 3 正式達到平台穩定階段！",
+      "url": "https://android-developers.googleblog.com/2025/03/the-third-beta-of-android-16.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Health Connect Jetpack SDK 進入 Beta，並推出多項新功能",
+      "summary": "Google 公布 Health Connect 的重大更新，包括 Jetpack SDK Beta、新資料類型與新權限，讓 App 能提供更豐富的功能與更深入的分析。",
+      "url": "https://android-developers.googleblog.com/2025/03/health-connect-jetpack-sdk-now-in-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "提升畫面品質與效能，打造出色遊戲",
+      "summary": "Vulkan 現已成為 Android 官方圖形 API。本文也介紹 Android Dynamic Performance Framework（ADPF）的最新改進，協助提升遊戲畫質與穩定性。",
+      "url": "https://android-developers.googleblog.com/2025/03/building-excellent-games-with-better-graphics-and-performance.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Gemini in Android Studio 的多模態輸入現已支援圖片附件",
+      "summary": "Paris Hsu 宣布 Gemini in Android Studio 支援多模態輸入。開發者可直接在提示詞附上圖片，將線框稿轉成 Jetpack Compose 程式碼、解讀圖表或排查 UI 問題。",
+      "url": "https://android-developers.googleblog.com/2025/03/multimodal-image-attachment-now-available-gemini-android-studio.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "跟 David Denton 一起認識 http4k",
+      "summary": "跟著 David Denton 深入探索 http4k，看看如何把伺服器當作函式！",
+      "url": "https://thebakery.dev/95/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "提升 Android App 安全性的 4 項最佳實務",
+      "summary": "Philipp Lackner 分享開發者應遵循的 4 項最佳實務，幫助你提升 Android App 的安全性。",
+      "url": "https://www.youtube.com/watch?v=VQvfvXD3ec4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Koin IDE Plugin 直接在 IDE 中為 Kotlin App 除錯",
+      "summary": "Kotzilla 推出 Koin IDE Plugin v1.0.0，讓開發者直接在 Android Studio 中為 Kotlin App 除錯並進行最佳化。",
+      "url": "https://www.youtube.com/watch?v=keLLug6GrEo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Junie 能從 UML 產生 Kotlin 程式碼嗎？",
+      "summary": "Dave Leeds 請 JetBrains 的新 AI 程式設計代理 Junie 根據幾張 UML 圖撰寫 Kotlin 程式碼，看看它能否依據上下文、註記和其他線索實作函式與屬性。",
+      "url": "https://www.youtube.com/watch?v=J_DFKIVJVE0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "幾分鐘內修好 Kotlin App 問題，告別費力除錯！",
+      "summary": "幾分鐘內修好 Kotlin App 問題，告別費力除錯！",
+      "url": "https://www.youtube.com/watch?v=952-vl05eHk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gemini in Android Studio 的多模態功能、MWC 最新裝置、XR 等消息",
+      "summary": "本集冬季 #TheAndroidShow 從巴塞隆納帶來 Mobile World Congress 與 Android 開發圈的最新消息。",
+      "url": "https://www.youtube.com/watch?v=-Drt3YeIMuc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "XR Unlocked '24",
+      "summary": "Google 在 XR Unlocked 發表 Android XR。搶先認識這個專為頭戴式裝置與眼鏡打造的新平台，一起開創 XR 的未來！",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc-QmKJwwkfSvuJP_uSwQSjE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2025、Android Studio 10 週年、Android 16 Beta 系列等消息",
+      "summary": "掌握 Google I/O 回歸、Android Studio 10 週年、Android 16 各版 Beta、Firebase 中的 Imagen，以及 AndroidX 等最新動態。",
+      "url": "https://www.youtube.com/watch?v=i4cAnqEqBng",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "將 Android App 移植到網頁：第 2 部分",
+      "summary": "本集將 Android 專用程式碼改寫為共用程式碼，並重構 UI、商業邏輯與單元測試。",
+      "url": "https://www.youtube.com/watch?v=szla7j29XlY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何設定 Compose Navigation，讓導覽易於擴充與維護",
+      "summary": "Jov Mit 示範如何設定 Compose Navigation，讓導覽架構易於擴充與維護。",
+      "url": "https://www.youtube.com/watch?v=to8mU012CG4",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "number": 486,
+  "date": "2021-10-03",
+  "href": "/issues/issue-486",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "All About Opt-In Annotations",
+      "summary": "Márton Braun documents everything you’d ever want to know about opt-in annotations, and more.",
+      "url": "https://zsmb.co/opt-in-annotations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Speed Debugging with Network Request Breadcrumbs",
+      "summary": "Are failed or slow network requests causing errors in your Android apps? Gain visibility into the network requests the app made in the run up to the error so you can quickly resolve any errors and minimize the impact on user experience. Learn how.",
+      "url": "https://docs.bugsnag.com/platforms/android/customizing-breadcrumbs/#capturing-okhttp-network-requests?utm_source=android-wkly&utm_medium=cpc&utm_content=android-networkbreadcrumbs-docs&utm_campaign=2021-09-dev-newsletters&utm_term=100321",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Measure, measure, measure",
+      "summary": "Ralf Wondratschek shares a journey about how to measure build times for Android",
+      "url": "https://developer.squareup.com/blog/measure-measure-measure/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Keep your application performant & users happy",
+      "summary": "Slow applications frustrate users, which leads to bad reviews, or customers swiping left to the competition. We wrote about the 4 metrics every mobile developer should care about. Learn more. (New users get 1 month free using code ANDROIDWEEKLY.)",
+      "url": "https://blog.sentry.io/2021/08/23/mobile-vitals-four-metrics-every-mobile-developer-should-care-about?utm_medium=paid-newsletter&utm_source=android-weekly&utm_campaign=mobile-oct-3&utm_content=blog",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Side-Effects III— rememberUpdatedState",
+      "summary": "In this third post of the series, Udit Verma looks at rememberUpdatedState which is another API related to side-effects, although it does not start a new side-effect like the ones we’ve seen before",
+      "url": "https://proandroiddev.com/jetpack-compose-side-effects-iii-rememberupdatedstate-c8df7b90a01d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Destinations: a simpler, safer way to navigate in Jetpack Compose",
+      "summary": "Rafael Costa introduces Compose Destinations — a code-generating library that tries to improve navigation in this new Jetpack Compose world.",
+      "url": "https://proandroiddev.com/compose-destinations-a-simpler-safer-way-to-navigate-in-jetpack-compose-5249ea384298",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Share Composable as Bitmap",
+      "summary": "Vipul Thawre shares a way to capture a Composable as a Bitmap.",
+      "url": "https://medium.com/@vipulthawre/how-to-share-composable-as-bitmap-e207c2f299d4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exception handling in Kotlin Coroutines",
+      "summary": "Marcin Moskała wrote this article to help you understand how exceptions propagate from child to parent in basic builders, and how they can be stopped.",
+      "url": "https://kt.academy/article/cc-exception-handling",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Repository Pattern with Jetpack Compose",
+      "summary": "In this tutorial, Pablo Gonzalez Alonso teaches how to combine Jetpack Compose and the repository pattern, making your Android code easier to read and more maintainable.",
+      "url": "https://www.raywenderlich.com/24509368-repository-pattern-with-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Optical character recognition with TensorFlow Lite",
+      "summary": "This article shows you how to use TensorFlow Lite to extract text from images on Android devices.",
+      "url": "https://blog.tensorflow.org/2021/09/blog.tensorflow.org202109optical-character-recognition.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Speed up your build: Non-transitive R files",
+      "summary": "This post by Paul Blundell explains how to implement and build your app with non-transitive R files to make it incrementally faster and your AAB/APK’s smaller.",
+      "url": "https://blog.blundellapps.co.uk/speed-up-your-build-non-transitive-r-files/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android / Kotlin Developer",
+      "summary": "100% Remote We are hiring Senior Android / Kotlin Developers. Work from anywhere for the world's leading brands and get supported to do more of what you love. Join the most energizing community for remote developers.",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_me",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "We are Memory, makers of Timely: The AI-assisted time tracking solution. As an Android Engineer you’ll work in cross functional teams to shape, implement and deliver new features to our Android apps. Our codebase is fully Kotlin with UIs mostly using Jetpack Compose. Come join us!",
+      "url": "https://memory.ai/jobs/android-engineer-eu-eea-switzerland-uk-remote",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Junior, Senior, Lead iOS Android & Eng. Managers",
+      "summary": "We're a Bank/FinTech that reaches millions of consumers every day. We're mobile first and have 200+ native mobile devs. We use Kotlin and Coroutines to build our app with the latest and greatest from Google. We're looking to hire 40+ devs & managers of all levels.",
+      "url": "https://www.capitalonecareers.com/job/mclean/senior-android-engineer/1732/19714078",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SplitButton",
+      "summary": "A dual-function menu button that offers a default action as well as the possibility of choosing a different action by selecting from a set of alternatives.",
+      "url": "https://github.com/kojofosu/SplitButton",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-destinations",
+      "summary": "Small code generating library for safe Jetpack Compose navigation with no boilerplate",
+      "url": "https://github.com/raamcosta/compose-destinations",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "JetCapture",
+      "summary": "Sample app for Generate JPEG image for Compose View",
+      "url": "https://github.com/Vipul12Thawre/JetCapture",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "contactstore",
+      "summary": "Contact Store is a modern contacts Android API written in Kotlin. It utilises Coroutine's Flow to notify the developer for updates happening to the Contacts database.",
+      "url": "https://github.com/alexstyl/contactstore",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposePreferences",
+      "summary": "Compose Preferences is a library which makes it easy to add preference functionality to your Compose app",
+      "url": "https://github.com/Sh4dowSoul/ComposePreferences",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Dev Summit 2021",
+      "summary": "The AndroidDevSummit is back! Join on October 27-28 to hear about the latest updates in Android development directly from the Android team, and connect with Android developers around the world.",
+      "url": "https://android-developers.googleblog.com/2021/09/android-dev-summit.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Answering your top questions on Android Game Development Kit",
+      "summary": "Android Game Development Kit (AGDK) was released in July, and Google has collected some top questions from developers - ranging from AGDK libraries and tools, optimizing memory in Android, and implementing graphics.",
+      "url": "https://android-developers.googleblog.com/2021/10/answering-your-top-questions-on-android.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Tips: Collections",
+      "summary": "In this episode Kate Petrova shows 3 tips that will help you work with Kotlin Collections",
+      "url": "https://www.youtube.com/watch?v=ApXbm1T_eI4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Ranges and Progressions in Kotlin",
+      "summary": "In this video tutorial by Bhavna Thacker, learn about Ranges and Progressions in Kotlin.",
+      "url": "https://www.youtube.com/watch?v=AiPgXfwACz4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How to validate app Analytics implementation using Firebase Debug View",
+      "summary": "In this video, you will learn how to validate and debug your Android app Analytics implementation and events using Firebase built-in Debug View.",
+      "url": "https://www.youtube.com/watch?v=6wCgCTy485c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Ryan Kay: Teaching Yourself Programming Effectively",
+      "summary": "Ryan Kay explains how he managed to teach himself complex programming topics and became a teacher who thousands of people go to for advice.",
+      "url": "https://www.youtube.com/watch?v=P_TJHKBmCwc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Idiomatic Kotlin: Solving Advent of Code Puzzles and Traversing Trees",
+      "summary": "In the seventh episode of Idiomatic Kotlin’s #AdventOfCode series, take look at numerous Kotlin techniques while solving code puzzles.",
+      "url": "https://www.youtube.com/watch?v=KyZiveDXWHw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 12 - S stands for System UI",
+      "summary": "In this episode, Chet, Romain and Tor have a chat with Selim, Vadim and Lucas from the Android system UI team, discussing many of the new features in Android 12's user interface.",
+      "url": "https://adbackstage.libsyn.com/episode-176-android-12-s-stands-for-system-ui",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Truly Master A Data Structures & Algorithms Problem",
+      "summary": "Rahul Pandey considers to what extent should you \"memorize\" solutions to coding problems in technical interviews.",
+      "url": "https://www.youtube.com/watch?v=tfqPGGdS8Tk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Color contrast - Accessibility on Android",
+      "summary": "In this episode, learn how implementing proper color contrast for elements in your application is crucial to providing a good experience for all users.",
+      "url": "https://www.youtube.com/watch?v=RHHpljSTDxA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to Paging",
+      "summary": "TJ Dahunsi introduces Paging by integrating the library into the data layer of an existing app.",
+      "url": "https://www.youtube.com/watch?v=WfRe87SfcUc",
+      "sponsored": false
+    }
+  ]
+}

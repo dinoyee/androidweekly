@@ -1,0 +1,91 @@
+{
+  "number": 74,
+  "date": "2013-10-25",
+  "href": "/issues/issue-74",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓你的簡訊應用程式支援 KitKat",
+      "summary": "Android 4.4（KitKat）將既有的簡訊 API 公開，讓開發者能使用官方完整支援的 API 開發簡訊應用程式。使用者也能在系統設定中指定預設簡訊應用程式，讓收發簡訊的體驗更一致。若你的應用程式曾在舊版 Android 使用隱藏的簡訊 API，就需要做些調整，才能在今年稍晚上市的 Android 4.4 繼續正常運作。",
+      "url": "http://android-developers.blogspot.com/2013/10/getting-your-sms-apps-ready-for-kitkat.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我如何在 23 天內做出一款 Android 遊戲",
+      "summary": "Milan Babuškov 分享他為 Ludum Dare 在 23 天內開發 Android 遊戲的過程，每天一篇文章記錄進度。",
+      "url": "http://bigosaur.com/blog/23days",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ActionBarCompat 第 3 部分",
+      "summary": "Mark Allison 檢視 Java 程式碼，並著手修改，透過 ActionBarCompat 向下相容至 API level 7。",
+      "url": "http://blog.stylingandroid.com/archives/2061",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Gradle 與 DeployGate 自動建置及分發 Android 應用程式",
+      "summary": "本文介紹 Snap Interactive 如何建置 Android 應用程式，並透過 DeployGate 自動分發給測試人員。",
+      "url": "http://www.snap-interactive.com/blog/automating-our-android-app-with-gradle-and-deploygate/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 獨立開發者專訪：Veaceslav Grec",
+      "summary": "Bartek 帶來另一篇 Android 獨立開發者專訪。",
+      "url": "http://androiddreamrevised.blogspot.com/2013/10/android-indie-developer-interview_24.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 為 NetworkImageView 設定 Google Volley 的 ImageLoader",
+      "summary": "Matthew Mombrea 以程式碼示範如何搭配使用 Volley 的 ImageLoader 與 NetworkImageView。",
+      "url": "http://cypressnorth.com/mobile-application-development/setting-android-google-volley-imageloader-networkimageview/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Firebase：Android 應用程式的即時後端",
+      "summary": "使用 Firebase 的 Java SDK，就能輕鬆加入即時功能，省去處理網路連線、擴充服務規模及撰寫複雜伺服器程式碼的工夫。Firebase 以資料同步為核心的 API 適合開發跨平台應用程式，可處理快取、重新連線與資料合併。跟著 Quickstart Guide，2 分鐘即可上手。",
+      "url": "https://www.firebase.com/docs/java-quickstart.html?utm_source=Android+Weekly+Newsletter&utm_medium=email&utm_campaign=Android+Weekly+10-25",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "應用程式內建客服",
+      "summary": "iOS 與 Android 應用程式終於有了原生客服功能，可提高使用者留存率、減少負評。",
+      "url": "http://launchbit.com/taz/10355-4975-",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "用智慧型物件製作支援多種狀態的 Nine-patch 圖片",
+      "summary": "Roman Nurik 與 Richard Ngo 分享 Android 設計技巧，示範如何運用智慧型物件（Smart Objects）與圖層切片（Layer Based Slices），更有效率地製作支援多種狀態的 Nine-patch 素材。",
+      "url": "https://plus.google.com/+AndroidDevelopers/posts/Xi8f1B1MBHG",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SlidingUpPanel",
+      "summary": "Umano 的 Android 應用程式在 2.2 版加入了可向上拖曳的面板，用來顯示正在播放的文章。Google Music 和 Rdio 也採用這種常見的面板設計。SlidingUpPanel 是這個元件的開放原始碼實作，可自由用於自己的應用程式。",
+      "url": "https://github.com/umano/AndroidSlidingUpPanel",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "如何在 Android Studio 套用 Monokai 配色主題",
+      "summary": "如果你看膩了 Android Studio 及其底層 IDE IntelliJ 的預設外觀，本文示範如何換成 Sublime Text 2 中更好看的 Monokai 主題。",
+      "url": "http://envyandroid.com/archives/1000/monokai-theme-in-android-studio-and-intellij",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 使用技巧：快速導覽",
+      "summary": "Philippe Breault 的系列文章從人人都該掌握的基本效率技巧談起，逐步介紹 Android Studio 的進階用法。",
+      "url": "http://www.developerphil.com/android-studio-tips-tricks-moving-around/",
+      "sponsored": false
+    }
+  ]
+}

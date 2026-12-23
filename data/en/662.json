@@ -1,0 +1,196 @@
+{
+  "number": 662,
+  "date": "2025-02-16",
+  "href": "/issues/issue-662",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Koin's Plugin Helps You Spot Kotlin App Issues",
+      "summary": "Join Arnaud & Miguel for a technical webinar exploring the new Koin Plugin for IntelliJ & Android Studio. Learn how it detects dependency issues directly in your IDE, highlights potential app issues, and integrates with the Kotzilla Console for advanced debugging and root-cause analysis.",
+      "url": "https://content.kotzilla.io/koin-ide-plugin-webinar?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=kotzilla_platform_lead_gen_february_2025&utm_content=webinar_registration",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Brushed Metal UI in Jetpack Compose",
+      "summary": "Sina Samaki demonstrates how to create a skeuomorphic brushed metal effect in Jetpack Compose by layering radial and sweep gradients, enabling developers to design metallic UI components with customizable highlights and textures.",
+      "url": "https://www.sinasamaki.com/brushed-metal-ui-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How many threads your network client uses?",
+      "summary": "Marcin Moskała analyzes thread usage in Kotlin network clients, highlighting how Ktor Client is more efficient than Retrofit and Fuel.",
+      "url": "https://kt.academy/article/network_client_threads",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Genius Scan SDK: a document scanner in your app",
+      "summary": "Embed a reliable document scanner with OCR in your app, enabling your customers to capture high-quality, legible documents that you can process effortlessly. Hundreds of companies and millions of users trust the Genius Scan technology. Supports Android, iOS, and cross-platform frameworks.",
+      "url": "https://geniusscansdk.com/?utm_source=android_weekly&utm_medium=referral&utm_campaign=android_weekly_2025_02_16",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Three Dots Loading Animation with Jetpack Compose",
+      "summary": "Souvik Sarkar demonstrates creating a three-dots loading animation in Jetpack Compose by utilizing rememberInfiniteTransition for staggered animations and applying a shared Modifier to achieve bouncing and fading effects.",
+      "url": "https://blog.kotlin-academy.com/three-dots-loading-animation-with-jetpack-compose-0c1e6cc9e2af",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Performance — Overdraw",
+      "summary": "Gokul Raja T S explains overdraw in Android, how to detect it using “Debug GPU Overdraw,” and techniques to reduce unnecessary rendering for better performance.",
+      "url": "https://proandroiddev.com/android-performance-overdraw-c1e7dfce9086",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Loading Initial Data properly with MVI",
+      "summary": "Maxime Michel explores best practices for loading initial data in MVI architecture, comparing ViewModel initialization with LaunchedEffect in Jetpack Compose.",
+      "url": "https://proandroiddev.com/loading-initial-data-properly-with-mvi-5e54edd8ae56",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Ktor In Jetpack Compose. A Full Fledged Explanation",
+      "summary": "Tomer Pacific provides a comprehensive guide on integrating Ktor into Jetpack Compose applications, covering setup, client instantiation, making network requests, and deserializing JSON responses.",
+      "url": "https://proandroiddev.com/using-ktor-in-jetpack-compose-e00b1b32eef0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Multiplatform Architecture Best Practices for Mobile Apps",
+      "summary": "Ignacio Carrión outlines best practices for architecting Kotlin Multiplatform mobile applications, emphasizing a multi-module project structure and the application of Clean Architecture principles to enhance scalability and maintainability.",
+      "url": "https://carrion.dev/en/posts/kmp-architecture/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Random Musings on the Android 16 Beta 2",
+      "summary": "Mark Murphy shares insights on Android 16 Beta 2, discussing deprecations like elegantTextHeight, new APIs for UI jank detection, and the introduction of AdvancedProtectionManager for enhanced security.",
+      "url": "https://commonsware.com/blog/2025/02/15/android-16-beta-2-random-musings.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Visual Guide to TopAppBar Variants in Jetpack Compose",
+      "summary": "Alex Zhukovich provides a visual guide to various TopAppBar components in Jetpack Compose’s Material 3 library, detailing their default typography, heights, and use cases to help developers choose the appropriate variant for their designs.",
+      "url": "https://alexzh.com/visual-guide-to-topappbar-variants-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "TrustedTime API: Introducing a reliable approach to time keeping for your apps",
+      "summary": "Google introduces the TrustedTime API, which provides a reliable time source independent of device settings, enhancing accuracy for functionalities like scheduling, security protocols, and event logging.",
+      "url": "https://android-developers.googleblog.com/2025/02/trustedtime-api-introducing-reliable-approach-to-time-keeping-for-apps.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advanced Exception Handling in Kotlin Coroutines: A Guide for Android Developers",
+      "summary": "Dobri Kostadinov provides an in-depth guide on advanced exception handling in Kotlin coroutines, covering topics such as exception propagation in coroutine hierarchies.",
+      "url": "https://proandroiddev.com/advanced-exception-handling-in-kotlin-coroutines-a-guide-for-android-developers-e1aede099252",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Multiplatform Tooling – Shifting Gears",
+      "summary": "JetBrains will be deprecating support for KMP in Fleet in the next three months and will no longer be releasing a standalone IDE for KMP.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/02/kotlin-multiplatform-tooling-shifting-gears/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Get ready for Google I/O May 20–21",
+      "summary": "The Google I/O 2025 developer conference is scheduled for May 20–21 at the Shoreline Amphitheatre in Mountain View, California. Registration is now open, allowing participants to receive updates and personalize their experience",
+      "url": "https://android-developers.googleblog.com/2025/02/get-ready-for-google-io-2025.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Meet the Android Studio Team: A Conversation with a Staff Developer",
+      "summary": "Meet Trevor Johns, a seasoned Staff Developer Programs Engineer at Google.",
+      "url": "https://android-developers.googleblog.com/2025/02/meet-android-studio-team-trevor-johns.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The Second Beta of Android 16",
+      "summary": "Google announces the release of Android 16 Beta 2, introducing enhancements for professional camera experiences, including hybrid auto-exposure modes and precise color temperature adjustments, as well as support for UltraHDR images in HEIC format.",
+      "url": "https://android-developers.googleblog.com/2025/02/second-beta-android16.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Goodbye Fleet as the official Kotlin Multiplatform IDE",
+      "summary": "Yanneck Reiß talks about the recent announcement of the KMP tooling support Fleet will mean for the future of KMP development IDE support.",
+      "url": "https://www.youtube.com/watch?v=uBtsDdlAXio",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Create Stunning Animations for Mobile/Web with New Lottie Lab!",
+      "summary": "Create Stunning Animations for Mobile/Web with New Lottie Lab!",
+      "url": "https://www.youtube.com/watch?v=RNKxNx0g1SU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Land An Android Dev Role In 30 Days (Full Step-By-Step Course)",
+      "summary": "Jov Mit teaches how to land an Android dev role in 30 days with this full step-by-step course",
+      "url": "https://www.youtube.com/watch?v=PkmNIKwZuoc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Full Guide to Supporting Edge-to-Edge On Android 15+ (Compose + XML)",
+      "summary": "Philipp Lackner shows how you can deal with Android 15's edge-to-edge enforcement and make sure no critical content is overlapped by system components.",
+      "url": "https://www.youtube.com/watch?v=gIUe2OOzohw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "5 Minutes to Faster Edits in IntelliJ and Android Studio - Multiple Cursors",
+      "summary": "Dave Leeds shows you the keyboard shortcuts that have given the biggest boost when working with code in IntelliJ IDEA and Android Studio - multiple cursors!",
+      "url": "https://www.youtube.com/watch?v=f89EVjwgIfM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android API Calls for Beginners (Networking) - Ktor & JSON",
+      "summary": "Daniel Atitienei about API calls, JSON objects and how you can deal with them.",
+      "url": "https://www.youtube.com/watch?v=U3gC2eCnpP8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Custom signals for Remote Config - Release Notes Deep Dive",
+      "summary": "Custom signals for Remote Config in Firebase allow you to match arbitrary signals that you define in the app with conditions server side",
+      "url": "https://www.youtube.com/watch?v=8InZoAqOZGY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dependency Injection in KMP with Koin",
+      "summary": "Learn what dependency injection design pattern is and why we use it. As well as how to apply it in your Kotlin Multiplatform app with Koin which is a dependency injection library.",
+      "url": "https://www.youtube.com/watch?v=EDKEmBlUzHY&t=535s",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Follow us on BlueSky",
+      "summary": "We're there as well!",
+      "url": "https://androidweekly.bsky.social/",
+      "sponsored": false
+    }
+  ]
+}

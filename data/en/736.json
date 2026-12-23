@@ -1,0 +1,245 @@
+{
+  "number": 736,
+  "date": "2026-07-19",
+  "href": "/issues/issue-736",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Change the Map: Feature Flags and Remote Config in Kotlin Multiplatform",
+      "summary": "KMP Bits walks through feature flag and remote config patterns for safely rolling out features in Kotlin Multiplatform.",
+      "url": "https://medium.com/@kmpbits/change-the-map-feature-flags-and-remote-config-in-kotlin-multiplatform-kmp-bits-44537b1cce8e?source=rss-7a64779f2182------2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Test & Set",
+      "summary": "Jesse Wilson explains how testAndSet() simplifies concurrent code by separating business logic from concurrency logic.",
+      "url": "https://publicobject.com/2026/07/13/test-set/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Our Droidcon US 2026 Picks",
+      "summary": "Sam Hill highlights must-watch talks from Droidcon US 2026 covering KMP, Kotlin Native, AI development, and Gradle.",
+      "url": "https://touchlab.co/droidcon-us-2026",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Great Gradle Module Structure",
+      "summary": "Ryan Harter outlines a Gradle module structure with separate API and implementation modules for build speed and encapsulation.",
+      "url": "https://ryanharter.com/blog/2026/07/a-great-gradle-module-structure/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Live coding with dir stepper",
+      "summary": "Jake Wharton demonstrates building dir-stepper, a Kotlin/Native tool for managing code steps in live coding presentations.",
+      "url": "https://jakewharton.com/live-coding-with-dir-stepper/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How We Rewrote Reddit's Video Player on Android",
+      "summary": "Alexey Bykov explains how Reddit built ExoKit, an opinionated video player abstraction optimizing performance through pooling and component design.",
+      "url": "https://www.reddit.com/r/RedditEng/comments/1urq7f6/how_we_rewrote_reddits_video_player_on_android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Complete Guide to Android CLI: A Faster Way to Build, Debug, and Automate Android Apps",
+      "summary": "Akshay Nandwana demonstrates the Android CLI tool's capabilities for building, debugging, and automating Android apps directly from the terminal.",
+      "url": "https://medium.com/@anandwana/the-complete-guide-to-android-cli-a-faster-way-to-build-debug-and-automate-android-apps-d23b8311b41a?sharedUserId=anandwana",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fakes vs Mocks in Testing",
+      "summary": "Dhananjay examines when to use mocks versus fakes in testing, with Android examples for DAOs and repositories.",
+      "url": "https://medium.com/@dhananjaydy/fakes-vs-mocks-in-testing-08ec776742d9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Complete Guide to Android CLI: A Faster Way to Build, Debug, and Automate Android Apps",
+      "summary": "Akshay Nandwana examines Android CLI, a terminal interface enabling developers and AI agents to build, debug, and automate Android development.",
+      "url": "https://androidengineers.substack.com/p/the-complete-guide-to-android-cli",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How I Used a QA Agent Workflow to Reduce Manual Testing Pressure",
+      "summary": "James Cullimore outlines a QA workflow using agents to connect manual test cases with existing automation coverage.",
+      "url": "https://medium.com/gitconnected/how-i-used-a-qa-agent-workflow-to-reduce-manual-testing-pressure-ab1c91efd65a?sharedUserId=jamescullimore",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Correctly Implement Pull-to-Refresh on Mobile",
+      "summary": "Marcin Moskala explains how to implement pull-to-refresh correctly, keeping data visible while refreshing and handling errors gracefully.",
+      "url": "https://kt.academy/article/pull-to-refresh",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What adb Can Teach You About Broken Android IPC Protections",
+      "summary": "James Cullimore explores Android IPC security flaws and demonstrates proper component protection using adb and signature permissions.",
+      "url": "https://medium.com/gitconnected/what-adb-can-teach-you-about-broken-android-ipc-protections-32f9e0adf73a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Teaching a Kotlin Chess Engine to Debug Itself",
+      "summary": "Gabor Berenyi shows how to architect a Kotlin logic module so AI agents can autonomously test, debug, and fix it.",
+      "url": "https://proandroiddev.com/teaching-a-kotlin-chess-engine-to-debug-itself-c31696282c86",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Seven Claude Code commands, one Kotlin Multiplatform app on Android and iOS",
+      "summary": "Ali Sadeghi walks through building a Kotlin Multiplatform art gallery app using seven Claude Code commands and a design-first pipeline.",
+      "url": "https://proandroiddev.com/seven-claude-code-commands-one-kotlin-multiplatform-app-on-android-and-ios-cb01e920a3e6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rewriting Claw's HTML parser for over-the-air updates",
+      "summary": "Harsh Shandilya demonstrates migrating an Android app's HTML parser to Kotlin/JS and Zipline for faster over-the-air updates.",
+      "url": "https://msfjarvis.dev/posts/rewriting-claw-html-parser-for-over-the-air-updates/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Multi-Module Build Economics: Designing API vs. Implementation Boundaries to Survive 50+ Dev Teams",
+      "summary": "Sarveshwar Maheshwari examines Gradle module architecture and API/implementation boundaries for efficient multi-module builds at scale.",
+      "url": "https://medium.com/proandroiddev/multi-module-build-economics-designing-api-vs-implementation-boundaries-to-survive-50-dev-teams-464e6ddeabeb",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Renetik Android",
+      "summary": "A Kotlin framework for reactive, MVC-style Android apps with events, properties, stores, and a UI layer.",
+      "url": "https://github.com/renetik/renetik-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ticker",
+      "summary": "A Kotlin library providing kernel-aligned wall-clock ticks for Android without threads or drift.",
+      "url": "https://github.com/iamjosephmj/ticker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Andy",
+      "summary": "A Kotlin desktop app for managing Android Virtual Devices and debugging emulators.",
+      "url": "https://github.com/j-roskopf/Andy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Compose A11y Scanner",
+      "summary": "A runtime accessibility scanner for Jetpack Compose that detects missing content descriptions, low contrast, and touch target issues.",
+      "url": "https://github.com/mohdaquib/ComposeA11yScanner",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Speech Android",
+      "summary": "An on-device speech SDK for Android with ASR, TTS, VAD, and noise cancellation using ONNX Runtime.",
+      "url": "https://github.com/soniqo/speech-android",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Turns 15: Celebrate the Kotlin Effect",
+      "summary": "JetBrains celebrates Kotlin's 15th anniversary with community spotlights, a browser game, and free Hyperskill courses through September.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/07/kotlin-turns-15-celebrate-the-kotlin-effect/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Building androidskills.dev - Episode 3",
+      "summary": "Code with the Italians stream live coding of androidskills.dev and learning Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=gIyfJy7_6Sg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How I Learned to Stop Worrying and Love Value Semantics in Kotlin",
+      "summary": "Marat Akhin explores value semantics in Kotlin, explaining its benefits and practical application without overcomplicating memory concerns.",
+      "url": "https://www.youtube.com/watch?v=YeQijxpnI3E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Peeling back the Layers: A Navigation3 Deep Dive",
+      "summary": "Kotlin by JetBrains explores Navigation3's API surface, NavDisplay overloads, and how to build custom navigation logic.",
+      "url": "https://www.youtube.com/watch?v=6g2mjgljn7M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "My Best Practices For Showing Errors In an App",
+      "summary": "Philipp Lackner breaks down when to use snack bars, banners, or full-screen errors for user-friendly error handling.",
+      "url": "https://www.youtube.com/watch?v=XNJ3P-9Qw0M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play PolicyBytes - July 2026 policy updates",
+      "summary": "Google Play covers July 2026 policy updates on age requirements, package registration, AI integrations, and Target API levels.",
+      "url": "https://www.youtube.com/watch?v=0wdki_Yw3rI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking to terminals (and how they talk back)",
+      "summary": "Jake Wharton explores terminal communication in command-line tools, covering colors, sizing, and output management.",
+      "url": "https://www.youtube.com/watch?v=QYlzKV0Oe1A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AI-Driven Performance Optimization - Kotzilla MCP",
+      "summary": "Stevdza-San explores performance optimization using Kotzilla MCP.",
+      "url": "https://www.youtube.com/watch?v=98l-8N5iAGA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Update to the latest AI models without redeploying",
+      "summary": "Firebase shows how to swap AI models live using Remote Config without redeploying.",
+      "url": "https://www.youtube.com/watch?v=2zcV8Y2_jFs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Context Parameters and API Design",
+      "summary": "Alejandro Serrano Mena explores context parameters in Kotlin and their API design implications.",
+      "url": "https://www.youtube.com/watch?v=O1nTwf0QPj4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Run, Kotlin, Run!",
+      "summary": "Marc Reichelt explores multiple ways to run Kotlin on different platforms—JVM, native, JavaScript, and WebAssembly.",
+      "url": "https://www.youtube.com/watch?v=-w97euRLTBA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "We Fit a Full Offline Voice Agent Into 1.2 GB on Android",
+      "summary": "Ivan Potapov demonstrates packing an offline voice-agent pipeline into 1.2 GB on Android.",
+      "url": "https://youtu.be/7L7_Uvvxtv0",
+      "sponsored": false
+    }
+  ]
+}

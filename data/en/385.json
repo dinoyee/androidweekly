@@ -1,0 +1,189 @@
+{
+  "number": 385,
+  "date": "2019-10-27",
+  "href": "/issues/issue-385",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Working with Scoped Storage",
+      "summary": "Scoped Storage introduces important changes to the way Android apps work with files. Fernando García Álvarez shows how we can rely on the Storage Access Framework for choosing files or folders and the MediaStore for media files.",
+      "url": "https://proandroiddev.com/working-with-scoped-storage-8a7e7cafea3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dependency injection in Android",
+      "summary": "Dependency injection (DI) is a technique widely used in programming and well suited to Android development. Google now provides documentation and guidance for implementing DI with Dagger.",
+      "url": "https://developer.android.com/training/dependency-injection",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build and operate Android apps faster with Bitrise",
+      "summary": "From Android-specific solutions to full cross-platform support, we aim to streamline your development process through one, easy-to-use service. Whether you work in Kotlin, React Native, or any other framework, Bitrise is the way to go. Sign up for a free trial today!",
+      "url": "https://www.bitrise.io/features/android-features/?utm_source=newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweekly27102019",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Jetpack Compose: Button",
+      "summary": "In this series of articles Joe Birch dives into each of the components that are available, exploring how we can utilize each of them within our applications.",
+      "url": "https://joebirch.co/2019/10/24/exploring-jetpack-compose-button/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What's new in Android Fragments",
+      "summary": "In this blog, Amr Yousef looks at a couple of new additions in the latest release of the \"androidx.fragments\" library.",
+      "url": "https://www.amryousef.me/new-in-androidx-fragment",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Putting view theming into Context",
+      "summary": "Jorge Castillo shares some words about how to theme views in code by the Context they’re inflated with.",
+      "url": "https://jorgecastillo.dev/theming-your-custom-views-through-the-context",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons: Plus / X",
+      "summary": "Mark Allison looks at animating an icon named Plus/X from the “Actions” category of useanimations.com which transitions between a + shape and an X shape.",
+      "url": "https://blog.stylingandroid.com/animated-icons-plus-x/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why MVP is outdated in Android",
+      "summary": "In this article, Jintin describes why he's moving from MVP to MVVM after 2 years of experience in MVP and provide his point of view.",
+      "url": "https://proandroiddev.com/why-mvp-is-outdated-in-android-187083eeb4e6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scoped Storage Stories: SAF Basics",
+      "summary": "Android 10 is greatly restricting access to external storage via filesystem APIs. This is the first post in a series where Mark Murphy explores how to work with the Storage Access Framework (SAF)",
+      "url": "https://commonsware.com/blog/2019/10/19/scoped-storage-stories-saf-basics.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Code Comments",
+      "summary": "Donn Felker shares a couple simple rules for when it’s it appropriate to comment code.",
+      "url": "https://www.donnfelker.com/code-comments/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Dagger in your Android app",
+      "summary": "In this codelab, you'll learn the importance of Dependency Injection (DI) to create a solid and extensible application that scales to large projects. You'll use Dagger as the DI tool to manage dependencies.",
+      "url": "https://codelabs.developers.google.com/codelabs/android-dagger/#0",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Enterprise Android Engineer",
+      "summary": "Symphony is searching for a motivated, highly productive, team-oriented Senior Software Engineer to join our Mobile engineering team. The role is based in Sophia Antipolis, France. The team develops and maintains our core product, an enterprise ready secure collaboration tool.",
+      "url": "https://symphony.com/company/apply/?gh_jid=1723213&gh_src=a225768f1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer",
+      "summary": "We're looking for Android Developers who want to hone their craft and build high-quality products in a collaborative environment. At WillowTree, we look for team members who have a deep appreciation of software engineering best practices and bring a helpful attitude toward their team.",
+      "url": "https://grnh.se/1b34a1cc2",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer (Remote)",
+      "summary": "Join Europe’s most successful cycling and hiking app and change the way people explore!",
+      "url": "https://www.komoot.com/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SmoothBottomBar",
+      "summary": "A lightweight Android material bottom navigation bar library",
+      "url": "https://github.com/ibrahimsn98/SmoothBottomBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "certificate-transparency-android",
+      "summary": "So with certificate pinning falling out of favor, what should you do? The new kid in town is certificate transparency. Certificate transparency for Android and Java",
+      "url": "https://github.com/babylonhealth/certificate-transparency-android",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Innovation, powered by On-Device Machine Learning + you",
+      "summary": "Google is bringing back the Android Developer Challenge and asking you to help unlock new experiences on Android, and help inspire other developers around these emerging technologies.",
+      "url": "https://android-developers.googleblog.com/2019/10/android-developer-challenge.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "All About Updates: More Treble",
+      "summary": "Google shares an update on the progress they’ve made with Project Treble, an initiative to help manufacturers update devices to new versions of Android more quickly.",
+      "url": "https://android-developers.googleblog.com/2019/10/all-about-updates-more-treble.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "A modern approach to Android development!",
+      "summary": "The Android team at Google shares a quick tour of Modern Android and the road ahead across our developer experience!",
+      "url": "https://android-developers.googleblog.com/2019/10/android-dev-summit-2019-keynote.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "High engagement, larger screens",
+      "summary": "With Android support now available on most recent Chromebooks, Google is pushing developers to support larger screen sizes.",
+      "url": "https://android-developers.googleblog.com/2019/10/high-engagement-larger-screens-how.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing Package Search EAP",
+      "summary": "JetBrains announced a new plugin for IntelliJ IDEA/Android Studio that will provide you a better experience when it comes to finding and managing dependencies in your JVM project.",
+      "url": "https://blog.jetbrains.com/idea/2019/10/introducing-package-search-eap/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Emulator Hypervisor Driver for AMD Processors",
+      "summary": "Android Emulator Hypervisor Driver for AMD Processors is now available for download via SDK Manager in the Canary channel.",
+      "url": "https://androidstudio.googleblog.com/2019/10/android-emulator-hypervisor-driver-for.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Advanced Android with Kotlin by Google!",
+      "summary": "Today at the Android Developer Summit, Udacity & Google released a free Android course: Advanced Android with Kotlin",
+      "url": "https://blog.udacity.com/2019/10/advanced-android-with-kotlin-by-google.html?utm_source=Twitter&utm_medium=social&utm_content=blog&utm_campaign=advanced-android-with-kotlin-by-google",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dev Summit 2019",
+      "summary": "Playlist of all the sessions from Android Dev Summit 2019",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc_xXXubDti2eRnIKU0p7wHd",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon London 2019",
+      "summary": "Videos of all the presentations from droidcon London 2019",
+      "url": "https://skillsmatter.com/conferences/11785-droidcon-london-2019#skillscasts",
+      "sponsored": false
+    }
+  ]
+}

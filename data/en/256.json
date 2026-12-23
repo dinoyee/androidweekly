@@ -1,0 +1,133 @@
+{
+  "number": 256,
+  "date": "2017-05-07",
+  "href": "/issues/issue-256",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewPagerAnimator – The Basics",
+      "summary": "Mark Allison announces the release of a new lightweight, yet extremely powerful ViewPager animation library named, unsurprisingly ViewPagerAnimator. ViewPagerAnimator is designed to animate arbitrary values as the user navigates between pages within a ViewPager.",
+      "url": "https://blog.stylingandroid.com/viewpageranimator-the-basics/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tail recursion and how to use it in Kotlin",
+      "summary": "Jorge Castillo introduces tail recursion and how it can be applied in Kotlin.",
+      "url": "https://medium.com/@JorgeCastilloPr/tail-recursion-and-how-to-use-it-in-kotlin-97353993e17f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reactive with MVI Part 6 - Restoring State",
+      "summary": "Restoring state “in memory” (for example during screen orientation change) and restoring a “persistent state” (for example from Bundle previously saved in Activity.onSaveInstanceState()).",
+      "url": "http://hannesdorfmann.com/android/mosby3-mvi-6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DroidConBos 2017 Review",
+      "summary": "Victoria Gonda shares her experience at the awesome Droidcon Boston.",
+      "url": "https://collectiveidea.com/blog/archives/2017/05/05/droidconbos-2017-review",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "BrailleBox: Building a Braille news reader with Android Things",
+      "summary": "Joe Birch prototypes a braille reader with Android Things.",
+      "url": "https://medium.com/exploring-android/braillebox-building-a-braille-news-reader-with-android-things-f848fe6de596",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 2: Android Modules",
+      "summary": "Ash Davies proposes a way to modularize your Android app using Dagger 2.",
+      "url": "https://medium.com/proandroiddev/dagger-2-android-modules-e168821cfc57",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Setting up a Jenkins Pipeline for Android Testing",
+      "summary": "The Philosophical Hacker is a big fan of testing, and setting up a Jenkins server is one of the first things he usually does for automating running those tests.",
+      "url": "https://www.philosophicalhacker.com/post/setting-up-a-jenkins-pipeline-for-android-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin vs. Java: First Impressions Using Kotlin",
+      "summary": "The ArcTouch team is sold on Kotlin. It was such a positive experience for them that it’s hard to imagine them using any other language for native Android projects.",
+      "url": "https://arctouch.com/2017/05/kotlin-vs-java/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hello Flax — A Reactive Architecture For Android",
+      "summary": "Cody Engel introduces Flax, a new reactive framework that he is currently developing.",
+      "url": "https://hackernoon.com/hello-flax-a-reactive-architecture-for-android-8e56af9c575a",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "How secure is your Android app?",
+      "summary": "Codified Security is a platform for easy to use, fast, & precise automated mobile app security testing. We guarantee a 1 business day SLA, a low false positive rate and remediation advice. Sign up now to upload your Android app and get $100 free credit with the coupon ANDROIDWEEKLY.",
+      "url": "https://codifiedsecurity.com/?utm_source=android%20weekly&utm_medium=newsletter&utm_campaign=9.5.17",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Kobiton: Your Complete Mobile Device Lab Solution",
+      "summary": "Kobiton is the mobile device cloud platform you need to manage the devices you own and access the devices you want. From manual to automation testing, Kobiton gives you one view of all your testing history. Sign up to start your free 15 day trial and start testing on real devices!",
+      "url": "https://www.kobiton.com/?utm_source=Android%20Weekly%204.23&utm_medium=Newsletter%20Sponsorship&utm_campaign=Android%20Weekly%204.23%20placement&utm_term=Mobile%20Device%20Lab&utm_content=Production",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ViewPagerAnimator",
+      "summary": "A lightweight, yet powerful ViewPager animation library for Android",
+      "url": "https://github.com/StylingAndroid/ViewPagerAnimator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "floatingMenu",
+      "summary": "A configurable orbit-like action button with animations",
+      "url": "https://github.com/rjsvieira/floatingMenu",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxLoader",
+      "summary": "compose() your Observables and Singles into ones that load data that's cached across activity orientation changes without leaking your Activity and without you having to worry about unsubscribing.",
+      "url": "https://github.com/kmdupr33/RxLoader",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AdaptableBottomNavigation",
+      "summary": "This library allows you to easily create an adapter for use with Bottom Navigation so that you can work with the views similar to the ViewPager.",
+      "url": "https://github.com/bufferapp/AdaptableBottomNavigation",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Makers 2017",
+      "summary": "All the presentations from Android Makers 2017 conference in France.",
+      "url": "https://www.youtube.com/playlist?list=PLn7H9CUCuXAs2N7Wh57yR9RmzMke-hPY-",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kate Catlin: Unit Testing (2 of 4)",
+      "summary": "In part 2 of this 4 part series, Kate discovers that testing is mostly about refactoring, and proceeds to extract the logic out of the Activity into a pure Java class.",
+      "url": "https://www.youtube.com/watch?v=zBYHja21JDM&t=39s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ExoPlayer 2.0 & Brushing Up on Lint",
+      "summary": "A Beginner's Guide to ExoPlayer 2.0 & Brushing Up on Lint from NY Android Developers Meetup in April",
+      "url": "https://www.youtube.com/watch?v=RQHYVj2k3NM",
+      "sponsored": false
+    }
+  ]
+}

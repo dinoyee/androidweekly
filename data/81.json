@@ -1,0 +1,140 @@
+{
+  "number": 81,
+  "date": "2013-12-15",
+  "href": "/issues/issue-81",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "開發 Android Bluetooth Smart 應用程式",
+      "summary": "Dave Smith 介紹 Android 框架提供的 Bluetooth Low Energy（LE）API，並示範如何用這項技術輕鬆為行動應用程式加入有趣的功能。Android 核心框架從 4.3（API Level 18）開始支援 Bluetooth LE。",
+      "url": "https://thenewcircle.com/s/post/1553/bluetooth_smart_le_android_tutorial",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "新的執行環境 ART",
+      "summary": "Matthias Schaff 推出 Android 4.4 Kitkat 系列文章首篇。這個系列從應用程式與系統開發者的角度，深入解析 Kitkat 的內部運作與變更，首先介紹新的執行環境 ART。",
+      "url": "https://plus.google.com/+MatthiasSchaff/posts/U1jhMAv3d7R",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 與 Android：錯誤處理",
+      "summary": "處理非同步作業時，妥善處理錯誤、讓使用者不受干擾，是維持良好體驗的必要條件。本教學以呼叫 REST 服務為例。網路狀況多變，因此必須有重試、逾時與失敗處理機制。RxJava 適合用來建立具容錯能力的應用程式，本文將介紹基本做法。",
+      "url": "http://howrobotswork.wordpress.com/2013/11/18/rxjava-and-android-error-handling/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 測試入門",
+      "summary": "本文以使用者驗收測試情境為例，深入說明如何使用 Gradle 自動執行測試。",
+      "url": "http://www.sage42.org/2013/11/25/getting-started-with-android-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "智慧手錶應用程式開發",
+      "summary": "Ketan Parmar 簡介市面上多款以 Android 為基礎的智慧手錶 SDK。",
+      "url": "http://www.kpbird.com/2013/12/smart-watch-app-development.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "智慧手錶開發：第 1 篇",
+      "summary": "Mark Allison 展開新系列，探討如何為搭載 Android 的 I'm watch 智慧手錶開發應用程式。",
+      "url": "http://blog.stylingandroid.com/archives/2205",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 4.4 的 SecretKeyFactory API 變更",
+      "summary": "從 Android 4.4 KitKat 起，Google 微調了 SecretKeyFactory 的行為。使用對稱式加密的應用程式若同時符合特定條件，可能會因此無法正常運作。",
+      "url": "http://android-developers.blogspot.com/2013/12/changes-to-secretkeyfactory-api-in.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用新工具提升遊戲開發能力",
+      "summary": "Google 推出更多遊戲開發工具，包括新的開放原始碼 2D 物理函式庫。Google Play game services 也新增多項功能，包括 Unity 外掛。",
+      "url": "http://android-developers.blogspot.com/2013/12/new-tools-to-take-your-games-to-next.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Wearables DevCon 於 3 月 5–7 日在舊金山舉行",
+      "summary": "Wearables DevCon 是為穿戴式運算裝置與軟體的設計、製作及開發人員開辦的先驅性活動。頂尖研究分析師預估，到 2017 年，這類裝置的年銷量將達 4 億台。",
+      "url": "http://www.wearablesdevcon.com",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Eventbrite 徵資深 Android 行動工程師",
+      "summary": "我們正在打造改變龐大產業的平台與工具，誠徵行動工程師加入團隊，開發創新的 Android 應用程式。熟悉用戶端 Java 與 Android SDK，且有紮實經驗嗎？歡迎聊聊。工作地點為美國加州舊金山。",
+      "url": "https://hire.jobvite.com/j?cj=okioXfwH&s=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Jimdo 徵 Android 開發者",
+      "summary": "你熱愛 Android 平台，愛到皮膚都快變綠了嗎？加入我們，一起為使用者打造最佳的 Android 體驗。工作地點為德國漢堡。",
+      "url": "http://www.jimdo.com/jobs/android-hero/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Social Point 徵資深遊戲開發者",
+      "summary": "你將參與遊戲開發，每天持續改進遊戲。應徵者須有紮實的 C++ 基礎、遊戲開發經驗，並熟悉 2D/3D 圖學及電腦圖學所需的數學。工作地點為巴塞隆納。",
+      "url": "http://hire.jobvite.com/j/?aj=oA1fXfwx&s=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PhoneHome",
+      "summary": "PhoneHome 是獨立函式庫，可將遠端 Android 裝置的記錄傳送到中央伺服器，方便除錯。",
+      "url": "https://github.com/nebulabsnyc/PhoneHome",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ColorArt",
+      "summary": "ColorArt 可從點陣圖擷取常見且彼此相襯的顏色，為圖片與文字建立一致的主題配色。",
+      "url": "https://github.com/MichaelEvans/ColorArt",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CustomShapeImageView",
+      "summary": "這個自訂形狀的 ImageView 搭配 PorterDuffXfermode，支援以 Paint 繪製的形狀與 SVG。",
+      "url": "https://github.com/MostafaGazar/CustomShapeImageView",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "即時預覽 Android 版面配置",
+      "summary": "Mirror 可即時預覽 Android 版面配置。在 Eclipse 或 Android Studio 編寫版面配置，就能用 Mirror 立刻在實機上預覽，省下時間，也能寫出更好的程式碼。",
+      "url": "http://jimulabs.com",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Play images sanitizer",
+      "summary": "Play images sanitizer 可清理或移除應用程式螢幕截圖中的狀態列與虛擬按鍵列，讓截圖在 Play 商店預覽時更美觀。",
+      "url": "http://android-screenshots.appspot.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "DutchAUG：改善建置流程",
+      "summary": "Christopher Orr 在 6 月 27 日的 Dutch Android User Group 聚會上，分享如何用 Jenkins CI 自動建置 Android 專案。演講概述 Jenkins 持續整合引擎，並說明如何搭配他撰寫的 Android Emulator 外掛，在 Jenkins 上建置 Android 專案。",
+      "url": "https://www.youtube.com/watch?v=xa2Lx0mcdvI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "將應用程式遷移到新的 Gradle 建置流程",
+      "summary": "Geoff Matrangola 在 AnDevCon 說明新舊工具組的差異，以及如何充分運用 Gradle 的新功能與架構。",
+      "url": "https://thenewcircle.com/s/post/1559/migrating_your_apps_to_the_new_gradle_build_process_geoff_matrangola_video",
+      "sponsored": false
+    }
+  ]
+}

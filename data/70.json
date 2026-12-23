@@ -1,0 +1,91 @@
+{
+  "number": 70,
+  "date": "2013-09-27",
+  "href": "/issues/issue-70",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Gradle 設定簽署選項",
+      "summary": "使用 Gradle 建置系統建置應用程式時，可以設定多個選項來簽署套件。",
+      "url": "https://www.timroes.de/2013/09/22/handling-signing-configs-with-gradle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "嘿，Zuck，修一下吧！",
+      "summary": "Firefox for Android 團隊的開發者 Sriram Ramani 用自己的 DroidInspector 工具，仔細檢視 Facebook 應用程式的 UI 還有哪些地方可以改善。",
+      "url": "http://sriramramani.wordpress.com/2013/09/25/yo-zuck-fix-this/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 GCM 推播，告別輪詢",
+      "summary": "Peter Elliott 用一個簡單的全端範例，示範如何在應用程式中整合觸發同步的 Send-to-sync 訊息，以及附帶資料的推播訊息。",
+      "url": "http://www.doubleencore.com/2013/09/push-dont-poll-how-to-use-gcm-to-update-app-data/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "輕鬆製作行動介面模型",
+      "summary": "Zurb 推出一套手機與平板線框圖範本，收錄 Android Jelly Bean、iOS 7 和 Windows 8 的常用 UI 元件，包括工具列、導覽元件、表單元件、圖示、選擇器和清單等。這些圖模可搭配 Mac 版 Omnigraffle、Keynote 或慣用的 PDF 軟體使用。",
+      "url": "http://zurb.com/playground/prototyping-mobile-first",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "設計技巧：設定 Photoshop",
+      "summary": "Roman Nurik 和 Peter Ng 分享 Android 設計技巧，示範如何在 Adobe Photoshop 中使用點（pt）為單位，改善 Android 圖像素材的製作流程。",
+      "url": "https://plus.google.com/u/0/+AndroidDevelopers/posts/6Eng1FFa2cY",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Card Library",
+      "summary": "Gabriele Mariotti 的 Card Library 讓你輕鬆在 Android 應用程式中顯示卡片式 UI。",
+      "url": "https://github.com/gabrielemariotti/cardslib",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CWAC-Camera 讓拍照更簡單",
+      "summary": "直接用內建 Camera 類別拍照或錄影，需要處理各種邊界情況和裝置特有的行為。光是顯示預覽、拍照和錄影，就需要寫大量程式碼。CWAC-Camera 將這些程式碼標準化，封裝在可擴充的 API 中，讓簡單的操作維持簡單，複雜的操作則可能稍微費工。",
+      "url": "https://github.com/commonsguy/cwac-camera",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 0.2.10 發布",
+      "summary": "Android Studio 0.2.10 加入 traceview、資源查詢文件，並加快 Gradle 專案的匯入速度，另有多項更新。",
+      "url": "http://tools.android.com/recent/androidstudio0210released",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 如何自學好設計",
+      "summary": "本文講述 Matthias Duarte 加入 Google 的經過，以及 Page 出任執行長後的兩年裡，Google 如何從介面平庸的搜尋公司，蛻變為以簡潔搶眼的軟硬體設計引發熱議的公司。",
+      "url": "http://www.fastcodesign.com/3016268/google-the-redesign",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "DevBytes：摺疊版面配置",
+      "summary": "Daniel Olshansky 在這集 DevBytes 教學中，示範如何讓 View 呈現手風琴般的摺疊效果。",
+      "url": "http://www.youtube.com/watch?v=vabSSFCSkSg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Maps Live：Google Maps 行動版 API 新功能",
+      "summary": "Google Maps API 團隊的 Daniel Schramm 和 Chris Broadfoot 介紹 Google Maps Android API 的跨平台新功能。最新版加入地圖內距、標記旋轉和貼地標記。",
+      "url": "https://www.youtube.com/watch?v=VYvt0gpeFW4",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "你用什麼做應用程式內部通訊？",
+      "summary": "我們今天在 Twitter 發起小調查：你用哪些軟體和框架處理應用程式內部通訊？LocalBroadcastManager、EventBus，還是 Otto？結果將於下週公布。",
+      "url": "http://twtpoll.com/bj3pwebkltgrhx2",
+      "sponsored": false
+    }
+  ]
+}

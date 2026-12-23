@@ -1,0 +1,196 @@
+{
+  "number": 350,
+  "date": "2019-02-24",
+  "href": "/issues/issue-350",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "模擬測試沒那麼難：MockK 進階功能",
+      "summary": "Kotlin 模擬測試函式庫 MockK 上個月新增多項強大功能，Oleksiy Pylypenko 帶你逐一認識。",
+      "url": "https://blog.kotlin-academy.com/mocking-is-not-rocket-science-mockk-advanced-features-42277e5983b5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2019 年初的 Jetification 現況，另附 Gradle 外掛",
+      "summary": "Miłosz Lewandowski 介紹 Jetifier。即使專案的依賴項目仍使用舊版 Android Support 函式庫，也能靠它遷移至 AndroidX。",
+      "url": "https://proandroiddev.com/the-state-of-jetification-in-early-2019-plus-a-bonus-gradle-plugin-aac5854af910",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Instabug SDK 收集能指引改進方向的回饋",
+      "summary": "Instabug 透過詳細的錯誤回報、自動產生的當機報告及應用程式內問卷收集使用者回饋，讓你更快除錯、改版。只需一行程式碼即可免費開始使用，輸入優惠碼 AndroidWeekly2019，任一方案皆可折抵 20%。",
+      "url": "https://try.instabug.com/androidweekly?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=androidweekly-newsletter-feb24",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用一行 Kotlin 程式碼取出 Intent 或 Bundle 的 extras",
+      "summary": "Shk Schneider 分享簡單的 Activity 與 Fragment 擴充功能，讓從 Intent 取出附加資料的寫法更簡潔。",
+      "url": "https://proandroiddev.com/one-liner-intent-bundle-extras-extractor-in-kotlin-f4b614b390c4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Hired 找到下一份 Android 工作",
+      "summary": "Hired 是排名第 1 的 Android 開發者求職平台，運用先進技術，為你媒合全球最具創新力的公司。建立 1 份個人檔案，就能在 Hired 探索數千個工作機會，簡化求職流程。",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在大型銀行應用程式中使用 Navigation Architecture Component",
+      "summary": "David Vavra 在這篇進階文章中分享如何將導覽元件整合到搭配 ViewModels 的多模組、單一 Activity 架構，以及如何解決途中遇到的幾個問題。",
+      "url": "https://medium.com/@david.vavra/using-navigation-architecture-component-in-a-large-banking-app-ac84936a42c2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 View Pager 2",
+      "summary": "Android 開發者使用 ViewPager 已有一段時間。如今 View Pager 2 推出 alpha 版，Joe Birch 帶你看看這一版究竟有哪些不同。",
+      "url": "https://joebirch.co/2019/02/22/exploring-the-view-pager-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio Project Marble：Apply Changes",
+      "summary": "深入了解 Android Studio 團隊如何打造接替 Instant Run 的 Apply Changes。",
+      "url": "https://medium.com/androiddevelopers/android-studio-project-marble-apply-changes-e3048662e8cd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android View 中使用 @JvmOverloads",
+      "summary": "Kotlin 的 @JvmOverloads 註解讓程式碼更容易與 Java 互通。Márton Braun 以 Android 上的一個具體案例說明，哪些情況下使用這個註解要格外謹慎。",
+      "url": "https://zsmb.co/jvmoverloads-for-android-views/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "整理程式碼庫的五個技巧",
+      "summary": "難纏的錯誤揮之不去，應用程式偏偏在最不方便的時候當機，有時甚至整個搞砸了 💩。Jeroen Mols 分享五個技巧，幫你收拾亂局。",
+      "url": "https://jeroenmols.com/blog/2019/02/20/tacklelegacy/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MotionLayout 觸發 KeyTrigger",
+      "summary": "ConstraintLayout 團隊不久前推出 MotionLayout 的新版 alpha，加入 KeyTriggers。Jossi Wolf 示範這項強大新功能的一種用法。",
+      "url": "https://medium.com/snapp-mobile/pull-the-keytrigger-with-motionlayout-e2e7e73d1dbb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一則關於錯誤回報的故事",
+      "summary": "Zarah Dominguez 說明提交錯誤回報的重要性，以及如何寫好回報，讓問題更容易受到注意並獲得修正。",
+      "url": "https://zdominguez.com/2019/02/20/bug-reports.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "APK 簽署實務",
+      "summary": "Roger Taracha 介紹 APK 的簽署步驟，並深入說明簽署過程的運作原理。",
+      "url": "https://medium.com/@thedancercodes/signing-your-apks-the-pragmatic-way-396e316981ca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上實現可靠的熱重載",
+      "summary": "Gabriel Peal 介紹一個簡單方法，透過 BroadcastReceivers 在開發時快速微調 UI。",
+      "url": "https://medium.com/@gpeal/reliable-hot-reload-on-android-27f14a80df60",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Scalable Capital 是重視技術與量化分析的金融科技新創公司，致力於革新資產管理。我們正在招募新夥伴！加入我們擔任 Android 工程師，運用 Kotlin、RxJava 和 GraphQL，負責應用程式的完整生命週期。",
+      "url": "https://careers.scalable.capital/o/android-engineer-mfx",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "MYPINPAD 開發改變業界的支付與身分驗證方案。我們正在招募 Android 開發者加入精幹且經驗豐富的團隊，協助開發與維護現有的 MYPINPAD 產品，並與 Android 開發、服務開發及 UX 團隊合作。",
+      "url": "https://www.mypinpad.com/careers/#android-developers",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Citymapper 徵 Android 工程師",
+      "summary": "我們即將推出 Citymapper Pass，將倫敦各種交通方式整合為單一訂閱服務，並串接最熱門的交通應用程式。歡迎一起打造這項服務！團隊合作緊密，鼓勵成員主導工作、持續成長，一起推出重視設計、勇於嘗試的功能。歡迎各種背景的人才應徵！",
+      "url": "https://citymapper.workable.com/jobs/170231",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Thermondo 徵資深 Android 工程師",
+      "summary": "加入德國最熱門的新創公司，擔任資深 Android 工程師，打造易於維護與擴充的軟體。我們遍布德國的員工都使用以 Java 開發的原生 Android 用戶端，它是能源業務數位化的關鍵。想為對抗氣候變遷出力嗎？歡迎聯絡我們！",
+      "url": "https://www.thermondo.de/unternehmen/jobs/berlin-zentrale/position/105585/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "徵求有經驗的 Android 開發者加入現有的敏捷／Scrum 團隊，開發一款廣受歡迎的娛樂串流應用程式。須具備 Kotlin 經驗、能撰寫考量周全的單元測試，並能確實遵循設計規範。",
+      "url": "https://www.mjdinteractive.com/careers/senior-software-engineer-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "can-i-drop-jetifier",
+      "summary": "這款 Gradle 外掛可檢查專案中是否有依賴項目仍使用舊的 Support Library，尚未改用 AndroidX。",
+      "url": "https://github.com/plnice/can-i-drop-jetifier/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "2019 年擴大目標 API 級別要求的適用範圍",
+      "summary": "Google 進一步說明 Google Play 在 2019 年的要求，並宣布幾項會影響其他商店所發行應用程式的變更。",
+      "url": "https://android-developers.googleblog.com/2019/02/expanding-target-api-level-requirements.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 的 Android 開發者問卷",
+      "summary": "Android 團隊想聽聽你的意見！請花幾分鐘填寫這份開發者問卷。",
+      "url": "https://bit.ly/2UwOjlb",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：爵士手",
+      "summary": "本集由 Tor 和 Chet Romain 訪談 Android Framework 團隊的 Michael Wright。",
+      "url": "https://androidbackstage.blogspot.com/2019/02/episode-109-jazz-hands.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Chris Lacy 聊聊如何成為獨立 Android 開發者",
+      "summary": "聽聽知名獨立開發者、節目老朋友 Chris Lacy 的分享。他打造了廣受喜愛的 Action Launcher。",
+      "url": "https://fragmentedpodcast.com/episodes/153/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "學 Kotlin：使用 while 迴圈、IntRanges 與 repeat 函式",
+      "summary": "Nate Ebel 在這篇 Kotlin 教學中示範如何撰寫 while 和 do while 迴圈。",
+      "url": "https://www.youtube.com/watch?v=eq_upll-VIE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Droidcon Boston，2019 年 4 月 8–9 日",
+      "summary": "Droidcon Boston 回來了！2019 年 4 月 8–9 日，加入活躍的新英格蘭 Android 社群，與來自全球的 30+ 位講者一起深入探討技術，活動為期兩天。想參加嗎？購票時輸入 ANDROID-WEEKLY-10-OFF 即可折抵 10%。",
+      "url": "https://www.eventbrite.com/e/droidcon-boston-2019-tickets-51797973132?discount=ANDROID-WEEKLY-10-OFF",
+      "sponsored": false
+    }
+  ]
+}

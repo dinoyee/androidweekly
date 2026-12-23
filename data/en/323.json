@@ -1,0 +1,203 @@
+{
+  "number": 323,
+  "date": "2018-08-19",
+  "href": "/issues/issue-323",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Just give me a sharp knife Google!",
+      "summary": "Danny Preussler's opinion piece about how he wishes that Google would provide better tooling in some areas, or at least better guidance.",
+      "url": "https://hackernoon.com/just-give-me-a-sharp-knife-google-9b20c782abe9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxAndroid’s New Async API",
+      "summary": "Zac Sweers announces a new async parameter that affects Android APIs 16 and newer, and can significantly improve UI performance when set to true if your app makes heavy use of RxJava+RxAndroid.",
+      "url": "https://medium.com/@sweers/rxandroids-new-async-api-4ab5b3ad3e93",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bye bye Dagger, Hello Koin",
+      "summary": "Vasilis Charalampakis and his team ran into various issues using Kotlin, Data Binding and Dagger together in a project. Ht describes how They decided to make the switch to Koin instead.",
+      "url": "https://medium.com/@charbgr/bye-bye-dagger-1494118dcd41",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Can’t fix your app’s bugs and crashes fast enough?",
+      "summary": "HeadSpin gives you visibility behind app crashes and UI bugs. See your app’s client-side, client-server, network, and UI metrics behind the issues. Track user flows that lead to crashes and easily reproduce bugs so you can fix underlying issues faster. Find out more here.",
+      "url": "https://headspin.io/products?utm_campaign=us-betacampaign-18&utm_medium=email&utm_source=androidweekly&utm_content=beta&utm_size=1x1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Curious case with Fragment’s onCreateAnimation()",
+      "summary": "A cautionary tale by Andranik Azizbekian, warning us to be careful when overriding Android framework methods in Kotlin.",
+      "url": "https://medium.com/@azizbekian/curious-case-with-fragments-oncreateanimation-f231367b2502",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ARCore Cupcakes #3 — Understanding Vector3",
+      "summary": "Hari Vignesh Jayapalan describes the importance of Vector3 when using ARCore.",
+      "url": "https://proandroiddev.com/arcore-cupcakes-3-understanding-vector3-93ec6bd08071",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Find Your Next Android Job With Hired",
+      "summary": "Hired is a career marketplace that intelligently matches tech talent with the world’s most innovative companies. We combine cutting-edge technology with unbiased career coaching so both talent and employers can find the right fit, faster. We are on a mission to find everyone a job they love.",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Chrome Custom Tabs - Kotlin and Lifecycle Aware",
+      "summary": "Recently, Saurabh Arora needed to integrate Chrome Custom Tabs into an app. He wanted to warmup the browser and pre-render the content, but found the API somewhat cumbersome, so he created a simple wrapper in Kotlin.",
+      "url": "https://medium.com/@saurabharora90/chrome-custom-tabs-kotlin-and-lifecycle-aware-92975edaba40",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating immersive soundscapes with SSML and AoG",
+      "summary": "Nick Felker shows how to play multiple sounds at once with Actions on Google using par tags in SSML.",
+      "url": "https://medium.com/google-developers/creating-immersive-soundscapes-with-ssml-and-actions-on-google-8724376ee6a6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Image Keyboard Support on Android",
+      "summary": "Joe Birch made use of the Image Keyboard Support (IKS) functionality that was introduced in Android 7.1 which allows us to hook into the media functionality of keyboards and add media.",
+      "url": "https://medium.com/buffer-engineering/exploring-image-keyboard-support-on-android-b6178655ddab",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The little secret of animateLayoutChanges",
+      "summary": "Benjamin Monjoie has discovered a new little secret regarding the layout property animateLayoutChanges: it's possible to easily animate child size changes too!",
+      "url": "https://proandroiddev.com/the-little-secret-of-android-animatelayoutchanges-e4caab2fddec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle Tips and Tricks for Android",
+      "summary": "Nishant Srivastava teaches some cool tricks for working with the Gradle build system, such as autocompletion, using build-time variables, and reducing build time",
+      "url": "https://www.raywenderlich.com/5532-gradle-tips-and-tricks-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MotionLayout – Collapsing Toolbar – Part 2",
+      "summary": "In this second part, Mark Allison continues to look at how we can use MotionLayout to create a behavior similar to a Collapsing Toolbar.",
+      "url": "https://blog.stylingandroid.com/motionlayout-collapsing-toolbar-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 65k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Giving User Feedback with AnimatedVectorDrawables",
+      "summary": "James Williams shares a quick walkthrough for creating an animated vector drawable using the great ShapeShifter tool.",
+      "url": "https://engineering.udacity.com/design-quickie-giving-user-feedback-with-animatedvectordrawables-67ad5d35ce65",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Software Engineer, Android",
+      "summary": "Toast's Android Platform team's mission is to make our Android codebase secure, reliable, & blazing fast so that our customers have a great experience with our devices. The team builds the core services in our Android code base & establishes the design patterns & practices...",
+      "url": "https://pos.toasttab.com/careers/job-listings?gh_jid=1266986",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ MYPINPAD",
+      "summary": "We are looking for experienced developers to join us working on payments and security based products. Open to on-site and remote (UTC+/-2) candidates. You will be joining a small and friendly team. All new VM code is 100% Kotlin!",
+      "url": "https://www.mypinpad.com/careers/#android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ Faithlife",
+      "summary": "Faithlife is looking for an Android developer to join the Engagement Products team. Basic requirements: C++, Gradle (Groovy), React Native, ASP.NET Core, MVC, Google Play & Firebase, Git or similar, DVCS, SQLite, Jenkins or similar, Kotlin experience.",
+      "url": "https://faithlife.com/jobs/AndroidSoftwareDeveloper",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer at Constant Contact",
+      "summary": "We have an exciting opportunity for a Senior Android Developer to join our mobile team at Constant Contact, to help build cutting edge phone and tablet technologies using Java, Kotlin, and Reactive programming.",
+      "url": "https://grnh.se/509228bf1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CustomTabs-Kotlin",
+      "summary": "Helpers of the Chrome Custom tabs re-written in Kotlin and with Architecture Components to offer a simpler API",
+      "url": "https://github.com/saurabharora90/CustomTabs-Kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "motif",
+      "summary": "Motif is a DI library that offers a simple API optimized for nested scopes. Under the hood, it generates Dagger code.",
+      "url": "https://github.com/uber/motif",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "iosched",
+      "summary": "The Google I/O 2018 Android App",
+      "url": "https://github.com/google/iosched",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "In-App Messaging, Crashlytics integrations, and more!",
+      "summary": "Francis Ma, head of product at Firebase, shares a few new products and features that will help you build better apps, improve your app quality, and grow your business.",
+      "url": "https://firebase.googleblog.com/2018/08/in-app-messaging-crashlytics.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "New runtime configuration options with Cloud Functions for Firebase",
+      "summary": "Doug Stevenson announces the general availability of Cloud Functions for Firebase, as well as some additional new features.",
+      "url": "https://firebase.googleblog.com/2018/08/cloud-functions-for-firebase-config-node-8-timeout-memory-region.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google releases source for Google I/O 2018 for Android",
+      "summary": "Google has released the source code for the official Google I/O 2018 for Android app.",
+      "url": "https://android-developers.googleblog.com/2018/08/google-releases-source-for-google-io.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Achieving Concurrency in RxJava",
+      "summary": "While at Chicago Roboto, Huyen catches up with Nick Cruz, fellow speaker and developer at Verily, and asks him about achieving concurrency in RxJava as well as the handiness of TestScheduler.",
+      "url": "https://www.youtube.com/watch?v=C7htag34qWw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Get Effective Help with an SSCCE",
+      "summary": "Donn talks about how you can get effective help with your coding problems with an SSCCE – a Simple, Self-Contained, Correct, Example",
+      "url": "http://fragmentedpodcast.com/episodes/134/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "View All Breakpoints",
+      "summary": "In this video, Nate Ebel shows how you can quickly locate all your breakpoints and control their behavior.",
+      "url": "https://www.youtube.com/watch?v=t2_Mtx9xzF8&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

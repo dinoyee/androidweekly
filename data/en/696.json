@@ -1,0 +1,182 @@
+{
+  "number": 696,
+  "date": "2025-10-12",
+  "href": "/issues/issue-696",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "2025 State of Mobile Release Management",
+      "summary": "Runway's new report on mobile releases shows that automation alone isn't solving core issues: teams that invest significantly in automation still lose 6–10 hours per release to manual busywork and coordination overhead – about the same as teams with less automation in place! Read the full report.",
+      "url": "https://www.runway.team/state-of-mobile-release-management-report?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=oct-12-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Simple key to a Better LazyList in Jetpack Compose",
+      "summary": "Shreyas Patil shows how using a proper key in LazyList items prevents unnecessary recompositions and boosts performance.",
+      "url": "https://blog.shreyaspatil.dev/a-simple-key-to-a-better-lazylist-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Glitch Effect in Jetpack Compose",
+      "summary": "sinasamaki details implementing a glitch animation in Jetpack Compose using graphicsLayer and easing-based randomness for visual effects.",
+      "url": "https://www.sinasamaki.com/glitch-effect-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Is structured concurrency the greatest revolution in programming going on right now?",
+      "summary": "Marcin Moskala highlights structured concurrency as Kotlin’s key advantage for safer, clearer coroutine management.",
+      "url": "https://blog.kotlin-academy.com/is-structured-concurrency-the-greatest-revolution-in-programming-going-on-right-now-6c87452bb57e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "3 Practical Optimization Techniques for Jetpack Compose",
+      "summary": "Yunho Lee details three Compose techniques to reduce recompositions by scoping, deriving, and deferring state reads.",
+      "url": "https://proandroiddev.com/recomposition-all-in-one-5bd1f4aedf8b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Classic Android Lifecycle vs AndroidX Lifecycle (KTX) — Under the Hood",
+      "summary": "Tung Doan details how AndroidX Lifecycle replaces callback management with coroutine-aware, state-driven APIs for safer flow collection and lifecycle handling.",
+      "url": "https://proandroiddev.com/classic-android-lifecycle-vs-androidx-lifecycle-ktx-under-the-hood-f2030bada86e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a cross-platform step tracker with Compose Multiplatform",
+      "summary": "Omar Altamimi details building a cross-platform pedometer with Compose Multiplatform using shared UI, SensorManager, CMPedometer, and RevenueCat KMP.",
+      "url": "https://proandroiddev.com/my-experience-building-with-compose-multiplatfom-4403f266843a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App Startup in Android: System Bootstrapping to App-Level Initialization",
+      "summary": "Viineet Nigam outlines Android’s startup flow and how Jetpack App Startup optimizes dependency initialization for faster app launches.",
+      "url": "https://proandroiddev.com/app-startup-in-android-system-bootstrapping-to-app-level-initialization-715cc9f81368",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Stop Event-Drilling in Jetpack Compose with Composition Locals",
+      "summary": "Ioannis Anifantakis shows using staticCompositionLocalOf as an event sink to remove callback drilling and simplify Jetpack Compose architectures.",
+      "url": "https://proandroiddev.com/stop-event-drilling-in-jetpack-compose-with-composition-locals-e15004258ec5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build Your First Compose Multiplatform Web App",
+      "summary": "Philipp Lackner looks at Compose Multiplatform for web as well as the differences between Kotlin/JS and Kotlin/Wasm.",
+      "url": "https://www.youtube.com/watch?v=amyl4nCH3Cc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Automatic resource cleanup in Jetpack ViewModels using AutoCloseable",
+      "summary": "Anil Kumar Beesetti shows using AutoCloseable in ViewModels for automatic resource cleanup without manual onCleared() code.",
+      "url": "https://www.paleblueapps.com/rockandnull/automatic-resource-cleanup-android-viewmodel-autocloseable/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-stability-inference",
+      "summary": "📚 A comprehensive study of how the Compose compiler determines type stability for recomposition optimization.",
+      "url": "https://github.com/skydoves/compose-stability-inference",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack WindowManager 1.5 is stable",
+      "summary": "Google releases WindowManager 1.5 with new large-screen size classes and enhanced activity embedding support.",
+      "url": "https://android-developers.googleblog.com/2025/10/jetpack-windowmanager-15-is-stable.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Crafting Your KotlinConf Proposal: Expert Tips to Help You Stand Out",
+      "summary": "JetBrains advises on crafting compelling, Kotlin-centric KotlinConf proposals through clarity, storytelling, and concrete audience takeaways.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/10/crafting-your-kotlinconf-proposal-expert-tips/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Build a Kotlin Multiplatform Project and Win a Trip to KotlinConf 2026]",
+      "summary": "JetBrains launches the 2026 Kotlin Multiplatform Contest offering KotlinConf trips for top KMP projects.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/10/kotlin-multiplatform-contest-2026/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Narwhal 4 Feature Drop: watch face support and improved stability",
+      "summary": "Google releases Android Studio Narwhal 4 with Wear OS watch face tools and a stable Gemini Agent Mode.",
+      "url": "https://android-developers.googleblog.com/2025/09/android-studio-narwhal-4-feature-drop.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Koin Annotations 2.2",
+      "summary": "Arnaud Giuliani presents Koin 2.2 with JSR-330 support, new scope archetypes, and smart configuration features for streamlined Kotlin dependency injection.",
+      "url": "https://blog.insert-koin.io/koin-annotations-2-2-jsr-330-compatibility-smart-configurations-and-scope-archetypes-5b2f4c8536c1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon Berlin 2025",
+      "summary": "Playlist of all the presentations from Droidcon Berlin 2025",
+      "url": "https://www.youtube.com/playlist?list=PL9Pfzam3fFdfpxt3ehau9WgCH36QXnY1_",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Updates to Firebase AI Logic, Data Connect, App Check and more!",
+      "summary": "This video covers exciting new features in Firebase AI Logic, including broader Gemini Developer API support and advanced image editing with Imagen models",
+      "url": "https://www.youtube.com/watch?v=21IRwyf7108",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Koin - More than DI, but AI Performance Monitoring for Kotlin apps",
+      "summary": "In this interview, learn about an inovative venture into AI Performance Monitoring tailored for the widely-used Koin dependency injection library.",
+      "url": "https://www.youtube.com/watch?v=4fFOQZVlsjA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How To Create Overflow Menu In Jetpack Compose",
+      "summary": "Jov Mit teaches about building overflow menus in Jetpack Compose",
+      "url": "https://www.youtube.com/watch?v=eNgivsZnXno",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "In-depth on Metro — with Zac Sweers",
+      "summary": "In this episode of Code with the Italians, we’re joined by Zac Sweers to dive into Metro — a brand-new dependency injection library built from the ground up for Kotlin Multiplatform.",
+      "url": "https://www.youtube.com/watch?v=c9r8H1DobaI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "derivedStateOf() vs remember(key) - Optimize recompositions!",
+      "summary": "Stevdza-San dives into the subtle differences in using derivedStateOf vs remember(key).",
+      "url": "https://www.youtube.com/watch?v=RnrS-oGlzKo",
+      "sponsored": false
+    }
+  ]
+}

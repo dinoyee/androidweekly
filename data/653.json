@@ -1,0 +1,217 @@
+{
+  "number": 653,
+  "date": "2024-12-15",
+  "href": "/issues/issue-653",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Genius Scan SDK：在應用程式中加入文件掃描器",
+      "summary": "在應用程式中嵌入可靠且具備 OCR 功能的文件掃描器，讓客戶掃出高畫質、清晰易讀的文件，也方便你後續處理。Genius Scan 技術獲得數百家公司與數百萬名使用者信賴，支援 Android、iOS 及跨平台框架。",
+      "url": "https://geniusscansdk.com/?utm_source=android_weekly&utm_medium=referral&utm_campaign=android_weekly_2024_12_15",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Xcode 中為使用 SPM 建置的 Kotlin 程式碼除錯",
+      "summary": "Kevin Galligan 分享 Touchlab 如何修復 Xcode 中的 Kotlin Multiplatform 程式碼除錯問題。",
+      "url": "https://touchlab.co/spm-kotlin-debugging",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 CameraX 與 Compose 打造 Android 相機應用程式",
+      "summary": "Tom Colvin 使用 CameraX 打造相機應用程式，實作相機預覽、前後鏡頭切換、變焦與拍照功能。",
+      "url": "https://proandroiddev.com/lets-build-an-android-camera-app-camerax-compose-9ea47356aa80",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 OpenTelemetry 入門",
+      "summary": "本教學示範如何整合 Android 版 OpenTelemetry SDK，開始收集可觀測性資料。為 span 加上屬性，並在資源物件附加中繼資料，有助於處理網路延遲、特定作業系統版本或裝置的問題，以及非預期的使用者行為。",
+      "url": "https://embrace.io/blog/solving-android-app-issues-with-opentelemetry/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-12-15-2024",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SDK 開發的好、壞與醜陋面",
+      "summary": "Javad Arjmandi 與 SDK 打交道十年，見過 SDK 好的一面、壞的一面，也見過糟透了的一面。",
+      "url": "https://proandroiddev.com/sdk-development-the-good-the-bad-the-ugly-9e9ab2a81697",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "了解 ViewModel 如何在設定變更後保留狀態",
+      "summary": "Sandeep Kella 深入探討 ViewModel 系統的運作機制與內部實作，說明 ViewModel 為何能在設定變更後保留下來。",
+      "url": "https://proandroiddev.com/understanding-viewmodel-persistence-across-configuration-changes-in-android-4dc26fa8ae59",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Gradle 自動建立 Android 功能",
+      "summary": "了解如何透過 Gradle Task 搭配可重複使用的範本，簡化檔案產生流程。",
+      "url": "https://proandroiddev.com/automate-android-feature-creation-with-gradle-cfd51373e167",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin 的獨立 Context",
+      "summary": "Stefano Natali 示範如何為函式庫與 SDK 建立獨立的依賴注入容器。",
+      "url": "https://proandroiddev.com/koins-isolated-context-803e8047b358",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin IDE Plugin：用樹狀圖檢視 Koin 設定",
+      "summary": "Art Shendrik 帶你搶先看開發中的 Koin IDE Plugin，預計於 2025 年 Q1 推出。",
+      "url": "https://blog.kotzilla.io/koin-plugin-configuration-tree",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reddit 如何用 Baseline Profiles 與 R8 加快應用程式啟動速度",
+      "summary": "了解 Reddit 團隊如何使用 Baseline Profiles 最佳化 Android 應用程式，縮短啟動時間並提升畫面繪製效能。",
+      "url": "https://android-developers.googleblog.com/2024/12/reddit-improved-app-startup-speed-using-baseline-profiles-r8.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Multiplatform 的自適應版面配置",
+      "summary": "Kevin Schildhorn 介紹如何用自適應版面配置，讓 Android UI 配合不同螢幕尺寸調整。這項功能現已支援 Compose Multiplatform。",
+      "url": "https://touchlab.co/adaptive-layouts-cmp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你會需要它的",
+      "summary": "Romain Guy 探討眾多基準測試陷阱中經常遇到的一種。",
+      "url": "https://www.romainguy.dev/posts/2024/you-are-going-to-need-it/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 LLM 測試 Android UI：Journeys with Gemini",
+      "summary": "Sam Edwards 深入探討如何使用 LLM 測試 Android UI。",
+      "url": "https://handstandsam.com/2024/12/09/llm-based-android-ui-testing-journeys-with-gemini/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中使用 Google Maps：多邊形",
+      "summary": "Joe Birch 深入介紹 Polygon 可組合函式，示範如何根據座標在地圖上繪製圖形。",
+      "url": "https://joebirch.co/android/google-maps-in-jetpack-compose-polygons/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師（紐約州紐約市）",
+      "summary": "Behance 讓創作者展示作品、尋找機會並獲得報酬。你將加入採用敏捷開發的行動工程團隊，推出原生應用程式，快速整合 Jetpack Compose 等新技術，並推動 Adobe 應用程式生態系的未來發展。",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/New-York/Senior-Software-Development-Engineer_R150484-1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "logcat",
+      "summary": "精簡的 Kotlin API，以 Android 內建的 Log 類別為基礎，用極低的額外成本記錄日誌。",
+      "url": "https://github.com/square/logcat",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Gemini 時代的下一章：開發者篇",
+      "summary": "Google 發表 Gemini 2.0 Flash Experimental，讓開發者能打造更具沉浸感與互動性的應用程式。Google 也發表新的程式開發代理，可代替開發者執行操作，改善工作流程。",
+      "url": "https://developers.googleblog.com/en/the-next-chapter-of-the-gemini-era-for-developers/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 手記：Play 的下一階段",
+      "summary": "Google 分享 Play 下一階段的願景，讓 Play 從商店進一步發展成串連使用者與你所提供內容的動態平台。",
+      "url": "https://android-developers.googleblog.com/2024/12/notes-from-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android XR SDK 開發者預覽版登場",
+      "summary": "Google 推出 Android XR SDK 的開發者預覽版，為 Android XR 提供完整的開發套件。",
+      "url": "https://android-developers.googleblog.com/2024/12/introducing-android-xr-sdk-developer-preview.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "大型 Android 應用程式的模組化",
+      "summary": "Lajos Nyéki 探討大型 Android 應用程式面臨的挑戰，包括建置時間較長，以及多個開發團隊之間的協調問題。",
+      "url": "https://www.youtube.com/watch?v=d4Wqj6FQocI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose 的 3 個精選自訂載入動畫",
+      "summary": "Philipp Lackner 示範 3 個可以用 Jetpack Compose 實作的自訂載入動畫。",
+      "url": "https://www.youtube.com/watch?v=Ji3hsOnh3es",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 MVVM 與 Jetpack Compose 打造採用 Clean Architecture 的應用程式",
+      "summary": "Daniel Atitienei 示範如何以 League of Legends 為主題，打造採用 Clean Architecture 的應用程式。",
+      "url": "https://www.youtube.com/watch?v=_WSes3tajQk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play 手記：Play 的下一階段",
+      "summary": "Sam Bright 回顧今年推出的幾項重要功能與計畫，說明它們如何幫助開發者成功經營應用程式與遊戲業務。",
+      "url": "https://www.youtube.com/watch?v=51OUvg6vNpw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Square 的 Piwai 用 logcat 重新認識日誌記錄",
+      "summary": "Kaushik 介紹 Square 推出的新日誌函式庫 logcat。",
+      "url": "https://fragmentedpodcast.com/episodes/253/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Compose Multiplatform 提醒使用者為應用程式評分",
+      "summary": "用 Compose Multiplatform 提醒使用者為應用程式評分。",
+      "url": "https://www.youtube.com/watch?v=GqWhvZpb3Do",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 16 Developer Preview 1、Passkeys Spotlight Week 等消息",
+      "summary": "了解 Android 16 首個開發者預覽版、Passkeys Spotlight Week，以及 Android Emulator 在穩定性與效能上的改進等消息。",
+      "url": "https://www.youtube.com/watch?v=OjcdophFcTE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "擴充 Jewel：讓 Markdown 以 Compose 呈現",
+      "summary": "在這集程式設計直播中，Ivan 與 Seb 深入 Jewel，動手為 Markdown 轉 Compose 的繪製引擎加入新功能。",
+      "url": "https://www.youtube.com/watch?v=5_RpR0tjBn0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Skip 從 Swift 轉到 Kotlin",
+      "summary": "Sebastian 與 Márton 訪問 Skip 創辦人，暢談這套能將 Swift 轉譯為 Kotlin、讓 iOS 應用程式移植到 Android 的工具。",
+      "url": "https://www.youtube.com/watch?v=mig81rSWVqM",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "多開幾個專案吧",
+      "summary": "無論你覺得自己能不能完成，Ryan Harter 都認為你應該多開幾個專案。",
+      "url": "https://ryanharter.com/blog/2024/12/start-more-projects/",
+      "sponsored": false
+    }
+  ]
+}

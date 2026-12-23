@@ -1,0 +1,140 @@
+{
+  "number": 57,
+  "date": "2013-03-24",
+  "href": "/issues/issue-57",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Droidcon 2013 議程",
+      "summary": "即將在柏林舉行的 Droidcon 2013 已公布議程，內容看來很精彩。",
+      "url": "http://de.droidcon.com/2013/content/program-2013",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "每位 Android 開發者都該知道的資源",
+      "summary": "Sergey Povnzer 整理了不少實用資源，可惜我們的週報沒上榜 :-(",
+      "url": "http://www.bongizmo.com/blog/android-resources-each-developer-should-know/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "動態圖示，第 2 篇",
+      "summary": "Mark Allison 示範如何製作動態圖示，這是系列第 2 篇。",
+      "url": "http://blog.stylingandroid.com/archives/1646",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Tatrick DevCup 2013",
+      "summary": "Tactrick Android Developer Cup 向才思敏捷的 Android 開發者下戰帖。來證明你是最出色的應用程式開發者！",
+      "url": "http://devcup.tactrick.com?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "AnDevCon Spring 2013",
+      "summary": "AnDevCon Spring 將於 5 月 28 至 31 日在波士頓舉行，是為開發或銷售 Android 應用程式的軟體開發者舉辦的技術研討會。從 www.andevcon.com 進入線上報名頁面，依提示輸入優惠碼 MEDIASPONSOR，購買 4 日票或 3 日票均可按當時票價折抵 $100。",
+      "url": "http://andevcon.com/?utm_source=androidweekly&utm_medium=banner&utm_term=partnership&utm_campaign=Androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Android Developer Days 徵稿，活動日期為 2013 年 6 月 14、15 日",
+      "summary": "Android Developer Days 將安排演講、教學、短講與工作坊，歡迎分享你的知識與經驗。所有稿件均可透過 Android Developer Days OpenConf 提交，截止日為 2013 年 5 月 1 日。",
+      "url": "http://www.androiddeveloperdays.com",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "QuickReturnListView",
+      "summary": "QuickReturnListView 實作了 Roman Nurik 與 Nick Butcher 開發的 QuickReturn UI，重現 Google+ 應用程式中的互動行為。",
+      "url": "https://github.com/LarsWerkman/QuickReturnListView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "QuickReturn.java",
+      "summary": "Frankie Sardo 發布了這套 UI 的重構版本，提供了更好的 API。不過，為什麼不用 pull request 提交呢？",
+      "url": "https://gist.github.com/frankiesardo/5161734",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ProviGen",
+      "summary": "Timothee Jeannin 開發的 ProviGen 函式庫可透過註解，從 ContractClass 產生 ContentProvider。",
+      "url": "https://github.com/TimotheeJeannin/ProviGen",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Appcompat",
+      "summary": "Google 發布了可在舊版 Android 使用的 ActionBar。我還是比較想用 ActionBarSherlock。",
+      "url": "https://android.googlesource.com/platform/frameworks/support/+/master/appcompat/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SlidingPaneLayout.java",
+      "summary": "Google 也在相容性套件中推出了 SlidePlaneLayout。",
+      "url": "https://android.googlesource.com/platform/frameworks/support/+/master/v4/java/android/support/v4/widget/SlidingPaneLayout.java",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Bypass",
+      "summary": "想在應用程式中呈現 Markdown，可以使用 Bypass，省去轉成 HTML 再用 WebView 顯示的步驟。",
+      "url": "http://uncodin.github.com/bypass/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Eventbrite 資深 Android 行動應用工程師",
+      "summary": "我們正在徵求行動應用工程師，一起為 Eventbrite 開發前沿的 Android 應用程式。我們開發的工具讓活動主辦單位直接用手機或平板售票、為參加者辦理報到，也讓參加者在現場自行報到。",
+      "url": "https://hire.jobvite.com/j?cj=okVcXfw8&s=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "SoundCloud Android 開發人員",
+      "summary": "你熱衷追蹤 Android SDK 的最新發展，也 100% 投入打造出色的使用者體驗、寫出漂亮的程式碼嗎？如果你想為 SoundCloud 的 Android 應用程式開發令人期待的新功能，還有機會拓展到其他平台，這個職缺很適合你。",
+      "url": "http://hire.jobvite.com/j/?cj=oCIeWfwe&s=Android_Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Spotify Android 平台軟體工程師",
+      "summary": "你也希望從 UI 到後端，跨越整個技術堆疊反覆改進一項功能，能像散步一樣輕鬆嗎？你喜歡 Android 嗎？想和我們一起構思、設計能實現這個願景的基礎架構嗎？來聊聊吧！",
+      "url": "https://www.spotify.com/se/jobs/view/oRh7WfwV?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Spotify Android 功能開發人員",
+      "summary": "我們想大幅改善人們與音樂的關係，打造 Android 上最受喜愛的音樂服務。我們從整體思考，透過指標、A/B 測試、訪談等方式驗證並調整想法。有興趣嗎？",
+      "url": "https://www.spotify.com/se/jobs/vacancies?utm_source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "在 Android Weekly 刊登職缺",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Screencasts",
+      "title": "Google Maps 開發快速入門",
+      "summary": "不到 5 分鐘就能上手 Google Maps Android API。",
+      "url": "https://plus.google.com/113735310430199015092/posts/cn3t4DzepCs",
+      "sponsored": false
+    },
+    {
+      "section": "Screencasts",
+      "title": "Android NDK 入門",
+      "summary": "",
+      "url": "http://marakana.com/s/post/1153/introduction_to_ndk",
+      "sponsored": false
+    }
+  ]
+}

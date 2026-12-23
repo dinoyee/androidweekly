@@ -1,0 +1,217 @@
+{
+  "number": 340,
+  "date": "2018-12-16",
+  "href": "/issues/issue-340",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Canvas 製作 Android 幾何動畫",
+      "summary": "Alexio Mota 分享團隊如何在 S23NYC SNKRS 應用程式中做出賞心悅目的動畫。",
+      "url": "https://medium.com/s23nyc-tech/geometric-android-animations-using-the-canvas-dd687c43f3f4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的 Kotlin 指南：可見性修飾詞",
+      "summary": "Pablo Costa 說明 public、private 等可見性修飾詞的作用，以及它們與 Java 的差異。",
+      "url": "https://medium.com/@sotti/kotlin-for-android-developers-visibility-modifiers-8d8a3b84d298",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在多模組專案中使用 Dagger",
+      "summary": "Marcos Holgado 說明如何在多模組專案中使用 Dagger。",
+      "url": "https://medium.com/@marcosholgado/using-dagger-in-a-multi-module-project-1e6af8f06ffc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Twitter 應用程式的通知更省電了",
+      "summary": "推播通知是讓 Twitter 使用者掌握動態的重要方式。Twitter 開發團隊分享遷移至 Firebase Cloud Messaging 的過程。",
+      "url": "https://android-developers.googleblog.com/2018/12/notifications-from-twitter-app.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Flutter 應用程式中整合 Square 付款功能",
+      "summary": "Square 推出 2 款外掛，讓你快速在 Flutter 應用程式中整合付款功能，支援直接在行動應用程式內收款，也能搭配 Square 硬體現場收款。",
+      "url": "https://squareup.com/t/f_content/d_paid/p_cooperpress/c_brand/o_flutter/l_us/dt_alldevice/pr_ecommerce_api/?route=/flutter",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "每位 Android 應用程式開發者都該知道的 10 個架構重點",
+      "summary": "簡單來說，架構就是系統如何安排類別，以及類別之間如何溝通。Ashesh Bharadwaj 列出其中 10 個重點。",
+      "url": "https://proandroiddev.com/10-things-every-android-app-developer-should-know-about-architecture-75ffc37df556",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "令人困惑的相依套件",
+      "summary": "Márton Braun 遇到一個與開源相依套件有關的棘手問題：下載套件時，可能意外連帶下載額外的內容。",
+      "url": "https://blog.autsoft.hu/a-confusing-dependency/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android 應用程式中整合相片編輯器",
+      "summary": "想為 Android 應用程式加入高品質的相片編輯器嗎？這篇示範如何輕鬆嵌入 PhotoEditor SDK，也支援 iOS 和網頁。",
+      "url": "https://blog.photoeditorsdk.com/how-to-integrate-a-photo-editor-into-your-android-app-ee4148816e25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Keystore 新功能讓 Android Pie 更安全",
+      "summary": "Android Keystore 提供一組密碼學工具，協助應用程式開發者保護使用者資料。Android Pie 為 Keystore 加入了新功能。",
+      "url": "https://security.googleblog.com/2018/12/new-keystore-features-keep-your-slice.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 應用程式中使用向量圖形資源",
+      "summary": "Nick Butcher 示範如何在應用程式中使用 VectorDrawables。",
+      "url": "https://medium.com/androiddevelopers/using-vector-assets-in-android-apps-4318fd662eb9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Git 急救包",
+      "summary": "透過簡短易懂的影片與實用速查表，學會在 Git 中復原操作、補救失誤。",
+      "url": "https://www.git-tower.com/learn/git/first-aid-kit",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "夜間模式 ++",
+      "summary": "Wojciech Dziemianczyk 介紹調整應用程式的入門步驟，讓畫面在昏暗環境下也看得舒服。",
+      "url": "https://medium.com/@wdziemia/night-mode-79723ced5d14",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RenderScript 偵測影像模糊程度",
+      "summary": "Zac Sweers 分享運用 RenderScript 判斷影像模糊程度的技巧。",
+      "url": "https://medium.com/@sweers/detecting-blurriness-with-renderscript-26960caff404",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "繪製路徑：算繪 Android VectorDrawables",
+      "summary": "Nick Butcher 深入介紹如何在 VectorDrawables 中使用色彩資源、主題色彩、色彩狀態清單與漸層。",
+      "url": "https://medium.com/androiddevelopers/draw-a-path-rendering-android-vectordrawables-89a33b5e5ebf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OkHttp 與 OAuth：更新權杖",
+      "summary": "Warren Smith 說明如何在使用 OkHttp 呼叫 API 時更新 OAuth 權杖。",
+      "url": "https://blog.coinbase.com/okhttp-oauth-token-refreshes-b598f55dd3b2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 最佳化：靜態化",
+      "summary": "Jake Wharton 將在這篇與後續文章中逐一探討 R8 的最佳化手法，首先介紹靜態化（staticization），也就是將原本的項目改為靜態。",
+      "url": "https://jakewharton.com/r8-optimization-staticization/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Canvas 製作 Android 幾何動畫",
+      "summary": "Alexio Mota 示範如何直接在 Canvas 上繪圖，做出流暢的波浪動畫。",
+      "url": "https://medium.com/s23nyc-tech/geometric-android-animations-using-the-canvas-dd687c43f3f4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Rialto 為文字區段加上註解",
+      "summary": "Mark Allisons 說明如何用 Rialto 建立富文字區段，也可在「函式庫與程式碼」單元找到這個函式庫。",
+      "url": "https://blog.stylingandroid.com/rialto-v1-1-0/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MaterialPopupMenu",
+      "summary": "這個函式庫提供簡潔且型別安全的 Kotlin 建構器語法，可用程式碼建立彈出式選單。選單可分區、選擇性加上區段標題，也能顯示圖示。",
+      "url": "https://github.com/zawadz88/MaterialPopupMenu",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Valigator",
+      "summary": "以 Kotlin 撰寫的精巧 EditText 欄位驗證函式庫。",
+      "url": "https://github.com/RadoslavYankov/valigator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxAnime",
+      "summary": "以視覺化方式呈現 RxJava 運算子如何影響資料流的 Android 應用程式。",
+      "url": "https://github.com/amanjeetsingh150/RxAnime",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rialto",
+      "summary": "Rialto 是以 Annotation Spans 為基礎的 Android 文字樣式函式庫。在字串資源中加上註解，就能讓整個應用程式的文字格式保持一致。",
+      "url": "https://github.com/StylingAndroid/Rialto",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓 Android Open Source Project 的開發流程更透明",
+      "summary": "AOSP 成立超過 10 年，過去往往只有 Android 團隊與合作夥伴能掌握專案進度。Google 宣布開放查看 AOSP 的 CI 建置狀況，讓開發流程更透明。",
+      "url": "https://android-developers.googleblog.com/2018/12/more-visibility-into-android-open-source-project.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Drive REST API 將 Google Drive 檔案同步到應用程式",
+      "summary": "Google 即將停用 Drive Android API，改由 Drive REST API 取代。",
+      "url": "https://cloud.google.com/blog/products/application-development/sync-google-drive-files-to-apps-using-the-drive-rest-api-bidding-farewell-to-the-drive-android-api",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "行動遊戲近期趨勢",
+      "summary": "Yuanzhe Cai 以幾項數據介紹行動遊戲的現況。",
+      "url": "https://www.youtube.com/watch?v=uM99W_FNzwY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Mona 聊 Instagram 的 Android 效能",
+      "summary": "Mihaela 和 Pascal 訪問 Instagram 紐約團隊的 Mona，聊 Instagram 的捲動效能，以及團隊如何衡量效能、處理效能退步，並建立全公司重視效能的文化。",
+      "url": "https://pca.st/PB2y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 進階與函數式程式設計",
+      "summary": "Huyen 與講者兼 GDE Segun Famisa 聊如何透過函數式程式設計進一步掌握 Kotlin。",
+      "url": "https://www.youtube.com/watch?v=cCv-276MWzk&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "查看函式的呼叫階層",
+      "summary": "Nate Ebel 示範呼叫階層工具視窗，讓你以視覺化方式追蹤函式的呼叫關係，看出函式在哪裡、如何被呼叫。",
+      "url": "https://www.youtube.com/watch?v=WTAVWN_37kg&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 整合 PhotoEditor SDK 教學",
+      "summary": "示範如何將 PhotoEditor SDK 整合到 Android 應用程式中。",
+      "url": "https://www.youtube.com/watch?v=FpmASFvgUdM",
+      "sponsored": false
+    }
+  ]
+}

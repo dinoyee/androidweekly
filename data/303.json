@@ -1,0 +1,182 @@
+{
+  "number": 303,
+  "date": "2018-04-01",
+  "href": "/issues/issue-303",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "色相環，第 2 篇",
+      "summary": "Mark Allison 延續這個短篇系列，介紹如何動態繪製色相環。",
+      "url": "https://blog.stylingandroid.com/colour-wheel-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Gradle 任務支援增量建置",
+      "summary": "縮短建置時間最簡單的方法，就是省去不必要的工作。Niklas Baudy 示範如何讓自訂 Gradle 任務支援增量建置。",
+      "url": "https://proandroiddev.com/making-your-gradle-tasks-incremental-7f26e4ef09c3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "根據合併提交產生變更紀錄",
+      "summary": "Andries 分享一個小技巧，讓部分變更紀錄能自動產生。",
+      "url": "https://medium.com/@andriesss/generating-a-changelog-based-on-merge-commits-b4b3445c9af3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Spans 打造多變的文字樣式",
+      "summary": "Florina Muntenescu 介紹如何運用 Spans，為文字增添特色。",
+      "url": "https://medium.com/google-developers/spantastic-text-styling-with-spans-17b0c16b4568",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用對方法，2 天學 Kotlin",
+      "summary": "在這門 2 天的密集課程中，跟著《Big Nerd Ranch Guide: Kotlin》的作者學習。可到 Ranch 參加實體課，也可選擇 $99 的線上課程，用新技能拓展職涯。",
+      "url": "https://www2.bignerdranch.com/bootcamps/courses/kotlin-weekend-intensive/?utm_source=PaidMedia_AndroidWeekly&utm_medium=KorlinIntensive&utm_campaign=2018_PaidMedia",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin coroutines 與 RxJava：初步效能測試",
+      "summary": "Andrea Bresolin 想比較 Kotlin coroutines 和 RxJava 的效能，因此設計了幾個簡單的測試。",
+      "url": "https://proandroiddev.com/kotlin-coroutines-vs-rxjava-an-initial-performance-test-68160cfc6723",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Discord 如何在 Android 應用程式中呈現富文字訊息",
+      "summary": "Andy Garron 詳細說明 Discord 用戶端如何辨識並呈現訊息中的 Markdown 格式與實體提及標記。",
+      "url": "https://blog.discordapp.com/how-discord-renders-rich-messages-on-the-android-app-67b0e5d56fbe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Toolbar 與 Action Bar 配色指南",
+      "summary": "Vuyiswa Nkosi 整理反覆嘗試後歸納出的 Toolbar 與 Action Bar 配色規則，並提供豐富範例。",
+      "url": "https://www.codeandkits.com/Blog/2018/03/26/an-android-toolbar-and-action-bar-color-guide/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Presenter 退場，ViewModel 興起",
+      "summary": "Mario Sanoguera de Lorenzo 提出一個看法，解釋為何採用 Android Architecture Components 的 ViewModel 和 LiveDate 後，Presenter 就會成為過去式。",
+      "url": "https://proandroiddev.com/the-death-of-presenters-and-the-rise-of-viewmodels-aac-f14d54b419a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 使用 Dagger 的心得",
+      "summary": "Manuel Vicente Vivo 探討在 Android 專案中設定 Dagger 2 需要哪些步驟，以及實際的實作方式。",
+      "url": "https://medium.com/@manuelvicnt/dagger-android-thoughts-dependency-injection-in-android-d50e799affe3",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 63k 名 Android 開發者",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Babylon Health 是一家醫療新創公司，致力讓全球每個人都能方便取得且負擔得起醫療服務。我們正在招募 Android 工程師，團隊使用 Kotlin、Clean Architecture，以及 Dagger 2、RxJava 2 等熱門開源函式庫。",
+      "url": "https://jobs.lever.co/babylonhealth/29884d44-ff18-41b8-ac38-4ad66a59f585",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "WillowTree Inc. 是在 Durham 和 Charlottesville 設有據點的數位產品公司。我們正在招募希望為產品與團隊帶來實質影響的工程師。我們重視開發品質、協作與持續學習，詳情請見網站！",
+      "url": "https://willowtreeapps.com/careers/jobs/odvg1fwJ/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlintest",
+      "summary": "功能強大、簡潔優雅且靈活的 Kotlin 測試框架。",
+      "url": "https://github.com/kotlintest/kotlintest",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "NullAway",
+      "summary": "這款工具能協助排除 Java 程式碼中的 NullPointerException（NPE），只會增加少量建置時間。",
+      "url": "https://github.com/uber/NullAway",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SimpleAST",
+      "summary": "可擴充的 Android 函式庫，能將文字剖析為抽象語法樹，再將語法樹轉為富文字顯示。",
+      "url": "https://github.com/discordapp/simpleast",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Spark",
+      "summary": "用來製作 Instagram 和 Spotify 風格漸層動畫的 Android 函式庫。",
+      "url": "https://github.com/TonnyL/Spark",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.1",
+      "summary": "Google 宣布 Android Studio 3.1 已可從穩定版頻道下載。",
+      "url": "https://android-developers.googleblog.com/2018/03/android-studio-3-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Wear OS by Google 開發者預覽版",
+      "summary": "Google 推出 Wear OS by Google 開發者預覽版，將 Android P 的平台功能帶到穿戴式裝置。",
+      "url": "https://android-developers.googleblog.com/2018/03/wear-os-by-google-developer-preview.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Coroutine 實作技巧",
+      "summary": "Android GDE Dmytro Danylyk 在演講中介紹 Kotlin coroutines。",
+      "url": "https://www.youtube.com/watch?v=mj90LSbWpl4&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon Boston 2018 回顧",
+      "summary": "Droidcon Boston 2018 是一場精彩的 #androiddev 盛會。Nate Ebel 認識了許多很棒的人（編輯：嗨，Nate！），也聽了滿滿一整套精彩的技術議程。",
+      "url": "https://www.youtube.com/watch?v=kO-0inZ8ygc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Things 概觀",
+      "summary": "Anisha Dattatraya 和 Geeta Krishna 介紹 Android Things 的基本概念、架構與元件。",
+      "url": "https://www.youtube.com/watch?v=j6gXm6YUJvM&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "深入解析 Android Things Peripheral IO Manager",
+      "summary": "Sanrio Alvares 深入解析構成 Android Things Peripheral IO Manager 的各個軟體層。",
+      "url": "https://www.youtube.com/watch?v=jVQVN-kpvUA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio 3.1 有哪些新功能？",
+      "summary": "Android Studio 3.1 帶來多項開發者期待已久的改進。",
+      "url": "https://www.youtube.com/watch?v=nnnW0nehPEA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Wear OS 錶面資訊提供者開發入門",
+      "summary": "在 Wear OS by Google（前身為 Android Wear）上，透過錶面資訊提供者（complication data provider），讓使用者隨時掌握自己關心的重要資料。",
+      "url": "https://www.youtube.com/watch?v=s8vw6C0YpTM",
+      "sponsored": false
+    }
+  ]
+}

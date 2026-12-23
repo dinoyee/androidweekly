@@ -1,0 +1,203 @@
+{
+  "number": 553,
+  "date": "2023-01-15",
+  "href": "/issues/issue-553",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Celebrating the release of Android Studio Electric Eel",
+      "summary": "Roger Hu examines a small announcement tucked away in the Android Studio Electric Eel release notes about a new parallel project import feature.",
+      "url": "https://developer.squareup.com/blog/celebrating-the-release-of-android-studio-electric-eel/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile application security trends for 2023",
+      "summary": "Tune into a live webinar January 24th, at 10am EST/16h CET to find out what mobile app security trends you should be aware of in 2023 and how security professionals and developers can proactively address these trends in the new year.",
+      "url": "https://www.guardsquare.com/webinar/getting-ahead-of-mobile-app-security-trends-2023?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=janwebinar2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Process Death & Orientation Change in RecyclerView",
+      "summary": "Burak teaches how to use savedStateHandle for Process Death and Orientation Change in RecyclerView.",
+      "url": "https://proandroiddev.com/process-death-orientation-change-in-recyclerview-8f9c902e491b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Integrating Google Maps, Places API, and Reverse Geocoding",
+      "summary": "Sanskar Agrawal shows how to integrate several Google APIs to add map and location search functionality to your UI built with Jetpack Compose.",
+      "url": "https://sanskar10100.hashnode.dev/integrating-google-maps-places-api-and-reverse-geocoding-with-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App monetization: 8 ways to go from zero to hero",
+      "summary": "Congratulations! You've managed to create a wonderful app. So, what are your options to monetize? We will go through eight of them so you can weigh the pros and cons. The guide is free, we hope you'll enjoy it.",
+      "url": "http://bit.ly/3vTIOBO",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Avoid Dependency Conflicts in Android Multi-Module Apps",
+      "summary": "Managing dependencies can be especially challenging when you have multiple modules in your project. Waseef Akhtar shares a way to help keeps things simple.",
+      "url": "https://proandroiddev.com/how-to-avoid-dependency-conflicts-in-multi-module-android-apps-88ea88bc48b2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating testing-friendly Kotlin services with http4k",
+      "summary": "Ivan Sanchez checks how http4k uses the simplicity of Kotlin to make services easy to test without compromising on the developer experience",
+      "url": "https://medium.com/google-developer-experts/creating-testing-friendly-kotlin-services-with-http4k-ac2233e6d0ca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering The Gradle Dependency Tree",
+      "summary": "The Gradle dependency tree is the backbone of your Gradle builds. Ishan Khanna provides details for tracking all your dependencies, as well as optimizing your builds.",
+      "url": "https://blog.droidchef.dev/mastering-the-gradle-dependency-tree/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a Language Learning App with Compose – Part 1",
+      "summary": "Victor Brandalise's first article in a new series where he’ll be sharing his journey building a language learning app with Jetpack Compose.",
+      "url": "https://victorbrandalise.com/building-a-language-learning-app-with-compose-part-1/?utm_source=rss&utm_medium=rss&utm_campaign=building-a-language-learning-app-with-compose-part-1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to make a complete app / site association with Universal Links",
+      "summary": "Universal links work for both websites and apps. Antoine Thibierge shows how to implement support for them in your Android app.",
+      "url": "https://www.bam.tech/article/how-to-make-a-complete-app-site-association-with-universal-links",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Applying a 3rd Party Gradle Plugin as a Composite Plugin",
+      "summary": "This post shows you how to wrap a 3rd party Gradle plugin in your own plugin, so that you can interactive with it programmatically.",
+      "url": "https://blog.blundellapps.co.uk/applying-a-3rd-party-gradle-plugin-as-a-composite-plugin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to screw up foldable and large screen UIs",
+      "summary": "Thomas Künneth gives some real-world examples of how an app's UI could be improved for larger screens and foldables.",
+      "url": "https://dev.to/tkuenneth/how-to-screw-up-foldable-and-large-screen-uis-23b2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What is the use of Scaffold in Jetpack Compose and is it necessary?",
+      "summary": "Alex Styl goes through what the benefits of using Scaffolds are, what different types of Scaffolds exist, and decide whether they are a good fit for your use cases.",
+      "url": "https://www.composables.co/blog/scaffold",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your service to over 80k Android developers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. If you have a product or service that helps Android developers, you should reach out to us and place a sponsored post in our upcoming issues!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "webrtc-in-jetpack-compose",
+      "summary": "This project demonstrates WebRTC protocol to facilitate real-time video communications with Jetpack Compose.",
+      "url": "https://github.com/GetStream/webrtc-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-multiplatform-file-picker",
+      "summary": "A multiplatform compose widget for picking files with each platform's Native File Picker Dialog.",
+      "url": "https://github.com/Wavesonics/compose-multiplatform-file-picker",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Extending the Android SDK",
+      "summary": "Google has built a new Extension SDK framework for you to integrate with the Modular System Component APIs, and they've released the first public version of the Extension SDK (Extension Level 4).",
+      "url": "https://android-developers.googleblog.com/2023/01/extending-android-sdk.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Electric Eel",
+      "summary": "The Android Studio team announced the latest stable release of the official IDE for building Android applications: Android Studio Electric Eel (2022.1.1)!",
+      "url": "https://android-developers.googleblog.com/2023/01/android-studio-electric-eel.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.8.0 Released",
+      "summary": "Here's what's new in Kotlin 1.8.0",
+      "url": "https://blog.jetbrains.com/kotlin/2023/01/kotlin-1-8-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How does the .asLiveData() operator work?",
+      "summary": "Lukas Lechner explains the differences between the asLiveData operator compared to the collect and launchIn operator.",
+      "url": "https://www.youtube.com/watch?v=y9s8hgDad2k",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Testing Android App 2023",
+      "summary": "In this Code With the Italians episode, Googlers Jose Alcerreca and Alex Vanyo showed us how to integrate and use the latest testing library for Android",
+      "url": "https://www.youtube.com/watch?v=3YVVVp6mGR8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Android Studio - Electric Eel",
+      "summary": "Android Studio Electric Eel contains the new Logcat UI enabled by default, App Quality Insights, improvements to Jetpack Compose previews, new options for emulators and devices, and more!",
+      "url": "https://www.youtube.com/watch?v=bVt14IBv4NA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Implementing a Toy Example in Compose Desktop!",
+      "summary": "Charfaoui Younes creates a toy app with Compose Desktop to illustrate some capabilities of the API.",
+      "url": "https://www.youtube.com/watch?v=FD4Tup-uAfU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Billing in Firebase",
+      "summary": "Understand how billing works on Firebase: the difference between Firebase's pricing plans, how to set up your billing account and switch between plans and how you can estimate and have more control of your costs.",
+      "url": "https://www.youtube.com/watch?v=FiDUqzWAfh8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "This Is How You Schedule Alarms on Android with AlarmManager",
+      "summary": "Philipp Lackner shows how you can schedule alarms in Android using AlarmManager",
+      "url": "https://www.youtube.com/watch?v=mWb_hEBLIqA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Pressure to Ship. Fear, Uncertainty and Doubt",
+      "summary": "In this episode, Donn and Kaushik talk about the fear of shipping, some impostor syndrome and how it contributes to uncertainty and doubt in your capabilities as a software developer.",
+      "url": "https://fragmentedpodcast.com/episodes/241/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "NEW Kotlin 1.8.0 – Standard Library Updates",
+      "summary": "In this video, Anton unpacks the updates for Kotlin 1.8 standard library.",
+      "url": "https://www.youtube.com/watch?v=cLyTx5wSPbg",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "We followed thousands of Android developers to the Android dev Mastodon server. So if you are on Mastodon, say hello 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

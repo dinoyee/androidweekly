@@ -1,0 +1,175 @@
+{
+  "number": 222,
+  "date": "2016-09-11",
+  "href": "/issues/issue-222",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Forcing bytes downward in Okio",
+      "summary": "Okio’s BufferedSink is a high-level abstraction for writing binary and character data as bytes. Jake Wharton dives into some of the subtleties of the library.",
+      "url": "http://jakewharton.com/forcing-bytes-downward-in-okio/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Android Studio’s Performance Monitors",
+      "summary": "Andrew Orobator shows how to track down performance issues in your app.",
+      "url": "https://medium.com/@andreworobator/debugging-without-a-stacktrace-using-android-studios-performance-monitors-a0d601afd814#.ph02dgwup",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The hidden cost of code coverage",
+      "summary": "Code coverage is an awesome way to motivate you and your team to write more tests. But did you know that simply enabling it slows down your build significantly?",
+      "url": "http://jeroenmols.com/blog/2016/09/01/coveragecost/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Development Useful Tools",
+      "summary": "Amit Shekhar shares some useful developer tools for Android.",
+      "url": "https://medium.freecodecamp.com/android-development-useful-tools-fd73283e82e3#.67u1igcd3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introduction to Automated Android Testing - Part 6",
+      "summary": "In this last post of the series, Rebecca Franks covers creating Espresso tests for the View created in part 5.",
+      "url": "https://riggaroo.co.za/introduction-automated-android-testing-part-6/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What 2 Years of Android Development Have Taught Me",
+      "summary": "Over the past 2 years, Aritra Roy has learned what todo and most importantly what not to do in Android development, and shares some of those thoughts with you.",
+      "url": "https://blog.aritraroy.in/what-my-2-years-of-android-development-have-taught-me-the-hard-way-52b495ba5c51#.u9eqoj1h5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android support Annotations",
+      "summary": "Mayowa Adegeye introduces the Android Support Annotations Library and why we should care about it.",
+      "url": "http://mayojava.github.io/android/android-support-annotations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ActivityTestRule: Espresso’s Test “Lifecycle”",
+      "summary": "The purpose of this post is to shed some light onto the order of operations for test cases written using Espresso’s new ActivityTestRule.",
+      "url": "https://jabknowsnothing.wordpress.com/2015/11/05/activitytestrule-espressos-test-lifecycle/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "People and resources to learn Android programming from",
+      "summary": "Dan Kim's list of his favorite people and resources in the Android community to help in your quest for excellence.",
+      "url": "https://m.signalvnoise.com/my-favorite-people-and-resources-to-learn-android-programming-from-293f249e2b4e#.6j6qqirem",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ThirtyInch —a new MVP library for Android",
+      "summary": "Introducing a new MVP library called ThirtyInch with a Presenter for Activities and Fragments which survives orientation changes. The library has grown 16 months internally and is now available to everyone.",
+      "url": "https://medium.com/@passsy/thirtyinch-a-new-mvp-library-for-android-bd1a27262fd6#.i2v80bexu",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Firebase Analytics VS Google Analytics",
+      "summary": "Now that Firebase is official and is being advertised, this article highlights the differences between the two solutions offered by Google itself: Google Analytics and Firebase Analytics.",
+      "url": "https://medium.com/google-developer-experts/firebase-analytics-vs-google-analytics-b2010f34d2bb#.uxh957q66",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "VectorDrawable Fill Windings",
+      "summary": "Recently Mark Allison encountered a problem with some VectorDrawable which caused much head scratching but there turned out to have a logical explanation and really quite straightforward fix.",
+      "url": "https://blog.stylingandroid.com/vectordrawable-fill-windings/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "RSVP! Just over 3 weeks to Amazon App Dev Summit",
+      "summary": "Join Amazon Appstore; AWS; Just Eat; Amazon Lab126 & 500 fellow devs for a packed day of talks & workshops - all designed to provide developers with lesson learned, unique insights & tools plus to showcase new opportunities & future methodologies into how to best connect with customers. Ldn, 4 Oct.",
+      "url": "http://bit.ly/2ct57rn",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild: continuous integration & delivery made easy!",
+      "summary": "Buddybuild is a mobile continuous integration and deployment platform that takes minutes to set-up. Our SDK makes it super easy to get feedback and crash reports from users in real-time. Stop cobbling together and maintaining disparate build, deployment, crash reporting and feedback systems. Focus on what you do best: creating apps people love!",
+      "url": "https://buddybuild.com/?ref=androidweekly0717",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired, The End of Job Searching As You Know It",
+      "summary": "Hired brings job offers to you, so you can stop wasting your time applying. Apply to 4,000+ companies at once on Hired.",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=endof&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Basic Patterns for Mobile Navigation",
+      "summary": "In this article Nick Babich examines three basic navigation patterns for mobile apps and describe strengths and weaknesses of each of them.",
+      "url": "https://uxplanet.org/basic-patterns-for-mobile-navigation-d12a87686efe#.1jleu0y6v",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Design Reviews: Going beyond the surface",
+      "summary": "Get the most out of your design reviews with this simple guide to understanding what to expect from each stage in the design process.",
+      "url": "https://design.google.com/articles/going-beyond-the-surface/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Mobile Developer - Android",
+      "summary": "Johnson & Johnson is currently recruiting for a Senior Mobile Developer - Android to be part of a fast-paced, innovative, and highly visible teams building web and mobile software for our commercial and R&D lines of business. The position will be located in Raritan, NJ or Horsham, Pennsylvania.",
+      "url": "http://www.Click2Apply.net/p6vnfqmmkw",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "green-coffee",
+      "summary": "Green Coffee is an Android library that allows you to run Cucumber scenarios in your instrumentation tests. Visit the wiki for more detailed information.",
+      "url": "https://github.com/mauriciotogneri/green-coffee",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ThirtyInch",
+      "summary": "A new MVP library for Android.",
+      "url": "https://github.com/grandcentrix/ThirtyInch/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Exynap",
+      "summary": "Exynap is an Android Studio plugin which helps you find and implement the code you require in an instant",
+      "url": "http://exynap.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Git development workflow for App devs",
+      "summary": "Donn and Kaushik discuss how they use git for their development workflow. They also touch on semantic versioning and how they rollout new versions of their app in a controlled fashion.",
+      "url": "http://fragmentedpodcast.com/episodes/054/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs: Eugenio Marletti",
+      "summary": "While at Droidcon Berlin, Huyen sits down with Eugenio Marletti, GDE and Lead Android Engineer of Clue to talk about the highly custom UI work done on Clue, which recently was given Editor's Choice status in the Google Play store.",
+      "url": "https://www.youtube.com/watch?v=e-xWYiHAhjI&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Mobicode",
+      "summary": "Mobicode conference will gather best Android, iOS, cross-platform developers on the 3rd of December in Minsk, Belarus.After the conference great networking and afterparty will be waiting for you. Don`t miss a chance to communicate with speakers and participants!",
+      "url": "http://mobicode.by",
+      "sponsored": false
+    }
+  ]
+}

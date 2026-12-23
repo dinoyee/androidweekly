@@ -1,0 +1,196 @@
+{
+  "number": 600,
+  "date": "2023-12-10",
+  "href": "/issues/issue-600",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose Animation 重現 Wrapped 2023 動畫",
+      "summary": "Maia Grotepass 透過範例示範如何在 Compose 中製作類似 Spotify Wrapped 2023 的動畫。",
+      "url": "https://www.maiatoday.net/p/how-to-build-wrapped-2023-in-compose-animation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 訂閱服務基礎架構",
+      "summary": "RevenueCat 提供後端服務，並封裝 Play Billing Library 和 Apple 的 StoreKit，讓你輕鬆實作及管理應用程式內購買與訂閱。只需幾分鐘即可完成整合，可免費試用。",
+      "url": "https://www.revenuecat.com/?utm_source=android_weekly&utm_medium=paid&utm_campaign=nov_2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin K2 編譯器新功能：為 Koin 帶來的細微改進",
+      "summary": "這篇短文探討近期公布的 K2 新功能，以及它們可能對 Koin 帶來的影響。",
+      "url": "https://blog.cloud-inject.io/kotlin-k2-compiler-and-koin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用例外處理控制流程",
+      "summary": "Ralf Wondratschek 示範 Kotlin 如何運用密封型別、when 陳述式和智慧轉型，簡潔地處理控制流程。",
+      "url": "https://ralf-wondratschek.com/blog/exceptions-for-control-flow",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sentry 與 Crashlytics：行動開發者比較指南",
+      "summary": "這份免費指南比較 Sentry 與 Crashlytics 的差異，幫你找出更符合行動應用程式當機回報需求的工具。",
+      "url": "https://sentry.io/resources/sentry-vs-crashlytics-mobile-developers-guide/?utm_source=androidweekly&utm_medium=paid-community&utm_campaign=crashlytics-fy24q4-vscrashlyticsguide&utm_content=newsletter-vscrashlyticsguide-download",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "進階與少見的 Modifier 能為 UI 做什麼？",
+      "summary": "Nirbhay Pherwani 探索 Jetpack Compose 中較進階或較少使用的 Modifier。",
+      "url": "https://proandroiddev.com/what-can-advanced-lesser-known-modifiers-do-for-your-ui-9c76855bced6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Baseline Profiles 提升 Android 應用程式效能",
+      "summary": "Jaewoong Eum 深入介紹如何運用 Baseline Profile 最佳化應用程式效能。",
+      "url": "https://proandroiddev.com/improve-your-android-app-performance-with-baseline-profiles-297f388082e6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KSP2 預覽：Kotlin K2 與獨立的原始碼產生器",
+      "summary": "Google 希望透過新的 KSP2 架構補足現有 KSP 實作的不足。本文詳述架構變更，以及這些變更對採用 KSP 的外掛程式有何影響。",
+      "url": "https://android-developers.googleblog.com/2023/12/ksp2-preview-kotlin-k2-standalone.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Firebase 中使用 Stripe 處理付款",
+      "summary": "Lukas Kuppers 以簡明指南示範如何在 Firebase 專案中使用 Run payments with Stripe 擴充功能。",
+      "url": "https://medium.com/firebase-developers/processing-payments-in-firebase-with-stripe-e90c816f02d0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我如何用突變測試提升測試案例的涵蓋程度",
+      "summary": "Aleksander Jaworski 示範突變測試如何修改正式程式碼的邏輯來驗證測試套件。若程式碼被改動後測試仍通過，就表示可能遺漏了測試案例。",
+      "url": "https://akjaw.com/using-mutation-testing-for-good-test-coverage/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中使用 AbsoluteAlignment",
+      "summary": "有些 Compose UI 元素需要維持固定的對齊方式。Donovan LaDuke 示範如何避免這些元素隨使用者設定改變對齊方向。",
+      "url": "https://dladukedev.com/articles/023_absolutealignment_compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines：暫停與阻塞的差異",
+      "summary": "協程是一種並行設計模式。Yves Kalume 探討暫停與阻塞的差異。",
+      "url": "https://yveskalume.dev/kotlin-coroutines-suspending-vs-blocking",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在行動裝置與電視應用程式之間共用 Composable",
+      "summary": "Joe Birch 延續電視應用程式的 Compose 系列，探討在電視與其他平台之間共用 Composable 的最佳做法。",
+      "url": "https://joebirch.co/android/sharing-composables-between-mobile-and-tv-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Compose Web",
+      "summary": "Compose for HTML 和 Compose for SKIA 提供的元件不同。Gustavo Fão Valvassori 探討如何設定其中幾個元件。",
+      "url": "https://touchlab.co/html-compose-components",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 打造更無障礙的圖表第 4 篇：畫面上的控制按鈕",
+      "summary": "Eevis Panula 在系列第 4 篇示範如何為 Jetpack Compose 圖表加入畫面上的控制按鈕，提升無障礙體驗。",
+      "url": "https://eevis.codes/blog/2023-12-09/more-accessible-graphs-with-jetpack-compose-part-4-on-screen-control-buttons/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。在這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposePreference",
+      "summary": "適用於 Jetpack Compose Material 3 的偏好設定實作。",
+      "url": "https://github.com/zhanghai/ComposePreference",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Ludi",
+      "summary": "Ludi 是以 Kotlin Multiplatform 開發的 Android 與桌面應用程式，可用來瀏覽與發掘新遊戲。",
+      "url": "https://github.com/mr3y-the-programmer/Ludi",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "虛擬機器成為 Android 的核心基礎元件",
+      "summary": "部分即將推出的 Android 14 裝置將支援 Android Virtualization Framework（AVF）。AVF 最早在搭載 Android 13 的 Pixel 裝置上推出，為開發特權應用程式的平台開發者提供新功能。",
+      "url": "https://android-developers.googleblog.com/2023/12/virtual-machines-as-core-android-primitive.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 上的 AI 新基礎",
+      "summary": "Google 發表 Gemini Nano，這是旗下專為裝置端任務打造、效率最高的模型。它能直接在行動裝置的晶片上執行，支援多種重要的應用情境。",
+      "url": "https://android-developers.googleblog.com/2023/12/a-new-foundation-for-ai-on-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "問卷調查：哪些應用程式架構問題讓 Kotlin 開發者頭痛？",
+      "summary": "填寫問卷，協助釐清 Kotlin 生態系的開發者目前面臨哪些應用程式架構難題。參加者有機會獲得哥本哈根 KotlinConf 2024 門票一張，共有兩個名額。",
+      "url": "https://share-eu1.hsforms.com/1RJ615oYMQQKdHDhjmuSBsA2b3ipg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用自訂形狀裁切 Composable",
+      "summary": "Jov Mit 示範如何依照自訂形狀裁切 Composable。",
+      "url": "https://www.youtube.com/watch?v=i_LhK1HbZjU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "iOS 與 Android 共用 UI 入門",
+      "summary": "Stevdza-San 介紹如何使用 Compose Multiplatform，在 Android 與 iOS 之間共用 UI 實作。",
+      "url": "https://www.youtube.com/watch?v=uv5rEvwVFYg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "必備的 Android Studio 外掛程式",
+      "summary": "Ilyas Ipek 在 Android Developer Tips 節目中分享幾款實用的 Android Studio 外掛程式。",
+      "url": "https://www.youtube.com/watch?v=2ZT_MtMNo8s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "mutableStateOf() 與 mutableIntStateOf()：認識自動裝箱",
+      "summary": "Philipp Lackner 介紹 Jetpack Compose 的新狀態函式，包括 mutableIntStateOf()、mutableFloatStateOf()、mutableDoubleStateOf() 和 mutableLongStateOf()。",
+      "url": "https://www.youtube.com/watch?v=r6qEIAmTBdY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "提升 Jetpack Compose 應用程式效能",
+      "summary": "Tomáš 示範如何透過效能量測、除錯與針對性的最佳化，提升 Jetpack Compose 應用程式效能。",
+      "url": "https://www.youtube.com/watch?v=Z96wfbID_Yc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase A/B Testing 中的頻率學派推論",
+      "summary": "了解頻率學派推論的運作方式，以及這種方法能為 A/B 測試帶來哪些好處。",
+      "url": "https://www.youtube.com/watch?v=a0aVOlw5210",
+      "sponsored": false
+    }
+  ]
+}

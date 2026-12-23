@@ -1,0 +1,175 @@
+{
+  "number": 217,
+  "date": "2016-08-07",
+  "href": "/issues/issue-217",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Crash Course on RxJava (Part 1)",
+      "summary": "Thomas Nield shares this multi-part article that's a crash course on RxJava. This will not make you an expert overnight, but it will definitely give you a jump start.",
+      "url": "http://www.andevcon.com/news/crash-course-on-rxjava-with-thomas-nield-part-1?utm_content=buffer4d157&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "IdlingResource, Dagger and JUnit rules",
+      "summary": "This articles demonstrates two IdlingResource examples: one for a thread pool and one for OkHttp.",
+      "url": "https://medium.com/@yair.kukielka/idlingresource-dagger-and-junit-rules-198e3ae791ff#.21d6pc7cb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating Highly Modular Android Apps",
+      "summary": "Ronaldo Pace introduces a Decorator pattern approach to building your Android UIs.",
+      "url": "https://medium.com/stories-from-eyeem/creating-highly-modular-android-apps-933271fbdb7d#.3dw7ky4yb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "New pipelines in our CI",
+      "summary": "Daniele Bonaldo takes a look at the new Jenkins Pipelines plugin & DSL for your continuous integration needs.",
+      "url": "https://www.novoda.com/blog/new-jenkins-pipelines/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "StateListAnimator",
+      "summary": "StateListAnimator was introduced in API 21 along with Material Design and is a really simple way to smoothly transition between visual states. In this series Mark Allison takes a look at how to use StateListAnimator to its full potential.",
+      "url": "https://blog.stylingandroid.com/statelistanimator/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Colors, Drawables, & Theme Attributes",
+      "summary": "Alex Lockwood takes a deep dive into the new, Theme-aware Resources#getColor(int, Theme) method.",
+      "url": "http://www.androiddesignpatterns.com/2016/08/contextcompat-getcolor-getdrawable.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Practical takeUntil Example",
+      "summary": "Niklas Baudy shares a practical example of how to use RxJava's takeUntil.",
+      "url": "https://medium.com/@niklas.baudy/rxjava-practial-takeuntil-example-bc9766918cad#.2uvr875bs",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why you should care about copyright",
+      "summary": "Jeroen Mols explains what copyright is and why it's so important. Further he also shows how to easily add/update copyright notices to your code base. As always, consult your lawyer for exact recommendations.",
+      "url": "http://jeroenmols.com/blog/2016/08/03/copyright/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Open Sourcing Test Butler, Reliable Android Testing",
+      "summary": "LinkedIn Engineering found that their tests had a major problem: the testing environment was unreliable, and tests failed intermittently. They created and open sourced Test Butler, a reliable Android testing tool.",
+      "url": "https://engineering.linkedin.com/blog/2016/08/introducing-and-open-sourcing-test-butler--reliable-android-test",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava: thread safety of the Operators and Subjects",
+      "summary": "Artem Zin shares some thoughts on thread safety in RxJava.",
+      "url": "https://artemzin.com/blog/rxjava-thread-safety-of-operators-and-subjects/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild: continuous integration & delivery made easy!",
+      "summary": "Buddybuild is a mobile continuous integration and deployment platform that takes minutes to set-up. Our SDK makes it super easy to get feedback and crash reports from users in real-time. Stop cobbling together and maintaining disparate build, deployment, crash reporting and feedback systems. Focus on what you do best: creating apps people love!",
+      "url": "https://buddybuild.com/?ref=androidweekly0717",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Get Your New Job Faster with Hired",
+      "summary": "Get 5+ Job Offers in 1 Week! Use Hired to get Android job offers from top companies.",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=faster&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer - Help us build an SDK",
+      "summary": "We at PSPDFKit care about great software. Our framework ships in many of the top-ranked apps on Google Play and we are also building our own app at pspdfkit.com/viewer. Do you know your way around Android, Java, Kotlin, JNI? Come join us in pushing the boundaries of what Android devices can do!",
+      "url": "https://pspdfkit.com/jobs/#section_android",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Yelp connects consumers with great local businesses. We’re looking for Android developers who love creating delightful, compelling experiences for millions of people and thrive in taking ownership of the product they work on. We're building new products and investing in our Android infrastructure.",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer at Citymapper",
+      "summary": "At Citymapper we’re reinventing how we navigate our cities. We’re a funded London startup with an app that has been Editor’s Choice and featured at Google I/O. But we’re not done yet. We’re looking for ambitious Android developers who are passionate about UI and interested in solving hard problems.",
+      "url": "https://citymapper.workable.com/jobs/170231",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kotlin-CleanArchitecture",
+      "summary": "This is a sample app that demonstrates how to architect an Android application using the Uncle Bob's clean architecture using Kotlin.",
+      "url": "https://github.com/djuarez/Kotlin-CleanArchitecture",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "test-butler",
+      "summary": "Reliable Android Testing, at your service.",
+      "url": "https://github.com/linkedin/test-butler",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "A Watch Face That Tells Time In Yoruba",
+      "summary": "Moyinoluwa Adeyemi a developer and co-organizer at a GDG had an aha moment: She looked at a clock and thought “What if it could tell the time in Yoruba?”. That question has lead to the development of an Android Watch Face that tells time in Yoruba language.",
+      "url": "http://woman.ng/2016/08/how-moyinoluwa-adeyemi-built-an-android-watch-face-that-tells-time-in-yoruba/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Robolectric: Robolectric 3.1.2 is released!",
+      "summary": "New version released with a couple bug fixes.",
+      "url": "http://robolectric.blogspot.com/2016/07/robolectric-312-is-released.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.2 Preview 7 Available",
+      "summary": "Google has released Android Studio 2.2 Preview 7 the Canary channel. This build contains a large number of bug fixes as we work to reach Android Studio 2.2 Beta.",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudio22preview7available",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Espresso View Hierarchy Visualizer",
+      "summary": "Tired of trying to find a view from Espresso's huge view hierarchy output? Paste it here to generate an interactive tree.",
+      "url": "http://chiuki.github.io/espresso/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "360AnDev 2016 Sildes and Videos",
+      "summary": "Slides and videos from 360AnDev 2016.",
+      "url": "https://github.com/AndroidStudyGroup/conferences/wiki/360AnDev2016",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "GDE Mark Allison dissects Constraint Layouts",
+      "summary": "Mark Allison chats with us about Constraint Layouts, what they are, why you need them, what to watch out for and how you can start using them in your application.",
+      "url": "http://fragmentedpodcast.com/episodes/050/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Unit Testing Tips + Living Without Robolectric",
+      "summary": "Huyen asks Danny Preussler, Android Craftsman for Groupon, about his tips on improving Unit Testing and how we can live a life without Roboelectric.",
+      "url": "https://www.youtube.com/watch?v=vOvfRtS5gPM&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

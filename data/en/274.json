@@ -1,0 +1,189 @@
+{
+  "number": 274,
+  "date": "2017-09-10",
+  "href": "/issues/issue-274",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Background Execution Limits on Android Oreo",
+      "summary": "In this article Joe Birch explains the changes in Android Oreo regarding running services in the background.",
+      "url": "https://medium.com/exploring-android/exploring-background-execution-limits-on-android-oreo-ab384762a66c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Time for non-Time Lords – Part 5",
+      "summary": "Mark Allison continues analyzing aspects of the JSR 310 date and time APIs, and this time looks into something that can cause many problems for developers: Timezones.",
+      "url": "https://blog.stylingandroid.com/time-for-non-time-lords-part-5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Source Code Diving",
+      "summary": "In this article Shikher Verma will deep dive through butterknifes code to explain the magic that butterknife does.",
+      "url": "http://shikherverma.com/blog/Source-Code-Diving",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modern Android development with Kotlin (September 2017) Part 1",
+      "summary": "A very comprehensive list by Mladen Rakonjac about modern Android development with Kotlin.",
+      "url": "https://proandroiddev.com/modern-android-development-with-kotlin-september-2017-part-1-f976483f7bd6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigator Paper launches global App Idea Challenge",
+      "summary": "The world’s leading premium office paper is celebrating 25 years of innovation with \"App to Paper Challenge\", a competition to find great app ideas that can promote the use of office paper. Go to the challenge website now and submit your ideas. Did we say there is a big price to win?",
+      "url": "https://navigator-app-challenge.com/?utm_source=newsletter&utm_medium=aw&utm_campaign=app_to_paper",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rewriting RxJava with Kotlin Coroutines?",
+      "summary": "Dávid Karnok, a maintainer of RxJava, takes a look at the viability of writing RxJava with Kotlin Coroutines.",
+      "url": "https://akarnokd.blogspot.hu/2017/09/rewriting-rxjava-with-kotlin-coroutines.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Optimize your Android apps for Chromebooks",
+      "summary": "As more Chromebooks are enabled with Google Play, now is a great time to optimize your Android app for Chromebooks to reach a larger audience.",
+      "url": "https://android-developers.googleblog.com/2017/09/optimize-your-android-apps-for.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Finding inter-procedural bugs with Infer static analyzer",
+      "summary": "What are the differences between Infer and other open source analysis tools like Findbugs, Error-prone, and Clang Static Analyzer? One of the main differences is inter-procedural bugs.",
+      "url": "https://code.facebook.com/posts/1537144479682247/finding-inter-procedural-bugs-at-scale-with-infer-static-analyzer/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Stop testing on emulators - Access Real Devices",
+      "summary": "Kobiton is a mobile device cloud that lets you test mobile, Web and hybrid apps on real Android devices. Test your way with manual and automation testing. Automatically generated activity logs help you track your progress. Supports Appium 1.6.4. Try it for free - no commitment required.",
+      "url": "http://www.kobiton.com/freetrial?utm_source=Android%20Weekly%20Newsletter&utm_medium=Newsletter&utm_campaign=Android%20Weekly%208.6%20Newsletter&utm_term=Emulators&utm_content=Stop%20using%20emulators",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Including Open Source Notices",
+      "summary": "As of version 11.2.0, Google Play services includes a set of tools designed to give developers a easier way to express the open source software notices of libraries used in their apps.",
+      "url": "https://developers.google.com/android/guides/opensource",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Dark side of Fragments",
+      "summary": "In this article, Mihaly Nagy explains why he thinks we shouldn’t use fragments anymore and demonstrates some alternatives.",
+      "url": "https://medium.com/@theneckmaster/the-dark-side-of-fragments-ca0f871b1199",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Downloadable Fonts: How does it work?",
+      "summary": "In this blog post Gonzalo Martin will discuss a new feature: DownloadableFonts. DownloadableFonts are a new Android Oreo feature and it helps you to shrink down your initial APK size.",
+      "url": "https://android.jlelse.eu/downloadable-fonts-how-does-it-work-904b9d03e5b6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring the Android EmojiCompat Library",
+      "summary": "Another article by Joe Birch where he dives into the Android EmojiCompat Library. You'll learn about the edge cases and when to use it.",
+      "url": "https://medium.com/exploring-android/exploring-the-android-emoji-compatibility-library-1b9f3bb724aa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Where to Unbind the Presenter",
+      "summary": "In this post by Kamil Seweryn explains the options when a presenter needs to update the UI. There is no definite answer to the question where to unbind the presenter - instead several options and their consequences are discussed.",
+      "url": "https://proandroiddev.com/where-to-unbind-the-presenter-e50ce343d4ce",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hide your crashes gracefully (and still report them)",
+      "summary": "In this post Fábio Carballo will describe how to handle crashes gracefully while still reporting them.",
+      "url": "https://medium.com/@fabiocarballo/hide-your-crashes-gracefully-and-still-report-them-9b1c85b25875",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The power of Kotlin extension functions",
+      "summary": "Adrian Bukros demonstrates the power of Kotlin extension functions in Android development.",
+      "url": "https://www.kotlindevelopment.com/kotlin-extension-functions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building a Google Assistant Controlled Android Things Device",
+      "summary": "In this article Clinton Teegarden describes how to build a Google Assistant controlled Android things device. He will leverage services like Firebase and API.AI to communicate between the the Assistant and the device.",
+      "url": "https://www.captechconsulting.com/blogs/building-a-google-assistant-controlled-android-things-device",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Things – Piezzo Transducer, PWM on the Rainbow Hat",
+      "summary": "This blog post will show you how to play the Pokemon theme tune using the PWM protocol through the peripheral buzzer. We’ll discuss the Raspberry Pi Rainbow hat and its Piezo Transducer which is a buzzer that we can make play sounds, notes or noises.",
+      "url": "http://blog.blundellapps.co.uk/tut-android-things-piezzo-transducer-pwm-on-the-rainbow-hat/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Post a job post to Android Weekly",
+      "summary": "Reach more than 58k Email subscribers and over 15k followers through our social media channels with your job offer in the Android development business.",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ObjectBox 1.0",
+      "summary": "ObjectBox 1.0 is a SQLite database replacement. It makes object persistence on mobile (and IoT) devices simple and fast.",
+      "url": "http://objectbox.io/objectbox-1-0/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shot",
+      "summary": "Gradle plugin developed to facilitate screenshot testing for Android.",
+      "url": "https://github.com/karumi/shot",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CustomizableCalendar",
+      "summary": "Customizing Calendars can be a PITA. This is why the guys at MOLO17 released their library. It's pretty dependency heavy (ButterKnife, RxJava2, Retrolambda) but the stack is modern and it's easy to use.",
+      "url": "https://github.com/MOLO17/CustomizableCalendar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SwipeBackLayout",
+      "summary": "SwipeBack is an android library that can finish a activity by using gesture.",
+      "url": "https://github.com/gongwen/SwipeBackLayout",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to Android Things",
+      "summary": "Dave Smith introduces the Android Things platform, the first version of Android supported by Google that enables developers to build their own production devices and maintain them at scale.",
+      "url": "https://www.youtube.com/watch?v=HxRv_w5DcxM&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Notification Updates in Android Oreo",
+      "summary": "Android Oreo introduces several key updates to notifications, including notification channels and notification badges.",
+      "url": "https://www.youtube.com/watch?v=zGIw4MIJn5o&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Enroll in Google Play App Signing to Secure Your App Keys",
+      "summary": "Google now offers an app signing service on Google Play that can help you if you lose or compromise your key",
+      "url": "https://www.youtube.com/watch?v=PuaYhnGmeEk&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

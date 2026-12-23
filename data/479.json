@@ -1,0 +1,217 @@
+{
+  "number": 479,
+  "date": "2021-08-15",
+  "href": "/issues/issue-479",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 偵測 Instagram 式手勢",
+      "summary": "Thomas Pucci 用 Compose UI 重現 Instagram 限時動態畫面及其手勢操作。",
+      "url": "https://blog.bam.tech/developer-news/detect-instagram-like-gestures-with-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中，對應的寫法是什麼？",
+      "summary": "Vinay Gaba 開發的工具，可查詢 XML 屬性與 Views 在 Jetpack Compose 中的對應寫法。",
+      "url": "https://jetpackcompose.app/What-is-the-equivalent-of--in-Jetpack-Compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android Views 中安全延遲執行：從 Handler 改用 Coroutines",
+      "summary": "Julien Salvi 示範如何用 Coroutines 與 Lifecycle 函式庫取代 Handler().postDelay()，在指定時間過後安全地觸發動作。",
+      "url": "https://juliensalvi.medium.com/safe-delay-in-android-views-goodbye-handlers-hello-coroutines-cd47f53f0fbf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 位 Android 開發者",
+      "summary": "刊登贊助文章或職缺，觸及全球數千位 Android 開發者。",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 為 BottomSheet 內容加上動畫",
+      "summary": "Yahor Urbanovich 示範如何在 Compose UI 中實作具備動畫效果、可互動的底部面板。",
+      "url": "https://proandroiddev.com/how-to-animate-bottomsheet-content-using-jetpack-compose-3eab972b3bdc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Workflow 支援 Jetpack Compose",
+      "summary": "深入剖析如何讓 Square Workflow 支援 @Composable。",
+      "url": "https://developer.squareup.com/blog/jetpack-compose-support-in-workflow/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 應用程式的模組化與導覽",
+      "summary": "Júlio Cesar Bueno Cotta 介紹 Android 應用程式模組化時常見的問題，以及他為此開發的導覽函式庫。",
+      "url": "https://medium.com/vptech/android-app-modularization-and-navigation-d09a30d46ddf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Dagger 遷移至 Hilt：逐步指南",
+      "summary": "Trinh Le 說明如何分階段將專案從 Dagger 遷移至 Hilt。",
+      "url": "https://trinhlbk1991.medium.com/migrate-from-dagger-to-hilt-a-step-by-step-guide-ac249d0eac07",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2021 年 Android 快照測試入門",
+      "summary": "善用快照測試，就能確認應用程式在各種規格下的外觀都符合預期。Sergio Sastre Florez 說明如何實作這類測試。",
+      "url": "https://sergiosastre.hashnode.dev/an-introduction-to-snapshot-testing-on-android-in-2021",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Activity Recognition API 教學",
+      "summary": "Andrej Vukelic 帶你建立使用 Activity Recognition API 的健身應用程式，學習如何在 Android 應用程式中追蹤使用者的活動。",
+      "url": "https://www.raywenderlich.com/24859773-activity-recognition-api-tutorial-for-android-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的文字陰影",
+      "summary": "Sam Edwards 分享在 Compose UI 中重現 TextView 文字陰影效果的過程。",
+      "url": "https://handstandsam.com/2021/08/09/jetpack-compose-text-shadows/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 按鈕背後的設計",
+      "summary": "本文從看似簡單的 Button 元件出發，回顧 API 如何歷經多次設計調整，兼顧易用性與彈性。",
+      "url": "https://medium.com/androiddevelopers/pushing-the-right-buttons-in-jetpack-compose-124cb4b17197",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "加入 GoDaddy，開發簡單易用的行動工具，協助小型企業主銷售商品、拓展業務，也為自己的職涯開拓機會。歡迎主動積極、技術扎實的 Android 開發者加入。點選連結認識 #GoDaddyLife。",
+      "url": "https://boards.greenhouse.io/godaddy/jobs/4548805003?gh_src=89361a263us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "加入行動基礎技術團隊，使用 Compose、AndroidX、Kotlin、Jetpack 等最新技術，從零打造全新的 Android 架構！",
+      "url": "https://grnh.se/4288ea2f2us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Quantitizer",
+      "summary": "適用於 Android 專案、帶有動畫效果的數量增減元件。",
+      "url": "https://github.com/kojofosu/Quantitizer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ruler",
+      "summary": "Ruler 是用於分析 Android 應用程式大小的 Gradle 外掛程式。",
+      "url": "https://github.com/spotify/ruler",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "link-router",
+      "summary": "這個函式庫提供多模組應用程式的路由基礎架構，可處理深層連結、Activity 與 Fragment，讓功能模組無須明確依賴其他功能模組。",
+      "url": "https://github.com/veepee-oss/link-router",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "chesso",
+      "summary": "Chesso 是用 Jetpack Compose 打造、具備動畫效果的西洋棋應用程式，適合初學者與中階棋手學習棋藝。",
+      "url": "https://github.com/zsoltk/chesso",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "moko-kswift",
+      "summary": "KSwift 是 Gradle 外掛程式，可為 Kotlin/Native 框架產生方便 Swift 使用的 API。",
+      "url": "https://github.com/icerockdev/moko-kswift",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "McCompose",
+      "summary": "使用 Jetpack Compose 打造的範例應用程式。",
+      "url": "https://github.com/hitanshu-dhawan/McCompose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "與智慧手錶使用者分享 Tiles",
+      "summary": "Google 宣布開發者現可與智慧手錶使用者分享 Tiles。下載最新版 Jetpack Tiles API Alpha，即可開始建立自訂 Tile。",
+      "url": "https://android-developers.googleblog.com/2021/08/sharing-tiles-with-your-smartwatch-users.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 12 Beta 4 與平台穩定性",
+      "summary": "Google 已推出 Android 12 的第 4 個 Beta 版，正式發布前的工作進入最後階段。",
+      "url": "https://android-developers.googleblog.com/2021/08/android-12-beta-4-and-platform-stability.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "參加 Android Study Jams，學習開發優質 Android 應用程式",
+      "summary": "參加 Android Study Jam，與社群中的開發者一起精進技能！",
+      "url": "https://android-developers.googleblog.com/2021/08/join-north-america-android-study-jams-to-learn-more-about-developing-quality-Android-apps.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.5.30-RC",
+      "summary": "1.5.30 即將正式發布，Jetbrains 現已推出候選版本。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/08/kotlin-1-5-30-rc-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Talking Kotlin：Kotlin 10 週年特輯",
+      "summary": "本集慶祝 Kotlin 10 週年，邀請 6 位來賓分享各自與 Kotlin 結緣的歷程。",
+      "url": "https://www.youtube.com/watch?v=6LtHSU_biUw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 的 Jetpack Compose 1.0 發布，對你有什麼影響？",
+      "summary": "Nate Ebel 探討 Jetpack Compose 發布對開發者及其專案的意義，並分享過去幾個月在正式產品中使用 Compose 的心得。",
+      "url": "https://www.youtube.com/watch?v=VAlxODQUo2Q",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 12 的隱私權功能",
+      "summary": "Chet、Romain 和 Tor 邀請 Sara N Marandi、Fred Chung 與 Erik Wolsheimer，聊 Android 12 的隱私權新功能，包括隱私權資訊主頁，以及相機與麥克風的使用中指示器。",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-172-privacy-features-in-android-12",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 的未來",
+      "summary": "Kotlin 未來 10 年將如何發展？跟著 Roman Elizarov 展望未來，看看影片彙整的各方觀點。",
+      "url": "https://www.youtube.com/watch?v=maTL7Whco70",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Ash Davies 聊「一切都是 API」",
+      "summary": "Ash Davies 說明如何把寫下的每一段程式碼都視為 API，藉此打造用途更廣、更容易擴充的應用程式。",
+      "url": "https://www.youtube.com/watch?v=f82xgVyx37A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "跟著 Mohit Sarveiya 實作 Kotlin StateFlow 與 SharedFlow",
+      "summary": "Mohit Sarveiya 深入介紹 SharedFlow 與 StateFlow 的 API。",
+      "url": "https://www.youtube.com/watch?v=SA0Ti3_GlyQ",
+      "sponsored": false
+    }
+  ]
+}

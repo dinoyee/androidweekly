@@ -1,0 +1,231 @@
+{
+  "number": 710,
+  "date": "2026-01-18",
+  "href": "/issues/issue-710",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "想用 React Native 開發 App 嗎？",
+      "summary": "這份寫給 Android 開發者的 React Native 指南，帶你從 XML 與 Activities 的思維轉向元件、Hooks 與狀態管理。如果你熟悉 View 或 Jetpack Compose，尤其值得一讀。閱讀完整指南。",
+      "url": "https://fandf.co/49cCAl0",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin 相依性注入的最精簡設定（KMP）",
+      "summary": "Tezov 介紹適用於 Kotlin Multiplatform 專案的精簡 Koin 設定方式。",
+      "url": "https://itnext.io/dependency-injection-with-koin-the-minimal-setup-kmp-d696ae2db09f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Hot Reload 1.0 的開發歷程",
+      "summary": "Sebastian Sellmair 與 Azat Abdullin 介紹穩定版 Compose Hot Reload 1.0，讓 Compose Multiplatform 無須設定就能動態更新 UI。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/01/the-journey-to-compose-hot-reload-1-0-0/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Android Studio 裡最強大的 AI 👊",
+      "summary": "寫程式快 10 倍。告訴 Firebender 你要建立什麼畫面、推出什麼功能，或修正哪個錯誤，就能看它幫你完成。Tinder、Adobe、Instacart 等公司的頂尖 Android 團隊都已實戰驗證。",
+      "url": "https://firebender.com",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NavEntryScope 補上 Android Hilt 缺少的作用域",
+      "summary": "Luca 介紹 NavEntryScope，說明如何補足 Hilt 的作用域，讓每個導覽項目各自管理共用的相依物件。",
+      "url": "https://engineering.mercari.com/en/blog/entry/20260108-naventryscope-the-missing-scope-in-android-hilt/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 打造 AI 代理，第 4 篇：委派與子代理",
+      "summary": "Bruno Lannoo 示範如何透過委派與子代理，在 Kotlin 中建立可擴充的 AI 代理架構。",
+      "url": "https://blog.jetbrains.com/ai/2026/01/building-ai-agents-in-kotlin-part-4-delegation-and-sub-agents/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "更新 Kotlin 專案以支援 Android Gradle Plugin 9.0",
+      "summary": "Márton Braun 說明開發者必須做哪些調整，才能讓 Android 專案與 Android Gradle Plugin 9 相容。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/01/update-your-projects-for-agp9/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose Multiplatform 加入觸覺回饋的最簡單方法",
+      "summary": "Suhyeon Kim 介紹一款宣告式觸覺回饋函式庫，讓開發者輕鬆在 Compose Multiplatform 實作跨平台觸覺互動。",
+      "url": "https://proandroiddev.com/the-easiest-way-to-add-haptic-feedback-in-compose-multiplatform-31fc4cb85ea2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "in、out、reified：Kotlin 泛型實用指南",
+      "summary": "Anshul Vyas 舉例說明如何運用 Kotlin 泛型的 in、out 與 reified，寫出更安全、更有彈性，又能維持型別安全的程式碼。",
+      "url": "https://proandroiddev.com/in-out-reified-a-practical-guide-to-kotlin-generics-2beb6b9eb67a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "跳脫平面列表，用 Compose 打造更具表現力的 Material 3 列表",
+      "summary": "Nav Singh 介紹 Material3 ListItem 的更新，包括分段樣式、內建的選取與點擊行為，以及更豐富的高度、形狀與動態效果。",
+      "url": "https://proandroiddev.com/beyond-flat-lists-build-expressive-material-3-lists-in-compose-65e6f8f355fb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "強化 Android Studio 的 AI 功能",
+      "summary": "Angélica Oliveira 與 Aline Ayres 說明如何為 Android Studio 的 AI 設定 MCP 伺服器、替代模型與提示詞庫，改善開發流程。",
+      "url": "https://medium.com/google-developer-experts/supercharging-android-studio-ai-e59e609a84dd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines 的取消與例外處理",
+      "summary": "Vasya Drobushkov 釐清 Kotlin 協程的取消機制與例外處理，並建議優先使用安全的回傳型別來取代例外。",
+      "url": "https://krossovochkin.com/posts/2026_01_11_kotlin_coroutines_cancellation_and_exception_handling/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "減少 Jetpack Compose 中不必要的重組",
+      "summary": "Victor Brandalise 分享實用技巧，幫你減少 Jetpack Compose 中不必要的重組，提升效能。",
+      "url": "https://victorbrandalise.com/reducing-unnecessary-recompositions-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose 的自訂文字繪製",
+      "summary": "Segun Famisa 示範如何搭配 TextMeasurer 與 Canvas，在 Compose 中更精細地控制文字繪製。",
+      "url": "https://segunfamisa.com/posts/exploring-custom-text-rendering-in-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 打造響應式分頁列",
+      "summary": "Joe Birch 示範如何讓 Compose 的 TabRow 根據可用空間調整版面配置。",
+      "url": "https://joebirch.co/android/building-a-responsive-tab-row-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不只縮放字型：用 Compose 打造大型內容檢視器",
+      "summary": "Eevis Panula 示範 Compose 版面如何在調整文字大小之外，也調整內容結構，提升無障礙體驗。",
+      "url": "https://eevis.codes/blog/2026-01-17/beyond-font-scaling-large-content-viewer-with-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣與 Android 開發相關的服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "flinger",
+      "summary": "為 Jetpack Compose 自訂慣性捲動的物理效果。透過 9+ 組預設、吸附行為與自適應物理效果，全面掌控 LazyColumn、LazyRow、Pagers 等元件的捲動慣性。",
+      "url": "https://github.com/iamjosephmj/flinger",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Mozart",
+      "summary": "Mozart 是一款讓你用 Jetpack Compose 建立 Android 動態桌布的函式庫。",
+      "url": "https://github.com/creativedrewy/Mozart",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "jindong",
+      "summary": "適用於 Compose Multiplatform 的宣告式觸覺回饋函式庫。",
+      "url": "https://github.com/compose-jindong/jindong",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform 新動態：Navigation 3、穩定版 Compose Hot Reload 等更新",
+      "summary": "Elvira Mustafina 介紹 Compose Multiplatform 1.10.0 在所有支援平台上的效能、API 與穩定性改進。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/01/compose-multiplatform-1-10-0/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Gradle plugin 9.0.0（2026 年 1 月）",
+      "summary": "Android Gradle plugin 9.0 是重大版本更新，包含 API 與行為變更。",
+      "url": "https://developer.android.com/build/releases/agp-9-0-0-release-notes",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Otter 3 Feature Drop 提供更彈性的 LLM 選擇並強化 Agent Mode",
+      "summary": "Google 在 Android Studio 提供更彈性的 LLM 選擇，並強化 Agent Mode，以支援複雜的多步驟開發流程。",
+      "url": "https://android-developers.googleblog.com/2026/01/llm-flexibility-agent-mode-improvements.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio Otter 有哪些新功能？",
+      "summary": "探索 Android Studio Otter Feature Drops 1、2、3 的新功能與更新。",
+      "url": "https://www.youtube.com/watch?v=WQhiA25aExI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "XR：虛擬世界近在眼前",
+      "summary": "主持人 Tor、Chet 與 Romain 邀請 Diego Perez（Android Studio）和 Patrick Fuentes（開發者關係）一起探索 Android XR 的新領域。",
+      "url": "https://www.youtube.com/watch?v=1TYeFGufawk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何選對 CoroutineScope",
+      "summary": "我們知道應避免使用 GlobalScope。Dave Leeds 探討該選用哪個 CoroutineScope 來取代它。",
+      "url": "https://www.youtube.com/watch?v=fngzEKzTVfc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從 Vibe coding 到軟體工程：Fragmented 的轉型",
+      "summary": "Fragmented 換了方向，也迎來新的共同主持人。Kaushik 說明節目為何從 Android 轉向 AI 開發，並介紹新搭檔 Iury Souza。",
+      "url": "https://fragmentedpodcast.com/episodes/300/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Nav2 還是 Nav3？2026 年正式上線的 Android App 該選哪個函式庫？",
+      "summary": "Philipp Lackner 討論 2026 年初用 Jetpack Compose 開發正式上線的 Android App 時，建議選用哪個導覽函式庫。",
+      "url": "https://www.youtube.com/watch?v=R4sTHK2QoWw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Android Studio 設定 MCP 伺服器與自訂模型",
+      "summary": "Angélica Oliveira 與 Aline Ayres 示範如何透過 MCP 伺服器、外部模型與自訂提示詞庫，強化 Android Studio 的 AI 功能。",
+      "url": "https://www.youtube.com/watch?v=W9d06eRyNU8",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "從前，有個 Podcast",
+      "summary": "Chet Haase 講述一個「虛構」的 Podcast 起源故事，回顧創作計畫在最初的熱情遇上現實後，會如何改變。",
+      "url": "https://chethaase.medium.com/once-upon-a-time-there-was-a-podcast-5851ebd6a063",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "做出好用的工具",
+      "summary": "Paul Samuels 分享持續改良開發工具的心得，包括如何減少使用上的阻礙、提升易用性，並讓更多人參與貢獻，改善開發者體驗。",
+      "url": "https://paul-samuels.com/blog/2026/01/15/make-nice-tools/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "3 分鐘 Android 開發者問卷",
+      "summary": "JetBrains 邀請 Android 開發者花 3 分鐘分享對跨平台開發的看法，包括用 Kotlin 共用程式碼。你聽過哪些做法、對它們有何看法，又有哪些因素影響你是否採用？認真作答者可參加抽獎，有機會獲得 $50 Amazon 禮品卡或 6 個月的 JetBrains All Products Pack 訂閱。",
+      "url": "https://surveys.jetbrains.com/s3/8723a6b7c448",
+      "sponsored": false
+    }
+  ]
+}

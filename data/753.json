@@ -1,0 +1,189 @@
+{
+  "number": 753,
+  "date": "2026-11-15",
+  "href": "/issues/issue-753",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用除錯：不抽樣，掌握完整脈絡",
+      "summary": "行動應用除錯常遇到網路時斷時續、使用者在新手引導途中離開，或從未測試過的裝置出現罕見狀況。bitdrift 不抽樣，即時擷取 100% 的資料，讓工程師與 AI 代理立即查詢。試用 bitdrift，掌握行動應用在實際使用時的狀況。",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓螢幕閱讀器讀出賽道提示板：Compose Multiplatform 無障礙設計",
+      "summary": "KMP Bits 探討如何透過語意與標籤，讓 TalkBack 與 VoiceOver 的使用者也能操作 Compose Multiplatform 介面。",
+      "url": "https://medium.com/@kmpbits/pit-board-reading-accessibility-in-compose-multiplatform-kmp-bits-4be2c9bffe4c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "SmileID 如何用 CameraX 讓身分驗證支援 18,000+ 種 Android 裝置",
+      "summary": "Donovan McMurray 說明 SmileID 如何運用 CameraX，將身分驗證擴展到 18,000+ 種 Android 裝置。",
+      "url": "https://developer.android.com/blog/posts/smileid-camerax-android-identity-verification",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jev 整理 Kotlin 程式碼的變異測試報告",
+      "summary": "Leonidas Partsas 說明如何用 Jev 分類檢視 Kotlin 專案的 PIT 變異測試報告，排定處理順序。",
+      "url": "https://le0nidas.gr/2026/11/08/clear-your-kotlins-code-mutation-report-using-jev",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將實際運作的 Android 應用程式遷移到 Kotlin Multiplatform 3/4：共享 UI，保留測試防護網",
+      "summary": "Daniel Voko 說明如何透過 Kotlin Multiplatform 跨平台共享 Compose UI，同時讓 Roborazzi 螢幕截圖測試持續運作。",
+      "url": "https://proandroiddev.com/migrating-a-real-android-app-to-kotlin-multiplatform-3-4-sharing-the-ui-without-losing-safety-net-f74a6bf408ae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose 打造可靠的文字編輯功能：TextFieldState、TextFieldBuffer 與 Compose 1.12 樣式設定",
+      "summary": "Arda Kazancı 說明 Compose 文字欄位為何改用 TextFieldState，以及如何組織文字欄位的狀態。",
+      "url": "https://ardakazanci.com/posts/building-reliable-text-editing-in-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "時間花在重新計算，而非重組：點一下 Compose 付費牆要多久？",
+      "summary": "Jaewoong Eum 探討為何在 Compose 付費牆上點一下就要耗費數百毫秒。",
+      "url": "https://www.revenuecat.com/blog/engineering/android-paywall-improve",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Morph Text 如何讓一個詞融成下一個詞",
+      "summary": "Juan Silva 說明如何運用模糊效果與閾值色彩矩陣，將 Gooey 文字變形效果移植到 Compose。",
+      "url": "https://dev.to/lightscout/how-morph-text-dissolves-one-word-into-the-next-47cl",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android UI 執行緒與 RenderThread：繪製一幀畫面時發生了什麼事？",
+      "summary": "Ravi Rawal 說明 UI 執行緒與 RenderThread 如何分攤每一幀的繪製工作，以及畫面為何仍可能卡頓。",
+      "url": "https://ravirawal13.medium.com/android-ui-thread-vs-renderthread-3f54bb74340f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Navigation 3 的型別安全深層連結：UriDeepLinkMatcher、DeepLinkSerializer 與合成返回堆疊",
+      "summary": "Arda Kazancı 說明如何在 Navigation 3 中搭配比對器、自訂序列化器與合成返回堆疊，實作型別安全的深層連結。",
+      "url": "https://ardakazanci.com/posts/type-safe-deep-links-jetpack-navigation-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "初探 Compose Runtime 架構",
+      "summary": "Wolfram Rittmeyer 概述 Compose Runtime 的整體架構，從組合、重組一路談到快照系統。",
+      "url": "https://www.grokkingandroid.com/a-rough-first-sketch-of-the-compose-runtime/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "告別手動填寫 Google Play 資料安全性表單",
+      "summary": "Wajahat Karim 說明一項開源 AI 代理技能如何自動產生 Google Play 資料安全性表單所需的 CSV 檔案。",
+      "url": "https://www.wajahatkarim.com/2026/11/stop-filling-play-data-safety-manually",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "IntelliJ 與 Android Studio 將停止支援 Swift，KMP 開發者該在哪裡寫 iOS 程式碼？",
+      "summary": "Chetan Gupta 探討 IntelliJ 停止支援 Swift 編輯後，Kotlin Multiplatform 開發者可以在哪裡撰寫 iOS 程式碼。",
+      "url": "https://chetan-garg36.medium.com/intellij-and-android-studio-are-dropping-swift-where-do-kmp-devs-write-their-ios-code-now-3f5a54cf8288?sk=3ec3e31797f47402d8f3ddddc218b951",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 data class 與 class 比較：equals、copy、componentN 與位元組碼",
+      "summary": "Mayank Kumar 說明 Kotlin 的 data class 如何產生 equals、copy 與 componentN，以及這些方法在哪些情況下會出問題。",
+      "url": "https://imayankkumar.com/blog/kotlin-data-class/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 1.13 與 Android 圖形功能：MeshGradientPainter、MorphPolygonShape、漸進式模糊與 RuntimeColorFilter",
+      "summary": "Arda Kazancı 探討 Compose 1.13 的圖形功能，包括網格漸層、形狀變形、漸進式模糊與廣色域。",
+      "url": "https://ardakazanci.com/posts/new-graphics-features-in-jetpack-compose-and-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 17 新標準：為何記憶體預算已成為必要考量",
+      "summary": "Santiago Mattiauda 說明 Android 17 為個別應用程式設定的記憶體上限、系統如何終止超額的應用程式，以及如何偵測超額情況。",
+      "url": "https://medium.com/@santimattius/the-new-android-17-standard-why-memory-budgeting-is-no-longer-optional-9e6601410581",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向全球超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Play Data Safety",
+      "summary": "這項 Claude Code 與 Gemini CLI 技能會根據應用程式的實際程式碼，填寫 Google Play 資料安全性表單。",
+      "url": "https://github.com/wajahatkarim3/play-data-safety-skill",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "phonedriver",
+      "summary": "以 Rust 開發的 MCP 伺服器與 CLI，讓 Claude Code 等 AI 代理操控 Android 與 iOS 手機。",
+      "url": "https://github.com/hridaya423/phonedriver",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-hilt-extension",
+      "summary": "這個 Hilt 擴充套件可透過 Perfetto 追蹤 Hilt 建立與注入物件的過程，並提供協同程式輔助工具。",
+      "url": "https://github.com/santimattius/android-hilt-extension",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓玩家順暢登入：Unity 專用的開源 Sign in with Google 外掛程式",
+      "summary": "Google 發布 Unity 專用的開源 Sign in with Google 外掛程式，相容於 Unity 6.5 與 Credential Manager。",
+      "url": "https://developer.android.com/blog/posts/open-source-google-sign-in-unity",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "#106：我們還需要 Android Studio 嗎？",
+      "summary": "The Developers' Bakery 的主持人討論，在 AI 程式設計代理興起之際，Android 開發者是否仍需要 Android Studio。",
+      "url": "https://thebakery.dev/106/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AI 代理開發入門：全新課程與上市優惠",
+      "summary": "Philipp Lackner 介紹他的 AI 代理開發入門新課程，並推出早鳥優惠。",
+      "url": "https://www.youtube.com/watch?v=PtD7mQoIT5w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android AppFunctions：讓 AI 代理使用你的應用程式功能",
+      "summary": "Nav Singh 示範 Android 應用程式如何透過 AppFunctions 開放功能供 AI 代理使用。",
+      "url": "https://youtu.be/VjJtFcsesuQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Koin 與 Kotlin 編譯器",
+      "summary": "Arnaud Giuliani 說明 Koin 如何移至 Kotlin 編譯器，以提供編譯期安全檢查、更安全的 DSL，並支援相依性注入（DI）遷移。",
+      "url": "https://www.youtube.com/watch?v=Qjl50Y4L0DY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Google AI Studio 用 Firebase AI Logic 與 App Check 打造安全的 Android AI 應用程式",
+      "summary": "Firebase 的 Rosário 示範 Google AI Studio 如何自動將 Firebase AI Logic 與 App Check 整合至 Android 應用程式。",
+      "url": "https://www.youtube.com/watch?v=ms3vRyTM8w0",
+      "sponsored": false
+    }
+  ]
+}

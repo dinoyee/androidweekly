@@ -1,0 +1,252 @@
+{
+  "number": 457,
+  "date": "2021-03-14",
+  "href": "/issues/issue-457",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 初體驗與學習資源",
+      "summary": "Márton Braun 分享現階段使用 Compose 的第一印象，並推薦幾個值得深入學習的資源。",
+      "url": "https://dev.to/zsmb13/jetpack-compose-first-impressions-and-learning-resources-3ghp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose API 設計準則",
+      "summary": "Compose 團隊公開了設計 Compose API 時一直努力遵循的內部準則。",
+      "url": "https://github.com/androidx/androidx/blob/androidx-main/compose/docs/compose-api-guidelines.md",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "刊登贊助文章，觸及超過 66k 位 Android 開發者",
+      "summary": "在 Android 開發週報刊登贊助文章或職缺，觸及全球超過 66k 位 Android 開發者。",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Firebase 測量 Realtime Database 效能",
+      "summary": "使用者實際操作 Realtime Database 時，速度有多快？Sam Stern 示範如何用 Firebase Performance Monitoring 測量。",
+      "url": "https://firebase.googleblog.com/2021/03/rtdb-performance-monitoring.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Java 到 Kotlin，再回到 Java：從 Java 呼叫 Kotlin",
+      "summary": "Enrique López-Mañas 在系列第 2 篇繼續探討從 Java 呼叫 Kotlin 時應注意的細節。",
+      "url": "https://medium.com/google-developer-experts/from-java-to-kotlin-and-back-ii-calling-kotlin-from-java-3bdf72da6e52",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Biometric API",
+      "summary": "透過實作可安全儲存訊息的應用程式，學習如何使用 Android Biometric API 加入生物辨識驗證。",
+      "url": "https://www.raywenderlich.com/18782293-android-biometric-api-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 打造隨捲動淡入的 TopBar",
+      "summary": "快速了解如何建立自訂 TopBar，依據 ScrollState 參照中的數值產生淡入效果。",
+      "url": "https://compose.academy/blog/building_a_scroll-to-fade_topbar",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "改善 ViewModel 與 Composable 之間的狀態處理",
+      "summary": "Igor Escodro 說明在 ViewModel 和 Jetpack Compose 中使用 StateFlow 時容易遇到的問題。",
+      "url": "https://proandroiddev.com/better-handling-states-between-viewmodel-and-composable-7ca14af379cb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines 與 Flow 的命名誤區、錯誤與誤解",
+      "summary": "Nick Skelton 觀察到使用 Coroutines 和 Flow 時經常出現一些反模式，並說明如何辨識及重構其中最常見的四種。",
+      "url": "https://medium.com/google-developer-experts/misnomers-mistakes-and-misunderstandings-to-watch-for-when-learning-kotlin-coroutines-and-flow-2744186be3e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 sealed interface",
+      "summary": "Jorge Castillo 簡介 Kotlin 1.5 即將加入的 sealed interface。",
+      "url": "https://jorgecastillo.dev/sealed-interfaces-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "釋放系統資源，加快 Gradle 建置",
+      "summary": "電腦上的 Gradle 建置異常緩慢嗎？Nate Ebel 分享找出原因的技巧。",
+      "url": "https://goobar.io/free-up-system-resources-for-faster-gradle-builds/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger2 雖難，也有簡單的用法",
+      "summary": "本文逐步拆解 Dagger 2，介紹更容易上手的使用方式。",
+      "url": "https://www.funkymuse.dev/2021/03/dagger2-is-hard-but-it-can-be-easy-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RenderEffect 製作模糊效果",
+      "summary": "Mark Allison 探討 Android 12 新增的 RenderEffect API。它功能強大、用法簡潔，效能也很出色。",
+      "url": "https://blog.stylingandroid.com/rendereffect-blur/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中記住狀態",
+      "summary": "Patxi Bocos 探討 Jetpack Compose 如何處理狀態。",
+      "url": "https://patxi.medium.com/remembering-the-state-in-jetpack-compose-e97928ecff68",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 Lambda 與方法參照",
+      "summary": "Gurgen Gevondov 分析在 Kotlin 中使用 Lambda 與方法參照時的細微差異。",
+      "url": "https://proandroiddev.com/kotlin-lambda-vs-method-reference-fdbd175f6845",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Pay API for Android",
+      "summary": "這篇 Kotlin 教學帶你用更簡單的方式整合 Google Pay。",
+      "url": "https://developers.google.com/pay/api/android/guides/tutorial?linkId=98806031",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "簡化 Composable 之間的導覽",
+      "summary": "想輕鬆在兩個 Composable 之間切換嗎？Gabor Varadi 透過 Simple-Stack 與 Compose 的整合實現這項功能。",
+      "url": "https://medium.com/nerd-for-tech/simplified-navigation-between-composables-of-jetpack-compose-using-simple-stack-9a796a909128",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "為讀者設計易讀的文字",
+      "summary": "探討視覺敏銳度、文字辨識度與字級背後的科學。",
+      "url": "https://material.io/blog/designing-text-visual-acuity-research",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "用轉場動畫讓應用程式更生動",
+      "summary": "Denis Crăciunescu 說明如何運用 Material Motion 轉場動畫引導使用者，讓應用程式更生動。",
+      "url": "https://proandroiddev.com/bring-your-application-to-life-6635e85cf601",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Compose Preview 的 UX 設計歷程",
+      "summary": "Android Developer UX 團隊的 Preethi Srinivas 和 Paris Hsu 帶你走進團隊，回顧他們至今為 Compose 設計 Preview 的歷程與做法。",
+      "url": "https://medium.com/androiddevelopers/a-ux-journey-of-compose-preview-3c95e1f0a8bf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "你將參與開發 Android 應用程式，為 GoPro 攝影機、媒體與雲端內容打造媒體管理、編輯及敘事功能，讓使用者能記錄、重溫並分享自己的經歷與熱愛的事物。",
+      "url": "https://grnh.se/e5a105501us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師（Kotlin）",
+      "summary": "在 onX，我們每天帶著對戶外活動的熱愛投入工作，目標是喚起每個人心中的冒險精神。你將運用最新的 Android 與圖資技術，開發一系列領先業界、供數百萬名探險者在鋪裝道路以外使用的 GPS 應用程式。",
+      "url": "https://onxmaps.hrmdirect.com/employment/job-opening.php?req=1513412",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "你將負責開發我們的原生 Android 應用程式。團隊規模小、合作緊密，成員來自不同領域，你不必淹沒在大公司的工程師人海裡，而能直接參與塑造產品與團隊文化。",
+      "url": "https://www.notion.so/crowdcast/Senior-Android-Engineer-5c2494d0ec904f1499a2cd7f0a0d94d3",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "原生行動應用程式開發者",
+      "summary": "FIXD 團隊正在尋找擅長原生行動開發的人才。你將在核心產品開發中扮演重要角色，打造顧客喜愛的使用體驗。",
+      "url": "https://angel.co/company/fixd-automotive/jobs/1213641-mobile-developer-native",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Doctor On Demand 希望透過有同理心的照護與創新，改善全球健康。我們相信，每個人的健康需求都不同，照護也遠不止於治療疾病。",
+      "url": "https://us59.dayforcehcm.com/CandidatePortal/en-US/doctorondemand/Posting/View/187",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Perry Street Software 旗下有兩款全球規模數一數二的男同志與酷兒社交約會應用程式。我們正在招募熟悉設計與架構模式、Android SDK、Kotlin 和 RxJava，並對易用性與產品有敏銳觀察力的 Android 開發者。",
+      "url": "https://smrtr.io/54R5k",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SegmentedProgressBar",
+      "summary": "類似 Instagram 的分段式進度列。",
+      "url": "https://github.com/TOrnelas/SegmentedProgressBar",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ktfmt-gradle",
+      "summary": "在建置流程中套用 ktfmt、重新格式化 Kotlin 原始碼的 Gradle 外掛程式。",
+      "url": "https://github.com/cortinico/ktfmt-gradle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "adb-tools-mac",
+      "summary": "可從 Mac 選單列使用常用 adb 工具的應用程式。",
+      "url": "https://github.com/naman14/adb-tools-mac",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "simple-stack-compose-integration",
+      "summary": "為 Simple-Stack 提供 Compose 整合。",
+      "url": "https://github.com/Zhuinden/simple-stack-compose-integration/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "在 Wear OS 上建立自訂 Tiles",
+      "summary": "Google 宣布 Jetpack Tiles 函式庫進入 alpha 階段，開發者可用它為 Wear OS 智慧手錶建立自訂 Tiles。",
+      "url": "https://android-developers.googleblog.com/2021/03/creating-custom-tiles-on-wear-os-by-google-with-jetpack-tiles.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "WorkManager：在背景執行工作",
+      "summary": "Ben Weiss 介紹 WorkManager 提供哪些 API，讓工作在主執行緒以外執行，並示範如何在工作完成後更新 UI。",
+      "url": "https://www.youtube.com/watch?v=kpuMD2P7s5M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin companion object 的常見用法",
+      "summary": "Rahul Pandey 介紹 companion object，說明如何在沒有類別執行個體的情況下使用屬性或函式。",
+      "url": "https://www.youtube.com/watch?v=Dt8zTBdDv5w",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Joaquim 聊 Jetbrains Projector",
+      "summary": "備受肯定的 Android 開發者 Joaquim Verges 分享他如何偶然發現 Jetbrains 的小專案 Projector，彷彿找到了程式設計師的天堂。",
+      "url": "https://fragmentedpodcast.com/episodes/203/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Florina Muntenescu 聊 Architecture Components",
+      "summary": "Florina Muntenescu 深入介紹 Google 開發的 Architecture Components 與其他 Jetpack 函式庫，逐一說明各元件的用途，涵蓋 ViewModel、Room、Paging、LiveData、DataStore、Hilt 和 WorkManager。",
+      "url": "https://anchor.fm/talkingwithapples/episodes/Talking-Architecture-Components-with-Florina-Muntenescu-es2bm3",
+      "sponsored": false
+    }
+  ]
+}

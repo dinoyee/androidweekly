@@ -1,0 +1,217 @@
+{
+  "number": 368,
+  "date": "2019-06-30",
+  "href": "/issues/issue-368",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Parcelize",
+      "summary": "讓類別實作 Parcelable 原本得花些功夫，但有個 Kotlin 擴充功能能大幅簡化流程。Mark Allison 介紹 @Parcelize 如何讓這件事更輕鬆。",
+      "url": "https://blog.stylingandroid.com/parcelize/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "當 Android 應用程式收到 1 星評論",
+      "summary": "程式碼寫完了，測試全數通過，應用程式也已在 Google Play Store 上架，卻收到了最怕看到的 1 星評論。Thomas Sunderland 分享應對心得。",
+      "url": "https://medium.com/swlh/the-1-star-android-app-review-b2892756925f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "實務上如何遷移至 Room，第 2 篇",
+      "summary": "David Lázaro 和 Sebastiano Gottardo 說明如何補齊測試，並透過擷取介面，為每個 Repository 新增以 Room 為基礎的實作。",
+      "url": "https://proandroiddev.com/migrating-to-room-in-the-real-world-part-2-12ab3625238d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "想讓頂尖企業搶著錄用你嗎？💰",
+      "summary": "去年行動開發工程師的需求增加了 15%。加入 Hired，省下找工作的時間，讓 Wag!、Box、Grubhub 等公司一開始就亮出薪資條件，爭取你的加入。點一下，離下一份理想工作更近一步 ☝️☝️☝",
+      "url": "https://hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Robolectric 4 測試自訂 View",
+      "summary": "Peter Törnhult 以簡短教學示範如何設定並使用 Robolectric，為自訂 View 撰寫元件測試。",
+      "url": "https://medium.com/@peter.tornhult/testing-custom-views-with-robolectric-4-bac7226f4a52?sk=5d296b2ac6e7fe2ce16ece28c6767c12",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何為卡住的 JUnit 測試除錯",
+      "summary": "寫過「在我的電腦上明明就能跑™️」，到了 CI 伺服器卻卡住的單元測試嗎？Piotr Zawadzki 分享追查這類問題的技巧。",
+      "url": "https://medium.com/stepstone-tech/how-to-debug-freezing-junit-tests-e43c747a533a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何用 Given When Then 寫測試",
+      "summary": "Given When Then 幫助 Alistair Sykes 組織測試，讓每個測試只負責一件事，並提高測試涵蓋率。他在文中說明做法。",
+      "url": "https://medium.com/@alistairsykes/given-when-then-our-testing-approach-c9087b291c36",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式內購買進階篇：處理其他購買流程",
+      "summary": "設計與開發應用程式或遊戲時，你可能會考慮如何從中獲利。Oscar Rodriguez 介紹幾種較進階的計費流程及其實作方式。",
+      "url": "https://android-developers.googleblog.com/2019/06/advanced-in-app-billing-handling.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我如何打造 CurvedBottomSheet",
+      "summary": "Tayfun Cesur 說明如何用三次貝茲曲線繪製底部面板的曲線造型，並讓它動起來。",
+      "url": "https://proandroiddev.com/how-i-made-curvedbottomsheet-5614bad3b8ca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dynamic Feature Modules 入門",
+      "summary": "Moyinoluwa Adeyemi 逐步說明如何將應用程式中的模組轉為 Android Dynamic Feature 模組，也分享過程中遇到的各種難題。",
+      "url": "https://moyinoluwa.dev/dynamic-feature-modules-101",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遷移至 Gradle Kotlin DSL：處理 Groovy Closure",
+      "summary": "Eugene Petrenko 將實際專案的 Gradle 建置指令碼從 Groovy 遷移至 Kotlin，並整理出實用建議、程式碼片段與說明。",
+      "url": "https://jonnyzzz.com/blog/2019/06/25/gradle-kotlin-migration-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModel 搭配 Saved State、Jetpack Navigation、Data Binding 與 Coroutines",
+      "summary": "ViewModel 將資料與 UI 分離，有助於改善架構、處理 UI 生命週期並提升可測試性。Lyla Fujiwara 介紹四種能改善應用程式的整合方式。",
+      "url": "https://medium.com/androiddevelopers/viewmodels-with-saved-state-jetpack-navigation-data-binding-and-coroutines-df476b78144e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Firebase AutoML Vision Edge 建立 TensorFlow Lite 模型",
+      "summary": "Mirek Stanek 取用 GTSRB 交通標誌資料集的一小部分，建立簡單的分類模型，接著檢視模型結構，並放進應用程式測試。",
+      "url": "https://thinkmobile.dev/build-tensorflow-lite-model-with-firebase-automl-vision-edge/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "裝置端除錯第 II 篇：Timbeeeeeeer！",
+      "summary": "Zarah Dominguez 和團隊持續為應用程式打造開發人員選項畫面。這篇介紹他們如何整合 Timber 的日誌記錄功能。",
+      "url": "https://zdominguez.com/2019/06/24/debug-options-timber.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "裝置端除錯第 I 篇：一下開，一下關",
+      "summary": "Zarah Dominguez 和團隊持續為應用程式打造開發人員選項畫面。她在這個系列中介紹各項選項的用途與實作方式。",
+      "url": "https://zdominguez.com/2019/06/22/debug-options-toggles.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "走進深色主題",
+      "summary": "看看 Google 的四款產品採用 Material 深色主題後，如何運用新色盤、調整對比，並讓文字更易讀。",
+      "url": "https://design.google/library/material-design-dark-theme/",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "談設計民主化",
+      "summary": "要讓更多人參與設計，需要能讓各方協作的智慧設計工具與生態系，也需要樂於交流的社群，透過建立與分享可重複使用的智慧設計元件，彼此學習。",
+      "url": "https://blog.photoeditorsdk.com/on-the-democratization-of-design-ce731e9374f0?sk=b7f4dc886eb04bc4987d3ed493a1a88d",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "MOIA Android 開發者（m/f/d）",
+      "summary": "我們的營運團隊希望以全球最高效、最環保的方式營運車隊，正在尋找經驗豐富的開發者，打造與自家車輛深度整合的 Android 解決方案。帶上你的 Jetpack，馬上來塊 Pie 吧！",
+      "url": "https://moia.softgarden.io/job/4022332",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們相信持續實驗能帶來創新，正在尋找具備熱情與專業的資深軟體工程師。如果你有把握讓 trivago 的 Android 應用程式更上一層樓，歡迎立即應徵！",
+      "url": "https://company.trivago.com/jobs/r0001746/?utm_campaign=android-weekly-dev-job-619&utm_medium=newsletter-job-ad&utm_source=androidweekly&utm_content=software-engineering_&utm_term=",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin 開發者",
+      "summary": "為全球領先品牌開發精彩的 Android 專案，加入全球最有活力的開發者社群，無論身在何處都能工作。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "Quora 的行動應用程式是數百萬名使用者分享與累積全球知識的重要平台。我們正在尋找 Android 工程師，一起打造使用者直接操作的產品，並設計、實作抽象層，讓全公司的行動開發能隨規模成長。",
+      "url": "https://www.quora.com/careers/software_engineer_android?lever-origin=applied&lever-source%5B%5D=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "MYPINPAD 開發改變業界的支付與身分驗證解決方案。我們正在尋找技術純熟的 Android 開發者，加入精簡且經驗豐富的團隊，開發並支援現有 MPP 產品。100% 使用 Kotlin，歡迎海外人才應徵，也可考慮以長期顧問身分合作。",
+      "url": "https://mypinpad.com/careers/#android-developers",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "開源餐點外送與在地服務平台",
+      "summary": "這款餐點外送平台的開源應用程式以 Java 與 Kotlin 撰寫，採用 Butterknife、Retrofit、Ok-HTTP、Picasso、Dagger 和 Mapbox android SDK 等函式庫。",
+      "url": "https://github.com/SumeetMoray/Nearby-Shops-End-User-Android-app",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "droidcon-Berlin-2019-unofficial",
+      "summary": "droidcon Berlin 2019 的非官方應用程式。",
+      "url": "https://github.com/thellmund/droidcon-Berlin-2019-unofficial",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CurvedBottomSheet",
+      "summary": "使用三次貝茲曲線，讓 BottomSheet 呈現波浪起伏的曲線動畫。",
+      "url": "https://github.com/TayfunCesur/CurvedBottomSheet",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RVcompose",
+      "summary": "可擴充的 Kotlin DSL，用於透過 RecyclerView 建立可重複使用的動態 UI 元件。",
+      "url": "https://github.com/KingsMentor/RVcompose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "deblibs-gradle-plugin",
+      "summary": "這個 Gradle 外掛程式會針對版本過舊的相依套件建立 GitHub issue 並傳送 Slack 訊息，方便追蹤及手動升級。",
+      "url": "https://github.com/hellofresh/deblibs-gradle-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "OkHttp 4 全面改用 Kotlin",
+      "summary": "Jesse Wilson 介紹 OkHttp 4 全面改用 Kotlin 後，哪些地方徹底改變，又有哪些一如往常。",
+      "url": "https://cashapp.github.io/2019-06-26/okhttp-4-goes-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Jesse Wilson 談跨平台開發",
+      "summary": "Kaushik 和節目老朋友 Jesse Wilson 在 Skype 上聊跨平台開發，並錄下這段對話。",
+      "url": "https://fragmentedpodcast.com/episodes/166/",
+      "sponsored": false
+    }
+  ]
+}

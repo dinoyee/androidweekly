@@ -1,0 +1,203 @@
+{
+  "number": 595,
+  "date": "2023-11-06",
+  "href": "/issues/issue-595",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 與 Jetpack Compose 將圖片上傳至伺服器",
+      "summary": "跟著文章一步步用 Retrofit 發出網路請求，掌握圖片上傳的做法。",
+      "url": "https://medium.com/@njorogegwanjiru/picture-perfect-code-uploading-images-to-the-server-with-kotlin-and-jetpack-compose-using-a-restful-c1d30e1ff968",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 訂閱基礎架構",
+      "summary": "RevenueCat 提供後端服務，並封裝 Play Billing Library 與 Apple 的 StoreKit，讓 App 內購買與訂閱更容易實作及管理。幾分鐘即可整合，歡迎免費試用。",
+      "url": "https://www.revenuecat.com/?utm_source=android_weekly&utm_medium=paid&utm_campaign=nov_2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "差異比對的難題！一次搞懂 LazyList 的差異比對",
+      "summary": "Garima Jain 深入解析 RecyclerView／ListAdapter 的實作，說明在 Compose LazyList 中各自對應的做法。",
+      "url": "https://medium.com/google-developer-experts/the-diffing-dilemma-all-about-diffing-with-lazylists-288847307b8a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Konsist 與 Ktlint 加入 GitHub Actions 持續整合流程",
+      "summary": "Aleksander Jaworski 說明如何在持續整合流程中自動檢查程式碼與架構，大幅縮短程式碼審查時間，避免人為疏漏。",
+      "url": "https://akjaw.com/konsist-and-ktlint-in-github-actions-continous-integration/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Instabug 除錯，提升 App 在商店的表現",
+      "summary": "自動收集 App 評論、重播相關操作過程，並比較各版本的評分。Instabug 會自動找出與評論相關的工作階段，方便你重播操作過程來除錯。用 Instabug 的整合平台提升 App 品質，讓使用者更滿意。了解更多。",
+      "url": "https://www.instabug.com/product/app-ratings-reviews?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q323-october",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用 Jetpack Compose 算繪效果打造吸睛的視覺呈現",
+      "summary": "Megh Lath 透過幾個算繪效果範例，探索 RenderEffect 的用法。",
+      "url": "https://blog.canopas.com/how-to-use-render-effects-in-jetpack-compose-for-stunning-visuals-01287d7f00db",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何用形狀動畫製作分區清單",
+      "summary": "Konstantin Klassen 詳細示範如何在清單項目移往其他區段時，讓形狀隨之變化，呈現流暢的轉場動畫。",
+      "url": "https://composable-fun.ghost.io/list-sections-with-animated-shapes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 原生日期選擇器",
+      "summary": "Abhilash 逐步示範如何用 Jetpack Compose 重新打造日期選擇器。",
+      "url": "https://abhilash-android-dev.medium.com/native-date-picker-in-compose-bfd6fa581d7c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 flowOn：執行緒安全的重要性",
+      "summary": "Kamlesh Lakhani 介紹 flowOn 運算子，說明如何指定收集上游 Flow 時使用的調度器。",
+      "url": "https://medium.com/@kamal.lakhani56/flowon-kotlin-4f404b0ea682",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 反應式程式設計：程式設計典範",
+      "summary": "Donovan LaDuke 在整個 11 月撰文探討函數式反應式程式設計（FRP），以及 Kotlin Flow 的運用。",
+      "url": "https://dladukedev.com/articles/018_functional_reactive_programming/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。來這裡為你的 Android 開發課程刊登廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Wealthfront 徵 Android 工程師（美國加州帕羅奧圖）",
+      "summary": "加入 Wealthfront，與跨職能團隊一起開發、改善並推出好用的投資產品，幫助客戶以自己的方式累積長期財富。這是位於加州帕羅奧圖的全職混合辦公職缺。",
+      "url": "https://jobs.lever.co/wealthfront/78d6f6d5-1f08-4d5d-87be-c4250567bfb5?lever-via=aj6vEGNcjv",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Haze",
+      "summary": "Haze 為 Compose Multiplatform 提供玻璃擬態風格的模糊效果。",
+      "url": "https://chrisbanes.github.io/haze/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "beep-beep",
+      "summary": "為展示 Kotlin 能力而設計的開源外送與叫車平台，包含 Android 和 iOS 行動 App、服務及桌面 App，全以 Kotlin 撰寫。",
+      "url": "https://github.com/TheChance101/beep-beep",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kmp-template",
+      "summary": "Multiplatform Kickstarter 是以 Kotlin Multiplatform（KMP）和 Compose Multiplatform 為基礎、內建特定設計取捨的專案範本。",
+      "url": "https://github.com/MultiplatformKickstarter/kmp-template",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "提升嵌入式媒體的可信度",
+      "summary": "Google 將於明年初與部分嵌入式媒體供應商試行實驗性的 Android WebView Media Integrity API。",
+      "url": "https://android-developers.googleblog.com/2023/11/increasing-trust-for-embedded-media.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform 1.5.10：現在正是入門的好時機",
+      "summary": "Compose Multiplatform 1.5.10 支援 Kotlin 1.9.20，簡化入門流程，推出新的文件入口網站，並新增多項功能。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/11/compose-multiplatform-1-5-10-release/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.9.20 發布",
+      "summary": "Kotlin 1.9.20 已推出，所有目標平台的 K2 編譯器都已進入 Beta 階段，Kotlin Multiplatform 也已進入 Stable 階段。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/11/kotlin-1-9-20-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Telecom 函式庫推出 Alpha 版",
+      "summary": "Google 宣布 Jetpack 的 Telecom 函式庫已進入 Alpha 階段，供已開發或有意開發語音與視訊通話 App 的開發者使用。",
+      "url": "https://android-developers.googleblog.com/2023/11/alpha-release-of-telecom-library.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Credential Manager 與通行金鑰簡化 Android 登入，提升安全性",
+      "summary": "Credential Manager 已公開發布，為 Android 帶來新一代驗證方式，讓使用者登入 App 和網站時更簡單也更安全。",
+      "url": "https://android-developers.googleblog.com/2023/10/simple-and-secure-sign-in-on-android-with-credential-manager-passkeys.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Multiplatform 已穩定，可用於正式環境",
+      "summary": "Kotlin Multiplatform 是一項開源技術，讓開發者跨平台共用程式碼，同時保有原生開發的優點。這項技術已進入 Stable 階段，100% 準備好投入正式環境。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/11/kotlin-multiplatform-stable/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Spring Boot 與 Kotlin Coroutines 輕鬆進行反應式程式設計",
+      "summary": "了解 Spring Boot 的協程支援如何解決直接使用 WebFlux 的種種缺點，讓你保有反應式特性，也能省去實作上的複雜性。",
+      "url": "https://www.youtube.com/watch?v=ahTXElHrV0c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Cloud Functions 與 Eventarc 回應 Firestore 變更",
+      "summary": "Rosario Fernandes 與 Alexander Nohe 逐步示範如何部署以 Kotlin 執行的 Cloud Function，回應 Firestore 變更並與 Firestore 互動。",
+      "url": "https://www.youtube.com/watch?v=0PK53ndn3Lc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 啟動畫面動畫完整指南：Splash API",
+      "summary": "Android 啟動畫面動畫完整指南：Splash API",
+      "url": "https://www.youtube.com/watch?v=Oy0oXwv3kSc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何用 MockK 測試 Kotlin 的 Lambda！",
+      "summary": "Charfaoui Younes 示範如何用 MockK 函式庫進行 Kotlin 進階測試。",
+      "url": "https://www.youtube.com/watch?v=xeyCDYtvtgs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "何時該遷移至 Jetpack Compose？",
+      "summary": "什麼時候適合將 XML 專案遷移至 Compose？Philipp Lackner 分享他的看法與經驗。",
+      "url": "https://www.youtube.com/watch?v=VN1s_YjYYDE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage：AndroidX、Gradle 與 Metalava",
+      "summary": "Tor 和 Romain 與 AndroidX 團隊的 Aurimas Liutikas 聊如何利用設定快取、本機快取與遠端快取調校 AndroidX 的 Gradle 建置效能，以及如何用 Metalava 追蹤 API 相容性。",
+      "url": "https://adbackstage.libsyn.com/episode-202-androidx-gradle-and-metalava",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 1.9.20 有哪些新功能？",
+      "summary": "Kotlin 1.9.20 已推出，所有目標平台的 K2 編譯器都已進入 Beta 階段。",
+      "url": "https://www.youtube.com/watch?v=Ol_96CHKqg8",
+      "sponsored": false
+    }
+  ]
+}

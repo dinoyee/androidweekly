@@ -1,0 +1,168 @@
+{
+  "number": 748,
+  "date": "2026-10-11",
+  "href": "/issues/issue-748",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的行動應用發布流程跟得上 AI 產生程式碼的速度嗎？",
+      "summary": "AI 讓團隊寫出的程式碼倍增，交付給使用者的流程卻沒變：同樣的發布週期、品質檢查和人工交接。來聽行動開發主管現場座談，了解程式碼量增加如何改變發布流程。11 月 12 日美西時間上午 10 點／美東時間下午 1 點。",
+      "url": "https://www.runway.team/webinar/the-new-mobile-bottleneck-shipping-ai-written-code?utm_source=android-weekly&utm_medium=newsletter&utm_campaign=bottleneck-webinar&utm_content=2026-10-11",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose Multiplatform 中將 composable 像素化",
+      "summary": "Joe Birch 示範如何打造 Compose Multiplatform 函式庫 Pixelate，透過像素化效果遮蔽 composable 中的付費內容。",
+      "url": "https://joebirch.co/android/pixelating-composables-in-compose-multiplatform/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 專案中從 SKIE 遷移到 Swift export",
+      "summary": "John O'Reilly 示範如何將 KMP 範例專案 PeopleInSpace 從 SKIE 遷移到 Kotlin 新推出的 Swift export。",
+      "url": "https://johnoreilly.dev/posts/peopleinspace-swift-export/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的行動應用程式此刻正遭受攻擊嗎？",
+      "summary": "透過模擬攻擊展示，了解即時威脅監控為何是資安防護的關鍵。10 月 20 日與我們一起探討，威脅監控如何為行動應用程式提供完整的端對端防護。",
+      "url": "https://hubs.la/Q04x_hMf0",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將同一個 Kotlin Multiplatform 函式庫發布到六個地方：Maven Central、SPM、pub.dev、npm、PyPI 與網頁",
+      "summary": "Shiva Thapa 示範如何將同一個 Kotlin Multiplatform 函式庫發布到 Maven Central、SPM、pub.dev、npm、PyPI 與網頁。",
+      "url": "https://medium.com/@shivathapaa/publishing-one-kotlin-multiplatform-library-to-six-places-maven-central-spm-pub-dev-83533a62599a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "取消協程，需要你的配合",
+      "summary": "Ricardo Costeira 說明協程的協作式取消機制，以及哪些常見錯誤會讓取消操作悄悄失效。",
+      "url": "https://ricardocosteira.dev/posts/2026/coroutines-need-your-cooperation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓同一個 Maestro 流程在 iOS 和 Android 上測遍各種語言",
+      "summary": "Manuel Lorenzo Parejo 示範如何在 iOS 和 Android 的不同語言環境中執行同一個 Maestro 流程，並說明常見陷阱。",
+      "url": "https://shotfleet.com/guides/maestro-one-flow-every-language",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在瀏覽器中分析 Compose Multiplatform 應用程式的效能",
+      "summary": "Konstantin Tskhovrebov 示範如何分析 Wasm 上的 Compose Multiplatform 應用程式效能，還原遭移除的函式名稱，以深入解讀追蹤記錄。",
+      "url": "https://terrablog.pages.dev/blog/profiling-compose-multiplatform-app-in-browser/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遙測：在 Kotlin Multiplatform 中共用分析與當機回報機制",
+      "summary": "KMP Bits 介紹如何在 commonMain 定義共用的 Analytics/CrashReporter 契約，避免 Android 和 iOS 的遙測事件逐漸出現差異。",
+      "url": "https://medium.com/@kmpbits/telemetry-shared-analytics-and-crash-reporting-in-kotlin-multiplatform-kmp-bits-af77f81c153b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Pulse：Firebase 全球服務中斷與失當的應變處理",
+      "summary": "Gergely Orosz 探討 Firebase 全球服務中斷事件、Google 應變不佳的原因，以及 Android SDK 為何能倖免。",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-firebases-global-outage-poor-response/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為裝置端代理程式微調小模型：訓練、轉換並衡量差異",
+      "summary": "Sasha Denisov 打造 litetune，用來驗證微調後的裝置端模型在轉換與量化後的表現。",
+      "url": "https://medium.com/google-developer-experts/fine-tuning-small-models-for-on-device-agents-train-convert-and-measure-what-changed-f7f494a044f3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Harness Engineering：用 24,000 個提示詞開發正式環境應用程式的心得",
+      "summary": "Adit Lal 分享在實際 Android 應用程式開發中使用 Claude Code 的經驗，談 hooks、AI 程式碼審查與 token 成本。",
+      "url": "https://aditlal.dev/harness-engineering/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "透過我們的電子報和社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發相關服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Pixelate",
+      "summary": "Compose Multiplatform 函式庫，可將 composable 內容像素化成馬賽克，同時保留原有版面配置與資料。",
+      "url": "https://github.com/hitherejoe/Pixelate",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dari",
+      "summary": "Android 函式庫，可用類似 Chucker 的方式，即時擷取 WebView 的 JavaScript 橋接訊息並以視覺化方式呈現。",
+      "url": "https://github.com/easyhooon/dari",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Prosa.kt",
+      "summary": "以純 Kotlin 撰寫的宣告式程式碼產生 API，可透過程式建立 Kotlin 原始碼。",
+      "url": "https://github.com/alexstyl/ProsaKt",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AsoBeast",
+      "summary": "可自行託管的應用程式商店最佳化工具組，能追蹤 Google Play 和 App Store 的關鍵字排名。",
+      "url": "https://github.com/AsoBeast/asobeast",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Ketch",
+      "summary": "Kotlin Multiplatform 下載管理函式庫，支援平行連線、暫停與續傳、下載佇列和限速。",
+      "url": "https://github.com/linroid/Ketch",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Kotlin Toolchain 0.13 開始下一個 KMP 專案",
+      "summary": "JetBrains 推出 Kotlin Toolchain 0.13，現已推薦新 KMP 專案採用。新版提供全新的 kotlin new 設定流程、SwiftPM 支援與 Native 編譯器快取。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/10/start-your-next-kmp-app-with-kotlin-toolchain-0-13/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Multiplatform 外掛將停止提供 Swift 語言的 IDE 支援",
+      "summary": "因使用率偏低，JetBrains 停止在 Kotlin Multiplatform 外掛中提供 Swift 編輯、語法醒目提示與程式碼導覽等 IDE 功能。",
+      "url": "https://blog.jetbrains.com/kotlin/2026/10/discontinuing-swift-language-ide-support-in-the-kotlin-multiplatform-plugin/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "2026 年 9 月 Firebase 更新：支出上限、重放防護、驗證事件觸發條件等",
+      "summary": "Firebase 的 Roger 介紹 9 月更新，包括支出上限、Remote Config 定價、AI Logic、驗證事件觸發條件，以及 App Check 重放防護。",
+      "url": "https://www.youtube.com/watch?v=uIc811A-KT0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Shopify 的選擇很聰明",
+      "summary": "Philipp Lackner 討論 Shopify 從 React Native 回歸原生 Kotlin 和 Swift 開發的決定。",
+      "url": "https://www.youtube.com/watch?v=NgVKneeSovo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 OpenSpec 入門規格驅動開發（SDD）",
+      "summary": "Philipp Lackner 介紹如何運用 OpenSpec 進行規格驅動開發，管理 AI 輔助撰寫程式碼的專案。",
+      "url": "https://www.youtube.com/watch?v=9MImID9o8MQ",
+      "sponsored": false
+    }
+  ]
+}

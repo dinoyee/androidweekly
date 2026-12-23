@@ -1,0 +1,196 @@
+{
+  "number": 560,
+  "date": "2023-03-05",
+  "href": "/issues/issue-560",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 core-splashscreen 實作啟動畫面動畫",
+      "summary": "Miguel 介紹 Android 12 推出的新 API，說明如何統一應用程式啟動時顯示的動畫。",
+      "url": "https://molidevwrites.com/implementing-a-splash-animation-with-the-core-splashscreen-api-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解決行動應用程式效能問題",
+      "summary": "別讓行動應用程式的效能問題悄悄溜過！參加 Embrace 即將舉辦的線上研討會，了解整合式行動應用程式監控如何協助團隊主動處理啟動負擔增加、ANR、執行變慢及網路問題等效能退化情形。",
+      "url": "https://go.embrace.io/WBNR-Top-3-Tips-for-Maximizing-Mobile-Performance_1GET-Android-Weekly.html",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中使用 Material 2 與 3 的底部面板",
+      "summary": "Alex Styl 示範如何使用 Material 2 與 3 函式庫在 Jetpack Compose 中實作底部面板，也介紹另一種做法。",
+      "url": "https://www.composables.co/blog/bottomsheet",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 重現 Dribbble 設計：畫面轉場",
+      "summary": "Nikita Afonasov 與 Alexander Yudenkov 延續系列教學，示範如何實作帶有複雜動畫的全自訂 UI，這次聚焦於畫面轉場。",
+      "url": "https://exyte.com/blog/android-dribbble-replicating-part-4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "輕鬆實作 Android 應用程式內訂閱",
+      "summary": "RevenueCat 提供後端服務，並封裝 Apple 的 StoreKit 與 Google Play Billing，讓你輕鬆實作及管理應用程式內購買與訂閱。幾分鐘即可完成整合，歡迎免費試用。",
+      "url": "https://www.revenuecat.com/?utm_source=android_weekly&utm_medium=paid&utm_campaign=feb_2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開源平台 AOSP 的建置系統",
+      "summary": "想知道 Android 預先建置的應用程式如何產生，以及背後使用哪套建置系統嗎？Jai Goyal 帶你了解整體運作方式。",
+      "url": "https://proandroiddev.com/android-open-source-platform-aosp-build-systems-c98abb390d2d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 的 LazyColumn 中實作可收合工具列",
+      "summary": "Sherry Yuan 探討在 Jetpack Compose 的 LazyColumn 中實現工具列收合效果的 3 種做法。",
+      "url": "https://proandroiddev.com/collapsing-toolbar-in-jetpack-compose-lazycolumn-3-approaches-702684d61843",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 製作帶有文字醒目標示的打字機動畫",
+      "summary": "Radhika 示範如何運用 Jetpack Compose 的動畫 API，製作文字像打字般逐字顯現的效果。",
+      "url": "https://blog.canopas.com/jetpack-compose-typewriter-animation-with-highlighted-texts-74397fee42f1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在行動專案推動螢幕截圖測試的兩種策略",
+      "summary": "Ubiratan Soares 分享團隊推行螢幕截圖測試時可採用的兩種策略，並指出兩者的幾項差異。",
+      "url": "https://ubiratansoares.dev/posts/two-strategies-for-screenshot-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "善用多視窗與 Activity Embedding",
+      "summary": "隨著可用螢幕空間增加，多工作業也更重要。Roberto Orgiu 介紹善用多工作業的兩種方式。",
+      "url": "https://medium.com/androiddevelopers/leverage-multi-window-and-activity-embedding-4951f44a8992",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何測試 Android App Shortcuts",
+      "summary": "Alex Zhukovich 探討如何測試 App Shortcuts，這項功能讓使用者能從裝置主畫面直接前往應用程式的特定位置。",
+      "url": "https://alexzh.com/how-to-test-android-app-shortcuts/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MSAL 在 Android 應用程式中進行身分驗證",
+      "summary": "本文是 Parker Schroeder 系列文章之一，探討如何在自己的 Android 應用程式中，使用 Microsoft Authentication Library（MSAL）與 Microsoft Graph 連接 M365 服務。",
+      "url": "https://devblogs.microsoft.com/surface-duo/android-msal/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 打造語言學習應用程式，第 3 篇",
+      "summary": "Victor Brandalise 正在用 Compose 開發語言學習應用程式，本文分享最新改動。",
+      "url": "https://victorbrandalise.com/building-a-language-learning-app-with-compose-part-3/?utm_source=rss&utm_medium=rss&utm_campaign=building-a-language-learning-app-with-compose-part-3",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報與社群媒體接觸全球超過 80k 名 Android 開發者。如果你的產品或服務能幫上 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Upspeed：將設計轉成 Jetpack Compose（Android）",
+      "summary": "現在就能用 Upspeed 將 Figma 元件轉成對應的 Jetpack Composable。團隊也正在開發對 Composable 與完整畫面的支援！",
+      "url": "https://www.figma.com/community/plugin/1063494652261429841",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ffi-kotlin",
+      "summary": "為 Kotlin Multiplatform 提供外部函式介面（FFI）的實驗專案。",
+      "url": "https://github.com/whyoleg/ffi-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ychat",
+      "summary": "可存取 ChatGPT 與 Open AI API 的 Kotlin Multiplatform 函式庫。",
+      "url": "https://github.com/yml-org/ychat",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Jetpack Compose 學 Android 開發！",
+      "summary": "Google 宣布 Android Basics with Compose 完整課程已上線。",
+      "url": "https://android-developers.googleblog.com/2023/02/nows-time-to-learn-android-development-with-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "政策更新：Wear OS 應用程式品質新規定",
+      "summary": "Google 預告政策調整，目的是提升 Wear OS 應用程式的品質，並改善它們在 Google Play Store 上的呈現方式。",
+      "url": "https://android-developers.googleblog.com/2023/02/policy-updates-new-wear-os-app-quality-requirements.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Lazygit：簡化 Git 操作的開發捷徑",
+      "summary": "Charfaoui Younes 示範如何用 Lazygit 簡化開發流程，從提交變更、合併分支到暫存檔案都涵蓋在內。無論是新手或資深開發者，都能用 Lazygit 省時省力。",
+      "url": "https://www.youtube.com/watch?v=4OtNZqhvlUI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Armin Nehzat 聊 thanks.dev",
+      "summary": "Nicola Corti 訪問 thanks.dev 成長長 Armin Nehzat，聊聊這個讓開源專案接受捐款與贊助的平台。",
+      "url": "https://thebakery.dev/53/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Marcel Pintó 聊 Android 權限",
+      "summary": "在這場與 Marcel Pintó 的 Twitter Space 對談中，了解 Android 權限、常見陷阱與易錯細節，以及如何在 Android 應用程式中正確實作權限處理。",
+      "url": "https://www.youtube.com/watch?v=egPj9Gq2xMk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Block Store 安全儲存及擷取資料",
+      "summary": "認識 Block Store 的最新功能，了解如何安全儲存更多資料並備份到雲端。Block Store 為應用程式提供高效能、可擴充且可靠的儲存服務。",
+      "url": "https://www.youtube.com/watch?v=WcU7r53xObg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TOA：合併工作卡片",
+      "summary": "Adam McNeilly 示範如何使用 Material 3 Dynamic Theming 實作日期選擇器。",
+      "url": "https://www.youtube.com/watch?v=EDJ6zqhV6tE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "打造 Bluetooth 聊天應用程式，第 1 篇：掃描 Bluetooth 裝置",
+      "summary": "Philipp Lackner 帶你開發 Bluetooth 聊天應用程式，首先示範如何掃描附近裝置並以清單顯示。",
+      "url": "https://www.youtube.com/watch?v=A41hkHoYu4M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "色彩指南入門",
+      "summary": "了解 Material 3 動態色彩系統的價值與功能，以及它與過往色彩系統的差異。",
+      "url": "https://www.youtube.com/watch?v=vv3lOGZrcdk",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Android Weekly x Mastodon",
+      "summary": "我們跟著數千名 Android 開發者加入了 Android 開發社群的 Mastodon 伺服器。如果你也在 Mastodon，來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    }
+  ]
+}

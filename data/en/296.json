@@ -1,0 +1,168 @@
+{
+  "number": 296,
+  "date": "2018-02-11",
+  "href": "/issues/issue-296",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Gradle build cache with Kotlin",
+      "summary": "Kotlin 1.2.21 allows Kotlin projects to make use of build caching. Roman Belov introduces how to make use of this new feature.",
+      "url": "https://blog.jetbrains.com/kotlin/2018/02/using-gradle-build-cache-with-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why starting a new Android project with Java is a bad idea",
+      "summary": "Kotlin on Android is the future while Java is the past. Juhani Lehtimäki explains why.",
+      "url": "https://medium.com/snapp-mobile/why-starting-a-new-android-project-with-java-is-a-bad-idea-359bffe0bbd6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Automated Mobile Localization Process",
+      "summary": "Localization boosts registrations, app usage, and revenue. Dmytro Khmelenko explains how he keeps his development speed and manage to ship fully localized new features often.",
+      "url": "https://medium.com/@d.khmelenko/automated-mobile-localization-process-5e05b721bf69",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RecyclerView Animations – Moving Items",
+      "summary": "In this short series, Mark Allison takes a look at the right way to modify the contents of a RecyclerView.Adapter in order to get add/remove animations for free.",
+      "url": "https://blog.stylingandroid.com/recyclerview-animations-moving-items/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ooga-chaka: Git hooks to enforce code quality",
+      "summary": "Sebastiano Poggi shows how to make sure you never, ever commit code that has not been properly formatted, using an extremely powerful feature of Git, some Gradle hacks, and a simple script.",
+      "url": "https://proandroiddev.com/ooga-chaka-git-hooks-to-enforce-code-quality-11ce8d0d23cb",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Architecture components walkthrough",
+      "summary": "Mohamed Ibrahim shares this quick walkthrough of the Android Architecture components and how you can benefit from them.",
+      "url": "https://www.linkedin.com/pulse/android-architecture-components-walk-through-mohamed-ibrahim/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring KTX for Android",
+      "summary": "Joe Birch looked through the documentation for KTX and thought he’d write some notes on it as an overview.",
+      "url": "https://medium.com/exploring-android/exploring-ktx-for-android-13a369795b51",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "It’s time to ditch Loaders in Android",
+      "summary": "Daniel Novak thinks it's time to ditch Loaders and switch to ViewModel, LiveData & Room from the Architecture components. What do you think?",
+      "url": "https://medium.com/inloop/its-time-to-ditch-loaders-in-android-6492616775f7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Most elegant way of using Gson + Kotlin",
+      "summary": "Max Wiechmann shares an example of an elegant way to instantiate Kotlin data classes from JSON with default values and null safety.",
+      "url": "https://medium.com/@MaxMello/most-elegant-way-of-using-gson-kotlin-with-default-values-and-null-safety-b6216ac5328c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Cloud Firestore Security Rules",
+      "summary": "Eric Decanini shows how Cloud Firestore’s security rules are more flexible and easier to write than those of the Realtime Database.",
+      "url": "https://www.ericdecanini.com/2018/02/03/understanding-cloud-firestore-security-rules/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing common Kotlin modules",
+      "summary": "In Kotlin multiplatform project you probably have business logic in a common module. which needs to be unit tested. Marcin Moskala shows that this is really convenient in Kotlin.",
+      "url": "https://blog.kotlin-academy.com/testing-common-modules-66b39d641617",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ Picnic",
+      "summary": "We’re looking for experienced Android developers to help us build the world’s fastest growing online supermarket. Our app boasts a 4.4 star review in Google Play. Join us and help us make it even better!",
+      "url": "http://grnh.se/opvub61",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer @ Scoop",
+      "summary": "Scoop brings co-workers and neighbors together into a smooth carpooling experience. Built around solid engineering principles and standard tools like RxJava and Retrofit, our app needs talented Android engineers to tackle exciting features while we power through rapid growth.",
+      "url": "https://www.takescoop.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer",
+      "summary": "Yelp connects consumers with great local businesses. We’re looking for senior Android engineers to support our Android developer community and drive long-term technical initiatives.",
+      "url": "https://jobs.lever.co/yelp/7732ce3c-54f1-455d-881d-01b81093b631?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "We’re looking for Android Developers to work within our highly experienced team, delivering key product features on our global product with over 370 million registered users!",
+      "url": "https://jobs.lever.co/hiring/07e57552-7048-4da5-9045-c4368d394764?lever-origin=applied&lever-source%5B%5D=Android%20Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Big Nerd Ranch specializes in developing business-building mobile apps for our clients, teaching fellow developers, and writing our best selling Big Nerd Ranch Guides. We are looking for Mid-Senior level Android Engineers to join our team in Atlanta.",
+      "url": "https://bignerdranch.theresumator.com/apply/uO96wB1PD4",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "black-mirror",
+      "summary": "A voice controlled smart mirror powered by Raspberry Pi3B+ and AndroidThings. Mirror is capable to display or hide widgets such as weather, news, time, calendar when the correct voice command is given.",
+      "url": "https://github.com/hypeapps/black-mirror",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shot",
+      "summary": "Shot is a Gradle plugin that simplifies the execution of screenshot tests using Screenshot Tests For Android by Facebook.",
+      "url": "https://github.com/Karumi/Shot",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-ktx",
+      "summary": "A set of Kotlin extensions for Android app development.",
+      "url": "https://github.com/android/android-ktx?utm_campaign=android_launch_androidktxgithub_020518&utm_source=anddev&utm_medium=yt-desc",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Tweaks available in latest Android Emulator",
+      "summary": "The latest Android emulator has been updated to include a frameless emulator window, Quick Boot improvements to make working with AVD snapshots more efficient, and the latest QEMU.",
+      "url": "https://developer.android.com/studio/releases/emulator.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android KTX: Even Sweeter Kotlin Development for Android",
+      "summary": "Google announced the preview of Android KTX - a set of extensions designed to make writing Kotlin code for Android more concise, idiomatic, and pleasant.",
+      "url": "https://android-developers.googleblog.com/2018/02/introducing-android-ktx-even-sweeter.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Pierre-Yves Ricau: Dagger Static Provider (4 of 5)",
+      "summary": "In part 4 of this 5 part series, we learn how to do double null check for lazy initiation, and why static module method in Dagger is exciting.",
+      "url": "https://www.youtube.com/watch?v=O_9Um131m1I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Prefer try with resources to try finally",
+      "summary": "In this mini-fragment episode, Donn talks about Item #9 of the Effective Java (Third Edition) book – Prefer try with resources to try finally.",
+      "url": "http://fragmentedpodcast.com/episodes/112/",
+      "sponsored": false
+    }
+  ]
+}

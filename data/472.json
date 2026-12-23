@@ -1,0 +1,196 @@
+{
+  "number": 472,
+  "date": "2021-06-27",
+  "href": "/issues/issue-472",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 建立分頁",
+      "summary": "John Codeos 示範如何用 Jetpack Compose 建立分頁，並透過 Pager 滑動切換分頁。",
+      "url": "https://johncodeos.com/how-to-create-tabs-with-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "JSON 搭配預設值的風險",
+      "summary": "Dan Lew 分享一個案例，說明解析 JSON 時，建構式的預設值如何導致非預期行為。",
+      "url": "https://blog.danlew.net/2021/06/23/json-deserializatio-nand-default-values-dont-mix/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓語音機器學習更容易上手",
+      "summary": "為什麼採用語音功能的 Android 應用程式不多？語音機器學習門檻高，現有方案又笨重、缺乏彈性。我們開源了 Android 函式庫，也提供 Node、Python、iOS 與 React Native 版本，還打造了免寫程式碼的網頁工具，讓所有開發者都能自訂喚醒詞、語音辨識器與 AI 語音。",
+      "url": "https://www.spokestack.io/?utm_source=android_weekly&utm_medium=email&utm_campaign=maker_launch_PAID",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中使用導覽動畫",
+      "summary": "Kaustubh Patange 介紹一款也支援 Jetpack Compose 的新導覽函式庫。",
+      "url": "https://kaustubhpatange.medium.com/navigating-with-animations-in-jetpack-compose-5655820dedb8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "何時及如何使用 RxJava Disposable",
+      "summary": "Aida Issayeva 介紹什麼是 Disposable，以及如何使用它。",
+      "url": "http://cupsofcode.com/post/when_how_use_rxjava_disposable_serialdisposable_compositedisposable/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bluetooth 配對",
+      "summary": "Mark Allison 整理不同 Android 版本支援的 Bluetooth 配對方式。",
+      "url": "https://blog.stylingandroid.com/bluetooth-pairing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從命令列顯示版面配置邊界",
+      "summary": "Ivan Morgillo 分享如何從命令列快速開啟或關閉版面配置邊界顯示。",
+      "url": "https://ivanmorgillo.com/2021/06/24/show-layout-bounds-from-command-line/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "有效的 Android 測試策略（第 1 部分）",
+      "summary": "David Guerrero 在第 1 部分說明如何兼顧不同測試需求，為 Android 專案制定有效的測試策略。",
+      "url": "https://proandroiddev.com/an-effective-testing-strategy-for-android-i-4a269d134acf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從零開始實作 Material 轉場動畫",
+      "summary": "好的動畫讓應用程式畫面更流暢，也讓使用者更容易理解各元素的關係。Victor Brandalise 示範如何在應用程式中實作這些動畫。",
+      "url": "https://proandroiddev.com/from-nothing-to-material-transitions-ba9bcc7cc66c",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發工程師",
+      "summary": "Komoot 讓使用者探索、規劃與分享戶外冒險行程。你將與 4 位世界級 Android 工程師合作，全面負責這款應用程式，開發導覽、路線規劃、社群互動及內容視覺化等功能。",
+      "url": "https://www.komoot.com/jobs/senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PasswordStrengthView",
+      "summary": "用來顯示密碼強度的 Android 函式庫。",
+      "url": "https://github.com/RHSaliya/PasswordStrengthView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ComposeArcade",
+      "summary": "以 Kotlin Multiplatform Compose 打造的數獨範例應用程式，支援 Android 與桌面平台。",
+      "url": "https://github.com/aaronoe/ComposeArcade",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "navigator",
+      "summary": "輕量的 Android 導覽函式庫，簡化 Fragment 交易與返回堆疊管理，也支援 Jetpack Compose。",
+      "url": "https://github.com/KaustubhPatange/navigator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "JetQuotes-Desktop",
+      "summary": "用來展示 Compose for Desktop UI 的名言應用程式。",
+      "url": "https://github.com/Spikeysanju/JetQuotes-Desktop",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "持續協助開發者在 Google Play 上取得成功",
+      "summary": "介紹 Google 為在 Google Play 發布應用程式的開發者提供支援的最新動態。",
+      "url": "https://android-developers.googleblog.com/2021/06/continuing-to-boost-developer-success.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "AppCode 的 Kotlin Multiplatform Mobile 外掛",
+      "summary": "JetBrains 為 AppCode 推出 Kotlin Multiplatform Mobile（KMM）外掛，擴展 KMM 生態系。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/06/kmm-for-appcode/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.5.20 正式發布！",
+      "summary": "本文整理 Kotlin 1.5.20 的各項更新。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/06/kotlin-1-5-20-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "#AndroidDevJourney 人物專訪：6 月號",
+      "summary": "最後一期 #AndroidDevJourney 人物專訪邀請三位 Android 開發者分享各自的故事。",
+      "url": "https://android-developers.googleblog.com/2021/06/androiddevjourney-spotlight-june-edition.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 為 Android 推出 Play Media Experience Program",
+      "summary": "Google 在全球推出 Play Media Experience Program，鼓勵開發者將更多應用程式帶到 Wear OS、Android／Google TV、Auto、平板與摺疊裝置。",
+      "url": "https://9to5google.com/2021/06/23/google-play-media-experience-program/amp/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Play Media Experience Program",
+      "summary": "Play Media Experience Program 協助開發者透過深度產品整合，打造一流的使用者體驗。",
+      "url": "https://play.google.com/console/about/mediaprogram/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識現代 Android 圖片載入機制",
+      "summary": "Sagar Viradiya 在演講中介紹使用 COIL 及其圖片載入管線的優點。",
+      "url": "https://www.youtube.com/watch?v=yNH3ALGwI98",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "行動開發工程師的 Kotlin 與 Ktor 後端開發",
+      "summary": "Yev Kanivets 分享使用 Ktor，以 Kotlin 為行動應用程式開發後端的經驗。",
+      "url": "https://www.youtube.com/watch?v=Anxz2zf84-c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為什麼要遵守程式碼慣例？",
+      "summary": "Donn 在本集說明，在同一份程式碼庫中遵循一致的程式碼慣例與撰寫風格為何重要。",
+      "url": "https://fragmentedpodcast.com/episodes/216/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigation 線上即時問答",
+      "summary": "MAD Skills 的 Navigation 系列於 7 月 1 日舉辦第二場即時問答，由 Android 開發者關係工程師 Florina Muntenescu 主持。",
+      "url": "https://www.youtube.com/watch?v=4srssoBo0HU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "關於 Kotlin Multiplatform Mobile，你一直想問的 10 個問題",
+      "summary": "首場 #KMM 線上研討會將於 6 月 29 日下午 4:30 至 5:30 舉行，邀請 Touchlab 的 Kevin Galligan 一起解答大家最關心的 KMM 問題。",
+      "url": "https://www.youtube.com/watch?v=P8DvF4-9Uq4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 1.5.20 有哪些新功能？",
+      "summary": "Kotlin 1.5.20 為 Kotlin/JVM、Kotlin/Native、Kotlin/JS 和標準函式庫帶來多項改進。Anton Arhipov 在影片中介紹這個版本的重點功能。",
+      "url": "https://www.youtube.com/watch?v=SV8CgSXQe44",
+      "sponsored": false
+    }
+  ]
+}

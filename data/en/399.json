@@ -1,0 +1,217 @@
+{
+  "number": 399,
+  "date": "2020-02-02",
+  "href": "/issues/issue-399",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Intro to animations with Jetpack Compose",
+      "summary": "Zsolt Kocsi got inspired by the Kotlin-Pokedex project and its Flutter counterpart, flutter_pokedex, and started experimenting with a Compose-based solution for it.",
+      "url": "https://proandroiddev.com/rotating-pokeball-animation-with-jetpack-compose-e3e839782cba",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Adding some Storage (to) Space",
+      "summary": "John O'Reilly wrote a short article about the addition of SQLDelight to his PeopleInSpace Kotlin Multiplatform sample.",
+      "url": "https://johnoreilly.dev/posts/adding-sqldelight-to-peopleinspace/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Power of Types for Errors",
+      "summary": "Danny Preussler discusses limiting the number of primitives we use in our code in favor of using custom types instead.",
+      "url": "https://developers.soundcloud.com/blog/power-of-types-for-errors",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build and operate Android apps faster with Bitrise",
+      "summary": "From Android-specific solutions to full cross-platform support, we aim to streamline your development process through one, easy-to-use service. Whether you work in Kotlin, React Native, or any other framework, Bitrise is the way to go. Sign up for a free trial today!",
+      "url": "https://www.bitrise.io/features/android-features/?utm_source=sponsorship_newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweekly02022020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Encrypting Shared Preferences with the AndroidX Security Library",
+      "summary": "Seth Lopez shows how the AndroidX Security library was recently added and makes storing encrypted shared preferences data simple and easy for apps with a min-sdk of 23+.",
+      "url": "https://www.bignerdranch.com/blog/encrypting-shared-preferences-with-the-androidx-security-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Back Stack Management with Chrome Custom Tabs",
+      "summary": "Scott Pierce examines how to handle the OAuth login flow using Chrome Custom Tabs.",
+      "url": "https://www.rallyhealth.com/back-stack-management-with-chrome-custom-tabs",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Fragments: FragmentContainerView",
+      "summary": "This article by Husayn Hakeem explains what FragmentContainerView is, how to interact with it, and goes through some of the Fragment animation issues it tackles",
+      "url": "https://proandroiddev.com/android-fragments-fragmentcontainerview-292f393f9ccf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Blogging: Writing",
+      "summary": "Mark Allison wraps up his articles on how he is able to come up with ideas for blogs posts every week and how he writes the post and the code/projects that go along with it.",
+      "url": "https://blog.stylingandroid.com/blogging-writing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Start Before You Finish",
+      "summary": "Mark Murphy examines navigating from one Activity to another, and if the order of calling startActivity() and finish() matters.",
+      "url": "https://commonsware.com/blog/2020/02/01/start-before-finish.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reactive state container architecture with knot",
+      "summary": "StefMa implements a reactive state container architecture with the help of a library called knot.",
+      "url": "https://medium.com/@StefMa/reactive-state-container-architecture-with-knot-b68a6900b1c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build a WhatsApp Clone on Android With Kotlin – Part 1",
+      "summary": "In this tutorial, Thierry builds a functional clone of WhatsApp with Kotlin.",
+      "url": "https://dev.to/tschellenbach/build-a-whatsapp-clone-on-android-with-kotlin-part-1-mg",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Assistant & Pizza - Part 1",
+      "summary": "Omar Miatello starts a series of articles on building an Actions on Google Assistant with Kotlin.",
+      "url": "https://medium.com/@jackl85/assistant-pizza-overview-part-1-7233ca547e87",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Logs to Improve Actions",
+      "summary": "If you have an Action published on Google Assistant, Jessica Earley-Cha shows how to use your logs to improve intent accuracy, evaluate user journeys and more.",
+      "url": "https://medium.com/google-developers/using-logs-to-improve-actions-e7ac6a89de3f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Navigation Component…not that hard",
+      "summary": "Jimoh Zainab brings you a story about the navigation component in android apps and shows you how easy it is to use.",
+      "url": "https://medium.com/@jimohzainab4753/the-navigation-component-not-that-hard-ca705cf4326",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines and Java Synchronization Don't Mix",
+      "summary": "Dan Lew demonstrates the case where you were using a synchronized function in Java but now want to make it suspending in Kotlin, Mutex is the most natural way to make that conversion.",
+      "url": "https://blog.danlew.net/2020/01/28/coroutines-and-java-synchronization-dont-mix/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Drawers in Jetpack Compose",
+      "summary": "In this blog post, Nikit Bhandari shows how to use different types of drawers in Jetpack Compose.",
+      "url": "https://android.jlelse.eu/exploring-drawers-in-jetpack-compose-3131e6f1b07b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Code Organization",
+      "summary": "Artur Dryomov shares some tips for organizing the Java / Kotlin code and tests in your projects.",
+      "url": "https://arturdryomov.dev/posts/kotlin-code-organization/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "Be part of a flourishing team that is self-motivated and takes decision based on data, research and customer feedback. Contribute with your mobile know-how and bring our app to new quality heights. Play an active role on building an awesome reCommerce application that you are proud of.",
+      "url": "https://smrtr.io/3PVMq",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Mobile Engineer, Android",
+      "summary": "Come join our small, but fast-growing team. We're building out our Android Messenger SDK that is integrated into thousands of Android apps. This is an opportunity to go deep into the mobile operating system while still shipping beautiful and quality UI/UX for tens of millions of users.",
+      "url": "https://grnh.se/7663d7791",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "We love Tech. We love Nature. We work hard to make it easy for everyone to explore the world’s most beautiful places. Join Europe’s most successful cycling and hiking app and change the way people explore!",
+      "url": "https://www.komoot.com/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer @ COBI.Bike",
+      "summary": "The Bosch eBike / COBI.Bike Software Team is looking for a passionate & experienced Android Developer who is enthusiastic about connected mobility and hungry to take on development responsibilities on a new app at our rapidly growing start-up.",
+      "url": "https://cobibike.recruitee.com/o/android-developer-fmx-1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin Developer",
+      "summary": "Work with the world's leading brands on Android/Kotlin projects. From anywhere.",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "madman-android",
+      "summary": "The Madman library (Media Ads Manager) enables you to advertise video contents with video ads. If you have your own VAST server and want to render video ads on Android and have full control over the UI, then this library is for you.",
+      "url": "https://github.com/flipkart-incubator/madman-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "cycler",
+      "summary": "The Square Cycler API allows you to easily configure an Android RecyclerView declaratively in a succinct way",
+      "url": "https://github.com/square/cycler",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Keeper",
+      "summary": "A Gradle plugin that infers Proguard/R8 keep rules for androidTest sources.",
+      "url": "https://slackhq.github.io/keeper/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-pokedex",
+      "summary": "Android Pokedex on Jetpack Compose",
+      "url": "https://github.com/zsoltk/compose-pokedex",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Annotation processing for Kotlin",
+      "summary": "Csaba Kozák introduces how to write and test annotation processors that behave well even in Kotlin projects.",
+      "url": "https://www.youtube.com/watch?v=Rz8M-9om_pE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Work Manager & Moshi",
+      "summary": "Two presentations from the January Android Budapest Meetup",
+      "url": "https://www.youtube.com/watch?v=Q1buS8LsKXs&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "With Great Tech Comes Great Responsibility",
+      "summary": "A student guide by Mozilla Foundation for navigating ethical issues in the tech industry.",
+      "url": "https://foundation.mozilla.org/en/initiatives/great-tech-great-responsibility/",
+      "sponsored": false
+    }
+  ]
+}

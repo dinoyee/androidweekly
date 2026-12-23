@@ -1,0 +1,175 @@
+{
+  "number": 292,
+  "date": "2018-01-14",
+  "href": "/issues/issue-292",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Accessibility Tutorial: Getting Started",
+      "summary": "With so much of the population experiencing decreased vision, hearing, mobility, and cognitive function, you should do your best to give everyone the best experience in your apps that you can. Victoria Gonda shows you how.",
+      "url": "https://www.raywenderlich.com/182100/android-accessibility-tutorial-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Android Version Ratchet",
+      "summary": "Mark Murphy examines how the coming enforced minimum sdk versions on the Play store may cause issues for anyone using the support libraries and supporting old Android versions.",
+      "url": "https://commonsware.com/blog/2018/01/08/android-version-ratchet.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Are you interested in building mobile games people want?",
+      "summary": "Google Play apps and games is on Medium. Learn about user experience design principles to help you build Android games that people want and discover how human factors affect gamer behaviour.",
+      "url": "https://medium.com/googleplaydev/how-to-build-mobile-games-with-people-in-mind-cdc480967fcc?utm_source=AndroidWeekly&utm_medium=Newsletter&utm_campaign=Jan14&utm_content=mobilegamesdesign",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A month of Android Accessibility",
+      "summary": "Recently Maksim Golivkin and his team took a month to improve the accessibility of their Android app and serve a wider range of customers.",
+      "url": "https://tech.instacart.com/a-month-of-android-accessibility-1032e2566b25",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding RecyclerView Part 1: The Basics",
+      "summary": "A beginner’s guide to recyclable lists on Android by Nilesh Singh.",
+      "url": "https://android.jlelse.eu/understanding-recyclerview-part-1-the-basics-a7bd07cfae93",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Essentials: Bootcamp by Big Nerd Ranch",
+      "summary": "Network with developers from Fortune 500 companies at our California location. Get help with specific projects. Immerse yourself in this 5-day training. Registration closes Jan 25!",
+      "url": "https://www.bignerdranch.com/bootcamps/courses/android-essentials/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sonarqube code coverage for Kotlin on Android with Bitrise",
+      "summary": "If you use Sonarqube for continuous inspection, Peter-John Welcome shows how to set it up to work with Kotlin Android code as well.",
+      "url": "https://android.jlelse.eu/sonarqube-code-coverage-for-kotlin-on-android-with-bitrise-71b2fee0b797",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mastering Shadows in Android",
+      "summary": "Mert Şimşek shares some details on adding shadows to your UI based on Material Design guidelines.",
+      "url": "https://android.jlelse.eu/mastering-shadows-in-android-e883ad2c9d5b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "gradle scripts for Kotlin lovers",
+      "summary": "It's been announced that Kotlin DSL will be the de facto gradle default, and StefMa took a deeper look at how to use it. He ran into some basic problems that he shares in this post.",
+      "url": "https://medium.com/@StefMa/gradle-scripts-for-kotlin-lovers-1d04e2d0fc34",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "My favorite examples of functional programming in Kotlin",
+      "summary": "One of the great things about Kotlin is that it supports functional programming. Marcin Moskala discusses some simple but expressive functions written in Kotlin.",
+      "url": "https://medium.freecodecamp.org/my-favorite-examples-of-functional-programming-in-kotlin-e69217b39112",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Android Fragments in 2018",
+      "summary": "Daniel Novak knows there are dozens of frameworks and approaches that are trying replace Fragments, but he gives some valid reasons to use them in 2018.",
+      "url": "https://medium.com/inloop/using-android-fragments-in-2018-b9cf0b05b718",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Voice UIs change our lives",
+      "summary": "Mirek Stanek digs into what is so revolutionary in Voice UIs and what the real benefits are of having voice-controlled devices.",
+      "url": "https://chatbotsmagazine.com/how-vuis-change-our-lives-580305244e14",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Enabling ProGuard in an Android Instant App",
+      "summary": "There are techniques for reducing APK size, but there’s one thing that’s absolutely essential for Instant Apps — removing unused code with ProGuard. Wojtek Kaliciński shows you how.",
+      "url": "https://medium.com/google-developers/enabling-proguard-in-an-android-instant-app-fbd4fc014518",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Functional Programming for Android Developers — Part 4",
+      "summary": "In the last post, Anup Cowkur presented higher order functions and closures. In this one, he talks about functional error handling.",
+      "url": "https://medium.freecodecamp.org/functional-programming-for-android-developers-part-4-b7e1d436a62b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "6 magic sugars that can make your Kotlin codebase happier — Part 3",
+      "summary": "Piotr Ślesarew introduces code association and how to use the delegation mechanism of the Kotlin language to make it simple and short, and then more about writing your own DSL.",
+      "url": "https://medium.com/grand-parade/6-magic-sugars-that-can-make-your-kotlin-codebase-happier-part-3-6319a451cd5d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Refactoring utility classes with Kotlin : Shared Preferences",
+      "summary": "Krupal Shah shows how Java Shared Prefs utility classes can be rewritten elegantly using Kotlin. This post is intended for anyone including beginners who want to play around Kotlin.",
+      "url": "https://medium.com/@krupalshah55/manipulating-shared-prefs-with-kotlin-just-two-lines-of-code-29af62440285",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "VectorDrawable Gradients – Part 2",
+      "summary": "We now have gradient support in API24 and later. In this short series of posts, Mark Allison takes a look at how to use them.",
+      "url": "https://blog.stylingandroid.com/vectordrawable-gradients-part1-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 61k Android devs",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer (m/f)",
+      "summary": "Hello! This is Stocard. Join our team and help us build Europe's leading mobile wallet and develop our native Android app for more than 18 Mio. users around the globe. Work with the best available technologies to build the wallet of the future. We're happy to get to know you!",
+      "url": "https://stocard.de/jobs#op-62511-senior-android-developer-mf",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CrepeCake",
+      "summary": "A compile-time AOP engine like AspectJ but easier to use in android application development.",
+      "url": "https://github.com/MEiDIK/CrepeCake",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Shot",
+      "summary": "Shot is a Gradle plugin that simplifies the execution of screenshot tests using Screenshot Tests For Android by Facebook.",
+      "url": "https://github.com/Karumi/Shot",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "videochatguru-android",
+      "summary": "VideoChatGuru is an open-source solution written entirely in Kotlin, based on a WebRTC implementation.",
+      "url": "https://github.com/netguru/videochatguru-android",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Developer Advocacy + Kotlin",
+      "summary": "Huyen chats with Hadi Hariri, VP of Developer Advocacy at JetBrains, about developer advocacy and Kotlin.",
+      "url": "https://www.youtube.com/watch?v=Q_fNJTxUWgI&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "State of React Native for Android",
+      "summary": "In this episode Donn talks to React Native magician Ryan Salva.",
+      "url": "http://fragmentedpodcast.com/episodes/108/",
+      "sponsored": false
+    }
+  ]
+}

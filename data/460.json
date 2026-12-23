@@ -1,0 +1,231 @@
+{
+  "number": 460,
+  "date": "2021-04-04",
+  "href": "/issues/issue-460",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 SPM 與 iOS 共用 KMM 模組",
+      "summary": "Paris Tsiogas 分享透過 Swift Package Manager 與 iOS 共用 Kotlin 跨平台模組的筆記。",
+      "url": "https://www.notion.so/Share-KMM-module-with-iOS-via-SPM-8580006dce61414980216a10a647e9f4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 常見設計模式與應用程式架構",
+      "summary": "Aaqib Hussain 介紹 Android 應用程式常見的設計模式，帶你寫出更簡潔易懂的程式碼。",
+      "url": "https://www.raywenderlich.com/18409174-common-design-patterns-and-app-architectures-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "聽 Jenkins 專家分享採用雲端 CI 後的故事",
+      "summary": "「最難改的是習慣。同一件事做久了，自然會熟悉，卻也可能帶來意料之外的結果。像是明明用不到 Jenkins，卻還是繼續用。別怕改變做法。」——Android 開發者 Artur Dymorov",
+      "url": "https://www.bitrise.io/downloads/mobile-ci-after-jenkins?utm_source=android_weekly&utm_medium=sponsorhsip&utm_campaign=Jenkins2021",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "避免使用 launchIn",
+      "summary": "Bill Phillips 探討為什麼使用 Coroutines 的 launchIn 時需要格外留意。",
+      "url": "https://www.billjings.com/posts/title/avoid-launchin/?up=",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "符合資格的團隊可免費使用聊天與動態消息 API",
+      "summary": "符合資格的團隊可透過 Stream Maker Account 免費使用 Stream 的完整 Chat 與 Activity Feed API，個人專案和新創團隊也用得起，無須信用卡。",
+      "url": "https://getstream.io/blog/maker-account/?utm_medium=promoted_newsletter&utm_source=android_weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 實作模組化導覽",
+      "summary": "Joe Birch 分享在模組化 Android 應用程式中加入 Compose Navigation 時的嘗試與發現。",
+      "url": "https://compose.academy/blog/modular_navigation_with_jetpack_compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App Actions 的自訂 Intent 是什麼？",
+      "summary": "Jessica Dene Earley-Cha 說明如何讓使用者只要說「Hey Google，開啟應用程式並執行 x」，就能一口氣完成操作。",
+      "url": "https://medium.com/google-developers/break-out-from-the-sea-of-android-app-icons-what-are-custom-intents-for-app-actions-74095691f0b6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 讓星系動起來",
+      "summary": "Suleyman Fatih Giris 分享用 Canvas 製作星系動畫時，學到的 Jetpack Compose 動畫技巧。",
+      "url": "https://proandroiddev.com/animating-the-compose-galaxy-cfaea9dd8d09",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中用 Snackbar 復原操作",
+      "summary": "Igor Escodro 探討如何在 Jetpack Compose 中整合 Snackbar，讓使用者能復原剛才的操作。",
+      "url": "https://proandroiddev.com/implementing-snackbar-to-undo-actions-in-jetpack-compose-7b8ec92cf8a7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的重組範圍",
+      "summary": "狀態改變時，Compose 如何決定要重新執行哪些部分？Zach Klippenstein 深入探討其中的機制。",
+      "url": "https://dev.to/zachklipp/scoped-recomposition-jetpack-compose-what-happens-when-state-changes-l78",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Kotlin 集合",
+      "summary": "你聽過 Kotlin 集合，也用過它們，現在正好再多了解一點！",
+      "url": "https://dev.to/kotlin/diving-into-kotlin-collections-587o",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AssistedInject 退場，AssistedInject 萬歲！",
+      "summary": "AssistedInject 函式庫已棄用，Dagger 現在直接提供相同功能。Jake Wharton 分享更新程式碼所需的步驟。",
+      "url": "https://cashapp.github.io/2021-03-31/assisted-inject-is-dead-long-live-assisted-inject",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "處理套件可見性",
+      "summary": "以 Android 11 以上版本為目標的應用程式，只能取得篩選後的應用程式清單，且須宣告要直接互動的應用程式。Meghan Mehta 介紹因應這項功能的最佳做法。",
+      "url": "https://medium.com/androiddevelopers/working-with-package-visibility-dc252829de2d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "了解專案所依賴的 SDK 如何處理資料",
+      "summary": "Fred Chung 分享適合在應用程式開發各階段使用的工具，幫你了解 SDK 和函式庫如何處理與使用資料，更妥善地保護使用者隱私。",
+      "url": "https://medium.com/androiddevelopers/getting-to-know-the-behaviors-of-your-sdk-dependencies-f3dfed07a311",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Dagger 限定在 Gradle 模組內",
+      "summary": "把應用程式拆成多個模組後，Dagger 設定反而變棘手了嗎？Tomáš Mlynarič 示範如何更有效率地將 Dagger 整合到各個模組中。",
+      "url": "https://proandroiddev.com/lock-your-dagger-in-gradle-modules-e4270d61e138",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 AS 4.1 使用 Compose Beta",
+      "summary": "Marcello Galhardo 分享幾個變通做法，將 Jetpack Compose 工具整合到 Android Studio 4.1。",
+      "url": "https://marcellogalhardo.dev/posts/2021/03/30/using-compose-beta-on-as-4-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ki：Kotlin 的新一代互動式 Shell",
+      "summary": "Pasha Finkelshteyn 介紹 Kotlin 的互動式 Shell「ki」。",
+      "url": "https://blog.jetbrains.com/kotlin/2021/04/ki-the-next-interactive-shell-for-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 位 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "謙遜自信的資深 Android 開發者",
+      "summary": "我們打造了真正改變人們生活的軟體 You Need A Budget（YNAB）。團隊友善包容，重視誠信、公平與尊重，一直採 100% 遠端工作。如果你準備好迎接正向改變，我們的 Android 應用程式有許多大計畫等你參與！",
+      "url": "https://ynab.recruiterbox.com/jobs/fk0urrx?source=AndroidWeekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "我們是歐洲領先的 iOS 應用程式開發商，擁有數千萬活躍使用者，每天有數十萬次下載。下一站是 Play Store，我們正在尋找對原生 Android 開發充滿熱情、經驗豐富的夥伴，一起開拓新市場。",
+      "url": "https://bit.ly/3qP4olK",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "onX 的 Android 工程師",
+      "summary": "在 onX，我們每天把對戶外活動的熱愛帶進工作，希望喚醒每個人心中的冒險家。你將運用最新的 Android 與地圖技術，開發一系列廣受歡迎、供數百萬探險者在野外使用的 GPS 應用程式。",
+      "url": "https://onxmaps.hrmdirect.com/employment/job-opening.php?req=1513412",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Holi",
+      "summary": "Holi 是輕量級 Jetpack Compose 函式庫，提供色彩、漸層與實用函式，滿足各種配色需求。",
+      "url": "https://github.com/patilsiddhesh/Holi",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kash",
+      "summary": "Kash 是用 Kotlin 撰寫、由 Kotlin 驅動的 Shell。",
+      "url": "https://github.com/cbeust/kash",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "InflationInject",
+      "summary": "從 XML 載入版面配置時，透過建構子為 View 注入依賴。",
+      "url": "https://github.com/cashapp/InflationInject",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "盜版",
+      "summary": "定期推出的優質內容遭到盜用時，原作者損失的不只是時間與金錢，還得承受挫折。Mark Allison 分享他正面對的困境。",
+      "url": "https://blog.stylingandroid.com/piracy/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 集合概覽",
+      "summary": "本集介紹 Kotlin 標準函式庫提供的集合型別，並探討所有集合都支援的一組常用操作。",
+      "url": "https://www.youtube.com/watch?v=F8jj7e-_jFA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Material Components：Snackbar",
+      "summary": "Snackbar 會在畫面底部顯示簡短訊息，讓使用者知道應用程式的處理狀況。Nick Rout 在這段短講中示範如何使用 Snackbar。",
+      "url": "https://www.youtube.com/watch?v=yLFwKb6lLVo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "行動應用程式安全概覽：如何保護你的專案",
+      "summary": "Nate Ebels 概述 Android 應用程式安全，並提出可立即採取的行動，協助提升專案安全性。",
+      "url": "https://www.youtube.com/watch?v=pegu6VqZmv4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Evgeny Mandrikov 聊 JaCoCo",
+      "summary": "本集《The Developers' Bakery》邀請 Evgeny Mandrikov，暢談測試與程式碼涵蓋率。",
+      "url": "https://thebakery.dev/09/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Annyce Davis",
+      "summary": "Dru 與 Nishant 和 Annyce Davis 聊起她在《Living By The Code》中的訪談，Annyce 也為對談增添了歡笑與熱情。",
+      "url": "https://www.raywenderlich.com/21762771-annyce-davis-podcast-s11-e09",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fragmented：重質勝於量",
+      "summary": "Donn 回歸主持本集單人節目，分享他對重質勝於量的看法，以及這個原則對軟體開發和整體生產力的重要性。",
+      "url": "https://fragmentedpodcast.com/episodes/204/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "#IamaGDE: Kristina Simakova",
+      "summary": "接下來幾個月，Google 將陸續介紹不同產品領域的 Google Developers Experts，分享他們的故事、熱情所在，以及參與社群的精彩成果。",
+      "url": "https://medium.com/google-developer-experts/iamagde-kristina-simakova-adffb183b8c3",
+      "sponsored": false
+    }
+  ]
+}

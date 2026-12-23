@@ -1,0 +1,70 @@
+{
+  "number": 33,
+  "date": "2012-07-27",
+  "href": "/issues/issue-33",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android 設計",
+      "summary": "〈為 Android 設計的訣竅與技巧〉深入介紹多項 Android 設計實務，尤其適合需要支援多種解析度的設計工作。",
+      "url": "http://mobile.smashingmagazine.com/2012/07/26/android-design-tips/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "必備函式庫",
+      "summary": "Jernej Virag 介紹 Android 開發者該認識的必備函式庫。內容與我們的工具箱很相近，每個函式庫都有精要的摘要與說明。",
+      "url": "https://www.virag.si/2012/06/must-have-libraries-in-modern-android-developer-toolbox/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Maven 與 Android 系列",
+      "summary": "Mark Allison 的〈Maven 與 Android〉系列第六篇。",
+      "url": "http://blog.stylingandroid.com/archives/1122",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Synchronized Scrolling 同步捲動函式庫",
+      "summary": "Xavi Rigua 開發的 Synchronized Scrolling 能讓檢視畫面呈現類似 GMail 的同步捲動效果。在含有多封郵件的對話中向下捲動時，寄件者資訊會停留在畫面頂端。",
+      "url": "https://github.com/xrigau/Synchronized-Scrolling/tree/master/XaviRigau-SynchronizedScrolling",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-Simple-Social-Sharing",
+      "summary": "Sergey Tarasevich 在 Github 上提供的函式庫，可協助你將內容分享到 Facebook 或 Twitter。",
+      "url": "https://github.com/nostra13/Android-Simple-Social-Sharing",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-Universal-Image-Loader",
+      "summary": "Universal Image Loader 同樣由 Sergey Terasevich 開發，是可重複使用、功能強大的元件，支援非同步載入、快取與顯示圖片。",
+      "url": "https://github.com/nostra13/Android-Universal-Image-Loader",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "寫作風格",
+      "summary": "Google 發布了官方寫作風格指南。內容多半是常識，也提醒你該重新檢視文案了。",
+      "url": "http://developer.android.com/design/style/writing.html",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "9Patch Resizer",
+      "summary": "處理 Android 的多種像素密度有點麻煩，尤其是 9-patch PNG。這項工具能讀取 xhdpi 的 PNG 或 9.png 檔案，自動產生 ldpi、mdpi 與 hdpi 的 PNG 檔案。做得真好！",
+      "url": "http://code.google.com/p/9patch-resizer/",
+      "sponsored": false
+    },
+    {
+      "section": "Awards",
+      "title": "三場即將登場的 Android 開發競賽",
+      "summary": "Android 開發競賽是展現設計與開發實力的好機會。Michelle Greenline 在文中列出三場競賽。",
+      "url": "http://news.dice.com/2012/07/26/android-development-contests/",
+      "sponsored": false
+    }
+  ]
+}

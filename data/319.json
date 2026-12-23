@@ -1,0 +1,203 @@
+{
+  "number": 319,
+  "date": "2018-07-22",
+  "href": "/issues/issue-319",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MotionLayout 製作 Android 動畫",
+      "summary": "使用 MotionLayout 元件，只需透過 XML 宣告，就能讓其中的內容動起來。Ashraff Hathibelagal 示範如何將它加入 Android Studio 專案，並用它製作幾種不同的動畫。",
+      "url": "https://code.tutsplus.com/tutorials/creating-animations-with-motionlayout-for-android--cms-31497",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 when 何時才算涵蓋所有情況？",
+      "summary": "Ataul Munim 分享使用 Kotlin 的 when 時發現的行為，以及從開源專案 Plaid 學到的一個相關技巧。",
+      "url": "https://medium.com/@ataulm/til-when-is-when-exhaustive-31d69f630a8b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "熟練操作 Android Studio 介面",
+      "summary": "Android Studio 的各項操作都能透過鍵盤快捷鍵完成，還有許多提高效率的小技巧。Jeroen Mols 在系列最後一篇補充介紹更多快捷鍵。",
+      "url": "https://jeroenmols.com/blog/2018/07/16/androidstudioshortcuts3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為行動開發打造持續整合與交付流程",
+      "summary": "Bitrise 為 Fox、InVision、Grindr、PagerDuty 和 40K+ 名開發者自動化建置、測試與部署。運用 170+ 項整合打造工作流程，還能透過 CLI 在本機執行相同設定。註冊 Bitrise，幾分鐘內就能部署 Android 應用程式。",
+      "url": "https://www.bitrise.io/?utm_source=android_weekly&utm_medium=newsletter&utm_campaign=w29",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Vettery 尋找 Android 工作",
+      "summary": "Vettery 專注於開發者職缺，求職者可免費使用。送出個人資料並通過平台審核後，就有機會直接收到知名企業擴編行動開發團隊的面試邀請。",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "線上講座：Kotlin 如何與 Java 互通",
+      "summary": "參加線上討論，與《Kotlin Programming》作者交流，還有機會免費獲得作者簽名書。名額有限，歡迎查看詳情並報名。",
+      "url": "https://attendee.gotowebinar.com/register/6331196152339169281?utm_source=AndroidWeekly&utm_medium=PaidAd&utm_campaign=2018_07_KotlinBook&utm_term=SponsoredAd",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何取得 Google Certified Associate Android Developer 認證",
+      "summary": "Ogunyeiwa Sodiq Opeyemi 分享取得 Google Certified Associate Android Developer 認證的幾個訣竅。",
+      "url": "https://medium.com/@sodiqOladeni/becoming-google-certified-associate-android-developer-907bdb61d79f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "可維護的架構：每日天氣預報",
+      "summary": "Mark Allison 繼續開發易於維護與測試的分層天氣應用程式，示範如何設計良好的應用程式架構。",
+      "url": "https://blog.stylingandroid.com/maintainable-architecture-daily-forecast/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Kotlin Android 專案設定雲端持續整合",
+      "summary": "本文示範如何加入持續整合（CI）、執行測試並產生程式碼涵蓋率報告，以及如何在專案的 README.md 中顯示 CI 與涵蓋率報告。",
+      "url": "https://proandroiddev.com/cloud-continuous-integration-on-android-with-kotlin-project-8d6f12cbf0c4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Gradle 建置指令稿改寫為 Kotlin",
+      "summary": "David Schreiber-Ranner 介紹 Kotlin 在 Android 開發中的另一項用途：撰寫 Gradle 建置指令稿。",
+      "url": "https://pspdfkit.com/blog/2018/moving-your-gradle-build-scripts-to-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 KotlinTest 撰寫資料驅動測試",
+      "summary": "Stephen Samuel 示範如何使用 KotlinTest 函式庫撰寫資料驅動測試，也介紹幾項實用的附加功能。",
+      "url": "https://proandroiddev.com/data-driven-testing-with-kotlintest-a07ac60e70fc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Transformations 與 MediatorLiveData 的反應式模式",
+      "summary": "LiveData 可用來實作部分反應式概念。Jose Alcérreca 介紹幾種實用模式，幫你避開常見陷阱，用 LiveData 打造更具反應性的架構。",
+      "url": "https://medium.com/google-developers/livedata-beyond-the-viewmodel-reactive-patterns-using-transformations-and-mediatorlivedata-fda520ba00b7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 委派處理生命週期",
+      "summary": "Prem Nirmal 示範如何運用 Kotlin 的屬性委派，讓 Fragment 處理生命週期事件時不必檢查 null。",
+      "url": "https://blog.blueapron.io/delegate-your-lifecycle-to-kotlin-17c1d0d876c9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KDispatcher：簡單輕量的 Kotlin 事件匯流排",
+      "summary": "Alexander Minkin 在入門文章中示範如何使用 KDispatcher。Android 上還有 Otto、Greenrobot 的 EventBus 等更常見的事件匯流排，而 KDispatcher 是以 Kotlin 撰寫、專為 Kotlin 設計的函式庫。",
+      "url": "https://medium.com/@sphc/kdispatcher-simple-and-light-weight-event-bus-for-kotlin-e0fa4aaea1c7",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "Asana 開發協作軟體，讓各種團隊都能輕鬆合作。我們正招募有經驗的 Android 工程師，一起規劃並開發下一代行動工作追蹤功能，專注於 Android 平台。",
+      "url": "https://grnh.se/5475c4151",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "wearfaceutils",
+      "summary": "用於 Android 錶面的工具類別。",
+      "url": "https://github.com/purposebakery/wearfaceutils",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pickle",
+      "summary": "透過產生程式碼，在 Android 上實作 Cucumber 測試。",
+      "url": "https://github.com/fourlastor/pickle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlintest",
+      "summary": "靈活且功能完整的 Kotlin 測試工具。",
+      "url": "https://github.com/kotlintest/kotlintest",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SdkSearch",
+      "summary": "Jake Wharton 以 Kotlin 撰寫的 Android 應用程式與 Chrome 擴充功能，可用來搜尋 Android SDK 文件。",
+      "url": "https://github.com/JakeWharton/SDKSearch",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ketro",
+      "summary": "簡單易用的 Kotlin 函式庫，以 Retrofit 和 LiveData 處理請求，讓你輕鬆將錯誤傳遞給上層 Fragment 或 Activity。",
+      "url": "https://smilecs.github.io/ketro/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KDispatcher",
+      "summary": "簡單輕量的 Kotlin 事件分派器。",
+      "url": "https://github.com/Rasalexman/KDispatcher",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.2 Beta 4 已推出",
+      "summary": "現在可透過 Beta 管道取得 Android Studio 3.2 Beta 4。",
+      "url": "https://androidstudio.googleblog.com/2018/07/android-studio-32-beta-4-now-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "更新遊戲以支援新版 Android",
+      "summary": "將遊戲的目標 API 級別更新至最新版，使用者就能享受新版的改進，遊戲也能繼續在舊版 Android 上執行。",
+      "url": "https://android-developers.googleblog.com/2018/07/updating-your-games-for-modern-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Women Techmakers：想參加 10 月 29 日的 Firebase Summit 嗎？",
+      "summary": "想參加 2018 年 10 月 29 日在捷克布拉格舉辦的 Firebase Summit 嗎？Women Techmakers 為今年的活動提供 Firebase Travel Grant 差旅補助，即日起至 8 月 20 日可提出申請。",
+      "url": "https://goo.gl/Pw62KE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 Android Things 1.0",
+      "summary": "Wayne Piekarski 簡介 Android Things 平台、本版新功能、平台如何為量產裝置提供長期支援，以及全新的系統模組（System-on-Module）硬體陣容。",
+      "url": "https://www.youtube.com/watch?v=kPeB04kHpUw&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Windows 上設定 Android 開發環境",
+      "summary": "Nate Ebel 在影片中逐步示範如何在 Windows 電腦上設定 Android 開發環境。",
+      "url": "https://www.youtube.com/watch?v=-Uy7vuV_qPA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從 Java 到 Kotlin：超越 Alt+Shift+Cmd+K",
+      "summary": "Fabio Collini 在演講中對照功能相同的現代 Java 程式碼，示範如何運用 Kotlin 的資料類別、集合、協程和委派等功能簡化 Android 開發。",
+      "url": "https://vimeo.com/279207344",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "剛成為 Android 開發者時，我希望自己早點知道的事",
+      "summary": "Huyen 和 Nate Ebel 聊聊 Nate 剛踏入 Android 開發職涯時，希望自己早點知道的事。",
+      "url": "https://www.youtube.com/watch?v=vlVPJMoNQjM",
+      "sponsored": false
+    }
+  ]
+}

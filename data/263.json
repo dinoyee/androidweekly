@@ -1,0 +1,203 @@
+{
+  "number": 263,
+  "date": "2017-06-25",
+  "href": "/issues/issue-263",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Room 與 RxJava",
+      "summary": "Florina Muntenescu 示範如何使用 RxJava 在 Room 中進行可觀察查詢。",
+      "url": "https://medium.com/google-developers/room-rxjava-acb0cd4f3757",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Not Kotdog：用 Kotlin 與電腦視覺辨識熱狗",
+      "summary": "Adam McNeilly 示範如何用 Kotlin 開發一款判斷「是不是熱狗」的 App。",
+      "url": "https://dev.to/clarifai/not-kotdog-using-computer-vision-to-detect-hot-dogs-in-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在既有 Java 程式碼中導入 Kotlin 的策略",
+      "summary": "分享幾個實用技巧，幫你開始在現有程式碼中導入 Kotlin。",
+      "url": "https://medium.com/@enriquelopezmanas/on-strategies-to-apply-kotlin-to-existing-java-code-6317974717ec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "保護 App，避免 Android 8.0 自動填入帶來的風險",
+      "summary": "Mark Murphy 仍認為 Google 採用 FLAG_SECURE 的決定有誤，但很高興看到 O Developer Preview 3 提供了另一種做法。",
+      "url": "https://commonsware.com/blog/2017/06/13/securing-apps-android-8p0-autofill.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Shape Shifter v1.0 登場",
+      "summary": "過去 2 個月，Alex Lockwood 一直致力於將 Shape Shifter 和 Roman Nurik 的 Android Icon Animator 整合成單一網頁應用程式。",
+      "url": "https://plus.google.com/+AlexLockwood/posts/AtDRT4QxFs2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Kotlin 的隱藏成本（第 3 篇）",
+      "summary": "Christophe 在第 3 篇揭開更多 Kotlin 編譯器的運作細節，並分享撰寫高效率程式碼的新技巧。",
+      "url": "https://medium.com/@BladeCoder/exploring-kotlins-hidden-costs-part-3-3bf6e0dbf0a4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Things 入門",
+      "summary": "Quentin 透過一個專案深入介紹 Android Things，文末也用問答整理解決專案問題的方法。",
+      "url": "https://tengio.com/blog/android-things-for-beginners/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 RxJava 1 到 RxJava 2：了解版本差異",
+      "summary": "Kaushik Gopal 在系列首篇從 RxJava 1 使用者的角度，深入解析 RxJava 2 的變動。",
+      "url": "http://blog.kaush.co/2017/06/21/rxjava1-rxjava2-migration-understanding-changes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "回應 Kaushik Gopal 的〈從 RxJava 1 到 2〉",
+      "summary": "Artem Zin 針對 Kaushik Gopal 本週介紹如何從 RxJava 1 遷移至 2 的文章，就幾個小細節提出看法。",
+      "url": "https://artemzin.com/blog/reply-to-kaushik-gopals-aricle-rxjava-1-rxjava-2-understanding-the-changes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Moviper：Android 的 VIPER 函式庫",
+      "summary": "Mateusz Koślacz 介紹以 Mosby 為基礎的 Android VIPER 函式庫。VIPER 架構將職責劃分為 View、Interactor、Presenter、Entity 和 Routing。",
+      "url": "http://mateuszkoslacz.com/moviper-the-android-viper-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Gradle Wrapper",
+      "summary": "許多開發者每天都會用到 Gradle Wrapper。Bryan Herbst 說明它的用途與運作方式。",
+      "url": "https://medium.com/@bherbst/understanding-the-gradle-wrapper-a62f35662ab7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的 Gitlab CI 工具箱",
+      "summary": "這份程式碼片段與工具集，示範如何使用 Gitlab 為 Android 專案建立 CI 環境。",
+      "url": "http://makingiants.github.io/blog/gitlabci-toolbox-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Tap to Print Android App 挑戰賽",
+      "summary": "想吸引更多使用者嗎？為 App 加入無線列印功能，參加 Tap to Print 挑戰賽，就有機會獲得宣傳與獎金，投稿即可獲得禮物卡。讓你對 App 品質與功能的用心得到肯定，請在 7 月 12 日前提交作品。",
+      "url": "http://taptoprint.bemyapp.com?utm_source=androidweekly&utm_medium=junenewsletter&utm_content=&utm_campaign=taptoprint",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "使用 Fabric 上的 Zendesk kit 加入 App 內客服",
+      "summary": "Fabric 上全新的 Zendesk kit 讓你輕鬆導入 App 內客服。透過 Zendesk 的 Mobile SDK，你也能像 Rovio Games 和 Swiftkey 一樣，快速為 App 加入功能豐富的原生客服支援。立即試用。",
+      "url": "https://www.fabric.io/kits/android/zendesk",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Adapticon",
+      "summary": "Android O 推出自動調整式啟動圖示，可在不同裝置機型上呈現不同形狀。這個網站提供模擬工具，可預覽圖示外觀與動畫效果。",
+      "url": "https://adapticon.tooo.io/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "komoot 徵 Android 開發者：打造入選 Android Excellence 的 App",
+      "summary": "數百萬人透過我們的 App 踏上冒險旅程。我們幫助每個人探索更廣闊的戶外世界。Google Play 也將我們的 App 選入 Android Excellence Program，並評為年度 App 之一。",
+      "url": "https://www.komoot.com/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "你熱衷打造世界級產品，也有 Android App 開發實績嗎？trivago 致力於透過全球飯店搜尋平台，為使用者提供首屈一指的行動體驗。",
+      "url": "https://goo.gl/4pgHkD",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "Letgo 是成長最快的在地買賣行動平台。我們正透過行動裝置推動二手經濟，讓物品都能物盡其用。自 2015 年推出以來，App 下載量已超過 45M，活躍使用者達 20M，目前在巴塞隆納與紐約設有辦公室。",
+      "url": "http://careers.letgo.com/index.php?m=portal&a=details&jobOrderID=6094667&category=extraField192231&option2=technology",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "GeoJson-Viewer",
+      "summary": "在 Android 裝置上檢視 GeoJson 檔案。選取檔案，再從清單中選擇地圖供應商即可。",
+      "url": "https://github.com/Nextome/GeoJson-Viewer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TriangulationDrawable",
+      "summary": "從 JavaScript 的 SVG 三角剖分函式庫移植而來，呈現細緻的三角形動畫。",
+      "url": "https://github.com/nekocode/TriangulationDrawable",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Duo Navigation Drawer",
+      "summary": "一套有特色、彈性高又容易上手的 Android 導覽抽屜函式庫。",
+      "url": "https://github.com/PSD-Company/duo-navigation-drawer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PrivacyStreams",
+      "summary": "透過簡單、一致且兼顧隱私的 API，在 Android 上存取並處理多種類型的個人資料。",
+      "url": "https://github.com/PrivacyStreams/PrivacyStreams",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.1.3 已推出",
+      "summary": "JetBrains 宣布推出 Kotlin 1.1.3，為 Kotlin 1.1 修正錯誤並更新開發工具。",
+      "url": "https://blog.jetbrains.com/kotlin/2017/06/kotlin-1-1-3-is-out/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gradle Summit 2017",
+      "summary": "瀏覽 Gradle Summit 2017 的多場 Kotlin 與 Android 簡報。",
+      "url": "https://www.youtube.com/playlist?list=PLLQbIfXVLZqEFMPsWijGR043NBxwPvgtI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Effective Java：優先使用組合而非繼承",
+      "summary": "在這集迷你 Fragment 中，Donn 討論 Effective Java 系列的第 16 項建議「優先使用組合而非繼承」。",
+      "url": "http://fragmentedpodcast.com/episodes/87/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 71：Things",
+      "summary": "Chet 和 Tor 與 Android Things 團隊的 Lee Campbell、Ari Hausman-Cohen 聊聊這個專案，也談到物聯網的整體發展。",
+      "url": "http://androidbackstage.blogspot.com/2017/06/episode-71-things.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 70：色彩",
+      "summary": "Chet 和 Tor 與 Romain Guy 聊色彩，從裝置如何呈現色彩、人眼如何感知色彩，談到 sRGB、廣色域顯示器等技術與規格，以及 Android O 預覽版已提供的色彩功能。",
+      "url": "http://androidbackstage.blogspot.com/2017/06/episode-70-color.html",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Developer Economics 2017 年第 3 季調查",
+      "summary": "這份調查由開發者設計，題目 100% 切合開發者的經驗。填答後，你將有機會比較自己與同一國家其他開發者的答案，並在 7 月免費取得整理主要調查結果的報告。",
+      "url": "https://s.developereconomics.com/en/?campaign=DE3Q17AndroidWeekly",
+      "sponsored": false
+    }
+  ]
+}

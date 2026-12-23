@@ -1,0 +1,70 @@
+{
+  "number": 36,
+  "date": "2012-09-07",
+  "href": "/issues/issue-36",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式營利案例分析",
+      "summary": "要靠應用程式賺錢並不容易。這篇文章用案例探討怎麼做能賺錢，又有哪些做法可能失敗。",
+      "url": "http://mssoni.blogspot.in/2012/08/app-monetization-as-case-study-omnidesk.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 ContentProvider 處理二進位資料",
+      "summary": "Wolfram Rittmeyer 在這篇教學中說明如何使用 ContentProvider 處理二進位資料。",
+      "url": "http://www.grokkingandroid.com/handling-binary-data-with-contentproviders/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "加入搜尋建議",
+      "summary": "Wolfram Rittmeyer 的另一篇教學示範如何實作搜尋建議。",
+      "url": "http://www.grokkingandroid.com/android-tutorial-adding-suggestions-to-search/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Asynchronous Http Client",
+      "summary": "這款 Android 非同步 HTTP 用戶端以 Apache 的 HttpClient 函式庫為基礎，採用回呼機制。所有請求都在應用程式的 UI 主執行緒之外執行，再透過 Android 的 Handler 傳遞訊息，讓回呼程式碼在建立該回呼的執行緒上執行。",
+      "url": "http://loopj.com/android-async-http/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Menudrawer",
+      "summary": "Android Menu Drawer 參考這篇文章（http://android.cyrilmottier.com/?p=658），以 Android 函式庫專案實作可從側邊滑入的應用程式選單。",
+      "url": "https://github.com/SimonVT/android-menudrawer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Wizard Builder",
+      "summary": "Wizard Builder 可幫你輕鬆為應用程式建立分步操作精靈。",
+      "url": "https://github.com/ramdroid/WizardBuilder",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "The Ultimate Android Library",
+      "summary": "這個資源集和我們的工具箱類似，收錄了不少實用的函式庫。",
+      "url": "http://www.theultimateandroidlibrary.com/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 4.0 裝置占比超過 20%",
+      "summary": "好消息！最新 Android 裝置版本分布顯示，執行高於 Android 4.0 版本的裝置占比已略高於 20%。",
+      "url": "http://developer.android.com/about/dashboards/index.html",
+      "sponsored": false
+    },
+    {
+      "section": "App of the Week",
+      "title": "Emacs",
+      "summary": "獻給硬派玩家：在 Android 上也能用 Emacs。",
+      "url": "https://play.google.com/store/apps/details?id=com.zielm.emacs",
+      "sponsored": false
+    }
+  ]
+}

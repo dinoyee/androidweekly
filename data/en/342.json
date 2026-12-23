@@ -1,0 +1,133 @@
+{
+  "number": 342,
+  "date": "2018-12-30",
+  "href": "/issues/issue-342",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "What did I learn about Android Development in 2018",
+      "summary": "Danny Boyukliev shares a retrospective of his past 12 months, and he can’t help but be grateful about the things he learned in 2018.",
+      "url": "https://medium.com/@danailboyukliev/what-did-i-learn-about-android-development-in-2018-9a7f0fd6a34",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Cloud Build for Android",
+      "summary": "While Google Cloud Build is not very prevalent in the Android community, Ryan Harter sees it as quite promising for Android builds due to its Docker-based build configuration and availability of high memory build machines at great prices.",
+      "url": "https://ryanharter.com/blog/cloud-build/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lifecycle Observing LiveData",
+      "summary": "Nick Rose's realized that his approach in a previous article gives too much responsibility to the ViewModel. In this article, he writes about a different way to achieve the same result but with class responsibilities better contained.",
+      "url": "https://medium.com/@nicholas.rose/lifecycle-observing-livedata-4600149cd072",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Muselee 1: Library Versions",
+      "summary": "Mark Allison starts to build Muselee, where he will be creating an app from scratch and explore how making sensible decisions early on can significantly simplify things as the project grows.",
+      "url": "https://blog.stylingandroid.com/muselee-library-versions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How we built one of the Google Play’s Best Apps of 2018",
+      "summary": "Gábor Horváth describes how he and his team took the VIMAGE app from idea to being chosen as one of the Most Entertaining Apps of 2018 on Google Play.",
+      "url": "https://medium.com/@dev.gaborhorvath/how-we-built-one-of-the-google-plays-best-apps-of-2018-the-vimage-6510af84eef6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Creating Kotlin DSLs",
+      "summary": "Wolfram Rittmeyer loves to build Domain Specific Languages (DSLs) in Kotlin because it's so easy. Here he takes you step by step to building your own.",
+      "url": "https://www.grokkingandroid.com/creating-kotlin-dsls/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines and Idling Resources",
+      "summary": "Michael Bukachi shows how to integrate coroutines with Espresso Idling Resources.",
+      "url": "https://medium.com/@michaelbukachi/coroutines-and-idling-resources-c1866bfa5b5d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Decalogue of a Pro Media App",
+      "summary": "In this short article, Marcin Adamczewski reveals 10 tips that will help you create a pro media application.",
+      "url": "https://proandroiddev.com/the-decalogue-of-a-pro-media-app-6b6eac0156fc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pitfalls of a foreground Service lifecycle",
+      "summary": "As part of Google Play’s target API level requirement existing apps need to target at least Android 8.0. One of the migration steps is related to background services. Maciek Witowski describes some of the pitfalls.",
+      "url": "https://medium.com/@maciekwitowski/pitfalls-of-a-foreground-service-lifecycle-59f014c6a125",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Playing with Kotlin",
+      "summary": "Philippe Boisney built a showcase Android app with a backend on Google App Engine and Firebase, all written in Kotlin.",
+      "url": "https://medium.com/@Phil_Boisney/playing-with-kotlin-you-know-everything-john-doe-8275a6e98a96",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "All About Android Development In 2018",
+      "summary": "Here's an overview of most of the important Android developments in 2018.",
+      "url": "https://blog.mindorks.com/all-about-android-development-in-2018",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Adele: Design Systems and Pattern Libraries Repository",
+      "summary": "The repository of publicly available design systems and pattern libraries",
+      "url": "https://adele.uxpin.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Place a job post & reach over 65k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "NoBullshit",
+      "summary": "A sample project entirely written in Kotlin. Backend/Frontend with Ktor and Android app",
+      "url": "https://github.com/PhilippeBoisney/NoBullshit",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Korlibs",
+      "summary": "Korlibs is a set of Kotlin Common modern libraries to do full stack development aiming Kotlin 1.2.",
+      "url": "https://korlibs.soywiz.com/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 2018 Highlights",
+      "summary": "Take a look back at some highlights from Android developer in 2018",
+      "url": "https://www.youtube.com/watch?v=CqBCLM-VDlE&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Tracking Network Requests With x-Request-ID",
+      "summary": "In this short fragment, Kaushik explains how you can trace network requests from your app by adding a special header. Easily trace an HTTP request all the way from a client to your backend web process",
+      "url": "https://fragmentedpodcast.com/episodes/145/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Droidcon Boston, April 8th-9th, 2019",
+      "summary": "Droidcon Boston is back! Join the vibrant New England Android community for two days of technical deep dives on April 8th-9th, 2019 showcasing 30+ speakers from all around the world. Interested in speaking? Submit a proposal before the end of January 2019 http://bit.ly/dcbos-19-cfp. Willing to attend? Get 10% off your ticket using the code ANDROID-WEEKLY-10-OFF",
+      "url": "https://www.eventbrite.com/e/droidcon-boston-2019-tickets-51797973132?discount=ANDROID-WEEKLY-10-OFF",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "number": 429,
+  "date": "2020-08-30",
+  "href": "/issues/issue-429",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dark Theme with MDC",
+      "summary": "Chris Banes shows how we can adapt our apps to support dark themes using Material Design Components (MDC).",
+      "url": "https://medium.com/androiddevelopers/dark-theme-with-mdc-4c6fc357d956",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Refactoring from LiveData to Coroutines & Flow",
+      "summary": "Jossi Wolf shows how he refactored an app that used LiveData incorrectly/inefficiently to an improved version using Coroutines Flow.",
+      "url": "https://medium.com/@jossiwolf/refactoring-from-livedata-to-coroutines-flow-e73b6c59f5ad",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ditch the emulators for real Android devices",
+      "summary": "Kobiton enhances your mobile app testing process by giving you access to hundreds of real devices. And now with Intelligent Test Automation, your process gets easier with scriptless automation. Start a free trial today.",
+      "url": "https://kobiton.com/lp-androidtesting-androidweekly/?utm_campaign=August%202020%20Android%20Weekly&utm_source=Android_weekly&utm_content=ditch%20emulators",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animating your keyboard (part 2) - Reacting to WindowInset animations",
+      "summary": "Chris Banes shows how to create seamless keyboard animations using WindowInsetAnimation.",
+      "url": "https://medium.com/androiddevelopers/animating-your-keyboard-reacting-to-inset-animations-839be3d4c31b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animating your Keyboard (part 1)",
+      "summary": "Chris Banes introduces the new WindowInsets APIs for checking the keyboard (IME) visibility and size",
+      "url": "https://medium.com/androiddevelopers/animating-your-keyboard-fb776a8fb66d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Motion with MDC",
+      "summary": "Hunter Stich shows how the Material motion system distills common transitions into a group of simple patterns for a smoother, more understandable user experience.",
+      "url": "https://medium.com/androiddevelopers/material-motion-with-mdc-c1f09bb90bf9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Port forwarding for Android app development",
+      "summary": "Bevan Steele shows how to redirect ports on your development device in order to develop both app and backend on the same computer.",
+      "url": "https://www.rockandnull.com/android-port-forwarding/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 1.4 Release",
+      "summary": "Kevin Galligan lists several Kotlin Multiplatform libraries that have been updated for Kotlin 1.4.",
+      "url": "https://medium.com/@kpgalligan/kotlin-1-4-release-62698f37311d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing Constraint Layout 2.0",
+      "summary": "Sean McQuillan describes several new features in Constraint Layout 2.0!",
+      "url": "https://medium.com/androiddevelopers/introducing-constraint-layout-2-0-9daa3e99995b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Under the hood of Jetpack Compose — part 2 of 2",
+      "summary": "Over two posts Leland Richardson explains the benefits of Compose and looks at how it works under the hood. In this post, he looks at how Compose works under the hood.",
+      "url": "https://medium.com/androiddevelopers/under-the-hood-of-jetpack-compose-part-2-of-2-37b2c20c6cdd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Jetpack Compose — Part 1 of 2",
+      "summary": "Over two posts Leland Richardson explains the benefits of Compose and looks at how it works under the hood. To start, in this post, he discusses the challenges Compose addresses, the reasons behind some of the design decisions, and how those help app developers.",
+      "url": "https://medium.com/androiddevelopers/understanding-jetpack-compose-part-1-of-2-ca316fe39050",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Optimizing Play Store Review Times",
+      "summary": "After some investigation, Dan Lew discovered an interesting property of the Play Store: changes to any track causes reviews to be reset for every track.",
+      "url": "https://blog.danlew.net/2020/08/27/optimizing-play-store-review-times/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Shrinking a Kotlin binary by 99.2%",
+      "summary": "Jake Wharton shows how to track down some compiled file size changes and gain better insights into dependency changes using the dependency-tree-diff Gradle plugin.",
+      "url": "https://jakewharton.com/shrinking-a-kotlin-binary/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Announcing Jetpack Compose Alpha!",
+      "summary": "Google announces the release of the alpha of Jetpack Compose, the modern UI toolkit designed to help you quickly and easily build beautiful apps across all Android platforms, with native access to the platform APIs",
+      "url": "https://android-developers.googleblog.com/2020/08/announcing-jetpack-compose-alpha.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How we scaled technical discussions in the Android team",
+      "summary": "In this article, Sakis Kaliakoudas covers the tools he and his team used to facilitate technical discussions, as they grew from 5 to 40 engineers in the span of 4 years.",
+      "url": "https://medium.com/babylon-engineering/how-we-scaled-technical-discussions-in-the-android-team-f0e198f069b1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Attacking Build Times With Sample Apps",
+      "summary": "Bill Phillips starts with a high-level overview of the kinds of tactics used to directly tackle a long build time, and then he addresses a technique in some more detail: the sample app.",
+      "url": "https://cashapp.github.io/2020-08-25/attacking-build-times-with-sample-apps",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Theming with MDC: Shape",
+      "summary": "Nick Rout focuses on shape theming using the Material Design Components (MDC) library.",
+      "url": "https://medium.com/androiddevelopers/material-theming-with-mdc-shape-126c4e5cd7b4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Theming with MDC: Type",
+      "summary": "Nick Rout focuses on type theming using the Material Design Components (MDC) library.",
+      "url": "https://medium.com/androiddevelopers/material-theming-with-mdc-type-8c2013430247",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material Theming with MDC: Color",
+      "summary": "Nick Rout focuses on color theming using the Material Design Components (MDC) library.",
+      "url": "https://medium.com/androiddevelopers/material-theming-with-mdc-color-860dbba8ce2f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "We Recommend Material Design Components",
+      "summary": "Android users expect your app to look and behave in a way that’s consistent with the platform, best achieved using the Material Design Components (MDC) library. Nick Butcher outlines the many benefits of using MDC, explaining why it’s the recommended solution.",
+      "url": "https://medium.com/androiddevelopers/we-recommend-material-design-components-81e6d165c2dd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animating your Keyboard (part 1)",
+      "summary": "Chris Banes describes the new WindowInsets APIs for checking the keyboard (IME) visibility and size, along with examples of how to use it.",
+      "url": "https://medium.com/androiddevelopers/animating-your-keyboard-fb776a8fb66d",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer at Big Nerd Ranch",
+      "summary": "Big Nerd Ranch specializes in developing business-building mobile apps for our clients, teaching fellow developers, and writing our best selling Big Nerd Ranch Guides. We are looking for Android Engineers to join our team. Learn more about us: https://www.bignerdranch.com/about-us/careers/",
+      "url": "https://bignerdranch.applytojob.com/apply/7F7KvYn0Mg/Android-Developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Top 10 Health&Fitness App recruiting a Senior Dev",
+      "summary": "Join Fabulous: 🎖Top 10 Health&Fitness app, material design award winner, and nominated among Best Android Apps. If you really care about crafting a great experience that helps people change their lives, join us!",
+      "url": "https://blog.thefabulous.co/jobs-opening/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "At Doist, our mission is to inspire the workplace of the future by creating simple yet powerful productivity tools that promote a more fulfilling way to work and live. We're looking for a passionate Android developer who is excited to continue improving Todoist and Twist.",
+      "url": "https://doist.com/jobs/#senior-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer (Java/Kotlin)",
+      "summary": "We're looking for an Android Engineer (Java/Kotlin) in Berlin who will join our international tech team as soon as possible in creating one of the fastest growing companies in the heating market.",
+      "url": "https://www.thermondo.de/unternehmen/jobs/berlin-zentrale/position/240401/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Showkase",
+      "summary": "Showkase is an annotation-processor based Android library that helps you organize, discover, search and visualize Jetpack Compose UI elements",
+      "url": "https://github.com/airbnb/Showkase",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "diffuse",
+      "summary": "Diffuse is a tool for diffing APKs, AABs, AARs, and JARs in a way that aims to provide both a high-level view of what changes along with important detailed output",
+      "url": "https://github.com/JakeWharton/diffuse",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "constraintlayout",
+      "summary": "ConstraintLayout is an Android layout component that allows you to position and size widgets in a flexible way. These are the official sources for the control.",
+      "url": "https://github.com/androidx/constraintlayout",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "material-components-android-compose-theme-adapter",
+      "summary": "A Google library that enables reuse of Material themes defined in XML for theming in Jetpack Compose.",
+      "url": "https://github.com/material-components/material-components-android-compose-theme-adapter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dependency-tree-diff",
+      "summary": "An intelligent diff tool for the output of Gradle's dependencies task",
+      "url": "https://github.com/JakeWharton/dependency-tree-diff",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-samples",
+      "summary": "This repository contains a set of individual Android Studio projects to help you learn about Compose in Android. Each sample demonstrates different use cases, complexity levels and APIs.",
+      "url": "https://github.com/android/compose-samples",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "ML Kit Pose Detection Makes Staying Active at Home Easier",
+      "summary": "Google announced they've officially added Pose Detection to the ML Kit lineup.",
+      "url": "https://developers.googleblog.com/2020/08/introducing-ml-kit-pose-detection.html?linkId=98354809&m=1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Join us for Google Assistant Developer Day on October 8",
+      "summary": "Join the Google Assistant Developer Day on Thursday, October 8, to learn more about new tools and features we’re building for developers to bring Google Assistant to mobile apps and Smart Displays and help drive discoverability and engagement via voice",
+      "url": "https://developers.googleblog.com/2020/08/join-us-for-google-assistant-developer-day.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Android 11",
+      "summary": "Four presentations from GDG Bucharest August 2020 Meetup: What's new in Android 11 by Cosmin Ștefan, Dependency Injection in Android with Hilt by Manuel Ernesto, Jetpack Compose by Wolfram Rittmeyer, and Navigation library by Carlo Lucera.",
+      "url": "https://www.youtube.com/watch?v=P4qzFGyrO4U&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Animating your keyboard using WindowInsets",
+      "summary": "Android 11 added the ability to control the keyboard, even scrolling it in and out synchronized with your app’s content. This video demonstrates how to implement this behaviour, and covers the new Jetpack functionality enabling this for easier WindowInset handling.",
+      "url": "https://www.youtube.com/watch?v=acC7SR1EXsI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose for existing apps",
+      "summary": "Jetpack Compose is now in alpha and you might want to start adding it to your existing apps.",
+      "url": "https://www.youtube.com/watch?v=PjQdFmiDgwk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Thinking in Compose",
+      "summary": "Jetpack Compose is the new next generation UI toolkit. It uses a declarative component based paradigm for building UIs easily and quickly",
+      "url": "https://www.youtube.com/watch?v=SMOhl9RK0BA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose by example",
+      "summary": "Walk through examples of theming, animation, layout and more, demonstrating how to customize and combine components to build real UIs. We",
+      "url": "https://www.youtube.com/watch?v=DDd6IOlH3io",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage: Jetpack Compose Alpha",
+      "summary": "In this episode, Clara Bayarri, Matvei Malkov, and Anna-Chiara Bellini are joining Chet and Romain to talk about this milestone release of Jetpack Compose.",
+      "url": "http://androidbackstage.blogspot.com/2020/08/episode-147-jetpack-compose-alpha.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FAndroidDevelopersBackstage+%28Android+Developers+Backstage%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Sitting down with the Kotlin Advocates",
+      "summary": "Hadi sits down with the Kotlin Advocates at JetBrains to discuss the life of a Kotlin advocate, the Kotlin 1.4 release, as well as the online Kotlin 1.4 event happening in October.",
+      "url": "https://talkingkotlin.com/kotlin-advocates/",
+      "sponsored": false
+    }
+  ]
+}

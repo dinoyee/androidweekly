@@ -1,0 +1,189 @@
+{
+  "number": 216,
+  "date": "2016-07-31",
+  "href": "/issues/issue-216",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "提升 Android 開發效率的實務做法",
+      "summary": "Sergii Zhuk 分享他與團隊用來提升 Android 開發效率的幾項實務做法。",
+      "url": "https://medium.com/@sergii/best-practices-for-android-developer-productivity-cfd6ffba804c#.qd6ijgavr",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的應用程式能感知情境嗎？（第 2 篇）",
+      "summary": "Roberto Orgiu 延續本系列，探討新版 Awareness APIs 中採用輪詢方式的 Snapshot API。",
+      "url": "http://www.andevcon.com/news/is-your-app-aware-part-2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "由內而外認識 ConstraintLayout（第 2 篇）",
+      "summary": "Dave Smith 從內部程式碼的組織方式談起，深入解析靈活的新容器 ConstraintLayout 如何運作。",
+      "url": "http://wiresareobsolete.com/2016/07/constraintlayout-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你好，RxJava",
+      "summary": "Sameer Dhakal 分享另一篇深入介紹 RxJava 的入門文章。",
+      "url": "https://medium.com/fuzz/howdy-rxjava-8f40fef88181#.hjebwkaa5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 從零開始：背景作業",
+      "summary": "網路請求或緩慢的資料庫查詢等耗時作業，必須移到其他執行緒執行，才能讓使用者繼續操作應用程式，避免發生 ANR。Paul Trebilcox-Ruiz 示範具體做法。",
+      "url": "http://code.tutsplus.com/tutorials/android-from-scratch-background-operations--cms-26810",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 與 Dagger 2（依賴注入）（第 10 篇）",
+      "summary": "在系列最後一篇，Juan Saravia 簡介如何在 Kotlin 中使用 Dagger 2，並說明讓它在 Keddit 範例應用程式中運作所需的步驟。",
+      "url": "http://www.andevcon.com/news/keddit-part-10-kotlin-dagger-2-dependency-injection",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Data Binding 的事件處理",
+      "summary": "Android Data Binding 提供三種在版面配置檔中設定事件監聽器的方式，可依需要選擇最方便的一種。",
+      "url": "https://medium.com/google-developers/android-data-binding-the-big-event-2697089dd0d7#.ku4wu5few",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用自訂 Parcelable 時要留意使用情境",
+      "summary": "應用程式自行定義、未包含在 Android 框架中的 Parcelable 類別，多年來用於 Intent extras 時偶爾會出問題。",
+      "url": "https://commonsware.com/blog/2016/07/22/be-careful-where-you-use-custom-parcelables.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "秀出你的 Gradle 任務",
+      "summary": "這裡整理了一組 Android 開發實用的 Gradle 任務。",
+      "url": "https://www.reddit.com/r/androiddev/comments/3ig3gm/show_us_your_gradle_tasks/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedVectorDrawable Bundles",
+      "summary": "Mark Allison 示範另一種在原始碼層級封裝 AnimatedVectorDrawable 的方式，這次介紹的是 AnimatedVectorDrawable Bundles。",
+      "url": "https://blog.stylingandroid.com/animatedvectordrawable-bundles/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 測試入門（第 3 篇）",
+      "summary": "在第 3 篇中，Rebecca Franks 示範如何從 GitHub API 取得使用者清單，並為這項功能撰寫單元測試。",
+      "url": "https://riggaroo.co.za/introduction-android-testing-part3/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired 改變你熟悉的求職方式",
+      "summary": "Hired 讓錄取邀約主動找上你，省去逐一投遞履歷的時間。在 Hired 上申請一次，就能應徵 4,000+ 家公司。",
+      "url": "http://www.hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_content=endof&utm_campaign=q3-16",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "重新檢視行動介面的下拉選單",
+      "summary": "為了了解下拉選單與其他選擇方式如何影響使用者完成操作的時間，Klaus Schaefers 做了幾項 UX 實驗。",
+      "url": "https://medium.com/theuxblog/mobile-dropdowns-revisited-17358ceb5340#.4jzi5s8mr",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深行動應用程式開發者（Android）",
+      "summary": "Johnson & Johnson 正在招募資深 Android 行動應用程式開發者，加入步調快、勇於創新且備受矚目的團隊，為商業與研發部門打造網頁及行動軟體。",
+      "url": "http://www.Click2Apply.net/79bp53mhkm",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "Yelp 幫助消費者找到優質在地商家。我們正在打造新產品，也持續投資 Android 基礎架構，歡迎喜歡為數百萬人打造愉快、吸引人的使用體驗，並樂於為產品負責的 Android 開發者加入。",
+      "url": "https://jobs.lever.co/yelp/46136fee-03e6-4766-b6ad-a8b87c0bf9cd?lever-source=Android_Weekly_Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Citymapper Android 開發者",
+      "summary": "Citymapper 正在重新設計人們在城市裡找路的方式。我們是已獲資金挹注的倫敦新創公司，旗下應用程式曾獲「編輯精選」，也曾在 Google I/O 亮相。我們還想做得更多，正在尋找熱愛 UI、喜歡解難題且有抱負的 Android 開發者。",
+      "url": "https://citymapper.workable.com/jobs/170231",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "加入我們位於德國杜塞道夫的 Rheinfabrik 行動軟體工程團隊。",
+      "url": "http://bit.ly/2allfuC",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Passions Hacked：Booking.com 公開黑客松",
+      "summary": "行動開發高手，準備好接受挑戰了嗎？發揮你的熱情，用創新方法打造可靠的行動體驗，幫助最勇於探險的人探索世界。立即報名線上競賽，入選就能前往阿姆斯特丹！",
+      "url": "https://workingatbooking.com/passions-hacked/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SlyceMessaging",
+      "summary": "可自訂的 Android 訊息傳遞函式庫。",
+      "url": "https://github.com/snipsnap/SlyceMessaging",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "findbugs-android",
+      "summary": "這款 Gradle 外掛程式會為 Android 應用程式或函式庫專案的每個建置變體建立 FindBugs 任務。",
+      "url": "https://github.com/ChaitanyaPramod/findbugs-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "overpasser",
+      "summary": "提供支援鏈式呼叫的 Java 介面，可透過 Overpass API 查詢 OpenStreetMap 資料，省去手動組合查詢字串的工夫。",
+      "url": "https://github.com/zsoltk/overpasser",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ReactiveCache",
+      "summary": "使用 ReactiveCache 快取資料，就像在 Observable 鏈中加上一道轉換。它的 API 提供 RxJava 的 Transformer 與 Observable 型別，讓快取操作自然融入資料流。",
+      "url": "https://github.com/VictorAlbertos/ReactiveCache",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "auto-value-map",
+      "summary": "這個 AutoValue 擴充套件可產生 Map，以欄位名稱為鍵、對應的欄位值為值。",
+      "url": "https://github.com/cynnyx/auto-value-map",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "數據節省模式（Data Saver）",
+      "summary": "透過 ConnectivityManager 新增的 API，可以檢查 Data Saver 目前的狀態，據此調整應用程式的數據用量。",
+      "url": "https://www.youtube.com/watch?v=H-9xKmuwawg&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "邁向 Clean Architecture 的半途紀實",
+      "summary": "Dmytro Voronkevych 分享一款安裝次數超過 1 億、每天有數百萬人使用且獲利豐厚的 Android 應用程式，如何從既有程式碼起步，隨著規模成長逐步轉向 Clean Architecture。",
+      "url": "https://www.youtube.com/watch?v=R89ufpJI3SY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "逆向工程不只是駭客的工具",
+      "summary": "Jon Reeve 在這場演講中選用幾款持續改進的 Android 逆向工程工具，以簡單的真實案例示範如何發揮這些工具的實用價值。",
+      "url": "https://www.youtube.com/watch?v=kgJvkkr2Iuk&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

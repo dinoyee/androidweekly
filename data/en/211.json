@@ -1,0 +1,210 @@
+{
+  "number": 211,
+  "date": "2016-06-26",
+  "href": "/issues/issue-211",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Interfaces for presenters in MVP are a waste of time!",
+      "summary": "This discussion is about whether creating an interface for the Presenter in MVP is really needed.",
+      "url": "http://blog.karumi.com/interfaces-for-presenters-in-mvp-are-a-waste-of-time/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improving Stability Private C/C++ Symbol Restrictions in Android N",
+      "summary": "As documented in the Android N behavioral changes, to protect Android users and apps from unforeseen crashes, Android N will restrict which libraries your C/C++ code can link against at runtime.",
+      "url": "http://android-developers.blogspot.com/2016/06/improving-stability-with-private-cc.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Presentation Model and Passive View in MVP",
+      "summary": "As we all know a good programmer is the one who can propose good separation of concerns, so the code is readable and understandable by anyone.",
+      "url": "https://medium.com/@andrzejchm/presentation-model-and-passive-view-in-mvp-the-android-way-fdba56a35b1e#.1ohcmw8o6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "No More findViewById",
+      "summary": "One of the features of developing an Android application with Android Studio is data binding. The most basic thing you get is elimination of findViewById!",
+      "url": "https://medium.com/google-developers/no-more-findviewbyid-457457644885#.t9mh59nv7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Snazzy git blaming",
+      "summary": "Zarah Dominguez gets fancy with git history.",
+      "url": "http://www.zdominguez.com/2016/06/snazzy-git-blaming.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Vice: A Regression Test Generation Library",
+      "summary": "The Philosophical Hacker introduces Vice, a recent library that helps to reduce the burden of writing regression tests.",
+      "url": "http://www.philosophicalhacker.com/post/vice-a-regression-test-generation-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout – Part 4",
+      "summary": "In the last article Mark Allison looked at how to create constraints to position a widget relative to another or the parent ConstraintLayout, but he can also fine tune the size and positioning by using a few layout parameters on the child widgets",
+      "url": "https://blog.stylingandroid.com/constraintlayout-part-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Auto-Initialize your Android Library",
+      "summary": "How to avoid manual initialization methods in your Android library. Automatically initialise your library with the app's context on start up.",
+      "url": "https://medium.com/@andretietz/auto-initialize-your-android-library-2349daf06920#.symblhigu",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Get the Playbook app for developers",
+      "summary": "Stay up to date with features and best practices that will help you grow a successful app or game business on Google Play.",
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.secrets&utm_source=newsletter&utm_medium=email&utm_content=ad1&utm_campaign=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "PSPDFKit - The Industry Leading Mobile PDF Library",
+      "summary": "Trusted by Atlassian, Box, IBM and more - the industry leading mobile PDF library helps you achieve seamless viewing, annotation editing and fast indexed search of PDFs. The library can be customized and easily integrated no matter the use case. Used by thousands of companies and touched by millions of people everyday.",
+      "url": "https://pspdfkit.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired is the best place to find engineering jobs",
+      "summary": "Bored at work? Want to try a new stack? Find 3500+ great tech companies on Hired who will compete to hire you. Try it today.",
+      "url": "https://hired.com/?utm_source=newsletter&utm_medium=androidweekly&utm_term=cat-tech-android&utm_campaign=q2-16&utm_location=us&utm_content=bestplace",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Mobile App UX Design: Grid View For Products",
+      "summary": "The thing that people really want is helpful information and they appreciate layouts which provide enough information for them to make a fully informed buying decision.",
+      "url": "https://uxplanet.org/mobile-app-ux-design-grid-view-for-products-947e94c1fcb8#.amrvqbh58",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Android TV & Chill",
+      "summary": "A concept for what it would be like ordering fast-food on Android TV…",
+      "url": "https://medium.com/@hitherejoe/android-tv-chill-3ba9c413daef#.3wztaei2b",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer",
+      "summary": "OutBank is Germany’s largest independent banking app, that simplifies your finances by consolidating all accounts and transactions in one secure and smart app. We are searching for a skilled and talented Android Developer (m/f). Become part of a dynamic, international team.",
+      "url": "http://www.outbank.de/it/developers/2015/10/26/android-developer-mf",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer at Microsoft",
+      "summary": "We’re looking for experienced Android engineers to come and help us reinvent email and calendar on mobile for millions of people. Based in SF or NY, you'd be part of the Outlook for Android team, building the best user experience out there alongside our server and design teams.",
+      "url": "https://aka.ms/d9nqhi",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Quill",
+      "summary": "Quill is the beautiful Android app for your Ghost blog.",
+      "url": "https://github.com/vickychijwani/quill",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EspressoDescendantActions",
+      "summary": "Custom espresso actions for operating on descendant views such as children of a RecyclerView",
+      "url": "https://github.com/joerogers/EspressoDescendantActions",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DroidMVP",
+      "summary": "Small Android library to help you incorporate MVP, Passive View and Presentation Model patterns in your app.",
+      "url": "https://github.com/andrzejchm/DroidMVP",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.2 Preview 4 Available",
+      "summary": "Preview 4 resolves the largest amount of bugs in the 2.2 release to date and includes some minor new features.",
+      "url": "https://sites.google.com/a/android.com/tools/recent/androidstudio22preview4available?pli=1",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Plugin 2.1.0 DSL Reference",
+      "summary": "This is the DSL reference for Android Gradle Plugin.",
+      "url": "http://google.github.io/android-gradle-dsl/current/index.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Designing for Split-Screen Multi-Window",
+      "summary": "Multi-window opens up a lot of new possibilities, but designing for split-screen multi-window starts with a responsive UI. With a few special considerations, you’ll have a great looking app.",
+      "url": "https://www.youtube.com/watch?v=hi5R0gq9tdA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Swisstem UI",
+      "summary": "In this episode, Chet and Tor talk with Jorim Jaggi, Selim Cinek and Adrian Roos from the System UI team about all the \"math-gic\" behind the animations in Lollipop, Marshmallow and N.",
+      "url": "http://androidbackstage.blogspot.com/2016/06/episode-51-swisstem-ui.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "5217 and Mutative Design",
+      "summary": "Huyen chats with Liam Spradlin (Google Design Expert, podcaster, livestreamer, and mutator) about the 5217 app and mutative design.",
+      "url": "https://www.youtube.com/watch?v=hhmhLTdg-6k&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Functional Programming",
+      "summary": "While at Droidcon Italy, Huyen picks Benjamin Augustin's brain on functional programming.",
+      "url": "https://www.youtube.com/watch?v=Gng13R8ooAA&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Testing With Kotlin #2",
+      "summary": "Spock maintainer Rob Fletcher demonstrates the current state of Kotlin testing frameworks by comparing it to Spek, JetBrains’s twist on a specification framework.",
+      "url": "https://realm.io/news/kau-rob-fletcher-kotlin-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Testing With Kotlin #1",
+      "summary": "Spek framework contributor Laura Kogler demonstrates the current state of Kotlin testing frameworks and discusses expected further advancements in testing support.",
+      "url": "https://realm.io/news/kau-laura-kogler-kotlin-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Custom Views and ViewGroups",
+      "summary": "An introduction to custom Views and ViewGroups, subclassing the View class, and performing completely custom drawing within that subclass.",
+      "url": "https://caster.io/episodes/custom-views-and-viewgroups-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "MobileOptimized 2016",
+      "summary": "MobileOptimized 2016 will be held on July 15-16 in Belarus! Early Bird tickets are already available! Main focus will be on Android and iOS development: applications architecture, test automation, Swift, Realm, Kotlin and more.",
+      "url": "http://mo.dev.by/english",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Take a look at our conferences list",
+      "summary": "",
+      "url": "http://androidweekly.net/conferences",
+      "sponsored": false
+    }
+  ]
+}

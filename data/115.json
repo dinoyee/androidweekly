@@ -1,0 +1,168 @@
+{
+  "number": 115,
+  "date": "2014-08-17",
+  "href": "/issues/issue-115",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 TextureView 播放影片並自訂控制項",
+      "summary": "影片 App 常會搭配自訂的播放器控制項來播放影片。本文分享 Android 影片播放的相關知識與實作構想。",
+      "url": "http://www.malmstein.com/blog/2014/08/09/how-to-use-a-textureview-to-display-a-video-with-custom-media-player-controls/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Retrofit 與 RxJava 簡潔地組合 REST 呼叫",
+      "summary": "本文示範如何搭配 Retrofit 與 RxJava，利用 rxObservables 組合、串接 REST 呼叫，避免繁瑣的回呼鏈。透過實例，你可以看到如何用 RxJava 寫出更少、更簡潔的程式碼。",
+      "url": "http://joluet.github.io/blog/2014/07/07/rxjava-retrofit/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "初探 Android 的 RecyclerView",
+      "summary": "Wolfram Rittmeyer 介紹 RecyclerView 及其眾多內部類別與介面，說明它們如何互動，以及如何運用。",
+      "url": "http://www.grokkingandroid.com/first-glance-androids-recyclerview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我為什麼使用 Crashlytics（第 2 篇）",
+      "summary": "Donn Felker 說明如何利用閃退資料，以最少的力氣修正最關鍵的閃退問題，提升使用者與客戶的滿意度。",
+      "url": "http://www.donnfelker.com/why-i-use-crashlytics-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上播放串流影片",
+      "summary": "這場 Droidcon Berlin 演講介紹如何使用 Android API 播放串流影片。",
+      "url": "https://speakerdeck.com/malmstein/streaming-the-droid",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在本機為 JCenter 或 Maven Central 製作 Android 函式庫發行版",
+      "summary": "本文帶你準備將 Android 函式庫發布到 bintray（JCenter）或 maven.org（Maven Central），示範如何為函式庫專案製作相容於 Maven 的發行版。",
+      "url": "http://blog.blundell-apps.com/locally-release-an-android-library-for-jcenter-or-maven-central-inclusion/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android L 教學（第 3 篇）：RecyclerView 與 CardView",
+      "summary": "本文以範例介紹新的 RecyclerView 與 CardView 用法。",
+      "url": "http://treyrobinson.net/blog/android-l-tutorials-part-3-recyclerview-and-cardview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "漣漪效果（第 3 篇）",
+      "summary": "在系列最後一篇，Mark Allison 說明如何為前幾篇定義的漣漪效果設定樣式。",
+      "url": "http://blog.stylingandroid.com/archives/2731",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android 安全儲存登入資料",
+      "summary": "市面上大多數 App 都會儲存登入資料（使用者名稱與密碼，或雜湊值），避免反覆要求使用者驗證身分。本文介紹一種加密這些資料的方法。",
+      "url": "http://codetalk.de/?p=86",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Gradle 輕鬆發布函式庫",
+      "summary": "你剛改用 Gradle，完成了全新的 Android 或 Java 函式庫，現在想把它分享給社群。這份快速指南寫給第一次發布函式庫的開發者。",
+      "url": "http://zserge.com/blog/gradle-maven-publish.html",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "取得改善 App 的技巧與工具",
+      "summary": "取得最新工具、開發指南、SDK、API 與範例程式碼，了解如何針對 Qualcomm® Snapdragon™ 處理器進行最佳化。掌握運用開發平台打造擴增實境與行動圖形、降低耗電量，以及充分發揮萬物聯網潛力的技巧。",
+      "url": "http://developer.qualcomm.com/access-tips-tools-for-mobile-app-development?utm_source=AndroidWeekly&utm_medium=banner&utm_content=Link+85x85&utm_campaign=Phase1+20140817",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "再看 Yahoo! 的 App 設計",
+      "summary": "Juhani Lehtimaki 再度檢視 Yahoo Weather，也看看另一款新 App，探討這些設計哪些地方奏效、哪些有待改進。",
+      "url": "http://www.androiduipatterns.com/2014/08/revisiting-yahoo-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Gametime! 徵 Android 主任工程師",
+      "summary": "來舊金山科技圈的核心加入我們！我們正席捲體育市場，六個月內成長了 30x，現在要組建第一支 Android 團隊。我們提供免費門票、午餐、年度進修預算、股權與有意義的工作，也會協助你搬到這裡。",
+      "url": "https://jobs.lever.co/gametime/ad03b6ba-8ef3-4205-9112-47e8bfb114ce?lever-source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Expensify 徵 Android 開發者",
+      "summary": "我們打造了採用原生控制項的跨平台行動框架 YAPL。Android 版離團隊的標準還有一段距離，希望借重你的專長讓它到位。我們已有超過 2M 名使用者，正在招募 Android 開發者，一起擴大服務規模。",
+      "url": "http://we.are.expensify.com/?source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "SeatGeek 徵 Android 開發者",
+      "summary": "現在正是開發票務 App 的好時機。如今的行動票務跟四年前的照片分享一樣難用，而我們正著手改變。加入我們，一起改造購票和尋找活動的方式，也享受開發的樂趣。",
+      "url": "http://seatgeek.theresumator.com/apply/S7Xj3S/Android-Developer.html?source=androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "申請一次，取得 5-15 份 Android 開發職缺錄取邀約！",
+      "summary": "每週有超過 1,000 家公司在 Hired 上爭取有經驗的 Android 開發者。從新創到上市公司，你有機會收到多份不同的錄取邀約，一開始就知道薪資與股權條件。零風險，好處多。今天就加入！",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-july21_14-androidw_jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Karma 徵 Android 工程師",
+      "summary": "Karma 希望讓每個人都能把 WiFi 帶在身邊，隨時輕鬆上網。我們正在招募首位全職 Android 工程師，你從第一天起就有機會獨立負責新功能，打造一流的 Android 體驗。",
+      "url": "https://jobs.lever.co/karma/a42b9bb2-864c-45b1-890b-64fbb64c5507",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "davdroid",
+      "summary": "DAVdroid 是支援 Android 4+ 的開源 CalDAV/CardDAV 同步 App。",
+      "url": "https://github.com/rfc2822/davdroid",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ImageViewZoom",
+      "summary": "支援縮放與平移的 Android ImageView 元件。",
+      "url": "https://github.com/sephiroth74/ImageViewZoom",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "fb-adb",
+      "summary": "fb-adb 是用來與 Android 系統互動的工具，能完成 adb 的多數工作，對遠端 shell 的支援更好，作者也希望它的錯誤更少。",
+      "url": "https://github.com/facebook/fb-adb",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "打造效果豐富的 Android 用戶端",
+      "summary": "Android 提供多種 API 與功能，能用圖形效果和動畫讓單調的 UI 生動起來。這場演講將介紹多種技巧，讓行動用戶端的視覺效果更豐富。",
+      "url": "https://www.parleys.com/play/529474eee4b0524648d3aeab/chapter0/about",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Droidcon London 2014",
+      "summary": "加入歐洲最大的社群自辦 Android 開發者大會，探索最新 Android 技術，與 Android 界的重要人物見面，包括來自 Google 的主題演講者 Chet Haase。折扣碼：ANDROID-WEEKLY-DROIDCON",
+      "url": "http://uk.droidcon.com/2014/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Android 開發者大會清單",
+      "summary": "我們正在整理世界各地與 Android 開發相關的大會。想宣傳你的 Android 開發者大會，歡迎在頁尾提交大會網站連結。",
+      "url": "http://androidweekly.net/conferences",
+      "sponsored": false
+    }
+  ]
+}

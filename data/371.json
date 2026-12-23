@@ -1,0 +1,168 @@
+{
+  "number": 371,
+  "date": "2019-07-21",
+  "href": "/issues/issue-371",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "初探 Android Jetpack Compose",
+      "summary": "Tan Jun Rong 帶你看看 Compose 的最新進展，還動手寫了範例程式碼！",
+      "url": "https://bloggie.io/@_junrong/first-taste-of-android-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "裝置上除錯，第 IV 篇：通通記進日誌！",
+      "summary": "App 出狀況時，能查看堆疊追蹤記錄的畫面很有用。但如果只是想在操作 App 時留下檢查點呢？Zarah Dominguez 在系列最終篇回答這個問題。",
+      "url": "https://zdominguez.com/2019/07/08/debug-options-actions.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "《Living by the Code》省下 30% 的最後機會！",
+      "summary": "向業界高手請益，拓展職涯！這本書集結科技界頂尖開發者、領導者與創新者的親身故事與經驗談，分享如何在職涯、團隊和個人生活中達成目標。立即預購可省 30%。",
+      "url": "https://store.raywenderlich.com/products/living-by-the-code",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "處理例外的簡單方法",
+      "summary": "Dmitry Si 分享一套簡單的例外處理策略。",
+      "url": "https://proandroiddev.com/handling-exceptions-the-easy-way-3aeade554613?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "想讓頂尖企業搶著錄用你嗎？💰",
+      "summary": "去年行動開發工程師的需求增加了 15%。加入 Hired，省下找工作的工夫，讓 Wag!、Box、Grubhub 等企業先亮出薪資條件，爭取你加入。理想工作只要點一下 ☝️☝️☝",
+      "url": "https://hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "排除 Android 測試中的 Mockito-Kotlin 問題",
+      "summary": "Amanda 分享在 Android 單元測試中使用模擬物件的技巧、訣竅與常見陷阱。",
+      "url": "https://medium.com/@hinchman_amanda/troubleshooting-kotlin-mockito-in-android-testing-f5df66ae5cd5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android Things 和 Kotlin 自製家庭自動化中樞",
+      "summary": "Tj 示範如何著手打造以 Android Things 為基礎的家庭自動化中樞，支援 ZigBee 與 433 MHz RF 裝置。",
+      "url": "https://proandroiddev.com/home-automation-with-android-things-kotlin-2e0334101f08",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "MotionLayout：動態工具列",
+      "summary": "Mark Allison 探索 MotionLayout 還能怎麼用，分享幾個有趣的實作技巧。",
+      "url": "https://blog.stylingandroid.com/motionlayout-dynamic-toolbar/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "封裝 View 狀態",
+      "summary": "Ryan Harter 介紹一種簡單的 ViewModel 與 View 層通訊方式，讓 View 保持精簡，也讓 App 裡的核心程式碼更容易測試。",
+      "url": "https://ryanharter.com/blog/encapsulating-view-state/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "支援 Android Q 手勢導覽",
+      "summary": "從 Android Q 起，使用手勢導覽時，使用者可從螢幕左側或右側邊緣滑動返回，取代畫面上的返回鍵。Jeroen Mols 以 Philips Hue App 為例，說明如何加入返回手勢支援。",
+      "url": "https://jeroenmols.com/blog/2019/07/17/androidqgestures/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines 與 Android SQLite API 的執行緒模型",
+      "summary": "Daniel Santiago 示範如何在 Room 2.1 定義可暫停的 DAO 函式，使用 Kotlin Coroutines。",
+      "url": "https://medium.com/androiddevelopers/threading-models-in-coroutines-and-android-sqlite-api-6cab11f7eb90",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用簡易 Kotlin HTTP 模擬函式庫處理離線模式",
+      "summary": "David Blanc 介紹以 Kotlin 撰寫的輕量函式庫 HttpMocker。它透過 OkHttp 攔截器攔下網路請求，再根據情境檔或記憶體中的規則傳回預設回應。",
+      "url": "https://blog.kotlin-academy.com/httpmock-my-first-oss-library-5bae8adbccf4?gi=1c2a6c139c0c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android App Actions：什麼是 App Actions？",
+      "summary": "Joe Birch 在系列首篇簡介 App Actions 的用途、運作方式，以及能為 App 帶來哪些功能。",
+      "url": "https://joebirch.co/2019/07/16/exploring-app-actions-on-android-what-are-app-actions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 向量圖形",
+      "summary": "Kyle Jablonski 介紹可縮放向量圖形（SVG），並示範如何在 Android 上建立及操作向量圖形。",
+      "url": "https://www.raywenderlich.com/3988300-vector-graphics-on-android",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "tado° Android/Kotlin 開發者（IoT）",
+      "summary": "想在有趣的 IoT 專案發揮 Android 或 Kotlin 技能嗎？tado° 開發並銷售調節居家溫度的智慧產品與服務，是歐洲市場的領導品牌。目前正招募 Android/Kotlin 開發者，一起讓 App 更上一層樓。",
+      "url": "http://bit.ly/tadojobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "trivago Android 開發者",
+      "summary": "找飯店？trivago！我們的工程團隊運用前沿技術開發並改良原生 App，目前正在 Düsseldorf 總部招募 Android/Kotlin 開發者。如果你能讓我們的 App 更上一層樓，歡迎應徵！",
+      "url": "https://company.trivago.com/jobs/r0001746/?utm_campaign=android-weekly-dev-job-619&utm_medium=newsletter-job-ad&utm_source=androidweekly&utm_content=software-engineering_&utm_term=",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "使用 Kotlin 和 Java 開發原生 Android App 與框架，規劃並實作穩健的 App 架構及複雜的使用者介面。運用對 Android 系統框架的深入了解解決新問題，與設計師、工程師及產品經理合作打造出色的產品。",
+      "url": "http://app.jobvite.com/m?3Il0ukwm",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "MOIA Android 開發者",
+      "summary": "我們的營運團隊致力於打造全球效率最高、最環保的車隊營運模式，正尋找經驗豐富的開發者，打造與自家車輛深度整合的 Android 解決方案。背上你的 Jetpack，一起來塊現成的 Pie 吧！",
+      "url": "https://moia.softgarden.io/job/4022332",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SocialTextView",
+      "summary": "簡易的自訂 Android TextView，可醒目顯示提及、主題標籤、電話號碼、電子郵件地址與網址。",
+      "url": "https://github.com/hasankucuk/SocialTextView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "httpmocker",
+      "summary": "HttpMocker 是以 Kotlin 撰寫的簡易 HTTP 模擬函式庫，可快速處理 App 的離線模式。",
+      "url": "https://github.com/speekha/httpmocker",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用全新 Actions on Google linter 在開發初期發現錯誤",
+      "summary": "Google 推出適用於 Node.js 的 Actions on Google linter。它會在編譯時檢查 webhook 建立的回應，若不符合文件規範就會發出提醒。",
+      "url": "https://medium.com/google-developers/catch-errors-earlier-in-development-with-the-new-actions-on-google-linter-acd04c526ad1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Marcel Schnelle 聊測試和 JUnit 5",
+      "summary": "本集 Donn 邀請 Marcel Schnelle 分享如何開始為 App 撰寫測試，以及如何一步步克服對測試的恐懼、建立信心。",
+      "url": "https://fragmentedpodcast.com/episodes/169/",
+      "sponsored": false
+    }
+  ]
+}

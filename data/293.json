@@ -1,0 +1,189 @@
+{
+  "number": 293,
+  "date": "2018-01-21",
+  "href": "/issues/issue-293",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Actions on Google 驗證使用者身分",
+      "summary": "Joe Birch 深入介紹 Account Linking，說明如何透過帳戶連結提供更個人化的體驗。",
+      "url": "https://medium.com/@hitherejoe/authenticating-users-with-actions-on-google-31083b12381a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "工具時間：第 1 篇",
+      "summary": "tools: 命名空間內建幾項實用功能，方便設計繫結資料的版面配置。Mark Allison 在這個短篇系列中介紹如何用這些工具加快版面配置開發。",
+      "url": "https://blog.stylingandroid.com/tool-time-part-1-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 持續交付",
+      "summary": "Ciro Rizzo 以實例示範如何透過 CircleCI 設定持續整合與持續交付。",
+      "url": "https://medium.com/the-telegraph-engineering/android-continuous-delivery-fb41da63176",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin Coroutines 輕鬆實作非同步載入",
+      "summary": "非同步程式設計並不容易，Kotlin Coroutines 試著簡化這項工作。Erik Hellman 用簡單的範例示範如何在 Android 開發中使用它。",
+      "url": "https://hellsoft.se/simple-asynchronous-loading-with-kotlin-coroutines-f26408f97f46",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Essentials：Big Nerd Ranch 集訓營，2 月 26 日開課",
+      "summary": "向 Big Nerd Ranch Guides 的作者學習、與其他開發者交流，並針對手上的專案尋求協助。在加州參加為期 5 天的密集訓練，報名至 1 月 25 日截止。",
+      "url": "https://www.bignerdranch.com/bootcamps/courses/android-essentials/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 @hide 前請三思",
+      "summary": "Android 未來可能會封鎖對隱藏 API 的呼叫。本文介紹 @hide，並說明開發者可以如何因應這項可能的變動。",
+      "url": "https://commonsware.com/blog/2018/01/18/think-hard-about-hide.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 進行現代 Android 開發，第 3 篇：RxJava",
+      "summary": "Mladen Rakonjac 深入說明如何在 Kotlin 中使用 RxJava 開發 Android 應用程式。",
+      "url": "https://proandroiddev.com/modern-android-development-with-kotlin-part-3-8721fb843d1b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RxJava 打造可自動完成輸入的 EditText",
+      "summary": "在 Android 上為 EditText 加入自動完成功能，必須處理相當複雜的互動。Craig Russell 逐步示範如何用 RxJava 簡化實作。",
+      "url": "https://medium.com/@trionkidnapper/building-an-autocompleting-edittext-using-rxjava-f69c5c3f5a40",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android 應用程式支援 Chromebook",
+      "summary": "Google Play Store 已在 Chrome OS 結束 Beta 測試，Chromebook 的使用也日益普及。現在是時候檢視 Android 應用程式在 Chrome OS 上的執行表現了。",
+      "url": "https://medium.com/google-developers/get-your-android-app-ready-for-chromebooks-b4915426d021",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ΛRROW：為 Kotlin 標準函式庫增添函數式功能",
+      "summary": "過去 9 個月，越來越多貢獻者投入開發這套模組化函式庫，以函數式擴充、資料型別及抽象概念補足標準函式庫，為 Kotlin 帶來完整的型別化函數式程式設計體驗。",
+      "url": "http://www.pacoworks.com/2018/01/15/arrow-functional-companion-to-kotlin-standard-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "成為 Android 畫師",
+      "summary": "T.Surkis 帶你認識自訂 View，釐清那些讓人望而卻步的模糊概念。",
+      "url": "https://android.jlelse.eu/become-an-android-painter-aadf91cec9d4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Android Architecture Components 探索 Kotlin，也從 Kotlin 認識這些元件",
+      "summary": "本文快速介紹如何在 Kotlin 中使用 Android Architecture Components。",
+      "url": "https://medium.com/rocknnull/exploring-kotlin-using-android-architecture-components-and-vice-versa-aa16e600041a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 資料類別教學",
+      "summary": "認識 Kotlin 資料類別的基本概念。",
+      "url": "http://thetechnocafe.com/kotlin-data-class-tutorial/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 與線性規劃，第 II 篇：線性最佳化",
+      "summary": "Thomas Nield 在第 I 篇介紹了二元規劃，本篇接著說明如何在 Kotlin 中進行線性規劃與最佳化。",
+      "url": "http://tomstechnicalblog.blogspot.com/2018/01/kotlin-for-linear-programming-part-ii.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讀懂 ProGuard 的輸出檔",
+      "summary": "Jeb 說明 ProGuard 處理 Android 應用程式時會產生哪些輸出檔，以及如何從中了解各步驟做了什麼。",
+      "url": "https://jebware.com/blog/?p=484",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Blockchain 是全球領先的數位資產軟體平台。加入我們，一起為世界各地的使用者打造業界領先的加密貨幣錢包！",
+      "url": "https://boards.greenhouse.io/blockchain/jobs/240440#.WmB9PpOFhTY",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "我們正在招募 Android 開發者，與經驗豐富的團隊一起為全球超過 370 million 名註冊使用者開發關鍵產品功能。",
+      "url": "https://jobs.lever.co/hiring/07e57552-7048-4da5-9045-c4368d394764?lever-origin=applied&lever-source%5B%5D=Android%20Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "Big Nerd Ranch 為客戶開發有助業務成長的行動應用程式，也培訓開發者並撰寫暢銷的 Big Nerd Ranch Guides。我們正在招募中階至資深 Android 工程師，加入亞特蘭大團隊。",
+      "url": "https://bignerdranch.theresumator.com/apply/uO96wB1PD4",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AndroidGodEye",
+      "summary": "這款 Android 監控工具可讓你在電腦瀏覽器中即時查看應用程式效能，也能監控其他類型的資料。",
+      "url": "https://github.com/Kyson/AndroidGodEye",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SdkSearch",
+      "summary": "Jake Wharton™ 開發的開放原始碼 Android 應用程式，可用來搜尋 Android SDK 文件。",
+      "url": "https://github.com/JakeWharton/SdkSearch",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Arrow",
+      "summary": "為 Kotlin 標準函式庫增添函數式功能的函式庫。",
+      "url": "http://arrow-kt.io/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Kamera",
+      "summary": "以 Kotlin 撰寫的 Android 範例應用程式，展示如何用 OpenGL 自訂相機預覽畫面。",
+      "url": "https://github.com/trent-dev/Kamera",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "縮短測試訂閱的續訂間隔",
+      "summary": "為了讓測試更快、更方便，Google 將從 2 月 20 日起，縮短使用授權測試帳戶購買測試訂閱時的續訂間隔。",
+      "url": "https://android-developers.googleblog.com/2018/01/faster-renewals-for-test-subscriptions.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.2.20 發布",
+      "summary": "此版支援 Gradle 建置快取，改善 Android 與 Kotlin/Java 專案的增量編譯。IDE 也支援新版 Kotlin 程式碼風格指南，並可在編輯器內顯示接收者與 Lambda 回傳值的行內提示。",
+      "url": "https://blog.jetbrains.com/kotlin/2018/01/kotlin-1-2-20-is-out/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "DevFest Baltics 2017 演講集",
+      "summary": "收錄 DevFest Baltics 2017 的所有演講。",
+      "url": "https://www.youtube.com/playlist?list=PLCH-unMwtd7brCsJQjUMVUAV2-ftirMIT",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Sequence 是新一代的 Iterable 嗎？",
+      "summary": "Fragmented 團隊探討 Kotlin 中類似 Iterable 的 Sequence 資料結構。什麼是 Sequence？它和 Iterable 有何不同？什麼時候適合使用？",
+      "url": "http://fragmentedpodcast.com/episodes/109/",
+      "sponsored": false
+    }
+  ]
+}

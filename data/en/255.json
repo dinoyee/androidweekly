@@ -1,0 +1,168 @@
+{
+  "number": 255,
+  "date": "2017-04-30",
+  "href": "/issues/issue-255",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "LCE: Modeling Data Loading in RxJava",
+      "summary": "Here's a nice approach to showing Loading / Content / Error messages with RxJava.",
+      "url": "https://tech.instacart.com/lce-modeling-data-loading-in-rxjava-b798ac98d80",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hidden Gems of Android O",
+      "summary": "Ian Lake digs through the API Diff and finds a number of hidden gems that he's really excited to see.",
+      "url": "https://medium.com/@ianhlake/hidden-gems-of-android-o-7def63136629",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Engineering Stability in Migrations",
+      "summary": "Warren Smith & Molly Vorwerck describe how they moved the Uber app to immutable collections.",
+      "url": "https://eng.uber.com/immutable-collections/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Don’t put view != null checks in your Presenters",
+      "summary": "Here's a great approach to avoiding using view null checks in your presenters.",
+      "url": "https://android.jlelse.eu/dont-put-view-null-checks-in-your-presenters-4b6026c67423",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dependency Injection in Android with Dagger 2",
+      "summary": "An in-depth look at dependency injection on Android by Joe Howard.",
+      "url": "https://www.raywenderlich.com/146804/dependency-injection-dagger-2",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How we made Basecamp 3’s Android app 100% Kotlin",
+      "summary": "Dan Kim describes the process for porting Basecamp's Android app to Kotlin.",
+      "url": "https://m.signalvnoise.com/how-we-made-basecamp-3s-android-app-100-kotlin-35e4e1c0ef12",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrate a Gradle Plugin from Groovy to Kotlin",
+      "summary": "Annyce Davis recently migrated a Gradle Plugin from Groovy to Kotlin. It was essentially a four step process, described here.",
+      "url": "http://adavis.info/2017/04/migrate-a-gradle-plugin-from-groovy-to-kotlin.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How We Created a Colorful Menu Animation",
+      "summary": "Irina Galata describes how she built a physics-based animated menu using OpenGL and JBox2D.",
+      "url": "https://yalantis.com/blog/how-we-created-bubblepicker-a-colourful-animation-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making Java Code Easier to Read (Without Changing it)",
+      "summary": "A new Intellij/Android Studio plugin that makes your java code more readable by making a code folding plugin even more powerful than the existing one.",
+      "url": "https://medium.com/@andrey_cheptsov/making-java-code-easier-to-read-without-changing-it-adeebd5c36de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Object Oriented Tricks: #4 Starter Pattern",
+      "summary": "Arun Sasidharan has a nice quick tip for writing Activity navigation methods.",
+      "url": "https://hackernoon.com/object-oriented-tricks-4-starter-pattern-android-edition-1844e1a8522d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Firebase as a Real Time System",
+      "summary": "A quick look by Enrique López Mañas at what Firebase's Real Time Database can do for you.",
+      "url": "https://medium.com/google-developer-experts/using-firebase-as-a-real-time-system-d360265aa678",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Embed in-app support with the Zendesk kit on Fabric",
+      "summary": "Get started with in-app support by using the new Zendesk kit on Fabric. With Zendesk's Mobile SDK, you can join Rovio Games and Swiftkey in bringing rich, native, in-app support to your app quickly and easily. Try it out.",
+      "url": "https://www.fabric.io/kits/android/zendesk",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Tap to Print: Android App Challenge",
+      "summary": "Enabling Android apps with print is fast, easy, and it pays! The first 100 apps get a gift card for submitting, 10 submissions will take home a $500 Grand Prize and get publicity for their app. Plus, adding print to your app increases engagement and makes users more likely to use your app again.",
+      "url": "http://taptoprint.bemyapp.com?utm_source=androidweekly&utm_medium=sponsoredpost&utm_content=&utm_campaign=taptoprint",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Post a job in Android Weekly",
+      "summary": "And reach more than 55000 Android developers around the world directly in their inbox!",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Bubble-Picker",
+      "summary": "An easy-to-use animation which can be used for content picking for Android",
+      "url": "https://github.com/igalata/Bubble-Picker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "UltimateAndroidReference",
+      "summary": "The goal of this project is to provide a hand-picked collection of Android libraries, tools, open-source projects, books, blogs, tutorials - you name it.",
+      "url": "https://github.com/aritraroy/UltimateAndroidReference",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Litho Picasso",
+      "summary": "Litho is a new UI Framework by Facebook that takes a set of immutable inputs and layouts a UI for you (like React for Java/Android). Vasilis Charalampakis has ported the Picasso library to that new Litho paradigm.",
+      "url": "https://github.com/charbgr/litho-picasso",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing the Google Assistant SDK",
+      "summary": "Google has released an SDK for Google Assistant.",
+      "url": "https://developers.googleblog.com/2017/04/introducing-google-assistant-sdk.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.1.2 is out",
+      "summary": "jetBrains announces the release of Kotlin 1.1.2",
+      "url": "https://blog.jetbrains.com/kotlin/2017/04/kotlin-1-1-2-is-out/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+kotlin+%28Project+Kotlin%29",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.4 Preview 7 is now available",
+      "summary": "Android Studio 2.4 is close to a final release.",
+      "url": "https://androidstudio.googleblog.com/2017/04/android-studio-24-preview-7-is-now.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Droidcon Boston 2017 Videos",
+      "summary": "Droidcon Boston 2017 was a blast! Here are all the presentation videos.",
+      "url": "https://slideslive.com/droidconbos/droidcon-boston-2017",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "LayoutInflater: Friend or Foe?",
+      "summary": "While building Calligraphy, Chris Jenx uncovered some interesting aspects of the LayoutInflater and its unknown side effects. He will cover how the LayoutInflater works, and how Calligraphy hacks the lifecycle to inject into views at inflation time.",
+      "url": "http://news.realm.io/news/layoutinflater-droid-kaigi-2017-jenx",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to the Google Assistant SDK",
+      "summary": "Wayne Piekarski introduces the Google Assistant SDK. Developers can now have the Google Assistant built-in to any project they are working on, from toys and games, to everyday devices.",
+      "url": "https://www.youtube.com/watch?v=Wsic12MXlsc",
+      "sponsored": false
+    }
+  ]
+}

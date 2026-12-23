@@ -1,0 +1,210 @@
+{
+  "number": 567,
+  "date": "2023-04-23",
+  "href": "/issues/issue-567",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 的 Material 3 元件 ListItem",
+      "summary": "Renaud Mathieu 透過這個系列，帶你探索 Android 版 Material 3 的最新成員。",
+      "url": "https://medium.com/@renaud.mathieu/discovering-material-3-for-android-listitem-62f30b3cad68",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓行動 App 發布流程全面自動化",
+      "summary": "讓 Wolfia 自動處理繁瑣的發布工作，把時間留給功能開發。Wolfia 會監控閃退狀況，閃退率過高就自動暫停推送。歡迎免費試用。",
+      "url": "https://wolfia.com/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Bazel：為 Android App 開發帶來變革的建置系統",
+      "summary": "Nirav Tukadiya 探討如何設定專案，用 Bazel 建置 Android App。",
+      "url": "https://proandroiddev.com/bazel-the-revolutionary-build-system-for-android-app-development-77d6ea340c51",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何為 Jetpack Compose 實作使用者互動追蹤",
+      "summary": "Markus Hintersteiner 分享整合 Jetpack Compose 的開發經驗，從使用者互動追蹤功能談起。",
+      "url": "https://proandroiddev.com/how-we-built-user-interaction-tracking-for-jetpack-compose-e3b1dd24f0ae",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 ANR 所苦？讓 Embrace 幫你！",
+      "summary": "受夠了 App 出現 ANR（應用程式無回應）或閃退嗎？Embrace 平台協助你快速找出並解決 ANR 問題，讓使用者操作更順暢。立即註冊免費試用，看看 Embrace 如何幫你省時又省心。",
+      "url": "https://get.embrace.io/android-weekly-april2023/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-4-23-2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "單元測試在 JDK17 失敗，問題出在哪？",
+      "summary": "Nav Singh 最近開始使用預設採用 JDK17 的 Android Studio Flamingo，發現部分單元測試開始失敗。本文分享他的發現。",
+      "url": "https://proandroiddev.com/unit-test-fails-on-jdk17-what-is-the-problem-70d486252140",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 宣布重大變革",
+      "summary": "Marcin Moskała 探討 Kotlin Compiler Plugin 的新功能，未來將能在開發階段產生型別。",
+      "url": "https://kt.academy/article/kotlin-compiler-plugin-announcement",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Decompose 自行實作 Compose Multiplatform 導覽",
+      "summary": "Isuru Rajapakse 分享如何只採用部分 Decompose 功能，就能因應組態變更、處理程序終止，並設定 ViewModel 的作用域。",
+      "url": "https://proandroiddev.com/diy-compose-multiplatform-navigation-with-decompose-94ac8126e6b5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 指標輸入的改進與變更",
+      "summary": "Jeremy Walker 說明如何重構 Modifier.pointerInput，改用新的 Modifier.Node 實作。這是 Compose 降低記憶體用量、提升效能計畫的一環。",
+      "url": "https://medium.com/androiddevelopers/improvements-and-changes-to-composes-pointer-input-6026904ac972",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解決 Compose Text 的文字定位問題",
+      "summary": "Alejandra Stamato 從 Compose 文字定位的實際案例出發，比較多種方案，檢視各自的優缺點與效能。",
+      "url": "https://medium.com/androiddevelopers/problem-solving-in-compose-text-d1dd1feafe4a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "即將登場的新形狀",
+      "summary": "Chet Haase 介紹 AndroidX 最近推出的新函式庫，名字相當搶眼，叫做 :graphics:graphics-shapes:。",
+      "url": "https://medium.com/androiddevelopers/the-shape-of-things-to-come-1c7663d9dbc0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用空間音訊打造沉浸式聆聽體驗",
+      "summary": "Google 在 Android 13（API 級別 33）引進標準化的空間音訊平台架構，提供高品質、更具臨場感的聆聽體驗。",
+      "url": "https://android-developers.googleblog.com/2023/04/delivering-immersive-sound-experience-with-spatial-audio.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上製作形狀變形動畫",
+      "summary": "Chet Haase 示範如何用新的 AndroidX graphics-shapes 函式庫，輕鬆建立並繪製圓角形狀的變形動畫。",
+      "url": "https://medium.com/androiddevelopers/shape-morphing-in-android-f5c36416a979",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "封裝你的 @Composable 函式",
+      "summary": "Christopher Keenan 建議用一個物件封裝 Composable 函式及其相關型別，讓 UI 元件的實作更方便。",
+      "url": "https://chrynan.codes/encapsulate-your-composables/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "遷移至 Jetpack Compose 的務實策略",
+      "summary": "Alex Styl 討論如何控制遷移至 Jetpack Compose 的成本，並分析 App 中哪些部分適合採用 Jetpack Compose、哪些不適合。",
+      "url": "https://www.composables.com/tutorials/migration",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 GitHub Actions 遞增 Android App 的版本代碼",
+      "summary": "Bevan Steele 示範如何用 GitHub Action 自動遞增版本代碼，再將更新提交至程式碼庫。",
+      "url": "https://www.rockandnull.com/github-actions-android-version/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Arrow 邁向 2.0 之路",
+      "summary": "Simon Vergauwen 回顧 Arrow 的 10 年歷程，探討 Kotlin 函數式程式設計的未來，以及開源專案面臨的挑戰。",
+      "url": "https://nomisrev.github.io/arrows-2-0-trajectory/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin/Multiplatform 測試中讀取檔案",
+      "summary": "Jesse Wilson 分享撰寫 Kotlin/Multiplatform 測試時讀取測試檔案的技巧。",
+      "url": "https://publicobject.com/2023/04/16/read-a-project-file-in-a-kotlin-multiplatform-test/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "midjourney-images-compose-multiplatform",
+      "summary": "這個範例 App 使用 Compose Multiplatform 開發，可在 Android 與 iOS 上展示 MidJourney 產生的圖片。",
+      "url": "https://github.com/mbakgun/midjourney-images-compose-multiplatform",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Store",
+      "summary": "這個 Kotlin Multiplatform 函式庫可用來建構在網路不穩時仍能運作的 App。",
+      "url": "https://github.com/MobileNativeFoundation/Store",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "App 閃退時自動提示更新",
+      "summary": "在執行 Android 7.0（SDK 級別 24）以上版本的手機和平板上，如果 App 在前景閃退，且已有更穩定的版本，Play Store 就會提示使用者更新。",
+      "url": "https://android-developers.googleblog.com/2023/04/automatic-update-prompts-for-crashing-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Google Assistant 語音控制運動訓練",
+      "summary": "加入語音控制，讓使用者不用動手或看螢幕也能操作，是讓 App 體驗更流暢的簡單做法。",
+      "url": "https://android-developers.googleblog.com/2023/04/voice-controlled-workouts-with-google-assistant.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 的 Multidex 是什麼？",
+      "summary": "Amit Shekhar 在影片中介紹 Android 的 Multidex，並說明何時需要使用。",
+      "url": "https://www.youtube.com/watch?v=R0zd8lmHnmE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中實作深層連結",
+      "summary": "Daniel Atitienei 教你如何在 Jetpack Compose App 中建立深層連結。",
+      "url": "https://www.youtube.com/watch?v=UICbp-QAJ3g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "App 成長：打造讓使用者願意留下的 App",
+      "summary": "使用者是否在幾週或幾個月後就流失了？他們是否體會到 App 的價值，又是否定期受到引導，回來使用讓他們受益的功能？這部影片介紹長期留住使用者的四個步驟。",
+      "url": "https://www.youtube.com/watch?v=LKtXc08x7Bw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "深入了解 Jetpack Compose 的衍生狀態！－YouTube",
+      "summary": "Charfaoui Younes 從基本概念與實例出發，介紹如何透過衍生狀態有效率地計算及管理 Jetpack Compose 的 UI 相關狀態，並分享最佳化技巧與最佳實務。",
+      "url": "https://www.youtube.com/watch?v=IYeC4H1RC_I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中打造附提示文字的多行文字欄位",
+      "summary": "Philipp Lackner 教你打造可自訂外觀、支援提示文字的多行文字欄位，並帶你認識文字欄位 Composable 的 decoration box 及其用法。",
+      "url": "https://www.youtube.com/watch?v=pGeaLBGFoec",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "什麼是 PLR？它如何協助開發無障礙 App？",
+      "summary": "無障礙測試是 App 開發不可或缺的一環。本集聚焦 App 上線前的無障礙測試。",
+      "url": "https://www.youtube.com/watch?v=Pm2GOQ8jTes",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中實作深層連結",
+      "summary": "Daniel Atitienei 示範如何在 Jetpack Compose App 中建立深層連結。",
+      "url": "https://www.youtube.com/watch?v=UICbp-QAJ3g",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "number": 323,
+  "date": "2018-08-19",
+  "href": "/issues/issue-323",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google，給我一把利刀吧！",
+      "summary": "Danny Preussler 撰文分享他的期待：希望 Google 改善某些領域的開發工具，或至少提供更明確的指引。",
+      "url": "https://hackernoon.com/just-give-me-a-sharp-knife-google-9b20c782abe9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxAndroid 的全新非同步 API",
+      "summary": "Zac Sweers 介紹適用於 Android API 16 以上版本的新參數 async。若應用程式大量使用 RxJava 與 RxAndroid，將它設為 true 可大幅提升 UI 效能。",
+      "url": "https://medium.com/@sweers/rxandroids-new-async-api-4ab5b3ad3e93",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "告別 Dagger，迎接 Koin",
+      "summary": "Vasilis Charalampakis 和團隊在專案中搭配使用 Kotlin、Data Binding 與 Dagger 時遇到不少問題。他分享團隊決定改用 Koin 的經過。",
+      "url": "https://medium.com/@charbgr/bye-bye-dagger-1494118dcd41",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式的錯誤和閃退總是修得不夠快？",
+      "summary": "HeadSpin 讓你查看閃退與 UI 錯誤發生時的用戶端、用戶端與伺服器間的通訊、網路及 UI 指標。追蹤導致閃退的使用者操作流程，輕鬆重現錯誤，更快修正根本問題。點此瞭解更多。",
+      "url": "https://headspin.io/products?utm_campaign=us-betacampaign-18&utm_medium=email&utm_source=androidweekly&utm_content=beta&utm_size=1x1",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fragment 的 onCreateAnimation() 怪事一樁",
+      "summary": "Andranik Azizbekian 以親身經驗提醒大家，在 Kotlin 中覆寫 Android 框架方法時要格外小心。",
+      "url": "https://medium.com/@azizbekian/curious-case-with-fragments-oncreateanimation-f231367b2502",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ARCore Cupcakes #3：認識 Vector3",
+      "summary": "Hari Vignesh Jayapalan 說明 Vector3 在使用 ARCore 時為何重要。",
+      "url": "https://proandroiddev.com/arcore-cupcakes-3-understanding-vector3-93ec6bd08071",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Hired 找到下一份 Android 工作",
+      "summary": "Hired 是智慧媒合科技人才與全球創新領先企業的求職平台。我們結合先進技術與客觀的職涯輔導，讓人才與雇主更快找到合適的對象。我們希望每個人都能找到喜歡的工作。",
+      "url": "https://www.hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 讓 Chrome Custom Tabs 感知生命週期",
+      "summary": "Saurabh Arora 最近將 Chrome Custom Tabs 整合進應用程式，希望能預先啟動瀏覽器並算繪內容。由於 API 用起來有些繁瑣，他用 Kotlin 寫了一層簡單的封裝。",
+      "url": "https://medium.com/@saurabharora90/chrome-custom-tabs-kotlin-and-lifecycle-aware-92975edaba40",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 SSML 與 AoG 打造沉浸式音效",
+      "summary": "Nick Felker 示範如何在 Actions on Google 中使用 SSML 的 par 標籤，同時播放多個聲音。",
+      "url": "https://medium.com/google-developers/creating-immersive-soundscapes-with-ssml-and-actions-on-google-8724376ee6a6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 的圖片鍵盤支援",
+      "summary": "Joe Birch 運用 Android 7.1 加入的 Image Keyboard Support（IKS），串接鍵盤的媒體功能，讓使用者能透過鍵盤加入媒體內容。",
+      "url": "https://medium.com/buffer-engineering/exploring-image-keyboard-support-on-android-b6178655ddab",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "animateLayoutChanges 的小祕密",
+      "summary": "Benjamin Monjoie 發現，版面配置屬性 animateLayoutChanges 也能輕鬆讓子 View 在尺寸改變時呈現動畫效果。",
+      "url": "https://proandroiddev.com/the-little-secret-of-android-animatelayoutchanges-e4caab2fddec",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的 Gradle 實用技巧",
+      "summary": "Nishant Srivastava 分享 Gradle 建置系統的使用技巧，包括自動完成、運用建置期變數，以及縮短建置時間。",
+      "url": "https://www.raywenderlich.com/5532-gradle-tips-and-tricks-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MotionLayout 打造可收合工具列（第 2 篇）",
+      "summary": "Mark Allison 在第 2 篇繼續探討如何以 MotionLayout 實作類似 Collapsing Toolbar 的互動效果。",
+      "url": "https://blog.stylingandroid.com/motionlayout-collapsing-toolbar-part-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "用 AnimatedVectorDrawables 提供操作回饋",
+      "summary": "James Williams 簡短示範如何用 ShapeShifter 製作向量動畫圖像。",
+      "url": "https://engineering.udacity.com/design-quickie-giving-user-feedback-with-animatedvectordrawables-67ad5d35ce65",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 軟體工程師",
+      "summary": "Toast 的 Android 平台團隊致力於讓 Android 程式碼安全、可靠且執行快速，為客戶帶來良好的裝置使用體驗。團隊負責建置 Android 程式碼庫中的核心服務，並制定設計模式與開發實務……",
+      "url": "https://pos.toasttab.com/careers/job-listings?gh_jid=1266986",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "MYPINPAD 招募 Android 開發者",
+      "summary": "我們正在招募有經驗的開發者，一起打造支付與安全相關產品。歡迎到辦公室工作或遠端工作（UTC+/-2）的應徵者。團隊小而友善，所有新寫的 VM 程式碼都 100% 採用 Kotlin！",
+      "url": "https://www.mypinpad.com/careers/#android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Faithlife 招募 Android 開發者",
+      "summary": "Faithlife 正在為 Engagement Products 團隊招募 Android 開發者。基本要求包括 C++、Gradle（Groovy）、React Native、ASP.NET Core、MVC、Google Play 與 Firebase、Git 或類似工具、DVCS、SQLite、Jenkins 或類似工具，以及 Kotlin 經驗。",
+      "url": "https://faithlife.com/jobs/AndroidSoftwareDeveloper",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Constant Contact 招募資深 Android 開發者",
+      "summary": "Constant Contact 的行動團隊正在招募資深 Android 開發者，運用 Java、Kotlin 與反應式程式設計，一起打造先進的手機與平板技術。",
+      "url": "https://grnh.se/509228bf1",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CustomTabs-Kotlin",
+      "summary": "以 Kotlin 改寫 Chrome Custom Tabs 的輔助工具，並搭配 Architecture Components 提供更簡單的 API。",
+      "url": "https://github.com/saurabharora90/CustomTabs-Kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "motif",
+      "summary": "Motif 是一款 DI 函式庫，提供針對巢狀作用域最佳化的簡單 API，底層會產生 Dagger 程式碼。",
+      "url": "https://github.com/uber/motif",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "iosched",
+      "summary": "Google I/O 2018 的 Android 應用程式。",
+      "url": "https://github.com/google/iosched",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "In-App Messaging、Crashlytics 整合與更多新功能",
+      "summary": "Firebase 產品負責人 Francis Ma 分享多項新產品與功能，幫你打造更好的應用程式、提升品質，並拓展業務。",
+      "url": "https://firebase.googleblog.com/2018/08/in-app-messaging-crashlytics.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Cloud Functions for Firebase 新增執行階段設定選項",
+      "summary": "Doug Stevenson 宣布 Cloud Functions for Firebase 正式推出，並介紹其他幾項新功能。",
+      "url": "https://firebase.googleblog.com/2018/08/cloud-functions-for-firebase-config-node-8-timeout-memory-region.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 公開 Google I/O 2018 Android 應用程式原始碼",
+      "summary": "Google 已釋出 Google I/O 2018 官方 Android 應用程式的原始碼。",
+      "url": "https://android-developers.googleblog.com/2018/08/google-releases-source-for-google-io.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 RxJava 中實現並行處理",
+      "summary": "在 Chicago Roboto 期間，Huyen 訪問同為講者的 Verily 開發者 Nick Cruz，聊聊如何在 RxJava 中實現並行處理，以及 TestScheduler 好用在哪裡。",
+      "url": "https://www.youtube.com/watch?v=C7htag34qWw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 SSCCE 有效求助",
+      "summary": "Donn 分享如何用 SSCCE，也就是簡單、獨立且正確的範例，在遇到程式設計問題時獲得有效協助。",
+      "url": "http://fragmentedpodcast.com/episodes/134/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "查看所有中斷點",
+      "summary": "Nate Ebel 在影片中示範如何快速找出所有中斷點，並控制它們的行為。",
+      "url": "https://www.youtube.com/watch?v=t2_Mtx9xzF8&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

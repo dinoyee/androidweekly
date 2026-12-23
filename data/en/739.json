@@ -1,0 +1,259 @@
+{
+  "number": 739,
+  "date": "2026-08-09",
+  "href": "/issues/issue-739",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile debugging: full context, no sampling",
+      "summary": "Debugging mobile apps is weird: intermittent connections, mid-onboarding drop-offs, edge cases on devices you've never tested. bitdrift captures 100% of data, unsampled and in real time, so it’s immediately queryable by engineers and agents. Try bitdrift: mobile observability for the real world.",
+      "url": "https://bitdrift.io/mobile-observability?utm_campaign=sp&utm_medium=newsletter&utm_source=android-weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose State Has No Name",
+      "summary": "Adit Lal digs into why Compose state objects can't be reliably named, logged, or traced for debugging tools.",
+      "url": "https://aditlal.dev/compose-state-has-no-name/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How Keeps 30+ Gradle Modules DRY with Convention Plugins",
+      "summary": "Jaewoong Eum explains how Now in Android's convention plugins collapse repetitive Gradle module configuration into reusable plugin aliases.",
+      "url": "https://doveletter.dev/articles/gradle-convention-plugins",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I Patched an Android APK to Show How Fragile Client-Side Checks Can Be",
+      "summary": "James Cullimore patches a vulnerable Android APK to show how hardcoded secrets, tamperable checks, and dynamic code loading fail.",
+      "url": "https://medium.com/gitconnected/i-patched-an-android-apk-to-show-how-fragile-client-side-checks-can-be-582a180df60e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Stop Ignoring Compose Stability (Yes, Even with Strong Skipping Mode)",
+      "summary": "Shreyas Patil explains why Strong Skipping Mode still needs stable parameters, showing unstable lists trigger unnecessary recompositions.",
+      "url": "https://blog.shreyaspatil.dev/stop-ignoring-compose-stability-yes-even-with-strong-skipping-mode/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Five Years of Jetpack Compose: Five Things I Love About It",
+      "summary": "Kevin Desai reflects on five years of Jetpack Compose, covering lists, animations, layouts, and multiplatform portability.",
+      "url": "https://androidadventures.dev/five-years-of-jetpack-compose-five-things-i-love-about-it-684a20c42bac",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "One Codebase, Two On-Device Brains: Gemini Nano and Apple Intelligence in Compose Multiplatform",
+      "summary": "Yassine Beldi shares an expect/actual interface unifying Gemini Nano and Apple Intelligence for on-device AI in Compose Multiplatform.",
+      "url": "https://medium.com/@Y4583L/one-codebase-two-on-device-brains-gemini-nano-and-apple-intelligence-in-compose-multiplatform-7f785dec5dfc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Snapshot-Test Matrix, Two Ways: Parameterized JUnit vs TestBalloon",
+      "summary": "Eugen Martynov contrasts ParameterizedRobolectricTestRunner with a TestBalloon DSL for generating Compose snapshot test matrices.",
+      "url": "https://emartynov.medium.com/the-snapshot-test-matrix-two-ways-parameterized-junit-vs-testballoon-d4015c495efc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scanning bus stop codes with ML Kit and Vision in the GalwayBus Compose Multiplatform app",
+      "summary": "John O'Reilly explains implementing on-device OCR bus stop scanning with ML Kit and Vision in Compose Multiplatform.",
+      "url": "https://johnoreilly.dev/posts/galwaybus-scan-stop-kmp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why have we written a new JWT Library?",
+      "summary": "Gustavo Fão Valvassori explains why Touchlab built KJWT, a new JWT library for Kotlin Multiplatform.",
+      "url": "https://touchlab.co/kjwt-intro",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I'm Building for Shipaton 2026",
+      "summary": "Darryl Bayliss outlines his Kotlin Multiplatform, SwiftUI, Firebase, and RevenueCat plan for the Shipaton hackathon.",
+      "url": "https://darrylbayliss.net/im-building-for-shipaton-2026/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ShowcaseLayoutCompose",
+      "summary": "A Compose Multiplatform library that creates beautiful animated showcase overlays highlighting UI elements.",
+      "url": "https://github.com/tahaak67/ShowcaseLayoutCompose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Debroid",
+      "summary": "A headless CLI debugger that lets AI coding agents inspect, breakpoint, and step through live Android apps via JDWP.",
+      "url": "https://github.com/PatilShreyas/debroid/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Pokedex KMP",
+      "summary": "A Kotlin Multiplatform sample sharing one codebase across Android, iOS, desktop, and web using Compose Multiplatform.",
+      "url": "https://github.com/skydoves/pokedex-kmp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PcHWmonitor",
+      "summary": "A Jetpack Compose dashboard that streams real-time PC hardware stats to Android over local Wi-Fi.",
+      "url": "https://github.com/Xeakaes/PcHWmonitor",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Pose",
+      "summary": "A KSP plugin that auto-generates Jetpack Compose preview functions from your composables at build-time.",
+      "url": "https://github.com/AkshayChordiya/Pose",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Koin Compiler Plugin",
+      "summary": "A native Kotlin Compiler Plugin for Koin that resolves dependency injection at compile-time, no KSP required.",
+      "url": "https://github.com/InsertKoinIO/koin-compiler-plugin/releases/tag/1.1.0",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Inside Android Skills - Built for deprecation",
+      "summary": "Google explains its philosophy for official Android Skills, targeting fast-moving API gaps and retiring skills as models improve.",
+      "url": "http://android-developers.googleblog.com/2026/08/android-skills-philosophy.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Livecoding Soundscapes with Compose Multiplatform",
+      "summary": "Merlin Pahic demonstrates using the Compose Multiplatform compiler to livecode soundscapes and musical compositions, not just UI.",
+      "url": "https://www.youtube.com/watch?v=iSnkml7sOIw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The 8 Golden Rules of Writing Clean Functions - Clean Code In Kotlin",
+      "summary": "Philipp Lackner covers eight evergreen principles for writing clean, maintainable Kotlin functions.",
+      "url": "https://www.youtube.com/watch?v=lE_E_4F2Few",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Can Kotlin Swift Interop Ever Be Perfect?",
+      "summary": "Gleb Lukianets examines semantic differences between Kotlin and Swift and the compromises behind Kotlin Swift Export.",
+      "url": "https://www.youtube.com/watch?v=XnPmdTea3VA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "How Kotlin Powers Functional Design: MCP Edition",
+      "summary": "David Denton demonstrates using composable Kotlin functions to avoid reflection-based magic when building MCP SDKs.",
+      "url": "https://www.youtube.com/watch?v=Xmkl7Y3lwUk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android AI Tools: Vibe coding, sub-agents, and the Android CLI",
+      "summary": "Android Developers Backstage covers Android Studio's rebuilt AI agent mode, background sub-agents, and the updated Journeys testing feature.",
+      "url": "https://www.youtube.com/watch?v=BEJ-RSgThuo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Increasing Quality of AI Generated Kotlin Code",
+      "summary": "Sergei Rybalkin shares strategies for improving AI-generated Kotlin code quality in large codebases.",
+      "url": "https://www.youtube.com/watch?v=rZvEuqUiPnw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play Games Level Up: Tools to grow, engage, and retain gamers",
+      "summary": "Android Developers cover Google Play's Level Up program, showing achievements and rewarded journeys that boost gamer engagement and spend.",
+      "url": "https://www.youtube.com/watch?v=O8o9GlnNlWU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Keynote (Playtime 2025)",
+      "summary": "Android Developers shares the Google Play Playtime 2025 keynote, covering new features for growing app and game businesses.",
+      "url": "https://www.youtube.com/watch?v=aatd5pxvKis",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Boost your app's growth by perfecting your buyer conversion strategy (Playtime 2025)",
+      "summary": "Android Developers shows Tammy Taw's Playtime talk on improving buyer conversion through promotions, SKU types, and segmentation.",
+      "url": "https://www.youtube.com/watch?v=Si2IHVQnyjA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The data behind app success (Playtime 2025)",
+      "summary": "Kristina Narusk shares Google Play trends and actionable insights on app performance, engagement, and monetization.",
+      "url": "https://www.youtube.com/watch?v=zMLgSLl54q8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "From app discovery to loyalty (Playtime 2025)",
+      "summary": "Android Developers covers Google Play discovery and promotional tools plus the Engage SDK for building user loyalty.",
+      "url": "https://www.youtube.com/watch?v=SpXHDjBRwdQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Why subscribers leave and how to keep them (Playtime 2025)",
+      "summary": "Haemin Jee explores why Google Play subscribers cancel and shares data-driven strategies to improve retention.",
+      "url": "https://www.youtube.com/watch?v=IiAeYPl9hNY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "AI innovation for apps: from prototype to user engagement (Playtime 2025)",
+      "summary": "Android Developers showcases how Gemini, Gemma, Imagen, and Veo3 speed up app prototyping and boost user engagement.",
+      "url": "https://www.youtube.com/watch?v=_XUmCE8xWZ4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Pursue sustainable growth with advanced subscriptions on Play (Playtime 2025)",
+      "summary": "Android Developers channel covers advanced Play Store subscription features to boost sustainable app growth.",
+      "url": "https://www.youtube.com/watch?v=CGBs20rgZKk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Koin + Kotlin Compiler = ♥️ — Arnaud Giuliani",
+      "summary": "Arnaud Giuliani demonstrates Koin's new Kotlin Compiler plugin, bringing compile-time safety and dependency indexing.",
+      "url": "https://www.youtube.com/watch?v=eBu9i2MYWWM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Crafting Delightful Experiences — Ian Leshan",
+      "summary": "Ian Leshan demonstrates building a polished slide-to-dismiss gesture using layered animations in Jetpack Compose.",
+      "url": "https://www.youtube.com/watch?v=wj7zUoX8BZA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Flow with Exposed: Life Finds a Way — Chantal Loncle",
+      "summary": "Chantal Loncle demonstrates a zero-player cellular automaton simulation built with the Exposed database library and Flow.",
+      "url": "https://www.youtube.com/watch?v=Uoe7ClRkbGI",
+      "sponsored": false
+    }
+  ]
+}

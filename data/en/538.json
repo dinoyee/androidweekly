@@ -1,0 +1,189 @@
+{
+  "number": 538,
+  "date": "2022-10-02",
+  "href": "/issues/issue-538",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Custom shaped backgrounds for text",
+      "summary": "Nikita Afonasov shows how to create a custom shape background for text in your Android apps, with examples for both Android Views and Jetpack Compose.",
+      "url": "https://exyte.com/blog/androidview-jetpack-compose-tutorial",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile DevOps Summit- Enabling App Impact on Nov. 10th",
+      "summary": "Mobile DevOps Summit 2022 is a one-day, virtual conference powered by Bitrise that brings together over 2500 mobile practitioners and global business leaders to discuss unique challenges faced by mobile teams. Be part of the conversation where mobile thought leaders and industry experts discuss how they build, test, release, monitor, and collaborate on their mobile apps.",
+      "url": "https://www.mobiledevops.io/summit?utm_source=sponsorship_androidweekly&utm_medium=cpc&utm_campaign=mobile-devops-summit-2022",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play Console: Publishing",
+      "summary": "In this post series, Bevan Steele plans to go through some of the most interesting features of the Google Play Console.",
+      "url": "https://www.rockandnull.com/google-play-console-publish/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Baseline Profiles",
+      "summary": "Ben Weiss mentions that Baseline Profiles likely are the fastest way to speed up app startup and runtime by ~30%. To help you get going, Google has updated the guidance.",
+      "url": "https://developer.android.com/topic/performance/baselineprofiles/overview",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to Integrate Security into the Dev Lifecycle",
+      "summary": "Security is far more expensive if you find vulnerabilities after deployment. This reactive approach can lead to financial loss, reputational damage, data loss, and IP theft. Learn how to integrate security seamlessly throughout the development lifecycle without slowing down your app dev teams.",
+      "url": "https://www.guardsquare.com/incorporating-mobile-app-security-into-the-development-lifecycle-without-friction?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=demand",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Swift/Kotlin ViewModel alignment in a Kotlin Multiplatform project",
+      "summary": "In this article, John O'Reilly compares parts of the iOS and Android ViewModels and demonstrates the alignment of approaches to structured concurrency in Swift and Kotlin.",
+      "url": "https://johnoreilly.dev/posts/swift-kotlin-viewmodel-kmm-comparison/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Secret to Maximizing Shared Code",
+      "summary": "This post by Derek Lee walks you through the steps to identify and isolate platform-dependent code in your app to maximize the amount of code you can share between iOS and Android.",
+      "url": "https://artandscienceofcoding.com/science/kmm-maximizing-shared-code/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Collect useful logs in production using Crashlytics, File logging and Timber",
+      "summary": "Hardik P shows how we can use the Timber logging system to log to both Firebase Crashlytics and a local file.",
+      "url": "https://blog.canopas.com/collect-useful-logs-in-production-using-crashlytics-file-logging-and-timber-f4b38f3f0de3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Optimize for Android Go - Part 2",
+      "summary": "Niharika Arora discusses vitals to pay attention to while building apps for Android Go.",
+      "url": "https://android-developers.googleblog.com/2022/09/optimize-for-android-go-lessons-from-google-apps-part-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose Toolkit",
+      "summary": "Chris Arriola continues this introductory series and writes about the powerful toolkit of UI components that ship with Compose enabling you to build rich UIs and interactions.",
+      "url": "https://medium.com/androiddevelopers/compose-toolkit-8d3651228764",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring \"select\" expression of Kotlin coroutines",
+      "summary": "In this article, Shreyas Patil looks at one of the powerful Kotlin Coroutines APIs: select expressions.",
+      "url": "https://blog.shreyaspatil.dev/exploring-select-expression-of-kotlin-coroutines",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Loading Shimmer in Compose",
+      "summary": "Júlia Jakubcová shares a way to implement shimmers in your UI while data is loading.",
+      "url": "https://touchlab.co/loading-shimmer-in-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building Flipper Plugins for Fun and Profit",
+      "summary": "Flipper is a highly customizable system for gaining better insight into your apps. Michael Evans demonstrates how to write a custom plugin for it to render logging in your own format.",
+      "url": "http://michaelevans.org/blog/2022/09/28/flipper-plugins-for-fun-and-profit/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a job post & reach over 80k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer (Fort Washington, PA, USA - Remote)",
+      "summary": "Chariot Solutions is a Philadelphia, PA based consulting company that strives to create a product company culture. We work hard to win exciting projects with some of the top companies in the world, while helping our employees maintain a great work life balance.",
+      "url": "https://apply.workable.com/chariot-solutions/j/303CCCC08B/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dowel",
+      "summary": "A Kotlin Symbol Processor to generate Compose PreviewParameterProviders",
+      "url": "https://github.com/jayasuryat/dowel",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Fast Reduce and Mean in TensorFlow Lite",
+      "summary": "Alan Kelly shares that TensorFlow Lite version 2.10 has optimized Reduce (All, Any, Max, Min, Prod, Sum) and Mean operators",
+      "url": "https://blog.tensorflow.org/2022/09/fast-reduce-and-mean-in-tensorflow-lite.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Helping users discover apps for all their devices from their phone",
+      "summary": "As a way to make it easier for users to find great apps across all Android devices, Google is making changes to the Play Store, enabling users to more easily discover and install apps on other devices directly from their phone.",
+      "url": "https://android-developers.googleblog.com/2022/09/helping-users-discover-apps-for-all-their-devices-from-their-phone.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Listen to our major Text to Speech upgrades for 64 bit devices.",
+      "summary": "Google is upgrading the Speech Services by Google speech engine in a big way, providing clearer, more natural voices. All 421 voices in 67 languages have been upgraded with a new voice model and synthesizer.",
+      "url": "https://android-developers.googleblog.com/2022/09/listen-to-our-major-text-to-speech-upgrades-for-64-bit-devices.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The NEW Kotlin 1.7.20: Unboxing and Review",
+      "summary": "The Kotlin 1.7.20 release is out! And with it come a lot of goodies for you to try out and use in your own code. Sebastian Aigner takes a look at some of the highlights in the release.",
+      "url": "https://www.youtube.com/watch?v=OG9npowJgE8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon NYC 2022",
+      "summary": "All the presentations from Droidcon NYC 2022.",
+      "url": "https://www.droidcon.com/content/?filter_post_event_tag=droidcon-new-york",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KaMPKit with Kevin Galligan",
+      "summary": "Kevin Galligan talk to Nicola Corti about KaMPKit, a collection of samples and tools to get you started quickly with Kotlin Multiplatform.",
+      "url": "https://thebakery.dev/43/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Should You Use Compose State or StateFlow in Your ViewModels?",
+      "summary": "Should you use Compose state or StateFlow in your ViewModels? Here's Philipp Lackner's answer!",
+      "url": "https://www.youtube.com/watch?v=T8vApYJlW8o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Part 3: Troubleshooting your deep links",
+      "summary": "In this video, learn to use the command line tools and the Android debug bridge to diagnose and debug common issues with Deep Links.",
+      "url": "https://www.youtube.com/watch?v=OAxJ2kWG4ZI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Easily Pass Data Between Activities Using the NEW Activity Result API!",
+      "summary": "Charfaoui Younes demonstrates how you can implement the new Activity Result API to replace the previously deprecated startActivityForResult and onActivityResult mechanism to start and receive results from other Activities.",
+      "url": "https://www.youtube.com/watch?v=85qQYNWiH-c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Powerful: Compose toolkit",
+      "summary": "This episode of MAD skills on Compose basics covers the set of composables that are part of the Compose toolkit: material design components, layouts, modifiers, and more.",
+      "url": "https://www.youtube.com/watch?v=oNOCE-bUhVs",
+      "sponsored": false
+    }
+  ]
+}

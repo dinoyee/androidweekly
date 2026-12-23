@@ -1,0 +1,175 @@
+{
+  "number": 120,
+  "date": "2014-09-21",
+  "href": "/issues/issue-120",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何製作類似 Hello SMS 的選單",
+      "summary": "本文用程式碼示範如何製作類似 Hello SMS 的側邊選單。",
+      "url": "http://blog.robinchutaux.com/blog/how-to-create-a-menu-like-hello-sms/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 64k 方法參照上限",
+      "summary": "Erik Hellman 深入探討當時 Android 應用程式開發者面臨的棘手問題之一：DEX 檔案格式的 64k 方法參照上限。",
+      "url": "http://www.hellsoft.se/android/androids-64k-method-limit/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "FragmentArgs",
+      "summary": "本文介紹一款註解處理器，可省去處理 Fragment 引數所需的樣板程式碼。",
+      "url": "http://hannesdorfmann.com/android/fragmentargs/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造更好用的 Android 版 Instagram",
+      "summary": "Instagram Engineering 花了過去一年重新構思與設計 Android 應用程式，讓使用者無論身在何處、使用哪款手機，都能獲得更好的體驗。",
+      "url": "http://instagram-engineering.tumblr.com/post/97740520316/betterandroid",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play Services 6.1",
+      "summary": "Google Play services 6.1 新增對 Google Tag Manager 的 Enhanced Ecommerce 分析支援，也改進了 Google Drive Android API。這一版還更新了 Google Fit 開發者預覽版，讓你能在任何 Android 裝置上測試健身應用程式。",
+      "url": "http://android-developers.blogspot.com/2014/09/google-play-services-61.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Picasso 函式庫的 RequestHandler API",
+      "summary": "RequestHandler 是新增的公開類別。Picasso 使用者可繼承這個類別，以自訂圖片載入邏輯擴充函式庫。",
+      "url": "http://blog.jpardogo.com/requesthandler-api-for-picasso-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搞懂 RxJava，第 1 篇：基礎入門",
+      "summary": "RxJava 近來在 Android 開發者之間很熱門，但初學時不容易上手。Dan Lew 透過這個三篇系列帶你入門，希望引起你對 RxJava 及其運作方式的興趣。",
+      "url": "http://blog.danlew.net/2014/09/15/grokking-rxjava-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired 上 Android 開發者的工作邀約平均薪資為 $135k！",
+      "summary": "頂尖 Android 開發者正搶手，因此我們打造了 Hired，讓公司主動爭取你！你會收到多份邀約，薪資與股權條件一開始就公開，由你決定想和誰談。零風險，盡享好處。今天就加入 Hired！",
+      "url": "https://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-sept_14-androidw&utm_content=avgoffer",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "改善應用程式效能與耗電量",
+      "summary": "Qualcomm® TrepnTM Profiler 可分析 Android 應用程式在搭載 Qualcomm SnapdragonTM 處理器的裝置上的效能與耗電量。你可依據 CPU 使用率與頻率、虛擬與實體記憶體統計，以及網路使用量來最佳化程式碼。",
+      "url": "https://developer.qualcomm.com/access-tips-tools-for-mobile-app-development?utm_source=AndroidWeekly&utm_medium=banner&utm_content=Link+85x85&utm_campaign=Phase2+20140921",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Android Wear 訊息功能",
+      "summary": "Android Developers Blog 的這篇官方文章介紹如何在應用程式中整合 Android Wear 訊息功能。如果應用程式已有通知，系統就會完成大部分工作；你還能加入自訂動作，甚至自訂版面配置。",
+      "url": "http://android-developers.blogspot.com/2014/09/messaging-on-android-wear.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "App Annie Android 工程師",
+      "summary": "App Annie 正在招募 Android 開發者，運用前沿行動技術開發旗下應用程式，拓展我們在 Android 平台的業務。App Annie 是全球應用程式商店市場情報與分析領域的領導者，歡迎與我們聯絡！",
+      "url": "https://hire.jobvite.com/j?cj=oJHpZfwy&s=Android_Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Trello Android 開發者",
+      "summary": "Trello 正在招募優秀開發者，一起讓 Android 應用程式更出色。Trello for Android 採全原生開發，minSdkVersion 為 15，並獲選為編輯精選。如果你熱愛 RxJava，也有開發高度互動應用程式的經驗，歡迎加入！",
+      "url": "https://trello.com/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Instagram 行動端 Android 軟體工程師",
+      "summary": "我們的團隊正持續擴編，為這款全球最常用、最受喜愛的應用程式之一開發新功能。我們正在尋找重視產品與設計、具創業精神且熱愛 Android 的工程師，一起持續創新。",
+      "url": "https://www.facebook.com/careers/department?req=a0IA000000G2fJvMAJ&dept=engineering&q=android",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "realtor.com Android 主任工程師",
+      "summary": "加入我們，為 Android 應用程式設計並打造全新的消費者體驗。現有應用程式每日下載量達 50K+，每月有 3,000 萬名不重複使用者！工作包括設計與建置應用程式、參與可大規模擴充的消費型行動應用程式研發，100% 親自寫程式。歡迎聯絡我們了解詳情。",
+      "url": "https://ch.tbe.taleo.net/CH11/ats/careers/requisition.jsp?org=MOVE&cws=1&rid=2857",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android-RxJava",
+      "summary": "這個程式碼庫收錄在 Android 上使用 RxJava 的實用開發案例，會長期維持「開發中」的狀態。",
+      "url": "https://github.com/kaushikgopal/Android-RxJava",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Probe 簡介",
+      "summary": "開發者一直缺少合適的工具，能追蹤版面配置的走訪過程，了解版面實際如何運作。Lucas Rocha 因此開發了 Probe。",
+      "url": "http://lucasr.org/2014/09/16/introducing-probe/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Clean-status-bar",
+      "summary": "為了讓 Play 商店截圖的狀態列乾淨好看，每次都得用 Photoshop 修掉通知和低電量圖示？先執行這款應用程式，就能覆蓋狀態列，只顯示滿格電量與時鐘。",
+      "url": "https://github.com/emmaguy/clean-status-bar",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 每日技巧彙整 #2",
+      "summary": "這是 Philippe Breault 的 Android Studio 每日技巧第 2 次彙整。",
+      "url": "http://www.developerphil.com/android-studio-tips-of-the-day-roundup-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Studio 0.8.11 發布",
+      "summary": "Android 工具團隊已在 Canary 管道發布 Android Studio 0.8.11，帶來多項改進，包括支援最新版 Gradle Android 建置外掛程式。",
+      "url": "http://tools.android.com/recent/androidstudio0811released",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Gradle 外掛程式更新",
+      "summary": "新功能包括可為測試應用程式提供 manifest、在函式庫專案的 manifest 檔案中使用預留位置，以及在 Product Flavors 和 Build Types 中設定 manifest 預留位置等。",
+      "url": "http://tools.android.com/tech-docs/new-build-system",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Android Support Library 的支援註解",
+      "summary": "Android Support Library 自 19.1 版起新增註解套件，提供多種實用的中繼資料註解。將這些註解加到自己的程式碼中，有助於找出錯誤。",
+      "url": "https://sites.google.com/a/android.com/tools/tech-docs/support-annotations",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "用自訂 View 改善 Android UI",
+      "summary": "Dave Smith 帶你逐步在 Android 上建置自訂 View 與 ViewGroup。",
+      "url": "https://thenewcircle.com/s/post/1663/tutorial_enhancing_android_ui_with_custom_views_dave_smith_video",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "錯過了某一期 Android Weekly？",
+      "summary": "到歷期週報查閱就行了！",
+      "url": "http://androidweekly.net/archive",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "別錯過下一場 Android 研討會",
+      "summary": "我們整理了各大 Android 開發研討會，供你在研討會清單中查閱。有時也會提供門票折扣碼。",
+      "url": "http://androidweekly.net/conferences",
+      "sponsored": false
+    }
+  ]
+}

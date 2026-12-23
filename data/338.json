@@ -1,0 +1,175 @@
+{
+  "number": 338,
+  "date": "2018-12-02",
+  "href": "/issues/issue-338",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Android Matrix 變換",
+      "summary": "Maria Neumayer 探討 ImageView 的 scaleType=\"matrix\" 能做哪些影像變換。",
+      "url": "https://medium.com/a-problem-like-maria/understanding-android-matrix-transformations-25e028f56dc7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Rialto 入門",
+      "summary": "Mark Allison 介紹 Rialto，這是以 Annotation Spans 為基礎的 Android 文字樣式函式庫。",
+      "url": "https://blog.stylingandroid.com/rialto-getting-started/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android ConstraintLayout 2.0 的 ConstraintLayoutStates",
+      "summary": "ConstraintLayoutStates 可讓同一個版面配置有多種狀態。多數版面都有載入、初始、結束和錯誤狀態，Rebecca Franks 示範如何用 ConstraintLayoutStates 簡潔地切換這些狀態。",
+      "url": "https://riggaroo.co.za/constraintlayout-constraintlayoutstates/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2 天學 Kotlin！",
+      "summary": "2019 年課程日期已公布，每班限收 20 人，由 Kotlin 書籍作者授課。",
+      "url": "https://bignerdranch.lpages.co/big-nerd-ranch/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2018 Kotlin 降臨節挑戰，第 1 週",
+      "summary": "Marcin Moskala 推出每週 Kotlin 程式設計挑戰。每週初公布一道題目，讓你運用不同的 Kotlin 功能，嘗試多種解法。",
+      "url": "https://blog.kotlin-academy.com/the-advent-of-kotlin-2018-week-1-229e442a143",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何規劃敏捷產品路線圖？",
+      "summary": "路線圖是產品經理不可或缺的工具。如何規劃未來又保持彈性？如何兼顧商業需求與開發、測試、反覆改進的能力，同時維持精實的做法？Chloé Rozenbaum 解答這些問題。",
+      "url": "https://medium.com/azimolabs/how-to-build-an-agile-roadmap-f7df0fe606",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 的 FragmentScenario 元件",
+      "summary": "Joe Birch 一向關注 Android 即將推出的工具與功能。他留意到 Fragment 函式庫的兩個新版本，其中的新元件 FragmentScenario 讓開發者能輕鬆獨立測試 Fragment。",
+      "url": "https://medium.com/google-developer-experts/exploring-the-android-fragment-scenario-component-e369ec587419",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "App 下載檔太大，如何讓你流失客戶？",
+      "summary": "Eliza Camber 說明為什麼縮小 App 下載大小很重要，以及 Android App Bundle 能如何幫上忙。",
+      "url": "https://medium.com/pixplicity/size-matters-how-your-app-size-is-costing-you-customers-6121d6db74e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 對 Java 9、10、11 和 12 的支援",
+      "summary": "Java 發版越來越頻繁，Android 每年發版一次，新語言功能和 API 又較晚跟進，落差也更明顯。但 Android 開發者真的只能用 Java 8 的功能和 API 嗎？Jake Wharton 檢視 Java 8 以後的版本，看看 Android 工具鏈支援到哪裡。",
+      "url": "https://jakewharton.com/androids-java-9-10-11-and-12-support/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Android 向量圖格式 VectorDrawable",
+      "summary": "Nick Butcher 在系列文章中說明，為什麼他認為 App 裡絕大多數圖像素材都該採用向量圖，以及如何充分發揮向量圖的優勢。",
+      "url": "https://medium.com/androiddevelopers/understanding-androids-vector-image-format-vectordrawable-ab09e41d5c68",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ConstraintLayout 的效能",
+      "summary": "許多開發者一律採用 ConstraintLayout，這種做法有幾個問題。Maciej Kozłowski 比較 ConstraintLayout 和其他版面配置，說明各自適合的使用時機。",
+      "url": "https://android.jlelse.eu/constraint-layout-performance-870e5f238100",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Dagger Lazy",
+      "summary": "Marcos Holgado 說明為什麼選用 Dagger Lazy、它解決什麼需求，以及使用它有什麼好處。",
+      "url": "https://medium.com/@marcosholgado/deep-dive-into-dagger-lazy-7a5860cca7cc",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 65k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "VSCO 徵 Android 工程師",
+      "summary": "VSCO 是一款啟發人們享受創作的攝影 App，也是歷來成長最快的訂閱服務之一。你將運用現代 Android 開發最佳實務，探索藝術與科技結合的更多可能。",
+      "url": "https://jobs.lever.co/vsco/bd3b458a-2a1f-4de2-8cea-d85ca0c1a599?lever-origin=applied&lever-source%5B%5D=Android%20Weekly%20Newsletter",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Philips Hue 徵 Android 開發者",
+      "summary": "我們正在尋找熱愛 Android 的開發者，一起打造全球領先的物聯網（IoT）連網照明系統 Philips Hue。我們的 App 已採用 Kotlin 和 Architecture Components，從零建置的時間遠低於 1.30m。歡迎加入經驗豐富的原生行動開發團隊。",
+      "url": "https://www.careers.signify.com/jobs/android-mobile-app-developer-eindhoven/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Barista",
+      "summary": "Barista 建立在 Espresso 之上，讓 UI 測試寫得更快、更容易，結果也更可預期。它的 API 簡單，功能容易找到，能省去常見 Espresso 操作中大部分的樣板程式碼與冗長寫法，讓 Android 團隊輕鬆撰寫測試。",
+      "url": "https://schibstedspain.github.io/Barista/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Cyanea",
+      "summary": "功能強大又有趣的動態佈景主題引擎。",
+      "url": "https://github.com/jaredrummler/Cyanea",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rialto",
+      "summary": "Rialto 是以 Annotation Spans 為基礎的 Android 文字樣式函式庫。",
+      "url": "https://github.com/StylingAndroid/Rialto",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Gradle 5.0 發布，Kotlin DSL 可正式上線使用",
+      "summary": "Gradle 5.0 已發布，用來撰寫建置指令碼的 Kotlin DSL 現在已可用於正式環境。",
+      "url": "https://docs.gradle.org/5.0/release-notes.html#kotlin-dsl-1.0",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "註冊掌握最新技巧、消息與更新",
+      "summary": "如果你為 Android 開發 SDK 或函式庫，歡迎註冊並登錄你的 SDK，接收最新工具與資訊，更好地服務客戶。",
+      "url": "https://android-developers.googleblog.com/2018/11/sdk-developers-sign-up-to-stay-up-to.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon SF 2018",
+      "summary": "Droidcon SF 2018 全部演講的錄影。",
+      "url": "https://www.youtube.com/playlist?list=PLYioXtkIMlS9CMDDq3TcmxXsC455x6_XL",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android 和 iOS 上獨立開發 App",
+      "summary": "本集 Fragmented 團隊邀請 Matt Logan 分享他在 Android 與 iOS 上開發 App 的經驗、技巧與建議。",
+      "url": "https://fragmentedpodcast.com/episodes/142/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Koin 簡化 Android 開發",
+      "summary": "Arnaud Giuliani 介紹 Koin 的用法，從基本的依賴注入談到如何搭配 Android 架構元件，也涵蓋測試。",
+      "url": "https://www.youtube.com/watch?v=KzQbJFVjr9w&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 談 Android Dev Summit",
+      "summary": "Romain 和 Tor 暢談 Android Dev Summit 的精彩內容。",
+      "url": "https://androidbackstage.blogspot.com/2018/11/episode-104-android-dev-summit.html",
+      "sponsored": false
+    }
+  ]
+}

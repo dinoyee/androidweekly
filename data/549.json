@@ -1,0 +1,196 @@
+{
+  "number": 549,
+  "date": "2022-12-18",
+  "href": "/issues/issue-549",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly x Mastodon",
+      "summary": "我們跟著數千名 Android 開發者加入 Android 開發者的 Mastodon 伺服器。你也在 Mastodon 上的話，來打聲招呼吧 👋",
+      "url": "https://androiddev.social/@androidweekly",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 建立可收合的 TopAppBar",
+      "summary": "Katie Barnett 示範如何運用 Compose UI 內建功能，做出帶有流暢動畫的 TopAppBar。",
+      "url": "https://proandroiddev.com/creating-a-collapsing-topappbar-with-jetpack-compose-d25ad19d6113",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Volley 處理 Android 網路連線",
+      "summary": "Sajjad Ali 以 Kotlin 建立小型 Android 專案，示範 Volley 函式庫的用法。",
+      "url": "https://dev.to/sajjadali/android-networking-with-volley-coi?signin=true",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的 State 完整指南與範例",
+      "summary": "Alex Styl 完整介紹在 Jetpack Compose 中使用 State 所需的知識。",
+      "url": "https://www.composables.co/blog/state",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫助 Android 開發者，歡迎與我們聯絡，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 的 Canvas 打造進度指示器",
+      "summary": "Odinas 以實例示範如何運用 Compose 的 Canvas API，繪製方形分段進度指示器（SSPI）。",
+      "url": "https://proandroiddev.com/utilising-the-canvas-in-jetpack-compose-to-build-a-squaresegmentedprogressindicator-facb7944086b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Docker 在本機測試 Android 的 GitHub Actions 工作流程",
+      "summary": "Lukasz Kalnik 示範如何在本機測試 GitHub Actions 工作流程，快速取得測試結果。",
+      "url": "https://proandroiddev.com/testing-github-actions-workflows-for-android-locally-with-docker-eb73b683dc34",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Now In Android 中使用 Koin（第 1 篇）",
+      "summary": "Arnaud Giuliani 在這個系列中，使用 Koin 依賴注入框架改造 Now In Android 應用程式。",
+      "url": "https://proandroiddev.com/now-in-android-with-koin-part-1-2b871d8549f1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "咻咻！用 Compose Canvas 在 Wear OS 上做遊戲",
+      "summary": "Sara Hamilton 和 Ataul Munim 暫時跳出平常關注的領域，用 Compose for Wear OS 做了一款 Wear OS 遊戲！",
+      "url": "https://medium.com/androiddevelopers/pew-pew-making-a-game-with-compose-canvas-on-wear-os-9a37fa498d3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用媒體工具包簡化 Wear OS 媒體應用程式開發",
+      "summary": "Chiara Chiappini 示範如何透過剛推出的 Wear 媒體工具包，將媒體應用程式帶到 Wear OS 智慧手錶上。",
+      "url": "https://medium.com/androiddevelopers/ease-the-development-of-media-apps-for-wear-os-with-the-media-toolkit-1b7ea06e07e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 TextureView 遷移至 SurfaceView（第 1 篇）",
+      "summary": "Mozart Louis 在技術指南的第 1 篇介紹如何從 TextureView 遷移至更推薦的 SurfaceView，讓支援 HDR 的裝置能播放 HDR 內容。",
+      "url": "https://medium.com/androiddevelopers/android-hdr-migrating-from-textureview-to-surfaceview-part-1-how-to-migrate-6bfd7f4b970e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AndroidX 實作拖放",
+      "summary": "Craig Dunn 分享更新後的拖放範例，示範如何使用 AndroidX 拖放套件，為應用程式加入拖放功能。",
+      "url": "https://devblogs.microsoft.com/surface-duo/drag-and-drop-androidx/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Repository 層的原則與實務",
+      "summary": "Chen Zhang 分享近期重構 Repository 層時發現的幾個陷阱。",
+      "url": "https://proandroiddev.com/principles-practice-in-repository-layer-444551b96cf8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "StateFlow 與 SharedFlow",
+      "summary": "Amit Shekhar 深入介紹 Kotlin 的 StateFlow 與 SharedFlow。",
+      "url": "https://amitshekhar.me/blog/stateflow-and-sharedflow",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 為 Android 應用程式加入深色模式（第 1 篇）",
+      "summary": "Tristan Elliott 展開共 3 篇的系列，介紹如何在 Jetpack Compose 中設定深色模式。",
+      "url": "https://dev.to/theplebdev/adding-dark-mode-to-android-app-in-jetpack-compose-part-1-57oo",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "Material 的 2022 年度精選",
+      "summary": "Liam Spradlin 分享 Material Design 過去一年的幾個精彩時刻。",
+      "url": "https://material.io/blog/material-design-2022-roundup",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "用 Compose Canvas 在 Wear OS 上做遊戲",
+      "summary": "〈咻咻！用 Compose Canvas 在 Wear OS 上做遊戲 👾〉的程式碼。",
+      "url": "https://gist.github.com/ataulm/7a6b4b63ed45a5cfda013427c2212536",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Jukebox",
+      "summary": "這個 Android 函式庫會在底層自行管理媒體播放器，讓你專注於音訊 UI。",
+      "url": "https://github.com/LouisDuboscq/Jukebox",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "bipak",
+      "summary": "BiPaK 是 Kotlin 跨平台分頁函式庫，靈感來自 Jetpack Paging 3，並力求讓資料流向更透明。",
+      "url": "https://github.com/nicolashaan/bipak",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "launchIn 與 collect 的比較",
+      "summary": "Lukas Lechner 在這堂課介紹協程的終端運算子 launchIn。",
+      "url": "https://www.youtube.com/watch?v=xU7JrAuk-XM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Android Jetpack Compose 讓文字環繞圖片",
+      "summary": "學習如何使用 Jetpack Compose 和 Google Android Toolkit 團隊工程總監 Romain Guy 的最新函式庫，繪製環繞圖片的文字。",
+      "url": "https://www.youtube.com/watch?v=JjeM0tc6CVI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 的 JvmStatic 註解是什麼？",
+      "summary": "Amit Shekhar 介紹 Kotlin 的 JvmStatic 註解。",
+      "url": "https://www.youtube.com/watch?v=qBBbOhY_pv4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Room 資料庫：資料庫類別",
+      "summary": "Charfaoui Younes 示範如何整合先前建立的實體、DAO 與轉換器，並提供資料庫執行個體，讓應用程式的其他元件能透過它存取及操作資料。",
+      "url": "https://www.youtube.com/watch?v=CDR04jZs4wU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 13 全新相片挑選器（超好用！）",
+      "summary": "Philipp Lackner 示範如何叫出 Android 13 的全新相片挑選器。",
+      "url": "https://www.youtube.com/watch?v=uHX5NB6wHao",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "重要的 Kotlin 語言結構",
+      "summary": "Donn 和 Kaushik 在本集討論 5 個較新、你可能還不熟悉的 Kotlin 語言結構。",
+      "url": "https://fragmentedpodcast.com/episodes/240/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Mattia Tommasone 聊 MockK",
+      "summary": "Nicola Corti 邀請 Mattia Tommasone 聊聊 MockK，這是 Kotlin 熱門的模擬測試框架。",
+      "url": "https://thebakery.dev/48/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "感謝 Android 開發者，一起走過精彩的 ‘22 年！",
+      "summary": "從為使用者打造體驗，到提供意見協助 Google 改善開發工具，Google 想在佳節之際，特別向你道謝！",
+      "url": "https://www.youtube.com/watch?v=uRfMcO7pwfk",
+      "sponsored": false
+    }
+  ]
+}

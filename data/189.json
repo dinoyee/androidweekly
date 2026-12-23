@@ -1,0 +1,168 @@
+{
+  "number": 189,
+  "date": "2016-01-24",
+  "href": "/issues/issue-189",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在可捲動清單中播放影片",
+      "summary": "Danylo Volokh 說明如何在 ListView 和 RecyclerView 清單中實作影片播放。",
+      "url": "https://medium.com/@v.danylo/implementing-video-playback-in-a-scrolled-list-listview-recyclerview-d04bc2148429#.x8ep5ukgn",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "libGDX 與 Kotlin",
+      "summary": "本文說明搭配使用 Kotlin 與 libGDX 遊戲函式庫的步驟。",
+      "url": "http://obviam.net/index.php/libgdx-and-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 RxAndroid（第 6 篇）",
+      "summary": "上篇介紹如何讓反應式程式碼配合所在 Activity 或 Fragment 的生命週期運作。這篇將借助一項工具，說明如何處理 Android 系統事件。",
+      "url": "https://medium.com/crunching-rxandroid/crunching-rxandroid-part-6-6149764b59e#.evgspw2m6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "權限（第 4 篇）",
+      "summary": "本篇討論非必要權限，也就是應用程式的附加功能會用到，但核心功能不需要的權限。",
+      "url": "https://blog.stylingandroid.com/permissions-part-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "權限（第 3 篇）",
+      "summary": "Mark Allison 示範如何請求尚未獲准的權限。",
+      "url": "https://blog.stylingandroid.com/permissions-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 該多久更新一次？",
+      "summary": "Android Studio 的一大優點是改進速度快。每次發布新版都會帶來新功能、新工具及多項錯誤修正，有助於提升開發效率。",
+      "url": "https://medium.com/google-developers/how-often-should-you-update-android-studio-db25785c488e#.m5t08nfwv",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "用 buddybuild 加快 Android 應用程式交付",
+      "summary": "buddybuild 讓你輕鬆快速地自動建置、部署並收集測試人員的意見。執行 git push 就會啟動建置，隨即部署給測試人員。測試人員只要截圖，你就能收到意見與診斷資訊，協助排除問題，專心打造出色的應用程式。",
+      "url": "http://www.buddybuild.com/?ref=AndroidWeekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Hired：Android 開發者求職平台",
+      "summary": "Android 開發者正搶手，何不讓企業主動找你？在 Hired，只要送出 1 份申請，就能收到 Uber、Stripe、Facebook 等公司的 5+ 份工作邀約。現在加入，找到工作還可獲得 1k 獎金！",
+      "url": "http://hrd.cm/1JOwv92",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "UI 動畫：微互動也能帶來大成效",
+      "summary": "微互動是 UI/UX 設計的重點之一。注重細節能帶來顯著成效，微互動或許就是最好的例子。",
+      "url": "https://medium.com/@tubikstudio/ui-animation-microinteraction-for-macroresult-668cd9e71101#.kspyn2wni",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Yammer 徵 Android 開發者",
+      "summary": "世界各地的企業都用 Yammer 讓員工公開交流與協作。我們正在尋找希望發揮影響力的優秀開發者。Microsoft 為全球使用者提供各種情境下最合適的工具，幫助他們成就更多。",
+      "url": "http://aka.ms/T982ji",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 行動應用工程師",
+      "summary": "Lifesum 正在尋找有產品意識、能把創意化為實作的工程師。如果你熱衷於打造出色的 Android 應用程式，我們很想和你聊聊。",
+      "url": "http://jobs.lifesum.com/jobs/343-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Composed 徵 Android 開發者",
+      "summary": "Composed 是古典音樂串流服務的先驅，幫助聽眾發現喜愛的音樂。我們的產品團隊規模小、自主性高，持續改進採用的技術。歡迎加入，一起塑造音樂串流的未來。",
+      "url": "https://composed.recruiterbox.com/jobs/fk0halb/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "build-time-tracker-plugin",
+      "summary": "每天花多少時間等 Gradle 建置？這個 Gradle 外掛程式會持續追蹤並回報建置時間，讓你心裡有數。",
+      "url": "https://github.com/passy/build-time-tracker-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DragRecyclerView",
+      "summary": "在 RecyclerView 中實作拖放功能的簡單範例。",
+      "url": "https://github.com/AleBarreto/DragRecyclerView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "paperwork",
+      "summary": "為 Android 專案產生建置資訊，同時保有增量編譯功能。",
+      "url": "https://github.com/zsoltk/paperwork",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "uCrop",
+      "summary": "這個專案旨在提供出色且有彈性的圖片裁切體驗。",
+      "url": "https://github.com/Yalantis/uCrop",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "CloudRail：串接各種服務與裝置的 API",
+      "summary": "透過單一通用 API，即可存取超過 30 種雲端服務與裝置，也能用 CloudRail workbench 設定工具自行定義 API。完全免費，商業專案也適用。",
+      "url": "http://cloudrail.com/universal-api-to-everything-android/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "為應用程式與應用程式內商品建立促銷代碼",
+      "summary": "現在可以在 Google Play Developer Console 產生促銷代碼，發給 Google Play 的新舊使用者，提升參與度。",
+      "url": "http://android-developers.blogspot.com/2016/01/create-promo-codes-for-your-apps-and-in.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 2.0 Preview 7 開放下載",
+      "summary": "Google 已在 Canary 頻道推出 Android Studio 2.0 Preview 7。新版在 Preview 6 的基礎上修正了多項問題，尤其是 Instant Run。Gradle 外掛程式也推出了 2.0.0-alpha7 版。",
+      "url": "http://tools.android.com/recent/androidstudio20preview7available",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs 專訪 Nathaniel Waggoner",
+      "summary": "在節目首次遠端訪談中，Huyen 與 Cyanogen 的傑出工程師 Nathaniel Waggoner 暢談音訊。",
+      "url": "https://www.youtube.com/watch?v=f88Edf75fvg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs 專訪 Kelly Shuster",
+      "summary": "Huyen 與 Kelly Shuster 聊開發嵌入式系統的心得、Women Who Code（WWC）、無障礙設計及函式庫相依性管理。",
+      "url": "https://www.youtube.com/watch?v=T5A10vqioy4&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Fragmented 026：LetMeExplainYou 教你像專家一樣開發 Android",
+      "summary": "Donn 和 Kaushik 與 Israel Ferrer Camacho 聊起他先前的演講〈像專家一樣開發 Android〉，交流使用 MVP、MVVP、Clean Architecture 等模式的實戰經驗。",
+      "url": "http://fragmentedpodcast.com/episodes/26/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Developers Backstage 41：RecyclerView",
+      "summary": "本集「回收」了來賓名單，再次邀請老朋友 Yigit Boyar，這次來聊 RecyclerView 元件。",
+      "url": "http://androidbackstage.blogspot.com/2016/01/episode-41-recyclerview.html",
+      "sponsored": false
+    }
+  ]
+}

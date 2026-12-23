@@ -1,0 +1,196 @@
+{
+  "number": 349,
+  "date": "2019-02-17",
+  "href": "/issues/issue-349",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "為語言障礙者、聾人與盲人打造無障礙智慧吉他",
+      "summary": "Joe Birch 分享打造 Chord Assist 吉他的過程，讓無法以口語表達的人、聾人與盲人都能有更好的吉他學習體驗。",
+      "url": "https://medium.com/google-developer-experts/chord-assist-building-an-accessible-smart-guitar-for-the-mute-deaf-and-blind-4f81669ab663",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "null 是幫手，別把它當成錯誤",
+      "summary": "Roman Elizarov 分享他的看法，說明選用型別如何讓可空型別更安全地表達「沒有值」。",
+      "url": "https://medium.com/@elizarov/null-is-your-friend-not-a-mistake-b63ff1751dd5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Square 支付整合到 Android 應用程式",
+      "summary": "Square In-App Payments SDK 讓你輕鬆整合安全且符合法規的支付功能。SDK 提供操作快速的互動式卡片輸入介面，可依應用程式風格自訂，也支援 Google Pay 和已儲存的卡片，加快結帳速度。",
+      "url": "http://square.com/t/f_online/d_display/p_androidweekly/c_nonbrand/o_payments-in-app-payments-sdk-what-it-does/l_us/pr_mcommerce?site=docs.connect.squareup.com&route=payments/in-app-payments-sdk/what-it-does",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android ConstraintLayout 教學：複雜版面配置",
+      "summary": "Fuad Kamal 示範如何用 ConstraintLayout 根據畫面上其他元素的位置動態配置 UI 元素，並為 View 加上動畫。",
+      "url": "https://www.raywenderlich.com/9475-constraintlayout-tutorial-for-android-complex-layouts",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Vettery 找到 Android 工作",
+      "summary": "Vettery 專注於開發者職缺，求職者完全免費。提交個人檔案並通過審核後，就有機會直接收到正在擴編開發團隊的頂尖公司發來的面試邀請。",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Roxie 打造 MVI 應用程式",
+      "summary": "James Shvarts 介紹他的 MVI 架構模式實作，以及形成這套做法的過程。",
+      "url": "https://proandroiddev.com/unidirectional-data-flow-with-roxie-bec546c18598",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "啟動 Kotlin coroutine 後會立即執行嗎？",
+      "summary": "如果已經在主執行緒上，再用 launch(Dispatchers.Main) 啟動 coroutine，程式碼會立刻執行嗎？簡短的答案是不會。Craig Russell 解釋原因。",
+      "url": "https://medium.com/@trionkidnapper/launching-a-kotlin-coroutine-for-immediate-execution-on-the-main-thread-8555e701163b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 版 Google Maps 第 2 篇：使用者位置",
+      "summary": "Paul Trebilcox-Ruiz 延續上一篇教學，進一步示範如何追蹤位置，讓地圖顯示符合使用者當下情境的區域。",
+      "url": "https://medium.com/@paultr/google-maps-for-android-pt-2-user-location-f7416966aa67",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Cloud Build 實用做法：儲存建置快取",
+      "summary": "這是 Ryan Harter 為 Android 開發者撰寫的 Google Cloud Build（GCB）設定系列第 3 篇。他介紹兩款建置工具，讓不同次建置能輕鬆共用快取資料，加快建置速度。",
+      "url": "https://ryanharter.com/blog/cloud-build-recipes-2/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "當 Retrofit 遇上 coroutines",
+      "summary": "眾所期待的 PR 終於合併至 Retrofit 2，正式加入 coroutine 支援。Márton Braun 介紹幾種使用方式。",
+      "url": "https://zsmb.co/retrofit-meets-coroutines",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索框架內建的 Binding Adapters",
+      "summary": "Zarah Dominguez 最初把資料繫結當成 Butterknife 的替代方案，後來逐漸用上更多功能。她發現框架內建的繫結比預期更多，讓她得以移除重複的程式碼。",
+      "url": "https://zdominguez.com/2019/02/15/framework-binders.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Muselee 7：從網路取得熱門藝人名單",
+      "summary": "Mark Allison 從零打造應用程式的系列文章進入第一個功能模組，將列出 last.fm 上最受歡迎的藝人。",
+      "url": "https://blog.stylingandroid.com/muselee-7-top-artists-network/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google 無人出面處理的系統毀了我們的新創公司",
+      "summary": "為了讓產品上市，Yaowei Yeo 無數個深夜靠咖啡因提神，全心投入寫程式。直到有一天，Google 的系統先將他的帳戶標記為異常，接著便停用帳戶，結束了他長達 7 年的 Android 開發生涯。",
+      "url": "https://medium.com/@yeoyaowei/google-screwed-our-startup-because-of-the-faceless-systems-they-use-to-deal-with-app-developers-94ca199faaca",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們如何在 Android 上打造 Monzo Chat",
+      "summary": "Tas Morfopoulos 分享團隊開發聊天應用程式的步驟與整體架構，並以大量簡化的程式碼範例說明實作方式。",
+      "url": "https://monzo.com/blog/2019/02/11/building-monzo-chat-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewPager2 入門",
+      "summary": "ViewPager 過去有不少問題，使用起來並不容易。Chris Mitchell 介紹剛推出 alpha 版的 ViewPager2，看看這款新版元件打算如何解決這些問題。",
+      "url": "https://medium.com/@mitchell.687/an-introduction-to-viewpager2-84dfa06c8b23",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 如何提升我的軟體開發效率",
+      "summary": "Simon Wirtz 幾乎已全面從 Java 轉向 Kotlin，因為用 Kotlin 開發讓他覺得效率高得多。他列出其中幾個原因。",
+      "url": "https://kotlinexpertise.com/kotlin-productivity/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "R8 最佳化：字串常數運算",
+      "summary": "Jake Wharton 繼續探討 R8，這次深入介紹 Java 和 Kotlin 語言、Java 位元組碼及 Dalvik 位元組碼如何特別處理字串，以及 R8 如何在編譯時操作這些字串。",
+      "url": "https://jakewharton.com/r8-optimization-string-constant-operations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "何時該使用 Kotlin 的標準函式",
+      "summary": "Kotlin 提供多個適用於任何物件的高階泛型標準函式，包括 let()、run()、with()、apply() 和 also()。Dan Lew 說明為什麼等到更熟悉 Kotlin 再使用這些函式也無妨。",
+      "url": "https://blog.danlew.net/2019/02/12/when-to-use-kotlins-stdlib-functions/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "idagio 徵資深 Android 工程師",
+      "summary": "我們正在尋找對產品開發充滿熱情的資深 Android 工程師，加入行動開發團隊。我們重視出色的使用者體驗、穩健的軟體、快速交付與清楚溝通。歡迎一起打造最棒的古典音樂串流服務！",
+      "url": "https://idagio-jobs.personio.de/job/106046",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "wegfinder 徵資深 Android 開發者",
+      "summary": "Wegfinder 是一款屢獲肯定、使用者持續成長的應用程式。它整合大眾運輸與個人交通工具，讓跨運具出行更方便。加入我們由 10 人組成的國際敏捷開發團隊，打造值得自豪的高品質軟體！",
+      "url": "https://wegfinder.at/jobs/senior-android-developer-m-w-fulltime/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RoundImageView",
+      "summary": "支援向量圖的圓形 ImageView。",
+      "url": "https://github.com/thomhurst/RoundImageView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "roxie",
+      "summary": "用於打造反應式應用程式的輕量 Android 函式庫。",
+      "url": "https://github.com/ww-tech/roxie",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 如何打擊有害應用程式與惡意開發者",
+      "summary": "Google 去年改進了偵測濫用行為的技術與系統，也大幅擴編產品經理、工程師、政策專家及營運主管團隊，以打擊惡意行為者。",
+      "url": "https://android-developers.googleblog.com/2019/02/how-we-fought-bad-apps-and-malicious.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Things 近況",
+      "summary": "Google 正調整 Android Things 的定位，未來將聚焦於協助 OEM 夥伴打造智慧音箱與智慧顯示器。",
+      "url": "https://android-developers.googleblog.com/2019/02/an-update-on-android-things.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Android Studio 和 IntelliJ 快速執行 Kotlin 程式碼",
+      "summary": "Nate Ebel 在影片中示範如何直接在 Android Studio 和 IntelliJ 快速執行 Kotlin 程式碼，省去執行整個程式或撰寫測試的步驟。",
+      "url": "https://www.youtube.com/watch?v=eMyBqss-JKQ&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "該重寫我的應用程式嗎？與 Jeroen Mols 聊聊",
+      "summary": "開發一款應用程式一段時間後，最常碰到的難題就是該不該重寫。Jeroen Mols 分享他如何判斷重寫的最佳時機。",
+      "url": "https://fragmentedpodcast.com/episodes/152/",
+      "sponsored": false
+    }
+  ]
+}

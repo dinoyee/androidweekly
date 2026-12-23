@@ -1,0 +1,147 @@
+{
+  "number": 637,
+  "date": "2024-08-25",
+  "href": "/issues/issue-637",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "一行程式碼加入付費牆",
+      "summary": "RevenueCat Paywalls 讓 App 付費牆的設定與測試更輕鬆。你可以遠端設定及修改整個付費牆畫面，無須等待 App Review。",
+      "url": "https://www.revenuecat.com/docs/tools/paywalls?utm_medium=sponsored&utm_source=newsletter&utm_campaign=android_weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造自己的 Android 函式庫：第 1 部分",
+      "summary": "Pooja Shaji 在第 1 部分探討如何實作 Android 函式庫，將它列為模組相依項目並重複使用。",
+      "url": "https://towardsdev.com/create-your-own-android-library-part-1-ee96b7981c8b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 ADB 和 Python 自動化 Android 登入流程",
+      "summary": "Abhishek Dubey 逐步示範如何自動化行動 App 的登入流程，省去反覆手動登入的時間與麻煩。",
+      "url": "https://medium.com/@abhishekdubey331/effortless-account-switching-automate-your-android-app-login-flow-with-python-and-adb-8a5aea83924d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "地圖 composable 實作技巧：可拖曳的標記",
+      "summary": "Uli Bubenheimer 繼續探討 GitHub 上 android-maps-compose 函式庫的實作模式與最佳實務。",
+      "url": "https://dev.to/bubenheimer/effective-map-composables-draggable-markers-3bea",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Jetpack Compose 的 TextField 與 BasicTextField",
+      "summary": "Dobri Kostadinov 比較 TextField 與 BasicTextField 的差異和各自特色，並說明兩者的適用時機與用法。",
+      "url": "https://proandroiddev.com/understanding-textfield-and-basictextfield-in-jetpack-compose-175b78c9ecf1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Kotlin 委派做更細緻的分析",
+      "summary": "Michal Ankiersztajn 分享一項 Kotlin 技巧，可在執行階段分析程式碼。",
+      "url": "https://proandroiddev.com/granular-analytics-through-delegation-in-kotlin-b0d73185b5a6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 data class",
+      "summary": "Amit Shekhar 介紹 Kotlin 的 data class 及其內部運作方式。",
+      "url": "https://outcomeschool.com/blog/data-class-in-kotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 AGSL 著色器拓展 Compose Multiplatform 的繪圖能力",
+      "summary": "Manel Martos Roldán 示範如何搭配 Compose 與著色器，在不同平台上繪製亮眼的圖像。",
+      "url": "https://medium.com/@mmartosdev/pushing-the-boundaries-of-compose-multiplatform-with-agsl-shaders-d6d47380ba8a",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ArtMaker",
+      "summary": "ArtMaker 是完全以 Jetpack Compose 打造的繪圖函式庫，可彈性自訂，讓使用者在螢幕上自由繪圖。",
+      "url": "https://github.com/Fbada006/ArtMaker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "fitflextv_android",
+      "summary": "FitFlexTV 是一款居家健身 App，使用 Firebase 提供即時資料與安全的身分驗證，採用 Clean Architecture 和 MVI 模式，並以 Jetpack Compose for TV 建置可重用的 UI。",
+      "url": "https://github.com/sergio11/fitflextv_android",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓 Android 支援 16 KB 記憶體分頁",
+      "summary": "了解 Android 15 如何支援 4 KB 或 16 KB 的記憶體分頁大小，以提升作業系統整體效能，讓裝置製造商依需求取捨。",
+      "url": "https://android-developers.googleblog.com/2024/08/adding-16-kb-page-size-to-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "8 月 27 日一起收看 #TheAndroidShow 夏季特輯！",
+      "summary": "再過幾天，Google 就會在太平洋時間 8 月 27 日星期二上午 10 點，於 YouTube 和 developer.android.com 推出 #TheAndroidShow 夏季特輯。",
+      "url": "https://android-developers.googleblog.com/2024/08/tas-24-teaser.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "跟著 Abdul Basit 入門 KMP",
+      "summary": "Abdul Basit 介紹如何開始使用 KMP，涵蓋 Expect 與 Actual 的用法、可用的函式庫，以及 Compose Multiplatform。",
+      "url": "https://www.youtube.com/watch?v=aaMbjLq3_Bk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "從孩提時代到資深開發者：Joe Birch 的勵志故事",
+      "summary": "認識全球知名 Android 開發者 Joe Birch，了解他從童年一路成為 Buffer 的 Senior Engineer II 的歷程。",
+      "url": "https://www.youtube.com/watch?v=P92IPdaDYVM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何自動建立 Android 網路層",
+      "summary": "Charfaoui Younes 探討如何透過自動化簡化 Android 網路層的建立流程。",
+      "url": "https://www.youtube.com/watch?v=_4VEidgIE_c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Kotlin 中套用裝飾者模式",
+      "summary": "Dave Leeds 示範裝飾者模式的經典做法，再運用 Kotlin 的語言特性改寫成更現代的形式。",
+      "url": "https://www.youtube.com/watch?v=erWsXSqQ-CM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 中的 Fragment",
+      "summary": "Jeremy Woods 談如何從 Fragment 遷移至 Compose，並介紹近期新增、可協助遷移的 API。",
+      "url": "https://www.youtube.com/watch?v=DZJV-ZKQ634",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何從 Compose App 的任何位置顯示 Snackbar",
+      "summary": "Philipp Lackner 示範如何從 ViewModel 或其他類別等任意位置輕鬆顯示 Snackbar，並讓它在導覽切換期間持續顯示。",
+      "url": "https://www.youtube.com/watch?v=KFazs62lIkE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "重新實作 kotlinx.coroutines",
+      "summary": "Sebastian Sellmair 示範如何重新實作 kotlinx.coroutines 的基本功能，包括啟動協程、實作 Dispatchers 及切換執行上下文。",
+      "url": "https://www.youtube.com/watch?v=2SpeJj7BUs4",
+      "sponsored": false
+    }
+  ]
+}

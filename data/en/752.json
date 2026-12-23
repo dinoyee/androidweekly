@@ -1,0 +1,210 @@
+{
+  "number": 752,
+  "date": "2026-11-08",
+  "href": "/issues/issue-752",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "More PRs, same mobile release process?",
+      "summary": "Your mobile team merges more code every sprint than a year ago, and your release pilot absorbs the difference: longer ticket lists, more late-fix calls, more AI code to approve. Hear how mobile leaders at Thomson Reuters, Mercado Libre, and Salesforce are adapting. Live Nov 12, 1pm ET.",
+      "url": "https://www.runway.team/webinar/the-new-mobile-bottleneck-shipping-ai-written-code?utm_source=android-weekly&utm_medium=newsletter&utm_campaign=bottleneck-webinar&utm_content=2026-11-06",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Agentic Development on Android",
+      "summary": "Nacho Carrión recaps Android Dev Summit agentic tooling, agent integrations, and AI-driven testing announcements for mobile developers.",
+      "url": "https://touchlab.co/agentic-development-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Haze 2.1: Shatterproof Glass",
+      "summary": "Chris Banes announces Haze 2.1, stabilising Glass effects and adding merging glass containers for Compose.",
+      "url": "https://chrisbanes.me/posts/haze-2.1.0/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reflex: an architecture for building mobile apps with agents (2026)",
+      "summary": "Thiago Magalhaes explains Shopify's Reflex architecture, letting agents test native Swift and Kotlin apps headlessly through ViewModel contracts.",
+      "url": "https://shopify.engineering/reflex",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Multithreading in Compose Multiplatform Web Apps",
+      "summary": "Konstantin Tskhovrebov explains multithreading limits in Compose Multiplatform web apps and how to keep frames smooth.",
+      "url": "https://terrablog.pages.dev/blog/multithreading-compose-multiplatform-web-apps/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Mechanisms: A Guide to the Series, the Talk, and the Book",
+      "summary": "Jaewoong Eum maps Jetpack Compose's compiler, runtime, and UI layers, linking his series, talk, and book.",
+      "url": "https://doveletter.dev/articles/compose-mechanisms-guide",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin Skills: Koin, the Right Way, with Your Agent",
+      "summary": "Arnaud Giuliani introduces Koin's official Claude Code plugin with skills for compile-safe DI, migration, and diagnostics.",
+      "url": "https://blog.insert-koin.io/koin-skills-koin-the-right-way-with-your-agent-4fe1b49d511c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android profiling now uses Perfetto via ProfilingManager",
+      "summary": "Markus Hintersteiner explains how Sentry's Android SDK now profiles on Android 15+ using Perfetto.",
+      "url": "https://blog.sentry.io/android-profilingmanager-perfetto/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "serifu: translating manga in place on android",
+      "summary": "Wal outlines Serifu, an Android app translating manga speech bubbles in place with on-device ML Kit.",
+      "url": "https://dev.to/walsoup/serifu-translating-manga-in-place-on-android-21j0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Views Are Officially in Maintenance Mode, Gradle Gets a YAML Makeover, and AI Agents Actually Caught Cheating: Everything That Mattered at Android Dev Summit 2026",
+      "summary": "Yassine Beldi recaps Android Dev Summit 2026, covering Views maintenance mode, Compose adaptive layouts, and AI agent benchmarks.",
+      "url": "https://medium.com/@Y4583L/views-are-officially-in-maintenance-mode-gradle-gets-a-yaml-makeover-and-ai-agents-actually-7ac40c938c95",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Clean Up Your Conditional Logic: Exploring Kotlin 2.5.0-Beta2’s New Boolean & Nullable Utilities",
+      "summary": "Nav Singh explores Kotlin 2.5.0-Beta2's new onTrue, onFalse, and ifOrNull utilities for cleaner conditional logic.",
+      "url": "https://navczydev.medium.com/clean-up-your-conditional-logic-exploring-kotlin-2-5-0-beta2s-new-boolean-nullable-utilities-7854207156ea",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Null Safety Explained: ?., ?:, !! and Platform Types",
+      "summary": "Mayank Kumar explains Kotlin null safety, covering nullable types, safe calls, the Elvis operator, and risky !! usage.",
+      "url": "https://imayankkumar.com/blog/kotlin-null-safety/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Inside Jetpack Compose's $changed Bit Field: Static Arguments and Fewer Runtime Comparisons",
+      "summary": "Ravi Rawal examines how Compose's $changed bit field encodes static arguments to reduce runtime comparisons.",
+      "url": "https://ravirawal13.medium.com/jetpack-compose-compiler-internals-24370c24a891",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exposing Confetti sessions and bookmarks to AI agents using Android AppFunctions",
+      "summary": "John O'Reilly walks through exposing Confetti conference sessions and bookmarks to AI agents via AppFunctions.",
+      "url": "https://johnoreilly.dev/posts/confetti-appfunctions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "When to Build Native Android Instead of Cross-Platform",
+      "summary": "Paresh Mayani explains when Android-first businesses should choose native development over cross-platform, citing device integration and managed fleets.",
+      "url": "https://technotalkative.com/when-to-build-native-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "systembars",
+      "summary": "A Compose Multiplatform library that sets status and navigation bar icon colors on Android and iOS.",
+      "url": "https://github.com/composablehorizons/systembars",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "a2ui-kmp",
+      "summary": "A Kotlin Multiplatform renderer that brings Google's A2UI agent-to-UI framework to Jetpack Compose on Android, iOS and desktop.",
+      "url": "https://github.com/BinaryTape/a2ui-kmp",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Robomori",
+      "summary": "A desktop app for Mac, Windows and Linux that runs Android emulators and real devices beside your editor, with saved presets.",
+      "url": "https://robomori.com/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Introducing the Android Device Hub",
+      "summary": "Google's Android team introduces Android Device Hub, a standalone app for managing local and remote devices and emulators.",
+      "url": "https://x.com/csinco/status/2118257927786221586",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Developing for Today: 50+ New Developer Sessions on Building Apps Today",
+      "summary": "Google releases over 50 Android Dev Summit sessions on app foundations, intelligent apps, tools, performance, and XR.",
+      "url": "https://developer.android.com/blog/posts/building-apps-developer-sessions",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Build for every screen with the latest Jetpack Compose updates from Android Developer Summit",
+      "summary": "Google recaps Jetpack Compose 1.13, Jetpack AppState alpha, Navigation 3 deep links, and new Android skills.",
+      "url": "https://developer.android.com/blog/posts/build-for-every-screen-jetpack-compose-updates",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Build for an expanding lineup of Android XR devices with production-ready tools from Android Developer Summit",
+      "summary": "Google announces stable Jetpack XR libraries, emulators, and Engine Hub for Android XR devices.",
+      "url": "https://developer.android.com/blog/posts/build-android-xr-devices-tools",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "What's new in intelligent apps at the Android Developer Summit",
+      "summary": "Google announces Android MCP, on-device ML Kit agents and A2UI Compose renderer for intelligent apps.",
+      "url": "https://developer.android.com/blog/posts/android-intelligence-system-in-app-agents-ads",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Bridging Threads and Coroutines: Behavior-Compatible Interop at Million-Line Scale",
+      "summary": "Adrian Blanco shows how to migrate a million-line Android app from Java threads to coroutines.",
+      "url": "https://www.youtube.com/watch?v=_Nt0maXX3zk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Rendering bespoke UIs with A2UI on Android - Firebase After Hours #28",
+      "summary": "Firebase shows how to render bespoke Android UIs from Gemini using A2UI and Compose.",
+      "url": "https://www.youtube.com/watch?v=fA9f5Xp8hPI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "October 2026: CLI, SDKs, Firebase in AI Studio, migration from Firebase Test Lab, and much more!",
+      "summary": "Firebase covers October 2026 CLI updates, Admin SDKs, Android in AI Studio, and Test Lab migration.",
+      "url": "https://www.youtube.com/watch?v=ZgI4SiAbsCM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Crash Course: Create Non-Slop App Designs With AI",
+      "summary": "Philipp Lackner demonstrates a phased AI workflow for designing non-slop app UIs, avoiding common mistakes.",
+      "url": "https://www.youtube.com/watch?v=tHG9pCh7HjI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Play PolicyBytes - October 2026 policy updates",
+      "summary": "Android Developers covers the October 2026 Google Play policy updates, including Local Network, Manage Contacts, and AppFunctions permissions.",
+      "url": "https://www.youtube.com/watch?v=3eyIKAAzY9Y",
+      "sponsored": false
+    }
+  ]
+}

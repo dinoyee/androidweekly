@@ -1,0 +1,140 @@
+{
+  "number": 141,
+  "date": "2015-02-22",
+  "href": "/issues/issue-141",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "捲動清單時隱藏或顯示 Toolbar",
+      "summary": "本文示範如何做出 Google+ 的效果：向下捲動清單時隱藏 Toolbar、FAB 和其他檢視畫面，向上捲動時再顯示。Material Design Checklist 也提到這項行為。",
+      "url": "http://mzgreen.github.io/2015/02/15/How-to-hideshow-Toolbar-when-list-is-scroling%28part1%29/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RecyclerView 的捲動行為（第 1 篇）",
+      "summary": "本系列探討 RecyclerView 的捲動行為、可能出現的異常，以及幾種修正方式。",
+      "url": "https://blog.stylingandroid.com/scrolling-recyclerview-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Play 商店的迷思",
+      "summary": "重新檢視關於 Play 商店問題的種種傳聞，看看有哪些地方可以改善。",
+      "url": "https://medium.com/@sunwicked/the-mythical-world-of-play-store-44f66e9e771f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Flow 與 Mortar",
+      "summary": "Matt Compton 帶你深入了解 Flow 與 Mortar。",
+      "url": "http://www.bignerdranch.com/blog/an-investigation-into-flow-and-mortar/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "使用 Android Auto 媒體瀏覽器",
+      "summary": "Paul Trebilcox-Ruiz 示範如何用 Android Auto 框架瀏覽媒體，並建立簡單的媒體播放器。",
+      "url": "http://ptrprograms.blogspot.com/2015/02/using-android-auto-media-browser.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android 應用程式以自助服務機模式執行",
+      "summary": "Andreas Schrade 示範如何調整 Android 應用程式，讓它能用於自助服務機，包括開機自動啟動、攔截返回鍵、防止螢幕變暗等。",
+      "url": "http://www.andreas-schrade.de/2015/02/16/android-tutorial-how-to-create-a-kiosk-mode-in-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "2015 會是 Android 應用程式的解除安裝年嗎？",
+      "summary": "只要一行程式碼，AppJolt SDK 就能利用應用程式本身的解除安裝流量，挽回原本會流失的使用者。你還能交叉推廣其他應用程式和遊戲，免費增加安裝量。現已推出免費版，開放所有 Android 開發者使用。",
+      "url": "http://www.appjolt.com/product?utm_source=andweekly&utm_medium=newsletter021415&utm_campaign=winback&utm_content=sponsor",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "ustwo 數位產品工作室招募行動應用程式開發者",
+      "summary": "你喜歡團隊合作，想打造能為世界帶來可衡量改變的產品嗎？我們正在招募開發者，擴充紐約的工程團隊。",
+      "url": "http://ustwo.com/join-us/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android/C++ 工程師",
+      "summary": "我們正用 RxJava 和 C++14 開發 Android 版 PSPDFKit。這項專案充滿挑戰，將用於許多應用程式，還有不少工作等著完成。我們的團隊人才濟濟，享受遠端工作的好處。想接受挑戰，歡迎寄履歷給我們。",
+      "url": "https://pspdfkit.com/jobs/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師：打造精美的應用程式！",
+      "summary": "除了寫程式，你也能參與決定產品方向。Raizlabs 正招募 Android 開發者，為新創公司及 Bloomingdale’s、Localytics、RunKeeper、Rue La La、Care.com、HubSpot 等知名品牌打造精美的應用程式。這正是你想做的事嗎？加入我們！",
+      "url": "http://raizlabs.theresumator.com/apply/yuVpSV/Android-Mobile-Developer-Boston.html?source=Android+Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發主管",
+      "summary": "Streak 致力於改善商務電子郵件體驗，並拓展更多用途。我們正在尋找核心成員，負責推出 Android 版並主導行動產品策略。公司成立不久，已經獲利且快速成長。你將掌握產品方向、持有公司股權，並為廣大使用者開發產品！",
+      "url": "https://www.streak.com/careers",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Foodler 招募 Android 開發主管（麻州波士頓）",
+      "summary": "你熱愛寫程式，想打造人們喜愛的產品。你重視簡潔，堅持把事情做對，也想和聰明投入的人共事。你謙虛、主動精進，真心在乎自己做的事。我們想和你一起工作。聯絡方式：jobs at foodler.com",
+      "url": "http://www.foodler.com/careers#leadAndroid",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MaterialDrawer",
+      "summary": "以簡單的方式實作快速、易用的 Material Design 導覽抽屜。",
+      "url": "https://github.com/mikepenz/MaterialDrawer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Awesome-Android",
+      "summary": "蒐集 GitHub 上眾多優質 Android 函式庫的清單。",
+      "url": "http://snowdream.github.io/awesome-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LoganSquare",
+      "summary": "速度極快的 Android JSON 剖析與序列化函式庫。",
+      "url": "https://github.com/bluelinelabs/LoganSquare",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AwesomeText",
+      "summary": "讓你更容易在 TextView 及其子類別（如 EditText、Button）中使用 Span。",
+      "url": "https://github.com/JMPergar/AwesomeText",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Hawk",
+      "summary": "安全易用的 Android 鍵值儲存函式庫，內部使用 AES 加密、SharedPreferences 儲存資料。Hawk 可安全地持久儲存任何型別的資料及其集合。",
+      "url": "https://github.com/orhanobut/hawk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos",
+      "title": "Android 效能模式：認識過度繪製",
+      "summary": "過度繪製是 Android 上最棘手也最容易造成的效能問題之一，好在修正起來也很容易。",
+      "url": "https://www.youtube.com/watch?v=T52v50r-JfE",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Developer Economics 開發者現況報告",
+      "summary": "《State of the Developer Nation》2015 年 Q1 研究報告探討最新趨勢，包括 Swift 的崛起、物聯網開發、企業與消費市場的營收差異，以及各平台在全球開發者心中的地位。報告可免費取得！",
+      "url": "http://vmob.me/DE1Q15AndroidWeekly",
+      "sponsored": false
+    }
+  ]
+}

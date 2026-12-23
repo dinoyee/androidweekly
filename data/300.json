@@ -1,0 +1,189 @@
+{
+  "number": 300,
+  "date": "2018-03-11",
+  "href": "/issues/issue-300",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Prefekt 的 API 設計",
+      "summary": "Mark Allison 介紹新函式庫 Prefekt 的 API 設計，並示範如何運用 Kotlin 的語言特性，打造簡潔的 API。",
+      "url": "https://blog.stylingandroid.com/prefekt-api-design/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android P 的密碼學功能變更",
+      "summary": "本文整理 Google 計畫在 Android P 中對密碼學功能做的幾項不向下相容變更，開發者預覽版已可看到這些變動。",
+      "url": "https://android-developers.googleblog.com/2018/03/cryptography-changes-in-android-p.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android P Developer Preview 1 隨筆",
+      "summary": "每當 Google 推出新的開發者預覽版，Mark Murphy 都會逐一翻看變更，找出值得開發者多加留意的地方。",
+      "url": "https://commonsware.com/blog/2018/03/08/random-musings-p-developer-preview-1.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Actions on Google 對話在地化",
+      "summary": "Joe Birch 深入介紹如何使用 Actions on Google 的相關工具，完成對話在地化。",
+      "url": "https://medium.com/@hitherejoe/localising-actions-on-google-conversations-8ae3e528f2ce",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "scrcpy 簡介",
+      "summary": "Romain Vimont 開發了一款工具，可以顯示透過 USB 連接的 Android 裝置畫面，也能操控裝置。他分享了各項功能的實作方式。",
+      "url": "https://blog.rom1v.com/2018/03/introducing-scrcpy/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "圖解 Kotlin 的共變與逆變",
+      "summary": "泛型常讓人困惑。Dave Leed 從幾個簡單的基本概念出發，解釋泛型變異性的運作方式。",
+      "url": "https://typealias.com/guides/illustrated-guide-covariance-contravariance/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的第一個測試：啟動測試",
+      "summary": "應用程式還沒有任何測試，也不知道從哪裡著手？Donn Felker 示範如何從啟動測試開始，踏出第一步。",
+      "url": "http://www.donnfelker.com/your-first-test-the-launch-test/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Kyrie：向量動畫的替代方案",
+      "summary": "Alex Lockwood 將動畫函式庫 Kyrie 開源。它涵蓋 Android 的 VectorDrawable 和 AnimatedVectorDrawable 類別的所有功能，還能做到更多。",
+      "url": "https://www.androiddesignpatterns.com/2018/03/introducing-kyrie-animated-vector-drawables.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Swift 與 Kotlin 的幾個重要差異",
+      "summary": "這兩種語言有許多相似之處，Krzysztof Turek 在本文聚焦於它們的幾個重要差異。",
+      "url": "https://blog.indoorway.com/swift-v-kotlin-the-differences-that-matter-50b2d393f526",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "不用 if 的日子",
+      "summary": "用 Kotlin 可以完全不用 if，聽起來很棒，但這樣做總是合適嗎？Maria Neumayer 從 Kotlin 的語言特性探討這個問題。",
+      "url": "https://medium.com/a-problem-like-maria/a-life-without-ifs-e44967e5c77b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "離線優先的 Android 應用程式（第 2 篇）",
+      "summary": "上一篇以最精簡的設定完成 Dagger2 配置。這一篇輪到負責本機資料持久化的架構元件 Room。",
+      "url": "https://medium.com/@cdmunoz/offline-first-android-app-with-mvvm-dagger2-rxjava-livedata-and-room-part-2-72716e3520",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "讓 UI 動畫更出色的技巧",
+      "summary": "Pablo Stanley 分享幾個實用建議，幫你改善 UI 的微互動。",
+      "url": "https://uxdesign.cc/good-to-great-ui-animation-tips-7850805c12e5",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "用兩個月打造 Kotlin 平板應用程式",
+      "summary": "我們是數位工具產業研究實驗室 Ink & Switch，正在尋找擅長 Android 和 Kotlin 的開發者，參與為期兩個月的專案，為 Samsung Tab S3 打造可釘選內容、做筆記的原型。團隊全員遠端工作，透過視訊、Github 與 Slack 協作，重視實驗、玩心與學習。",
+      "url": "https://inkandswitch.workable.com/jobs/679223",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發工程師：Android Excellence App",
+      "summary": "Stocard 正在尋找全心投入的 Android 開發者。加入團隊，一起打造擁有超過 2,000 萬名使用者的歐洲領先行動錢包！Stocard 曾獲 Apple 評為年度最佳應用程式之一，也是少數獲 Google 團隊選為 Android Excellence 的應用程式。",
+      "url": "https://blog.thefabulous.co/jobs-opening/android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kyrie",
+      "summary": "Kyrie 涵蓋 Android 的 VectorDrawable 和 AnimatedVectorDrawable 類別的所有功能，還能做到更多。",
+      "url": "https://github.com/alexjlockwood/kyrie",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "scrcpy",
+      "summary": "這款工具可顯示透過 USB 連接的 Android 裝置畫面，並操控裝置。無須 root 權限，支援 GNU/Linux、Windows 和 MacOS。",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "name-that-color-intellij-plugin",
+      "summary": "在 Android 資源檔中貼上或輸入色碼時，這款 IntelliJ/Android Studio 外掛程式可幫你插入對應的顏色名稱。",
+      "url": "https://github.com/galex/name-that-color-intellij-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "pixelbot",
+      "summary": "以 Android、Arduino 和 TensorFlow 打造的 AI 機器人。",
+      "url": "https://github.com/daveyburke/pixelbot",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "搶先看 Android P",
+      "summary": "Google 已發布 Android P 首個開發者預覽版。你可以試用室內定位、全新的多相機 API、可處理點陣圖和 drawable 的 ImageDecoder 等新功能。",
+      "url": "http://android-developers.googleblog.com/2018/03/previewing-android-p.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "BLOCKS 發表 Project OpenWatch",
+      "summary": "OpenWatch 是與 Team Carbon 和 LineageOS 合作開發的智慧手錶作業系統，以 Android Oreo 為基礎。",
+      "url": "https://www.xda-developers.com/blocks-project-openwatch-android/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Things 開發人員預覽版 7",
+      "summary": "Google 已發布 Android Things 的 Developer Preview 7（DP7）。Android Things 是 Google 讓 Android 開發者打造物聯網（IoT）裝置的平台。",
+      "url": "https://android-developers.googleblog.com/2018/03/android-things-developer-preview-7.html",
+      "sponsored": false
+    },
+    {
+      "section": "Business",
+      "title": "GDPR 將如何改變你的開發方式",
+      "summary": "歐洲即將大幅改革隱私規範，每個人都必須更審慎地考量要蒐集哪些資料、如何蒐集，以及蒐集後如何使用。",
+      "url": "https://www.smashingmagazine.com/2018/02/gdpr-for-web-developers/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android P 預覽版有哪些新功能？",
+      "summary": "Dan Galpin 介紹首個 Android P 預覽版的重點。",
+      "url": "https://www.youtube.com/watch?v=LBBqTd6uOd4&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 的 inline、noinline 與 crossinline",
+      "summary": "本集 Kaushik 介紹 Kotlin 的 3 個重要關鍵字：inline、noinline 和 crossinline。",
+      "url": "http://fragmentedpodcast.com/episodes/116/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "初探 Rainbow HAT",
+      "summary": "動手打造 IoT 裝置很令人興奮，但如果你和作者一樣，對硬體、電子元件或周邊 I/O 經驗不多，難免有些卻步。Nate Ebel 帶你快速入門。",
+      "url": "https://www.youtube.com/watch?v=zbghbVHx7Xc&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Droidcon Boston（20% 折扣），3 月 26 至 27 日",
+      "summary": "Droidcon Boston 回來了！3 月 26 至 27 日，來和活躍的波士頓 Android 社群一起參加 20+ 場演講、4 場工作坊，認識其他開發者。今天透過此連結報名可享 20% 折扣！",
+      "url": "https://www.eventbrite.com/e/droidcon-boston-2018-tickets-33623784645?discount=AW-20-OFF",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "number": 401,
+  "date": "2020-02-16",
+  "href": "/issues/issue-401",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scooter Rental",
+      "summary": "Paul Trebilcox-Ruiz created a rental scooter that can be activated remotely using an app.",
+      "url": "https://www.hackster.io/PaulTR/scooter-rental-76350f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using LiveData & Flow in MVVM — Part II",
+      "summary": "Süleyman Fatih Giriş continues his series on Kotlin Flow. This time he shows how to remove LiveData (even MediatorLiveData) and use Flow in all layers.",
+      "url": "https://proandroiddev.com/using-livedata-flow-in-mvvm-part-ii-252ec15cc93a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Build A WhatsApp Clone On Android With Kotlin",
+      "summary": "In this tutorial, we’ll build a functional clone of WhatsApp with Kotlin. Building a messaging app used to be difficult; in this tutorial, you’ll get a chat experience up and running in roughly 20 minutes.",
+      "url": "https://getstream.io/blog/build-whatsapp-clone/?utm_campaign=android_weekly&utm_medium=promoted_newsletter&utm_source=androidweekly_promoted",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Integrate Firebase into your native C++ Android game.",
+      "summary": "Patrick Martin shows that Firebase has a cross-platform C++ SDK that abstracts away all the platform-specific constructs to get your game talking to the cloud as fast as possible.",
+      "url": "https://medium.com/androiddevelopers/how-to-integrate-firebase-into-your-native-c-android-game-aa0d76eeba23",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Test, build and deploy your apps with Bitrise",
+      "summary": "Bitrise is the place to go for your Android apps. Build amazing apps in Java, Kotlin, or whatever framework you prefer, and use Bitrise to automate your Android integration, build, test and deploy processes quickly and easily. Connect your repo and let us handle the rest. Sign up for a free trial!",
+      "url": "https://www.bitrise.io/features/android-features/?utm_source=sponsorship_newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweekly16022020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tame Your Gradle Dependencies just BECAUSE!",
+      "summary": "Did you know you can specify a reason for using a certain dependency or a certain version of a dependency? Paul Blundell shows you how to do it.",
+      "url": "https://blog.blundellapps.co.uk/tame-your-gradle-dependencies-just-because/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing your first Android lint rule",
+      "summary": "In this article, Fábio Carballo shows what we have to do to perform unit tests on our custom lint rule. This will ensure non-flaky lint rules, avoiding false positives in the CI pipeline.",
+      "url": "https://proandroiddev.com/testing-your-first-android-lint-rule-bb78c1f2d2bd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dropping Columns Like It's Hot",
+      "summary": "Michael Evans describes the process for removing an unused column from an SQLite table, including how to avoid issues with foreign-key constraints.",
+      "url": "http://michaelevans.org/blog/2020/02/10/dropping-columns-like-its-hot/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Install Referrer Library Permissions Snafu",
+      "summary": "Dan Lew shares a workaround for a bug in the configuration of the Play Install Referrer library, version 1.1.",
+      "url": "https://blog.danlew.net/2020/02/11/install-referrer-library-permissions-snafu/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "It's about time, Kotlin multiplatform time.",
+      "summary": "Christopher Keenan introduces a new Kotlin multi-platform time library.",
+      "url": "https://chrynan.codes/its-about-time/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fragment Navigation in Android Using FragNav Library",
+      "summary": "In this follow-up article, Vasiliy shows you how to implement ScreenNavigator abstractions described in the previous post. In addition, he looks at the FragNav library which is an amazing, but not widely known tool.",
+      "url": "https://www.techyourchance.com/fragment-navigation-android-fragnav-library/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing Kotlin Lambda Invocations without Mocking",
+      "summary": "In this post, Yang shares a simple technique for verifying the invocation of a Kotlin lambda function without mocking it.",
+      "url": "https://dev.to/ychescale9/testing-kotlin-lambda-invocations-without-mocking-3n32?signin=true",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating our component library to the Material Button",
+      "summary": "In this post, Joe Birch takes a quick look at how we can take an existing Button styling and convert it to a Material Button component.",
+      "url": "https://overflow.buffer.com/2020/02/14/migrating-our-component-library-to-the-material-button/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Fragments: FragmentFactory",
+      "summary": "This article by Husayn Hakeem explains what a FragmentFactory is, how and when to use it, and how it behaves with nested Fragments.",
+      "url": "https://proandroiddev.com/android-fragments-fragmentfactory-ceec3cf7c959",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Animated Icons: Info",
+      "summary": "This week Mark Allison looks at animating an information icon, consisting of the lowercase letter i inside a circle, and when the icon state is toggled the letter moves down and then zooms in.",
+      "url": "https://blog.stylingandroid.com/animated-icons-info/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Use view binding to replace findViewById",
+      "summary": "Sean McQuillan writes about view binding which gives you the ability to replace findViewById with generated binding objects to simplify code, remove bugs, and avoid all the boilerplate of findViewById in Android Studio 3.6.",
+      "url": "https://medium.com/androiddevelopers/use-view-binding-to-replace-findviewbyid-c83942471fc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reaktive binary compatibility: how we achieve it",
+      "summary": "Yury briefly explains what Kotlin binary compatibility is, its peculiarities and how it has been supported at JetBrains.",
+      "url": "https://badootech.badoo.com/reaktive-binary-compatibility-how-we-achieve-it-ab17b425bdc6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android functional Clean Architecture",
+      "summary": "In Kotlin we have the possibility of declaring values of functional type. Lukasz Kalnik shows how we can use them to inject behavior in the classical three-layer Clean Architecture.",
+      "url": "https://medium.com/@lukaszkalnik/android-functional-clean-architecture-deb60b089bcd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting Started with Kotlin on iOS, Part 1",
+      "summary": "Ben Asher writes a bit about Kotlin and Kotlin multiplatform from the perspective of an iOS developer. He starts with Kotlin and works his way through multiplatform.",
+      "url": "https://benasher.co/kotlin-ios-getting-started/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer (Java/Kotlin)",
+      "summary": "We're looking for an Android Engineer (Java/Kotlin) in Berlin who will join our international tech team as soon as possible in creating one of the fastest growing companies in the heating market.",
+      "url": "https://www.thermondo.de/unternehmen/jobs/berlin-zentrale/position/105585/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Developer @ freenet.de",
+      "summary": "Join our app development team to build mail, cloud & mobile communication apps for over 1 million users in the German market. If you like to write clean code with maintainable tests and work with a modern tech stack like Kotlin, MVVM, Koin & Jetpack, apply now!",
+      "url": "https://stellenangebote.freenet-group.de/stellenangebot.html?yid=4240&agid=99",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Intermediate Android Developer",
+      "summary": "Dr. Bill saves time for Canadian doctors by making medical billing delightful (OK... at least suck less). Join us as we accelerate our growth to dominate medical billing in Canada!",
+      "url": "https://www.dr-bill.ca/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin Developer",
+      "summary": "Work with the world's leading brands on Android/Kotlin projects. From anywhere.",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "OpenPush",
+      "summary": "The OpenPush project aims to create a free and open source self-hosted replacement for Android Push Notifications usually sent through Google's proprietary Firebase Cloud Messaging platform.",
+      "url": "https://bubu1.eu/openpush/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FragNav",
+      "summary": "An Android library for managing multiple stacks of fragments",
+      "url": "https://github.com/ncapdevi/FragNav",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "binary-compatibility-validator",
+      "summary": "Binary compatibility validator is a Gradle plugin that ensures the public binary API wasn't changed in a way that makes this change binary incompatible.",
+      "url": "https://github.com/Kotlin/binary-compatibility-validator",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "JSON To Kotlin Class",
+      "summary": "Plugin for Android Studio & IntelliJ IDEA to convert Json String into Kotlin data class code quickly. Supports creating annotations for Gson, Jackson, Fastjson, Moshi, LoganSquare, and kotlinx.serialization.",
+      "url": "https://plugins.jetbrains.com/plugin/9960-json-to-kotlin-class-jsontokotlinclass-",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Replace findViewById with view binding",
+      "summary": "The new view binding library allows you to write concise and safe code with Kotlin and Java. Stay tuned to find out how to use it in your app!",
+      "url": "https://www.youtube.com/watch?linkId=82282616&v=W7uujFrljW0&index=22&list=PLWz5rJ2EKKc9mxIBd0DRw9gwXuQshgmn2&app=desktop",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Programming Tutorial for Beginners",
+      "summary": "Welcome to Nate Ebel's Kotlin programming tutorial for beginners. This tutorial will teach you the fundamentals of Kotlin from creating a simple Kotlin project, writing your first Kotlin function, using advanced Kotlin functions, modeling data using classes and interfaces, how to use the Kotlin Standard Library, and more.",
+      "url": "https://www.youtube.com/playlist?list=PLEPZdzLLJH95CnKw-StVhMcwo7MIkXu4x",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Adopting Multiplatform - Talking Kotlin",
+      "summary": "Sebastian has been an advocate for Kotlin at his company and they jumped on board with multiplatform. Hear their story of what path they took to accomplish this and their challenges",
+      "url": "https://talkingkotlin.com/adopting-multiplatform/",
+      "sponsored": false
+    }
+  ]
+}

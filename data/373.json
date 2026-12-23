@@ -1,0 +1,189 @@
+{
+  "number": 373,
+  "date": "2019-08-04",
+  "href": "/issues/issue-373",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RxDogTag 改善 RxJava 堆疊追蹤",
+      "summary": "Jamie Lynch 示範如何用 RxDogTag 讓堆疊追蹤提供更有用的資訊，讓除錯更順手。",
+      "url": "https://www.bugsnag.com/blog/improving-rxjava-stack-traces-with-rxdogtag",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin 使用 Dagger：常見陷阱與最佳化技巧",
+      "summary": "Manuel Vivo 分享在 Kotlin 使用 Dagger 的實務做法，包括如何縮短建置時間，以及可能遇到的陷阱。",
+      "url": "https://medium.com/androiddevelopers/dagger-in-kotlin-gotchas-and-optimizations-7446d8dfd7dc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "給工程師的設計課（免費線上講座）",
+      "summary": "8/7 加入免費線上講座，用設計提升你的工程實力。立即報名。",
+      "url": "https://attendee.gotowebinar.com/register/2367572190999723275",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Android Lint 辨識佈景主題",
+      "summary": "Saurabh Arora 在系列文章中示範如何用 Android Lint 快速找出 App 裡尚未支援深色主題的畫面。",
+      "url": "https://proandroiddev.com/making-android-lint-theme-aware-6285737b13bc",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "GeckoView 入門",
+      "summary": "Arturo Mejia 帶你認識開源函式庫 GeckoView，示範如何用 Gecko 瀏覽器引擎在 Android 上呈現網頁內容。",
+      "url": "https://www.raywenderlich.com/1381698-android-tutorial-for-geckoview-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Git pre-push hook 執行 ktlint 格式化",
+      "summary": "Nate Ebel 示範如何建立 Git pre-push hook，在推送程式碼前用 ktlint 統一格式。",
+      "url": "https://www.youtube.com/watch?v=eysVDO2_X0s",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Interactive Canvas 打造豐富、沉浸式的 Google Assistant 遊戲",
+      "summary": "Leon Nicholls 示範如何用 Interactive Canvas 在智慧螢幕和 Android 手機上結合語音、視覺與觸控，打造沉浸式全螢幕體驗。",
+      "url": "https://medium.com/google-developers/create-rich-immersive-google-assistant-games-with-interactive-canvas-b24ec30d2e31",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android App 的函式庫模組導覽",
+      "summary": "隨著 Android 開發越來越常採用模組化，模組間的導覽也成了重要課題。Joe Birch 示範其中一種實作方式。",
+      "url": "https://overflow.buffer.com/2019/07/30/library-module-navigation-in-android-applications/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 螢幕鍵盤整合入門",
+      "summary": "Brian May 整理多篇 StackOverflow 文章、Android 文件及數小時的實驗心得，分享如何整合 Android 螢幕鍵盤。",
+      "url": "https://spin.atomicobject.com/2019/07/25/android-soft-keyboard-integration/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "關於 Android 模組路徑的一個小發現",
+      "summary": "Pietro Maggi 在推動 Android App 模組化的過程中，做出一個將多項隨需功能集中在同一個資料夾的範例。",
+      "url": "https://medium.com/androiddevelopers/gradle-path-configuration-dc523f0ed25c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "手勢導覽：讓畫面延伸到螢幕邊緣",
+      "summary": "Chris Banes 的短篇系列從這篇開始，探討開發者如何讓 App 支援手勢導覽。",
+      "url": "https://medium.com/androiddevelopers/gesture-navigation-going-edge-to-edge-812f62e4e83e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何縮小 Android App 的大小？",
+      "summary": "Akash Patel 分享 12 種能在開發過程中縮小 Android App 的方法。",
+      "url": "https://www.mindinventory.com/blog/how-to-reduce-android-app-size/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "例外、代理物件，還有協程！",
+      "summary": "Jake Wharton 為 Retrofit 實作協程支援時遇到一個奇怪的錯誤。他分享過程中的發現，以及最後的修正方法。",
+      "url": "https://jakewharton.com/exceptions-and-proxies-and-coroutines-oh-my/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 善用 Kotlin 資料類別",
+      "summary": "Amanda Hinchman 分享 Kotlin 資料類別的好處，尤其是在單元測試中的用法。",
+      "url": "https://medium.com/@hinchman_amanda/taking-advantage-of-kotlin-data-classes-in-android-1936792a7800",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android UI 自動化測試，第 1 篇：建立信任",
+      "summary": "Valera Zakharov 透過上下兩篇文章，探討 Slack Android 團隊如何將 UI 測試的撰寫與維護納入開發流程。",
+      "url": "https://slack.engineering/android-ui-automation-part-1-building-trust-de3deb1c5995?gi=b00e828011be",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（不限男女）",
+      "summary": "Stocard 正在尋找熱愛 Android 的開發者！加入團隊，一起打造擁有超過 4,000 萬名使用者的全球領先行動錢包。Stocard 是少數獲 Google 團隊選為 Android Excellence 的 App 之一，也曾入選 Apple 年度最佳 App。",
+      "url": "https://stocardapp.com/en/de/jobs/142f0edc-6c8b-45da-9ed8-8aef91a5b3fa#Android-Developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "加入歐洲最成功的自行車與健行 App 團隊，改變人們探索世界的方式！在 komoot，你會用到 Android 的感測器、資料同步、快取與外部儲存等功能。工作地點由你決定，海邊、山上或家裡都可以。",
+      "url": "https://www.komoot.com/jobs/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android/Kotlin 工程師",
+      "summary": "Chewy 是歷來成長最快的電商零售商之一，正改變寵物產業。我們正在招募資深 Android/Kotlin 工程師。如果你做事主動、喜歡快節奏的環境，也想發揮影響力，歡迎應徵！",
+      "url": "https://www.chewy.com/jobs/position/1657787?gh_jid=1657787",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-money",
+      "summary": "處理金額與幣別的簡易 Android 函式庫。",
+      "url": "https://github.com/tobiasschuerg/android-money",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MobidMask",
+      "summary": "可在 Activity 和 Fragment 間快速、安全地傳遞參數的函式庫。",
+      "url": "https://github.com/ssseasonnn/MobidMask",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Now in Android 第 1 集",
+      "summary": "Chet Haase 打算定期整理近期值得關注的 Android 動態，幫你補上可能錯過的消息。這篇「Now in Android」就是他的初次嘗試。",
+      "url": "https://medium.com/androiddevelopers/now-in-android-episode-1-5e8082173595",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.5 Release Candidate 2 開放下載",
+      "summary": "Android Studio 3.5 Release Candidate 2（RC2）已在 Beta 管道推出。",
+      "url": "https://androidstudio.googleblog.com/2019/08/android-studio-35-release-candidate-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Google Play Console 新資料做出更好的決策",
+      "summary": "Google 本週更新 Play Console，提供更清楚、可據以採取行動的資料，協助你做出更好的業務決策。",
+      "url": "https://android-developers.googleblog.com/2019/07/make-stronger-decisions-with-new-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Chain React 2019：React，來認識 Compose",
+      "summary": "Leland Richardson 介紹 Jetpack Compose，這是專為 Android 打造、採公開方式開發的新一代宣告式 UI 框架。",
+      "url": "https://www.youtube.com/watch?v=4EFjDSijAZU&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Leland Richardson 聊 Jetpack Compose",
+      "summary": "本週 Donn 和 Kaushik 邀請 Google Android 團隊的 Leland Richardson 暢談 Jetpack Compose。",
+      "url": "https://fragmentedpodcast.com/episodes/172/",
+      "sponsored": false
+    }
+  ]
+}

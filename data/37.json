@@ -1,0 +1,77 @@
+{
+  "number": 37,
+  "date": "2012-09-15",
+  "href": "/issues/issue-37",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "ActionBar 基礎入門",
+      "summary": "Mark Allison 的 ActionBar 基礎系列第 1-5 篇值得一讀。進入下一篇教學前，先看看這個系列。",
+      "url": "http://blog.stylingandroid.com/archives/1203#",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ActionMode",
+      "summary": "本文介紹如何實作 ActionMode。透過 ActionMode，應用程式可依目前的操作情境切換 UI 模式。",
+      "url": "http://blog.stylingandroid.com/archives/1212",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "收件者文字欄位中的「Chips」",
+      "summary": "Roman Nurik 在這篇 Google+ 貼文中說明如何實作文字欄位，將每位收件者顯示為獨立的標記。",
+      "url": "https://plus.google.com/113735310430199015092/posts/WUd7GrfZfiZ",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PullToRefresh 1.4",
+      "summary": "Android-PullToRefresh 已更新至 1.4 版，新增 OverScroll 支援、針對 Jelly Bean 最佳化，也修正了一些問題。詳情可見 Chris Banes 的 GitHub 程式碼儲存庫。",
+      "url": "https://github.com/chrisbanes/Android-PullToRefresh",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ViewPagerIndicator 2.4.0 發布！",
+      "summary": "Jake Wharton 將 ViewPagerIndicator 更新至 2.4.0 版，修正了許多錯誤，也做了多項最佳化。",
+      "url": "https://plus.google.com/108284392618554783657/posts/U1RRMWkssYg",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Android Unused Resources",
+      "summary": "期限一近，專案很容易變得凌亂。Android Unused Resources 是一款 Java 工具，可掃描專案，找出未使用的資源，方便清理。",
+      "url": "http://code.google.com/p/android-unused-resources",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "將 Java 轉成 iOS 用 Objective-C 的工具",
+      "summary": "J2ObjC 是 Google 的開源命令列工具，可將 Java 程式碼轉成 iOS（iPhone/iPad）使用的 Objective-C。產生的檔案無須修改，因此可直接將 Java 程式碼納入 iOS 應用程式的建置流程。由於它無法處理 CoreData，我不確定是否適合正式環境。",
+      "url": "http://google-opensource.blogspot.co.uk/2012/09/j2objc-java-to-ios-objective-c.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "在 case 標籤中使用非常數欄位",
+      "summary": "一般 Android 專案的資源類別 R 會將常數欄位宣告為 final。從 ADT 14 起，函式庫專案中的這些欄位不再宣告為 final，讓函式庫的 JAR 檔只需編譯一次，就能直接用在其他專案。",
+      "url": "http://tools.android.com/tips/non-constant-fields",
+      "sponsored": false
+    },
+    {
+      "section": "Screencasts",
+      "title": "深入 Android 相機架構",
+      "summary": "Kaur 女士先介紹 Android 相機 API 及其功能，再由 Rickson 先生逐層解析底層的硬體應用架構。這場雙講者簡報讓你從 API 一路深入 Android 相機底層。",
+      "url": "http://wla.tv/kJq2",
+      "sponsored": false
+    },
+    {
+      "section": "App of the Week",
+      "title": "Hooha",
+      "summary": "Hooha 是一款從零開始為 App.net 社群打造的新用戶端。介面簡潔，以閱讀體驗為優先，讓你在 Android 裝置上輕鬆閱讀、發文及分享。",
+      "url": "https://play.google.com/store/apps/details?id=com.themodernink.hooha",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "number": 718,
+  "date": "2026-03-15",
+  "href": "/issues/issue-718",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Most powerful AI in Android Studio 👊",
+      "summary": "Code 10x faster. Tell Firebender to create full screens, ship features, or fix bugs - and watch it do the work for you. It's been battle tested by the best android teams at companies like Tinder, Adobe, and Instacart.",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Embedded Android Photo Picker in Jetpack Compose",
+      "summary": "Victor Brandalise demonstrates how to integrate the embedded system photo picker into a Compose UI using the photopicker-compose artifact.",
+      "url": "https://victorbrandalise.com/embedded-android-photo-picker-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Boosting Android Performance: Introducing AutoFDO for the Kernel",
+      "summary": "Yabin Cui explains how the Android LLVM team applies AutoFDO to the kernel using real-world workload profiles for measurable performance gains.",
+      "url": "https://android-developers.googleblog.com/2026/03/BoostingAndroid%20PerformanceIntroducingAutoFDO.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Velocity for Every Gradle Team",
+      "summary": "Level up your Android projects with Tuist-powered Gradle cache, build and test insights, and previews. Runs anywhere: local, CI, or agentic workflows. No servers to host. No infrastructure to manage. Set up in minutes and start shipping faster.",
+      "url": "https://tuist.dev/tuist/android",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Distributing Multi-Module Android Libraries: Making Peace with the Bill of Materials (BoM)",
+      "summary": "Enrique Lopez Manas explains how to use the java-platform Gradle plugin to create a BoM that simplifies version management for multi-module Android libraries.",
+      "url": "https://lopez-manas.com/articles/2026-03-10_distributing-multi-module-android-libraries-making-peace-with-the-bill-of-materials-bom/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring CompositionLocal API internals in Jetpack Compose",
+      "summary": "Shreyas Patil dives deep into how Jetpack Compose's CompositionLocal API works internally, tracing value holders, persistent scope maps, and snapshot-based recomposition tracking.",
+      "url": "https://blog.shreyaspatil.dev/exploring-compositionlocal-api-internals-in-jetpack-compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing Dejavu: Recomposition Testing for Jetpack Compose",
+      "summary": "Matt McKenna introduces Dejavu, a test library that turns Jetpack Compose recomposition counts into assertable CI contracts without any production code changes.",
+      "url": "https://blog.mmckenna.me/introducing-dejavu",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Introducing Rebound: context-aware recomposition budgets for Compose",
+      "summary": "Adit Lal introduces Rebound, a Kotlin compiler plugin that monitors Jetpack Compose recomposition rates against role-based budgets and surfaces violations in an IDE plugin.",
+      "url": "https://aditlal.dev/compose-rebound/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "One await to Rule Them All: A Unified WebView Bridge for Android and iOS",
+      "summary": "Jan Rabe explains how to build a unified, promise-based WebView bridge that works identically on Android and iOS, eliminating platform-specific callback spaghetti.",
+      "url": "https://proandroiddev.com/one-await-to-rule-them-all-a-unified-webview-bridge-for-android-and-ios-6e4aa9f9f683",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "LocalMaterialTheme: From Prop Hell to Theme Nirvana",
+      "summary": "Nav Singh walks through Material3 1.5.0-alpha15's unified LocalMaterialTheme CompositionLocal and how custom Modifier nodes can now read theme data directly.",
+      "url": "https://medium.com/proandroiddev/localmaterialtheme-from-prop-hell-to-theme-nirvana-material3-38b3c01ab7d4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModel is deprecated* *not really",
+      "summary": "Costa Fotiadis explores replacing ViewModel with Compose's retain API to create a composition-scoped, DI-friendly state holder without the pre-Compose baggage.",
+      "url": "https://medium.com/proandroiddev/viewmodel-is-deprecated-77a4caa9b359",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android ❤️ Gemini CLI - tech debt detection Code Maat skill",
+      "summary": "Maia Grotepass demonstrates building a Gemini CLI skill that automates Code Maat analysis to detect hotspots and logical coupling in an Android codebase.",
+      "url": "https://www.maiatoday.net/p/android-%EF%B8%8F-gemini-cli-tech-debt-detection-code-maat-skill/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Reclaiming Terabytes: Optimizing Android Image Caching with TLRU",
+      "summary": "Nguyen Van Minh and Rifqi Fahmi explain how Grab evolved their Android disk cache from LRU to a time-aware variant to reclaim device storage at scale.",
+      "url": "https://engineering.grab.com/reclaiming-tetabytes-optimizing-android-image-caching-with-tlru",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Enabling R8 Optimization at Scale with AI-Assisted Debugging",
+      "summary": "Nguyen Van Minh walks through how Grab enabled full R8 optimization across a 9-million-line Android app using AI-assisted debugging techniques.",
+      "url": "https://engineering.grab.com/r8-optimization-at-scale-with-ai-assisted-debugging",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Remote Compose: Back to the Future",
+      "summary": "Arman Chatikyan explores Remote Compose, showing how to define and render Android UI from a server without WebViews or custom JSON schemas.",
+      "url": "https://medium.com/@chatikyan/remote-compose-back-to-the-future-454b8e824fad",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The KotlinConf 2026 talks that we're excited about",
+      "summary": "Kevin Schildhorn from Touchlab highlights standout KotlinConf 2026 sessions covering KMP, Compose Multiplatform, iOS integration, and Kotlin/JS.",
+      "url": "https://touchlab.co/kotlinconf-2026",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Refuelling your Jetpack",
+      "summary": "Thomas Künneth explores how the familiar Jetpack library stack maps onto Kotlin Multiplatform for cross-platform development.",
+      "url": "https://dev.to/tkuenneth/refuelling-your-jetpack-d8i",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scoping ViewModels in Compose",
+      "summary": "Marcello Galhardo walks through new Lifecycle ViewModel APIs that allow scoping ViewModels to arbitrary parts of the Compose UI hierarchy.",
+      "url": "https://marcellogalhardo.dev/posts/scoping-viewmodels-in-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-rebound",
+      "summary": "Budget-based recomposition monitoring for Jetpack Compose. A Screen at 3/s. An Animation at 120/s. Zero config. Debug builds only.",
+      "url": "https://aldefy.github.io/compose-rebound/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dejavu",
+      "summary": "A test-only library that turns Jetpack Compose recomposition behavior into assertable, automatable test expectations.",
+      "url": "https://github.com/himattm/dejavu",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SnappySwipe",
+      "summary": "A Compose component that implements a snappy swipe-to-delete interaction inspired by Material 3 Expressive notifications.",
+      "url": "https://github.com/KlassenKonstantin/SnappySwipe",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Expanding our stage for PC and paid titles",
+      "summary": "Google announces cross-platform PC discovery, Game Trials, buy-once-play-anywhere pricing, and Play Pass updates for game developers.",
+      "url": "https://android-developers.googleblog.com/2026/03/building-a-bigger-stage.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Level Up: Test Sidekick and prepare for upcoming program milestones",
+      "summary": "Google announces Play Games Sidekick testing, new Play Console updates, and 2026 Level Up program milestones for game developers.",
+      "url": "https://android-developers.googleblog.com/2026/03/level-up-your-game.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Room 3.0 - Modernizing the Room",
+      "summary": "Google releases the first alpha of Room 3.0, a major update adding Kotlin Multiplatform support, dropping Java codegen, and going coroutines-first.",
+      "url": "https://android-developers.googleblog.com/2026/03/room-30-modernizing-room.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Why we remember snapshot state in Compose",
+      "summary": "kt.academy explains how and why Jetpack Compose's snapshot state system uses remember under the hood.",
+      "url": "https://www.youtube.com/watch?v=LJ79KNJYS6o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Flow Operators: You Can't Do THAT with Collections...",
+      "summary": "Dave Leeds demonstrates what Kotlin Flow operators can do that standard collections cannot.",
+      "url": "https://www.youtube.com/watch?v=SfS4KOfjc4E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "My #1 Tip When ViewModels Grow Too Big",
+      "summary": "Philipp Lackner shares his top strategy for managing and splitting oversized ViewModels.",
+      "url": "https://www.youtube.com/watch?v=ARsCAil6W9M",
+      "sponsored": false
+    }
+  ]
+}

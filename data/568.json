@@ -1,0 +1,161 @@
+{
+  "number": 568,
+  "date": "2023-04-30",
+  "href": "/issues/issue-568",
+  "items": [
+    {
+      "section": "Android Weekly Updates",
+      "title": "Android Weekly 登上 LinkedIn",
+      "summary": "我們也加入 LinkedIn 了！來打聲招呼吧 👋",
+      "url": "https://www.linkedin.com/company/androidweekly/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中用 ConstraintLayout 建立版面配置",
+      "summary": "Rahul Ray 透過實作教學，示範如何在 Jetpack Compose 中用 ConstraintLayout 建立版面配置。",
+      "url": "https://youtu.be/wAU55nPDh00",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 ANR 所苦？讓 Embrace 幫你！",
+      "summary": "受夠了 App 出現 ANR（應用程式無回應）或閃退嗎？Embrace 平台協助你快速找出並解決 ANR 問題，讓使用者操作更順暢。立即註冊免費試用，看看 Embrace 如何幫你省時又省心。",
+      "url": "https://get.embrace.io/android-weekly-april2023/?utm_source=newsletter&utm_medium=paid&utm_campaign=android-weekly-4-30-2023",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中製作 Pager 動畫",
+      "summary": "sinasamaki 示範如何在 Jetpack Compose 中製作 3 種獨特的 Pager 動畫。",
+      "url": "https://www.sinasamaki.com/pager-animations/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android 的 Material3 元件 DatePicker",
+      "summary": "Renaud Mathieu 深入探討 Material 3 的各種元件與功能，本篇聚焦 Material3 DatePicker。",
+      "url": "https://medium.com/@renaud.mathieu/discovering-material3-for-android-datepicker-78efa3ce98cf",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "5 個真實的行動 App 安全情境",
+      "summary": "不確定行動 App 安全對組織有多重要，或認為 iOS、Android 平台已提供足夠保護？App 防護不當會帶來極大風險，對組織影響深遠。觀看隨選線上講座，了解詳情。",
+      "url": "https://www.guardsquare.com/webinar/real-life-mobile-app-security-scenarios-form?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=contentdistro",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓各版本都能使用 Photo Picker",
+      "summary": "只要搭配支援函式庫並加入幾行程式碼，就能輕鬆導入新的相片選擇器！",
+      "url": "https://android-developers.googleblog.com/2023/04/photo-picker-everywhere.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上透過 Firebase Authentication 使用 Google 帳戶驗證身分",
+      "summary": "Alexandru Rotariu 示範如何透過 Firebase Authentication，以 Google 憑證驗證使用者身分。",
+      "url": "https://medium.com/firebase-developers/android-firebase-authentication-with-google-1c2f6ca3a738",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 各種對話方塊與用法",
+      "summary": "Alex Styl 深入探討 Jetpack Compose 中各類對話方塊，逐一介紹用法。",
+      "url": "https://www.composables.com/tutorials/dialogs",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 5 個步驟重構難以測試的老舊程式碼庫",
+      "summary": "Jarosław Michalik 探討如何用 5 個步驟打破惡性循環，提升程式碼庫品質。",
+      "url": "https://kotlintesting.com/5-step-process-to-refactor-legacy/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中用按鈕展開文字",
+      "summary": "Arkadiusz Chmura 示範如何用 Jetpack Compose 製作可展開的文字，並透過下方的按鈕控制展開狀態。",
+      "url": "https://arkadiuszchmura.com/posts/how-to-make-expandable-text-with-a-button-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 12 個實戰專案學習 Jetpack Compose",
+      "summary": "加入數千名開發者的行列，動手學習 Jetpack Compose！運用多種 Compose API 完成 12 個獨立專案，學習狀態管理、響應式與無障礙 UI、自訂繪圖、動畫、測試等技巧。使用優惠碼 ANDROIDWEEKLY 可享 20% 折扣。",
+      "url": "https://practicaljetpackcompose.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報和社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫助 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助文章！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PreviewCard",
+      "summary": "用 Jetpack Compose 為 Android TV 顯示影片內容的即時預覽。",
+      "url": "https://github.com/hitherejoe/PreviewCard",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "準備迎接 Google I/O",
+      "summary": "Google I/O 即將登場！這些實用技巧能幫你充分利用線上參與的機會。",
+      "url": "https://android-developers.googleblog.com/2023/04/get-ready-for-google-io.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "U-NEXT 的平板安裝量成長至 1.5 倍",
+      "summary": "了解如何在大螢幕、摺疊裝置及其他即將問世的裝置上，為使用者提供更好的支援。",
+      "url": "https://android-developers.googleblog.com/2023/04/u-next-sees-increase-in-tablet-installations-after-boosting-support-for-large-screens.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 在 2022 年如何打擊惡意 App 與不法行為者",
+      "summary": "Google 持續守護 Google Play 及其使用者與開發者生態系，也期待在 2023 年公布更多資安與使用安全方面的消息。",
+      "url": "https://security.googleblog.com/2023/04/how-we-fought-bad-apps-and-bad-actors.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KotlinConfersations'23",
+      "summary": "KotlinConf 2023 開發者訪談。",
+      "url": "https://www.youtube.com/playlist?list=PLlFc5cFwUnmz2GXIjLXJsP7Ah87eQHqgf",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Worldwide April 2023",
+      "summary": "Android Worldwide 2023 年 4 月各場演講的播放清單。",
+      "url": "https://www.youtube.com/playlist?list=PLjQD4n5Df70FSxHcFwKX5LFtllv0Pr0sL",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在不同 Android 測試之間共用程式碼",
+      "summary": "Charfaoui Younes 示範如何讓 Android 插樁測試與一般本機測試共用程式碼。",
+      "url": "https://www.youtube.com/watch?v=kV1_Y-jzDNs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何持久儲存並還原 LazyColumn 的捲動位置",
+      "summary": "Philipp Lackner 示範如何像社群媒體動態消息一樣，持久儲存捲動位置。",
+      "url": "https://www.youtube.com/watch?v=MeIGZ0trjG0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KotlinConf 2023 演講影片",
+      "summary": "這份播放清單收錄 KotlinConf 2023 的所有演講。",
+      "url": "https://www.youtube.com/playlist?app=desktop&list=PLlFc5cFwUnmwcJ7ZXyMmS70A9QFyUu1HI",
+      "sponsored": false
+    }
+  ]
+}

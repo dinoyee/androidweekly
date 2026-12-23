@@ -1,0 +1,182 @@
+{
+  "number": 304,
+  "date": "2018-04-08",
+  "href": "/issues/issue-304",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxJava 與狀態管理入門",
+      "summary": "Laimonas Turauskas 一直採用反應式函數式程式設計來管理狀態，這次透過範例示範如何用 RxJava 實作。",
+      "url": "https://tech.instacart.com/rxjava-state-the-basics-f842eaee7ee1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines 與 RxJava：非同步程式設計比較（第 1 篇）",
+      "summary": "Kotlin Coroutines 和 RxJava 都試圖解決 Android 開發中的同一個問題：非同步程式設計。Manuel Vicente Vivo 在這個系列中從不同面向比較兩者。",
+      "url": "https://medium.com/@manuelvicnt/coroutines-and-rxjava-an-asynchronicity-comparison-part-1-asynchronous-programming-e726a925342a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "除非在玩電玩，否則模擬器可不怎麼樣",
+      "summary": "100% 的實際客戶都使用實體裝置，何不用實機測試？Kobiton 提供彈性的實機測試平台，無論裝置在本地或雲端，都能為網頁、混合式及原生應用程式執行手動與自動化測試，價格比常見平台低 30%。立即免費試用。",
+      "url": "https://goo.gl/Cx8k9c",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 的 Canvas 上繪製多行文字",
+      "summary": "Nick Rout 示範如何運用 Android 框架與 Kotlin，強化 Canvas 的文字繪製功能。",
+      "url": "https://medium.com/over-engineering/drawing-multiline-text-to-canvas-on-android-9b98f0bfa16a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 fastlane 自動產生版本說明",
+      "summary": "Tom Wilson 示範如何運用 fastlane 自動化工具組產生版本說明。",
+      "url": "https://blog.blueapron.io/release-notes-using-fastlane-fba80240dc4d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你知道如何預估遊戲收益嗎？",
+      "summary": "Medium 的 Google Play apps and games 專欄分享遊戲營收洞見，並分析頂尖遊戲開發者用來預測及計算玩家終身價值的模型。",
+      "url": "https://medium.com/googleplaydev/predicting-your-games-monetization-future-ce176169b056",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android Things 和雲端服務開發 Android IoT 應用程式",
+      "summary": "Francesco Azzola 說明如何用 Android Things 開發 Android IoT 應用程式，將感測器收集的資料傳送到雲端。",
+      "url": "https://www.survivingwithandroid.com/2017/10/how-to-develop-an-android-iot-app-using-android-things-and-cloud.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ADB 指令，第 III 篇",
+      "summary": "Filipe Batista 在 ADB 指令系列的最終篇分享一些額外指令，就像瑞士刀一樣多用途，能幫你省下好幾個小時的苦功。",
+      "url": "https://proandroiddev.com/adb-commands-part-iii-997f97c03546",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "色相環，第 3 篇",
+      "summary": "Mark Allison 延續這個短篇系列，介紹如何動態繪製色相環。",
+      "url": "https://blog.stylingandroid.com/colour-wheel-part-3/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "D8 dex 編譯器",
+      "summary": "Android 工具團隊推出新一代 dex 編譯器 D8，隨 Android Studio 3.1.0 一同發布，接替 DX。Sagar Viradiya 探討 D8 改進了哪些地方。",
+      "url": "https://proandroiddev.com/the-d8-dexer-6736deb55fb8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Hyperion for Android",
+      "summary": "Sean Amos 和 Evan Tatarka 宣布推出 Hyperion for Android。這款隨插即用的偵錯選單函式庫旨在縮小設計、開發與 QA 之間的落差。",
+      "url": "https://willowtreeapps.com/ideas/introducing-hyperion-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "社群應用程式開發：設定程式碼儲存庫",
+      "summary": "Rafael Toledo 延續從零開始用 Kotlin 和 Firebase 打造應用程式的系列。",
+      "url": "https://medium.com/the-social-app/the-social-app-repository-setup-dadccb7cd717",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RecyclerView：用 ListAdapter 以更少程式碼實作更多動畫",
+      "summary": "ListAdapter 是 Support Library 27.1.0 新增的類別，可精簡操作 RecyclerView 所需的程式碼。Craig Russell 示範它的用法。",
+      "url": "https://medium.com/@trionkidnapper/recyclerview-more-animations-with-less-code-using-support-library-listadapter-62e65126acdb",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 63k 名 Android 開發者",
+      "summary": "",
+      "url": "http://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Clue 是全球成長最快的經期與生育力追蹤應用程式。我們是位於柏林、獲創投支持的 55 人新創團隊。Clue 的 Android 版在全球有數百萬名使用者，這也為團隊帶來令人振奮的挑戰。",
+      "url": "https://clue.workable.com/jobs/686950",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者",
+      "summary": "WillowTree Inc. 是在 Durham 和 Charlottesville 設有據點的數位產品公司。我們正在招募希望為產品與團隊帶來實質影響的工程師。我們重視開發品質、協作與持續學習，詳情請見網站！",
+      "url": "https://willowtreeapps.com/careers/jobs/odvg1fwJ/android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Hyperion-Android",
+      "summary": "Android 應用程式偵錯與檢查工具。",
+      "url": "https://github.com/willowtreeapps/Hyperion-Android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "scrcpy",
+      "summary": "這款應用程式可顯示透過 USB 連接的 Android 裝置畫面，並操控裝置，無須 root 權限。支援 GNU/Linux、Windows 和 MacOS。",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "friendlypix",
+      "summary": "Friendly Pix 是 Google 的範例應用程式，示範如何用 Firebase 平台打造照片分享社群。",
+      "url": "https://github.com/firebase/friendlypix",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "koptional",
+      "summary": "為 Kotlin 設計的極簡 Optional 型別，力求自然融入 Kotlin 的空值安全型別系統。",
+      "url": "https://github.com/gojuno/koptional",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 改用 D8 dex 編譯器",
+      "summary": "Google 宣布 D8 已成為 Android Studio 3.1 的預設編譯器，並期待開發者切換後能感受到更快、更好的 dex 編譯體驗。",
+      "url": "https://android-developers.googleblog.com/2018/04/android-studio-switching-to-d8-dexer.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Support Library 27.1.1",
+      "summary": "Support Library 27.1.1 已發布，修正多項錯誤。",
+      "url": "https://developer.android.com/topic/libraries/support-library/revisions.html#27-1-1",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "DroidKaigi 2018：邁向 JUnit 5",
+      "summary": "Marcel Schnelle 說明 Android 開發者提早採用 JUnit 5 的好處，並介紹一款第三方 Gradle 外掛，讓任何 Android 專案都能提前使用這個可望成為單元測試業界標準的框架。",
+      "url": "https://www.youtube.com/watch?v=dEw0vJmRONk&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "學習 Kotlin：一位 Android 開發者的歷程",
+      "summary": "Rebecca Franks 在演講中分享她學習 Kotlin 時發現的巧妙功能，以及為了掌握這門新語言而嘗試的各種學習方式。",
+      "url": "https://www.youtube.com/watch?v=EPbzAllMsv8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Droidcon Berlin 2018：2018 年 6 月 25 日至 27 日",
+      "summary": "今年夏天，droidcon Berlin 將歡慶 10 週年！業界頂尖 Android 專家將齊聚一堂，支持 Android 平台，並為開發者與企業建立緊密的交流網絡。2018 年預計吸引超過 1200 名開發者，帶來 80+ 場 Android 技術演講、工作坊與 Codelab！",
+      "url": "http://www.de.droidcon.com/",
+      "sponsored": false
+    }
+  ]
+}

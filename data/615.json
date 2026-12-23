@@ -1,0 +1,182 @@
+{
+  "number": 615,
+  "date": "2024-03-24",
+  "href": "/issues/issue-615",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "線上研討會：保護 Android App 免受惡意軟體攻擊",
+      "summary": "報名參加 4 月 9 日的線上研討會，了解 Android 惡意軟體最常見的行為、攻擊手法與建議的緩解措施，並透過案例認識程式碼強化與執行階段防護在防範惡意軟體攻擊上的重要性。",
+      "url": "https://hubs.la/Q02qb1Kg0",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "除了 ViewModel，還能如何保留狀態？",
+      "summary": "Chris Banes 介紹 Circuit 如何讓 Compose 輕鬆保留 UI 狀態。",
+      "url": "https://chrisbanes.me/posts/retaining-beyond-viewmodels/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "將 Composable 擷取為點陣圖並保留狀態",
+      "summary": "Shreyas Patil 示範如何透過 Compose 1.6 新增的 API，將繪製結果導向 Picture，再用它建立 Bitmap。",
+      "url": "https://blog.shreyaspatil.dev/capturing-composable-to-a-bitmap-without-losing-a-state",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的行動 App 反應很慢嗎？",
+      "summary": "用 Sentry 的行動監控成熟度曲線評估你的 App，了解如何運用 TTID、TTFD 等指標改善效能，解決載入緩慢的問題。",
+      "url": "https://blog.sentry.io/improving-mobile-performance-from-slow-screens-to-app-start-time/?utm_source=androidweekly&utm_medium=paid-community&utm_campaign=mobile-fy25q1-mobileperf&utm_content=newsletter-blogperf-read",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造像 Instagram 一樣可長按、拖曳的輪播指示器",
+      "summary": "Pushpal Roy 示範如何讓使用者長按輪播指示器，再向左或向右滑動以快速捲動內容。",
+      "url": "https://proandroiddev.com/create-instagram-like-long-press-and-draggable-carousel-indicators-in-jetpack-compose-ce16fa75bc1e",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 設計模式：圖解 Decorator",
+      "summary": "Michal Ankiersztajn 探討 Kotlin 中的 Decorator 模式，並示範如何應用在日常程式設計中。",
+      "url": "https://proandroiddev.com/kotlin-design-patterns-decorator-explained-8b3dd541f45b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 15 Developer Preview 2 隨筆",
+      "summary": "Mark Murphy 翻閱 Android 15 Developer Preview 2 的 API 差異報告，分享觀察心得。",
+      "url": "https://commonsware.com/blog/2024/03/23/random-musings-android-15-developer-preview-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 預覽檢查無障礙問題",
+      "summary": "Eevis Panula 介紹 Compose UI Checks，說明它如何協助找出 App 中的部分無障礙問題。",
+      "url": "https://eevis.codes/blog/2024-03-16/accessibility-checks-with-jetpack-compose-previews/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的 if 完備性檢查",
+      "summary": "Donovan LaDuke 延續完備性檢查的討論，這次聚焦於 if 區塊。",
+      "url": "https://dladukedev.com/articles/032_exhaustive_if/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 工具鏈往往不是好選擇",
+      "summary": "Jake Wharton 探討為什麼 Java 工具鏈往往不是好選擇。",
+      "url": "https://jakewharton.com/gradle-toolchains-are-rarely-a-good-idea/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Android ViewModel：該做與該避免的事（第 1 篇）",
+      "summary": "如果你正在使用 ViewModel，可以參考 Reza 的建議來提升程式碼品質。",
+      "url": "https://proandroiddev.com/mastering-android-viewmodels-essential-dos-and-donts-part-1-%EF%B8%8F-bdf05287bca9",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發課程！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "News",
+      "title": "Ktor 2024 路線圖：DI 最新說明",
+      "summary": "Ktor 發布 2024 年路線圖後，開發者對依賴注入（DI）提出了許多問題。",
+      "url": "https://blog.jetbrains.com/kotlin/2024/03/ktor-2024-roadmap-di-update/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 2.0.0-Beta5 有哪些新功能？",
+      "summary": "本版介紹新一代 Kotlin K2 編譯器邁向穩定版的進展、Kotlin/Wasm 與 Kotlin/JS 的新功能，以及 Gradle 建置工具的改進。下一個邁向穩定版的版本是 Kotlin 2.0.0-RC1。",
+      "url": "https://kotlinlang.org/docs/whatsnew-eap.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Compose Multiplatform App 中使用依賴注入",
+      "summary": "這篇 Android Studio 教學示範如何使用 Koin 函式庫，在 Compose Multiplatform App 中實作依賴注入。",
+      "url": "https://www.youtube.com/watch?v=X0nc2knu43E",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Java 與 Kotlin 對決：虛擬執行緒與 Coroutines",
+      "summary": "Jessica Hannah Randall 帶你認識並行處理，展示 Java 與 Kotlin 如何有效率地處理工作、各自的優勢，以及在實際情境中的應用。",
+      "url": "https://www.youtube.com/watch?v=fjOYLK5Pmao",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "型別投影及其運作原理",
+      "summary": "Dave Leeds 示範如何透過型別投影建立泛型之間的子型別關係，即使型別定義在函式庫中也適用。",
+      "url": "https://www.youtube.com/watch?v=Yz0xBaFt50s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Takahiro Menju 聊 Roborazzi",
+      "summary": "Nicola Corti 專訪 Android GDE 暨 Roborazzi 作者 Takahiro Menju。",
+      "url": "https://thebakery.dev/78/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "TOA：MainActivity 的 UI 測試",
+      "summary": "Adam McNeilly 在這場直播中為 MainActivity 加入 UI 測試。",
+      "url": "https://www.youtube.com/watch?v=3_m_AZhWmC0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中滑動移除項目",
+      "summary": "Daniel Atitienei 示範如何讓使用者只要輕輕一滑，就能移除 LazyColumn 中的項目。",
+      "url": "https://www.youtube.com/watch?v=Y0xGMXW_b1o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Jetpack Compose 中實作打字機效果",
+      "summary": "Charfaoui Younes 示範如何只用 Jetpack Compose 的基本功能實作打字機效果。",
+      "url": "https://www.youtube.com/watch?v=VItsTP0Hp9M",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何在 Android App 中實作生物辨識驗證",
+      "summary": "Philipp Lackner 示範如何為 Android App 加入生物辨識驗證。",
+      "url": "https://www.youtube.com/watch?v=_dCRQ9wta-I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "為 iOS 與 Android 打造完整的 MVVM App",
+      "summary": "使用 Kotlin 與 Compose Multiplatform，為 iOS 與 Android 打造完整的 MVVM App。",
+      "url": "https://www.youtube.com/watch?v=1TLk36FdmMA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 在 App 之間拖放內容",
+      "summary": "Yanneck Reiß 以文字為例，說明如何在兩個 Android App 之間拖放豐富內容。",
+      "url": "https://www.youtube.com/watch?v=tyTExcgHWSk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Now in Android：101",
+      "summary": "本集整理 Android 15 Developer Preview 2 的更新、#TheAndroidShow 重點回顧、今年的 Google I/O 日期及其他消息。",
+      "url": "https://www.youtube.com/watch?v=RUc1jc5BzWM",
+      "sponsored": false
+    }
+  ]
+}

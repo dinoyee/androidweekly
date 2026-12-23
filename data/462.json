@@ -1,0 +1,224 @@
+{
+  "number": 462,
+  "date": "2021-04-18",
+  "href": "/issues/issue-462",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 Kotlin 解析 JSON",
+      "summary": "John Codeos 示範如何用 Java 的 JSONTokener 類別解析 JSON，無須使用第三方函式庫。",
+      "url": "https://johncodeos.com/how-to-parse-json-in-android-using-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "DataStore: 1.0.0-alpha08",
+      "summary": "Mark Allison 延續 Jetpack DataStore 系列，比較目前版本與上一篇介紹的 alpha01，整理兩者的差異與改進之處。",
+      "url": "https://blog.stylingandroid.com/datastore-1-0-0-alpha08/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+StylingAndroid+%28Styling+Android%29",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Vitals：觸控回應時間",
+      "summary": "Py 說明為何用最直覺的方法測量觸控回應時間，結果不夠準確，也難以大規模套用。",
+      "url": "https://dev.to/pyricau/android-vitals-tap-response-time-19mj",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "立即試用 Stream 的 Android Chat SDK",
+      "summary": "跟著全新的入門教學，比以往更容易上手 Android Chat SDK。個人專案與新創團隊只要符合 Maker Account 資格，就能免費使用 Stream Chat！",
+      "url": "https://getstream.io/blog/android-chat-first-steps/?utm_medium=promotion&utm_source=android_weekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中處理返回操作",
+      "summary": "Navigation 元件能協助實作 Android 應用程式的畫面導覽。Paweł Gajda 示範如何將它用在 Jetpack Compose 介面。",
+      "url": "https://dev.to/pawegio/handling-back-presses-in-jetpack-compose-50d5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "以狀態驅動動畫與設定動畫規格",
+      "summary": "Andrew Khrystian 解析 Jetpack Compose 動畫系統的幾項運作細節。",
+      "url": "https://proandroiddev.com/animate-with-jetpack-compose-animate-as-state-and-animation-specs-ffc708bb45f8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose、相機與 Canvas",
+      "summary": "GuilhE 在第 2 輪 #AndroidDevChallenge 中，用 Jetpack Compose 做出亮眼的番茄造型廚房計時器，並在本文分享製作步驟。",
+      "url": "https://proandroiddev.com/compose-camera-and-canvas-87b8cfed8cda",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Runtime：Dalvik 和 ART 如何運作？",
+      "summary": "Dalvik、ART、JIT 和 AOT 各代表什麼？Android Runtime 又如何讓應用程式盡可能跑得更快？這篇文章一一解答 🚀。",
+      "url": "https://proandroiddev.com/android-runtime-how-dalvik-and-art-work-6e57cf1c50e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 中為同一個 View 套用多種樣式",
+      "summary": "Ágoston Romhányi 介紹如何為一個 View 套用多種樣式，做法類似網頁上的 CSS。",
+      "url": "https://proandroiddev.com/assign-multiple-styles-to-a-single-view-in-android-just-like-in-css-815040be4c2b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入了解 Android 開發中的 Kotlin 資料類別",
+      "summary": "Kshitij Chauhan 說明何時該用 Kotlin 資料類別、如何使用、與一般類別有何差異，以及有哪些限制。",
+      "url": "https://www.raywenderlich.com/20934302-deep-dive-into-kotlin-data-classes-for-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "搭配 Kotlin Serialization 使用 DataStore",
+      "summary": "Rohit 示範如何透過 Kotlin Serialization，讓 DataStore 也能使用自訂資料類別。",
+      "url": "https://medium.com/androiddevelopers/using-datastore-with-kotlin-serialization-6552502c5345",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "NavigationUI",
+      "summary": "Murat Yener 介紹另一種導覽情境，示範如何透過動作列、底部分頁或導覽抽屜，在應用程式的不同區域之間切換。",
+      "url": "https://medium.com/androiddevelopers/navigationui-d21fd4f5c318",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何提出 Pull Request",
+      "summary": "Nick Skelton 整理多年來在不同專案中累積的 Pull Request 實務準則。",
+      "url": "https://medium.com/google-developer-experts/how-to-pull-request-d75ac81449a5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 Android 自訂 View 探索 Kotlin 初始化",
+      "summary": "Amanda Hinchman 深入探討 Kotlin 初始化與透過程式碼動態載入 View 的關係。",
+      "url": "https://medium.com/google-developer-experts/exploring-kotlin-initialization-with-android-custom-views-cde06e915e8d",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 位 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "將 iOS 設計轉為 Android 設計的 10 個步驟",
+      "summary": "想在最短時間內把 iOS 體驗帶到 Android？跟著 Material Design 推廣者 Ivy Knight 的指引就能上手。",
+      "url": "https://material.io/blog/ten-steps-ios-android-design",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "積極主動的資深 Android 開發者",
+      "summary": "想和我們一起塑造旅遊業的未來嗎？喜歡重質勝於量、測試涵蓋率高、採用現代技術組合，而且每天都力求進步的團隊嗎？如果兩者都讓你心動，就來 trivago 加入原力同盟有趣的這一邊！＊我們供應堅果，餅乾就免了。",
+      "url": "https://grnh.se/0a1eaf692us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Kiva 是 501(c)3 非營利組織，致力於讓更多人取得金融服務，幫助資源不足的社群蓬勃發展。你將在成長與創新的時期，成為成熟團隊的核心成員。",
+      "url": "https://boards.greenhouse.io/kivaorg/jobs/2937723?gh_jid=2937723",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Dads",
+      "summary": "這款應用程式用老爸式冷笑話陪你度過一天。有趣的是它如何把各個部分組合起來。",
+      "url": "https://github.com/ErickSumargo/Dads",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "KitchenTimer",
+      "summary": "用 Jetpack Compose 打造的亮眼廚房計時器。",
+      "url": "https://github.com/GuilhE/KitchenTimer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TestParameterInjector",
+      "summary": "這款 JUnit4 測試執行器會針對欄位值與參數值的不同組合，分別執行測試方法。",
+      "url": "https://github.com/google/TestParameterInjector",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.5.0-RC 發布",
+      "summary": "Kotlin 1.5.0-RC 已推出，包含 1.5.0 規劃的所有功能。一起看看即將發布的版本有哪些更新！",
+      "url": "https://blog.jetbrains.com/kotlin/2021/04/kotlin-1-5-0-rc-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Firestore 資料套件加快載入並降低成本！",
+      "summary": "Google 宣布，最新版用戶端 SDK 已支援在行動與網頁應用程式中使用 Firestore 資料套件。某些類型的 Firestore 應用程式可藉此大幅提速或降低成本。",
+      "url": "https://firebase.googleblog.com/2021/04/firestore-supports-data-bundles.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+FirebaseBlog+%28The+Firebase+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ART 的發展歷程",
+      "summary": "本集由 Romain、Chet 和 Tor 邀請 Brian Carlstrom 與 Nicolas Geoffray 分享開發 ART（Android Runtime）的經驗。兩人從早期原型、首次讓 ART 跑起來，談到如何讓它能在正式環境使用，以及雲端設定檔等近期進展。",
+      "url": "http://adbackstage.googledevelopers.libsynpro.com/episode-160-art-history",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Runtime：Dalvik 和 ART 如何運作？",
+      "summary": "Paulina Sadowska 在影片中介紹 Android Runtime 的運作方式，解釋 ART、DALVIK、JIT 和 AOT，並回顧 Android Runtime 多年來如何演進，讓應用程式跑得更快 🚀",
+      "url": "https://www.youtube.com/watch?v=0J1bm585UCc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Friends App Android 用戶端第 11 集",
+      "summary": "Jov Mit 撰寫更多測試，確認 UI 能正確回應各種狀態，特別是後端出錯、裝置離線或登入憑證有誤時。",
+      "url": "https://www.youtube.com/watch?v=4CbMtqNq7Dk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Saket Narayan 聊 Press",
+      "summary": "本集專訪 Square 的 Android 工程師 Saket Narayan。他精通 Android UI 與自訂 View，這次來分享他的專案 Press。",
+      "url": "https://thebakery.dev/10/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigation 入門",
+      "summary": "Android 開發者推廣工程師 Murat Yener 回顧 MAD Skills 上一個 Navigation 系列，並預告第二個系列的內容。",
+      "url": "https://www.youtube.com/watch?v=4efQJ0vcHWA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Will Button 聊開發者必知的 DevOps",
+      "summary": "Donn 與 DevOps 專家 Will Button 暢談 DevOps。想知道 DevOps 是什麼、如何運作，可以聽聽這集。",
+      "url": "https://fragmentedpodcast.com/episodes/206/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Cate Huston – Ray Wenderlich Podcast",
+      "summary": "Cate 與 Dru、Nishant 聊起她在《Living By The Code》中的訪談，帶著兩人逐步深入探討社會正義。",
+      "url": "https://www.raywenderlich.com/21989341-cate-huston-podcast-s11-e10",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "MAD Skills：Navigation 與 UI",
+      "summary": "本集示範如何將 Navigation 與動作列、底部分頁、導覽抽屜等 UI 元件整合。",
+      "url": "https://www.youtube.com/watch?v=28kAFPvJ5lA",
+      "sponsored": false
+    }
+  ]
+}

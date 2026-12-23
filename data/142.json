@@ -1,0 +1,133 @@
+{
+  "number": 142,
+  "date": "2015-03-01",
+  "href": "/issues/issue-142",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "傳送訊息到 Android Auto",
+      "summary": "這篇教學示範如何將訊息傳送到 Android Auto 的通知畫面。",
+      "url": "http://ptrprograms.blogspot.hu/2015/02/sending-messages-to-android-auto.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 安全性：健忘的 Keystore",
+      "summary": "你剛搬進新家，拿到一把能開大門的萬用鑰匙。鑰匙只有一把，當然得收好。你實在放心不下，乾脆雇了一名武裝警衛，唯一的任務就是保護鑰匙。他也只受過這項訓練，還有句朗朗上口的口號：「鑰匙要人顧？我天生就幹這行！」",
+      "url": "http://systemdotrun.blogspot.co.uk/2015/02/android-security-forgetful-keystore.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "捲動清單時隱藏或顯示 Toolbar（第 2 篇）",
+      "summary": "系列第 2 篇也是完結篇，示範如何做出 Google+ 的效果：向下捲動清單時隱藏 Toolbar、FAB 和其他檢視畫面，向上捲動時再顯示。本篇進一步讓 Toolbar 的捲動行為與 Google Play 商店一致。",
+      "url": "http://mzgreen.github.io/2015/02/28/How-to-hideshow-Toolbar-when-list-is-scrolling%28part2%29/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 測試漫遊指南",
+      "summary": "Wiebe Elsinga 和 Ali Derbane 介紹 Android 應用程式測試，探索相關工具與框架。這個 Android 開發系列也涵蓋 UI 函式庫、相依性注入函式庫、線框圖與模型圖工具，最後談到應用程式的逆向工程。",
+      "url": "http://www.technotalkative.com/part-10-the-hitchhikers-guide-to-android-testing/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 上的 RxJava 模式",
+      "summary": "學習如何用 rx.Observable 取代 AsyncTask 和 AsyncTaskLoader。",
+      "url": "http://stablekernel.com/blog/replace-asynctask-asynctaskloader-rx-observable-rxjava-android-patterns/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Flow 與 Mortar",
+      "summary": "Matt Compton 示範如何運用 Square 的 Flow 與 Mortar 函式庫，重新思考傳統的 Android 應用程式架構。",
+      "url": "http://www.bignerdranch.com/blog/an-investigation-into-flow-and-mortar/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "一週內收到 5+ 份工作邀約！",
+      "summary": "Android 開發者正搶手。加入 Hired，一週內就能收到 5+ 份工作邀約！你可以先看薪酬，再決定對哪些機會有興趣。零風險，盡享好處。今天就加入 Hired！",
+      "url": "http://hired.com/?utm_source=newsletters&utm_medium=androidweekly&utm_campaign=n-mar1_15-androidweeklyspons&utm_content=indemand",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "2015 會是 Android 應用程式的解除安裝年嗎？",
+      "summary": "只要一行程式碼，AppJolt SDK 就能利用應用程式本身的解除安裝流量，挽回原本會流失的使用者。你還能交叉推廣其他應用程式和遊戲，免費增加安裝量。現已推出免費版，開放所有 Android 開發者使用。",
+      "url": "http://www.appjolt.com/product?utm_source=andweekly&utm_medium=newsletter021415&utm_campaign=winback&utm_content=sponsor",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android/C++ 工程師",
+      "summary": "我們正用 RxJava 和 C++14 開發 Android 版 PSPDFKit。這項專案充滿挑戰，將用於許多應用程式，還有不少工作等著完成。我們的團隊人才濟濟，享受遠端工作的好處。想接受挑戰，歡迎寄履歷給我們。",
+      "url": "https://pspdfkit.com/jobs/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師：打造精美的應用程式！",
+      "summary": "除了寫程式，你也能參與決定產品方向。Raizlabs 正招募 Android 開發者，為新創公司及 Bloomingdale’s、Localytics、RunKeeper、Rue La La、Care.com、HubSpot 等知名品牌打造精美的應用程式。這正是你想做的事嗎？加入我們！",
+      "url": "http://raizlabs.theresumator.com/apply/yuVpSV/Android-Mobile-Developer-Boston.html?source=Android+Weekly",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MPAndroidChart",
+      "summary": "功能豐富的 Android 圖表函式庫，支援折線圖、長條圖、圓餅圖、雷達圖與 K 線圖，也支援縮放、拖曳及動畫。",
+      "url": "https://github.com/PhilJay/MPAndroidChart",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AwesomeValidation",
+      "summary": "Android 表單需要驗證嗎？這個函式庫將繁瑣的驗證工作簡化成三個步驟。",
+      "url": "https://github.com/thyrlian/AwesomeValidation",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "SQLBrite",
+      "summary": "輕量封裝 SQLiteOpenHelper，為 SQL 操作引入反應式串流語意。",
+      "url": "https://github.com/square/sqlbrite",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "TinyTask",
+      "summary": "小巧的任務函式庫。",
+      "url": "https://github.com/inaka/TinyTask",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ArcAnimator",
+      "summary": "ArcAnimator 可協助建立沿弧線移動的轉場動畫。",
+      "url": "https://github.com/asyl/ArcAnimator",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Clockwise",
+      "summary": "Clockwise 是 Android Wear 的錶面框架，能代為處理環境模式、螢幕防烙印等繁瑣細節，也提供 GeometryUtil 套件，內含許多實用的輔助函式。",
+      "url": "https://github.com/ustwo/clockwise",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google 將推出 Android Pay",
+      "summary": "Google 將以新的 API 翻新支付平台，預計於 5 月的 Google I/O 發表。",
+      "url": "http://arstechnica.com/business/2015/02/google-will-launch-android-pay-at-io-in-may/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "3 月 5 日科隆 Android Wear 黑客松",
+      "summary": "Android Wear 黑客松將於 3 月 5 日在科隆舉行，是 4 小時創業黑客松系列活動之一。現場有優秀導師與豐富獎項，免費入場，須事先報名。",
+      "url": "http://hackathon.mobile.cologne",
+      "sponsored": false
+    }
+  ]
+}

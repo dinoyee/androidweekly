@@ -1,0 +1,182 @@
+{
+  "number": 663,
+  "date": "2025-02-23",
+  "href": "/issues/issue-663",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼行動 App 發布需要管理？［線上講座］",
+      "summary": "行動 App 發布的隱形成本很快就會累積，包括浪費的時間、升高的風險和開發者的挫折感。觀看隨選講座，了解發布難在哪裡，以及團隊如何將發布時間縮短 25%，更快、更有把握地推出新功能。",
+      "url": "https://www.runway.team/webinar/why-mobile-releases-need-to-be-managed?utm_source=newsletter&utm_medium=android-weekly&utm_campaign=jan-26-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用扁平架構實作 Jetpack Compose 分頁導覽",
+      "summary": "Anil Kumar Beesetti 提出扁平的 Jetpack Compose 導覽架構，整合有無底部分頁的畫面，讓 URL 對應與返回行為更一致。",
+      "url": "https://www.paleblueapps.com/rockandnull/simplifying-tabbed-navigation-in-jetpack-compose-a-flatter-approach/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose 中製作提示框",
+      "summary": "Viktor Mykhailiv 完整示範如何在 Jetpack Compose 中製作自訂提示框，從疊加暗色背景、計算錨點座標，到依錨點形狀鏤空背景並繪製提示內容。",
+      "url": "https://proandroiddev.com/hints-in-compose-10b6470acc58",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Koin 外掛如何幫你找出 Kotlin App 問題",
+      "summary": "跟著 Arnaud 和 Miguel 在線上技術講座中認識 IntelliJ 與 Android Studio 的新版 Koin 外掛，了解它如何直接在 IDE 中偵測相依性問題、標示 App 的潛在問題，並整合 Kotzilla Console 進行進階除錯與根本原因分析。",
+      "url": "https://content.kotzilla.io/koin-ide-plugin-webinar?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=kotzilla_platform_lead_gen_february_2025&utm_content=webinar_registration",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Gradle 外掛最佳實務",
+      "summary": "Tim Malseed 建議在頂層 build.gradle 集中宣告 Gradle 外掛，讓多模組專案維持設定一致，避免相依性問題。",
+      "url": "https://programminghard.dev/gradle-plugins-best-practices/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 靜態 App 捷徑實作入門",
+      "summary": "Eknath Dhuri 逐步示範如何實作靜態 App 捷徑，讓使用者從 App 圖示直接開啟常用功能，改善使用體驗。",
+      "url": "https://md.eknath.dev/posts/implement-static-app-shortcuts-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "小心 READ_MEDIA_IMAGES：可能連 Alpha 版都無法發布",
+      "summary": "Alejandra Stamato 指出 Android 的 READ_MEDIA_IMAGES 權限可能造成發布問題，並說明為什麼在 manifest 中宣告這項權限，可能會導致 App 無法部署到 Alpha 管道。",
+      "url": "https://medium.com/@astamato/beware-of-read-media-images-not-just-a-feeling-of-rejection-aa1ddacaff5d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Kotlin Guards：用 when 寫出更清楚的程式碼",
+      "summary": "Ioannis Anifantakis 介紹 Kotlin 2.1 的實驗性功能 Kotlin Guards，讓開發者能直接在 when 的各個分支加入額外條件檢查。",
+      "url": "https://proandroiddev.com/kotlin-guards-explained-boost-code-clarity-with-when-statements-in-kotlin-2-1-776ec4c1b84a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "處理 Retrofit 中的權杖到期問題：用 OkHttp 自動更新權杖",
+      "summary": "Dobri Kostadinov 詳細說明如何在 Retrofit 中運用 OkHttp 的 Authenticator 自動更新權杖，處理權杖到期問題。",
+      "url": "https://proandroiddev.com/handling-token-expiration-in-retrofit-automatic-token-refresh-with-okhttp-d5673e4d4c41",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Android 的 TrustedTime API 可靠計時",
+      "summary": "Ignacio Carrión 介紹 TrustedTime API 如何為 Android 開發者提供獨立於裝置設定、可靠且防竄改的時間來源，讓排程與安全性等功能更可靠。",
+      "url": "https://carrion.dev/en/posts/trusted-time-api/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 ViewModel 撰寫單元測試",
+      "summary": "Marcello Galhardo 介紹 Lifecycle 2.9.0-alpha01 的輔助工具 ViewModelScenario，讓開發者更容易測試 onCleared() 與狀態還原，簡化 ViewModel 單元測試。",
+      "url": "https://marcellogalhardo.dev/posts/unit-testing-viewmodels/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "棄用 idling resource 測試函式庫",
+      "summary": "Jake Wharton 宣布棄用兩個用於測試閒置條件的函式庫。他擔心 idling resource 會向測試框架暴露 App 的內部實作，讓測試容易因實作變動而失敗。",
+      "url": "https://jakewharton.com/deprecating-idling-resource-libraries/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我如何用 Jetpack Compose 快速試配色",
+      "summary": "Sina Samaki 分享在 Jetpack Compose 中快速製作配色原型的做法：透過 infix 擴充函式實作深淺色選擇器，再用 Android Studio 的預覽功能快速調整。",
+      "url": "https://www.sinasamaki.com/how-i-prototype-with-colors-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名讀者推廣你的 Android 開發課程",
+      "summary": "我們每週透過電子報和社群媒體觸及全球超過 80k 名 Android 開發者。來這裡刊登你的 Android 開發課程廣告！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "LuckyWheelViewCompose",
+      "summary": "用 Kotlin 與 Jetpack Compose 開發的輕量級幸運轉盤元件，可自訂顏色、文字、圖示、箭頭、動畫與旋轉效果，也能新增項目，輕鬆整合到 App 中。",
+      "url": "https://github.com/caneryilmaz52/LuckyWheelViewCompose",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "OpenAI 與 DeepSeek，誰更懂 Kotlin？",
+      "summary": "Vera Kudrevskaia 評估 AI 模型的 Kotlin 能力，發現 DeepSeek-R1 在理解與產生 Kotlin 程式碼方面，優於 OpenAI 的最新模型，包括 o1 和 o3-mini。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/02/openai-vs-deepseek-which-ai-understands-kotlin-better/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "請求位置權限並顯示使用者目前的位置",
+      "summary": "Daniel Atitienei 示範如何向使用者請求位置權限，並取得他們目前的位置。",
+      "url": "https://www.youtube.com/watch?v=42WGGS2EDZQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "攻擊者逆向工程 Android App 的 3 種方式",
+      "summary": "Philipp Lackner 深入探討 Android 逆向工程的不同做法，說明攻擊者可能如何取得 App 內的機密資訊，以及開發者如何防範。",
+      "url": "https://www.youtube.com/watch?v=DZHn17qg5_Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "資料導向程式設計",
+      "summary": "深入認識資料導向程式設計（DOP）這種程式設計典範，了解為何以資料為核心能簡化程式碼。",
+      "url": "https://fragmentedpodcast.com/episodes/255/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "測試替身有哪些種類？",
+      "summary": "Jov Mit 說明各種測試替身的差異。",
+      "url": "https://www.youtube.com/watch?v=ndv-Zuphr6I",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "社群票選結果出爐，Android Studio 勝出 🏆",
+      "summary": "社群做出了選擇：Android Studio 勝出，Fleet 落敗。",
+      "url": "https://www.youtube.com/watch?v=l9gGKSuT98A",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose for TV：Jetpack Compose 技巧",
+      "summary": "Compose for TV 是打造 Android TV 使用者介面的現代化方式。",
+      "url": "https://www.youtube.com/watch?v=ruJj-wXE3aE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "打造 KMP 函式庫：RevenueCat 的故事",
+      "summary": "Sebastian 和 Márton 與 Jay Shortway 討論如何打造 KMP 函式庫。Jay 是 RevenueCat 應用程式內購 Kotlin Multiplatform SDK 的作者。",
+      "url": "https://www.youtube.com/watch?v=zWNAjU-UpSY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Multiplatform RSS 解析器：除錯大作戰",
+      "summary": "本集 Code With The Italians 邀請特別來賓 Marco Gomiero，一起探索 RSS 訂閱來源與環境變數的種種狀況。",
+      "url": "https://www.youtube.com/watch?v=JD3W3d-uIs8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Gradle Build Tool 8.12.1 新功能與團隊示範",
+      "summary": "介紹 Gradle Build Tool 8.12.x 的新功能。",
+      "url": "https://www.youtube.com/watch?v=eAfhNePv664",
+      "sponsored": false
+    }
+  ]
+}

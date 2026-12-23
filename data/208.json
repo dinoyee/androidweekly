@@ -1,0 +1,182 @@
+{
+  "number": 208,
+  "date": "2016-06-05",
+  "href": "/issues/issue-208",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "精簡資源檔，縮小 APK",
+      "summary": "Novoda 團隊分享縮小 APK 的技巧，改善使用者的安裝體驗。",
+      "url": "https://www.novoda.com/blog/leaner-apks-with-custom-asset-minification/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android App 發生記憶體洩漏的八種方式",
+      "summary": "Java 程式也可能因邏輯問題而發生記憶體洩漏，讓 Android App 浪費記憶體，最終因記憶體不足（OOM）而當機。",
+      "url": "http://blog.nimbledroid.com/2016/05/23/memory-leaks.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Dart & Henson 改善 Android Intent",
+      "summary": "Daniel Molinero Reguera 介紹 Dart & Henson。這套函式庫能產生導覽層，讓 Activity 與 Service 之間的導覽更簡單、快速且可靠。",
+      "url": "https://medium.com/groupon-eng/better-android-intents-with-dart-henson-1ca91793944b#.7c55qxt5g",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 ConstraintLayout 成熟了嗎？",
+      "summary": "ConstraintLayout 仍處於 alpha 階段，也還有一些問題。Tamás Agócs 示範它的實用之處，包括加快 UI 開發、產生效率更高的版面配置。",
+      "url": "http://leaks.wanari.com/2016/05/31/constraintlayout-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我最喜歡的幾個 Kotlin 功能",
+      "summary": "Basecamp 的 Android 團隊最近達成一項重要里程碑：Basecamp 3 Android App 的程式碼已有超過 25% 使用 Kotlin。團隊分享了幾個特別喜歡的功能。",
+      "url": "https://m.signalvnoise.com/some-of-my-favorite-kotlin-features-that-we-use-a-lot-in-basecamp-5ac9d6cea95#.1j516x7j9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 RxAndroid 第 9 篇",
+      "summary": "Roberto Orgiu 探討另一種保留執行中 Observable 的方式。",
+      "url": "https://medium.com/crunching-rxandroid/crunching-rxandroid-part-9-37cfc28e2249#.usr05oeiz",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "留意 Android N 的拖放操作",
+      "summary": "Android 自 3.0 起就支援單一視窗內的拖放操作。現在有了多視窗支援，使用者可以跨 App 拖放，這正是開發時要留意的地方。",
+      "url": "https://commonsware.com/blog/2016/06/01/be-careful-drag-drop-android-n.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "RxUi：以反應式方式與 Android View 層溝通",
+      "summary": "現在許多 Android App 使用 RxJava 控制商業邏輯的執行流程。要是再進一步，把它用在包括 View 層在內的所有地方呢？",
+      "url": "http://artemzin.com/blog/rxui-talking-to-android-view-layer-in-a-reactive-way/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "另一種套用字型的方式",
+      "summary": "Android 開發者大概都遇過需要更換版面配置中元素字型的情況。András Németh 分享一個實用技巧，並附上 GitHub 範例。",
+      "url": "https://medium.com/@HackDdroid/yet-another-way-for-applying-fonts-and-more-350d45accf10#.u7snoefga",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "輕鬆為行動 App 導入持續整合",
+      "summary": "想提升 Android 開發效率？Greenhouse 是雲端持續整合服務，每次提交程式碼都會自動建置、測試與分發 App，無須繁複設定。我們幫你打造品質更好的 App，更快交到使用者手中。",
+      "url": "http://greenhouseci.com/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "找工作最輕鬆的方式",
+      "summary": "在 Hired 填妥個人資料，就能立即向平台上的 3,500+ 家公司應徵，等企業主動提供工作邀約，一開始就列明薪資與股權。今天就試試。",
+      "url": "https://hired.com/?utm_source=newsletter&utm_medium=androidweekly&utm_term=cat-tech-android&utm_campaign=q2-16&utm_location=us&utm_content=easiest",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Photo Editor SDK",
+      "summary": "為你的 App 或服務加入相片編輯器。編輯器可全面客製化，並提供 Android、iOS 與 HTML5 SDK。",
+      "url": "http://photoeditorsdk.com",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "使用者操作錯誤",
+      "summary": "無論在 App 裡或生活中，都難免出錯。不論原因為何，錯誤本身和處理方式都可能大幅影響使用者體驗。",
+      "url": "https://uxplanet.org/mobile-ux-design-user-errors-1ad1f5d664f9#.3djawg55c",
+      "sponsored": false
+    },
+    {
+      "section": "Design",
+      "title": "向使用者請求權限的合適方式",
+      "summary": "第一次互動往往左右使用者對 App 的整體印象。剛開啟新 App 時，使用者最不想看到的就是接連跳出的權限請求。",
+      "url": "https://uxplanet.org/mobile-ux-design-the-right-ways-to-ask-users-for-permissions-6cdd9ab25c27#.wudy6ccbk",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發工程師",
+      "summary": "我們運用即時技術開發新一代行銷自動化系統，以具備容錯能力的分散式架構處理大量資料。你將主責 360dialog SDK，開發對行動 App 開發者有價值的新功能。",
+      "url": "http://www.360dialog.com/jobs/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "巴黎資深 Android 接案工程師（須到場工作）",
+      "summary": "Kudoz 正在尋找資深 Android 開發者，為求職 App 打造 V2。你將在年輕有趣的新創團隊從零開發，無須處理舊程式碼。工作地點在法國巴黎，首次合約至少 2 個月，希望能儘快開始，報酬具競爭力。",
+      "url": "http://developers.getkudoz.com/join_us/#senior-android-developer-freelance-paris-france",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師：一起打造 SDK",
+      "summary": "PSPDFKit 重視軟體品質，Google Play 上許多排名前列的 App 都採用我們的框架。如果你熟悉 Android 開發、Java 與 Kotlin，也不怕挑戰 JNI 和 Modern C++，歡迎加入，一起探索 Android 裝置還能做到什麼！",
+      "url": "https://pspdfkit.com/jobs/#section_android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rxjava-mvp-giphy",
+      "summary": "這個範例展示 RxJava、Model View Presenter，以及 AutoValue、Retrofit、Moshi、ButterKnife 等熱門 Android 開發函式庫。單元測試涵蓋所有商業邏輯，UI 則以 Robolectric 測試驗證。",
+      "url": "https://github.com/emmaguy/rxjava-mvp-giphy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Auto-value-redacted",
+      "summary": "Google AutoValue 的擴充套件，讓 toString() 省略標記為 @Redacted 的欄位值。",
+      "url": "https://github.com/square/auto-value-redacted",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "BlurView",
+      "summary": "為 Android 下層的 View 套用動態模糊效果，內含函式庫與小型範例專案。",
+      "url": "https://github.com/Dimezis/BlurView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Blade",
+      "summary": "這套 Android 函式庫根據註解產生樣板程式碼，讓你專注在真正重要的功能。所有程式碼都在編譯時期產生，可完整追溯，無須使用反射。函式庫也拆分成多個小模組。",
+      "url": "https://github.com/FrantisekGazo/Blade",
+      "sponsored": false
+    },
+    {
+      "section": "Tools",
+      "title": "Vectalign",
+      "summary": "使用 VectorDrawables 製作複雜變形動畫的工具，能讓任意兩張 SVG 圖片互相變形。",
+      "url": "https://github.com/bonnyfone/vectalign#vectalign----",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google IO 2016（第 2 集）",
+      "summary": "Google IO 特別節目第 2 集繼續請教當今頂尖的 Android 開發者，從幾個簡單的問題聊起。",
+      "url": "http://fragmentedpodcast.com/episodes/43/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2016 主題演講",
+      "summary": "Chris Lacy 與 Koushik Dutta 解析 Home、Allo、Duo、Daydream 等重大發表，也討論 Google 在 AI 的進展、Android Wear 2.0 的發布，以及 Android Instant Apps 等消息。",
+      "url": "http://theblerg.net/podcast/25",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 測試模式 #3：AdapterView 與 Espresso",
+      "summary": "學習如何用 onData() 在 AdapterView 的資料來源 Adapter 中尋找資料，輕鬆讓目標列顯示在畫面上。",
+      "url": "https://www.youtube.com/watch?v=zi7v47kYKrk&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

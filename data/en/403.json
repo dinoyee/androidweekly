@@ -1,0 +1,238 @@
+{
+  "number": 403,
+  "date": "2020-03-01",
+  "href": "/issues/issue-403",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding \"getCameraIds\"",
+      "summary": "In this post Josias Sena will explain some caveats when your app needs to be able to switch between front and back cameras.",
+      "url": "https://josiassena.com/understanding-getcameraid/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "PathSense Android Geofence, 6x Faster Than Google",
+      "summary": "PathSense Geofence for Android is 6x faster and 6x more accurate than Google Play Services geofencing, and will reliably wake your app from the background. It is optimized for Android O, P, and Q. Get the SDK and try it for FREE in your own app today!",
+      "url": "https://www.pathsense.com/android-geofence.html?utm_source=androidweekly&utm_medium=email&utm_content=android_geofence",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "OkHttp Interceptor - Making the most of it",
+      "summary": "In this article Amit Shekhar will teach you everything that you can do with OkHttp interceptors. Even if you're familiar with interceptors already you should check out his real use-cases section - there are some gems inside.",
+      "url": "https://blog.mindorks.com/okhttp-interceptor-making-the-most-of-it",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Odyssey - Online Conference on Test Automation",
+      "summary": "You don’t want to miss these great speakers at Odyssey 2020! Register today to join us on March 19-20, 2020 for this free online conference focusing on all things test automation.",
+      "url": "https://hubs.ly/H0n8SMS0",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Multiple resource folders in Android",
+      "summary": "In this post Bevan Steele explains how to leverage multiple resource folders to unclutter you default resource folder.",
+      "url": "https://www.rockandnull.com/multiple-resource-folders/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "See How Verizon Achieved 99.9% Crash-Free Sessions",
+      "summary": "Because of Instabug, Verizon is now 99.9% crash free on Android. The app became very stable and quite robust because the team was able to track, measure, and manage crash data. If you're building or managing an app, see more for yourself",
+      "url": "https://instabug.com/customers/verizon?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q120-feb",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Local development and testing with on-demand modules",
+      "summary": "Wojtek Kaliciński has addressed some of the feedback he got from developers who were using dynamic feature modules in their apps, making it much easier to test the modules.",
+      "url": "https://medium.com/androiddevelopers/local-development-and-testing-with-fakesplitinstallmanager-57083e1840a4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Showing the Android Keyboard Reliably",
+      "summary": "Helios Alonso shares a method for showing the soft keyboard reliably with the least amount of side-effects.",
+      "url": "https://developer.squareup.com/blog/showing-the-android-keyboard-reliably/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Custom Lint Check",
+      "summary": "Back in November 2019, Mark Allison wrote about an issue that can cause problems when serializing Kotlin objects. Here he demonstrates writing a custom Lint check for the issue.",
+      "url": "https://blog.stylingandroid.com/custom-lint-check/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Think before using BuildConfig.DEBUG",
+      "summary": "Facundo Rodríguez Arceri thinks we should consider all options before writing code that depends on the BuildConfig.DEBUG constant. Here he shares a couple of good alternatives.",
+      "url": "https://proandroiddev.com/think-before-using-buildconfig-debug-f2e279da7bad",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Styling: Themes Overlay",
+      "summary": "Nick Butcher focuses on actually using themes, how they are applied to your app and the implications for how you build them.",
+      "url": "https://medium.com/androiddevelopers/android-styling-themes-overlay-1ffd57745207",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Data Encryption on Android with Jetpack Security",
+      "summary": "Jon Markoff demonstrates how the Jetpack Security (JetSec) crypto library provides abstractions for encrypting Files and SharedPreferences objects",
+      "url": "https://medium.com/androiddevelopers/data-encryption-on-android-with-jetpack-security-e4cb0b2d2a9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewBinding in Fragments: the clean & easy way",
+      "summary": "To clean up our code ViewBinding code, Frank created a ViewBindingHolder class that takes care of the binding’s lifecycle and supplies some helper methods that keep the code in our fragments safe and short.",
+      "url": "https://android.jlelse.eu/viewbinding-in-fragments-the-clean-easy-way-2f0ce68aee22",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Becoming a Google Dev Expert (GDE) in Android",
+      "summary": "Are you passionate about community work and giving back? If yes, Wajahat Karim describes the steps to take to become a GDE for Android.",
+      "url": "https://wajahatkarim.com/2020/02/gde/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Token-Based Authentication with Retrofit",
+      "summary": "In this blog post, Vincent Tirgei shows a clean way to append the logged-in user’s OAuth2 token to a Retrofit API requests once the user has logged in.",
+      "url": "https://android.jlelse.eu/token-authorization-with-retrofit-android-oauth-2-0-747995c79720",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Simple one-liner ViewBinding in Fragments and Activities with Kotlin",
+      "summary": "With the power of Kotlin delegates and Jetpack Lifecycle components, Gabor Varadi shows how to ViewBinding into a single-line code change.",
+      "url": "https://medium.com/@Zhuinden/simple-one-liner-viewbinding-in-fragments-and-activities-with-kotlin-961430c6c07c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using AndroidX Snapshot Builds",
+      "summary": "AndroidX libraries can release once every two weeks. Rahul Ravikumar shows how to use these snapshot builds in your own development code.",
+      "url": "http://rahulrav.com/blog/using_snapshot_builds.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Say no to BaseActivity and BaseFragment",
+      "summary": "In this article by Josef Raska you'll learn how to avoid the God class and write cleaner code.",
+      "url": "https://proandroiddev.com/say-no-to-baseactivity-and-basefragment-83b156ed8998",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Think before using BuildConfig.DEBUG",
+      "summary": "Nice real world insight by Facundo Rodríguez Arceri about replacing BuildConfig.DEBUG with flavors.",
+      "url": "https://medium.com/@facundomr/think-before-using-buildconfig-debug-f2e279da7bad",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Composition over inheritance (and Kotlin)",
+      "summary": "Nice reminder that in OOP composition is more powerful than inheritance. When? When you need to refactor! In this post by Bevan Steele you'll learn how to do it right in Kotlin.",
+      "url": "https://www.rockandnull.com/composition-over-inheridance/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "heroicons",
+      "summary": "A set of free MIT-licensed high-quality SVG icons for UI development.",
+      "url": "https://github.com/refactoringui/heroicons/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software Engineer",
+      "summary": "SCRUFF & Jack'd, two of the largest gay social dating apps on Android with more than 20M members worldwide, are looking for experienced Android developers to work on the next generation of their app.",
+      "url": "https://www.scruff.com/en/careers/ase",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Engineer (Java/Kotlin)",
+      "summary": "We're looking for an Android Engineer (Java/Kotlin) in Berlin who will join our international tech team as soon as possible in creating one of the fastest growing companies in the heating market.",
+      "url": "https://www.thermondo.de/unternehmen/jobs/berlin-zentrale/position/105585/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "unearthed",
+      "summary": "A library for Android that notifies you when your app was restored after a process death.",
+      "url": "https://github.com/hannesstruss/unearthed",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DisneyMotions",
+      "summary": "A Disney app using transformation motions based on MVVM (ViewModel, Coroutines, LiveData, Room, Repository, Koin) architecture.",
+      "url": "https://github.com/GettEngineering/Prism.git",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 4.1 Canary 1 available",
+      "summary": "Android Studio 4.1 Canary 1 is now available in the Canary and Dev channels.",
+      "url": "https://androidstudio.googleblog.com/2020/02/android-studio-41-canary-1-available.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 4.0 Beta 1 available",
+      "summary": "Android Studio 4.0 Beta 1 is now available in the Beta channel",
+      "url": "https://androidstudio.googleblog.com/2020/02/android-studio-40-beta-1-available.html?m=1",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio 3.6",
+      "summary": "Google announced the stable release of Android Studio 3.6 with a targeted set of features addressing quality in primarily code editing and debugging use cases.",
+      "url": "https://android-developers.googleblog.com/2020/02/android-studio-36.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Vector Assets",
+      "summary": "Nick Butcher, from the Google Developer Relations team, explains the importance of vector assets and how they can make your apps better and smaller. Find out more on Android’s vector formats, their capabilities, how to create them and how to use them in your apps.",
+      "url": "https://www.youtube.com/watch?v=fgbl34me3kk&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Sealed classes - Kotlin Vocabulary",
+      "summary": "Learn what sealed classes are, how to use them and how to leverage their auto-complete power in the IDE. Then, take a look under the hood at how sealed classes are implemented in the decompiled java code.",
+      "url": "https://www.youtube.com/watch?v=OyIRuxjBORY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "What's new in Android Studio 3.6",
+      "summary": "Android Studio 3.6 release introduces a split code/design editor view, ViewBinding, Apply Changes improvements, NDK updates, an upgrade to the emulator location component, enhancements to the Android Studio UI, and much more.",
+      "url": "https://www.youtube.com/watch?v=h7dCm2lQLOg&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Technical Writing",
+      "summary": "This collection of courses and learning resources aims to improve your technical documentation. Learn how to plan and author technical documents.",
+      "url": "https://developers.google.com/tech-writing",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "number": 447,
+  "date": "2021-01-03",
+  "href": "/issues/issue-447",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的 RecyclerView",
+      "summary": "Magda Miu 全面介紹 RecyclerView。",
+      "url": "https://magdamiu.com/2020/12/29/recyclerview-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為導入 Jetpack Compose 做好準備",
+      "summary": "Joe Birch 分享多種做法，幫助開發者為應用程式導入 Jetpack Compose 做好準備。",
+      "url": "https://compose.academy/blog/getting_our_apps_ready_for_jetpack_compose",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "檔案、樣板程式碼與可測試性",
+      "summary": "Jesse Wilson 正在開發 Okio 的多平台檔案系統 API，並分享過程中的一些考量。",
+      "url": "https://publicobject.com/2020/12/29/files-boilerplate-testability/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "固定週期的版本發布",
+      "summary": "持續交付是許多業界團隊的常規做法，為什麼行動應用程式仍需要不同的方式？Jamie McDonald 解說行動應用程式的固定週期發布模式。",
+      "url": "https://jdam.cd/release-trains/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為狀態管理重構程式碼",
+      "summary": "如果應用程式在開發之初沒有考慮狀態管理，該如何提供出色的使用者體驗？Rebecca Stockbridge 分享幾項因應策略。",
+      "url": "https://www.rstockbridge.dev/2020-12-30-state-management/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Epoxy 在 RecyclerView 中建構複雜畫面",
+      "summary": "Eric Ampire 逐步示範如何使用 Epoxy 函式庫，簡化顯示複雜清單的工作。",
+      "url": "https://proandroiddev.com/building-complex-screens-in-a-recyclerview-with-epoxy-97845e51f4da",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 樂趣多",
+      "summary": "Michael Spitsin 分享使用某些 Kotlin 功能時容易踩到的幾個陷阱。",
+      "url": "https://proandroiddev.com/tonnes-of-fun-with-kotlin-d1b9ed6f5907",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "開始使用 ExtendedFloatingActionButton 的實用技巧",
+      "summary": "Viktoriia.io 介紹在專案中加入 Extended FAB 所需的基本知識與使用技巧。",
+      "url": "https://proandroiddev.com/android-extendedfloatingactionbutton-quick-tips-to-start-using-it-today-29cfd4c28f43",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 依賴注入框架 Hilt 極簡指南",
+      "summary": "Hilt 以 Dagger 為基礎，保有執行速度與編譯期安全性，也讓依賴注入更快上手。Bevan Steele 透過簡短指南示範用法。",
+      "url": "https://www.rockandnull.com/android-hilt-tutorial",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 烹調好程式碼（第 2 部分）",
+      "summary": "Shreyas Patil 延續系列文章，分享更多進階食譜，教你用 Kotlin 寫出好程式碼。",
+      "url": "https://medium.com/scalereal/cooking-tasty-code-in-kotlin-part-2-354b7635bf09",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines 的 Job 階層結構",
+      "summary": "Mohit Sarveiya 以範例探討如何建立 Kotlin Coroutine 的 Job 階層、階層如何影響取消行為，以及 Supervisor Job 的用法。",
+      "url": "https://codingwithmohit.com/coroutines/coroutines-job-structure/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 還可以怎麼命名？",
+      "summary": "Jake Wharton 主張為通用的 Compose 編譯器與執行環境，以及大家更熟悉的 Compose UI，取更合適的名稱。",
+      "url": "https://jakewharton.com/a-jetpack-compose-by-any-other-name/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的網路實務（第 5 部分）",
+      "summary": "在系列最終篇中，Dinorah Tovar 討論模擬與測試，以及如何處理與 HttpClient 整合時的具體細節。",
+      "url": "https://medium.com/knowing-android/practical-network-for-android-developers-part-5-103867e3c76",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MotionLayout-Playground",
+      "summary": "一組 UI 範例，展示 Motion Layout 和 Constraint Layout 2.0/2.1 的功能。",
+      "url": "https://github.com/saurabharora90/MotionLayout-Playground",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Swec",
+      "summary": "以 Epoxy 的 Typed2EpoxyController 為基礎建構的 Adapter 類別，可額外處理多種狀態。",
+      "url": "https://github.com/premacck/Swec",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Cabret-Log",
+      "summary": "這款 Kotlin 函式庫讓 Kotlin Multiplatform 專案能透過註解觸發方法呼叫紀錄。",
+      "url": "https://github.com/Foso/Cabret-Log",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Context 簡明指南",
+      "summary": "Vlad Sonkin 在影片中簡單介紹 Android Context 的概念與正確用法。",
+      "url": "https://www.youtube.com/watch?v=1bP49FvKF54&t=33s",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "程式設計部落格寫作靈感",
+      "summary": "本週節目中，Nate Ebel 分享 8 個程式設計文章的點子與主題，讓你下次想寫技術文章時，不必對著空白頁苦思。",
+      "url": "https://www.youtube.com/watch?v=JQrpSHgN0wM",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "一起摺出 Android 標誌",
+      "summary": "拿張紙，跟著我們一起摺出 Android 標誌。",
+      "url": "https://www.youtube.com/watch?v=KRSmeyDfQ4U&feature=emb_title",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 探索 Android UI 的未來",
+      "summary": "Gurupreet Singh 探討 Jetpack Compose 將如何影響 Android UI 的未來。",
+      "url": "https://www.youtube.com/watch?v=2RdSAn22tKI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "打造記帳應用程式（UI 設計）",
+      "summary": "本系列教學帶你使用現代 Android 架構元件，從零開始開發記帳應用程式。",
+      "url": "https://www.youtube.com/watch?v=Q4cC1a2zsAo&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "由內而外的 TDD：搜尋功能（第 5 部分）",
+      "summary": "Jovche Mitrejchevski 延續他的測試驅動開發系列演講。",
+      "url": "https://www.youtube.com/watch?v=3ZkA-yP4e34&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Jetpack Compose 實作伺服器驅動的 UI",
+      "summary": "Joe Birch 討論如何搭配 Jetpack Compose 使用伺服器驅動的 UI。",
+      "url": "https://www.youtube.com/watch?v=rE9ZE0DzLFs",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "2020 年 Android 開發的 8 大亮點",
+      "summary": "Vlad Sonkin 回顧 2020 年 Android 開發領域的大小事，整理出 8 大重點。",
+      "url": "https://vladsonkin.com/8-best-things-for-android-development-in-2020/?utm_source=feedly&utm_medium=rss&utm_campaign=8-best-things-for-android-development-in-2020",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "2020 年度回顧",
+      "summary": "Dan Lew 回顧這一年。",
+      "url": "https://blog.danlew.net/2020/12/31/year-in-review-2020/",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "我的 2020 年自我回顧",
+      "summary": "Raul Hernandez Lopez 回顧自己過去一年的經歷。",
+      "url": "https://raul-h82.medium.com/my-2020-year-self-review-4a8705d9a728",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "2020 年回顧",
+      "summary": "Márton Braun 從個人角度，漫談這一年發生的事。",
+      "url": "https://zsmb.co/wrap-up-2020/",
+      "sponsored": false
+    }
+  ]
+}

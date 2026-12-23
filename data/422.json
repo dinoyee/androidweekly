@@ -1,0 +1,182 @@
+{
+  "number": 422,
+  "date": "2020-07-12",
+  "href": "/issues/issue-422",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tick Tock：Desugaring 與時區",
+      "summary": "Zac Sweers 介紹 TickTock，這個函式庫能將最新的時區資料庫隨 App 一起發佈，省去等待 OEM 更新的時間。",
+      "url": "https://www.zacsweers.dev/ticktock-desugaring-timezones/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 權限制度的分化",
+      "summary": "Timothy Asiimwe 說明逐漸成形的雙軌 App 權限制度，如何限制非洲開發者。",
+      "url": "https://medium.com/nala-money/the-bifurcation-of-android-6fa1cced074d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 @PreviewParameter 在 Compose 預覽中帶入範例資料",
+      "summary": "Jetpack Compose 是 Google 新推出的 Android UI 工具組。Jossi Wolf 示範如何在 Android Studio 中善用 Compose 畫面預覽。",
+      "url": "https://medium.com/@jossiwolf/sample-data-in-compose-previews-bec32b62370f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "更快測試、監控及偵錯 Android App",
+      "summary": "單一 SDK 整合當機回報、錯誤回報及可自訂的 App 內問卷。找出造成當機的那行程式碼，搭配環境資訊、網路記錄、重現步驟及工作階段效能分析工具，快速修正嚴重當機問題。整合只需一分鐘，立即開始！",
+      "url": "https://instabug.com/sdk?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q320-july",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "WebP：Android App 的首選圖片格式",
+      "summary": "WebP 是 Google 開發的圖片格式，著重最佳化與畫質。Seanghay 示範如何在 Android 上使用 WebP。",
+      "url": "https://proandroiddev.com/webp-a-preferred-image-format-for-android-apps-251a0ab1aa70",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Actions Builder 與 Dialogflow 支援哪些功能？",
+      "summary": "Denis Valášek 製作了功能比較試算表，逐項列出新推出的 Actions Builder 與較成熟的 Dialogflow 各自支援的功能。",
+      "url": "https://dev.to/denisvalasek/actions-builder-vs-dialogflow-feature-availability-4pho",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ViewModel 的單元測試之旅",
+      "summary": "Alfredo Cerezo Luna 探討如何為 Jetpack ViewModel 撰寫單元測試。",
+      "url": "https://medium.com/android-microsoft/testing-viewmodels-the-journey-c6d7747b316b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Singleton 不只是一種設計模式",
+      "summary": "Vasiliy Zukanov 說明「singleton」的三種含義，以及這些概念之間的關聯與差異。",
+      "url": "https://www.techyourchance.com/singleton/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AnimatedIcons：愛心",
+      "summary": "Mark Allison 示範如何讓愛心圖示以動畫在實心與空心之間切換。",
+      "url": "https://blog.stylingandroid.com/animatedicons-heart/?utm_source=feedly&utm_medium=rss&utm_campaign=animatedicons-heart",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "笑一個，CameraX 來了！入門篇",
+      "summary": "Magda Miu 展開新系列，介紹 CameraX API 的用法。",
+      "url": "https://magdamiu.com/2020/07/06/smile-its-camerax-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MPAndroidChart 製作簡易迷你折線圖",
+      "summary": "Bevan Steele 探討如何用 MPAndroidChart 製作簡易的迷你折線圖。",
+      "url": "https://www.rockandnull.com/mpandroidchart-line-chart-example/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Hilt：在元件階層中新增元件",
+      "summary": "Hilt 不允許在既有元件階層中間插入元件。Manuel Vivo 示範如何以 Hilt 元件為父元件建立自訂元件，並透過進入點存取其作用域內的型別。",
+      "url": "https://medium.com/androiddevelopers/hilt-adding-components-to-the-hierarchy-96f207d6d92d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 製作 FAB 爆開轉場",
+      "summary": "Joe Birch 示範如何在 Jetpack Compose 中實作 Material 風格的 FAB 動畫。",
+      "url": "http://joebirch.co/android/building-an-exploding-fab-transition-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "當接收者位於作用域內",
+      "summary": "程式碼的可讀性比精簡更重要。Roman Elizarov 說明開發時使用 Kotlin 功能，如何落實這項原則。",
+      "url": "https://medium.com/@elizarov/with-the-receiver-in-scope-7b52bdcca6e9",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者",
+      "summary": "MYPINPAD 是全球個人身分驗證領導廠商，為日常使用的智慧型手機和平板提供支付解決方案的身分驗證服務。我們正在招募樂於接受技術挑戰、把握學習機會的資深 Android 開發者。",
+      "url": "https://mypinpad.com/job/senior-android-developer/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 工程師",
+      "summary": "onX 正在招募熱愛 Kotlin 與戶外活動的 Android 工程師。如果你熱衷於撰寫優質軟體、喜愛戶外活動、支持保障大眾進入公共土地的權利，也想稱霸越野行動 GPS 市場，歡迎立即應徵！",
+      "url": "https://onxmaps.bamboohr.com/jobs/view.php?id=196",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "unearthed",
+      "summary": "當 App 在程序終止後恢復時，這個 Android 函式庫會通知你。",
+      "url": "https://github.com/hannesstruss/unearthed",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ticktock",
+      "summary": "適用於 JVM 與 Android 的時區資料管理函式庫，專為 Java 8+ 的 java.time API 設計。",
+      "url": "https://github.com/ZacSweers/ticktock",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "11 Weeks of Android：Android 11 相容性",
+      "summary": "本文是 #11WeeksOfAndroid 每週系列文章之一，整理 Google 本週聚焦的 Android 11 相容性重點。",
+      "url": "https://android-developers.googleblog.com/2020/07/11-weeks-of-android-compatibility.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.4-M3 發佈：標準函式庫更新",
+      "summary": "Kotlin 1.4-M3 已發佈，距離候選版本又近一步。本文詳列最新變更。",
+      "url": "https://blog.jetbrains.com/kotlin/2020/07/kotlin-1-4-m3-is-out-standard-library-changes/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "在 Android 常見情境中使用協程",
+      "summary": "Google 在 Kotlin Coroutines 學習路徑中新增了一個 Codelab。",
+      "url": "https://developer.android.com/courses/pathways/android-coroutines",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "TensorFlow 2 遇上 Object Detection API",
+      "summary": "Google 宣布 TF Object Detection API（OD API）正式支援 TensorFlow 2。",
+      "url": "https://blog.tensorflow.org/2020/07/tensorflow-2-meets-object-detection-api.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "加快 Android 更新速度",
+      "summary": "過去幾年，Google 陸續推出新功能，讓 Android 裝置能更一致、更迅速、更有效率地取得更新。本文回顧成果，並展望 Android 11 的後續發展。",
+      "url": "https://android-developers.googleblog.com/2020/07/accelerating-android-updates.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 11 Beta 2 已推出",
+      "summary": "Android 11 Beta 2 達成開發者關注的 Platform Stability 里程碑，並納入最新的最佳化與錯誤修正。",
+      "url": "https://developer.android.com/preview/release-notes#beta2",
+      "sponsored": false
+    }
+  ]
+}

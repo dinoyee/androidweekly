@@ -1,0 +1,189 @@
+{
+  "number": 538,
+  "date": "2022-10-02",
+  "href": "/issues/issue-538",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "自訂文字背景形狀",
+      "summary": "Nikita Afonasov 以 Android Views 和 Jetpack Compose 為例，示範如何在 Android 應用程式中自訂文字背景的形狀。",
+      "url": "https://exyte.com/blog/androidview-jetpack-compose-tutorial",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "11 月 10 日 Mobile DevOps Summit：發揮應用程式的影響力",
+      "summary": "Bitrise 主辦的 Mobile DevOps Summit 2022 是一場為期一天的線上研討會，匯集超過 2500 位行動開發從業者與全球企業領袖，探討行動開發團隊特有的挑戰。加入討論，聽聽業界領袖與專家如何協作、建置、測試、發布及監控行動應用程式。",
+      "url": "https://www.mobiledevops.io/summit?utm_source=sponsorship_androidweekly&utm_medium=cpc&utm_campaign=mobile-devops-summit-2022",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Play Console：發布應用程式",
+      "summary": "Bevan Steele 將在這個系列中介紹 Google Play Console 幾項特別有意思的功能。",
+      "url": "https://www.rockandnull.com/google-play-console-publish/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Baseline Profiles",
+      "summary": "Ben Weiss 指出，要讓應用程式的啟動與執行速度提升約 30%，採用 Baseline Profiles 可能是最快的方法。Google 已更新指南，協助開發者上手。",
+      "url": "https://developer.android.com/topic/performance/baselineprofiles/overview",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何將安全防護融入開發生命週期",
+      "summary": "部署後才發現漏洞，修補成本會高出許多。這種事後補救的做法可能造成財務損失、商譽受損、資料遺失及智慧財產遭竊。了解如何將安全防護融入整個開發生命週期，同時維持團隊的開發速度。",
+      "url": "https://www.guardsquare.com/incorporating-mobile-app-security-into-the-development-lifecycle-without-friction?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=demand",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Kotlin Multiplatform 專案中統一 Swift 與 Kotlin 的 ViewModel 寫法",
+      "summary": "John O'Reilly 比較 iOS 與 Android 的部分 ViewModel 程式碼，示範 Swift 和 Kotlin 如何採用一致的結構化並行做法。",
+      "url": "https://johnoreilly.dev/posts/swift-kotlin-viewmodel-kmm-comparison/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓更多程式碼得以共用的祕訣",
+      "summary": "Derek Lee 逐步說明如何找出並隔離應用程式中相依於特定平台的程式碼，讓 iOS 與 Android 能共用更多程式碼。",
+      "url": "https://artandscienceofcoding.com/science/kmm-maximizing-shared-code/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Crashlytics、檔案記錄與 Timber 收集正式環境的實用日誌",
+      "summary": "Hardik P 示範如何使用 Timber 記錄系統，將日誌同時寫入 Firebase Crashlytics 與本機檔案。",
+      "url": "https://blog.canopas.com/collect-useful-logs-in-production-using-crashlytics-file-logging-and-timber-f4b38f3f0de3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android Go 最佳化，第 2 部分",
+      "summary": "Niharika Arora 討論為 Android Go 開發應用程式時應留意的關鍵指標。",
+      "url": "https://android-developers.googleblog.com/2022/09/optimize-for-android-go-lessons-from-google-apps-part-2.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 工具組",
+      "summary": "Chris Arriola 延續入門系列，介紹 Compose 內建的 UI 元件工具組，以及如何用它打造豐富的介面與互動。",
+      "url": "https://medium.com/androiddevelopers/compose-toolkit-8d3651228764",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Kotlin 協同程式的 select 運算式",
+      "summary": "Shreyas Patil 介紹 Kotlin Coroutines 的一項強大 API：select 運算式。",
+      "url": "https://blog.shreyaspatil.dev/exploring-select-expression-of-kotlin-coroutines",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose 中顯示載入微光效果",
+      "summary": "Júlia Jakubcová 分享如何在資料載入期間，讓 UI 顯示微光掃過的效果。",
+      "url": "https://touchlab.co/loading-shimmer-in-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "打造既有趣又實用的 Flipper 外掛程式",
+      "summary": "Flipper 可高度自訂，幫助開發者深入了解應用程式的運作。Michael Evans 示範如何撰寫外掛程式，以自訂格式顯示日誌。",
+      "url": "http://michaelevans.org/blog/2022/09/28/flipper-plugins-for-fun-and-profit/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 80k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 開發者（美國賓州 Fort Washington，遠端）",
+      "summary": "Chariot Solutions 是一家位於美國賓州費城的顧問公司，致力於建立產品公司的文化。我們積極爭取與全球頂尖企業合作的精彩專案，也協助員工兼顧工作與生活。",
+      "url": "https://apply.workable.com/chariot-solutions/j/303CCCC08B/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dowel",
+      "summary": "用來產生 Compose PreviewParameterProviders 的 Kotlin Symbol Processor。",
+      "url": "https://github.com/jayasuryat/dowel",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "加速 TensorFlow Lite 的 Reduce 與 Mean 運算",
+      "summary": "Alan Kelly 介紹 TensorFlow Lite 2.10 對 Reduce（All、Any、Max、Min、Prod、Sum）及 Mean 運算子的最佳化。",
+      "url": "https://blog.tensorflow.org/2022/09/fast-reduce-and-mean-in-tensorflow-lite.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "讓使用者從手機探索適用於各裝置的應用程式",
+      "summary": "Google 正調整 Play Store，讓使用者更容易直接從手機找到適用於其他 Android 裝置的優質應用程式，並安裝到那些裝置上。",
+      "url": "https://android-developers.googleblog.com/2022/09/helping-users-discover-apps-for-all-their-devices-from-their-phone.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "聽聽 64 位元裝置大幅升級後的文字轉語音效果",
+      "summary": "Google 大幅升級 Speech Services by Google 語音引擎，讓聲音更清晰自然。涵蓋 67 種語言的全部 421 種語音，都已採用新的語音模型與合成器。",
+      "url": "https://android-developers.googleblog.com/2022/09/listen-to-our-major-text-to-speech-upgrades-for-64-bit-devices.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 1.7.20 開箱與評測",
+      "summary": "Kotlin 1.7.20 已發布，帶來許多可在自己的程式碼中試用的新功能。Sebastian Aigner 帶你看這一版的亮點。",
+      "url": "https://www.youtube.com/watch?v=OG9npowJgE8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "droidcon NYC 2022",
+      "summary": "Droidcon NYC 2022 的所有演講。",
+      "url": "https://www.droidcon.com/content/?filter_post_event_tag=droidcon-new-york",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Kevin Galligan 聊 KaMPKit",
+      "summary": "Kevin Galligan 與 Nicola Corti 聊 KaMPKit，這套範例與工具能幫你快速上手 Kotlin Multiplatform。",
+      "url": "https://thebakery.dev/43/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ViewModel 該用 Compose 狀態還是 StateFlow？",
+      "summary": "在 ViewModel 中該用 Compose 狀態還是 StateFlow？聽聽 Philipp Lackner 的解答。",
+      "url": "https://www.youtube.com/watch?v=T8vApYJlW8o",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "第 3 部分：排除深層連結問題",
+      "summary": "這部影片示範如何使用命令列工具與 Android Debug Bridge，診斷並排除深層連結的常見問題。",
+      "url": "https://www.youtube.com/watch?v=OAxJ2kWG4ZI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用全新 Activity Result API 輕鬆在 Activity 之間傳遞資料",
+      "summary": "Charfaoui Younes 示範如何以新的 Activity Result API 取代已棄用的 startActivityForResult 與 onActivityResult，啟動其他 Activity 並接收回傳結果。",
+      "url": "https://www.youtube.com/watch?v=85qQYNWiH-c",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Compose 工具組的強大功能",
+      "summary": "本集 MAD Skills 的 Compose 基礎課程介紹 Compose 工具組中的可組合函式，涵蓋 Material Design 元件、版面配置、修飾器等。",
+      "url": "https://www.youtube.com/watch?v=oNOCE-bUhVs",
+      "sponsored": false
+    }
+  ]
+}

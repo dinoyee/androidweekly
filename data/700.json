@@ -1,0 +1,147 @@
+{
+  "number": 700,
+  "date": "2025-11-09",
+  "href": "/issues/issue-700",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sweep 是 Android Studio 最佳的自動補全工具",
+      "summary": "Sweep 就像 Android Studio 的 Cursor Tab。Sweep Tab 會參考你最近的編輯與 Kotlin 型別，建議符合上下文的程式碼修改。Ramp、Amplitude 等公司的工程師都信賴 Sweep。",
+      "url": "https://sweep.dev/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你用錯 Entry Points 了",
+      "summary": "Zsolt Bertalan 說明如何在現代 Android 專案中正確使用 Dagger Hilt Entry Points，並限制使用範圍，以免誤用或影響效能。",
+      "url": "https://herrbert74.github.io/posts/you-are-using-entry-points-wrong/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Compose 打造 CRT 螢幕效果",
+      "summary": "sinasamaki 示範如何用圖形圖層、漸層與模糊效果，重現懷舊的 CRT 螢幕視覺效果。",
+      "url": "https://www.sinasamaki.com/creating-a-crt-screen-effect-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Android Studio 最強 AI 👊",
+      "summary": "讓你寫程式的速度提升到 10x。只要告訴 Firebender 要建立哪些完整畫面、推出哪些功能或修正哪些錯誤，它就會幫你完成。Tinder、Adobe、Instacart 等公司的頂尖 Android 團隊都已實際驗證。",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "GPU 加速特效：可大規模套用的故障效果",
+      "summary": "Konstantin Zolotov 示範如何用 AGSL 著色器重現 Compose 的畫面故障效果，靠 GPU 加速讓特效在擴大規模時仍能維持效能。",
+      "url": "https://medium.com/@konstantinzolotov/gpu-accelerated-effects-glitch-at-scale-e59216afd1e8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Kotlin Multiplatform 的原生 SDK 包裝模式",
+      "summary": "Jaewoong Eum 探討 RevenueCat 如何用委派模式包裝 Android 與 iOS 原生 SDK，輕鬆進行雙向轉換，並盡量降低包裝層的額外負擔。",
+      "url": "https://www.revenuecat.com/blog/engineering/kmp-wrapper-pattern/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Jetpack Compose 的間隙緩衝區",
+      "summary": "Akshay Nandwana 解析 Compose 的 slot table 如何運用間隙緩衝區，最佳化 UI 組合與更新。",
+      "url": "https://proandroiddev.com/understanding-gap-buffers-in-jetpack-compose-the-60-year-old-algorithm-powering-modern-android-ui-a07ca2013e64",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "深入 Kotlin Coroutines：狀態機、Continuation 與結構化並行",
+      "summary": "Ioannis Anifantakis 從編譯器原理談到結構化並行，深入解析支撐 Kotlin Coroutines 運作的有限狀態機（FSM）轉換。",
+      "url": "https://proandroiddev.com/inside-kotlin-coroutines-state-machines-continuations-and-structured-concurrency-b8d3d4e48e62",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "掌握 Kotlin Coroutines：Dispatchers、Jobs 與結構化並行",
+      "summary": "Ignacio Carrión 說明如何在 Kotlin 中善用 Dispatchers、Jobs 與結構化並行，管理協程的上下文與生命週期，並隔離錯誤。",
+      "url": "https://carrion.dev/en/posts/kotlin-coroutines-dispatchers-jobs/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向全球超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體，觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Combot",
+      "summary": "Combot 是 Compose 測試函式庫，可簡化 Jetpack Compose UI 元件的測試與自動化，讓開發者輕鬆為元件撰寫測試。",
+      "url": "https://gabrielbrasileiro.dev/combot",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DevAnalyzer",
+      "summary": "DevAnalyzer 讓開發者透過單一工具分析、了解並最佳化整個開發環境，從專案結構到 SDK 與 IDE 的儲存空間使用情形都能掌握。",
+      "url": "https://github.com/Coding-Meet/DevAnalyzer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "QmBlurView",
+      "summary": "QmBlurView 是整合多種模糊效果的 Android UI 元件函式庫，包括 BlurView、BlurButtonView、ProgressiveBlurView、BlurTitleBarView、BlurSwitchButtonView 與 BlurFloatingButtonView。",
+      "url": "https://github.com/QmDeve/QmBlurView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "compose-stability-analyzer",
+      "summary": "直接在 Android Studio 或 IntelliJ 中即時分析 Jetpack Compose 的 Composable 函式穩定性。",
+      "url": "https://github.com/skydoves/compose-stability-analyzer",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Developers Blog：Health Connect Jetpack v1.1.0 推出！",
+      "summary": "Google 推出 Health Connect Jetpack 1.1.0 穩定版，擴充支援的資料型別與裝置，讓健康應用程式能更精準地整合資料。",
+      "url": "https://android-developers.googleblog.com/2025/11/health-connect-jetpack-v110-is-now.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用你的意見塑造 Ktor 的未來 🚀",
+      "summary": "Ktor 使用者，JetBrains 想聽聽你的意見！填寫年度問卷，分享你的想法、遇到的挑戰與建議，協助改善 Ktor 框架。",
+      "url": "https://surveys.jetbrains.com/s3/05ddc3ebe003",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "現在就支援新規格，否則應用程式將無法更新",
+      "summary": "Philipp Lackner 說明如何讓應用程式符合新的 16Kb 分頁大小要求。",
+      "url": "https://www.youtube.com/watch?v=Ng-n8GDIic0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Firebase 電話號碼驗證、AI 監控與更多新功能！",
+      "summary": "認識 Firebase AI Logic 的新功能，包括更廣泛的 Gemini Developer API 支援與進階 AI Monitoring。",
+      "url": "https://www.youtube.com/watch?v=-t0ZvgkWDk4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "一次搞懂 Material3 Expressive 的各類載入指示器",
+      "summary": "Philipp Lackner 展示新版 Material3 Expressive 提供的各類載入與進度指示器。",
+      "url": "https://www.youtube.com/watch?v=lag_takit_k",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "如何在公司內推廣 Kotlin",
+      "summary": "Urs Peter 分享如何在以 Java 為主的團隊推廣 Kotlin，包括凸顯 Kotlin 的安全性與可讀性、建立開發者互助網路，以及培養公司內部的 Kotlin 社群。",
+      "url": "https://blog.jetbrains.com/kotlin/2025/11/growing-kotlin-adoption-in-your-company-2/",
+      "sponsored": false
+    }
+  ]
+}

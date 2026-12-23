@@ -1,0 +1,189 @@
+{
+  "number": 619,
+  "date": "2024-04-21",
+  "href": "/issues/issue-619",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Demo: Where Are Users Running Into App Issues?",
+      "summary": "Take a self-guided tour to see how quickly you can identify and solve a user-impacting issue. With Embrace, view any error in the context of other technical and behavioral events, like clicks, taps, network calls, breadcrumbs, and more. See why having a full timeline of everything that happened during a user's session helps you solve problems faster.",
+      "url": "https://get.embrace.io/user-impacting-issue-product-demo/?utm_source=newsletter&utm_medium=email&utm_campaign=android-weekly-4-21-24&campaign_id=701Ux000009V4YRIA0",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using XML Views in Compose",
+      "summary": "Donovan LaDuke's last article covered using Compose views in an existing XML view, but what happens when the opposite is needed? This article goes over the details.",
+      "url": "https://dladukedev.com/articles/034_xml_views_in_compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I Removed (a tiny bit of) Jetpack Compose from My App",
+      "summary": "Donn Felker discusses why an XML Toolbar is far simpler and requires less code than an AppBar in a ComposeView.",
+      "url": "https://www.donnfelker.com/i-removed-jetpack-compose-from-my-app/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Mobile releases are broken. How do we fix them?",
+      "summary": "They’re messy. Chaotic. Time-devouring. Without the sort of infra support that non-mobile software engineers usually receive, mobile engineers are left to build bespoke scripting and then spend hours every release remembering how they did things last time. The complex (and mundane) tasks required to get an app into the hands of users is a time sink that pulls engineers away from more important work. How do we fix this?",
+      "url": "https://www.runway.team/blog/mobile-releases-are-broken-for-engineers-why-are-we-ok-with-this?utm_source=androidweekly&utm_medium=newsletter&utm_campaign=aprilsponsors",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Pattern for Composing Flow Operations",
+      "summary": "Renato Costa examines Kotlin Flows which are powerful tools to handle streams of data in a suspending manner.",
+      "url": "https://kt.academy/article/pattern_for_composing_flows",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "I've just open sourced N8",
+      "summary": "Eric Donovan introduces N8, a pure Kotlin, state-based navigation library.",
+      "url": "https://dev.to/erdo/ive-just-open-sourced-n8-4foe",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Create a multiplatform app using Ktor and SQLDelight",
+      "summary": "This tutorial demonstrates how to use Android Studio to create an advanced mobile application for iOS and Android using Kotlin Multiplatform.",
+      "url": "https://www.jetbrains.com/help/kotlin-multiplatform-dev/multiplatform-ktor-sqldelight.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Nested LazyColumn in Jetpack Compose",
+      "summary": "Narayan Panthi shows how to build a nested LazyColumn in Jetpack Compose.",
+      "url": "https://blog.kotlin-academy.com/nested-lazycolumn-in-jetpack-compose-79cc5d56c603",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ML Kit Document Scanner in action",
+      "summary": "Julien Salvi takes time to explore and integrate ML Kit's new library to digitize physical documents directly from your Android application.",
+      "url": "https://juliensalvi.medium.com/ml-kit-document-scanner-in-action-1c3a49ef5a33",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Beware of Build Time Bloat",
+      "summary": "Kevin Schildhorn considers why many teams are building more architectures than needed or intended which can lead to slow Kotlin Multiplatform build times.",
+      "url": "https://touchlab.co/touchlab-build-only-what-you-need",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating from the ClickableText composable to LinkAnnotation",
+      "summary": "The ClickableText composable has been marked as deprecated. Joe Birch shows how to replace it with the newer LinkAnnotation.",
+      "url": "https://joebirch.co/android/migrating-from-the-clickabletext-composable-to-linkannotation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "KMP Firebase setup",
+      "summary": "When it comes to Kotlin Multiplatform (KMP), Firebase lacks official support. FunkyMuse shows how to use an open-source SDK wrapper that supports KMP.",
+      "url": "https://funkymuse.dev/posts/kmp-firebase/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise your Android dev course to over 80k readers",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development course!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "n8",
+      "summary": "state based navigation library",
+      "url": "https://github.com/erdo/n8",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "firebase-kotlin-sdk",
+      "summary": "The Firebase Kotlin SDK is a Kotlin-first SDK for Firebase. Its API is similar to the official Firebase Android SDK Kotlin Extensions but also supports multiplatform projects.",
+      "url": "https://github.com/GitLiveApp/firebase-kotlin-sdk",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Playground Survey",
+      "summary": "Are you a Kotlin Playground user? Take this JetBrains survey to help shape the future of the Kotlin Playground!",
+      "url": "https://surveys.jetbrains.com/s3/kt-play-twi",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Inline Functions: inline, crossinline, and noinline",
+      "summary": "Dave Leeds covers the basics of inline functions, the nuances, and how we can use crossinline and noinline to get the behavior that we want.",
+      "url": "https://www.youtube.com/watch?v=T9sAlxqYFYc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "4 Ways To Debug Recomposition in Your Jetpack Compose UI!",
+      "summary": "Charfaoui Younes demonstrates four ways to handle recomposition within Jetpack Compose UIs.",
+      "url": "https://www.youtube.com/watch?v=Az9wDPMX92g",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Load Image URL on both Android and iOS with Ease! 🌼 Kotlin Multiplatform",
+      "summary": "Stevdza-San shows how to load an image URL on both Android and iOS with ease!",
+      "url": "https://www.youtube.com/watch?v=8y65xBHDHK0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 15 Beta, Gemini in Android Studio, Google Drive improvements, & more!",
+      "summary": "Learn about the Android 15 Beta release, how Android Studio uses Gemini Pro to make Android development faster and easier, a story about how Google Drive cut code and development time in half, and how to use Dependency Injection in Compose!",
+      "url": "https://www.youtube.com/watch?v=DOvKN5tXIWg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Live Coding Session: Advancing Our Android App!",
+      "summary": "Code with the Italians dives into their open-source Android app designed for privacy-first photo sharing.",
+      "url": "https://www.youtube.com/watch?v=Hd-J8o3Gkd4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "MVVM vs. MVI - Understand the Difference Once and for All",
+      "summary": "Philipp Lackner helps you understand the difference between MVVM vs. MVI",
+      "url": "https://www.youtube.com/watch?v=b2z1jvD4VMQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "The Ultimate Guide: Migrating to Android Version Catalogs",
+      "summary": "Daniel Atitienei explores the new Version Catalogs, examining the benefits and also how to migrate to it.",
+      "url": "https://www.youtube.com/watch?v=i1o3kdb6lkA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Test Your Android App On Real Physical Devices Using Firebase Device Streaming",
+      "summary": "Yanneck Reiß explores the Android Studio Device Streaming feature, powered by Firebase.",
+      "url": "https://www.youtube.com/watch?v=hnEgThgsI8Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Boosting Bazel adoption on Android with automation with Pavlo Stavytskyi",
+      "summary": "In this talk, learn how Bazel can be beneficial for improving the build times of your project",
+      "url": "https://www.youtube.com/watch?v=xkGcrLn2yIs",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "14 Steps to publish the app on Google Play in 2024",
+      "summary": "Dmitri Chernysh walks through the steps needed to publish an app on Google Play.",
+      "url": "https://www.youtube.com/watch?v=H4JqiOQ1VNU",
+      "sponsored": false
+    }
+  ]
+}

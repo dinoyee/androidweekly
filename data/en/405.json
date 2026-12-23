@@ -1,0 +1,189 @@
+{
+  "number": 405,
+  "date": "2020-03-15",
+  "href": "/issues/issue-405",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Glide'ing your way into RecyclerView state invalidation",
+      "summary": "A tip by Ricardo Costeira for optimizing RecyclerView layouts when using Glide to load images into cells.",
+      "url": "https://ricardocosteira.com/glideing-your-way-into-recyclerview-state-invalidation",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Handling Nullability in Android 11 and Beyond",
+      "summary": "This post shows how the Android 11 SDK does more to expose nullability information in its APIs and show how you can prepare your Kotlin code for it.",
+      "url": "https://android-developers.googleblog.com/2020/03/handling-nullability-in-android-11-and.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Enterprise-Grade Android Chat Made Easy W/ Stream",
+      "summary": "Learn how easy it is to use Stream's Android Java & Kotlin chat SDK. Build real-time chat for Android, iOS, and web in hours not months. Start a free trial now and try out Stream's chat API, SDK and chat React Components. See why Stream powers the feeds and chat for over 500 million end-users.",
+      "url": "https://getstream.io/tutorials/android-chat/?utm_campaign=android_weekly&utm_medium=promoted_newsletter&utm_source=androidweekly_promoted#java",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "8 Valid Reasons for Modularization in Android",
+      "summary": "Modularization is a technique that allows you to break your monolithic Android application into several independent modules. In this article Vasiliy Zukanov describes when and why you might want to modularize your Android application.",
+      "url": "https://www.techyourchance.com/modularization-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Get 98% GPS Accuracy for your Android App",
+      "summary": "PathSense TruePath for Android is 97% accurate, compared to 23% for Android Fused Location Provider. Easy integration. No need for Google Snap to Road. All data stays on the phone. Try the SDK for FREE in your own app today!",
+      "url": "https://pathsense.com/android-truepath.html?utm_source=androidweekly&utm_medium=email&utm_content=android_truepath",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Improving App Debugging with Flipper",
+      "summary": "Sometime last year, Facebook released a new mobile debugging tool, named Flipper. Since not too many developers seem to know about it, Michael Evans focuses on getting set up with Flipper, as well as taking a look at two of its most useful default plugins.",
+      "url": "http://michaelevans.org/blog/2020/03/10/improving-app-debugging-with-flipper/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Combining Kotlin Flows with Select Expressions",
+      "summary": "Mohit S explores how to use the Flow combine operator and how it uses an experimental construct called a Select expression. He looks at how the select expressions work and how they are used internally in the combine operator.",
+      "url": "https://proandroiddev.com/combining-kotlin-flows-with-select-expressions-cbe419ba515f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Connectivity",
+      "summary": "This post by Mark Allison focuses on actively detecting connectivity issues so that we may adjust the UI to let the user know that an operation will fail rather than waiting for the user to make an action and then displaying an error message.",
+      "url": "https://blog.stylingandroid.com/connectivity/?utm_source=feedly&utm_medium=rss&utm_campaign=connectivity",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Coroutines: First things first",
+      "summary": "This series of blog posts by Manuel Vivo goes in-depth into cancellation and exceptions in Coroutines",
+      "url": "https://medium.com/androiddevelopers/coroutines-first-things-first-e6187bf3bb21",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Collections in Kotlin",
+      "summary": "Magda Miu examines Kotlin collections and data operations applied to them.",
+      "url": "https://medium.com/@magdamiu/collections-in-kotlin-a2bd8649f697",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Easy Android Scopes",
+      "summary": "Ryan Harter takes a look at some existing approaches that allow us to create presenters that will live in the context of our views, and then he shares an alternate approach to ensure that presenters are properly bound to their view’s lifecycle.",
+      "url": "https://ryanharter.com/blog/easy-android-scopes/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Smart Casts via Assertions + Kotlin Contracts",
+      "summary": "One of Andre Perkins' favorite features in Kotlin is smart casts. Here he describes how to apply it to some assertion code.",
+      "url": "https://medium.com/@akperkins1/smart-casts-via-assertions-kotlin-contracts-fd737a92013b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Preventing coroutine cancellation for important actions",
+      "summary": "Craig Russell describes a pattern of launching coroutines which cancel when the Activity or ViewModel is destroyed, but support allowing important parts of the coroutine to run uncancelled.",
+      "url": "https://craigrussell.io/2020/03/preventing-coroutine-cancellation-for-important-actions/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Dynamic Feature Navigation on Android",
+      "summary": "Joe Birch examines the new Dynamic Feature Navigation library which extends from the Navigation Component to allow us to perform navigation which involves destinations defined within Dynamic Feature Modules.",
+      "url": "https://joebirch.co/2020/03/12/exploring-dynamic-feature-navigation-on-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Scripting file templates for Android Studio",
+      "summary": "Adam Bennett and his team created file templates for Android Studio to help in generating common code, but it's a bit painful to install them, so here's a way to automate their installation.",
+      "url": "https://adambennett.dev/2020/03/scripting-file-templates-for-android-studio/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Modern User Storage on Android",
+      "summary": "Android 10 introduced changes to the behavior of external storage permission. Yacine Rezgui describes how Android 11 Developer Preview continues this effort while adding improvements designed to help developers adapt to the changes.",
+      "url": "https://medium.com/androiddevelopers/modern-user-storage-on-android-e9469e8624f9",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "Reach the right audience for your Android development related services or products, that help Android developers get their job done!",
+      "url": "https://hired.com/androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Building a Design Systems Library with Figma & Scripter",
+      "summary": "In this blog post, Alex Lockwood shares a few examples of how to use Scripter to help build a design systems library in Figma and automate tasks that would have otherwise taken hours or even days to complete.",
+      "url": "https://eng.lyft.com/building-a-design-systems-library-with-figma-scripter-c046df0a895c",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android Software Engineer",
+      "summary": "SCRUFF & Jack'd, two of the largest gay social dating apps on Android with more than 20M members worldwide, are looking for experienced Android developers to work on the next generation of their app.",
+      "url": "https://www.scruff.com/en/careers/ase",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlin-numpy",
+      "summary": "This project is a Kotlin library, which is a statically typed wrapper for the NumPy library",
+      "url": "https://github.com/kotlin/kotlin-numpy/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MVIKotlin",
+      "summary": "MVI framework for Kotlin Multiplatform. Supports Android, JVM, JavaScript, iosX64, iosArm64, linuxX64. Extensions for coroutines and Reaktive libraries.",
+      "url": "https://github.com/arkivanov/MVIKotlin",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Join us for the digital Google for Games Developer Summit",
+      "summary": "Google is hosting the Google for Games Developer Summit, a free, digital-only experience where developers can watch the announcements and session content that was planned for GDC.",
+      "url": "https://android-developers.googleblog.com/2020/03/join-us-for-digital-google-for-games.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Platform Codelab Kickstarts OS Development",
+      "summary": "The Android Platform Codelab has been published to take developers from bare metal to a (virtual) device under test in a single page.",
+      "url": "https://android-developers.googleblog.com/2020/03/android-platform-codelab-kickstarts-os.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "D8, R8 and enums",
+      "summary": "In this episode, Chet Haase goes over Kotlin enums and when statements, the overhead that they can incur, and how to use the Android R8 compiler to reduce that overhead.",
+      "url": "https://www.youtube.com/watch?v=lTo03M2HzFY&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Logging 🌲",
+      "summary": "Donn & Kaushik talk about logging. When to log, how to log, what to log – our thoughts on the subject.",
+      "url": "https://fragmentedpodcast.com/episodes/191/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Design Tutorials",
+      "summary": "Google's new series of hands-on tutorial videos on design, tooling & implementation has you covered! Check out the playlist and subscribe for more.",
+      "url": "https://www.youtube.com/playlist?list=PLJ21zHI2TNh9clapWNyWUCyiu1oVD-9ri",
+      "sponsored": false
+    }
+  ]
+}

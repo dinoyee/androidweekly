@@ -1,0 +1,161 @@
+{
+  "number": 249,
+  "date": "2017-03-19",
+  "href": "/issues/issue-249",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "從設計到 Android 實作",
+      "summary": "Saúl Molinero 將透過系列文章介紹從零開發 App 的流程，本篇帶你掌握 ConstraintLayout 的用法。",
+      "url": "http://saulmm.github.io/from-design-to-android-part1",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為什麼我對 Kotlin Coroutines 持保留態度",
+      "summary": "談到 Kotlin，通常聽到的都是讚美，但 Coroutines 引起了一些疑問。Matt Dupree 深入解釋為何他認為 Observable 是更合適的工具。",
+      "url": "https://www.philosophicalhacker.com/post/why-im-skeptical-about-kotlin-coroutines-for-android-development/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "剛開始開發 Android SDK 與函式庫時，我希望自己早點知道的事",
+      "summary": "Nishant Srivastava 分享撰寫函式庫的甘苦，以及過程中遇到的難題。",
+      "url": "https://android.jlelse.eu/things-i-wish-i-knew-when-i-started-building-android-sdk-libraries-dba1a524d619#.tc5qkaglp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何在 Android 製作泡泡選取動畫",
+      "summary": "Irina Galata 示範如何製作漂亮的泡泡選取動畫。這個新穎的動畫設計結合多種技術，包括用 RenderScript（OpenGL）繪圖，以及用 JBox2D 模擬物理效果。",
+      "url": "https://medium.com/@igalata13/how-to-create-a-bubble-selection-animation-on-android-627044da4854#.ulloon8il",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 OkHttp、Etags 與 If-Modified-Since 減少網路用量",
+      "summary": "本文介紹如何利用 Etags 與 If-Modified-Since 減少網路用量，並示範如何在 OkHttp 中實作。",
+      "url": "https://medium.com/@ffvanderlaan/reducing-your-networking-footprint-with-okhttp-etags-and-if-modified-since-b598b8dd81a1#.260pws449",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 ClassyShark 匯出 Android App 的型別",
+      "summary": "ClassyShark 作者 Boris Farber 說明如何匯出型別分析結果。",
+      "url": "https://medium.com/@BorisFarber/exporting-types-from-android-app-using-classyshark-7cd2be18cdf7#.e96f2lxsz",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "指紋驗證",
+      "summary": "Josias Sena 示範如何使用指紋感測器驗證使用者身分。",
+      "url": "http://josiassena.com/android-fingerprint-authentication/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 MVI 開發反應式 App：第 5 篇",
+      "summary": "Hannes Dorfmann 分享幾個適合搭配 Model-View-Intent 模式使用的除錯妙招。",
+      "url": "http://hannesdorfmann.com/android/mosby3-mvi-5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 TensorFlow 為 App 加入機器學習",
+      "summary": "機器學習正熱門，在 Android 上更是如此。Gautier Mechling 示範如何將 TensorFlow 整合到 App，並訓練自訂模型辨識圖片內容。",
+      "url": "http://nilhcem.com/android/custom-tensorflow-classifier",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "免費在實機上測試行動 App",
+      "summary": "加入 Kobiton Beta，隨時選用需要的裝置測試行動 App。無論手動測試或執行自動化腳本，自動產生的活動紀錄都能幫你追蹤進度，更快找出問題。立即註冊，幾分鐘內就能開始測試。",
+      "url": "https://kobiton.com?utm_source=Android%20Weekly&utm_campaign=android_weekly_2.19&utm_medium=newsletter%20sponsorship&utm_content=beta%20message",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Buddybuild：為 Android 開發者打造的 CI/CD 平台",
+      "summary": "Slack、Meetup、Firefox 等團隊都採用 Buddybuild 的持續整合與部署平台，可靠地建置、測試及部署行動 App。省下設定與維運 CI/CD 系統的時間，就能專心打造使用者喜愛的 App。",
+      "url": "https://www.buddybuild.com/?androidweekly0217",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "App 在大城市定位失準？我們的 SDK 能解決！",
+      "summary": "在高樓林立的大城市，Android 定位容易失準，使用者會看到 App 顯示的位置偏離道路，甚至完全錯置。PathSense SDK 為 Android 提供地圖匹配定位，讓 App 顯示的位置貼合道路。立即免費下載！",
+      "url": "https://pathsense.com/android",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發主管",
+      "summary": "家庭社群平台 FamilyWall 的發行商 FamilyAndCo 正在招募 Android 開發主管。你將負責 Android App 的軟體設計與開發，並帶領 Android 團隊處理 App 的技術工作。",
+      "url": "https://www.familywall.com/jobandroid.html",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Clue 徵資深 Android 開發者",
+      "summary": "想用 Android 開發專長幫助數百萬名使用者，擴大科技在女性健康領域的應用嗎？加入 Clue，一款全球成長最快的經期與生育力追蹤 App。我們是位於柏林、獲創投支持的 45 人新創團隊。",
+      "url": "https://clue.workable.com/jobs/26729",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "人生苦短，來 WillowTree 做喜歡的工作",
+      "summary": "讀寫好程式碼會讓你會心一笑嗎？想和業界頂尖的設計師、開發者一起打造一流的 Android App 嗎？如果答案是肯定的，這裡就是適合你的地方。",
+      "url": "http://willowtreeapps.com/careers#jobs",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 行動開發者",
+      "summary": "Johnson & Johnson 正在招募資深 Android 行動開發者。你將加入步調快速、勇於創新且備受矚目的團隊，為商業與研發部門打造網頁與行動軟體。Johnson & Johnson 以提供平等就業機會為榮。PI971790",
+      "url": "http://www.Click2Apply.net/5ctnn6gcppmv4wkx",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "AutoplayVideos",
+      "summary": "可在 RecyclerView 中自動播放或暫停來自網址的影片的 Android 函式庫。",
+      "url": "https://github.com/Krupen/AutoplayVideos",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "PreferenceHolder",
+      "summary": "PreferenceHolder 讓你在 Kotlin 中更輕鬆愉快地使用 SharedPreference。",
+      "url": "https://github.com/MarcinMoskala/PreferenceHolder",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ActivityStarter",
+      "summary": "這個 Android 函式庫利用註解，簡化啟動 Activity 時傳入多個引數的寫法。",
+      "url": "https://github.com/MarcinMoskala/ActivityStarter",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "BlockCanaryEx",
+      "summary": "App 卡住了嗎？BlockCanary 或其衍生版本 BlockCanaryEx 都能幫你找出效能瓶頸。",
+      "url": "https://github.com/lqcandqq13/BlockCanaryEx",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "EasySP",
+      "summary": "剛投入 Android 開源開發的新手，似乎都會推出自己的 SharedPreferences 輔助工具。這款工具的特色是能用鏈式呼叫儲存資料，單元測試則還可以再多一些。",
+      "url": "https://github.com/WhiteDG/EasySP",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "掌握 Activity 生命週期",
+      "summary": "這集 Podcast 邀請 Kristin Marsicano，帶你深入了解 Activity 生命週期。",
+      "url": "http://fragmentedpodcast.com/episodes/76/",
+      "sponsored": false
+    }
+  ]
+}

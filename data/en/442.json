@@ -1,0 +1,196 @@
+{
+  "number": 442,
+  "date": "2020-11-29",
+  "href": "/issues/issue-442",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Integration testing with Dagger",
+      "summary": "Using DI in our applications forces us to decouple the whole system into single-purpose components. Lukáš Sztefek shows how this approach leads to great testability.",
+      "url": "https://blog.thefuntasty.com/integration-testing-with-dagger-b568d298b0b",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose: Navigation",
+      "summary": "Bevan Steele shows how navigation in the Compose world still uses Jetpack Navigations classes but is extended to support @Composable functions.",
+      "url": "https://www.rockandnull.com/jetpack-compose-navigation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Implementing Your Android App for Accessibility",
+      "summary": "This article series is for developers and designers interested in learning more about accessibility, particularly related to the Android platform. In this article, Pamela Hill educates developers on a few simple implementation details to consider when coding their Android apps.",
+      "url": "https://medium.com/@pamela.a.hill/android-for-everyone-part-3-implementing-your-android-app-for-accessibility-5d4e513ba1d7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Building custom DataSource for ExoPlayer",
+      "summary": "ExoPlayer is a very powerful library for playing various video and audio content on Android. Julien Salvi shows how we can build our own extension by developing a custom DataSource for playing content from an SMB server.",
+      "url": "https://juliensalvi.medium.com/building-custom-datasource-for-exoplayer-87fd16c71950",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Set up an Android development environment on Compute Engine",
+      "summary": "This tutorial shows how to set up Android Studio on Google Cloud in just a few minutes.",
+      "url": "https://cloud.google.com/community/tutorials/setting-up-an-android-development-environment-on-compute-engine",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Passing multi typed data with Jetpack Compose navigation",
+      "summary": "In this third part of the Jetpack Compose navigation series, Ziv Kesten shows how to pass multi typed data using the compose navigation components while using its SafeArgs feature.",
+      "url": "https://proandroiddev.com/passing-multi-typed-data-between-screens-with-jetpack-compose-navigation-component-39ccbcf901ff",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Custom View: Extending The Views",
+      "summary": "Sometimes you need a UI that just can't be built with the standard controls. Vlad Sonkin shows how Android gives us the possibility to create everything we need with the help of Custom Views.",
+      "url": "https://vladsonkin.com/android-custom-view-extending-the-views/?utm_source=feedly&utm_medium=rss&utm_campaign=android-custom-view-extending-the-views",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Create Artistic Effect by Stylizing Image Background — Part 1",
+      "summary": "Margaret Maynard-Reid starts an end-to-end TensorFlow Lite tutorial on how to combine multiple ML models to create artistic effects by segmenting an image and then stylizing the image background with neural style transfer.",
+      "url": "https://medium.com/google-developer-experts/image-background-stylizer-part-1-project-intro-d68c4547e7e3",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Comparing use of LiveData and StateFlow in a Jetpack Compose project",
+      "summary": "John O'Reilly enumerates some gotchas when switching from LiveData to StateFlow when using Jetpack Compose for your UI.",
+      "url": "https://johnoreilly.dev/posts/jetpack-compose-stateflow-livedata/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Publishing your first Android library to MavenCentral",
+      "summary": "Waseef Akhtar step by step tutorial on publishing your open-source library to MavenCentral.",
+      "url": "https://proandroiddev.com/publishing-your-first-android-library-to-mavencentral-be2c51330b88",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating from Dagger to Hilt — Is it worth it?",
+      "summary": "Should you be migrating your current app to Hilt? Manuel Vivo shares some reasons whether your team should invest migrating from Dagger to Hilt.",
+      "url": "https://medium.com/androiddevelopers/migrating-from-dagger-to-hilt-is-it-worth-it-4cbbc8c93e33",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Manually Generate APK using Github Actions",
+      "summary": "In this post, Burhanuddin Rashid shows how we can manually generate an APK using Github actions.",
+      "url": "http://burhanrashid52.com/2020/11/28/manually-generate-apk-using-github-actions/?utm_source=feedly&utm_medium=rss&utm_campaign=manually-generate-apk-using-github-actions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How to use View Binding in Android using Kotlin",
+      "summary": "In this tutorial, John Codeos show you how to implement View Binding in Activities, Fragments, and RecyclerView Adapters.",
+      "url": "https://johncodeos.com/how-to-use-view-binding-in-android-using-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Terminal Operators in Kotlin Flow",
+      "summary": "Amit Shekhar teaches about the Terminal Operators in Kotlin Flow.",
+      "url": "https://blog.mindorks.com/terminal-operators-in-kotlin-flow",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Testing App Startup Performance",
+      "summary": "Chet Haase wrote this article to explain more about performance, startup testing, and the reasons behind the pieces he used for testing startup.",
+      "url": "https://medium.com/androiddevelopers/testing-app-startup-performance-36169c27ee55",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AsyncLayoutInflater",
+      "summary": "Mark Allison shows how AsyncLayoutInflater can help us improve our app's startup times.",
+      "url": "https://blog.stylingandroid.com/asynclayoutinflater/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Vitals - Profiling App Startup",
+      "summary": "Py continues his series on Android app vitals, this time with a bunch of great techniques for profiling your app's startup times.",
+      "url": "https://dev.to/pyricau/android-vitals-profiling-app-startup-32ek",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kite",
+      "summary": "Fed up with typing ContextCompact, resources, and context all over your apps to access your resources? Kite is an Android Resources Wrapper Library.",
+      "url": "https://github.com/cioccarellia/kite",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Vlog",
+      "summary": "An In-App real-time logging Library for Android",
+      "url": "https://github.com/girish3/Vlog",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "kotlinfixture",
+      "summary": "A tool to generate well-defined, but essentially random, input following the idea of constrained non-determinism.",
+      "url": "https://github.com/appmattus/kotlinfixture",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 1.4.20 Released",
+      "summary": "Kotlin 1.4.20 is here with numerous fixes and improvements for existing features and new experimental features for you to try.",
+      "url": "https://blog.jetbrains.com/kotlin/2020/11/kotlin-1-4-20-released/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "The future of Kotlin Android Extensions",
+      "summary": "Kotlin Android synthetic view binding is now deprecated in Kotlin 1.4.20.",
+      "url": "https://android-developers.googleblog.com/2020/11/the-future-of-kotlin-android-extensions.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "KotlinFixt-your tests",
+      "summary": "What if it were possible to generate your test data using real objects without hard coding fixed values? Matthew Dolan looks at using random values through “constrained non-determinism” - what it is, why use it, and the new KotlinFixture library.",
+      "url": "https://www.youtube.com/watch?v=UHxz06eiRXU&app=desktop",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Going with the Flow - Kotlin Vocabulary",
+      "summary": "Suspend functions in Coroutines are meant for one-shot calls that could return a result. But, how can you create a stream of data to return multiple results over time? In this video of Kotlin Vocabulary, Manuel will give us the benefits of Kotlin Flow, and much more!",
+      "url": "https://www.youtube.com/watch?v=emk9_tVVLcc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Leaks: sLeek TV",
+      "summary": "In this first ever episode in English, Yannick and Benjamin have a chat with Benjamin Baxter from Google about Android TV and the new Chromecast with Google TV",
+      "url": "https://androidleakspodcast.com/2020/11/17/english-episode-62-sleek-tv/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Coroutines Fundamentals",
+      "summary": "Lukas Lechner's 9+ hours Video Course \"Mastering Kotlin Coroutines for Android Development\"",
+      "url": "https://www.youtube.com/playlist?list=PL-1MzrWZIYU2a4TGbSXeXzfet8Br3cya1",
+      "sponsored": false
+    }
+  ]
+}

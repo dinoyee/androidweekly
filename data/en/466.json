@@ -1,0 +1,224 @@
+{
+  "number": 466,
+  "date": "2021-05-16",
+  "href": "/issues/issue-466",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Static analysis tools for Android",
+      "summary": "Cristopher Oyarzun takes a look into the most popular static code analysis tools that you can use to implement and enforce custom rules in your Android codebase.",
+      "url": "https://coyarzun.medium.com/static-analysis-tools-for-android-9531334954f6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How we improved code review process in Android engineering team",
+      "summary": "Making Android app delivery a couple of times faster (from seven days to one) requires changes in the entire development process; this article covers the code review process.",
+      "url": "https://medium.com/azimolabs/how-we-improved-code-review-process-in-android-engineering-team-a637dd68cfaa",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Read the stories of Jenkins experts after cloud CI",
+      "summary": "“The tricky part is habit. Hitting the same thing over and over again will eventually become familiar. This can lead to unforeseen consequences — like using Jenkins when it is not really necessary. Do not be afraid to change things.” — Artur Dymorov, Android Developer",
+      "url": "https://www.bitrise.io/downloads/mobile-ci-after-jenkins?utm_source=android_weekly&utm_medium=sponsorhsip&utm_campaign=Jenkins2021",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Navigation: Nested graphs and include tag",
+      "summary": "Murat Yener shows how to organize the navigation graph by using nested graphs and using the include tag to import other graphs",
+      "url": "https://medium.com/androiddevelopers/navigation-nested-graphs-and-include-tag-92fd62739b73",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "A Guide to Performance Testing in Mobile",
+      "summary": "With mobile becoming a crucial revenue-driving channel, making a case for mobile performance testing is paramount. This eGuide examines the different kinds of testing, from Load Testing to Front-end UI/UX. Find out what they are and why they are important.",
+      "url": "https://info.kobiton.com/eguide-mobile-performance-testing?utm_campaign=android-weekly-may-21&utm_source=android-weekly&utm_medium=email&utm_content=performance-testing-eguide",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Foldable SlidingPaneLayout",
+      "summary": "Cesar shows how the latest updates to SlidingPaneLayout helps to create/enhance apps that adjust to new form factor devices, such as foldable and dual-screen, without the need to do too much work from your side.",
+      "url": "https://devblogs.microsoft.com/surface-duo/foldable-slidingpanelayout-preview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Avoid CI/CD Lock-in — Make Your Builds More Portable",
+      "summary": "Mark Ng shares some strategies to help make your build more portable between different CI/CD systems.",
+      "url": "https://medium.com/geekculture/avoid-ci-cd-lock-in-make-your-builds-more-portable-2d616e349185",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Assisted Injection With Dagger and Hilt",
+      "summary": "Massimo Carli demonstrates what assisted injection is used for, how it works, and how you can add it to your app with Dagger’s new built-in support for the feature.",
+      "url": "https://www.raywenderlich.com/21395558-assisted-injection-with-dagger-and-hilt",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Dagger 2 and Jetpack Compose Integration",
+      "summary": "Alexey Glukharev starts examining how Hilt works under the hood with Jetpack Compose navigation, then focuses on the Dagger 2 solution.",
+      "url": "https://proandroiddev.com/dagger-2-and-jetpack-compose-integration-8a8d424ffdb4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Infinite auto-scrolling lists with RecyclerView & LazyLists in Compose",
+      "summary": "Rahul Sainani explores different approaches to create infinite auto-scrolling lists on Android.",
+      "url": "https://proandroiddev.com/infinite-auto-scrolling-lists-with-recyclerview-lazylists-in-compose-1c3b44448c8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How I learned to stop using RxJava and love the Flow",
+      "summary": "Aleksandra Krzemień examines how the latest release of Kotlin Coroutines has almost everything needed to replace RxJava.",
+      "url": "https://proandroiddev.com/kotlin-sharedflow-or-how-i-learned-to-stop-using-rxjava-and-love-the-flow-e1b59d211715",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "From Junior to Master in Kotlin — Basic Syntax",
+      "summary": "Do you want to become a great Android/Kotlin developer? Then follow Gerardo Lopez Falcón in this series to take you from Junior to Master in Kotlin.",
+      "url": "https://medium.com/google-developer-experts/from-junior-to-master-in-kotlin-1-basic-syntax-7b77e012b47f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Fighting Testing Boilerplate with IntelliJ IDEA Live Templates",
+      "summary": "Writing tests involves repeating some patterns over and over again. Aleksander Jaworski shows how IntelliJ IDEA can shorten the process of test creation with the help of live templates.",
+      "url": "https://kotlintesting.com/fighting-testing-boilerplate-with-intellij-idea-live-templates/#",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin and Compose for Desktop - The Balloon Years",
+      "summary": "Ewald Horn demonstrates building a native app using Kotlin and Compose for Desktop.",
+      "url": "https://www.nofuss.co.za/blog/kotlin_compose_desktop_balloons/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Background Task Inspector",
+      "summary": "Murat Yener describes a new inspector released with Android Studio Arctic Fox, to help you monitor and debug workers your app schedules using WorkManager 2.5.0 or higher.",
+      "url": "https://medium.com/androiddevelopers/background-task-inspector-30c8706f0380",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Flutter developer for MealPrepPro",
+      "summary": "Our team is behind one of the most well-loved health apps worldwide, MealPrepPro. We're looking for a Flutter developer to help us bring MealPrepPro to Android. This is a full time role.",
+      "url": "https://nibbleapps.com/flutterdev/",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Lead Developer Kotlin",
+      "summary": "BAM is looking for a lead developer Kotlin to take part in its growth (+500% since 2015). Your goal is going to help our clients tackle their business problems thanks to mobile apps by using the lastest technologies.",
+      "url": "https://www.welcometothejungle.com/fr/companies/bam/jobs/tech-lead-react-kotlin_paris",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Developer",
+      "summary": "Komoot is an app that lets you find, plan, and share adventures with the easy route planner. It’s our mission to inspire great adventures by making them accessible to all. You’ll take over full responsibility of our Android App and team up with the rest of our world class Android team.",
+      "url": "https://apply.workable.com/komoot/j/EBFDAAA6FF/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "modernstorage",
+      "summary": "ModernStorage is a group of libraries that provide an abstraction layer over storage on Android to simplify its interactions",
+      "url": "https://github.com/google/modernstorage",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "DevProdEng ShowdownGradle Enterprise",
+      "summary": "On Wednesday, May 26, 2021, Android gurus from some of the most famous technology and global business brands will share thought-provoking choices they support or interesting approaches they recommend to optimize their codebase architecture and scale their developer productivity processes.",
+      "url": "https://gradle.com/devprodeng-showdown-s1e4/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "#AndroidDevChallenge - It’s a wrap!",
+      "summary": "Now that Google has judged the final challenge for building Jetpack Compose apps, let’s wrap up, look back at this incredible journey and find out who the winners are!",
+      "url": "https://android-developers.googleblog.com/2021/05/androiddevchallenge-its-wrap.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+blogspot%2FhsDu+%28Android+Developers+Blog%29",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Friends App Android Client Ep15",
+      "summary": "In this episode, Jov Mit makes sure to display a blocking loading while a long-running operation is going on. He handles animating the blocking loading composable nicely between showing and hiding.",
+      "url": "https://www.youtube.com/watch?v=mHm4JpeTtKE",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Staying up to date with new technologies as a Mobile Developer",
+      "summary": "In this video, Natig talks about ways of staying up to date as a mobile app developer.",
+      "url": "https://www.youtube.com/watch?v=A3cT4m02Vqw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Setting up a database with Room — with Roberto Orgiu",
+      "summary": "Two Italian coders live stream their sweary, mostly unsuccessful attempts at coding stuff",
+      "url": "https://www.youtube.com/watch?v=QbL-RncdXbo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Contributing to the Kotlin Compiler",
+      "summary": "In this episode, Jeffrey Van Gogh, Engineering Manager for Android Studio, and Mads Ager, Software Engineer and Tech Lead at Google discuss everything regarding their work on the D8 dexer, the R8 shrinker, and the Kotlin compiler.",
+      "url": "https://www.youtube.com/watch?v=UryyHq45Y_8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin Multiplatform Mobile (KMM) with Mitch Tabian",
+      "summary": "In this episode, Donn talks with Mitch Tabian about Kotlin Multiplatform Mobile, also known as KMM",
+      "url": "https://fragmentedpodcast.com/episodes/210/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Entering the World of Other Platforms Through KMP Gate",
+      "summary": "On May 27th, Seyed Jafari will give us his talk \"Entering the World of Other Platforms Through KMP Gate\".",
+      "url": "https://www.youtube.com/watch?v=-VZjpSw3r5Y",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Nishant Srivistava",
+      "summary": "After a season of podcasting and reading ‘Living By The Code’ Nishant is in the hot seat to talk about GDG, Open Source, throwing pottery and bookbinding.",
+      "url": "https://www.raywenderlich.com/23575428-nishant-srivistava-podcast-s11-e12",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Unit Testing Kotlin Channels & Flows",
+      "summary": "Mohit Sarveiya shares with you how to implement and test Kotlin Channels and Flows with practical examples",
+      "url": "https://www.youtube.com/watch?v=pkNdkrn6ECk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigation: Navigating between modules",
+      "summary": "In this episode, Murat will demonstrate how you can organize the Navigation graph by using nested graphs and using the include tag to import other graphs.",
+      "url": "https://www.youtube.com/watch?v=IvFSJVTGDb4",
+      "sponsored": false
+    }
+  ]
+}

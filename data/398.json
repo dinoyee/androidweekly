@@ -1,0 +1,196 @@
+{
+  "number": 398,
+  "date": "2020-01-26",
+  "href": "/issues/issue-398",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 讓老 Android 函式庫重獲新生",
+      "summary": "Christopher Keenan 分享將函式庫從 Java 轉成 Kotlin 的心得。",
+      "url": "https://chrynan.codes/converting-an-old-java-library-to-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "蝴蝶效應",
+      "summary": "Zac Sweers 回顧過去幾年做過的專案、寫過的文章和發表過的演講，發現其中有趣的成果幾乎都能追溯到當初決定深入探究的幾個問題。",
+      "url": "https://www.zacsweers.dev/butterfly-effects/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tiki 如何讓 Android 建置時間維持 O(1)",
+      "summary": "Tuan Kiet 的專案按功能拆分，每個功能各有一個模組。他分享如何縮短開發單一功能時的建置時間。",
+      "url": "https://medium.com/@nlg.tuan.kiet/o-1-android-build-time-at-tiki-1a27a804bb6a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Bitrise 測試、建置及部署應用程式",
+      "summary": "用 Bitrise 自動化整個 Android 建置流程。只要設定一個自動觸發條件，就能在虛擬機器上執行任意 Gradle 工作，透過 Firebase 整合在虛擬裝置上測試，並依需要隨時部署到 Google Play。立即註冊免費試用！",
+      "url": "https://www.bitrise.io/features/android-features/?utm_source=sponsorship_newsletter&utm_medium=cpc&utm_campaign=androidweekly&utm_content=androidweekly26012020",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為自訂 View 的 XML 屬性撰寫說明",
+      "summary": "Giorgos Neokleous 示範如何為自訂 View 的 XML 屬性加上說明，只要加一段 XML 註解即可。",
+      "url": "https://www.giorgosneokleous.com/2020/01/19/documenting-your-xml-attributes-custom-view/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的 Android CI 建置有多快？為什麼值得關心？",
+      "summary": "Mark Ng 以一個情境說明如何在 CI/CD 系統上追查建置緩慢的原因。",
+      "url": "https://proandroiddev.com/how-fast-are-your-android-ci-builds-and-why-it-matters-a4309e40981f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "你的工具箱裡有什麼？",
+      "summary": "Nate Ebel 分享幾款日常開發 Android 時常用又實用的工具，也介紹相關工具和替代方案，讓讀者有更多選擇。",
+      "url": "https://goobar.io/2020/01/20/android-development-tools-whats-in-your-toolbox/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我從 Kotlin Flow API 學到的事",
+      "summary": "Stavro Xhardha 整理自己學習 Kotlin Flow API 的心得。",
+      "url": "https://www.coroutinedispatcher.com/2020/01/what-i-learned-from-kotlin-flow-api.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "從 RxJava 2 到 Kotlin Flow：執行緒處理",
+      "summary": "Vasya Drobushkov 簡短回顧 RxJava 2 的執行緒處理方式及基本注意事項，再介紹 Kotlin Flow 如何處理執行緒。",
+      "url": "https://proandroiddev.com/from-rxjava-2-to-kotlin-flow-threading-8618867e1955",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "撰寫基本的自訂測試 Rule",
+      "summary": "Carlos Daniel 示範如何撰寫自訂測試 Rule，省去在每個測試中重複撰寫設定程式碼的麻煩。",
+      "url": "https://proandroiddev.com/creating-a-basic-custom-rule-for-testing-8b24ca9bebe5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 MVVM 中搭配使用 LiveData 與 Flow：第 I 部分",
+      "summary": "Süleyman Fatih Giriş 說明如何在 MVVM 模式中搭配使用 Flow 與 LiveData。",
+      "url": "https://proandroiddev.com/using-livedata-flow-in-mvvm-part-i-a98fe06077a0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "我們大規模重寫 Android 應用程式的歷程",
+      "summary": "Aritra Roy 分享團隊決定重寫應用程式的原因、規劃與執行方式，以及過程中遇到的挑戰、犯過的錯和學到的經驗。",
+      "url": "https://blog.gojekengineering.com/the-story-of-our-big-android-app-rewrite-6ede1cc3ad9a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android WebView 中啟用深色主題",
+      "summary": "應用程式已支援深色主題，使用者開啟 WebView 時又會看到什麼？Joe Birch 介紹 WebKit 套件近期為支援 WebView 深色主題所做的工作。",
+      "url": "https://joebirch.co/2020/01/24/enabling-dark-theme-in-android-webviews/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Kotlin Multiplatform 整合 Github Actions",
+      "summary": "Kotlin Multiplatform（KMP）能以同一套工具鏈建置多個平台的產物，但各平台的產物仍須在對應平台上建置。Alec Strong 示範如何用 Github Actions 辦到。",
+      "url": "https://www.alecstrong.com/2020/01/github-actions-mpp/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "部落格文章如何發想",
+      "summary": "Mark Allison 自 2011 年以來寫了超過 450 篇文章，逐漸摸索出自己的寫作流程與節奏。他分享這些經驗，希望幫助其他人找到自己的寫作風格。",
+      "url": "https://blog.stylingandroid.com/blogging-ideation/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 應用程式中存放有作用域的 Dagger 元件",
+      "summary": "許多文章介紹如何在 Dagger 2 使用作用域及建立有作用域的元件，卻很少提到該把這些元件放在哪裡。Alexander Sitnikov 分享幾個實例。",
+      "url": "https://proandroiddev.com/how-to-store-scoped-dagger-components-in-android-applications-4f3e86a5e957",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin 的零成本*抽象",
+      "summary": "型別安全有助於寫出更穩健的程式碼，但過去可能得付出效能代價。Florina Muntenescu 介紹 Kotlin 的 inline class，說明如何兼顧型別安全與效能。",
+      "url": "https://medium.com/androiddevelopers/zero-cost-abstractions-in-kotlin-19b953f3a936",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Action Links 讓使用者找到你的 Action",
+      "summary": "Jessica Earley-Cha 介紹 Action Links，讓使用者能從手機瀏覽器直接開啟 Google Assistant，進入你的 Action。",
+      "url": "https://medium.com/amp/p/63a9728c74d4",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "COBI.Bike 徵 Android 工程師",
+      "summary": "Bosch eBike / COBI.Bike 軟體團隊正在尋找熱愛 Android 開發且經驗豐富的夥伴。歡迎對聯網交通充滿熱情、想在快速成長的新創公司承擔新應用程式開發工作的你加入。",
+      "url": "https://cobibike.recruitee.com/o/android-developer-fmx-1",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android/Kotlin 開發者",
+      "summary": "無論身在何處，都能與全球頂尖品牌合作開發 Android/Kotlin 專案。",
+      "url": "https://x-team.com/remote-android-developer-jobs/?utm_source=androidweekly&utm_medium=email-ad",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Mobimeo GmbH 徵資深 Android 工程師（Kotlin）",
+      "summary": "Mobimeo 正在改變城市的交通方式。我們致力以科技簡化市中心的日常出行。Android 團隊使用 Kotlin 開發交通應用程式，涵蓋地圖、路線規劃與即時導航。",
+      "url": "https://mobimeo.com/jobs/Senior_Android_Engineer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Rainbow",
+      "summary": "以流暢的 API 為 Android 套用漸層與著色效果。",
+      "url": "https://github.com/skydoves/Rainbow",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "fcm-push-plugin",
+      "summary": "可透過 Firebase Cloud Messaging（FCM）傳送推播通知的 IntelliJ IDEA 外掛程式。",
+      "url": "https://github.com/abeade/fcm-push-plugin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxCentralBle",
+      "summary": "供 Android 以中央裝置角色使用 Bluetooth LE 的反應式函式庫，採介面驅動設計。",
+      "url": "https://github.com/uber/RxCentralBle",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "dagger-browser",
+      "summary": "用來瀏覽 SPI 外掛程式所產生 Dagger 相依關係圖的簡易工具。",
+      "url": "https://github.com/snapchat/dagger-browser/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Playtime 2019",
+      "summary": "Playtime 是全球系列活動，由 Google 員工與頂尖開發者分享最新消息與最佳實務，探討如何拓展應用程式或遊戲業務，並在 Android 與 Google Play 上創新。",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc_i9rV2WE-GhWLm4JmsraRM",
+      "sponsored": false
+    }
+  ]
+}

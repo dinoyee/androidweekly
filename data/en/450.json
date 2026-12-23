@@ -1,0 +1,217 @@
+{
+  "number": 450,
+  "date": "2021-01-24",
+  "href": "/issues/issue-450",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Hilt’s ViewModelComponent",
+      "summary": "ViewModelComponent is a component in the Hilt’s component hierarchy that follows the lifecycle of a ViewModel and allows scoping types to it. Manuel Vivo describes how to use it.",
+      "url": "https://medium.com/androiddevelopers/using-hilts-viewmodelcomponent-53b46515c4f4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Parcelable: There's a better way",
+      "summary": "Christopher Keenan introduces a new library that uses Kotlinx Serialization to parcelize objects on Android",
+      "url": "https://chrynan.codes/android-parcelable-theres-a-better-way/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Why we use Kotlin Multiplatform and Redux",
+      "summary": "Kai Widmer presents the implementation of a small but useful Kotlin Multiplatform (Android & iOS) app.",
+      "url": "https://blog.dreipol.ch/trash-disposal-with-kotlin-multiplattform-12abb5b5eb2c",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How do we handle multi-modules navigation on our Android app",
+      "summary": "Philippe Boisney describes how he is using Dependency Injection to resolve some headaches and apply separation of concerns in a heavily multi-module app.",
+      "url": "https://medium.com/back-market-engineering/how-we-handle-multi-modules-navigation-on-our-android-app-25319e62d219",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Clean Runtime Permissions in Android",
+      "summary": "Vasiliy summarizes all the details about runtime permissions in Android as a reference.",
+      "url": "https://www.techyourchance.com/runtime-permissions-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Ktor and GraphQL",
+      "summary": "Enzo Lizama shows how to create a GraphQL server using Ktor",
+      "url": "https://www.raywenderlich.com/18858740-ktor-and-graphql-getting-started",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Helping You Understand The Syntax of Jetpack Compose",
+      "summary": "Jetpack Compose brings a syntax that may look strange for some developers, so Oussama Hafferssas tries to clarify its syntax in this article.",
+      "url": "https://oussamahaff.dev/posts/03_understanding_jetpack_compose_syntax/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Finding the right abstraction",
+      "summary": "Finding the right abstraction is hard! Hannes Dorfmann shares a technique that works well when dealing with String resources on android.",
+      "url": "https://hannesdorfmann.com/abstraction-text-resource/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Epoxy—Build Declarative & Reusable UI Components",
+      "summary": "Epoxy is an Android library for building complex screens in a RecyclerView. Seanghay looks and how and why it might be useful when using reusable components.",
+      "url": "https://proandroiddev.com/epoxy-build-declarative-reusable-ui-components-3d10d2b09cb6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "How runBlocking May Surprise You",
+      "summary": "Max Kachinkin analyzes why a seemingly harmless runBlocking piece of code could freeze your Android app.",
+      "url": "https://proandroiddev.com/how-to-deadlock-your-android-app-with-runblocking-8dab02c2624d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "What’s new in Hilt and Dagger 2.31",
+      "summary": "Hilt is a dependency injection tool build on Dagger. Jaewoong Eum digs into what's new in the recently released version 2.31.",
+      "url": "https://proandroiddev.com/whats-new-in-hilt-and-dagger-2-31-c46b7abbc64a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Debugging Proguard configuration issues",
+      "summary": "Vasya Drobushkov introduces a plan to find what part of Proguard causing an issue, so you can debug them more effectively.",
+      "url": "https://krossovochkin.com/posts/2021_01_18_debugging_proguard_configuration_issues/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Sealed goodies coming in Kotlin 1.5",
+      "summary": "Márton Braun demonstrates some new goodies coming in Kotlin 1.5, like sealed interfaces.",
+      "url": "https://zsmb.co/sealed-goodies-coming-in-kotlin-1-5/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "3 Android Cases: JUnit 4 Rules to JUnit 5 Extensions",
+      "summary": "If you're considering moving from JUnit 4 to 5, this article by Vlad Sonkin shows what JUnit 5 Extensions are and how to migrate JUnit 4 Rules.",
+      "url": "https://vladsonkin.com/3-android-cases-junit-4-rules-to-junit-5-extensions/?utm_source=feedly&utm_medium=rss&utm_campaign=3-android-cases-junit-4-rules-to-junit-5-extensions",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Language Injections in Android Studio / IntelliJ IDEA",
+      "summary": "Android Studio language injection allows you to work with different languages in the same file. Rebecca Franks shows how this can be enabled for something like SQL or OpenGL.",
+      "url": "https://riggaroo.dev/language-injections-in-android-studio-intellij-idea/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Using Swift Packages in a Kotlin Multiplatform project",
+      "summary": "If you're using Kotlin to write iOS or macOS Swift code, John O'Reilly shows you how to import and use Swift packages.",
+      "url": "https://johnoreilly.dev/posts/kotlinmultiplatform-swift-package/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Advanced FP for the Enterprise Bee: Higher Kinded Types",
+      "summary": "Garth Gilmour continues a series on Functional Programming in Kotlin, completing the set by explaining Higher Kinded Types.",
+      "url": "https://medium.com/google-developer-experts/advanced-fp-for-the-enterprise-bee-higher-kinded-types-c6742e24527",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Place a sponsored post & reach over 66k Android devs",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Senior Android Engineer (Search Integration Team)",
+      "summary": "Using the latest Android and Elastic Search technology, you'll work on a leading off-the-pavement GPS app that affects millions of users. At onX we bring our devotion to the outdoors to work daily with a singular, powerful goal; to awaken the adventurer inside everyone.",
+      "url": "https://onxmaps.hrmdirect.com/employment/job-opening.php?req=1485116",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Music Lover",
+      "summary": "Stationhead is building the future of radio. Join us! Seeking an Android Specialist—no full-stack or iOS coding required. Clean and modern 100% Kotlin codebase. Rx mastery a plus. We offer competitive pay and benefits, unlimited PTO, and pre-series-A equity.",
+      "url": "https://angel.co/company/stationhead/jobs/633611-android-developer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "synth-android",
+      "summary": "Synth is CRED's inbuilt library for using Neumorphic components in your app.",
+      "url": "https://github.com/CRED-CLUB/synth-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "parcelable",
+      "summary": "Android Parcelable support for the Kotlinx Serialization library",
+      "url": "https://github.com/chRyNaN/parcelable",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "multiplatform-redux-sample",
+      "summary": "Get an overview and reminders for the waste disposal dates in zurich within your region. This app is built with KMM and ReduxKotlin for android and iOS.",
+      "url": "https://github.com/dreipol/multiplatform-redux-sample",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Results of the First Kotlin Multiplatform Survey",
+      "summary": "This past November, Jetbrains conducted our first-ever Kotlin Multiplatform survey. Alex Anisimov writes about the findings from that survey.",
+      "url": "https://blog.jetbrains.com/kotlin/2021/01/results-of-the-first-kotlin-multiplatform-survey/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin Roadmap Q1 2021",
+      "summary": "Jetbrains releases the Kotlin roadmap for early 2021.",
+      "url": "https://kotlinlang.org/roadmap.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Ktor 1.5.0 Released",
+      "summary": "Hadi Hariri announces the release of Ktor 1.5.0, which comes with new features, bug fixes, and new docs!",
+      "url": "https://blog.jetbrains.com/ktor/2020/12/22/ktor-1-5-0-released/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Introduction to Motion Layout",
+      "summary": "Sean McQuillan gives us a preview for Motion Layout, Motion Editor, and more!",
+      "url": "https://www.youtube.com/watch?v=M1jE3W3_NTQ",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Motion Layout: ConstraintSet animations",
+      "summary": "Sean will show us how to use ConstraintSets and Transitions to define animations from multiple views in Motion Layout",
+      "url": "https://www.youtube.com/watch?v=-POu45WaSsc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Compose Desktop with Sebastian Aigner",
+      "summary": "Sebastian Aigner, Developer Advocate at JetBrains talks about Jetpack Compose Desktop, a new declarative UI framework for Desktop applications written in Kotlin.",
+      "url": "https://thebakery.dev/04/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "5 Cool Tips for Android Emulator",
+      "summary": "Vlad Sonkin prepared 5 cool tips for the Android Emulator that can be useful in Android development.",
+      "url": "https://www.youtube.com/watch?v=UMs7_B63KEE&feature=youtu.be",
+      "sponsored": false
+    }
+  ]
+}

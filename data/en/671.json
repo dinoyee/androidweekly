@@ -1,0 +1,189 @@
+{
+  "number": 671,
+  "date": "2025-04-20",
+  "href": "/issues/issue-671",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Have you paid your 20% mobile release “tax”?",
+      "summary": "Join mobile leaders from Skyscanner and SoFi on May 8 to find out just how much your outdated mobile release processes are actually costing you—and learn the ROI of updating how you work and ship. Register for the live discussion.",
+      "url": "https://www.runway.team/webinar/the-roi-of-mobile-release-management?utm_source=newsletter&utm_medium=android-weekly&utm_campaign=apr-20-25",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Exploring Jetpack Compose: DockedSearchBar",
+      "summary": "Joe Birch explores the DockedSearchBar composable in Jetpack Compose Material3, highlighting its docked layout that integrates seamlessly within app content and supports customizable input fields and expandable search suggestions.",
+      "url": "https://joebirch.co/android/exploring-jetpack-compose-dockedsearchbar/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Netflix App Testing At Scale",
+      "summary": "Ken Yee of Netflix outlines their scalable Android testing strategy, emphasizing team-owned tests, layered test types, and broad physical device coverage to ensure quality and reduce flakiness.",
+      "url": "https://medium.com/androiddevelopers/netflix-app-testing-at-scale-eb4ef6b40124",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "AI Model Showdown: Who Fixes Android Crashes Best?",
+      "summary": "See how AI models stack up at generating code fixes for Android and iOS crashes. Instabug benchmarks the leading models from OpenAI, Google, Anthropic, and Meta to reveal surprising platform-specific strengths and which models deliver the most accurate solutions for your debugging arsenal.",
+      "url": "https://www.instabug.com/blog/benchmarking-ai-code-fix-mobile-crashes?utm_source=androidweekly&utm_medium=newsletters&utm_campaign=androidweekly-q125-ai-code-fix-benchmarks",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Maps in Jetpack Compose — A beginner’s guide",
+      "summary": "Anitaa Murthy provides a beginner-friendly guide to integrating Google Maps into Jetpack Compose, covering setup, map configuration, and adding markers with customizable options.",
+      "url": "https://blog.kotlin-academy.com/maps-in-jetpack-compose-a-beginners-guide-a7f01e1c3ff4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "The Story Behind K2 Mode and How It Works",
+      "summary": "Yan Zhulanow details the development of IntelliJ IDEA’s K2 mode, highlighting its concurrency-friendly architecture, elimination of global locks, and the introduction of the Kotlin Analysis API to enhance performance, scalability, and maintainability of Kotlin support in the IDE.",
+      "url": "https://blog.jetbrains.com/idea/2025/04/the-story-behind-k2-mode-and-how-it-works/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Your App Codebase is Slowly Turning Into a Monster",
+      "summary": "Narayan Panthi discusses how growing Android codebases can become unmanageable over time and advocates for modularization, scalable architecture, and adopting modern technologies to maintain performance and developer productivity.",
+      "url": "https://levelup.gitconnected.com/your-codebase-is-slowly-turning-into-a-monster-88f2f7f358f7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding DisposableEffect, LaunchedEffect, and Composables",
+      "summary": "Sahil Thakar clarifies the execution order of key side-effect functions in Jetpack Compose, helping developers better manage side effects and lifecycle events.",
+      "url": "https://proandroiddev.com/understanding-execution-order-in-jetpack-compose-disposableeffect-launchedeffect-and-composables-d2d0b75b7ec8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Configuring multiple SQLite databases in Android with SQLDelight 2",
+      "summary": "Amanda Hinchman demonstrates configuring multiple SQLite databases in Android using SQLDelight 2, integrating Hilt and KSP to manage distinct database instances within a modular architecture.",
+      "url": "https://proandroiddev.com/configuring-multiple-sqlite-databases-in-android-with-sqldelight-2-79fa2769b522",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Kotlin Coroutines: The real difference between Job.cancel() and Scope.cancel()",
+      "summary": "Anatolii Frolov explains the key difference between job.cancel() and scope.cancel() in Kotlin coroutines, focusing on their impact on coroutine lifecycle management in Android.",
+      "url": "https://proandroiddev.com/kotlin-coroutines-the-real-difference-between-job-cancel-and-scope-cancel-05e1d9dd5245",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Understanding Kotlin Generics Through a Fantasy Story",
+      "summary": "Suhyeon Kim explains Kotlin generics through a fantasy narrative, illustrating concepts like variance, type erasure, and reified types to make them more accessible.",
+      "url": "https://proandroiddev.com/understanding-kotlin-generics-through-a-fantasy-story-6143b49e0c4d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Migrating To Kotlin 2.0 In Your Jetpack Compose Project",
+      "summary": "Tomer Pacific outlines the steps to migrate a Jetpack Compose project to Kotlin 2.0, emphasizing the adoption of the Compose Compiler Gradle plugin and the transition to Gradle Version Catalogs for managing dependencies. ￼",
+      "url": "https://proandroiddev.com/migrating-to-kotlin-2-0-in-your-jetpack-compose-project-315426b88d66",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lint Be Gone: Speed Up Your Android Release APK Builds",
+      "summary": "Ademir Queiroga explains how disabling the lintVitalAnalyzeRelease task in Gradle can significantly reduce Android release APK build times, particularly in CI environments where linting isn’t essential.",
+      "url": "https://proandroiddev.com/lint-be-gone-speed-up-your-android-release-apk-builds-aafb7cf430a7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Getting Started with Material Design 3 in Jetpack Compose",
+      "summary": "Mubarak Native offers a practical introduction to using Material Design 3 in Jetpack Compose, focusing on theming and updated components for building modern, adaptive UIs.",
+      "url": "https://proandroiddev.com/getting-started-with-material-design-3-in-jetpack-compose-e2e6db2b9fce",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Making Android Code Cleaner with Use Cases",
+      "summary": "Siarhei Krupenich advocates for replacing bloated interactors with single-responsibility use cases in Kotlin Coroutines to improve testability, maintainability, and adherence to Clean Architecture principles.",
+      "url": "https://proandroiddev.com/making-android-code-cleaner-with-use-cases-a-practical-approach-using-kotlin-coroutines-2700e724c4fd",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Leveraging Sealed Classes and Interfaces for Better Domain Modeling",
+      "summary": "Ignacio Carrión demonstrates how Kotlin’s sealed classes and interfaces can enhance domain modeling by enabling exhaustive when expressions, ensuring type safety, and providing clear, maintainable representations of domain concepts.",
+      "url": "https://carrion.dev/en/posts/sealed-classes-domain-modeling/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "Advertise to more than 80k Android developers!",
+      "summary": "We reach out to more than 80k Android developers around the world, every week, through our email newsletter and social media channels. Advertise your Android development related service or product!",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "JsonVisualizer",
+      "summary": "A cross-platform desktop application for visualizing and exploring JSON data built with Compose Desktop.",
+      "url": "https://github.com/Abhay-cloud/JsonVisualizer",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Learn-Kotlin-Flow",
+      "summary": "Learn Kotlin Flow by real examples for Android",
+      "url": "https://github.com/amitshekhariitbhu/Learn-Kotlin-Flow",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "App Platform",
+      "summary": "Amazon introduces App Platform, a lightweight framework for Kotlin Multiplatform projects that emphasizes modular architecture, lifecycle-aware scopes, and decoupled UI through presenters and renderers, with default support for kotlin-inject-anvil and Compose Multiplatform",
+      "url": "https://amzn.github.io/app-platform/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "KotlinConf 2025: Last Tickets, Epic Talks, an Evening to Remember & More",
+      "summary": "From not-to-miss sessions to the legendary party, here’s a quick preview of everything waiting for you in Copenhagen, Denmark, on May 21–23.",
+      "url": "https://blog.jetbrains.com/kotlin/2025/04/kotlinconf-2025-last-tickets-and-highlights/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Earning Google’s Recognition",
+      "summary": "In this interview, Harun shares his journey from humble beginnings to Google recognition, highlighting the impact of tech communities, overcoming challenges, and the role of event organizing and mentoring in his growth.",
+      "url": "https://www.youtube.com/watch?v=jfrHUpjxGjo",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Clean Architecture: The ONE Change That Transforms Use Cases",
+      "summary": "Philipp Lackner goes over why 99% of Android devs misunderstand use cases which leads to an overcomplicated useless architecture and how you can avoid that.",
+      "url": "https://www.youtube.com/watch?v=xrxC5gRNV48",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Every Developer Needs a Side Hustle - Coding Vlog (ep. 2)",
+      "summary": "Daniel Atitienei shares thoughts on why you need a side hustle as a software engineer.",
+      "url": "https://www.youtube.com/watch?v=dqf6AACOxKc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Ktor vs. Spring Boot - Which Backend Framework Is Best For Mobile Developers?",
+      "summary": "Philipp Lackner compares two popular backends among Kotlin developers: Spring Boot and Ktor.",
+      "url": "https://www.youtube.com/watch?v=dllAAFuqmt4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Devs Live Stream - 16-Apr-2025",
+      "summary": "Jov Mit's live stream recording, focusing on: Compose: Composition, Recomposition, Optimization and AI Integrations for Android Devs",
+      "url": "https://www.youtube.com/watch?v=LSx5Ct4dPBc",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "number": 203,
+  "date": "2016-05-01",
+  "href": "/issues/issue-203",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 RenderScript 輕鬆快速處理影像",
+      "summary": "想用幾行程式碼加快影像編輯速度？想發揮手機 GPU 的運算能力，又省去使用 OpenCL 的複雜步驟？RenderScript 正適合你。",
+      "url": "https://medium.com/@qhutch/android-simple-and-fast-image-processing-with-renderscript-2fa8316273e1#.yn6k7hups",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "理解 Android 的命名慣例",
+      "summary": "本文深入探討 Task、Process、Activity、Fragment、Context 等名稱的意義。",
+      "url": "https://tir38.com/archives/1423",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "函式庫與 SDK 的效能問題",
+      "summary": "許多函式庫與 SDK 會大幅拖慢應用程式啟動速度，也會引發其他效能問題。開發者通常對其內部實作所知有限，因此很難找出延遲的源頭。",
+      "url": "http://blog.nimbledroid.com/2016/04/25/problems-with-libraries-and-sdks.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 的格狀版面配置",
+      "summary": "Dmytro Danylyk 認為 GridLayout 不該被遺忘，因此撰文介紹它在哪些情境下依然相當實用。",
+      "url": "https://medium.com/google-developer-experts/android-grid-layout-1faf0df8d6f2#.9sqygs91u",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "介面隔離原則",
+      "summary": "Donn Felker 延續系列文章，這次介紹介面隔離原則。",
+      "url": "https://realm.io/news/donn-felker-solid-part-4/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 技術稽核",
+      "summary": "稽核 iOS 和 Android 應用程式已是 Karumi 團隊日常工作的一環。這份文件依技術領域整理團隊認為最重要的檢查項目。",
+      "url": "http://karumi.github.io/AndroidAudit/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 無障礙測試",
+      "summary": "選對工具，團隊就能兼顧無障礙需求。本文分享幾種做法，幫助團隊將無障礙功能納入產品，並在成品測試時一併檢查。",
+      "url": "https://robots.thoughtbot.com/accessibility-testing-on-android",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Keddit 第 8 篇：用 Kotlin 處理螢幕方向變更",
+      "summary": "第 8 篇透過可實際操作的 Kotlin 應用程式，說明如何正確處理裝置方向變更，讓執行階段的設定變動不會造成已取得的新聞遺失。",
+      "url": "https://medium.com/@juanchosaravia/keddit-part-8-orientation-change-with-kotlin-parcelable-data-classes-f28136e8a6a8#.8kjyczg37",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "ITDD：用 RESTMock 在 Android 上進行 Instrumentation TDD",
+      "summary": "介紹一個模擬 REST 服務的新函式庫及其用法。",
+      "url": "https://medium.com/@andrzejchm/ittd-instrumentation-ttd-for-android-4894cbb82d37#.2lpba527y",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "進階 RxJava：Google Agera 與 ReactiveX 比較",
+      "summary": "Dávid Karnok 深入探討 Google 全新反應式函式庫 Agera 的實作細節。",
+      "url": "http://akarnokd.blogspot.hu/2016/04/google-agera-vs-reactivex.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Studio 2.1 支援 Android N 開發人員預覽版",
+      "summary": "Google 已發布 Android Studio 2.1，支援 Android N 開發。",
+      "url": "http://android-developers.blogspot.com/2016/04/android-studio-21-supports-android-n.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 SQLDelight 輕鬆保存 Android 資料",
+      "summary": "Alexandru Simonescu 詳細說明如何在自己的應用程式中使用 SQLDelight 封裝函式庫。",
+      "url": "http://blog.alexsimo.com/delightful-persistence-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "輕鬆為行動應用程式導入持續整合",
+      "summary": "Android 開發者，該提升開發效率了！Greenhouse 是雲端持續整合服務，每次提交程式碼都會自動建置、測試及分發應用程式，省去繁複的設定，幫你更快將更高品質的應用程式交到使用者手上。",
+      "url": "http://greenhouseci.com/?utm_source=androidweekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "Sympli：加快設計交付與實作",
+      "summary": "Sympli 是支援 Sketch、Photoshop 和 IDE 的設計交付與協作工具，能減少例行工作。Sympli 的 Android Studio 外掛程式擴充了自動完成功能，也能檢視設計稿、同步素材，並設定素材自動重新命名的規則，加快設計實作。",
+      "url": "https://sympli.io/?utm_source=WebAd&utm_medium=banner&utm_campaign=AndroidWeekly",
+      "sponsored": true
+    },
+    {
+      "section": "Sponsored",
+      "title": "最輕鬆的求職方式",
+      "summary": "在 Hired 填妥個人資料，就能立即向平台上的 3,500+ 家公司應徵，等公司主動帶著錄取邀約來找你，一開始就列明薪資與股權條件。今天就來試試。",
+      "url": "https://hired.com/?utm_source=newsletter&utm_medium=androidweekly&utm_term=cat-tech-android&utm_campaign=q2-16&utm_location=us&utm_content=easiest",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Navenio Ltd 招募 Android 開發者",
+      "summary": "我們是從牛津大學屢獲肯定的資訊科學系衍生而來的公司，開發先進的室內定位服務。加入位於牛津市中心的團隊，一起將技術推向新市場。",
+      "url": "http://stackoverflow.com/jobs/114992/android-engineer-indoor-location-navenio-spinout-from",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師",
+      "summary": "Centralway 的願景是打造全球領先的行動銀行平台。我們正在尋找技術純熟的 Android 工程師，一起改變行動銀行的未來。",
+      "url": "https://www.centralway.com/en/careers/open-positions/details#oOgFZfws",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Agera",
+      "summary": "Google 剛發布 Agera，提供一組類別與介面，協助開發者為 Android 撰寫函數式、非同步與反應式應用程式。Wiki 提供入門介紹，另外也有一則 issue 討論 Agera 與 RxJava 的差異。",
+      "url": "https://github.com/google/agera",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Flaggr-android",
+      "summary": "這個函式庫可依 Context 啟用或停用特定功能、部分程式碼，或同時控制兩者。",
+      "url": "https://github.com/blablacar/flaggr-android",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Retrolambda（Jake Wharton 分支）",
+      "summary": "Retrolambda 將 Java 8 的 lambda 運算式移植到 Java 7、6 和 5。Jake Wharton 的分支加入多項最佳化，減少每個 lambda 產生的方法數。",
+      "url": "https://github.com/JakeWharton/retrolambda",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxDrive",
+      "summary": "Google Drive Android API 的 RxJava 封裝函式庫。",
+      "url": "https://github.com/francescocervone/RxDrive",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RESTMock",
+      "summary": "RESTMock 建構於 Square 的 okhttp/MockWebServer 之上，可用 Hamcrest 比對器比對 HTTP 請求，並指定要傳回的回應。",
+      "url": "https://github.com/andrzejchm/RESTMock",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio v2.1 進入穩定版發布管道",
+      "summary": "此版本支援 Android N 與多項 Java 8 語言功能，半正式地改用 Jack 編譯器，也更新了新增專案精靈，並進一步改善速度更快的新版 Android Emulator。",
+      "url": "http://www.androidpolice.com/2016/04/26/android-studio-v2-1-released-to-stable-channel-with-support-for-android-n-java-8-language-features-and-more/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Studio 2.1 有哪些新功能？",
+      "summary": "跟著 Reto Meier 在 Android Tool Time 深入了解 Android Studio 2.1。",
+      "url": "https://www.youtube.com/watch?v=ZOz_yr8Yxq8&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Rebecca Franks 聊 Android",
+      "summary": "Rebecca Franks 與 Kenneth、Kevin 和 Len 聊聊 Android 行動開發、Google 的開發者平台，以及她最近獲得的 Google Developer Expert 肯定。",
+      "url": "https://soundcloud.com/zadevchat/episode-39-android-with-rebecca-franks",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Decompress 1",
+      "summary": "Decompress 首集聊到大家愛用的字型、對 Xcode 的不滿、測試的難處，以及 Google 近期推出、引發熱烈討論的函式庫 Agera。",
+      "url": "http://fragmentedpodcast.com/episodes/37/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "認識 AutoValue：省去樣板程式碼的值型別",
+      "summary": "AutoValue 是方便建立不可變值型別的 Java 函式庫。本文介紹如何用它更快寫出更好的程式碼。",
+      "url": "https://caster.io/episodes/understanding-autovalue-autovalue-value-types-minus-boiler-plate-part-1/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android Dialogs：Roberto Orgiu",
+      "summary": "Huyen 與 Roberto Orgiu 聊聊 Zeroconf 和 Droidcon Italy。Roberto 是來自都靈的 Android 開發者，也是 Droidcon Italy 團隊的一員。",
+      "url": "https://www.youtube.com/watch?v=9FgckneXC7U&feature=youtu.be",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "開發者調查",
+      "summary": "想知道自己和國內其他開發者在程式語言、開發工具或軟體類型上有何異同嗎？花 15 分鐘填寫 VisionMobile 的 Developer Tools Benchmarking 調查，分享工具的好用與惱人之處、你正在開發什麼、為何開發，以及你都去哪裡找做法。",
+      "url": "http://vmob.me/DE3Q16AndroidWeekly",
+      "sponsored": false
+    }
+  ]
+}

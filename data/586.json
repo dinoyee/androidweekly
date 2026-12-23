@@ -1,0 +1,147 @@
+{
+  "number": 586,
+  "date": "2023-09-03",
+  "href": "/issues/issue-586",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Jetpack Glance 製作應用程式小工具",
+      "summary": "Victor Brandalise 帶你快速走過用 Jetpack Glance 製作應用程式小工具的流程。",
+      "url": "https://proandroiddev.com/building-a-widget-using-jetpack-glance-59317dfbfe9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "10 月 4–5 日參加 Mobile DevOps Summit 2023",
+      "summary": "這場為期兩天的免費活動邀請 eBay、Reddit、AWS 等企業的 50+ 位業界講者，帶來 40+ 場工作坊與議程。從實際案例了解團隊如何成功導入 Mobile DevOps，歡迎查看講者名單。",
+      "url": "https://summit.bitrise.io/page/2783516/speakers?utm_source=sponsorship&utm_medium=cpc&utm_campaign=mobile-devops-summit-2023&utm_content=androidweeklyQ3",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Konsist 重構多模組 Kotlin 專案",
+      "summary": "Igor Wojda 以一個簡單的虛構專案示範重構，運用 Konsist 靜態分析工具檢查程式碼的一致性，讓重構順利進行。",
+      "url": "https://proandroiddev.com/refactoring-multi-module-kotlin-project-with-konsist-f0de0de59a3d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解析 Android 安全性，第 4 篇：不安全的身分驗證",
+      "summary": "Ed Holloway-George 繼續探討 OWASP Top 10 for Mobile，這次聚焦身分驗證。",
+      "url": "https://www.spght.dev/articles/31-08-2023/owasp-m4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 Espresso 測試與 Compose 互通",
+      "summary": "從 Android Views 遷移至 Compose 後，原有的 Espresso 測試可能無法再與畫面元件互動。Joe Birch 提供了一個替代做法。",
+      "url": "https://joebirch.co/android/compose-interoperability-in-espresso-tests/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用標籤在 GitHub Actions 執行 Kotlin Multiplatform CI 驗證",
+      "summary": "Aleksander Jaworski 示範如何為 Kotlin Multiplatform 程式碼庫設定持續整合。",
+      "url": "https://akjaw.com/kotlin-multiplatform-github-actions-ci-verification-labels/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "讓 ADB 靈活處理多台裝置",
+      "summary": "Zarah Dominguez 示範如何撰寫 shell 指令稿，讓你在連接多台裝置時，也能順利使用 adb 測試深層連結。",
+      "url": "https://zarah.dev/2023/08/30/adb-deeplinks.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 KMP 將 Android 應用程式移植到 iOS，第 I 篇：起步與架構",
+      "summary": "Igor Escodro 整理將 Android 應用程式遷移至 Kotlin Multiplatform 的主要步驟、實用技巧，以及過程中遇到的挑戰。",
+      "url": "https://proandroiddev.com/migrating-an-android-app-to-ios-with-kmp-part-i-first-steps-and-architecture-cd151a930bc9",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Material 3 Adaptive：用 Jetpack Compose 輕鬆打造響應式版面配置",
+      "summary": "Dylan Roussel 介紹新的 Jetpack Compose 函式庫 Material 3 Adaptive。",
+      "url": "https://evowizz.dev/blog/first-look-m3-compose-adaptive",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "撰寫方便 Swift 使用的 Kotlin Multiplatform API，第 VIII 篇：泛型",
+      "summary": "André Oriani 示範如何撰寫讓 iOS 團隊成員用得順手的 Kotlin 函式庫，本篇探討泛型。",
+      "url": "https://proandroiddev.com/writing-swift-friendly-kotlin-multiplatform-apis-part-viii-generics-da682b6aa748",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者推廣你的服務",
+      "summary": "我們每週透過電子報和社群媒體，觸及全球超過 80k 名 Android 開發者。如果你的產品或服務能幫助 Android 開發者，歡迎聯絡我們，在接下來的週報刊登贊助貼文！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（遠端）",
+      "summary": "Scruff 和 Jack’d 是全球規模名列前茅的兩款 Android LGBTQ+ 交友應用程式。我們正在南美洲、北美洲及歐洲招募經驗豐富的 Android 工程師，一起打造下一代 Scruff 和 Jack’d。",
+      "url": "https://grnh.se/922e96194us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Essenty",
+      "summary": "Essenty 將 Android 的 Parcelable 介面，以及 kotlin-parcelize 編譯器外掛提供的 @Parcelize 註解帶到 Kotlin Multiplatform，讓兩者都能在共用程式碼中使用。",
+      "url": "https://github.com/arkivanov/Essenty#parcelable-and-parcelize",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Dagger 2.48 初步支援 KSP",
+      "summary": "Dagger 2.48 包含 Dagger 和 Hilt 的 alpha 版 KSP 處理器。",
+      "url": "https://github.com/google/dagger/releases/tag/dagger-2.48",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "adb_deeplink.sh",
+      "summary": "這個指令稿可動態選擇執行 adb 深層連結指令的裝置。偵測到多台裝置時，會詢問要將指令送到哪一台。",
+      "url": "https://gist.github.com/zmdominguez/1b74a2fa6bb027870362a3ca5202a8df",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose Multiplatform 1.5.0 發布",
+      "summary": "Compose Multiplatform 1.5.0 已可使用，將 Kotlin 的 Jetpack Compose 宣告式 UI 框架從 Android 延伸到桌面、iOS 和網頁。",
+      "url": "https://blog.jetbrains.com/kotlin/2023/08/compose-multiplatform-1-5-0-release/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "從地圖延伸到環境：認識 Environment APIs",
+      "summary": "Google Maps 發表新的太陽能、空氣品質與花粉 API。",
+      "url": "https://cloud.google.com/blog/products/maps-platform/going-beyond-map-introducing-environment-apis/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Accompanist 為何棄用部分功能",
+      "summary": "Stefan Jovanović 探討 Accompanist 函式庫中的多項功能為何陸續遭棄用。",
+      "url": "https://www.youtube.com/watch?v=7VAUXo_TgTk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Android 螢幕截圖測試逐步指南",
+      "summary": "Charfaoui Younes 逐步示範如何使用 Shot 函式庫，在 Android 實作螢幕截圖測試。",
+      "url": "https://www.youtube.com/watch?v=y8uhCQjHkWk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "手動依賴注入與移除 Dagger 完整指南",
+      "summary": "Philipp Lackner 探討如何移除 Dagger-Hilt，改為手動注入依賴，保有依賴注入的優點，同時盡量縮短建置時間、減少錯誤。",
+      "url": "https://www.youtube.com/watch?v=eX-y0IEHJjM",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "number": 362,
+  "date": "2019-05-19",
+  "href": "/issues/issue-362",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Android CameraX：相機預覽畫面",
+      "summary": "實作相機預覽畫面一直都不容易。早期的 Camera API 已淘汰，接替它的 Camera2 API 雖有改善，用起來卻很複雜。本文介紹 CameraX 如何有望解決這些問題。",
+      "url": "https://joebirch.co/2019/05/15/exploring-camerax-on-android-camera-view/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用相依性注入保留 Grox 狀態",
+      "summary": "Pratyush Kshirsagar 說明如何用 toothpick 注入相依物件，在特定 Activity 中保留 Grox 狀態。",
+      "url": "https://medium.com/groupon-eng/preserving-grox-state-with-dependency-injection-9b891a66fb68",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "自信寫程式：Kotlin 與 Android 課程",
+      "summary": "由你熟悉且信賴的作者親自授課。看看為什麼 Fortune 500 企業選擇 Big Nerd Ranch 培訓工程師與設計師。約一週就能完成密集訓練！",
+      "url": "https://www.bignerdranch.com/bootcamps/platforms/android/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何加快 Android 專案的建置速度",
+      "summary": "Prateek Phoenix 分享如何找出建置瓶頸、更新工具並調整設定，縮短專案的建置時間。",
+      "url": "https://medium.freecodecamp.org/how-to-improve-the-build-speed-of-your-android-projects-bd49029d8602",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Vettery 找 Android 工作",
+      "summary": "Vettery 專門媒合開發職缺，求職者完全免費。提交個人檔案並通過審核後，就有機會直接收到正在擴編開發團隊的頂尖企業邀你面試。",
+      "url": "https://www.vettery.com/tech?utm_source=newsletter&utm_medium=androidweekly&utm_term=tech&utm_content=grouped&utm_campaign=ad-75450",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "手勢導覽概覽",
+      "summary": "Android Q 導入手勢導覽，是 Google I/O 2019 的 Android 重大消息之一。Mark Allison 探討這項改變會如何影響部分應用程式。",
+      "url": "https://blog.stylingandroid.com/gesture-navigation-overview/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "宣告式 UI 學習資源",
+      "summary": "Leland Richardson 於 2018 年 2 月受聘參與 Jetpack Compose 開發。有人問他，有哪些文章或影片能幫助理解 Compose 的程式設計模型，他在這裡列出推薦資源。",
+      "url": "http://intelligiblebabble.com/content-on-declarative-ui/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解構宣告有什麼問題？",
+      "summary": "Maria Neumayer 很喜歡 Kotlin，唯獨對解構宣告有意見。她介紹解構宣告的作用，也說明自己不喜歡它的原因。",
+      "url": "https://medium.com/a-problem-like-maria/a-problem-like-destructuring-declarations-95f10375ea8a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pepperfry 的 Kotlin 遷移實錄（下）：遷移流程",
+      "summary": "Karan Trehan 分享將應用程式從 Java 遷移到 Kotlin 的流程，涵蓋環境設定、分模組遷移、納入測試案例，以及每週的知識分享會。",
+      "url": "https://medium.com/pepperfry-tech/kotlin-migration-pepperfry-part-two-process-addf40890c1d",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 開發者的進階之路 2",
+      "summary": "這是 Moyinoluwa 系列文章的最後一篇，介紹其他職級、各階段可以期待什麼，以及 Android 開發社群專家的親身經歷。",
+      "url": "https://moyinoluwa.dev/leveling-up-as-an-android-dev-part-two",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "以 Kotlin Coroutines 在 Android 實作 Coordinator 模式",
+      "summary": "Mayank Mehta 介紹如何用 Kotlin Coroutines 處理動態導覽，根據伺服器回應決定導覽流程。",
+      "url": "https://medium.com/capital-one-tech/coordinator-pattern-in-android-with-kotlin-coroutines-fcdf79a089de",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android Q 的不相容變更",
+      "summary": "Sebastian Lobato Genco 以自己已上線的應用程式為例，探討 Android Q 發布後，這些變更會帶來哪些實際影響。",
+      "url": "https://medium.com/q42-engineering/android-q-changes-17e4c68a4d31",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "動手用 Material Components for Android：Chips",
+      "summary": "Nick Rout 介紹 Material 的 Chips 元件，以及如何在 Android 應用程式中使用它。",
+      "url": "https://medium.com/over-engineering/hands-on-with-material-components-for-android-chips-21dc67c8b956",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Android 上用 Ktor 發送 HTTP 請求",
+      "summary": "Amr Yousef 介紹 Ktor，這套新框架可用來建置非同步伺服器與用戶端。Ktor 以 100% Kotlin 撰寫，採用 Coroutines，並支援多平台專案。",
+      "url": "https://www.amryousef.me/android-ktor",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotlin 實作鐵路導向程式設計",
+      "summary": "Antony Harfield 經常使用 Result 型別。他以鐵路分岔說明這種用法的理論基礎，以及 Result 為何適合用來處理錯誤。",
+      "url": "https://medium.com/@antonyharfield/railway-oriented-programming-in-kotlin-f1bceed399e5",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Zomato 如何將 Android 應用程式建置時間縮短 95%",
+      "summary": "縮短建置時間攸關開發者的工作體驗與使用者滿意度。Arnav Gupta 帶你透過幾個步驟加快 Gradle 建置。",
+      "url": "https://medium.com/@championswimmer/bringing-android-app-build-times-down-by-95-at-zomato-a505d938e9b8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用數據看 OkHttp 改用 Kotlin 的成果",
+      "summary": "Jesse Wilson 參與將 OkHttp 的實作語言從 Java 改為 Kotlin，並維持 API 不變。他藉此機會比較同一套 API 的 Java 與 Kotlin 實作。",
+      "url": "https://publicobject.com/2019/05/13/metrics-for-okhttps-kotlin-upgrade/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "為 Android 自製實體開關",
+      "summary": "喜歡動手改造硬體嗎？這篇文章教你製作可與 Android 裝置互動的實體旋鈕。",
+      "url": "https://ataulm.wordpress.com/2019/05/16/building-custom-switch-devices-for-android/",
+      "sponsored": false
+    },
+    {
+      "section": "Sponsored",
+      "title": "刊登贊助文章，觸及超過 66k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 工程師",
+      "summary": "Dialpad Talk、Support、Sell 與 UberConference 涵蓋現代企業各種通訊需求。全系列產品皆採用 Dialpad 的專有技術 VoiceAI，協助企業從對話中發掘有用資訊、提升生產力。",
+      "url": "https://careers.jobscore.com/careers/dialpad/jobs/senior-android-engineer-dHfMJUuxKr6y08aICoXfFy",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ColorPickerView",
+      "summary": "🎨 最標準、功能最強大的選色器函式庫。",
+      "url": "https://github.com/skydoves/ColorPickerView",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "RxDogTag",
+      "summary": "自動標記 RxJava 2 最初呼叫 subscribe 的位置，方便追查 onError() 的來源。",
+      "url": "https://github.com/uber/RxDogTag",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "用 Android Jetpack 與 Kotlin 開發 Android 應用程式",
+      "summary": "Google 與 Udacity 合作推出免費線上課程 Developing Android Apps with Kotlin，可依自己的步調學習如何用 Kotlin 搭配業界通用的工具與函式庫開發 Android 應用程式。",
+      "url": "https://android-developers.googleblog.com/2019/05/new-learn-how-to-build-android-apps.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "SQL Delight",
+      "summary": "Hadi 與 Alec Strong 聊聊 SQL Delight，這套多平台資料存取函式庫從頭以 Kotlin 撰寫。兩人談到它與其他資料存取框架的差異，以及 Kotlin 為團隊帶來的好處。",
+      "url": "http://talkingkotlin.com/sql-delight/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Android Q 提升使用者參與度",
+      "summary": "Android Q 推出了設定面板。這項功能看似不起眼，很容易被忽略，其實大有用處。",
+      "url": "https://fragmentedpodcast.com/episodes/161/",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "如何踏出演講第一步",
+      "summary": "公開演講的理由很多，但該從哪裡開始？如何取得第一次在研討會上台的機會？Britt Barak 邀請 Rebecca Franks，一起從親身經驗分享訣竅。",
+      "url": "https://pca.st/Bt08",
+      "sponsored": false
+    }
+  ]
+}

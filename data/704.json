@@ -1,0 +1,210 @@
+{
+  "number": 704,
+  "date": "2025-12-07",
+  "href": "/issues/issue-704",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "🔥 Android Studio 最強 AI 👊",
+      "summary": "寫程式快 10x。只要告訴 Firebender 你想建立哪個完整畫面、推出哪項功能或修正哪個錯誤，就能看它動手完成。Tinder、Adobe、Instacart 等公司的頂尖 Android 團隊都已實戰驗證。",
+      "url": "https://firebender.com/",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Kotest 進行現代 Kotlin 測試：測試風格、模擬與測試撰寫",
+      "summary": "Nimit Raja 說明如何在 Android 專案搭配 Kotest 與 MockK，靈活選用測試風格，寫出易讀且以 Kotlin 為優先的測試。",
+      "url": "https://proandroiddev.com/kotest-modern-testing-in-kotlin-test-styles-mocking-and-writing-tests-on-android-857a1f0beed6",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 2025 年 12 月版有哪些更新？",
+      "summary": "Nick Butcher 介紹 Compose 2025 年 12 月版的效能提升、新的狀態管理與 Material API、更豐富的動畫功能，以及開發工具支援更新。",
+      "url": "https://android-developers.googleblog.com/2025/12/whats-new-in-jetpack-compose-december.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "透過 Nav3 Spotlight Week 認識最新的 Jetpack Navigation 函式庫",
+      "summary": "Google 推出 Nav3 Spotlight Week，透過主題內容與即時問答，協助開發者採用穩定版 Jetpack Navigation 3。",
+      "url": "https://android-developers.googleblog.com/2025/12/learn-about-our-newest-jetpack.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用範例目錄應用程式探索 Android 上的 AI",
+      "summary": "Thomas Ezan 與 Ivy Knight 發表開源的 Android AI Sample Catalog，讓 Android 開發者能在實際的範例應用程式中試用 AI API。",
+      "url": "https://android-developers.googleblog.com/2025/12/explore-ai-on-android-with-our-sample.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Google Checks：簡化隱私合規作業",
+      "summary": "Ivan Katanic 說明 Google Checks 如何自動找出資料處理問題並引導開發者修正，簡化隱私合規作業。",
+      "url": "https://medium.com/google-developer-experts/google-checks-simplifying-privacy-compliance-74512f527dc0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 16 遷移指南：全面採用 edge-to-edge 版面配置",
+      "summary": "Qamar A. Safadi 說明 Android 16 強制採用 edge-to-edge 版面配置，應用程式須改用 enableEdgeToEdge()、Scaffold 等官方做法處理視窗邊距，避免 UI 跑版。",
+      "url": "https://medium.com/google-developer-experts/edge-to-edge-is-no-longer-optional-android-16-migration-guide-66f82db639c0",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 建立動態條紋",
+      "summary": "sinasamaki 示範如何在 Compose 中設定漸層色標並重複平鋪，產生條紋圖案，再以動畫改變相位，讓條紋持續移動。",
+      "url": "https://www.sinasamaki.com/create-animated-stripes-in-jetpack-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "探索 Jetpack Compose：ButtonGroup",
+      "summary": "Joe Birch 介紹 Compose 中實驗性的 Material 3 ButtonGroup，可將按鈕水平排列成組，支援動畫並能處理溢位。",
+      "url": "https://joebirch.co/android/exploring-jetpack-compose-buttongroup/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "一起拆解 Compose BOM",
+      "summary": "Jake Wharton 說明 Gradle 的中繼資料已能對齊 Compose 相依套件的版本，因此 AndroidX 使用者無須另外採用 Compose BOM。",
+      "url": "https://jakewharton.com/defuse-the-compose-bom/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Lint Me：檢查測試原始碼",
+      "summary": "Zarah Dominguez 示範如何將 TEST_SOURCES 納入 Lint 規則的作用範圍，並啟用 checkTestSources，讓規則也能檢查測試程式碼。",
+      "url": "https://zarah.dev/2025/12/02/lint-tests.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Compose 中繪製手指陰影",
+      "summary": "Romain Guy 示範如何在 Compose 中使用 RuntimeShader，依據觸控輸入繪製逼真、柔和的手指投影。",
+      "url": "https://www.romainguy.dev/posts/2025/finger-shadows/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "別把應用程式變成掛滿函式庫的聖誕樹",
+      "summary": "Filipe Batista 提醒開發者，不加選擇地使用函式庫，可能讓 Android 應用程式變得臃腫又複雜。",
+      "url": "https://proandroiddev.com/avoid-turning-your-app-into-a-christmas-tree-of-libraries-cb9ea5ad79ba",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "向超過 80k 名 Android 開發者刊登廣告！",
+      "summary": "我們每週透過電子報與社群媒體觸及全球超過 80k 名 Android 開發者。歡迎刊登廣告，推廣你的 Android 開發服務或產品！",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "MaterialKolor",
+      "summary": "從一個種子色產生動態 Material3 配色方案。",
+      "url": "https://github.com/jordond/MaterialKolor",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "composables-cli",
+      "summary": "只要一道指令，就能建立新的 Compose Multiplatform 應用程式。",
+      "url": "https://github.com/composablehorizons/composables-cli",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 16 QPR2 發布",
+      "summary": "Google 推出 Android 16 QPR2。這次 SDK 次要版本更新帶來多項 UI、媒體、安全性與開發工具改進，協助開發者更快改進應用程式。",
+      "url": "https://android-developers.googleblog.com/2025/12/android-16-qpr2-is-released.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android Studio Otter 2 Feature Drop 穩定版登場！",
+      "summary": "Android Studio Otter 2 穩定版透過 Gen-3 與 Android Knowledge Base 提供 AI 輔助程式設計，並支援 IDE 設定同步，也帶來 IntelliJ 的效能改進。",
+      "url": "https://android-developers.googleblog.com/2025/12/android-studio-otter-2-feature-drop-is.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "即時掌握 Jetpack Compose 的穩定性",
+      "summary": "這部影片介紹並解說 Android Studio 的 Compose Stability Analyzer 外掛程式。",
+      "url": "https://www.youtube.com/watch?v=Z0iHRWu09J4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "2025 年 App Store 最佳化：我的關鍵字研究完整流程",
+      "summary": "Daniel Atitienei 為獨立開發者詳解 App Store 最佳化（ASO），聚焦關鍵字研究策略與應用程式構想驗證。",
+      "url": "https://www.youtube.com/watch?v=qB77aHfUos4",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Jetpack Navigation 3 必知的 3 件事",
+      "summary": "認識管理導覽的新函式庫 Jetpack Navigation 3，目前已推出穩定版，可用於正式環境！",
+      "url": "https://www.youtube.com/watch?v=kjRZz5xgzyU",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigation 3 API 概覽",
+      "summary": "認識 Google 為 Android 應用程式打造導覽功能而推出的新函式庫 Jetpack Navigation 3。",
+      "url": "https://www.youtube.com/watch?v=6L6GfvlmKj8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "2025 年 11 月：Gemini 3、Crashlytics MCP、Data Connect Admin SDKs",
+      "summary": "本集 Firebase Release Notes 介紹 AI 開發的重大新功能，包括 Firebase AI Logic 整合 Gemini 3 與 Gemini 3 Pro Image（Nano Banana Pro）！",
+      "url": "https://www.youtube.com/watch?v=kKI3WfufXfY",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Navigation3 基礎：NavDisplay、引數與 ViewModel",
+      "summary": "Philipp Lackner 使用新的 Navigation 3 函式庫，實作清單與詳細資料這 2 個畫面之間的導覽。",
+      "url": "https://www.youtube.com/watch?v=G_e9XL5tI6U",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Kotlin Notebooks 更有效地探索與解答程式謎題",
+      "summary": "這部影片示範如何使用 Kotlin Notebooks 探索程式謎題並找出解法。",
+      "url": "https://www.youtube.com/watch?v=nWPYGH-1hcw",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "在 Now in Android 中使用 Koin Annotations",
+      "summary": "Arnaud Giuliani 示範如何將 Now in Android 應用程式遷移至 Koin Annotations，並展示模組掃描、作用域注入、JSR330 相容性等功能。",
+      "url": "https://www.youtube.com/watch?v=GVCc6YjAEN8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "使用 Koin 進行依賴注入入門",
+      "summary": "Arnaud Giuliani 示範如何在 Android Jetpack Compose 應用程式中使用 Koin 實作依賴注入，初學者也能跟著上手。",
+      "url": "https://www.youtube.com/watch?v=CjUFTsLRv04",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "Google Antigravity：加入自訂 MCP 伺服器，改善 Vibe Coding 體驗",
+      "summary": "Alessandro Avasta 說明如何整合自訂 MCP 伺服器，改善 Google Antigravity 的 AI 輔助程式設計體驗。",
+      "url": "https://medium.com/google-developer-experts/google-antigravity-custom-mcp-server-integration-to-improve-vibe-coding-f92ddbc1c22d",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "GDE 如何擴大影響力",
+      "summary": "Sherry Yuan 說明 GDE 如何透過參與社群、指導他人，以及與同儕分享知識，擴大影響力。",
+      "url": "https://medium.com/google-developer-experts/how-a-gde-can-amplify-their-impact-09bda0859ca5",
+      "sponsored": false
+    }
+  ]
+}

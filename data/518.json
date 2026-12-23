@@ -1,0 +1,224 @@
+{
+  "number": 518,
+  "date": "2022-05-15",
+  "href": "/issues/issue-518",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "實作支援快照的資料結構",
+      "summary": "Zach Klippenstein 深入 Compose，探討 mutableStateOf 的實際運作方式。",
+      "url": "https://dev.to/zachklipp/implementing-snapshot-aware-data-structures-3pi8",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "行動應用程式 APM 指南：值得監控的關鍵指標",
+      "summary": "了解如何監控啟動時間、無當機工作階段等關鍵指標，留住客戶並維持滿意度。",
+      "url": "https://try.instabug.com/ebook/mobile-application-monitoring-guide/?utm_source=iosdevweekly&utm_medium=newsletters&utm_campaign=androidweekly-newsletters-q222-april&utm_content=spon",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Compose 的執行階段與最佳化",
+      "summary": "James Shvarts 探討如何針對 Compose 的不同執行階段進行最佳化。",
+      "url": "https://www.valueof.io/blog/compose-phases-optimizing-composition-layout-drawing",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "錯誤階層與 Kotlin 密封介面",
+      "summary": "Bevan Steele 在前一篇文章介紹了 Kotlin 很實用的密封類別，這次接著探討密封介面。",
+      "url": "https://www.rockandnull.com/kotlin-sealed-interface/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android ANR 內部機制完整指南",
+      "summary": "這場線上研討會將深入介紹 Android 框架如何監控、處理及觸發 ANR，以及各類 ANR 會收集哪些資料，並說明幾種在正式環境偵測 ANR 的方法。",
+      "url": "https://go.embrace.io/WBNR-How-the-Android-Framework-Monitors-Processes-and-Triggers-ANRs_1Get.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-5-15",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 KSP 開發第一個註解處理器",
+      "summary": "Adib Faramarzi 用 KSP 建立註解處理器，根據註解的使用情形產生新的程式碼與檔案。",
+      "url": "https://proandroiddev.com/the-guide-to-your-first-annotation-processor-with-ksp-and-becoming-a-kotlin-artist-4e5d13f171e6?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Destinations",
+      "summary": "Roberto Orgiu 示範如何用 Jetpack Compose 實作有效的導覽模式，適用於手機到平板等不同螢幕尺寸。",
+      "url": "https://www.raywenderlich.com/32471087-jetpack-compose-destinations",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Airbnb 用 Jetpack Compose 讓開發者發揮所長",
+      "summary": "看看 Compose 如何協助 Airbnb 改善房東與房客的使用體驗。",
+      "url": "https://android-developers.googleblog.com/2022/05/airbnb-uses-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 doAnswer 或 doReturn 設定模擬行為，有什麼差別？",
+      "summary": "Jarosław Michalik 說明 Mockito 與 MockK 中 answer 和 return 的細微差異。",
+      "url": "https://kotlintesting.com/doanswer-vs-doreturn/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "2022 年 Android 應用程式測試完整指南",
+      "summary": "Max Kim 整理了一份完整的 Android 測試指南，方便讀者學習並隨時查閱。",
+      "url": "https://maxkim.eu/full-guide-to-testing-android-applications-in-2022",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "工程主管該掌握的今年 Google I/O 重點",
+      "summary": "Annyce Davis 分享今年 Google I/O 讓她印象深刻的內容。",
+      "url": "https://adavis.info/2022/05/what-engineering-leaders-need-to-know-from-this-years-google-i-o.html?utm_source=rss&utm_medium=rss&utm_campaign=what-engineering-leaders-need-to-know-from-this-years-google-i-o",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 70k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Design",
+      "title": "Material Icons: Sehee Lee",
+      "summary": "專訪 Sehee Lee，她是負責 Google Fonts 圖示與設計系統的資深視覺設計師。",
+      "url": "https://material.io/blog/material-icons-sehee-lee-interview",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 開發者（多倫多或溫哥華）",
+      "summary": "Konrad 歡迎各種資歷的 Android 開發者加入行動開發團隊，為全球最令人期待的企業打造原生應用程式。我們有 200+ 名開發者，喜歡挑戰難題、學習新知，也享受開發的樂趣！",
+      "url": "https://grnh.se/3e62bee73us",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Horologist",
+      "summary": "這組函式庫為 Wear OS 開發者補上開發時常需要、平台卻尚未提供的功能。",
+      "url": "https://google.github.io/horologist/",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 開發工具新功能",
+      "summary": "Google 公布 Android Studio Dolphin Beta 和 Electric Eel Canary 的多項新功能，兩個版本皆已開放下載。",
+      "url": "https://android-developers.googleblog.com/2022/05/whats-new-in-android-studio.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "全新 Google Play SDK Index 助你為應用程式挑選合適的 SDK",
+      "summary": "Google 推出公開查詢平台 Google Play SDK Index，收錄超過 100 款廣泛使用的商用 SDK，並提供各款 SDK 的相關資訊，促進交流並提高透明度。",
+      "url": "https://android-developers.googleblog.com/2022/05/new-google-play-sdk-index.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Health Connect 登場：存取使用者健康資料的新 API",
+      "summary": "Google 發表專為 Android 應用程式開發者打造的 Health Connect 平台與 API。取得使用者許可後，開發者就能用同一組 API 在不同 Android 裝置間安全地存取與分享健康及健身資料。",
+      "url": "https://android-developers.googleblog.com/2022/05/introducing-health-connect.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack 近期更新",
+      "summary": "整理 Jetpack 近期更新的重點。",
+      "url": "https://android-developers.googleblog.com/2022/05/whats-new-in-jetpack.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android 開發者該知道的 13 個 Google I/O 重點",
+      "summary": "整理 Google I/O 與 Android 開發者相關的 13 個重點。",
+      "url": "https://android-developers.googleblog.com/2022/05/13-things-to-know-for-android-developers-at-google-io.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Compose for Wear OS Beta 登場！",
+      "summary": "Google 推出 Compose for Wear OS 的 Beta 版。這套現代化宣告式 UI 工具可協助開發者為 Wear OS 打造美觀的使用者體驗。",
+      "url": "https://android-developers.googleblog.com/2022/05/announcing-compose-for-wear-os-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Jetpack Compose 新功能",
+      "summary": "Jetpack Compose 1.0 推出至今將近一年，Google 剛公布了即將登場的新功能。",
+      "url": "https://android-developers.googleblog.com/2022/05/whats-new-in-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google Play 最新動態",
+      "summary": "在今年的 I/O，Google 聚焦三大方向，協助開發者在 Google Play 上持續拓展業務。",
+      "url": "https://android-developers.googleblog.com/2022/05/whats-new-in-google-play.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Android for Cars 最新動態",
+      "summary": "Google 公布多項更新，讓開發者更容易為使用者提供更好的車內體驗。",
+      "url": "https://android-developers.googleblog.com/2022/05/whats-new-with-android-for-cars.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Google TV 與 Android TV OS 最新動態",
+      "summary": "Google 在 Android 13 推出新功能與工具，著重整體效能與品質，並改善無障礙體驗、支援多工處理。",
+      "url": "https://android-developers.googleblog.com/2022/05/whats-new-with-google-tv-android-tv-os.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Now in Android：取材自實務的全新開源範例應用程式",
+      "summary": "Now in Android 的 alpha 版已在 GitHub 上公開。這款應用程式一方面展示最佳實務、明確的設計取捨，以及複雜實務問題的解法，另一方面也讓你追蹤最感興趣的 Android 開發主題。",
+      "url": "https://android-developers.googleblog.com/2022/05/now-in-android-sample-app-alpha.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2022 的 Firebase 動態",
+      "summary": "開發者與愛好者在 Google I/O 2022 齊聚一堂，分享 Firebase 的最新消息。",
+      "url": "https://www.youtube.com/playlist?list=PLl-K7zZEsYLnafsAWcibAE41SQz2Wmva-",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "用 Elvis 運算子提早回傳或拋出例外",
+      "summary": "Seb 解釋 Elvis 運算子為何以這位知名歌手命名，並示範如何在 Kotlin 中用 ?: 回傳或拋出例外。",
+      "url": "https://www.youtube.com/watch?v=L8aFK7QrbA8",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "和 The Coding Italians 一起看 I/O！",
+      "summary": "Sasa Sekulic 與 The Coding Italians 一起觀看並評論 Google I/O 2022 主題演講。",
+      "url": "https://www.youtube.com/watch?v=MoJiPrjkIZ0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2022 的 Material Design 更新",
+      "summary": "探索 I/O 2022 發表的 Material Design 更新，這次聚焦無障礙設計與個人化。",
+      "url": "https://www.youtube.com/playlist?list=PLsoLz-E4Os4VCY9T9tvanE5Tf9EGbHBtz",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google I/O 2022 的 Android 與 Google Play 動態",
+      "summary": "Android 與 Google Play 專家在 Google I/O 2022 齊聚一堂，為開發者介紹最新工具、更新與最佳實務。",
+      "url": "https://www.youtube.com/playlist?list=PLWz5rJ2EKKc_gLZhqjTRn0vGssFiP_4Kb",
+      "sponsored": false
+    }
+  ]
+}

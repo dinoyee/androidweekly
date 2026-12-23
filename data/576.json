@@ -1,0 +1,196 @@
+{
+  "number": 576,
+  "date": "2023-06-25",
+  "href": "/issues/issue-576",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "Accompanist Adaptive 推出 FoldAwareColumn",
+      "summary": "Kristen Halper 和 Jossi Wolf 宣布推出 FoldAwareColumn，這是 Accompanist 的一部分。",
+      "url": "https://devblogs.microsoft.com/surface-duo/jetpack-compose-foldawarecolumn-accompanist/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Kotlin 的密封類別與密封介面",
+      "summary": "Simon Wirtz 探討密封類別與密封介面如何改善程式開發體驗。",
+      "url": "https://medium.com/codex/seal-the-deal-with-kotlin-a-look-at-sealed-classes-and-sealed-interfaces-71a22545f26a",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "更方便的行動應用程式建置版本分發方式",
+      "summary": "團隊總得四處尋找正確的測試版本嗎？Runway 的 Build Distro 會依 build flavor 自動將建置版本分組，讓需要的人輕鬆取得正確版本並一鍵安裝。",
+      "url": "https://www.runway.team/features/build-distro?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=june_25_23",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "應用程式大小指標：持續監控應用程式大小，第 3 篇",
+      "summary": "Akash Khunt 延續本系列，介紹如何用 Ruler Gradle 外掛程式產生 APK 大小差異報告，再將報告貼到 PR 留言中。",
+      "url": "https://proandroiddev.com/app-size-metrics-continuous-monitoring-of-app-size-part-3-d9cbd6110b32",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的錨點拖曳功能",
+      "summary": "Francesc Vilariño 介紹如何使用 Jetpack Compose 1.6.0-alpha01 新增的 anchoredDraggable 修飾符，簡化可拖曳內容的實作。",
+      "url": "https://www.francescvilarino.com/jetpack-compose-anchored-draggable",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "姓氏問題中的林迪效應",
+      "summary": "Marcin Moskała 用 Kotlin 撰寫模擬程式，觀察不同姓氏的數量如何隨時間減少，藉此說明林迪效應：流傳越久的姓氏，預期還能流傳越久。",
+      "url": "https://kt.academy/article/surname-survival-simulation",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "簡化 Android 中 Retrofit API 回應的模擬流程",
+      "summary": "Mustafa Yiğit 介紹開源函式庫 MockResponseInterceptor，示範如何在 Android 應用程式中更輕鬆地模擬 Retrofit API 回應。",
+      "url": "https://proandroiddev.com/mockresponseinterceptor-simplifying-retrofit-api-response-mocking-in-android-4f248dd023f5?source=rss----c72404660798---4",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "在 Jetpack Compose 中製作使用者圖片堆疊動畫",
+      "summary": "Saurabh Pant 示範如何製作堆疊動畫，讓圖片在垂直排列與水平交疊兩種布局之間切換。",
+      "url": "https://proandroiddev.com/user-stack-animation-in-jetpack-compose-251bd544115f",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Pixel Fold 與 Pixel Tablet 開發指南：讓應用程式支援大螢幕",
+      "summary": "本文介紹 Pixel Fold 和 Pixel Tablet 的獨特之處，以及如何在裝置正式上市前測試應用程式。",
+      "url": "https://android-developers.googleblog.com/2023/06/pixel-fold-and-pixel-tablet-developers-guide.html",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "認識 Android 開發中的 Git Hooks 與靜態分析",
+      "summary": "Miguel 示範如何將自動靜態分析加入 Git 工作流程。",
+      "url": "https://molidevwrites.com/understand-git-hooks-static-analysis-for-android-development/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Turbine 測試 Flow",
+      "summary": "Jake Wharton 宣布推出 Turbine 1.0，這套函式庫可用來測試 kotlinx.coroutines Flow 等功能。",
+      "url": "https://code.cash.app/flow-testing-with-turbine",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "ruler",
+      "summary": "協助分析 Android 應用程式大小的 Gradle 外掛程式。",
+      "url": "https://github.com/spotify/ruler",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "turbine",
+      "summary": "用於測試 kotlinx.coroutines Flow 的輕量函式庫。",
+      "url": "https://github.com/cashapp/turbine",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "chatbot-builder",
+      "summary": "ChatBot Builder 是 Kotlin Compose Multiplatform 函式庫，可自訂聊天介面，使其符合應用程式的視覺與操作風格，也能透過具體指令設定聊天機器人的行為。",
+      "url": "https://github.com/hexascribe/chatbot-builder",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "FilePicker",
+      "summary": "這套函式庫簡化了在 Android 裝置上選取與取得媒體檔案的流程，也支援拍照與錄影。",
+      "url": "https://github.com/ChochaNaresh/FilePicker",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "flagfit",
+      "summary": "適用於 Android 和 Kotlin 的彈性功能旗標函式庫。",
+      "url": "https://github.com/abema/flagfit",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "CameraX 1.3 進入 Beta 階段",
+      "summary": "CameraX 是 Android Jetpack 的相機函式庫，可協助開發者在不同 Android 版本與裝置上提供一致且出色的相機體驗，1.3 版讓它更實用。",
+      "url": "https://android-developers.googleblog.com/2023/06/camerax-13-is-now-in-beta.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Dropbox 使用 Jetpack Compose，重建搜尋體驗的速度提升 40%",
+      "summary": "Dropbox 採用 Android 的現代 UI 工具組 Jetpack Compose，大幅提升了應用程式開發效率，也改善了使用者體驗。",
+      "url": "https://android-developers.googleblog.com/2023/06/dropbox-rebuilt-search-experience-faster-with-jetpack-compose.html",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Google Developer Expert 系列：Annyce Davis",
+      "summary": "來自美國的 Android #GDE Annyce Davis 分享人脈為何對生活與職涯如此重要，以及 GDE 社群如何幫助她。",
+      "url": "https://www.youtube.com/watch?v=Hp9oNDFXCvI",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "ViewModel 與設定變更：Android 基礎入門 2023",
+      "summary": "Philipp Lackner 解釋什麼是 ViewModel，以及它為何在 Android 中占有特殊地位。",
+      "url": "https://www.youtube.com/watch?v=9sqvBydNJSg",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "掌握副作用：認識 DisposableEffect",
+      "summary": "Charfaoui Younes 介紹 Compose Side Effects API，帶你認識打造出色 Compose UI 的各種選擇。",
+      "url": "https://www.youtube.com/watch?v=KtiK0WTCJNk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "與 Amanda Hinchman 深入探討 Kotlin 編譯器",
+      "summary": "Ivan Morgillo 和 Sebastiano Poggi 與出色的 Amanda Hinchman 一起深入探究 Kotlin 編譯器。",
+      "url": "https://www.youtube.com/watch?v=NtCA0ZPb9HA",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Dropbox 使用 Compose 重建搜尋功能，耗時減少 40%",
+      "summary": "了解 Dropbox 的 Android 工程團隊如何使用 Jetpack Compose 重建首頁、檔案預覽與搜尋體驗。",
+      "url": "https://www.youtube.com/watch?v=quY2B_6shy0",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Nav 談 Android 返回手勢的新變化",
+      "summary": "Nav Singh 探討如何在 Android 應用程式中支援 Android 13 與 14 的預測性返回手勢。",
+      "url": "https://www.youtube.com/watch?v=Lsvv6ZA6Lhc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Koin 3.4 有哪些新功能？認識 Koin DSL",
+      "summary": "Arnaud Giuliani 介紹 Koin 3.4 的最新改進，示範如何更有效地使用 Koin DSL。",
+      "url": "https://www.youtube.com/watch?v=CaanjTlGoLw",
+      "sponsored": false
+    },
+    {
+      "section": "Specials",
+      "title": "機會成本與放手：如何從停滯的專案中獲益",
+      "summary": "Donn Felker 探討當時間花在別處更有價值時，是否還該繼續投入手上的專案。",
+      "url": "https://www.donnfelker.com/opportunity-cost-and-letting-go-how-to-profit-from-your-stalled-projects/",
+      "sponsored": false
+    },
+    {
+      "section": "Events",
+      "title": "Spotify 如何用 Backstage 實踐 DPE（7 月 12 日）",
+      "summary": "全球知名串流媒體公司 Spotify 為何自行開發並發布開發者體驗平台 Backstage？歡迎報名 7 月 12 日的線上直播講座。",
+      "url": "https://gradle.com/training/dpe-lowdown-how-spotify-does-dpe-with-backstage-2/",
+      "sponsored": false
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "number": 532,
+  "date": "2022-08-21",
+  "href": "/issues/issue-532",
+  "items": [
+    {
+      "section": "Articles & Tutorials",
+      "title": "特定領域模型",
+      "summary": "Dan Lew 分享一個訣竅：如果一個資料模型同時負責太多事情，可以試著依它涵蓋的不同領域拆分模型。",
+      "url": "https://blog.danlew.net/2022/08/15/domain-specific-models/",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Android 版本發布控制中心",
+      "summary": "Runway 整合所有現有工具，讓發布流程從頭到尾自動化，團隊也能集中協作，減少繁瑣事務，更有把握地建置與發布版本。",
+      "url": "https://www.runway.team/integrations/app-store/google-play?utm_source=sponsorship&utm_medium=website&utm_campaign=androidweekly&utm_content=aug_21",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "如何處理常見的 Android API 棄用問題",
+      "summary": "Annyce Davis 分享她在應用程式程式碼中遇過的幾種常見 API 棄用問題，以及其中一些問題的處理方式。",
+      "url": "https://adavis.info/2022/08/how-to-fix-common-android-api-deprecations.html?utm_source=rss&utm_medium=rss&utm_campaign=how-to-fix-common-android-api-deprecations",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Tinder 導入 Jetpack Compose 的歷程",
+      "summary": "Tasha Ramesh 分享在 Tinder 試用 Compose 早期 alpha／beta 版本，到最終整合 1.0 正式版的歷程。",
+      "url": "https://medium.com/tinder/sparking-jetpack-compose-at-tinder-8f15d77eb4da",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "全面認識 Android vitals",
+      "summary": "你的 Android 遊戲或應用程式是否超過 Google Play Console 的不良行為門檻？這場網路研討會深入介紹 Android vitals 提供的資料、現有缺口，以及如何運用這些資訊，讓團隊與業務更有機會成功。",
+      "url": "https://go.embrace.io/WBNR-Why-You-Should-Care-About-Android-Vitals_1GET.html?utm_source=android-weekly&utm_medium=email&utm_campaign=android-weekly-8-21",
+      "sponsored": true
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "測試基礎：用 Coroutines 與 Flow 測試 Room 資料庫",
+      "summary": "許多應用程式唯一的資料來源就是本機資料庫。Saurabh Pant 說明為什麼替資料庫撰寫測試至關重要。",
+      "url": "https://blog.devgenius.io/testing-room-database-with-coroutines-and-flows-testing-fundamentals-iii-5f6c3b9e4c94",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose 的自訂版面配置、測量策略與 BoxWithConstraints",
+      "summary": "Jorge Castillo 探討如何依父元件傳入的限制條件測量子元件，並延後首次組合。",
+      "url": "https://effectiveandroid.substack.com/p/custom-layouts-measuring-policies",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "物件導向或函數式？看待世界的兩種方式",
+      "summary": "Marcin Moskała 探討函數式程式設計與物件導向程式設計的差異。",
+      "url": "https://kt.academy/article/oop-vs-fp",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "要不要用 Flow？Kotlin 中的訊息訂閱",
+      "summary": "Alexander Nozik 在這篇短文中探討如何透過回呼或 Flow，在 Kotlin 中訂閱訊息並作出回應。",
+      "url": "https://dev.to/altavir/to-flow-or-not-to-flow-message-subscription-in-kotlin-57ea",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "解析 Android 安全性：第 3 篇，不安全的通訊",
+      "summary": "Ed Holloway-George 在 Android 安全性系列第 3 篇探討 OWASP 列為行動應用程式第 3 大安全威脅的「不安全的通訊」。",
+      "url": "https://proandroiddev.com/unpacking-android-security-part-3-insecure-communication-d5e833166040",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用狀態機實作 MVI：基礎篇",
+      "summary": "在 MVI 系列首篇文章中，Nikolai Kotchetkov 示範如何用簡單的狀態機模式實作應用程式邏輯。",
+      "url": "https://proandroiddev.com/mvi-architecture-with-a-state-machine-basics-721c5ebed893",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "檢查效能",
+      "summary": "Ben Weiss 介紹檢查程式碼效能的工具與方法。",
+      "url": "https://medium.com/androiddevelopers/inspecting-performance-95b76477a3d7",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "Jetpack Compose Accompanist 常見問答",
+      "summary": "Ben Trengrove 整理並回答開發者最常提出的幾個 Accompanist 問題。",
+      "url": "https://medium.com/androiddevelopers/jetpack-compose-accompanist-an-faq-b55117b02712",
+      "sponsored": false
+    },
+    {
+      "section": "Articles & Tutorials",
+      "title": "用 Compose 打造 Droidcon NYC 的 iOS 應用程式",
+      "summary": "Kevin Galligan 分享如何以 KMP 開發 DroidconNYC 應用程式，並在 iOS 上使用 Jetpack Compose。",
+      "url": "https://touchlab.co/droidcon-nyc-ios-app-with-compose/",
+      "sponsored": false
+    },
+    {
+      "section": "Place a sponsored post",
+      "title": "刊登職缺，觸及超過 70k 名 Android 開發者",
+      "summary": "",
+      "url": "https://androidweekly.net/jobs/new",
+      "sponsored": true
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（遠端）",
+      "summary": "Scandit 結合現代機器學習方法與電腦視覺，為智慧型手機、穿戴式裝置與機器人開發即時電腦視覺解決方案。我們正在擴編工程團隊，招募 Android 軟體工程師。",
+      "url": "https://www.scandit.com/careers/job-description/?gh_jid=2598368",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "GoDaddy Studio Android 工程師（遠端，英國、印度、南非、西班牙、德國）",
+      "summary": "我們打造功能強大又容易上手的工具，讓每個人都能製作經營副業所需的內容。如果你想改善人們的生計，同時打造出色的行動體驗，歡迎應徵！",
+      "url": "https://grnh.se/d580bcd03us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "資深 Android 平台工程師－AOSP（美國，遠端）",
+      "summary": "加入 GoDaddy Payments，為商家與顧客在 GoDaddy Smart Terminals 上打造一流的支付體驗。作為 PoyntOS 團隊的核心成員，你將修改 AOSP，並為支付終端機開發 Android 系統應用程式。",
+      "url": "https://grnh.se/836532c73us",
+      "sponsored": false
+    },
+    {
+      "section": "Jobs",
+      "title": "Android 軟體工程師（Staff 職級，遠端）",
+      "summary": "MyFitnessPal Android 團隊重視共同學習與成長。我們持續為 13m+ 名使用者推出有實質幫助的功能，也合力推動 MyFitnessPal Android 應用程式的程式碼現代化。",
+      "url": "https://boards.greenhouse.io/myfitnesspal/jobs/4373804",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "Charty",
+      "summary": "以 Jetpack Compose 打造的圖表函式庫，支援高度自訂。",
+      "url": "https://github.com/hi-manshu/Charty",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "android-starter-2022",
+      "summary": "2022 年的 Android 應用程式，採用簡潔、可擴充的多模組架構，並以離線使用為優先。使用 Jetpack Compose、MVI、Kotlin coroutines／Flow、Kotlin serialization、Hilt 與 Room。",
+      "url": "https://github.com/krzdabrowski/android-starter-2022",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "在 Android 上用 Kotlin 讓 View 隨鍵盤移動",
+      "summary": "John Codeos 逐步示範如何在鍵盤顯示或隱藏時，以動畫移動 View。",
+      "url": "https://johncodeos.com/move-view-with-keyboard-in-android-using-kotlin/",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "DroidconKotlin",
+      "summary": "為 DroidconNYC 活動打造的 Kotlin Multiplatform 應用程式，現在也使用 Compose UI 建構 iOS 介面。",
+      "url": "https://github.com/touchlab/DroidconKotlin",
+      "sponsored": false
+    },
+    {
+      "section": "Libraries & Code",
+      "title": "resultat",
+      "summary": "Résultat 是 Kotlin Result 的分支版本，新增了載入中的狀態。",
+      "url": "https://github.com/nicolashaan/resultat",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "慶祝 Kotlin 登上 Android 滿 5 年",
+      "summary": "5 年前，Google 在 2017 年 Google I/O 主題演講中宣布，Android 應用程式開發正式支援新的程式語言 Kotlin。",
+      "url": "https://android-developers.googleblog.com/2022/08/celebrating-5-years-of-kotlin-on-android.html",
+      "sponsored": false
+    },
+    {
+      "section": "News",
+      "title": "Kotlin 登上 Android 滿 5 年：延伸訪談",
+      "summary": "本文收錄週年公告未刊出的訪談內容。",
+      "url": "https://medium.com/androiddevelopers/5-years-of-kotlin-on-android-the-extra-bits-a7dcd17480a9",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "Kotlin 設計模式第 #2 集",
+      "summary": "Alexey Soshin 再度與 Sebastian 一起探討更多 Kotlin 設計模式。",
+      "url": "https://www.youtube.com/watch?v=aW1iR0Mmitk",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "檢查效能",
+      "summary": "Tomáš Mlynarič 說明什麼是 Baseline Profiles、如何為應用程式產生 Baseline Profiles，以及如何衡量成效。",
+      "url": "https://www.youtube.com/watch?v=-Mgy_nTMCtc",
+      "sponsored": false
+    },
+    {
+      "section": "Videos & Podcasts",
+      "title": "我如何用 Android Logcat 快速除錯",
+      "summary": "Charfaoui Younes 示範如何自訂 Logcat，並分享善用其功能的最佳做法，讓你更有效率地發現問題與除錯。",
+      "url": "https://www.youtube.com/watch?v=dQGzkmN0PLM",
+      "sponsored": false
+    }
+  ]
+}
