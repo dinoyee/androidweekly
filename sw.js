@@ -1,7 +1,7 @@
 // Vite replaces these markers with a version and the built site's relative URLs.
 const prefix = 'weekly-shell:' + self.registration.scope + ':';
-const version = prefix + 'f6dc2c3d42de3c4f';
-const files = ["assets/droid-Dq1ZpBDm.webp","assets/index-BNPcaanz.js","assets/index-Cw0LSxwe.css","assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2","favicon-96.png","favicon.ico","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
+const version = prefix + 'fd974cc1faa6d04f';
+const files = ["assets/droid-Dq1ZpBDm.webp","assets/index-D0wybtfg.css","assets/index-w0vj1Toq.js","assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2","favicon-96.png","favicon.ico","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
 const urls = new Set(files.map(file => new URL(file, self.registration.scope).href));
 const index = new URL('index.html', self.registration.scope).href;
 
